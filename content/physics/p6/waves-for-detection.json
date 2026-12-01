@@ -563,7 +563,55 @@
         "1 mark: medical imaging, e.g. scanning a fetus",
         "1 mark: industrial imaging, e.g. detecting cracks / flaws in metal"
       ],
-      "explanation": "The spec names medical and industrial imaging as uses of ultrasound."
+      "explanation": "The spec names medical and industrial imaging as uses of ultrasound.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Medical imaging, e.g. scanning a fetus",
+            "hint": "Think about a use in hospitals.",
+            "any": [
+              [
+                "fetus|foetus|baby|babies|pregnan*|prenatal|pre-natal|antenatal|unborn|womb|medical|organ*|scan*|kidney*|tissue|heart|tumour*|body"
+              ],
+              [
+                "physiotherapy|kidney stone*|cleaning|clean*"
+              ]
+            ]
+          },
+          {
+            "text": "Industrial imaging, e.g. detecting cracks / flaws in metal",
+            "hint": "Think about a use in industry.",
+            "any": [
+              [
+                "crack*|flaw*|fault*|defect*|industr*|weld*|pipe*|metal"
+              ],
+              [
+                "echo sound*|sonar|depth|seabed|sea bed|fish|submarine*|ocean"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Prenatal scans of a fetus, detecting cracks in metal",
+        "tests": [
+          {
+            "answer": "Scanning unborn babies and finding cracks in metal.",
+            "expect": 2
+          },
+          {
+            "answer": "Pregnancy scans",
+            "expect": 1
+          },
+          {
+            "answer": "Cooking, communication",
+            "expect": 0
+          },
+          {
+            "answer": "X-rays, sonar",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p6-waves-for-detection-q18",
@@ -582,7 +630,61 @@
         "1 mark: X-rays are ionising and could damage cells / cause mutations in the developing baby",
         "1 mark: ultrasound is not ionising so is safe"
       ],
-      "explanation": "Ultrasound images soft tissue without the risk of ionising radiation."
+      "explanation": "Ultrasound images soft tissue without the risk of ionising radiation.",
+      "rubric": {
+        "points": [
+          {
+            "text": "X-rays are ionising and could damage cells / cause mutations in the developing baby",
+            "hint": "Say why X-rays would be dangerous.",
+            "any": [
+              [
+                "x-ray*|x ray*|xray*",
+                "ionis*|ioniz*|mutat*|damag*|cancer|harm*|dna|kill*"
+              ]
+            ],
+            "reject": [
+              [
+                "ultrasound is ionising|ultrasound is ionizing|ultrasound ionises"
+              ]
+            ]
+          },
+          {
+            "text": "Ultrasound is not ionising so is safe",
+            "hint": "Say why ultrasound is safe.",
+            "any": [
+              [
+                "ultrasound|it",
+                "not|non|isnt|is not|no",
+                "ionis*|ioniz*|harm*|damag*|danger*"
+              ],
+              [
+                "ultrasound",
+                "nonionis*|nonioniz*|safe|harmless"
+              ]
+            ],
+            "reject": [
+              [
+                "ultrasound is ionising|ultrasound is ionizing|ultrasound ionises"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "X-rays are ionising, so they could damage cells and cause mutations in the developing baby. Ultrasound is not ionising, so it is safe.",
+        "tests": [
+          {
+            "answer": "X-rays are ionising and could damage the baby's cells.",
+            "expect": 1
+          },
+          {
+            "answer": "Ultrasound is cheaper.",
+            "expect": 0
+          },
+          {
+            "answer": "Ultrasound is not ionising so it is safe, but X-rays are ionising and can cause mutations.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p6-waves-for-detection-q19",
@@ -602,7 +704,106 @@
         "1 mark: P-waves are longitudinal, S-waves are transverse",
         "1 mark: P-waves travel through solids and liquids but S-waves cannot travel through liquids (or P-waves are faster)"
       ],
-      "explanation": "A comparison needs a statement about both types of wave."
+      "explanation": "A comparison needs a statement about both types of wave.",
+      "rubric": {
+        "points": [
+          {
+            "text": "P-waves are longitudinal, S-waves are transverse",
+            "hint": "Compare the type of each wave.",
+            "any": [
+              {
+                "terms": [
+                  "p-wave*|p wave*|primary wave*|p-waves|p",
+                  "longitudinal"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "s-wave*|s wave*|secondary wave*|s",
+                  "transverse"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "p-wave* transverse|p-wave* is a transverse|p-wave* is an transverse|p-wave* wave* is a transverse|p-wave* wave is an transverse|p-wave* wave* transverse|p-wave* wave* are transverse|p-wave* wave* have transverse|p-wave* wave* is transverse|p-wave* is transverse|p-wave* are transverse|p-wave* has transverse|p-wave* have transverse|p-wave* wave* oscillate* transverse|p-wave* wave* vibrate* transverse|p-wave* oscillations are transverse|p-wave* the oscillations are transverse|p-wave* vibrations are transverse|p-wave* the vibrations are transverse|p-wave* wave* the oscillations are transverse|p-wave* wave* the vibrations are transverse|p-wave* wave* oscillations are transverse|p-wave* particles vibrate transverse|p-wave* particles oscillate transverse|p-wave* particles move transverse|p-wave* the particles vibrate transverse|p-wave* the particles oscillate transverse|p-wave* the particles move transverse|p-wave* wave* the particles vibrate transverse|p-wave* wave* the particles oscillate transverse|p-wave* wave* the particles move transverse|p-wave* wave* particles vibrate transverse|p-wave* wave* particles oscillate transverse|p-wave* wave* particles move transverse|p-wave* oscillate* transverse|p-wave* vibrate* transverse|p-wave* move* transverse|p-wave* wave* move* transverse|p wave* transverse|p wave* is a transverse|p wave* is an transverse|p wave* wave* is a transverse|p wave* wave is an transverse|p wave* wave* transverse|p wave* wave* are transverse|p wave* wave* have transverse|p wave* wave* is transverse|p wave* is transverse|p wave* are transverse|p wave* has transverse|p wave* have transverse|p wave* wave* oscillate* transverse|p wave* wave* vibrate* transverse|p wave* oscillations are transverse|p wave* the oscillations are transverse|p wave* vibrations are transverse|p wave* the vibrations are transverse|p wave* wave* the oscillations are transverse|p wave* wave* the vibrations are transverse|p wave* wave* oscillations are transverse|p wave* particles vibrate transverse|p wave* particles oscillate transverse|p wave* particles move transverse|p wave* the particles vibrate transverse|p wave* the particles oscillate transverse|p wave* the particles move transverse|p wave* wave* the particles vibrate transverse|p wave* wave* the particles oscillate transverse|p wave* wave* the particles move transverse|p wave* wave* particles vibrate transverse|p wave* wave* particles oscillate transverse|p wave* wave* particles move transverse|p wave* oscillate* transverse|p wave* vibrate* transverse|p wave* move* transverse|p wave* wave* move* transverse|primary wave* transverse|primary wave* is a transverse|primary wave* is an transverse|primary wave* wave* is a transverse|primary wave* wave is an transverse|primary wave* wave* transverse|primary wave* wave* are transverse|primary wave* wave* have transverse|primary wave* wave* is transverse|primary wave* is transverse|primary wave* are transverse|primary wave* has transverse|primary wave* have transverse|primary wave* wave* oscillate* transverse|primary wave* wave* vibrate* transverse|primary wave* oscillations are transverse|primary wave* the oscillations are transverse|primary wave* vibrations are transverse|primary wave* the vibrations are transverse|primary wave* wave* the oscillations are transverse|primary wave* wave* the vibrations are transverse|primary wave* wave* oscillations are transverse|primary wave* particles vibrate transverse|primary wave* particles oscillate transverse|primary wave* particles move transverse|primary wave* the particles vibrate transverse|primary wave* the particles oscillate transverse|primary wave* the particles move transverse|primary wave* wave* the particles vibrate transverse|primary wave* wave* the particles oscillate transverse|primary wave* wave* the particles move transverse|primary wave* wave* particles vibrate transverse|primary wave* wave* particles oscillate transverse|primary wave* wave* particles move transverse|primary wave* oscillate* transverse|primary wave* vibrate* transverse|primary wave* move* transverse|primary wave* wave* move* transverse"
+              ],
+              [
+                "s-wave* longitudinal|s-wave* is a longitudinal|s-wave* is an longitudinal|s-wave* wave* is a longitudinal|s-wave* wave is an longitudinal|s-wave* wave* longitudinal|s-wave* wave* are longitudinal|s-wave* wave* have longitudinal|s-wave* wave* is longitudinal|s-wave* is longitudinal|s-wave* are longitudinal|s-wave* has longitudinal|s-wave* have longitudinal|s-wave* wave* oscillate* longitudinal|s-wave* wave* vibrate* longitudinal|s-wave* oscillations are longitudinal|s-wave* the oscillations are longitudinal|s-wave* vibrations are longitudinal|s-wave* the vibrations are longitudinal|s-wave* wave* the oscillations are longitudinal|s-wave* wave* the vibrations are longitudinal|s-wave* wave* oscillations are longitudinal|s-wave* particles vibrate longitudinal|s-wave* particles oscillate longitudinal|s-wave* particles move longitudinal|s-wave* the particles vibrate longitudinal|s-wave* the particles oscillate longitudinal|s-wave* the particles move longitudinal|s-wave* wave* the particles vibrate longitudinal|s-wave* wave* the particles oscillate longitudinal|s-wave* wave* the particles move longitudinal|s-wave* wave* particles vibrate longitudinal|s-wave* wave* particles oscillate longitudinal|s-wave* wave* particles move longitudinal|s-wave* oscillate* longitudinal|s-wave* vibrate* longitudinal|s-wave* move* longitudinal|s-wave* wave* move* longitudinal|s wave* longitudinal|s wave* is a longitudinal|s wave* is an longitudinal|s wave* wave* is a longitudinal|s wave* wave is an longitudinal|s wave* wave* longitudinal|s wave* wave* are longitudinal|s wave* wave* have longitudinal|s wave* wave* is longitudinal|s wave* is longitudinal|s wave* are longitudinal|s wave* has longitudinal|s wave* have longitudinal|s wave* wave* oscillate* longitudinal|s wave* wave* vibrate* longitudinal|s wave* oscillations are longitudinal|s wave* the oscillations are longitudinal|s wave* vibrations are longitudinal|s wave* the vibrations are longitudinal|s wave* wave* the oscillations are longitudinal|s wave* wave* the vibrations are longitudinal|s wave* wave* oscillations are longitudinal|s wave* particles vibrate longitudinal|s wave* particles oscillate longitudinal|s wave* particles move longitudinal|s wave* the particles vibrate longitudinal|s wave* the particles oscillate longitudinal|s wave* the particles move longitudinal|s wave* wave* the particles vibrate longitudinal|s wave* wave* the particles oscillate longitudinal|s wave* wave* the particles move longitudinal|s wave* wave* particles vibrate longitudinal|s wave* wave* particles oscillate longitudinal|s wave* wave* particles move longitudinal|s wave* oscillate* longitudinal|s wave* vibrate* longitudinal|s wave* move* longitudinal|s wave* wave* move* longitudinal|secondary wave* longitudinal|secondary wave* is a longitudinal|secondary wave* is an longitudinal|secondary wave* wave* is a longitudinal|secondary wave* wave is an longitudinal|secondary wave* wave* longitudinal|secondary wave* wave* are longitudinal|secondary wave* wave* have longitudinal|secondary wave* wave* is longitudinal|secondary wave* is longitudinal|secondary wave* are longitudinal|secondary wave* has longitudinal|secondary wave* have longitudinal|secondary wave* wave* oscillate* longitudinal|secondary wave* wave* vibrate* longitudinal|secondary wave* oscillations are longitudinal|secondary wave* the oscillations are longitudinal|secondary wave* vibrations are longitudinal|secondary wave* the vibrations are longitudinal|secondary wave* wave* the oscillations are longitudinal|secondary wave* wave* the vibrations are longitudinal|secondary wave* wave* oscillations are longitudinal|secondary wave* particles vibrate longitudinal|secondary wave* particles oscillate longitudinal|secondary wave* particles move longitudinal|secondary wave* the particles vibrate longitudinal|secondary wave* the particles oscillate longitudinal|secondary wave* the particles move longitudinal|secondary wave* wave* the particles vibrate longitudinal|secondary wave* wave* the particles oscillate longitudinal|secondary wave* wave* the particles move longitudinal|secondary wave* wave* particles vibrate longitudinal|secondary wave* wave* particles oscillate longitudinal|secondary wave* wave* particles move longitudinal|secondary wave* oscillate* longitudinal|secondary wave* vibrate* longitudinal|secondary wave* move* longitudinal|secondary wave* wave* move* longitudinal"
+              ]
+            ]
+          },
+          {
+            "text": "P-waves travel through solids and liquids but S-waves cannot travel through liquids (or P-waves are faster)",
+            "hint": "Compare where each can travel, or their speeds.",
+            "any": [
+              {
+                "terms": [
+                  "p-wave*|p wave*|primary wave*|p-waves|p",
+                  "solid*|liquid*",
+                  "liquid*|solid*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "s-wave*|s wave*|secondary wave*|s",
+                  "only",
+                  "solid*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "s-wave*|s wave*|secondary wave*|s",
+                  "cannot|cant|not|unable",
+                  "liquid*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "p-wave*|p wave*|primary wave*|p-waves|p",
+                  "faster|quicker|higher speed"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "s-wave*|s wave*|secondary wave*|s",
+                  "slower"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "p-wave* slower|p-wave* are slower|p-wave* is slower|p-wave* travel slower|p-wave* move slower|p-wave* wave* are slower|p-wave* waves travel slower|p wave* slower|p wave* are slower|p wave* is slower|p wave* travel slower|p wave* move slower|p wave* wave* are slower|p wave* waves travel slower|primary wave* slower|primary wave* are slower|primary wave* is slower|primary wave* travel slower|primary wave* move slower|primary wave* wave* are slower|primary wave* waves travel slower"
+              ],
+              [
+                "s-wave* faster|s-wave* are faster|s-wave* is faster|s-wave* travel faster|s-wave* move faster|s-wave* can travel faster|s-wave* can go faster|s-wave* can pass faster|s-wave* go faster|s-wave* pass faster|s-wave* through liquids|s-wave* are through liquids|s-wave* is through liquids|s-wave* travel through liquids|s-wave* move through liquids|s-wave* can travel through liquids|s-wave* can go through liquids|s-wave* can pass through liquids|s-wave* go through liquids|s-wave* pass through liquids|s-wave* through liquid|s-wave* are through liquid|s-wave* is through liquid|s-wave* travel through liquid|s-wave* move through liquid|s-wave* can travel through liquid|s-wave* can go through liquid|s-wave* can pass through liquid|s-wave* go through liquid|s-wave* pass through liquid|s wave* faster|s wave* are faster|s wave* is faster|s wave* travel faster|s wave* move faster|s wave* can travel faster|s wave* can go faster|s wave* can pass faster|s wave* go faster|s wave* pass faster|s wave* through liquids|s wave* are through liquids|s wave* is through liquids|s wave* travel through liquids|s wave* move through liquids|s wave* can travel through liquids|s wave* can go through liquids|s wave* can pass through liquids|s wave* go through liquids|s wave* pass through liquids|s wave* through liquid|s wave* are through liquid|s wave* is through liquid|s wave* travel through liquid|s wave* move through liquid|s wave* can travel through liquid|s wave* can go through liquid|s wave* can pass through liquid|s wave* go through liquid|s wave* pass through liquid|secondary wave* faster|secondary wave* are faster|secondary wave* is faster|secondary wave* travel faster|secondary wave* move faster|secondary wave* can travel faster|secondary wave* can go faster|secondary wave* can pass faster|secondary wave* go faster|secondary wave* pass faster|secondary wave* through liquids|secondary wave* are through liquids|secondary wave* is through liquids|secondary wave* travel through liquids|secondary wave* move through liquids|secondary wave* can travel through liquids|secondary wave* can go through liquids|secondary wave* can pass through liquids|secondary wave* go through liquids|secondary wave* pass through liquids|secondary wave* through liquid|secondary wave* are through liquid|secondary wave* is through liquid|secondary wave* travel through liquid|secondary wave* move through liquid|secondary wave* can travel through liquid|secondary wave* can go through liquid|secondary wave* can pass through liquid|secondary wave* go through liquid|secondary wave* pass through liquid"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "P-waves are longitudinal, whereas S-waves are transverse. P-waves can travel through solids and liquids, but S-waves cannot travel through liquids. P-waves are also faster.",
+        "tests": [
+          {
+            "answer": "P-waves are longitudinal and S-waves are transverse.",
+            "expect": 1
+          },
+          {
+            "answer": "P-waves are transverse and S-waves are longitudinal.",
+            "expect": 0
+          },
+          {
+            "answer": "They are both earthquake waves.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-waves-for-detection-q20",
@@ -626,7 +827,91 @@
         "1 mark: S-waves cannot travel through liquids",
         "1 mark: so (part of) the core must be liquid; the size of the shadow zone indicates the size of the core"
       ],
-      "explanation": "The large shadow zone means S-waves are blocked by a liquid layer: the outer core."
+      "explanation": "The large shadow zone means S-waves are blocked by a liquid layer: the outer core.",
+      "rubric": {
+        "points": [
+          {
+            "text": "S-waves are not detected over a large region on the opposite side of the Earth from the earthquake",
+            "hint": "Say where S-waves are not detected.",
+            "any": [
+              [
+                "not|no|cannot|cant|never",
+                "detect*|recorded|received|reach|arrive|found"
+              ],
+              [
+                "shadow zone",
+                "opposite|other side|far side|region|area|large"
+              ]
+            ]
+          },
+          {
+            "text": "S-waves cannot travel through liquids",
+            "hint": "Say what S-waves cannot pass through.",
+            "any": [
+              {
+                "terms": [
+                  "s-wave*|s wave*|secondary wave*|s",
+                  "cannot|cant|not|unable",
+                  "liquid*|fluid*|molten"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "s-wave*|s wave*|secondary wave*|s",
+                  "only",
+                  "solid*"
+                ],
+                "ordered": true
+              },
+              [
+                "transverse",
+                "cannot|cant|not|unable",
+                "liquid*|fluid*|molten"
+              ]
+            ],
+            "reject": [
+              [
+                "s-wave* can travel through liquids|s-wave* are can travel through liquids|s-wave* is can travel through liquids|s-wave* wave* can travel through liquids|s-wave* can go through liquids|s-wave* are can go through liquids|s-wave* is can go through liquids|s-wave* wave* can go through liquids|s-wave* travel through liquids|s-wave* are travel through liquids|s-wave* is travel through liquids|s-wave* wave* travel through liquids|s-wave* cannot pass through solids|s-wave* are cannot pass through solids|s-wave* is cannot pass through solids|s-wave* wave* cannot pass through solids|s-wave* cannot travel through solids|s-wave* are cannot travel through solids|s-wave* is cannot travel through solids|s-wave* wave* cannot travel through solids|s-wave* cant travel through solids|s-wave* are cant travel through solids|s-wave* is cant travel through solids|s-wave* wave* cant travel through solids|s-wave* cant pass through solids|s-wave* are cant pass through solids|s-wave* is cant pass through solids|s-wave* wave* cant pass through solids|s wave* can travel through liquids|s wave* are can travel through liquids|s wave* is can travel through liquids|s wave* wave* can travel through liquids|s wave* can go through liquids|s wave* are can go through liquids|s wave* is can go through liquids|s wave* wave* can go through liquids|s wave* travel through liquids|s wave* are travel through liquids|s wave* is travel through liquids|s wave* wave* travel through liquids|s wave* cannot pass through solids|s wave* are cannot pass through solids|s wave* is cannot pass through solids|s wave* wave* cannot pass through solids|s wave* cannot travel through solids|s wave* are cannot travel through solids|s wave* is cannot travel through solids|s wave* wave* cannot travel through solids|s wave* cant travel through solids|s wave* are cant travel through solids|s wave* is cant travel through solids|s wave* wave* cant travel through solids|s wave* cant pass through solids|s wave* are cant pass through solids|s wave* is cant pass through solids|s wave* wave* cant pass through solids|secondary wave* can travel through liquids|secondary wave* are can travel through liquids|secondary wave* is can travel through liquids|secondary wave* wave* can travel through liquids|secondary wave* can go through liquids|secondary wave* are can go through liquids|secondary wave* is can go through liquids|secondary wave* wave* can go through liquids|secondary wave* travel through liquids|secondary wave* are travel through liquids|secondary wave* is travel through liquids|secondary wave* wave* travel through liquids|secondary wave* cannot pass through solids|secondary wave* are cannot pass through solids|secondary wave* is cannot pass through solids|secondary wave* wave* cannot pass through solids|secondary wave* cannot travel through solids|secondary wave* are cannot travel through solids|secondary wave* is cannot travel through solids|secondary wave* wave* cannot travel through solids|secondary wave* cant travel through solids|secondary wave* are cant travel through solids|secondary wave* is cant travel through solids|secondary wave* wave* cant travel through solids|secondary wave* cant pass through solids|secondary wave* are cant pass through solids|secondary wave* is cant pass through solids|secondary wave* wave* cant pass through solids"
+              ]
+            ]
+          },
+          {
+            "text": "So (part of) the core must be liquid; the size of the shadow zone indicates the size of the core",
+            "hint": "Say what this tells us about the core.",
+            "any": [
+              [
+                "core",
+                "liquid*|fluid*|molten"
+              ],
+              [
+                "size",
+                "shadow zone|core"
+              ]
+            ],
+            "reject": [
+              [
+                "core solid|core is solid|core must be solid|core is made of solid|core is a solid"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "S-waves are not detected over a large region on the opposite side of the Earth from the earthquake. S-waves cannot travel through liquids. So part of the core (the outer core) must be liquid, and the size of the shadow zone tells us the size of the core.",
+        "tests": [
+          {
+            "answer": "S-waves cannot travel through liquids so the outer core is liquid.",
+            "expect": 2
+          },
+          {
+            "answer": "The Earth has layers.",
+            "expect": 0
+          },
+          {
+            "answer": "S-waves cannot pass through solids, so the core is solid.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-waves-for-detection-q21",
@@ -644,7 +929,55 @@
         "1 mark: the time is used with the speed of ultrasound to calculate the distance / depth",
         "1 mark: of the boundary (organ, tissue) from the probe, so an image can be built up"
       ],
-      "explanation": "Echo time × speed ÷ 2 gives the depth of each boundary."
+      "explanation": "Echo time × speed ÷ 2 gives the depth of each boundary.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The time is used with the speed of ultrasound to calculate the distance / depth",
+            "hint": "Say what the time is used to work out, and what else is needed.",
+            "any": [
+              [
+                "speed|velocity",
+                "time",
+                "distance|depth|deep|how far|far away"
+              ],
+              [
+                "calculat*|work* out|find*|determin*",
+                "distance|depth|deep|how far|far away"
+              ]
+            ]
+          },
+          {
+            "text": "Of the boundary (organ, tissue) from the probe, so an image can be built up",
+            "hint": "Say what the distance is to, and what this is used for.",
+            "any": [
+              [
+                "distance|depth|deep|how far|far away",
+                "boundary|boundaries|organ*|tissue*|baby|fetus|foetus|bone*|object*|structure*|probe"
+              ],
+              [
+                "image|picture",
+                "build*|form*|make*|produc*|creat*|built"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The time is used with the speed of ultrasound to calculate the distance (depth) of each boundary, such as an organ or tissue, from the probe, so that an image can be built up.",
+        "tests": [
+          {
+            "answer": "To work out the distance.",
+            "expect": 1
+          },
+          {
+            "answer": "To see how long the scan takes.",
+            "expect": 0
+          },
+          {
+            "answer": "To calculate the depth of the organ.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p6-waves-for-detection-q22",
@@ -663,7 +996,66 @@
         "1 mark: sound is partially reflected by the fish because they are a different medium (boundary)",
         "1 mark: the echo from the fish returns sooner than the echo from the seabed"
       ],
-      "explanation": "Any boundary between different media reflects part of the wave. Shallower objects give earlier echoes."
+      "explanation": "Any boundary between different media reflects part of the wave. Shallower objects give earlier echoes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Sound is partially reflected by the fish because they are a different medium (boundary)",
+            "hint": "Say what the fish do to the sound and why.",
+            "any": [
+              [
+                "partial*|some|part",
+                "reflect*"
+              ],
+              [
+                "fish",
+                "reflect*|echo*|boundary|different medium|different material|density"
+              ],
+              [
+                "boundary|different medium|different material|different density"
+              ]
+            ]
+          },
+          {
+            "text": "The echo from the fish returns sooner than the echo from the seabed",
+            "hint": "Compare the echo times.",
+            "any": [
+              [
+                "fish",
+                "sooner|earlier|quicker|shorter|less time|first|before"
+              ],
+              [
+                "fish",
+                "closer|nearer|shallower|higher|above"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "fish",
+                  "later|longer|after"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Sound is partially reflected by the fish because they are a different medium from the water, so they form a boundary. The echo from the fish returns sooner than the echo from the seabed.",
+        "tests": [
+          {
+            "answer": "The fish reflect some of the sound.",
+            "expect": 1
+          },
+          {
+            "answer": "The fish are noisy.",
+            "expect": 0
+          },
+          {
+            "answer": "The fish reflect some of the sound, so the echo from the fish comes back sooner than the echo from the seabed.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p6-waves-for-detection-q23",
@@ -686,7 +1078,124 @@
         "Level 2 (3 to 4 marks): clear description including partial reflection, timing of echoes and how the flaw is identified.",
         "Level 1 (1 to 2 marks): simple statement that ultrasound reflects off cracks."
       ],
-      "explanation": "The key ideas are partial reflection and using echo times to locate boundaries."
+      "explanation": "The key ideas are partial reflection and using echo times to locate boundaries.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A probe sends pulses of ultrasound into the metal",
+            "hint": "Say how the ultrasound gets into the pipe.",
+            "any": [
+              [
+                "probe|transducer|send*|transmit*|emit*",
+                "ultrasound|pulse*|wave*"
+              ]
+            ]
+          },
+          {
+            "text": "Ultrasound is partially reflected at boundaries between different media",
+            "hint": "Say what happens to ultrasound at a boundary.",
+            "any": [
+              [
+                "partial*|some|part",
+                "reflect*"
+              ],
+              [
+                "reflect*",
+                "boundary|boundaries|different media|different medium|different material*"
+              ]
+            ]
+          },
+          {
+            "text": "The probe detects the echoes and the time for each is measured",
+            "hint": "Say what is measured.",
+            "any": [
+              [
+                "time|timed|timing",
+                "echo*|reflect*|return*"
+              ],
+              [
+                "detect*|receive*",
+                "echo*|reflect*"
+              ]
+            ]
+          },
+          {
+            "text": "Echo from the back wall of the pipe takes a fixed time",
+            "hint": "Say where the normal echo comes from.",
+            "any": [
+              [
+                "back|far|other side|opposite|inner|end",
+                "wall|side|surface|pipe"
+              ]
+            ]
+          },
+          {
+            "text": "A flaw (crack) is a boundary, so it gives an extra echo that returns earlier",
+            "hint": "Say how the crack shows up.",
+            "any": [
+              [
+                "crack|flaw|fault",
+                "extra|another|earlier|sooner|shorter|less time|before|quicker|additional|second"
+              ]
+            ]
+          },
+          {
+            "text": "Depth of flaw = speed × time ÷ 2",
+            "hint": "Say how the position of the crack is calculated.",
+            "any": [
+              [
+                "speed|velocity",
+                "time",
+                "2|half|halve|two"
+              ],
+              [
+                "distance|depth|deep|how far|far away",
+                "speed|velocity",
+                "time"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "A probe sends pulses of ultrasound into the metal. Ultrasound is partially reflected at boundaries between different media. The probe detects the echoes and the time for each echo is measured. The echo from the back wall of the pipe takes a fixed time. The crack is a boundary, so it gives an extra echo that returns earlier. The depth of the crack = speed × time ÷ 2.",
+        "tests": [
+          {
+            "answer": "The ultrasound reflects off the crack.",
+            "expect": 0
+          },
+          {
+            "answer": "The probe sends ultrasound into the pipe. Some is reflected at the crack, so the crack gives an extra echo that returns earlier.",
+            "expect": 3
+          },
+          {
+            "answer": "X-rays are used.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-waves-for-detection-q24",
@@ -710,7 +1219,235 @@
         "Level 2 (3 to 4 marks): describes wave properties and at least one shadow zone with a conclusion.",
         "Level 1 (1 to 2 marks): simple statements about P- and S-waves with little link to Earth's structure."
       ],
-      "explanation": "Shadow zones are the key evidence: S-waves reveal the liquid outer core; P-wave refraction reveals the core's size."
+      "explanation": "Shadow zones are the key evidence: S-waves reveal the liquid outer core; P-wave refraction reveals the core's size.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Earthquakes produce P-waves and S-waves, detected by seismometers around the world",
+            "hint": "Say where the waves come from and how they are detected.",
+            "any": [
+              [
+                "seismometer*|seismograph*|detector*|detected"
+              ],
+              [
+                "earthquake*",
+                "produc*|creat*|caus*|generat*|make*|give*"
+              ]
+            ]
+          },
+          {
+            "text": "P-waves: longitudinal, travel through solids and liquids, faster",
+            "hint": "Describe the properties of P-waves.",
+            "any": [
+              {
+                "terms": [
+                  "p-wave*|p wave*|primary wave*|p-waves|p",
+                  "longitudinal"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "p-wave*|p wave*|primary wave*|p-waves|p",
+                  "solid*|liquid*",
+                  "liquid*|solid*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "p-wave*|p wave*|primary wave*|p-waves|p",
+                  "faster|quicker"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "p-wave* transverse|p-wave* is a transverse|p-wave* is an transverse|p-wave* wave* is a transverse|p-wave* wave is an transverse|p-wave* wave* transverse|p-wave* wave* are transverse|p-wave* wave* have transverse|p-wave* wave* is transverse|p-wave* is transverse|p-wave* are transverse|p-wave* has transverse|p-wave* have transverse|p-wave* wave* oscillate* transverse|p-wave* wave* vibrate* transverse|p-wave* oscillations are transverse|p-wave* the oscillations are transverse|p-wave* vibrations are transverse|p-wave* the vibrations are transverse|p-wave* wave* the oscillations are transverse|p-wave* wave* the vibrations are transverse|p-wave* wave* oscillations are transverse|p-wave* particles vibrate transverse|p-wave* particles oscillate transverse|p-wave* particles move transverse|p-wave* the particles vibrate transverse|p-wave* the particles oscillate transverse|p-wave* the particles move transverse|p-wave* wave* the particles vibrate transverse|p-wave* wave* the particles oscillate transverse|p-wave* wave* the particles move transverse|p-wave* wave* particles vibrate transverse|p-wave* wave* particles oscillate transverse|p-wave* wave* particles move transverse|p-wave* oscillate* transverse|p-wave* vibrate* transverse|p-wave* move* transverse|p-wave* wave* move* transverse|p wave* transverse|p wave* is a transverse|p wave* is an transverse|p wave* wave* is a transverse|p wave* wave is an transverse|p wave* wave* transverse|p wave* wave* are transverse|p wave* wave* have transverse|p wave* wave* is transverse|p wave* is transverse|p wave* are transverse|p wave* has transverse|p wave* have transverse|p wave* wave* oscillate* transverse|p wave* wave* vibrate* transverse|p wave* oscillations are transverse|p wave* the oscillations are transverse|p wave* vibrations are transverse|p wave* the vibrations are transverse|p wave* wave* the oscillations are transverse|p wave* wave* the vibrations are transverse|p wave* wave* oscillations are transverse|p wave* particles vibrate transverse|p wave* particles oscillate transverse|p wave* particles move transverse|p wave* the particles vibrate transverse|p wave* the particles oscillate transverse|p wave* the particles move transverse|p wave* wave* the particles vibrate transverse|p wave* wave* the particles oscillate transverse|p wave* wave* the particles move transverse|p wave* wave* particles vibrate transverse|p wave* wave* particles oscillate transverse|p wave* wave* particles move transverse|p wave* oscillate* transverse|p wave* vibrate* transverse|p wave* move* transverse|p wave* wave* move* transverse|primary wave* transverse|primary wave* is a transverse|primary wave* is an transverse|primary wave* wave* is a transverse|primary wave* wave is an transverse|primary wave* wave* transverse|primary wave* wave* are transverse|primary wave* wave* have transverse|primary wave* wave* is transverse|primary wave* is transverse|primary wave* are transverse|primary wave* has transverse|primary wave* have transverse|primary wave* wave* oscillate* transverse|primary wave* wave* vibrate* transverse|primary wave* oscillations are transverse|primary wave* the oscillations are transverse|primary wave* vibrations are transverse|primary wave* the vibrations are transverse|primary wave* wave* the oscillations are transverse|primary wave* wave* the vibrations are transverse|primary wave* wave* oscillations are transverse|primary wave* particles vibrate transverse|primary wave* particles oscillate transverse|primary wave* particles move transverse|primary wave* the particles vibrate transverse|primary wave* the particles oscillate transverse|primary wave* the particles move transverse|primary wave* wave* the particles vibrate transverse|primary wave* wave* the particles oscillate transverse|primary wave* wave* the particles move transverse|primary wave* wave* particles vibrate transverse|primary wave* wave* particles oscillate transverse|primary wave* wave* particles move transverse|primary wave* oscillate* transverse|primary wave* vibrate* transverse|primary wave* move* transverse|primary wave* wave* move* transverse"
+              ],
+              [
+                "p-wave* slower|p-wave* are slower|p-wave* is slower|p-wave* travel slower|p-wave* move slower|p wave* slower|p wave* are slower|p wave* is slower|p wave* travel slower|p wave* move slower|primary wave* slower|primary wave* are slower|primary wave* is slower|primary wave* travel slower|primary wave* move slower"
+              ]
+            ]
+          },
+          {
+            "text": "S-waves: transverse, travel only through solids",
+            "hint": "Describe the properties of S-waves.",
+            "any": [
+              {
+                "terms": [
+                  "s-wave*|s wave*|secondary wave*|s",
+                  "transverse"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "s-wave*|s wave*|secondary wave*|s",
+                  "only",
+                  "solid*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "s-wave*|s wave*|secondary wave*|s",
+                  "cannot|cant|not|unable",
+                  "liquid*|fluid*|molten"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "s-wave* longitudinal|s-wave* is a longitudinal|s-wave* is an longitudinal|s-wave* wave* is a longitudinal|s-wave* wave is an longitudinal|s-wave* wave* longitudinal|s-wave* wave* are longitudinal|s-wave* wave* have longitudinal|s-wave* wave* is longitudinal|s-wave* is longitudinal|s-wave* are longitudinal|s-wave* has longitudinal|s-wave* have longitudinal|s-wave* wave* oscillate* longitudinal|s-wave* wave* vibrate* longitudinal|s-wave* oscillations are longitudinal|s-wave* the oscillations are longitudinal|s-wave* vibrations are longitudinal|s-wave* the vibrations are longitudinal|s-wave* wave* the oscillations are longitudinal|s-wave* wave* the vibrations are longitudinal|s-wave* wave* oscillations are longitudinal|s-wave* particles vibrate longitudinal|s-wave* particles oscillate longitudinal|s-wave* particles move longitudinal|s-wave* the particles vibrate longitudinal|s-wave* the particles oscillate longitudinal|s-wave* the particles move longitudinal|s-wave* wave* the particles vibrate longitudinal|s-wave* wave* the particles oscillate longitudinal|s-wave* wave* the particles move longitudinal|s-wave* wave* particles vibrate longitudinal|s-wave* wave* particles oscillate longitudinal|s-wave* wave* particles move longitudinal|s-wave* oscillate* longitudinal|s-wave* vibrate* longitudinal|s-wave* move* longitudinal|s-wave* wave* move* longitudinal|s wave* longitudinal|s wave* is a longitudinal|s wave* is an longitudinal|s wave* wave* is a longitudinal|s wave* wave is an longitudinal|s wave* wave* longitudinal|s wave* wave* are longitudinal|s wave* wave* have longitudinal|s wave* wave* is longitudinal|s wave* is longitudinal|s wave* are longitudinal|s wave* has longitudinal|s wave* have longitudinal|s wave* wave* oscillate* longitudinal|s wave* wave* vibrate* longitudinal|s wave* oscillations are longitudinal|s wave* the oscillations are longitudinal|s wave* vibrations are longitudinal|s wave* the vibrations are longitudinal|s wave* wave* the oscillations are longitudinal|s wave* wave* the vibrations are longitudinal|s wave* wave* oscillations are longitudinal|s wave* particles vibrate longitudinal|s wave* particles oscillate longitudinal|s wave* particles move longitudinal|s wave* the particles vibrate longitudinal|s wave* the particles oscillate longitudinal|s wave* the particles move longitudinal|s wave* wave* the particles vibrate longitudinal|s wave* wave* the particles oscillate longitudinal|s wave* wave* the particles move longitudinal|s wave* wave* particles vibrate longitudinal|s wave* wave* particles oscillate longitudinal|s wave* wave* particles move longitudinal|s wave* oscillate* longitudinal|s wave* vibrate* longitudinal|s wave* move* longitudinal|s wave* wave* move* longitudinal|secondary wave* longitudinal|secondary wave* is a longitudinal|secondary wave* is an longitudinal|secondary wave* wave* is a longitudinal|secondary wave* wave is an longitudinal|secondary wave* wave* longitudinal|secondary wave* wave* are longitudinal|secondary wave* wave* have longitudinal|secondary wave* wave* is longitudinal|secondary wave* is longitudinal|secondary wave* are longitudinal|secondary wave* has longitudinal|secondary wave* have longitudinal|secondary wave* wave* oscillate* longitudinal|secondary wave* wave* vibrate* longitudinal|secondary wave* oscillations are longitudinal|secondary wave* the oscillations are longitudinal|secondary wave* vibrations are longitudinal|secondary wave* the vibrations are longitudinal|secondary wave* wave* the oscillations are longitudinal|secondary wave* wave* the vibrations are longitudinal|secondary wave* wave* oscillations are longitudinal|secondary wave* particles vibrate longitudinal|secondary wave* particles oscillate longitudinal|secondary wave* particles move longitudinal|secondary wave* the particles vibrate longitudinal|secondary wave* the particles oscillate longitudinal|secondary wave* the particles move longitudinal|secondary wave* wave* the particles vibrate longitudinal|secondary wave* wave* the particles oscillate longitudinal|secondary wave* wave* the particles move longitudinal|secondary wave* wave* particles vibrate longitudinal|secondary wave* wave* particles oscillate longitudinal|secondary wave* wave* particles move longitudinal|secondary wave* oscillate* longitudinal|secondary wave* vibrate* longitudinal|secondary wave* move* longitudinal|secondary wave* wave* move* longitudinal"
+              ],
+              [
+                "s-wave* can travel through liquids|s-wave* are can travel through liquids|s-wave* is can travel through liquids|s-wave* wave* can travel through liquids|s-wave* travel through liquids|s-wave* are travel through liquids|s-wave* is travel through liquids|s-wave* wave* travel through liquids|s wave* can travel through liquids|s wave* are can travel through liquids|s wave* is can travel through liquids|s wave* wave* can travel through liquids|s wave* travel through liquids|s wave* are travel through liquids|s wave* is travel through liquids|s wave* wave* travel through liquids|secondary wave* can travel through liquids|secondary wave* are can travel through liquids|secondary wave* is can travel through liquids|secondary wave* wave* can travel through liquids|secondary wave* travel through liquids|secondary wave* are travel through liquids|secondary wave* is travel through liquids|secondary wave* wave* travel through liquids"
+              ]
+            ]
+          },
+          {
+            "text": "S-waves are not detected in a large region opposite the earthquake (S-wave shadow zone)",
+            "hint": "Describe where S-waves are not detected.",
+            "any": [
+              {
+                "terms": [
+                  "s-wave*|s wave*|secondary wave*|s",
+                  "shadow zone"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "s-wave*|s wave*|secondary wave*|s",
+                  "not|no|cannot|cant|never",
+                  "detect*|recorded|received|reach|arrive"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "So the outer core must be liquid",
+            "hint": "Say what the S-wave evidence shows.",
+            "any": [
+              [
+                "core",
+                "liquid*|fluid*|molten"
+              ]
+            ],
+            "reject": [
+              [
+                "outer core solid|outer core is solid|outer core must be solid|outer core is made of solid|outer core is a solid"
+              ]
+            ]
+          },
+          {
+            "text": "P-waves change speed at the boundaries of the core, so they are refracted",
+            "hint": "Say what happens to P-waves at the core.",
+            "any": [
+              [
+                "p-wave*|p wave*|primary wave*|p-waves|p",
+                "refract*|change* direction|bend*"
+              ],
+              [
+                "refract*",
+                "core|boundary|boundaries"
+              ]
+            ]
+          },
+          {
+            "text": "This produces P-wave shadow zones where no waves are detected",
+            "hint": "Describe the P-wave shadow zones.",
+            "any": [
+              {
+                "terms": [
+                  "p-wave*|p wave*|primary wave*|p-waves|p",
+                  "shadow zone*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Positions/sizes of shadow zones allow the size of the core to be calculated",
+            "hint": "Say what the shadow zones let scientists work out.",
+            "any": [
+              [
+                "size|radius|diameter|depth",
+                "core"
+              ]
+            ]
+          },
+          {
+            "text": "Wave paths curve because speed changes with depth / density",
+            "hint": "Explain why the paths are curved.",
+            "any": [
+              [
+                "curve*|curved|bend*",
+                "speed|density|depth"
+              ],
+              [
+                "speed",
+                "change*|increas*",
+                "depth|density"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Earthquakes produce P-waves and S-waves, which are detected by seismometers around the world. P-waves are longitudinal, travel through solids and liquids and are faster. S-waves are transverse and travel only through solids. S-waves are not detected in a large region opposite the earthquake, called the S-wave shadow zone, so the outer core must be liquid. P-waves change speed at the boundaries of the core, so they are refracted. This produces P-wave shadow zones where no waves are detected. The positions and sizes of the shadow zones allow the size of the core to be calculated. The wave paths curve because their speed changes with depth.",
+        "tests": [
+          {
+            "answer": "P-waves are longitudinal and S-waves are transverse.",
+            "expect": 2
+          },
+          {
+            "answer": "Scientists dig down to the core.",
+            "expect": 0
+          },
+          {
+            "answer": "P-waves are longitudinal and can travel through solids and liquids. S-waves are transverse and cannot travel through liquids. S-waves are not detected on the opposite side of the Earth, so the outer core must be liquid. P-waves are refracted at the core boundary, so there is a P-wave shadow zone.",
+            "expect": 6
+          }
+        ]
+      }
     },
     {
       "id": "p6-waves-for-detection-q25",
@@ -745,7 +1482,35 @@
       "markScheme": [
         "1 mark: seismometer (allow seismograph)"
       ],
-      "explanation": "Seismometers record the arrival times and sizes of P-waves and S-waves."
+      "explanation": "Seismometers record the arrival times and sizes of P-waves and S-waves.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Seismometer (allow seismograph)",
+            "hint": "Name the instrument.",
+            "any": [
+              [
+                "seismometer*|seismograph*|seismometre*|seismograf*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A seismometer.",
+        "tests": [
+          {
+            "answer": "seismometer",
+            "expect": 1
+          },
+          {
+            "answer": "Geiger counter",
+            "expect": 0
+          },
+          {
+            "answer": "a thermometer",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-waves-for-detection-q27",
@@ -779,7 +1544,68 @@
         "1 mark: the water is shallower there / there is an object (e.g. a wreck or rock) on the seabed",
         "1 mark: because a shorter echo time means the reflecting boundary is closer"
       ],
-      "explanation": "With constant speed of sound, a shorter echo time means a shorter distance to the reflecting surface."
+      "explanation": "With constant speed of sound, a shorter echo time means a shorter distance to the reflecting surface.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The water is shallower there / there is an object (e.g. a wreck or rock) on the seabed",
+            "hint": "Say what is different about the seabed at B.",
+            "any": [
+              [
+                "shallow*|less deep|not as deep|closer|nearer|higher|raised"
+              ],
+              [
+                "object|wreck|rock|hill|mound|obstacle|fish|ridge|reef|something"
+              ]
+            ],
+            "reject": [
+              [
+                "b is deeper|deeper at b|deeper at position b|b deeper|deeper water at b"
+              ]
+            ]
+          },
+          {
+            "text": "Because a shorter echo time means the reflecting boundary is closer",
+            "hint": "Link the echo time to the distance.",
+            "any": [
+              [
+                "short*|less|smaller|quicker|lower|0.30|0.3",
+                "time|echo|returns",
+                "distance|closer|nearer|shallow*|less far|travel* less|less distance"
+              ],
+              [
+                "less|shorter|smaller",
+                "distance"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "longer|more",
+                  "time",
+                  "closer|shallow*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The water is shallower at position B, or there is an object such as a wreck or rock on the seabed. This is because a shorter echo time means the reflecting boundary is closer to the ship.",
+        "tests": [
+          {
+            "answer": "The seabed is shallower at B.",
+            "expect": 1
+          },
+          {
+            "answer": "The ship moved.",
+            "expect": 0
+          },
+          {
+            "answer": "The water is shallower at B because the echo takes less time, so the distance is shorter.",
+            "expect": 2
+          }
+        ]
+      }
     }
   ]
 }

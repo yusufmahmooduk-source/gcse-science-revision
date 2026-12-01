@@ -383,7 +383,40 @@
       "markScheme": [
         "1 mark: the diaphragm"
       ],
-      "explanation": "The diaphragm is a thin flexible sheet that responds to pressure variations."
+      "explanation": "The diaphragm is a thin flexible sheet that responds to pressure variations.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The diaphragm",
+            "hint": "Name the thin sheet that the sound hits.",
+            "any": [
+              [
+                "diaphragm|diaphram"
+              ]
+            ],
+            "reject": [
+              [
+                "coil|magnet"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The diaphragm.",
+        "tests": [
+          {
+            "answer": "diaphragm",
+            "expect": 1
+          },
+          {
+            "answer": "the coil",
+            "expect": 0
+          },
+          {
+            "answer": "the speaker",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-microphones-q12",
@@ -405,7 +438,58 @@
         "1 mark: A is the coil (of wire)",
         "1 mark: B is the (permanent) magnet"
       ],
-      "explanation": "Part A is the coil, which is attached to the diaphragm and moves with it. Part B is the permanent magnet, which provides the magnetic field. When the coil moves in this field, a potential difference is induced in it (the generator effect)."
+      "explanation": "Part A is the coil, which is attached to the diaphragm and moves with it. Part B is the permanent magnet, which provides the magnetic field. When the coil moves in this field, a potential difference is induced in it (the generator effect).",
+      "rubric": {
+        "points": [
+          {
+            "text": "A is the coil (of wire)",
+            "hint": "Name part A.",
+            "any": [
+              [
+                "a is the coil|a is a coil|a coil|a the coil|a - coil|a is the wire|a wire|a is wire"
+              ]
+            ],
+            "reject": [
+              [
+                "=A magnet|A: magnet|A = magnet|A is the magnet|A is a magnet|A permanent magnet|A is the permanent magnet|A is a permanent magnet|A - magnet|a is the diaphragm|a diaphragm"
+              ]
+            ]
+          },
+          {
+            "text": "B is the (permanent) magnet",
+            "hint": "Name part B.",
+            "any": [
+              [
+                "b is the permanent magnet|b is the magnet|b is a magnet|b is a permanent magnet|b permanent magnet|b magnet|b the magnet|b the permanent magnet|b - magnet|b - permanent magnet"
+              ]
+            ],
+            "reject": [
+              [
+                "b is the coil|b is a coil|b coil|b the coil|b - coil|b is the diaphragm|b diaphragm"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A is the coil of wire. B is the permanent magnet.",
+        "tests": [
+          {
+            "answer": "A: coil, B: magnet",
+            "expect": 2
+          },
+          {
+            "answer": "A is the coil. B is the diaphragm.",
+            "expect": 1
+          },
+          {
+            "answer": "A is the magnet and B is the coil.",
+            "expect": 0
+          },
+          {
+            "answer": "A: cone, B: battery",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-microphones-q13",
@@ -424,7 +508,59 @@
         "1 mark: the coil vibrates (moves) with the diaphragm",
         "1 mark: it moves relative to the magnetic field (cuts field lines), so a p.d. is induced"
       ],
-      "explanation": "The generator effect needs relative movement between the coil and the field."
+      "explanation": "The generator effect needs relative movement between the coil and the field.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The coil vibrates (moves) with the diaphragm",
+            "hint": "Say what the sound makes the coil do.",
+            "any": [
+              [
+                "coil",
+                "vibrat*|mov*|oscillat*"
+              ]
+            ]
+          },
+          {
+            "text": "It moves relative to the magnetic field (cuts field lines), so a p.d. is induced",
+            "hint": "Link the coil's movement to the magnetic field.",
+            "any": [
+              [
+                "cut*",
+                "field|lines"
+              ],
+              [
+                "relative",
+                "field|magnet"
+              ],
+              [
+                "mov*",
+                "magnetic field|field",
+                "induc*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The sound makes the diaphragm vibrate, and the coil vibrates with it. The coil moves relative to the magnetic field of the magnet, cutting field lines, so a p.d. is induced.",
+        "tests": [
+          {
+            "answer": "The sound makes the diaphragm vibrate, and the coil vibrates with it. The coil moves relative to the magnetic field of the magnet, cutting field lines, so a p.d. is induced.",
+            "expect": 2
+          },
+          {
+            "answer": "The coil vibrates with the diaphragm.",
+            "expect": 1
+          },
+          {
+            "answer": "Because of the generator effect.",
+            "expect": 0
+          },
+          {
+            "answer": "The sound is converted into electricity.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-microphones-q14",
@@ -441,7 +577,60 @@
         "1 mark: the diaphragm and coil vibrate at the same frequency as the sound",
         "1 mark: the induced p.d. reverses each time the coil changes direction, so it completes one cycle per vibration"
       ],
-      "explanation": "The signal copies the motion of the coil, which copies the sound."
+      "explanation": "The signal copies the motion of the coil, which copies the sound.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The diaphragm and coil vibrate at the same frequency as the sound",
+            "hint": "Compare the frequency of the coil's vibration with the sound.",
+            "any": [
+              [
+                "same frequency",
+                "vibrat*|diaphragm|coil|mov*|oscillat*"
+              ],
+              [
+                "vibrat*|oscillat*",
+                "same",
+                "frequency|rate"
+              ]
+            ]
+          },
+          {
+            "text": "The induced p.d. reverses each time the coil changes direction, so it completes one cycle per vibration",
+            "hint": "Link the coil's change of direction to the p.d.",
+            "any": [
+              [
+                "revers*|changes direction|change direction|alternat*",
+                "coil|vibrat*|direction|each|every"
+              ],
+              [
+                "one|1|each|every",
+                "cycle",
+                "vibrat*|oscillat*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The diaphragm and coil vibrate at the same frequency as the sound. The induced p.d. reverses each time the coil changes direction, so the signal completes one cycle for each vibration.",
+        "tests": [
+          {
+            "answer": "The diaphragm and coil vibrate at the same frequency as the sound. The induced p.d. reverses each time the coil changes direction, so the signal completes one cycle for each vibration.",
+            "expect": 2
+          },
+          {
+            "answer": "The coil vibrates at the same frequency as the sound.",
+            "expect": 1
+          },
+          {
+            "answer": "Because sound and electricity travel at the same speed.",
+            "expect": 0
+          },
+          {
+            "answer": "Because it is the same sound.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-microphones-q15",
@@ -460,7 +649,72 @@
         "1 mark: a louder sound has larger pressure variations, so the diaphragm and coil move with larger amplitude (faster)",
         "1 mark: the coil cuts field lines faster, so a larger p.d. is induced"
       ],
-      "explanation": "Induced p.d. depends on the speed of movement."
+      "explanation": "Induced p.d. depends on the speed of movement.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A louder sound has larger pressure variations, so the diaphragm and coil move with larger amplitude (faster)",
+            "hint": "Say how a louder sound affects the movement of the coil.",
+            "any": [
+              [
+                "amplitude",
+                "larger|bigger|greater|increas*|higher"
+              ],
+              [
+                "pressure",
+                "larger|bigger|greater|increas*|higher"
+              ],
+              [
+                "mov*|vibrat*",
+                "faster|further|more violently|larger distance|bigger distance"
+              ]
+            ],
+            "reject": [
+              [
+                "amplitude",
+                "smaller|decreas*"
+              ]
+            ]
+          },
+          {
+            "text": "The coil cuts field lines faster, so a larger p.d. is induced",
+            "hint": "Link the coil's movement to the size of the induced p.d.",
+            "any": [
+              [
+                "cut*",
+                "faster|more quickly|greater rate|quicker|higher rate"
+              ],
+              {
+                "terms": [
+                  "faster|more quickly",
+                  "larger|bigger|greater|increas*|higher|more",
+                  "pd|voltage|emf|current|signal"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "A louder sound has larger pressure variations, so the diaphragm and coil vibrate with a larger amplitude and move faster. The coil cuts the field lines faster, so a larger p.d. is induced.",
+        "tests": [
+          {
+            "answer": "A louder sound has larger pressure variations, so the diaphragm and coil vibrate with a larger amplitude and move faster. The coil cuts the field lines faster, so a larger p.d. is induced.",
+            "expect": 2
+          },
+          {
+            "answer": "The coil vibrates with a larger amplitude.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is louder.",
+            "expect": 0
+          },
+          {
+            "answer": "The frequency is higher.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-microphones-q16",
@@ -478,7 +732,64 @@
         "1 mark: the sound wave does work on the diaphragm, giving the coil kinetic energy",
         "1 mark: this energy is transferred electrically by the induced current (the induced field opposes the coil's motion)"
       ],
-      "explanation": "Energy is conserved: the electrical energy comes from the energy carried by the sound wave."
+      "explanation": "Energy is conserved: the electrical energy comes from the energy carried by the sound wave.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The sound wave does work on the diaphragm, giving the coil kinetic energy",
+            "hint": "Say where the energy comes from first.",
+            "any": [
+              [
+                "sound|voice|air",
+                "energy|work"
+              ],
+              [
+                "kinetic",
+                "coil|diaphragm"
+              ]
+            ],
+            "reject": [
+              [
+                "from the magnet|magnet provides|magnet supplies|magnet gives|energy in the magnet"
+              ]
+            ]
+          },
+          {
+            "text": "This energy is transferred electrically by the induced current (the induced field opposes the coil's motion)",
+            "hint": "Say how the energy reaches the circuit.",
+            "any": [
+              [
+                "transfer*|converted|becomes|changed|goes",
+                "electric*|current|signal|circuit"
+              ],
+              [
+                "induced",
+                "current|pd",
+                "energy|transfer*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The sound wave does work on the diaphragm, giving the coil kinetic energy. This energy is transferred electrically to the circuit by the induced current, because the induced field opposes the coil's motion.",
+        "tests": [
+          {
+            "answer": "The sound wave does work on the diaphragm, giving the coil kinetic energy. This energy is transferred electrically to the circuit by the induced current, because the induced field opposes the coil's motion.",
+            "expect": 2
+          },
+          {
+            "answer": "The energy comes from the sound wave.",
+            "expect": 1
+          },
+          {
+            "answer": "The energy comes from the magnet.",
+            "expect": 0
+          },
+          {
+            "answer": "It uses mains electricity.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-microphones-q17",
@@ -497,7 +808,65 @@
         "1 mark: small mass means it is easily moved (large acceleration) by small pressure variations",
         "1 mark: so it can follow quiet sounds and high-frequency vibrations accurately"
       ],
-      "explanation": "A heavy diaphragm would not respond to small or rapid changes in pressure."
+      "explanation": "A heavy diaphragm would not respond to small or rapid changes in pressure.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Small mass means it is easily moved (large acceleration) by small pressure variations",
+            "hint": "Think about its mass and how easily it moves.",
+            "any": [
+              [
+                "small|low|less|little|light|tiny",
+                "mass"
+              ],
+              [
+                "mass",
+                "small|low|less"
+              ],
+              [
+                "move*|vibrat*",
+                "easily|easy|large acceleration|small pressure"
+              ],
+              [
+                "accelerat*",
+                "large|big|greater|more|easily"
+              ]
+            ]
+          },
+          {
+            "text": "So it can follow quiet sounds and high-frequency vibrations accurately",
+            "hint": "Think about which sounds it can respond to.",
+            "any": [
+              [
+                "quiet|soft|faint|weak",
+                "sound*|pressure"
+              ],
+              [
+                "high frequenc*|high-frequenc*|high pitch*|rapid*|quick*|fast"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A thin, light diaphragm has a small mass, so it is easily moved (it has a large acceleration) by small pressure variations. So it can follow quiet sounds and high-frequency vibrations accurately.",
+        "tests": [
+          {
+            "answer": "A thin, light diaphragm has a small mass, so it is easily moved (it has a large acceleration) by small pressure variations. So it can follow quiet sounds and high-frequency vibrations accurately.",
+            "expect": 2
+          },
+          {
+            "answer": "It has a small mass so it moves easily.",
+            "expect": 1
+          },
+          {
+            "answer": "So it is cheap.",
+            "expect": 0
+          },
+          {
+            "answer": "So the microphone is easy to carry.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-microphones-q18",
@@ -517,7 +886,67 @@
         "1 mark: the coil moves relative to the magnetic field of the permanent magnet",
         "1 mark: so a p.d. is induced by the generator effect, alternating as the coil changes direction"
       ],
-      "explanation": "A loudspeaker has the same parts as a moving-coil microphone, so it can act as one."
+      "explanation": "A loudspeaker has the same parts as a moving-coil microphone, so it can act as one.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The sound makes the cone (and attached coil) vibrate",
+            "hint": "Say what the sound does to the loudspeaker.",
+            "any": [
+              [
+                "cone|coil|diaphragm",
+                "vibrat*|mov*|oscillat*"
+              ]
+            ]
+          },
+          {
+            "text": "The coil moves relative to the magnetic field of the permanent magnet",
+            "hint": "Say where the coil is moving.",
+            "any": [
+              [
+                "coil",
+                "field|magnet"
+              ],
+              [
+                "cut*",
+                "field|lines"
+              ]
+            ]
+          },
+          {
+            "text": "So a p.d. is induced by the generator effect, alternating as the coil changes direction",
+            "hint": "Name the effect that produces the p.d.",
+            "any": [
+              [
+                "induc*",
+                "pd|potential difference|voltage|current|emf"
+              ],
+              [
+                "generator effect|electromagnetic induction"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The sound makes the cone and the attached coil vibrate. The coil moves relative to the magnetic field of the permanent magnet, so a p.d. is induced by the generator effect. The p.d. alternates because the coil keeps changing direction.",
+        "tests": [
+          {
+            "answer": "The sound makes the cone and the attached coil vibrate. The coil moves relative to the magnetic field of the permanent magnet, so a p.d. is induced by the generator effect. The p.d. alternates because the coil keeps changing direction.",
+            "expect": 3
+          },
+          {
+            "answer": "The sound makes the cone vibrate, so a p.d. is induced.",
+            "expect": 2
+          },
+          {
+            "answer": "The loudspeaker has a battery inside.",
+            "expect": 0
+          },
+          {
+            "answer": "Sound is electrical.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-microphones-q19",
@@ -532,7 +961,128 @@
         "Level 1 (1 to 2 marks): parts named with limited purpose.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Diaphragm responds to sound; coil and magnet produce the p.d.; wires carry the signal."
+      "explanation": "Diaphragm responds to sound; coil and magnet produce the p.d.; wires carry the signal.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Diaphragm: thin flexible sheet that vibrates when sound waves hit it",
+            "hint": "Say what the diaphragm does.",
+            "any": [
+              [
+                "diaphragm",
+                "vibrat*|mov*|oscillat*"
+              ]
+            ]
+          },
+          {
+            "text": "Coil of wire attached to the diaphragm, moves with it",
+            "hint": "Say what the coil is attached to.",
+            "any": [
+              [
+                "coil",
+                "attach*|fixed|connected|joined|mov*",
+                "diaphragm"
+              ]
+            ]
+          },
+          {
+            "text": "Permanent magnet provides a strong magnetic field in which the coil moves",
+            "hint": "Say what the magnet is for.",
+            "any": [
+              [
+                "magnet",
+                "field|provid*|produc*"
+              ]
+            ]
+          },
+          {
+            "text": "Connecting wires carry the induced current to an amplifier or recorder",
+            "hint": "Say what the wires do.",
+            "any": [
+              [
+                "wire*|lead*|terminal*|cable*",
+                "amplifier|recorder|signal|current|carry"
+              ]
+            ]
+          },
+          {
+            "text": "Casing or grille protects the diaphragm",
+            "hint": "Think about what protects the parts.",
+            "any": [
+              [
+                "casing|case|grille|grill|cover|mesh",
+                "protect*"
+              ]
+            ]
+          },
+          {
+            "text": "The coil moving in the field has a p.d. induced in it (generator effect)",
+            "hint": "Say what happens when the coil moves in the field.",
+            "any": [
+              [
+                "induc*",
+                "pd|potential difference|voltage|current|emf"
+              ],
+              [
+                "generator effect"
+              ]
+            ]
+          },
+          {
+            "text": "Names the main parts: diaphragm, coil and magnet",
+            "hint": "Name the main parts.",
+            "any": [
+              [
+                "magnet",
+                "coil"
+              ],
+              [
+                "diaphragm",
+                "coil|magnet"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              3
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The diaphragm is a thin flexible sheet that vibrates when sound waves hit it. A coil of wire is attached to the diaphragm, so it moves with it. A permanent magnet provides a strong magnetic field in which the coil moves, so a p.d. is induced in the coil (the generator effect). Connecting wires carry the induced current to an amplifier or recorder. A casing or grille protects the diaphragm.",
+        "tests": [
+          {
+            "answer": "It has a diaphragm, a coil and a magnet.",
+            "expect": 1
+          },
+          {
+            "answer": "The diaphragm vibrates when sound hits it. The coil is attached to the diaphragm. The magnet provides a magnetic field, so a p.d. is induced in the coil.",
+            "expect": 4
+          },
+          {
+            "answer": "It has a microphone and a battery.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-microphones-q20",
@@ -551,7 +1101,187 @@
         "Level 1 (1 to 2 marks): simple statements such as sound makes the coil move and makes electricity.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A full answer links each stage, from pressure variations to induced current, and identifies the reverse process in a loudspeaker."
+      "explanation": "A full answer links each stage, from pressure variations to induced current, and identifies the reverse process in a loudspeaker.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Sound waves are pressure variations (compressions and rarefactions)",
+            "hint": "Describe what a sound wave is.",
+            "any": [
+              [
+                "pressure",
+                "vari*|wave|chang*"
+              ],
+              [
+                "compression*|rarefaction*"
+              ]
+            ]
+          },
+          {
+            "text": "They make the diaphragm vibrate",
+            "hint": "Say what the sound does to the diaphragm.",
+            "any": [
+              [
+                "diaphragm|coil",
+                "vibrat*|mov*|oscillat*"
+              ]
+            ]
+          },
+          {
+            "text": "The attached coil vibrates in the field of a permanent magnet",
+            "hint": "Say where the coil moves.",
+            "any": [
+              [
+                "coil",
+                "field|magnet"
+              ]
+            ]
+          },
+          {
+            "text": "The coil cuts field lines, so a p.d. is induced",
+            "hint": "Explain why a p.d. is produced.",
+            "any": [
+              [
+                "cut*",
+                "field|lines"
+              ],
+              [
+                "induc*",
+                "pd|potential difference|voltage|current|emf"
+              ]
+            ]
+          },
+          {
+            "text": "This is the generator effect",
+            "hint": "Name the effect.",
+            "any": [
+              [
+                "generator effect|electromagnetic induction"
+              ]
+            ]
+          },
+          {
+            "text": "The p.d. reverses each time the coil changes direction, so the signal is alternating",
+            "hint": "Describe the type of signal.",
+            "any": [
+              [
+                "revers*|alternat*|changes direction",
+                "pd|current|signal|voltage|coil"
+              ]
+            ]
+          },
+          {
+            "text": "Frequency of signal equals frequency of sound (pitch)",
+            "hint": "Say how the pitch affects the signal.",
+            "any": [
+              [
+                "frequency",
+                "pitch"
+              ],
+              [
+                "same",
+                "frequency"
+              ]
+            ]
+          },
+          {
+            "text": "Louder sound: larger amplitude vibration, faster movement, larger p.d.",
+            "hint": "Say how the loudness affects the signal.",
+            "any": [
+              [
+                "loud*",
+                "larger|bigger|greater|increas*|higher",
+                "pd|voltage|signal|current|amplitude"
+              ]
+            ]
+          },
+          {
+            "text": "A loudspeaker has a similar structure but uses the motor effect: the reverse process",
+            "hint": "Compare with a loudspeaker.",
+            "any": [
+              {
+                "terms": [
+                  "loudspeaker|speaker",
+                  "motor effect"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "motor effect",
+                  "loudspeaker|speaker"
+                ],
+                "ordered": true
+              },
+              [
+                "loudspeaker|speaker",
+                "revers*|opposite|backwards"
+              ]
+            ],
+            "reject": [
+              [
+                "loudspeaker uses the generator effect|loudspeaker generator effect|speaker uses the generator effect|generator effect is used in a loudspeaker|generator effect in a loudspeaker|generator effect in loudspeaker"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Sound waves are pressure variations made of compressions and rarefactions. They make the diaphragm vibrate, and the attached coil vibrates in the field of a permanent magnet. The coil cuts the field lines, so a p.d. is induced. This is the generator effect. The p.d. reverses each time the coil changes direction, so the signal is alternating. The frequency of the signal is the same as the frequency of the sound, so a higher pitch gives a higher-frequency signal. A louder sound gives a larger amplitude vibration, so the coil moves faster and a larger p.d. is induced. A loudspeaker has a similar structure, but it uses the motor effect to turn current variations into pressure variations, so it is the reverse process.",
+        "tests": [
+          {
+            "answer": "Sound waves are pressure variations made of compressions and rarefactions. They make the diaphragm vibrate, and the attached coil vibrates in the field of a permanent magnet. The coil cuts the field lines, so a p.d. is induced. This is the generator effect. The p.d. reverses each time the coil changes direction, so the signal is alternating. The frequency of the signal is the same as the frequency of the sound, so a higher pitch gives a higher-frequency signal. A louder sound gives a larger amplitude vibration, so the coil moves faster and a larger p.d. is induced. A loudspeaker has a similar structure, but it uses the motor effect to turn current variations into pressure variations, so it is the reverse process.",
+            "expect": 6
+          },
+          {
+            "answer": "The sound makes the coil move and makes electricity.",
+            "expect": 1
+          },
+          {
+            "answer": "Sound makes the diaphragm vibrate. The coil moves in the magnetic field so it cuts field lines and a p.d. is induced by the generator effect.",
+            "expect": 4
+          },
+          {
+            "answer": "The microphone records the sound.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-microphones-q21",
@@ -567,7 +1297,40 @@
       "markScheme": [
         "1 mark: alternating current (a.c.)"
       ],
-      "explanation": "The coil moves back and forth, so the induced p.d. and current keep reversing direction."
+      "explanation": "The coil moves back and forth, so the induced p.d. and current keep reversing direction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Alternating current (a.c.)",
+            "hint": "Think about the coil moving back and forth.",
+            "any": [
+              [
+                "alternating|ac"
+              ]
+            ],
+            "reject": [
+              [
+                "direct|dc"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Alternating current (a.c.).",
+        "tests": [
+          {
+            "answer": "a.c.",
+            "expect": 1
+          },
+          {
+            "answer": "direct current",
+            "expect": 0
+          },
+          {
+            "answer": "static",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-microphones-q22",
@@ -582,7 +1345,40 @@
       "markScheme": [
         "1 mark: longitudinal"
       ],
-      "explanation": "Sound waves are longitudinal pressure waves."
+      "explanation": "Sound waves are longitudinal pressure waves.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Longitudinal",
+            "hint": "Name the type of wave.",
+            "any": [
+              [
+                "longitudinal"
+              ]
+            ],
+            "reject": [
+              [
+                "transverse"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Longitudinal.",
+        "tests": [
+          {
+            "answer": "a longitudinal wave",
+            "expect": 1
+          },
+          {
+            "answer": "transverse",
+            "expect": 0
+          },
+          {
+            "answer": "electromagnetic",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-microphones-q23",
@@ -636,7 +1432,48 @@
         "1 mark: an amplifier",
         "1 mark: any valid use, such as driving a loudspeaker, recording, or transmitting by radio or phone"
       ],
-      "explanation": "Amplifiers increase the amplitude of the signal so it can drive other devices."
+      "explanation": "Amplifiers increase the amplitude of the signal so it can drive other devices.",
+      "rubric": {
+        "points": [
+          {
+            "text": "An amplifier",
+            "hint": "Name the device that increases the signal.",
+            "any": [
+              [
+                "amplifier|amp"
+              ]
+            ]
+          },
+          {
+            "text": "Any valid use, such as driving a loudspeaker, recording, or transmitting by radio or phone",
+            "hint": "Give a use of the bigger signal.",
+            "any": [
+              [
+                "loudspeaker*|speaker*|record*|transmit*|broadcast*|radio|phone|telephone|headphone*|pa system|public address|computer|store|save"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "An amplifier. The increased signal can drive a loudspeaker.",
+        "tests": [
+          {
+            "answer": "An amplifier. The increased signal can drive a loudspeaker.",
+            "expect": 2
+          },
+          {
+            "answer": "An amplifier.",
+            "expect": 1
+          },
+          {
+            "answer": "A transformer, to charge a battery.",
+            "expect": 0
+          },
+          {
+            "answer": "A battery.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-microphones-q25",
@@ -673,7 +1510,160 @@
         "Level 1 (1 to 2 marks): states that one uses the motor effect and the other the generator effect, with little evaluation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The physics is reversed, but practical designs differ in size and mass."
+      "explanation": "The physics is reversed, but practical designs differ in size and mass.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both have a coil attached to a cone or diaphragm in the field of a permanent magnet",
+            "hint": "Compare the structures.",
+            "any": [
+              [
+                "both|same|similar",
+                "coil|magnet|structure|parts"
+              ]
+            ]
+          },
+          {
+            "text": "Loudspeaker: current produces force (motor effect), converting current variations into pressure variations",
+            "hint": "Say which effect a loudspeaker uses.",
+            "any": [
+              {
+                "terms": [
+                  "loudspeaker|speaker",
+                  "motor effect|force"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "motor effect",
+                  "loudspeaker|speaker"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "loudspeaker uses the generator effect|loudspeaker generator effect|speaker uses the generator effect|generator effect is used in a loudspeaker|generator effect in a loudspeaker|generator effect in loudspeaker"
+              ]
+            ]
+          },
+          {
+            "text": "Microphone: movement induces a p.d. (generator effect), converting pressure variations into current variations",
+            "hint": "Say which effect a microphone uses.",
+            "any": [
+              {
+                "terms": [
+                  "microphone|mic",
+                  "generator effect|induc*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "generator effect",
+                  "microphone|mic"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "microphone uses the motor effect|microphone motor effect|motor effect is used in a microphone|motor effect in a microphone|motor effect in microphone"
+              ]
+            ]
+          },
+          {
+            "text": "A loudspeaker can act as a microphone and vice versa (to some extent)",
+            "hint": "Think about swapping the devices.",
+            "any": [
+              [
+                "loudspeaker|speaker",
+                "can|could",
+                "microphone|act as|used as"
+              ],
+              [
+                "vice versa"
+              ]
+            ]
+          },
+          {
+            "text": "Limitation: microphone diaphragm is much lighter and smaller; loudspeaker cone is larger and its coil carries larger currents",
+            "hint": "Evaluate: say how the real devices differ.",
+            "any": [
+              [
+                "microphone|mic|diaphragm",
+                "lighter|smaller|thinner|less mass|more sensitive"
+              ],
+              [
+                "loudspeaker|speaker|cone",
+                "larger|bigger|heavier|more current"
+              ],
+              [
+                "design*|optimis*|optimiz*",
+                "differ*"
+              ]
+            ]
+          },
+          {
+            "text": "Conclusion: the principle is the reverse, but devices are optimised for their job",
+            "hint": "Finish with a judgement.",
+            "any": [
+              [
+                "overall|conclusion|conclude|partly|partially|mostly|to some extent|largely|in principle|statement is|statement is mostly"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              2,
+              3
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The statement is largely true. Both devices have a coil attached to a cone or diaphragm in the field of a permanent magnet. A loudspeaker uses the motor effect: a current in the coil produces a force, so current variations become pressure variations. A microphone uses the generator effect: movement of the coil induces a p.d., so pressure variations become current variations. A loudspeaker can even act as a microphone. However, in practice they are designed differently: a microphone diaphragm is much lighter and smaller so it is sensitive, while a loudspeaker cone is larger and its coil carries much larger currents. Overall, the principle is the reverse, but each device is optimised for its job.",
+        "tests": [
+          {
+            "answer": "The statement is largely true. Both devices have a coil attached to a cone or diaphragm in the field of a permanent magnet. A loudspeaker uses the motor effect: a current in the coil produces a force, so current variations become pressure variations. A microphone uses the generator effect: movement of the coil induces a p.d., so pressure variations become current variations. A loudspeaker can even act as a microphone. However, in practice they are designed differently: a microphone diaphragm is much lighter and smaller so it is sensitive, while a loudspeaker cone is larger and its coil carries much larger currents. Overall, the principle is the reverse, but each device is optimised for its job.",
+            "expect": 4
+          },
+          {
+            "answer": "A loudspeaker uses the motor effect and a microphone uses the generator effect.",
+            "expect": 2
+          },
+          {
+            "answer": "A loudspeaker uses the generator effect and a microphone uses the motor effect.",
+            "expect": 0
+          },
+          {
+            "answer": "Yes, because they both make sound.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }
