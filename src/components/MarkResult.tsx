@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import type { Question } from "@/lib/types";
-import type { AiMark } from "@/lib/examiner";
+import type { AutoMark } from "@/lib/examiner";
 import { Text } from "./ui";
 
 /** Score banner shown straight after marking. */
@@ -19,11 +19,11 @@ export function ScoreBanner({ score, max, note }: { score: number; max: number; 
   );
 }
 
-/** AI examiner feedback: earned points with evidence, missed points as hints only (until revealed). */
-export function AiFeedback({ mark, revealed }: { mark: AiMark; revealed: boolean }) {
+/** Marking feedback: earned points with evidence, missed points as hints only (until revealed). */
+export function Feedback({ mark, revealed }: { mark: AutoMark; revealed: boolean }) {
   return (
     <div className="mt-3 space-y-3 text-sm">
-      {mark.level && <p className="font-semibold">Examiner&apos;s level: {mark.level}</p>}
+      {mark.level && <p className="font-semibold">{mark.level}</p>}
       <p>{mark.summary}</p>
       {mark.points.length > 0 && (
         <ul className="space-y-2">
@@ -33,19 +33,18 @@ export function AiFeedback({ mark, revealed }: { mark: AiMark; revealed: boolean
                 {p.awarded ? "✓ Mark awarded" : "✗ Mark not awarded"}
                 {(p.awarded || revealed) && <span className="font-normal text-muted">: {p.markingPoint}</span>}
               </p>
-              {p.awarded && p.evidence && <p className="mt-1 italic text-muted">You wrote: &ldquo;{p.evidence}&rdquo;</p>}
+              {p.awarded && p.evidence && <p className="mt-1 italic text-muted">Credited for: &ldquo;{p.evidence}&rdquo;</p>}
               {!p.awarded && p.hint && <p className="mt-1">Hint: {p.hint}</p>}
             </li>
           ))}
         </ul>
       )}
-      {mark.examTip && <p className="rounded-md bg-bg p-3">💡 Exam tip: {mark.examTip}</p>}
     </div>
   );
 }
 
 /**
- * Strict self-marking, used only when AI marking isn't available.
+ * Strict self-marking, used only for a question that has no automatic marking guide.
  * The student must tick each mark-scheme point their answer clearly makes.
  */
 export function StrictSelfMark({ q, onConfirm, message }: { q: Question; onConfirm: (score: number) => void; message: string }) {

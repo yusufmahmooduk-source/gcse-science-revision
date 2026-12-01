@@ -184,3 +184,77 @@ line for calculations. Write every question so it reads exactly like an AQA pape
 - Aim for a figure or a table on at least 6 questions in every subtopic (more in
   maths, practical and graph-heavy subtopics). Every question that says "Figure 1"
   must have a `figure`; every question that says "Table 1" must have a `table`.
+
+## Automatic marking guides (`rubric`) for every short and extended question
+
+The site marks written answers instantly in the browser, with no AI, using a
+marking guide on each `short` and `extended` question. Marking must be as harsh as
+a real AQA examiner. The marker is `src/lib/rubricMarker.mjs`; read it.
+
+```json
+"rubric": {
+  "points": [
+    {
+      "text": "Water moves by osmosis",
+      "hint": "Name the process that moves water here.",
+      "any": [["osmosis"]],
+      "reject": [["diffusion of water"]]
+    },
+    {
+      "text": "from a dilute solution to a more concentrated solution",
+      "hint": "Say which way the water moves in terms of concentration.",
+      "any": [["dilute|high* water concentrat*", "concentrated|low* water concentrat*"]],
+      "reject": [["from a concentrated|from a high* concentrat*", "to a dilute|to a low* concentrat*"]]
+    }
+  ],
+  "modelAnswer": "Water moves by osmosis from the dilute solution to the more concentrated solution.",
+  "tests": [
+    { "answer": "Water moves by osmosis from the dilute solution to the more concentrated solution.", "expect": 2 },
+    { "answer": "Water moves by osmosis.", "expect": 1 },
+    { "answer": "It moves in.", "expect": 0 }
+  ]
+}
+```
+
+How matching works (strict on purpose):
+- `any` is a list of alternative patterns. A pattern is a list of terms that must
+  ALL appear in the SAME sentence. Terms can list alternatives with `|`, and a term
+  ending in `*` matches any word ending (`diffus*`). Multi-word terms must appear as
+  a phrase. Simple plurals are automatic.
+- A sentence containing a negation (not, no, never, cannot, n't, without, neither,
+  nor) never matches unless the pattern itself contains a negation term. So when the
+  correct point is negative ("cannot pass through", "without oxygen") put the
+  negation in the pattern: `["cannot|can't|not able", "pass*|cross*|fit*"]`.
+- `reject` patterns: if any is found anywhere in the answer, the point is lost
+  (list principle / contradiction). Use them for the classic wrong versions
+  (wrong direction, confused terms such as mitosis for meiosis, "energy is made").
+- Each point is 1 mark (`"marks": 2` only if the mark scheme gives one idea 2 marks).
+  For short questions the points must add up to at least the question's marks; extra
+  points act as alternatives, the total is capped.
+
+Writing good guides:
+- One point per marking point in the mark scheme, `text` copied from it.
+- Patterns must require the SPECIFIC science: the key term AND what it does, not
+  just a keyword. "Mitochondria" alone is not "aerobic respiration happens in the
+  mitochondria". Require both ideas in the pattern when the mark needs both.
+- Add the sensible alternative wordings a strong student might use (synonyms,
+  "partially permeable|semi permeable|selectively permeable"), so a correct answer
+  is not lost. Accept British and US spellings where they differ (sulfur, fibre|fiber).
+- `hint`: what kind of thing is missing, WITHOUT giving the answer away.
+- Calculations or definitions inside written answers: include the key number or
+  defined words in the pattern.
+
+Extended (4 and 6 mark, levels of response): list 5 to 8 indicative points, then add
+`bands` from highest to lowest, e.g. for 6 marks:
+`[{"points":5,"mark":6,"link":true},{"points":4,"mark":5,"link":true},{"points":3,"mark":4,"link":true},{"points":3,"mark":3},{"points":2,"mark":2},{"points":1,"mark":1}]`
+and for 4 marks: `[{"points":4,"mark":4,"link":true},{"points":3,"mark":3,"link":true},{"points":2,"mark":2},{"points":1,"mark":1}]`.
+`link: true` means the answer must contain linked reasoning (because, so, therefore,
+this means, as a result, leads to, due to...). Top marks always need `link: true`.
+
+`modelAnswer`: a full-mark answer in good student English (shown to students after
+they reveal the mark scheme). `tests`: at least 3, all must score exactly `expect`:
+the model answer (full marks), at least one part-marks answer (if marks >= 2), and at
+least one vague or wrong answer that scores 0 (e.g. "it gets bigger", or the common
+misconception). Add a contradiction test where the question has an obvious one.
+The checker (`node scripts/validate.mjs <file>`) runs every test and rejects the
+file if any test fails or the model answer is not full marks.

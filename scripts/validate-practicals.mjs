@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import fs from "node:fs";
 import path from "node:path";
+import { checkRubric } from "./rubric-check.mjs";
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const dir = path.join(root, "content/practicals");
 const all = {};
@@ -44,6 +45,7 @@ for (const file of files) {
     if (q.type === "mcq" && (q.options?.length !== 4 || !(q.answer >= 0 && q.answer <= 3))) e.push(`q${i + 1}: mcq options/answer`);
     if (q.type === "numeric" && (typeof q.numericAnswer !== "number" || typeof q.tolerance !== "number" || typeof q.unit !== "string")) e.push(`q${i + 1}: numeric fields`);
     if (q.type === "short" && !q.acceptedAnswers?.length) e.push(`q${i + 1}: acceptedAnswers`);
+    if (q.type === "short" || q.type === "extended") for (const x of checkRubric(q)) e.push(`q${i + 1}: rubric ${x}`);
     if (q.type === "numeric" && !(q.answerLabel?.trim().length >= 2)) e.push(`q${i + 1}: numeric needs answerLabel`);
     if (q.figure && (!q.figure.svg?.startsWith("<svg") || !/viewBox/.test(q.figure.svg) || /<script|foreignObject|<image/.test(q.figure.svg) || q.figure.svg.length > 8000)) e.push(`q${i + 1}: figure svg invalid`);
     if (q.table && (!(q.table.headers?.length >= 2) || !q.table.rows?.length || !q.table.rows.every((r) => r.length === q.table.headers.length))) e.push(`q${i + 1}: table invalid`);

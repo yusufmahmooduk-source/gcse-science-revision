@@ -2,10 +2,10 @@
 import { useState } from "react";
 import type { Question } from "@/lib/types";
 import { markNumeric, formatNumber } from "@/lib/marking";
-import { aiMark, FALLBACK_MESSAGE, type AiMark } from "@/lib/examiner";
+import { autoMark, type AutoMark } from "@/lib/examiner";
 import { recordAttempt, toggleBookmark, useStore, latest } from "@/lib/store";
 import ExamQuestion, { isMoney } from "./ExamQuestion";
-import { AiFeedback, ScoreBanner, StrictSelfMark } from "./MarkResult";
+import { Feedback, ScoreBanner, StrictSelfMark } from "./MarkResult";
 import { Badge, Button, Text } from "./ui";
 
 const DIFF = { 1: "Grade 1 to 3", 2: "Grade 4 to 6", 3: "Grade 7 to 9" } as const;
@@ -47,6 +47,14 @@ export function MarkScheme({ q }: { q: Question }) {
           ))}
         </ul>
       </div>
+      {q.rubric?.modelAnswer && (
+        <div>
+          <p className="font-semibold">Example full-mark answer</p>
+          <p className="mt-1 rounded-md bg-card p-3">
+            <Text>{q.rubric.modelAnswer}</Text>
+          </p>
+        </div>
+      )}
       <div>
         <p className="font-semibold">Explanation</p>
         <p className="mt-1 text-muted">
@@ -57,7 +65,7 @@ export function MarkScheme({ q }: { q: Question }) {
   );
 }
 
-type Phase = "answering" | "marking" | "marked" | "selfmark";
+type Phase = "answering" | "marked" | "selfmark";
 
 export default function QuestionCard({
   q,
@@ -75,7 +83,7 @@ export default function QuestionCard({
   const [phase, setPhase] = useState<Phase>("answering");
   const [score, setScore] = useState(0);
   const [reason, setReason] = useState("");
-  const [ai, setAi] = useState<AiMark | null>(null);
+  const [ai, setAi] = useState<AutoMark | null>(null);
   const [fallbackMsg, setFallbackMsg] = useState("");
   const [revealed, setRevealed] = useState(false);
   const [recorded, setRecorded] = useState(false);
@@ -95,7 +103,7 @@ export default function QuestionCard({
     }
   }
 
-  async function submit() {
+  function submit() {
     setRetrying(false);
     if (q.type === "mcq") {
       setReason(value === String(q.answer) ? "" : "That isn't the right box.");
@@ -106,13 +114,12 @@ export default function QuestionCard({
       setReason(r.reason);
       return finish(r.correct ? q.marks : 0);
     }
-    setPhase("marking");
-    const r = await aiMark(q.id, value);
-    if (r.ok) {
-      setAi(r.mark);
-      finish(r.mark.score);
+    const m = autoMark(q, value);
+    if (m) {
+      setAi(m);
+      finish(m.score);
     } else {
-      setFallbackMsg(FALLBACK_MESSAGE[r.reason]);
+      setFallbackMsg("Automatic marking isn't ready for this question yet, so mark it yourself, strictly.");
       setPhase("selfmark");
     }
   }
@@ -168,11 +175,9 @@ export default function QuestionCard({
             {written ? "Submit for marking" : "Mark my answer"}
           </Button>
           {retrying && <span className="text-xs text-muted">Second attempt: practice only. Your first mark is the one recorded.</span>}
-          {!retrying && written && <span className="text-xs text-muted">Marked strictly, like the real exam.</span>}
+          {!retrying && written && <span className="text-xs text-muted">Marked instantly and strictly, like the real exam.</span>}
         </div>
       )}
-
-      {phase === "marking" && <p className="mt-5 animate-pulse text-sm font-semibold">The examiner is marking your answer…</p>}
 
       {phase === "selfmark" && (
         <StrictSelfMark
@@ -194,11 +199,11 @@ export default function QuestionCard({
               full
                 ? undefined
                 : ai
-                  ? "Read the examiner's notes below. Can you see what went wrong? Try to fix it before you look at the mark scheme."
+                  ? "Read the marking notes below. Can you see what went wrong? Try to fix it before you look at the mark scheme."
                   : `${reason} Can you spot your mistake? Have another go before you look at the answer.`
             }
           />
-          {ai && <AiFeedback mark={ai} revealed={revealed} />}
+          {ai && <Feedback mark={ai} revealed={revealed} />}
           <div className="mt-4 flex flex-wrap gap-2">
             {!full && !revealed && (
               <Button onClick={tryAgain}>{written ? "Improve my answer" : "Have another go"}</Button>

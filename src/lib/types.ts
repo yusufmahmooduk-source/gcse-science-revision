@@ -20,6 +20,13 @@ export interface Question {
   figure?: { svg: string; caption?: string };
   /** Exam-style data table; the stem refers to it as "Table 1". */
   table?: { caption?: string; headers: string[]; rows: string[][] };
+  /** Marking guide for written answers (short/extended), used by the automatic marker. */
+  rubric?: {
+    points: { text: string; hint: string; any: string[][]; reject?: string[][]; marks?: number }[];
+    bands?: { points: number; mark: number; link?: boolean }[];
+    modelAnswer: string;
+    tests: { answer: string; expect: number }[];
+  };
   /** Label for the final answer line of a calculation, e.g. "Resistance". */
   answerLabel?: string;
   // added at build time

@@ -8,8 +8,8 @@ import ExamQuestion from "@/components/ExamQuestion";
 import { MarkScheme } from "@/components/QuestionCard";
 import { filterForUser, pickQuestions } from "@/components/QuizRunner";
 import { Button } from "@/components/ui";
-import { aiMark, FALLBACK_MESSAGE, type AiMark } from "@/lib/examiner";
-import { AiFeedback, ScoreBanner, StrictSelfMark } from "@/components/MarkResult";
+import { autoMark, type AutoMark } from "@/lib/examiner";
+import { Feedback, ScoreBanner, StrictSelfMark } from "@/components/MarkResult";
 
 const PAPER_TOPICS: Record<ScienceId, [string[], string[]]> = {
   biology: [["b1", "b2", "b3", "b4"], ["b5", "b6", "b7"]],
@@ -50,7 +50,7 @@ export default function MockClient() {
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [submitted, setSubmitted] = useState(false);
   const [self, setSelf] = useState<Record<string, number>>({});
-  const [ai, setAi] = useState<Record<string, AiMark>>({});
+  const [ai, setAi] = useState<Record<string, AutoMark>>({});
   const [fallback, setFallback] = useState<Record<string, string>>({});
   const [revealed, setRevealed] = useState<Record<string, boolean>>({});
   const [marking, setMarking] = useState(0);
@@ -136,22 +136,18 @@ export default function MockClient() {
 
   const written = (q: Question) => q.type === "short" || q.type === "extended";
 
-  async function submitPaper() {
+  function submitPaper() {
     setSubmitted(true);
     window.scrollTo({ top: 0 });
-    const todo = qs!.filter(written);
-    setMarking(todo.length);
-    let i = 0;
-    const worker = async () => {
-      while (i < todo.length) {
-        const q = todo[i++];
-        const r = await aiMark(q.id, answers[q.id] ?? "");
-        if (r.ok) setAi((m) => ({ ...m, [q.id]: r.mark }));
-        else setFallback((m) => ({ ...m, [q.id]: FALLBACK_MESSAGE[r.reason] }));
-        setMarking((n) => n - 1);
-      }
-    };
-    await Promise.all([worker(), worker(), worker()]);
+    const marks: Record<string, AutoMark> = {};
+    const fb: Record<string, string> = {};
+    for (const q of qs!.filter(written)) {
+      const m = autoMark(q, answers[q.id] ?? "");
+      if (m) marks[q.id] = m;
+      else fb[q.id] = "Automatic marking isn't ready for this question yet, so mark it yourself, strictly.";
+    }
+    setAi(marks);
+    setFallback(fb);
   }
 
   function autoScore(q: Question) {
@@ -186,7 +182,7 @@ export default function MockClient() {
         ) : (
           <span className="ml-auto text-sm">
             {marking > 0 ? (
-              <span className="animate-pulse font-semibold">The examiner is marking your written answers ({marking} left)…</span>
+              <span className="animate-pulse font-semibold">Marking…</span>
             ) : allMarked ? (
               <strong>
                 Score: {score}/{totalMarks} ({Math.round((score / totalMarks) * 100)}%)
@@ -251,7 +247,7 @@ export default function MockClient() {
                       note={sc === q.marks ? undefined : q.type === "numeric" ? markNumeric(q, a).reason : q.type === "mcq" ? (a === "" ? "No box ticked." : "That isn't the right box.") : undefined}
                     />
                   )}
-                  {ai[q.id] && <AiFeedback mark={ai[q.id]} revealed={shown} />}
+                  {ai[q.id] && <Feedback mark={ai[q.id]} revealed={shown} />}
                   {sc !== undefined && !shown && (
                     <div className="mt-3">
                       <Button variant="ghost" onClick={() => setRevealed({ ...revealed, [q.id]: true })}>

@@ -3,6 +3,7 @@
 // Usage: node scripts/validate.mjs [file-or-dir ...]   (default: content/)
 import fs from "node:fs";
 import path from "node:path";
+import { checkRubric } from "./rubric-check.mjs";
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const specs = {};
@@ -135,6 +136,7 @@ for (const file of files) {
     if (/\bFigure \d/.test(allText) && !q.figure) errs.push(`${tag}: mentions a Figure but has no figure`);
     if (/\bTable \d/.test(allText) && !q.table) errs.push(`${tag}: mentions a Table but has no table`);
     if (q.type === "extended" && ![4, 6].includes(q.marks)) errs.push(`${tag}: extended must be 4 or 6 marks`);
+    if (q.type === "short" || q.type === "extended") for (const e of checkRubric(q)) errs.push(`${tag}: rubric ${e}`);
   });
   need(count.mcq >= 8, `mcq: ${count.mcq} (need >= 8)`);
   const visual = qs.filter((q) => q.figure || q.table).length;
