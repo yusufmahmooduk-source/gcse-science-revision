@@ -432,7 +432,44 @@
       "markScheme": [
         "1 mark: anode"
       ],
-      "explanation": "The anode is connected to the positive terminal of the power supply."
+      "explanation": "The anode is connected to the positive terminal of the power supply.",
+      "rubric": {
+        "points": [
+          {
+            "text": "anode",
+            "hint": "Which terminal of the power supply is electrode A connected to?",
+            "any": [
+              [
+                "anode|positive"
+              ]
+            ],
+            "reject": [
+              [
+                "cathode|negative"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Anode (the positive electrode).",
+        "tests": [
+          {
+            "answer": "anode",
+            "expect": 1
+          },
+          {
+            "answer": "positive electrode",
+            "expect": 1
+          },
+          {
+            "answer": "cathode",
+            "expect": 0
+          },
+          {
+            "answer": "electrolyte",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-process-of-electrolysis-q12",
@@ -448,7 +485,46 @@
       "markScheme": [
         "1 mark: breaking down (decomposing) an ionic compound, molten or in solution, using an electric current"
       ],
-      "explanation": "Electrolysis uses electrical energy to split an electrolyte into elements."
+      "explanation": "Electrolysis uses electrical energy to split an electrolyte into elements.",
+      "rubric": {
+        "points": [
+          {
+            "text": "breaking down (decomposing) an ionic compound, molten or in solution, using an electric current",
+            "hint": "Say what happens to what kind of compound, and what causes it.",
+            "any": [
+              [
+                "break*|decompos*|split*|separat*|broken",
+                "electric*|current",
+                "ionic|compound|electrolyte|molten|solution|ions"
+              ]
+            ],
+            "reject": [
+              [
+                "using heat|by heating"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Electrolysis is breaking down an ionic compound, when molten or in solution, using an electric current.",
+        "tests": [
+          {
+            "answer": "Breaking down an ionic compound using electricity.",
+            "expect": 1
+          },
+          {
+            "answer": "Decomposing a molten ionic compound with an electric current.",
+            "expect": 1
+          },
+          {
+            "answer": "Passing electricity through something.",
+            "expect": 0
+          },
+          {
+            "answer": "Splitting a compound using heat.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-process-of-electrolysis-q13",
@@ -465,7 +541,45 @@
         "1 mark: melt it (heat until molten)",
         "1 mark: dissolve it in water"
       ],
-      "explanation": "Both break up the rigid lattice so the ions can move, which lets the compound conduct electricity."
+      "explanation": "Both break up the rigid lattice so the ions can move, which lets the compound conduct electricity.",
+      "rubric": {
+        "points": [
+          {
+            "text": "melt it (heat until molten)",
+            "hint": "Think about changing its state.",
+            "any": [
+              [
+                "melt*|molten|heat* until liquid|heat* until it is liquid|make it liquid"
+              ]
+            ]
+          },
+          {
+            "text": "dissolve it in water",
+            "hint": "Think about adding water.",
+            "any": [
+              [
+                "dissolv*|solution|aqueous"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Melt it. Dissolve it in water.",
+        "tests": [
+          {
+            "answer": "melt it, dissolve it in water",
+            "expect": 2
+          },
+          {
+            "answer": "melt it, crush it",
+            "expect": 1
+          },
+          {
+            "answer": "heat it, stir it",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-process-of-electrolysis-q14",
@@ -482,7 +596,62 @@
         "1 mark: in the solid the ions are held in a fixed position in the lattice / cannot move",
         "1 mark: when molten the ions are free to move and can carry the charge (current)"
       ],
-      "explanation": "Conduction in an ionic compound needs charged particles that can move. Melting overcomes the forces holding the ions in place."
+      "explanation": "Conduction in an ionic compound needs charged particles that can move. Melting overcomes the forces holding the ions in place.",
+      "rubric": {
+        "points": [
+          {
+            "text": "in the solid the ions are held in a fixed position in the lattice / cannot move",
+            "hint": "What can't the ions do in the solid?",
+            "any": [
+              [
+                "solid",
+                "ion*|charge*",
+                "cannot|cant|not|unable|fixed|held|dont|vibrate|locked"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons can move|electrons move|electrons are free|free electron*|delocalised electron*|electrons carry"
+              ]
+            ]
+          },
+          {
+            "text": "when molten the ions are free to move and can carry the charge (current)",
+            "hint": "What changes for the ions when it melts?",
+            "any": [
+              [
+                "molten|melt*|liquid",
+                "ion*|charge*",
+                "free|move|mobile|carry|flow"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons can move|electrons move|electrons are free|free electron*|delocalised electron*|electrons carry"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In the solid the ions are held in fixed positions in the lattice and cannot move. When molten the ions are free to move and can carry the charge.",
+        "tests": [
+          {
+            "answer": "In the solid the ions are fixed. When molten the ions are free to move and carry the charge.",
+            "expect": 2
+          },
+          {
+            "answer": "When it is molten the ions can move.",
+            "expect": 1
+          },
+          {
+            "answer": "When it is molten the electrons are free to move.",
+            "expect": 0
+          },
+          {
+            "answer": "Solids are hard.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-process-of-electrolysis-q15",
@@ -504,7 +673,54 @@
         "1 mark: Mg²⁺ ions move to the cathode (negative electrode, electrode Q)",
         "1 mark: O²⁻ ions move to the anode (positive electrode, electrode P)"
       ],
-      "explanation": "Mg²⁺ is positive so it is attracted to the negative cathode. O²⁻ is negative so it is attracted to the positive anode."
+      "explanation": "Mg²⁺ is positive so it is attracted to the negative cathode. O²⁻ is negative so it is attracted to the positive anode.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Mg²⁺ ions move to the cathode (negative electrode, electrode Q)",
+            "hint": "Positive ions are attracted to which electrode?",
+            "any": [
+              [
+                "mg2+ to the cathode|mg2+ to cathode|mg2+ move* to the cathode|mg2+ go* to the cathode|mg2+ attracted to the cathode|mg2+ are attracted to the cathode|mg2+ is attracted to the cathode|cathode mg2+|mg2+ to the negative electrode|mg2+ to negative electrode|mg2+ move* to the negative electrode|mg2+ go* to the negative electrode|mg2+ attracted to the negative electrode|mg2+ are attracted to the negative electrode|mg2+ is attracted to the negative electrode|negative electrode mg2+|mg2+ to the q|mg2+ to q|mg2+ move* to the q|mg2+ go* to the q|mg2+ attracted to the q|mg2+ are attracted to the q|mg2+ is attracted to the q|q mg2+|mg²⁺ to the cathode|mg²⁺ to cathode|mg²⁺ move* to the cathode|mg²⁺ go* to the cathode|mg²⁺ attracted to the cathode|mg²⁺ are attracted to the cathode|mg²⁺ is attracted to the cathode|cathode mg²⁺|mg²⁺ to the negative electrode|mg²⁺ to negative electrode|mg²⁺ move* to the negative electrode|mg²⁺ go* to the negative electrode|mg²⁺ attracted to the negative electrode|mg²⁺ are attracted to the negative electrode|mg²⁺ is attracted to the negative electrode|negative electrode mg²⁺|mg²⁺ to the q|mg²⁺ to q|mg²⁺ move* to the q|mg²⁺ go* to the q|mg²⁺ attracted to the q|mg²⁺ are attracted to the q|mg²⁺ is attracted to the q|q mg²⁺|mg2+ ion* to the cathode|mg2+ ion* to cathode|mg2+ ion* move* to the cathode|mg2+ ion* go* to the cathode|mg2+ ion* attracted to the cathode|mg2+ ion* are attracted to the cathode|mg2+ ion* is attracted to the cathode|cathode mg2+ ion*|mg2+ ion* to the negative electrode|mg2+ ion* to negative electrode|mg2+ ion* move* to the negative electrode|mg2+ ion* go* to the negative electrode|mg2+ ion* attracted to the negative electrode|mg2+ ion* are attracted to the negative electrode|mg2+ ion* is attracted to the negative electrode|negative electrode mg2+ ion*|mg2+ ion* to the q|mg2+ ion* to q|mg2+ ion* move* to the q|mg2+ ion* go* to the q|mg2+ ion* attracted to the q|mg2+ ion* are attracted to the q|mg2+ ion* is attracted to the q|q mg2+ ion*|mg²⁺ ion* to the cathode|mg²⁺ ion* to cathode|mg²⁺ ion* move* to the cathode|mg²⁺ ion* go* to the cathode|mg²⁺ ion* attracted to the cathode|mg²⁺ ion* are attracted to the cathode|mg²⁺ ion* is attracted to the cathode|cathode mg²⁺ ion*|mg²⁺ ion* to the negative electrode|mg²⁺ ion* to negative electrode|mg²⁺ ion* move* to the negative electrode|mg²⁺ ion* go* to the negative electrode|mg²⁺ ion* attracted to the negative electrode|mg²⁺ ion* are attracted to the negative electrode|mg²⁺ ion* is attracted to the negative electrode|negative electrode mg²⁺ ion*|mg²⁺ ion* to the q|mg²⁺ ion* to q|mg²⁺ ion* move* to the q|mg²⁺ ion* go* to the q|mg²⁺ ion* attracted to the q|mg²⁺ ion* are attracted to the q|mg²⁺ ion* is attracted to the q|q mg²⁺ ion*|magnesium ion* to the cathode|magnesium ion* to cathode|magnesium ion* move* to the cathode|magnesium ion* go* to the cathode|magnesium ion* attracted to the cathode|magnesium ion* are attracted to the cathode|magnesium ion* is attracted to the cathode|cathode magnesium ion*|magnesium ion* to the negative electrode|magnesium ion* to negative electrode|magnesium ion* move* to the negative electrode|magnesium ion* go* to the negative electrode|magnesium ion* attracted to the negative electrode|magnesium ion* are attracted to the negative electrode|magnesium ion* is attracted to the negative electrode|negative electrode magnesium ion*|magnesium ion* to the q|magnesium ion* to q|magnesium ion* move* to the q|magnesium ion* go* to the q|magnesium ion* attracted to the q|magnesium ion* are attracted to the q|magnesium ion* is attracted to the q|q magnesium ion*"
+              ]
+            ],
+            "reject": [
+              [
+                "mg2+ to the anode|mg2+ to anode|mg2+ move* to the anode|mg2+ go* to the anode|mg2+ attracted to the anode|mg2+ are attracted to the anode|mg2+ is attracted to the anode|anode mg2+|mg2+ to the positive electrode|mg2+ to positive electrode|mg2+ move* to the positive electrode|mg2+ go* to the positive electrode|mg2+ attracted to the positive electrode|mg2+ are attracted to the positive electrode|mg2+ is attracted to the positive electrode|positive electrode mg2+|mg2+ to the p|mg2+ to p|mg2+ move* to the p|mg2+ go* to the p|mg2+ attracted to the p|mg2+ are attracted to the p|mg2+ is attracted to the p|p mg2+|mg²⁺ to the anode|mg²⁺ to anode|mg²⁺ move* to the anode|mg²⁺ go* to the anode|mg²⁺ attracted to the anode|mg²⁺ are attracted to the anode|mg²⁺ is attracted to the anode|anode mg²⁺|mg²⁺ to the positive electrode|mg²⁺ to positive electrode|mg²⁺ move* to the positive electrode|mg²⁺ go* to the positive electrode|mg²⁺ attracted to the positive electrode|mg²⁺ are attracted to the positive electrode|mg²⁺ is attracted to the positive electrode|positive electrode mg²⁺|mg²⁺ to the p|mg²⁺ to p|mg²⁺ move* to the p|mg²⁺ go* to the p|mg²⁺ attracted to the p|mg²⁺ are attracted to the p|mg²⁺ is attracted to the p|p mg²⁺|mg2+ ion* to the anode|mg2+ ion* to anode|mg2+ ion* move* to the anode|mg2+ ion* go* to the anode|mg2+ ion* attracted to the anode|mg2+ ion* are attracted to the anode|mg2+ ion* is attracted to the anode|anode mg2+ ion*|mg2+ ion* to the positive electrode|mg2+ ion* to positive electrode|mg2+ ion* move* to the positive electrode|mg2+ ion* go* to the positive electrode|mg2+ ion* attracted to the positive electrode|mg2+ ion* are attracted to the positive electrode|mg2+ ion* is attracted to the positive electrode|positive electrode mg2+ ion*|mg2+ ion* to the p|mg2+ ion* to p|mg2+ ion* move* to the p|mg2+ ion* go* to the p|mg2+ ion* attracted to the p|mg2+ ion* are attracted to the p|mg2+ ion* is attracted to the p|p mg2+ ion*|mg²⁺ ion* to the anode|mg²⁺ ion* to anode|mg²⁺ ion* move* to the anode|mg²⁺ ion* go* to the anode|mg²⁺ ion* attracted to the anode|mg²⁺ ion* are attracted to the anode|mg²⁺ ion* is attracted to the anode|anode mg²⁺ ion*|mg²⁺ ion* to the positive electrode|mg²⁺ ion* to positive electrode|mg²⁺ ion* move* to the positive electrode|mg²⁺ ion* go* to the positive electrode|mg²⁺ ion* attracted to the positive electrode|mg²⁺ ion* are attracted to the positive electrode|mg²⁺ ion* is attracted to the positive electrode|positive electrode mg²⁺ ion*|mg²⁺ ion* to the p|mg²⁺ ion* to p|mg²⁺ ion* move* to the p|mg²⁺ ion* go* to the p|mg²⁺ ion* attracted to the p|mg²⁺ ion* are attracted to the p|mg²⁺ ion* is attracted to the p|p mg²⁺ ion*|magnesium ion* to the anode|magnesium ion* to anode|magnesium ion* move* to the anode|magnesium ion* go* to the anode|magnesium ion* attracted to the anode|magnesium ion* are attracted to the anode|magnesium ion* is attracted to the anode|anode magnesium ion*|magnesium ion* to the positive electrode|magnesium ion* to positive electrode|magnesium ion* move* to the positive electrode|magnesium ion* go* to the positive electrode|magnesium ion* attracted to the positive electrode|magnesium ion* are attracted to the positive electrode|magnesium ion* is attracted to the positive electrode|positive electrode magnesium ion*|magnesium ion* to the p|magnesium ion* to p|magnesium ion* move* to the p|magnesium ion* go* to the p|magnesium ion* attracted to the p|magnesium ion* are attracted to the p|magnesium ion* is attracted to the p|p magnesium ion*"
+              ]
+            ]
+          },
+          {
+            "text": "O²⁻ ions move to the anode (positive electrode, electrode P)",
+            "hint": "Negative ions are attracted to which electrode?",
+            "any": [
+              [
+                "o2- to the anode|o2- to anode|o2- move* to the anode|o2- go* to the anode|o2- attracted to the anode|o2- are attracted to the anode|o2- is attracted to the anode|anode o2-|o2- to the positive electrode|o2- to positive electrode|o2- move* to the positive electrode|o2- go* to the positive electrode|o2- attracted to the positive electrode|o2- are attracted to the positive electrode|o2- is attracted to the positive electrode|positive electrode o2-|o2- to the p|o2- to p|o2- move* to the p|o2- go* to the p|o2- attracted to the p|o2- are attracted to the p|o2- is attracted to the p|p o2-|o²⁻ to the anode|o²⁻ to anode|o²⁻ move* to the anode|o²⁻ go* to the anode|o²⁻ attracted to the anode|o²⁻ are attracted to the anode|o²⁻ is attracted to the anode|anode o²⁻|o²⁻ to the positive electrode|o²⁻ to positive electrode|o²⁻ move* to the positive electrode|o²⁻ go* to the positive electrode|o²⁻ attracted to the positive electrode|o²⁻ are attracted to the positive electrode|o²⁻ is attracted to the positive electrode|positive electrode o²⁻|o²⁻ to the p|o²⁻ to p|o²⁻ move* to the p|o²⁻ go* to the p|o²⁻ attracted to the p|o²⁻ are attracted to the p|o²⁻ is attracted to the p|p o²⁻|o2- ion* to the anode|o2- ion* to anode|o2- ion* move* to the anode|o2- ion* go* to the anode|o2- ion* attracted to the anode|o2- ion* are attracted to the anode|o2- ion* is attracted to the anode|anode o2- ion*|o2- ion* to the positive electrode|o2- ion* to positive electrode|o2- ion* move* to the positive electrode|o2- ion* go* to the positive electrode|o2- ion* attracted to the positive electrode|o2- ion* are attracted to the positive electrode|o2- ion* is attracted to the positive electrode|positive electrode o2- ion*|o2- ion* to the p|o2- ion* to p|o2- ion* move* to the p|o2- ion* go* to the p|o2- ion* attracted to the p|o2- ion* are attracted to the p|o2- ion* is attracted to the p|p o2- ion*|o²⁻ ion* to the anode|o²⁻ ion* to anode|o²⁻ ion* move* to the anode|o²⁻ ion* go* to the anode|o²⁻ ion* attracted to the anode|o²⁻ ion* are attracted to the anode|o²⁻ ion* is attracted to the anode|anode o²⁻ ion*|o²⁻ ion* to the positive electrode|o²⁻ ion* to positive electrode|o²⁻ ion* move* to the positive electrode|o²⁻ ion* go* to the positive electrode|o²⁻ ion* attracted to the positive electrode|o²⁻ ion* are attracted to the positive electrode|o²⁻ ion* is attracted to the positive electrode|positive electrode o²⁻ ion*|o²⁻ ion* to the p|o²⁻ ion* to p|o²⁻ ion* move* to the p|o²⁻ ion* go* to the p|o²⁻ ion* attracted to the p|o²⁻ ion* are attracted to the p|o²⁻ ion* is attracted to the p|p o²⁻ ion*|oxide ion* to the anode|oxide ion* to anode|oxide ion* move* to the anode|oxide ion* go* to the anode|oxide ion* attracted to the anode|oxide ion* are attracted to the anode|oxide ion* is attracted to the anode|anode oxide ion*|oxide ion* to the positive electrode|oxide ion* to positive electrode|oxide ion* move* to the positive electrode|oxide ion* go* to the positive electrode|oxide ion* attracted to the positive electrode|oxide ion* are attracted to the positive electrode|oxide ion* is attracted to the positive electrode|positive electrode oxide ion*|oxide ion* to the p|oxide ion* to p|oxide ion* move* to the p|oxide ion* go* to the p|oxide ion* attracted to the p|oxide ion* are attracted to the p|oxide ion* is attracted to the p|p oxide ion*"
+              ]
+            ],
+            "reject": [
+              [
+                "o2- to the cathode|o2- to cathode|o2- move* to the cathode|o2- go* to the cathode|o2- attracted to the cathode|o2- are attracted to the cathode|o2- is attracted to the cathode|cathode o2-|o2- to the negative electrode|o2- to negative electrode|o2- move* to the negative electrode|o2- go* to the negative electrode|o2- attracted to the negative electrode|o2- are attracted to the negative electrode|o2- is attracted to the negative electrode|negative electrode o2-|o2- to the q|o2- to q|o2- move* to the q|o2- go* to the q|o2- attracted to the q|o2- are attracted to the q|o2- is attracted to the q|q o2-|o²⁻ to the cathode|o²⁻ to cathode|o²⁻ move* to the cathode|o²⁻ go* to the cathode|o²⁻ attracted to the cathode|o²⁻ are attracted to the cathode|o²⁻ is attracted to the cathode|cathode o²⁻|o²⁻ to the negative electrode|o²⁻ to negative electrode|o²⁻ move* to the negative electrode|o²⁻ go* to the negative electrode|o²⁻ attracted to the negative electrode|o²⁻ are attracted to the negative electrode|o²⁻ is attracted to the negative electrode|negative electrode o²⁻|o²⁻ to the q|o²⁻ to q|o²⁻ move* to the q|o²⁻ go* to the q|o²⁻ attracted to the q|o²⁻ are attracted to the q|o²⁻ is attracted to the q|q o²⁻|o2- ion* to the cathode|o2- ion* to cathode|o2- ion* move* to the cathode|o2- ion* go* to the cathode|o2- ion* attracted to the cathode|o2- ion* are attracted to the cathode|o2- ion* is attracted to the cathode|cathode o2- ion*|o2- ion* to the negative electrode|o2- ion* to negative electrode|o2- ion* move* to the negative electrode|o2- ion* go* to the negative electrode|o2- ion* attracted to the negative electrode|o2- ion* are attracted to the negative electrode|o2- ion* is attracted to the negative electrode|negative electrode o2- ion*|o2- ion* to the q|o2- ion* to q|o2- ion* move* to the q|o2- ion* go* to the q|o2- ion* attracted to the q|o2- ion* are attracted to the q|o2- ion* is attracted to the q|q o2- ion*|o²⁻ ion* to the cathode|o²⁻ ion* to cathode|o²⁻ ion* move* to the cathode|o²⁻ ion* go* to the cathode|o²⁻ ion* attracted to the cathode|o²⁻ ion* are attracted to the cathode|o²⁻ ion* is attracted to the cathode|cathode o²⁻ ion*|o²⁻ ion* to the negative electrode|o²⁻ ion* to negative electrode|o²⁻ ion* move* to the negative electrode|o²⁻ ion* go* to the negative electrode|o²⁻ ion* attracted to the negative electrode|o²⁻ ion* are attracted to the negative electrode|o²⁻ ion* is attracted to the negative electrode|negative electrode o²⁻ ion*|o²⁻ ion* to the q|o²⁻ ion* to q|o²⁻ ion* move* to the q|o²⁻ ion* go* to the q|o²⁻ ion* attracted to the q|o²⁻ ion* are attracted to the q|o²⁻ ion* is attracted to the q|q o²⁻ ion*|oxide ion* to the cathode|oxide ion* to cathode|oxide ion* move* to the cathode|oxide ion* go* to the cathode|oxide ion* attracted to the cathode|oxide ion* are attracted to the cathode|oxide ion* is attracted to the cathode|cathode oxide ion*|oxide ion* to the negative electrode|oxide ion* to negative electrode|oxide ion* move* to the negative electrode|oxide ion* go* to the negative electrode|oxide ion* attracted to the negative electrode|oxide ion* are attracted to the negative electrode|oxide ion* is attracted to the negative electrode|negative electrode oxide ion*|oxide ion* to the q|oxide ion* to q|oxide ion* move* to the q|oxide ion* go* to the q|oxide ion* attracted to the q|oxide ion* are attracted to the q|oxide ion* is attracted to the q|q oxide ion*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Mg²⁺ ions move to the cathode (the negative electrode, Q). O²⁻ ions move to the anode (the positive electrode, P).",
+        "tests": [
+          {
+            "answer": "Mg2+ to the cathode and O2- to the anode",
+            "expect": 2
+          },
+          {
+            "answer": "Mg²⁺ to Q",
+            "expect": 1
+          },
+          {
+            "answer": "Mg²⁺ to the anode and O²⁻ to the cathode",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-process-of-electrolysis-q16",
@@ -522,7 +738,76 @@
         "1 mark: the electrodes are charged / oppositely charged ions are attracted",
         "1 mark: positive ions to the negative electrode and negative ions to the positive electrode"
       ],
-      "explanation": "Electrostatic attraction between oppositely charged particles pulls each ion towards the electrode with the opposite charge."
+      "explanation": "Electrostatic attraction between oppositely charged particles pulls each ion towards the electrode with the opposite charge.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the electrodes are charged / oppositely charged ions are attracted",
+            "hint": "Why are the ions pulled towards the electrodes?",
+            "any": [
+              [
+                "opposite*|unlike",
+                "charg*|attract*"
+              ],
+              [
+                "electrode*",
+                "charged"
+              ],
+              [
+                "attract*",
+                "opposite*|unlike"
+              ],
+              [
+                "electrostatic"
+              ]
+            ]
+          },
+          {
+            "text": "positive ions to the negative electrode and negative ions to the positive electrode",
+            "hint": "Say which ions go to which electrode.",
+            "any": [
+              {
+                "terms": [
+                  "positive ion*|cation*",
+                  "negative|cathode"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "negative ion*|anion*",
+                  "positive|anode"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "positive ions go to the positive|positive ions move to the positive|positive ions are attracted to the positive|positive ions to the positive|positive ions go to the anode|positive ions move to the anode|positive ions are attracted to the anode|positive ions to the anode|negative ions go to the negative|negative ions move to the negative|negative ions are attracted to the negative|negative ions to the negative|negative ions go to the cathode|negative ions move to the cathode|negative ions are attracted to the cathode|negative ions to the cathode"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The electrodes are charged, so oppositely charged ions are attracted to them: positive ions move to the negative electrode and negative ions move to the positive electrode.",
+        "tests": [
+          {
+            "answer": "Opposite charges attract, so positive ions go to the negative electrode and negative ions go to the positive electrode.",
+            "expect": 2
+          },
+          {
+            "answer": "Opposite charges attract.",
+            "expect": 1
+          },
+          {
+            "answer": "Positive ions go to the anode and negative ions go to the cathode.",
+            "expect": 0
+          },
+          {
+            "answer": "The current pushes them.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-process-of-electrolysis-q17",
@@ -543,7 +828,60 @@
         "1 mark: sugar is a covalent (molecular) substance",
         "1 mark: so the solution contains no ions (no charged particles free to move)"
       ],
-      "explanation": "Electrolytes need mobile ions. Sugar molecules are neutral, so dissolving sugar does not produce ions."
+      "explanation": "Electrolytes need mobile ions. Sugar molecules are neutral, so dissolving sugar does not produce ions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "sugar is a covalent (molecular) substance",
+            "hint": "What type of bonding does sugar have?",
+            "any": [
+              [
+                "sugar|it",
+                "covalent|molecul*|not ionic|isnt ionic"
+              ]
+            ],
+            "reject": [
+              [
+                "sugar is ionic|sugar is a metal"
+              ]
+            ]
+          },
+          {
+            "text": "so the solution contains no ions (no charged particles free to move)",
+            "hint": "What particles are needed to carry the current?",
+            "any": [
+              [
+                "no|not|doesnt|without|dont|neither|isnt|arent",
+                "ion*|charged particle*|charge*"
+              ]
+            ],
+            "reject": [
+              [
+                "electron*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Sugar is a covalent (molecular) substance, so the solution contains no ions, meaning there are no charged particles free to move and carry the current.",
+        "tests": [
+          {
+            "answer": "Sugar is covalent so there are no ions.",
+            "expect": 2
+          },
+          {
+            "answer": "There are no ions in the solution.",
+            "expect": 1
+          },
+          {
+            "answer": "Sugar has no free electrons.",
+            "expect": 0
+          },
+          {
+            "answer": "The lamp is broken.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-process-of-electrolysis-q18",
@@ -561,7 +899,88 @@
         "1 mark: negative ions lose electrons at the anode",
         "1 mark: gaining electrons is reduction and losing electrons is oxidation"
       ],
-      "explanation": "OIL RIG: Oxidation Is Loss, Reduction Is Gain of electrons. Reduction always happens at the cathode and oxidation at the anode."
+      "explanation": "OIL RIG: Oxidation Is Loss, Reduction Is Gain of electrons. Reduction always happens at the cathode and oxidation at the anode.",
+      "rubric": {
+        "points": [
+          {
+            "text": "positive ions gain electrons at the cathode",
+            "hint": "What happens to the positive ions?",
+            "any": [
+              [
+                "positive ion*|cation*|positive",
+                "gain*|accept*|receive*",
+                "electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "positive ions lose|cations lose"
+              ]
+            ]
+          },
+          {
+            "text": "negative ions lose electrons at the anode",
+            "hint": "What happens to the negative ions?",
+            "any": [
+              [
+                "negative ion*|anion*|negative",
+                "lose*|lost|give* up|give* away",
+                "electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "negative ions gain|anions gain"
+              ]
+            ]
+          },
+          {
+            "text": "gaining electrons is reduction",
+            "hint": "Name the change at the cathode.",
+            "any": [
+              [
+                "reduc*",
+                "gain*|cathode|positive ion*"
+              ]
+            ],
+            "reject": [
+              [
+                "reduction is loss|gaining electrons is oxidation|oxidation at the cathode"
+              ]
+            ]
+          },
+          {
+            "text": "losing electrons is oxidation",
+            "hint": "Name the change at the anode.",
+            "any": [
+              [
+                "oxid*",
+                "los*|lose*|loss|lost|anode|negative ion*"
+              ]
+            ],
+            "reject": [
+              [
+                "oxidation is gain|losing electrons is reduction|reduction at the anode|positive ions lose|positive ions are oxidised|cations lose"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Positive ions gain electrons at the cathode, which is reduction. Negative ions lose electrons at the anode, which is oxidation.",
+        "tests": [
+          {
+            "answer": "Positive ions gain electrons, which is reduction. Negative ions lose electrons, which is oxidation.",
+            "expect": 3
+          },
+          {
+            "answer": "Positive ions gain electrons and negative ions lose electrons.",
+            "expect": 2
+          },
+          {
+            "answer": "Positive ions lose electrons and are oxidised.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-process-of-electrolysis-q19",
@@ -577,7 +996,44 @@
       "markScheme": [
         "1 mark: direct current (d.c.)"
       ],
-      "explanation": "A d.c. supply keeps one electrode positive and the other negative, so ions move steadily in one direction."
+      "explanation": "A d.c. supply keeps one electrode positive and the other negative, so ions move steadily in one direction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "direct current (d.c.)",
+            "hint": "Which type of current keeps each electrode the same charge?",
+            "any": [
+              [
+                "direct current|dc|direct"
+              ]
+            ],
+            "reject": [
+              [
+                "alternating|ac"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Direct current (d.c.).",
+        "tests": [
+          {
+            "answer": "direct current",
+            "expect": 1
+          },
+          {
+            "answer": "d.c.",
+            "expect": 1
+          },
+          {
+            "answer": "a.c.",
+            "expect": 0
+          },
+          {
+            "answer": "mains electricity",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-process-of-electrolysis-q20",
@@ -594,7 +1050,54 @@
         "1 mark: cathode: zinc",
         "1 mark: anode: chlorine"
       ],
-      "explanation": "Zn²⁺ ions are attracted to the cathode and form zinc metal. Cl⁻ ions are attracted to the anode and form chlorine gas."
+      "explanation": "Zn²⁺ ions are attracted to the cathode and form zinc metal. Cl⁻ ions are attracted to the anode and form chlorine gas.",
+      "rubric": {
+        "points": [
+          {
+            "text": "cathode: zinc",
+            "hint": "Which ions go to the negative electrode?",
+            "any": [
+              [
+                "zinc at the cathode|zinc at cathode|zinc on the cathode|zinc is produced at the cathode|zinc produced at the cathode|zinc forms at the cathode|zinc is formed at the cathode|zinc formed at the cathode|zinc is deposited on the cathode|zinc deposited on the cathode|zinc is released at the cathode|zinc will be produced at the cathode|zinc will form at the cathode|zinc is made at the cathode|zinc made at the cathode|cathode zinc|cathode is zinc|cathode produces zinc|cathode - zinc|zinc at the negative electrode|zinc at negative electrode|zinc on the negative electrode|zinc is produced at the negative electrode|zinc produced at the negative electrode|zinc forms at the negative electrode|zinc is formed at the negative electrode|zinc formed at the negative electrode|zinc is deposited on the negative electrode|zinc deposited on the negative electrode|zinc is released at the negative electrode|zinc will be produced at the negative electrode|zinc will form at the negative electrode|zinc is made at the negative electrode|zinc made at the negative electrode|negative electrode zinc|negative electrode is zinc|negative electrode produces zinc|negative electrode - zinc|zn at the cathode|zn at cathode|zn on the cathode|zn is produced at the cathode|zn produced at the cathode|zn forms at the cathode|zn is formed at the cathode|zn formed at the cathode|zn is deposited on the cathode|zn deposited on the cathode|zn is released at the cathode|zn will be produced at the cathode|zn will form at the cathode|zn is made at the cathode|zn made at the cathode|cathode zn|cathode is zn|cathode produces zn|cathode - zn|zn at the negative electrode|zn at negative electrode|zn on the negative electrode|zn is produced at the negative electrode|zn produced at the negative electrode|zn forms at the negative electrode|zn is formed at the negative electrode|zn formed at the negative electrode|zn is deposited on the negative electrode|zn deposited on the negative electrode|zn is released at the negative electrode|zn will be produced at the negative electrode|zn will form at the negative electrode|zn is made at the negative electrode|zn made at the negative electrode|negative electrode zn|negative electrode is zn|negative electrode produces zn|negative electrode - zn"
+              ]
+            ],
+            "reject": [
+              [
+                "chlorine at the cathode|chlorine at cathode|chlorine on the cathode|chlorine is produced at the cathode|chlorine produced at the cathode|chlorine forms at the cathode|chlorine is formed at the cathode|chlorine formed at the cathode|chlorine is deposited on the cathode|chlorine deposited on the cathode|chlorine is released at the cathode|chlorine will be produced at the cathode|chlorine will form at the cathode|chlorine is made at the cathode|chlorine made at the cathode|cathode chlorine|cathode is chlorine|cathode produces chlorine|cathode - chlorine|chlorine at the negative electrode|chlorine at negative electrode|chlorine on the negative electrode|chlorine is produced at the negative electrode|chlorine produced at the negative electrode|chlorine forms at the negative electrode|chlorine is formed at the negative electrode|chlorine formed at the negative electrode|chlorine is deposited on the negative electrode|chlorine deposited on the negative electrode|chlorine is released at the negative electrode|chlorine will be produced at the negative electrode|chlorine will form at the negative electrode|chlorine is made at the negative electrode|chlorine made at the negative electrode|negative electrode chlorine|negative electrode is chlorine|negative electrode produces chlorine|negative electrode - chlorine|cl2 at the cathode|cl2 at cathode|cl2 on the cathode|cl2 is produced at the cathode|cl2 produced at the cathode|cl2 forms at the cathode|cl2 is formed at the cathode|cl2 formed at the cathode|cl2 is deposited on the cathode|cl2 deposited on the cathode|cl2 is released at the cathode|cl2 will be produced at the cathode|cl2 will form at the cathode|cl2 is made at the cathode|cl2 made at the cathode|cathode cl2|cathode is cl2|cathode produces cl2|cathode - cl2|cl2 at the negative electrode|cl2 at negative electrode|cl2 on the negative electrode|cl2 is produced at the negative electrode|cl2 produced at the negative electrode|cl2 forms at the negative electrode|cl2 is formed at the negative electrode|cl2 formed at the negative electrode|cl2 is deposited on the negative electrode|cl2 deposited on the negative electrode|cl2 is released at the negative electrode|cl2 will be produced at the negative electrode|cl2 will form at the negative electrode|cl2 is made at the negative electrode|cl2 made at the negative electrode|negative electrode cl2|negative electrode is cl2|negative electrode produces cl2|negative electrode - cl2|cl₂ at the cathode|cl₂ at cathode|cl₂ on the cathode|cl₂ is produced at the cathode|cl₂ produced at the cathode|cl₂ forms at the cathode|cl₂ is formed at the cathode|cl₂ formed at the cathode|cl₂ is deposited on the cathode|cl₂ deposited on the cathode|cl₂ is released at the cathode|cl₂ will be produced at the cathode|cl₂ will form at the cathode|cl₂ is made at the cathode|cl₂ made at the cathode|cathode cl₂|cathode is cl₂|cathode produces cl₂|cathode - cl₂|cl₂ at the negative electrode|cl₂ at negative electrode|cl₂ on the negative electrode|cl₂ is produced at the negative electrode|cl₂ produced at the negative electrode|cl₂ forms at the negative electrode|cl₂ is formed at the negative electrode|cl₂ formed at the negative electrode|cl₂ is deposited on the negative electrode|cl₂ deposited on the negative electrode|cl₂ is released at the negative electrode|cl₂ will be produced at the negative electrode|cl₂ will form at the negative electrode|cl₂ is made at the negative electrode|cl₂ made at the negative electrode|negative electrode cl₂|negative electrode is cl₂|negative electrode produces cl₂|negative electrode - cl₂"
+              ]
+            ]
+          },
+          {
+            "text": "anode: chlorine",
+            "hint": "Which ions go to the positive electrode?",
+            "any": [
+              [
+                "chlorine at the anode|chlorine at anode|chlorine on the anode|chlorine is produced at the anode|chlorine produced at the anode|chlorine forms at the anode|chlorine is formed at the anode|chlorine formed at the anode|chlorine is deposited on the anode|chlorine deposited on the anode|chlorine is released at the anode|chlorine will be produced at the anode|chlorine will form at the anode|chlorine is made at the anode|chlorine made at the anode|anode chlorine|anode is chlorine|anode produces chlorine|anode - chlorine|chlorine at the positive electrode|chlorine at positive electrode|chlorine on the positive electrode|chlorine is produced at the positive electrode|chlorine produced at the positive electrode|chlorine forms at the positive electrode|chlorine is formed at the positive electrode|chlorine formed at the positive electrode|chlorine is deposited on the positive electrode|chlorine deposited on the positive electrode|chlorine is released at the positive electrode|chlorine will be produced at the positive electrode|chlorine will form at the positive electrode|chlorine is made at the positive electrode|chlorine made at the positive electrode|positive electrode chlorine|positive electrode is chlorine|positive electrode produces chlorine|positive electrode - chlorine|cl2 at the anode|cl2 at anode|cl2 on the anode|cl2 is produced at the anode|cl2 produced at the anode|cl2 forms at the anode|cl2 is formed at the anode|cl2 formed at the anode|cl2 is deposited on the anode|cl2 deposited on the anode|cl2 is released at the anode|cl2 will be produced at the anode|cl2 will form at the anode|cl2 is made at the anode|cl2 made at the anode|anode cl2|anode is cl2|anode produces cl2|anode - cl2|cl2 at the positive electrode|cl2 at positive electrode|cl2 on the positive electrode|cl2 is produced at the positive electrode|cl2 produced at the positive electrode|cl2 forms at the positive electrode|cl2 is formed at the positive electrode|cl2 formed at the positive electrode|cl2 is deposited on the positive electrode|cl2 deposited on the positive electrode|cl2 is released at the positive electrode|cl2 will be produced at the positive electrode|cl2 will form at the positive electrode|cl2 is made at the positive electrode|cl2 made at the positive electrode|positive electrode cl2|positive electrode is cl2|positive electrode produces cl2|positive electrode - cl2|cl₂ at the anode|cl₂ at anode|cl₂ on the anode|cl₂ is produced at the anode|cl₂ produced at the anode|cl₂ forms at the anode|cl₂ is formed at the anode|cl₂ formed at the anode|cl₂ is deposited on the anode|cl₂ deposited on the anode|cl₂ is released at the anode|cl₂ will be produced at the anode|cl₂ will form at the anode|cl₂ is made at the anode|cl₂ made at the anode|anode cl₂|anode is cl₂|anode produces cl₂|anode - cl₂|cl₂ at the positive electrode|cl₂ at positive electrode|cl₂ on the positive electrode|cl₂ is produced at the positive electrode|cl₂ produced at the positive electrode|cl₂ forms at the positive electrode|cl₂ is formed at the positive electrode|cl₂ formed at the positive electrode|cl₂ is deposited on the positive electrode|cl₂ deposited on the positive electrode|cl₂ is released at the positive electrode|cl₂ will be produced at the positive electrode|cl₂ will form at the positive electrode|cl₂ is made at the positive electrode|cl₂ made at the positive electrode|positive electrode cl₂|positive electrode is cl₂|positive electrode produces cl₂|positive electrode - cl₂"
+              ]
+            ],
+            "reject": [
+              [
+                "zinc at the anode|zinc at anode|zinc on the anode|zinc is produced at the anode|zinc produced at the anode|zinc forms at the anode|zinc is formed at the anode|zinc formed at the anode|zinc is deposited on the anode|zinc deposited on the anode|zinc is released at the anode|zinc will be produced at the anode|zinc will form at the anode|zinc is made at the anode|zinc made at the anode|anode zinc|anode is zinc|anode produces zinc|anode - zinc|zinc at the positive electrode|zinc at positive electrode|zinc on the positive electrode|zinc is produced at the positive electrode|zinc produced at the positive electrode|zinc forms at the positive electrode|zinc is formed at the positive electrode|zinc formed at the positive electrode|zinc is deposited on the positive electrode|zinc deposited on the positive electrode|zinc is released at the positive electrode|zinc will be produced at the positive electrode|zinc will form at the positive electrode|zinc is made at the positive electrode|zinc made at the positive electrode|positive electrode zinc|positive electrode is zinc|positive electrode produces zinc|positive electrode - zinc|zn at the anode|zn at anode|zn on the anode|zn is produced at the anode|zn produced at the anode|zn forms at the anode|zn is formed at the anode|zn formed at the anode|zn is deposited on the anode|zn deposited on the anode|zn is released at the anode|zn will be produced at the anode|zn will form at the anode|zn is made at the anode|zn made at the anode|anode zn|anode is zn|anode produces zn|anode - zn|zn at the positive electrode|zn at positive electrode|zn on the positive electrode|zn is produced at the positive electrode|zn produced at the positive electrode|zn forms at the positive electrode|zn is formed at the positive electrode|zn formed at the positive electrode|zn is deposited on the positive electrode|zn deposited on the positive electrode|zn is released at the positive electrode|zn will be produced at the positive electrode|zn will form at the positive electrode|zn is made at the positive electrode|zn made at the positive electrode|positive electrode zn|positive electrode is zn|positive electrode produces zn|positive electrode - zn|chloride at the anode|chloride at anode|chloride on the anode|chloride is produced at the anode|chloride produced at the anode|chloride forms at the anode|chloride is formed at the anode|chloride formed at the anode|chloride is deposited on the anode|chloride deposited on the anode|chloride is released at the anode|chloride will be produced at the anode|chloride will form at the anode|chloride is made at the anode|chloride made at the anode|anode chloride|anode is chloride|anode produces chloride|anode - chloride|chloride at the positive electrode|chloride at positive electrode|chloride on the positive electrode|chloride is produced at the positive electrode|chloride produced at the positive electrode|chloride forms at the positive electrode|chloride is formed at the positive electrode|chloride formed at the positive electrode|chloride is deposited on the positive electrode|chloride deposited on the positive electrode|chloride is released at the positive electrode|chloride will be produced at the positive electrode|chloride will form at the positive electrode|chloride is made at the positive electrode|chloride made at the positive electrode|positive electrode chloride|positive electrode is chloride|positive electrode produces chloride|positive electrode - chloride"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Cathode: zinc. Anode: chlorine.",
+        "tests": [
+          {
+            "answer": "zinc at the cathode and chlorine at the anode",
+            "expect": 2
+          },
+          {
+            "answer": "Cathode: zinc. Anode: chloride.",
+            "expect": 1
+          },
+          {
+            "answer": "chlorine at the cathode and zinc at the anode",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-process-of-electrolysis-q21",
@@ -611,7 +1114,56 @@
         "1 mark: in the electrolyte the current is carried by moving ions (not electrons)",
         "1 mark: electrons flow only through the external circuit (wires and electrodes)"
       ],
-      "explanation": "Electrolytes have no free electrons. Ions carry charge to the electrodes, where electrons are transferred, and electrons then travel round the external wires."
+      "explanation": "Electrolytes have no free electrons. Ions carry charge to the electrodes, where electrons are transferred, and electrons then travel round the external wires.",
+      "rubric": {
+        "points": [
+          {
+            "text": "in the electrolyte the current is carried by moving ions (not electrons)",
+            "hint": "What carries the charge through the electrolyte?",
+            "any": [
+              [
+                "ion*",
+                "carr*|move*|flow*|charge*|current"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons flow through the electrolyte|electrons move through the electrolyte|electrons carry the current in the electrolyte|ions flow through the wires"
+              ]
+            ]
+          },
+          {
+            "text": "electrons flow only through the external circuit (wires and electrodes)",
+            "hint": "Where do electrons flow?",
+            "any": [
+              [
+                "electron*",
+                "wire*|external circuit|outside circuit|metal part*"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons flow through the electrolyte|electrons move through the electrolyte"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In the electrolyte the current is carried by moving ions, not electrons. Electrons only flow through the external circuit, in the wires and electrodes.",
+        "tests": [
+          {
+            "answer": "The ions carry the current in the electrolyte. Electrons only flow in the wires.",
+            "expect": 2
+          },
+          {
+            "answer": "Ions move through the electrolyte, not electrons.",
+            "expect": 1
+          },
+          {
+            "answer": "Electrons flow from the anode to the cathode.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-process-of-electrolysis-q22",
@@ -626,7 +1178,44 @@
       "markScheme": [
         "1 mark: elements"
       ],
-      "explanation": "Discharging the ions of a compound gives the elements it was made from, such as a metal and a non-metal."
+      "explanation": "Discharging the ions of a compound gives the elements it was made from, such as a metal and a non-metal.",
+      "rubric": {
+        "points": [
+          {
+            "text": "elements",
+            "hint": "Ions of a compound are turned back into what?",
+            "any": [
+              [
+                "element*"
+              ]
+            ],
+            "reject": [
+              [
+                "compound*|mixture*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Elements.",
+        "tests": [
+          {
+            "answer": "elements",
+            "expect": 1
+          },
+          {
+            "answer": "Elements, such as a metal and a non-metal",
+            "expect": 1
+          },
+          {
+            "answer": "compounds",
+            "expect": 0
+          },
+          {
+            "answer": "ions",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-process-of-electrolysis-q23",
@@ -645,7 +1234,244 @@
         "Level 1 (1 to 2 marks): simple relevant statements, for example lithium forms or ions move.",
         "0 marks: nothing worthy of credit."
       ],
-      "explanation": "The key ideas are mobile ions, attraction of oppositely charged ions to each electrode, and discharge to form lithium at the cathode and bromine at the anode."
+      "explanation": "The key ideas are mobile ions, attraction of oppositely charged ions to each electrode, and discharge to form lithium at the cathode and bromine at the anode.",
+      "rubric": {
+        "points": [
+          {
+            "text": "lithium bromide is ionic, made of Li⁺ and Br⁻ ions",
+            "hint": "What type of compound is lithium bromide?",
+            "any": [
+              [
+                "ionic"
+              ],
+              [
+                "li+|li⁺",
+                "br-|br⁻"
+              ],
+              [
+                "lithium ion*",
+                "bromide ion*"
+              ]
+            ]
+          },
+          {
+            "text": "in the solid the ions are fixed in a lattice and cannot move",
+            "hint": "Why doesn't the solid conduct?",
+            "any": [
+              [
+                "solid",
+                "ion*",
+                "cannot|cant|not|fixed|held|unable|vibrate|locked"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons can move|electrons move|electrons are free|free electron*|delocalised electron*|electrons carry"
+              ]
+            ]
+          },
+          {
+            "text": "when molten the ions are free to move so it conducts",
+            "hint": "Why must it be molten?",
+            "any": [
+              [
+                "molten|melt*|liquid",
+                "ion*",
+                "free|move|mobile|carry|flow"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons can move|electrons move|electrons are free|free electron*|delocalised electron*|electrons carry"
+              ]
+            ]
+          },
+          {
+            "text": "the cathode is negative and the anode is positive",
+            "hint": "Which electrode is which charge?",
+            "any": [
+              [
+                "cathode",
+                "negative"
+              ],
+              [
+                "anode",
+                "positive"
+              ]
+            ],
+            "reject": [
+              [
+                "cathode is positive|anode is negative"
+              ]
+            ]
+          },
+          {
+            "text": "graphite electrodes are inert and conduct",
+            "hint": "Why use graphite?",
+            "any": [
+              [
+                "graphite|carbon",
+                "inert|conduct*|unreactive"
+              ]
+            ]
+          },
+          {
+            "text": "Li⁺ ions are attracted to the cathode",
+            "hint": "Where do the lithium ions go?",
+            "any": [
+              [
+                "li+ to the cathode|li+ to cathode|li+ move* to the cathode|li+ go* to the cathode|li+ attracted to the cathode|li+ are attracted to the cathode|li+ is attracted to the cathode|cathode li+|li+ to the negative electrode|li+ to negative electrode|li+ move* to the negative electrode|li+ go* to the negative electrode|li+ attracted to the negative electrode|li+ are attracted to the negative electrode|li+ is attracted to the negative electrode|negative electrode li+|li⁺ to the cathode|li⁺ to cathode|li⁺ move* to the cathode|li⁺ go* to the cathode|li⁺ attracted to the cathode|li⁺ are attracted to the cathode|li⁺ is attracted to the cathode|cathode li⁺|li⁺ to the negative electrode|li⁺ to negative electrode|li⁺ move* to the negative electrode|li⁺ go* to the negative electrode|li⁺ attracted to the negative electrode|li⁺ are attracted to the negative electrode|li⁺ is attracted to the negative electrode|negative electrode li⁺|li+ ion* to the cathode|li+ ion* to cathode|li+ ion* move* to the cathode|li+ ion* go* to the cathode|li+ ion* attracted to the cathode|li+ ion* are attracted to the cathode|li+ ion* is attracted to the cathode|cathode li+ ion*|li+ ion* to the negative electrode|li+ ion* to negative electrode|li+ ion* move* to the negative electrode|li+ ion* go* to the negative electrode|li+ ion* attracted to the negative electrode|li+ ion* are attracted to the negative electrode|li+ ion* is attracted to the negative electrode|negative electrode li+ ion*|li⁺ ion* to the cathode|li⁺ ion* to cathode|li⁺ ion* move* to the cathode|li⁺ ion* go* to the cathode|li⁺ ion* attracted to the cathode|li⁺ ion* are attracted to the cathode|li⁺ ion* is attracted to the cathode|cathode li⁺ ion*|li⁺ ion* to the negative electrode|li⁺ ion* to negative electrode|li⁺ ion* move* to the negative electrode|li⁺ ion* go* to the negative electrode|li⁺ ion* attracted to the negative electrode|li⁺ ion* are attracted to the negative electrode|li⁺ ion* is attracted to the negative electrode|negative electrode li⁺ ion*|lithium ion* to the cathode|lithium ion* to cathode|lithium ion* move* to the cathode|lithium ion* go* to the cathode|lithium ion* attracted to the cathode|lithium ion* are attracted to the cathode|lithium ion* is attracted to the cathode|cathode lithium ion*|lithium ion* to the negative electrode|lithium ion* to negative electrode|lithium ion* move* to the negative electrode|lithium ion* go* to the negative electrode|lithium ion* attracted to the negative electrode|lithium ion* are attracted to the negative electrode|lithium ion* is attracted to the negative electrode|negative electrode lithium ion*|positive ion* to the cathode|positive ion* to cathode|positive ion* move* to the cathode|positive ion* go* to the cathode|positive ion* attracted to the cathode|positive ion* are attracted to the cathode|positive ion* is attracted to the cathode|cathode positive ion*|positive ion* to the negative electrode|positive ion* to negative electrode|positive ion* move* to the negative electrode|positive ion* go* to the negative electrode|positive ion* attracted to the negative electrode|positive ion* are attracted to the negative electrode|positive ion* is attracted to the negative electrode|negative electrode positive ion*"
+              ],
+              {
+                "terms": [
+                  "li+|li⁺|li+ ion*|li⁺ ion*|lithium ion*",
+                  "attract*|move*|go|goes|travel*",
+                  "cathode|negative"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "li+ to the anode|li+ to anode|li+ move* to the anode|li+ go* to the anode|li+ attracted to the anode|li+ are attracted to the anode|li+ is attracted to the anode|anode li+|li+ to the positive electrode|li+ to positive electrode|li+ move* to the positive electrode|li+ go* to the positive electrode|li+ attracted to the positive electrode|li+ are attracted to the positive electrode|li+ is attracted to the positive electrode|positive electrode li+|li⁺ to the anode|li⁺ to anode|li⁺ move* to the anode|li⁺ go* to the anode|li⁺ attracted to the anode|li⁺ are attracted to the anode|li⁺ is attracted to the anode|anode li⁺|li⁺ to the positive electrode|li⁺ to positive electrode|li⁺ move* to the positive electrode|li⁺ go* to the positive electrode|li⁺ attracted to the positive electrode|li⁺ are attracted to the positive electrode|li⁺ is attracted to the positive electrode|positive electrode li⁺|li+ ion* to the anode|li+ ion* to anode|li+ ion* move* to the anode|li+ ion* go* to the anode|li+ ion* attracted to the anode|li+ ion* are attracted to the anode|li+ ion* is attracted to the anode|anode li+ ion*|li+ ion* to the positive electrode|li+ ion* to positive electrode|li+ ion* move* to the positive electrode|li+ ion* go* to the positive electrode|li+ ion* attracted to the positive electrode|li+ ion* are attracted to the positive electrode|li+ ion* is attracted to the positive electrode|positive electrode li+ ion*|li⁺ ion* to the anode|li⁺ ion* to anode|li⁺ ion* move* to the anode|li⁺ ion* go* to the anode|li⁺ ion* attracted to the anode|li⁺ ion* are attracted to the anode|li⁺ ion* is attracted to the anode|anode li⁺ ion*|li⁺ ion* to the positive electrode|li⁺ ion* to positive electrode|li⁺ ion* move* to the positive electrode|li⁺ ion* go* to the positive electrode|li⁺ ion* attracted to the positive electrode|li⁺ ion* are attracted to the positive electrode|li⁺ ion* is attracted to the positive electrode|positive electrode li⁺ ion*|lithium ion* to the anode|lithium ion* to anode|lithium ion* move* to the anode|lithium ion* go* to the anode|lithium ion* attracted to the anode|lithium ion* are attracted to the anode|lithium ion* is attracted to the anode|anode lithium ion*|lithium ion* to the positive electrode|lithium ion* to positive electrode|lithium ion* move* to the positive electrode|lithium ion* go* to the positive electrode|lithium ion* attracted to the positive electrode|lithium ion* are attracted to the positive electrode|lithium ion* is attracted to the positive electrode|positive electrode lithium ion*"
+              ]
+            ]
+          },
+          {
+            "text": "Br⁻ ions are attracted to the anode",
+            "hint": "Where do the bromide ions go?",
+            "any": [
+              [
+                "br- to the anode|br- to anode|br- move* to the anode|br- go* to the anode|br- attracted to the anode|br- are attracted to the anode|br- is attracted to the anode|anode br-|br- to the positive electrode|br- to positive electrode|br- move* to the positive electrode|br- go* to the positive electrode|br- attracted to the positive electrode|br- are attracted to the positive electrode|br- is attracted to the positive electrode|positive electrode br-|br⁻ to the anode|br⁻ to anode|br⁻ move* to the anode|br⁻ go* to the anode|br⁻ attracted to the anode|br⁻ are attracted to the anode|br⁻ is attracted to the anode|anode br⁻|br⁻ to the positive electrode|br⁻ to positive electrode|br⁻ move* to the positive electrode|br⁻ go* to the positive electrode|br⁻ attracted to the positive electrode|br⁻ are attracted to the positive electrode|br⁻ is attracted to the positive electrode|positive electrode br⁻|br- ion* to the anode|br- ion* to anode|br- ion* move* to the anode|br- ion* go* to the anode|br- ion* attracted to the anode|br- ion* are attracted to the anode|br- ion* is attracted to the anode|anode br- ion*|br- ion* to the positive electrode|br- ion* to positive electrode|br- ion* move* to the positive electrode|br- ion* go* to the positive electrode|br- ion* attracted to the positive electrode|br- ion* are attracted to the positive electrode|br- ion* is attracted to the positive electrode|positive electrode br- ion*|br⁻ ion* to the anode|br⁻ ion* to anode|br⁻ ion* move* to the anode|br⁻ ion* go* to the anode|br⁻ ion* attracted to the anode|br⁻ ion* are attracted to the anode|br⁻ ion* is attracted to the anode|anode br⁻ ion*|br⁻ ion* to the positive electrode|br⁻ ion* to positive electrode|br⁻ ion* move* to the positive electrode|br⁻ ion* go* to the positive electrode|br⁻ ion* attracted to the positive electrode|br⁻ ion* are attracted to the positive electrode|br⁻ ion* is attracted to the positive electrode|positive electrode br⁻ ion*|bromide ion* to the anode|bromide ion* to anode|bromide ion* move* to the anode|bromide ion* go* to the anode|bromide ion* attracted to the anode|bromide ion* are attracted to the anode|bromide ion* is attracted to the anode|anode bromide ion*|bromide ion* to the positive electrode|bromide ion* to positive electrode|bromide ion* move* to the positive electrode|bromide ion* go* to the positive electrode|bromide ion* attracted to the positive electrode|bromide ion* are attracted to the positive electrode|bromide ion* is attracted to the positive electrode|positive electrode bromide ion*|negative ion* to the anode|negative ion* to anode|negative ion* move* to the anode|negative ion* go* to the anode|negative ion* attracted to the anode|negative ion* are attracted to the anode|negative ion* is attracted to the anode|anode negative ion*|negative ion* to the positive electrode|negative ion* to positive electrode|negative ion* move* to the positive electrode|negative ion* go* to the positive electrode|negative ion* attracted to the positive electrode|negative ion* are attracted to the positive electrode|negative ion* is attracted to the positive electrode|positive electrode negative ion*"
+              ],
+              {
+                "terms": [
+                  "br-|br⁻|br- ion*|br⁻ ion*|bromide ion*",
+                  "attract*|move*|go|goes|travel*",
+                  "anode|positive"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "br- to the cathode|br- to cathode|br- move* to the cathode|br- go* to the cathode|br- attracted to the cathode|br- are attracted to the cathode|br- is attracted to the cathode|cathode br-|br- to the negative electrode|br- to negative electrode|br- move* to the negative electrode|br- go* to the negative electrode|br- attracted to the negative electrode|br- are attracted to the negative electrode|br- is attracted to the negative electrode|negative electrode br-|br⁻ to the cathode|br⁻ to cathode|br⁻ move* to the cathode|br⁻ go* to the cathode|br⁻ attracted to the cathode|br⁻ are attracted to the cathode|br⁻ is attracted to the cathode|cathode br⁻|br⁻ to the negative electrode|br⁻ to negative electrode|br⁻ move* to the negative electrode|br⁻ go* to the negative electrode|br⁻ attracted to the negative electrode|br⁻ are attracted to the negative electrode|br⁻ is attracted to the negative electrode|negative electrode br⁻|br- ion* to the cathode|br- ion* to cathode|br- ion* move* to the cathode|br- ion* go* to the cathode|br- ion* attracted to the cathode|br- ion* are attracted to the cathode|br- ion* is attracted to the cathode|cathode br- ion*|br- ion* to the negative electrode|br- ion* to negative electrode|br- ion* move* to the negative electrode|br- ion* go* to the negative electrode|br- ion* attracted to the negative electrode|br- ion* are attracted to the negative electrode|br- ion* is attracted to the negative electrode|negative electrode br- ion*|br⁻ ion* to the cathode|br⁻ ion* to cathode|br⁻ ion* move* to the cathode|br⁻ ion* go* to the cathode|br⁻ ion* attracted to the cathode|br⁻ ion* are attracted to the cathode|br⁻ ion* is attracted to the cathode|cathode br⁻ ion*|br⁻ ion* to the negative electrode|br⁻ ion* to negative electrode|br⁻ ion* move* to the negative electrode|br⁻ ion* go* to the negative electrode|br⁻ ion* attracted to the negative electrode|br⁻ ion* are attracted to the negative electrode|br⁻ ion* is attracted to the negative electrode|negative electrode br⁻ ion*|bromide ion* to the cathode|bromide ion* to cathode|bromide ion* move* to the cathode|bromide ion* go* to the cathode|bromide ion* attracted to the cathode|bromide ion* are attracted to the cathode|bromide ion* is attracted to the cathode|cathode bromide ion*|bromide ion* to the negative electrode|bromide ion* to negative electrode|bromide ion* move* to the negative electrode|bromide ion* go* to the negative electrode|bromide ion* attracted to the negative electrode|bromide ion* are attracted to the negative electrode|bromide ion* is attracted to the negative electrode|negative electrode bromide ion*"
+              ]
+            ]
+          },
+          {
+            "text": "at the cathode Li⁺ ions gain electrons and form lithium metal",
+            "hint": "What forms at the cathode?",
+            "any": [
+              [
+                "lithium at the cathode|lithium at cathode|lithium on the cathode|lithium is produced at the cathode|lithium produced at the cathode|lithium forms at the cathode|lithium is formed at the cathode|lithium formed at the cathode|lithium is deposited on the cathode|lithium deposited on the cathode|lithium is released at the cathode|lithium will be produced at the cathode|lithium will form at the cathode|lithium is made at the cathode|lithium made at the cathode|cathode lithium|cathode is lithium|cathode produces lithium|cathode - lithium|lithium at the negative electrode|lithium at negative electrode|lithium on the negative electrode|lithium is produced at the negative electrode|lithium produced at the negative electrode|lithium forms at the negative electrode|lithium is formed at the negative electrode|lithium formed at the negative electrode|lithium is deposited on the negative electrode|lithium deposited on the negative electrode|lithium is released at the negative electrode|lithium will be produced at the negative electrode|lithium will form at the negative electrode|lithium is made at the negative electrode|lithium made at the negative electrode|negative electrode lithium|negative electrode is lithium|negative electrode produces lithium|negative electrode - lithium|lithium metal at the cathode|lithium metal at cathode|lithium metal on the cathode|lithium metal is produced at the cathode|lithium metal produced at the cathode|lithium metal forms at the cathode|lithium metal is formed at the cathode|lithium metal formed at the cathode|lithium metal is deposited on the cathode|lithium metal deposited on the cathode|lithium metal is released at the cathode|lithium metal will be produced at the cathode|lithium metal will form at the cathode|lithium metal is made at the cathode|lithium metal made at the cathode|cathode lithium metal|cathode is lithium metal|cathode produces lithium metal|cathode - lithium metal|lithium metal at the negative electrode|lithium metal at negative electrode|lithium metal on the negative electrode|lithium metal is produced at the negative electrode|lithium metal produced at the negative electrode|lithium metal forms at the negative electrode|lithium metal is formed at the negative electrode|lithium metal formed at the negative electrode|lithium metal is deposited on the negative electrode|lithium metal deposited on the negative electrode|lithium metal is released at the negative electrode|lithium metal will be produced at the negative electrode|lithium metal will form at the negative electrode|lithium metal is made at the negative electrode|lithium metal made at the negative electrode|negative electrode lithium metal|negative electrode is lithium metal|negative electrode produces lithium metal|negative electrode - lithium metal"
+              ],
+              [
+                "lithium ion*|li+|li⁺",
+                "gain*",
+                "electron*"
+              ],
+              {
+                "terms": [
+                  "cathode",
+                  "form*|produc*|make*|made|deposit*",
+                  "lithium"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "at the anode Br⁻ ions lose electrons and form bromine",
+            "hint": "What forms at the anode?",
+            "any": [
+              [
+                "bromine at the anode|bromine at anode|bromine on the anode|bromine is produced at the anode|bromine produced at the anode|bromine forms at the anode|bromine is formed at the anode|bromine formed at the anode|bromine is deposited on the anode|bromine deposited on the anode|bromine is released at the anode|bromine will be produced at the anode|bromine will form at the anode|bromine is made at the anode|bromine made at the anode|anode bromine|anode is bromine|anode produces bromine|anode - bromine|bromine at the positive electrode|bromine at positive electrode|bromine on the positive electrode|bromine is produced at the positive electrode|bromine produced at the positive electrode|bromine forms at the positive electrode|bromine is formed at the positive electrode|bromine formed at the positive electrode|bromine is deposited on the positive electrode|bromine deposited on the positive electrode|bromine is released at the positive electrode|bromine will be produced at the positive electrode|bromine will form at the positive electrode|bromine is made at the positive electrode|bromine made at the positive electrode|positive electrode bromine|positive electrode is bromine|positive electrode produces bromine|positive electrode - bromine|br2 at the anode|br2 at anode|br2 on the anode|br2 is produced at the anode|br2 produced at the anode|br2 forms at the anode|br2 is formed at the anode|br2 formed at the anode|br2 is deposited on the anode|br2 deposited on the anode|br2 is released at the anode|br2 will be produced at the anode|br2 will form at the anode|br2 is made at the anode|br2 made at the anode|anode br2|anode is br2|anode produces br2|anode - br2|br2 at the positive electrode|br2 at positive electrode|br2 on the positive electrode|br2 is produced at the positive electrode|br2 produced at the positive electrode|br2 forms at the positive electrode|br2 is formed at the positive electrode|br2 formed at the positive electrode|br2 is deposited on the positive electrode|br2 deposited on the positive electrode|br2 is released at the positive electrode|br2 will be produced at the positive electrode|br2 will form at the positive electrode|br2 is made at the positive electrode|br2 made at the positive electrode|positive electrode br2|positive electrode is br2|positive electrode produces br2|positive electrode - br2|br₂ at the anode|br₂ at anode|br₂ on the anode|br₂ is produced at the anode|br₂ produced at the anode|br₂ forms at the anode|br₂ is formed at the anode|br₂ formed at the anode|br₂ is deposited on the anode|br₂ deposited on the anode|br₂ is released at the anode|br₂ will be produced at the anode|br₂ will form at the anode|br₂ is made at the anode|br₂ made at the anode|anode br₂|anode is br₂|anode produces br₂|anode - br₂|br₂ at the positive electrode|br₂ at positive electrode|br₂ on the positive electrode|br₂ is produced at the positive electrode|br₂ produced at the positive electrode|br₂ forms at the positive electrode|br₂ is formed at the positive electrode|br₂ formed at the positive electrode|br₂ is deposited on the positive electrode|br₂ deposited on the positive electrode|br₂ is released at the positive electrode|br₂ will be produced at the positive electrode|br₂ will form at the positive electrode|br₂ is made at the positive electrode|br₂ made at the positive electrode|positive electrode br₂|positive electrode is br₂|positive electrode produces br₂|positive electrode - br₂"
+              ],
+              [
+                "bromide ion*|br-|br⁻",
+                "lose*|lost",
+                "electron*"
+              ],
+              {
+                "terms": [
+                  "anode",
+                  "form*|produc*|make*|made|given off|released",
+                  "bromine"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "the compound is decomposed into its elements",
+            "hint": "What happens to the compound overall?",
+            "any": [
+              [
+                "element*"
+              ],
+              [
+                "decompos*|broken down|break* down|split*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Lithium bromide is an ionic compound made of Li⁺ and Br⁻ ions. In the solid the ions are fixed in a lattice and cannot move, so it must be molten so that the ions are free to move and it can conduct. The graphite electrodes are inert and conduct electricity. The cathode is negative and the anode is positive. Li⁺ ions are attracted to the cathode, where they gain electrons and form lithium metal. Br⁻ ions are attracted to the anode, where they lose electrons and form bromine. The compound is decomposed into its elements.",
+        "tests": [
+          {
+            "answer": "In the solid the ions cannot move, so it must be molten so the ions are free to move. Li⁺ ions are attracted to the negative cathode and form lithium. Br⁻ ions are attracted to the positive anode and form bromine.",
+            "expect": 6
+          },
+          {
+            "answer": "Li⁺ ions go to the cathode and Br⁻ ions go to the anode. Lithium is made.",
+            "expect": 3
+          },
+          {
+            "answer": "Electricity goes through it.",
+            "expect": 0
+          },
+          {
+            "answer": "Lithium forms.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-process-of-electrolysis-q24",
@@ -660,7 +1486,135 @@
         "Level 1 (1 to 2 marks): states ions cannot move in the solid or can move when molten, with limited explanation.",
         "0 marks: nothing worthy of credit. Answers referring to moving electrons in ionic compounds do not gain credit for that point."
       ],
-      "explanation": "Conduction needs mobile charged particles. In ionic compounds these are ions, and they become mobile only once the lattice is broken up by melting or dissolving."
+      "explanation": "Conduction needs mobile charged particles. In ionic compounds these are ions, and they become mobile only once the lattice is broken up by melting or dissolving.",
+      "rubric": {
+        "points": [
+          {
+            "text": "ionic compounds have a giant lattice of positive and negative ions",
+            "hint": "Describe the structure.",
+            "any": [
+              [
+                "lattice|giant",
+                "ion*"
+              ]
+            ]
+          },
+          {
+            "text": "held by strong electrostatic forces of attraction in all directions",
+            "hint": "What holds the ions together?",
+            "any": [
+              [
+                "strong",
+                "electrostatic|attraction|force*|bond*"
+              ]
+            ]
+          },
+          {
+            "text": "in the solid the ions are fixed and can only vibrate, so they cannot carry charge",
+            "hint": "Why doesn't the solid conduct?",
+            "any": [
+              [
+                "solid",
+                "ion*",
+                "cannot|cant|not|fixed|held|unable|vibrate|locked"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons can move|electrons move|electrons are free|free electron*|delocalised electron*|electrons carry"
+              ]
+            ]
+          },
+          {
+            "text": "melting or dissolving breaks up the lattice (overcomes the forces)",
+            "hint": "What does melting or dissolving do to the structure?",
+            "any": [
+              [
+                "melt*|dissolv*|molten",
+                "break*|broken|overcom*|disrupt*|separat*"
+              ]
+            ]
+          },
+          {
+            "text": "the ions are then free to move",
+            "hint": "What can the ions do once molten or dissolved?",
+            "any": [
+              [
+                "ion*",
+                "free|move|mobile"
+              ],
+              [
+                "molten|melt*|dissolv*",
+                "they",
+                "free|move|mobile"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons can move|electrons move|electrons are free|free electron*|delocalised electron*|electrons carry"
+              ]
+            ]
+          },
+          {
+            "text": "moving charged ions carry the current",
+            "hint": "What do the moving ions do?",
+            "any": [
+              [
+                "ion*|charge*",
+                "carry|carries|carried|current|conduct*|flow"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons can move|electrons move|electrons are free|free electron*|delocalised electron*|electrons carry"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Ionic compounds have a giant lattice of positive and negative ions held together by strong electrostatic forces of attraction in all directions. In the solid the ions are fixed in place and can only vibrate, so they cannot carry charge. Melting or dissolving breaks up the lattice, so the ions are free to move. The moving charged ions carry the current, so the liquid or solution conducts electricity.",
+        "tests": [
+          {
+            "answer": "Ionic compounds are a giant lattice of ions held by strong electrostatic forces. In the solid the ions are fixed so cannot move. When melted or dissolved the lattice breaks up so the ions are free to move and carry the current.",
+            "expect": 4
+          },
+          {
+            "answer": "In the solid the ions cannot move. When molten they can move.",
+            "expect": 2
+          },
+          {
+            "answer": "Because they have free electrons when molten.",
+            "expect": 0
+          },
+          {
+            "answer": "Solids do not conduct.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-process-of-electrolysis-q25",

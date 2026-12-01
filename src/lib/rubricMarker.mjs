@@ -37,6 +37,10 @@ export function normalise(text) {
     .replace(/'/g, "")
     .replace(/[“”"]/g, " ")
     .replace(/[−–]/g, "-")
+    // read sub/superscripts as normal characters: H₂O = H2O, Cu²⁺ = Cu2+, CₙH₂ₙ₊₂ = CnH2n+2
+    .replace(/[₀-₉]/g, (c) => String(c.charCodeAt(0) - 0x2080))
+    .replace(/[⁰¹²³⁴-⁹]/g, (c) => ({ "⁰": "0", "¹": "1", "²": "2", "³": "3" })[c] ?? String(c.charCodeAt(0) - 0x2070))
+    .replace(/[ₙⁿ]/g, "n").replace(/[₊⁺]/g, "+").replace(/[₋⁻]/g, "-").replace(/ₓ/g, "x")
     .replace(/\bnon[\s-]+(?=[a-z])/g, "non")
     .replace(/[^a-z0-9.,%°\s→⁺⁻₀-₉⁰¹²³⁴⁵⁶⁷⁸⁹+-]/g, " ")
     .replace(/,(?!\d)/g, " , ")

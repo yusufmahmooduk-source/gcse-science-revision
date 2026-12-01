@@ -542,7 +542,67 @@
       "markScheme": [
         "1 mark each for any two: painting / greasing or oiling / electroplating"
       ],
-      "explanation": "These stop air and water reaching the iron."
+      "explanation": "These stop air and water reaching the iron.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "painting",
+            "hint": "Name a barrier method.",
+            "any": [
+              [
+                "paint*"
+              ]
+            ]
+          },
+          {
+            "text": "greasing or oiling",
+            "hint": "Name a barrier method.",
+            "any": [
+              [
+                "grease*|greasing|oil*"
+              ]
+            ]
+          },
+          {
+            "text": "electroplating",
+            "hint": "Name a barrier method.",
+            "any": [
+              [
+                "electroplat*|plating|plated|chrome plat*|tin plat*"
+              ]
+            ]
+          },
+          {
+            "text": "plastic coating",
+            "hint": "Name a barrier method.",
+            "any": [
+              [
+                "plastic|polymer coat*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Painting and greasing.",
+        "tests": [
+          {
+            "answer": "Painting and greasing.",
+            "expect": 2
+          },
+          {
+            "answer": "oiling, electroplating",
+            "expect": 2
+          },
+          {
+            "answer": "Sacrificial protection, painting",
+            "expect": 1
+          },
+          {
+            "answer": "Keeping it dry and using magnesium",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-corrosion-q16",
@@ -559,7 +619,42 @@
       "markScheme": [
         "1 mark: hydrated iron(III) oxide"
       ],
-      "explanation": "Rust forms when iron reacts with oxygen and water."
+      "explanation": "Rust forms when iron reacts with oxygen and water.",
+      "rubric": {
+        "points": [
+          {
+            "text": "hydrated iron(III) oxide",
+            "hint": "Give the full chemical name, including the oxidation state or whether water is present.",
+            "any": [
+              [
+                "hydrated iron* oxide|hydrated iron iii oxide|hydrated iron 3 oxide"
+              ],
+              [
+                "iron iii oxide|iron 3 oxide|fe2o3|fe₂o₃"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Hydrated iron(III) oxide.",
+        "tests": [
+          {
+            "answer": "Hydrated iron(III) oxide",
+            "expect": 1
+          },
+          {
+            "answer": "iron(III) oxide",
+            "expect": 1
+          },
+          {
+            "answer": "iron oxide",
+            "expect": 0
+          },
+          {
+            "answer": "Iron chloride",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-corrosion-q17",
@@ -580,7 +675,48 @@
       "markScheme": [
         "1 mark: to absorb water (vapour) so the air is dry"
       ],
-      "explanation": "This tests whether iron rusts with air but no water."
+      "explanation": "This tests whether iron rusts with air but no water.",
+      "rubric": {
+        "points": [
+          {
+            "text": "to absorb water (vapour) so the air is dry",
+            "hint": "What does anhydrous calcium chloride remove from the air?",
+            "any": [
+              [
+                "absorb*|remove*|take* in|take* up|soak* up|dry|dries|drying|dehydrat*",
+                "water|moisture|vapour|vapor|humid*"
+              ],
+              [
+                "drying agent|desiccant|dry the air|keeps the air dry|air is dry|air dry|dry air"
+              ]
+            ],
+            "reject": [
+              [
+                "absorb* oxygen|remove* oxygen|absorb* the oxygen|remove* the air|absorb* air|absorb* the air"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It absorbs water vapour from the air, so the air in the tube is dry.",
+        "tests": [
+          {
+            "answer": "It absorbs water vapour from the air, so the air in the tube is dry.",
+            "expect": 1
+          },
+          {
+            "answer": "It is a drying agent.",
+            "expect": 1
+          },
+          {
+            "answer": "To absorb oxygen",
+            "expect": 0
+          },
+          {
+            "answer": "To make it react.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-corrosion-q18",
@@ -599,7 +735,55 @@
         "1 mark: paint acts as a barrier",
         "1 mark: stopping oxygen (air) and water reaching the iron"
       ],
-      "explanation": "Both air and water are needed for rusting, so removing contact with either stops it."
+      "explanation": "Both air and water are needed for rusting, so removing contact with either stops it.",
+      "rubric": {
+        "points": [
+          {
+            "text": "paint acts as a barrier",
+            "hint": "What does the layer of paint act as?",
+            "any": [
+              [
+                "barrier|coat*|layer|seal*"
+              ]
+            ]
+          },
+          {
+            "text": "stopping oxygen (air) and water reaching the iron",
+            "hint": "Name both of the things that are kept away from the iron.",
+            "any": [
+              [
+                "stop*|prevent*|keep* out|keeps|block*|reach*|contact|away|out",
+                "oxygen|air",
+                "water|moisture|rain"
+              ],
+              [
+                "not|doesnt|dont|wont|never|cannot|cant|isnt|without|no",
+                "oxygen|air",
+                "water|moisture|rain"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The paint acts as a barrier, stopping oxygen and water from reaching the iron in the steel.",
+        "tests": [
+          {
+            "answer": "The paint acts as a barrier, stopping oxygen and water from reaching the iron in the steel.",
+            "expect": 2
+          },
+          {
+            "answer": "Paint is a barrier.",
+            "expect": 1
+          },
+          {
+            "answer": "It stops water getting to the bridge.",
+            "expect": 0
+          },
+          {
+            "answer": "The paint makes it look nice.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-corrosion-q19",
@@ -620,7 +804,92 @@
         "1 mark: zinc is more reactive than iron",
         "1 mark: so if scratched, zinc reacts/corrodes (is oxidised) instead of the iron (sacrificial protection)"
       ],
-      "explanation": "Galvanising combines a barrier with sacrificial protection."
+      "explanation": "Galvanising combines a barrier with sacrificial protection.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the zinc coating acts as a barrier to air and water",
+            "hint": "What does the coating do while it is intact?",
+            "any": [
+              [
+                "barrier"
+              ],
+              [
+                "coat*|layer",
+                "air|oxygen|water|moisture",
+                "stop*|prevent*|keep*|block*|reach*"
+              ]
+            ]
+          },
+          {
+            "text": "zinc is more reactive than iron",
+            "hint": "Compare the reactivity of zinc and iron.",
+            "any": [
+              {
+                "terms": [
+                  "zinc|zn",
+                  "more reactive|higher in the reactivity series|higher up the reactivity series|above iron"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "iron|fe|steel",
+                  "less reactive|lower in the reactivity series|below zinc",
+                  "zinc|zn"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "iron is more reactive|zinc is less reactive|steel is more reactive"
+              ]
+            ]
+          },
+          {
+            "text": "so if scratched, zinc reacts/corrodes (is oxidised) instead of the iron (sacrificial protection)",
+            "hint": "What happens to the zinc, rather than the iron, when the coating is scratched?",
+            "any": [
+              [
+                "zinc|zn|it",
+                "corrod*|oxidis*|oxidiz*|react*|lose* electrons|rust*",
+                "instead|in preference|rather than|first|before"
+              ],
+              [
+                "sacrificial"
+              ]
+            ],
+            "reject": [
+              [
+                "iron corrodes instead|iron is oxidised instead|iron reacts instead|iron rusts instead"
+              ],
+              [
+                "iron is more reactive|zinc is less reactive|steel is more reactive"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The zinc coating acts as a barrier that stops air and water reaching the iron. Zinc is more reactive than iron, so if the coating is scratched the zinc corrodes (is oxidised) instead of the iron. This is sacrificial protection.",
+        "tests": [
+          {
+            "answer": "The zinc coating acts as a barrier that stops air and water reaching the iron. Zinc is more reactive than iron, so if the coating is scratched the zinc corrodes (is oxidised) instead of the iron. This is sacrificial protection.",
+            "expect": 3
+          },
+          {
+            "answer": "Zinc is more reactive than iron.",
+            "expect": 1
+          },
+          {
+            "answer": "Zinc is less reactive than iron so it corrodes instead.",
+            "expect": 0
+          },
+          {
+            "answer": "Zinc is stronger than iron.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-corrosion-q20",
@@ -640,7 +909,73 @@
         "1 mark: magnesium is more reactive so it loses electrons more easily than iron",
         "1 mark: magnesium is oxidised instead of iron, so the iron does not lose electrons / corrode"
       ],
-      "explanation": "Mg → Mg²⁺ + 2e⁻ happens in preference to Fe → Fe²⁺ + 2e⁻."
+      "explanation": "Mg → Mg²⁺ + 2e⁻ happens in preference to Fe → Fe²⁺ + 2e⁻.",
+      "rubric": {
+        "points": [
+          {
+            "text": "magnesium is more reactive so it loses electrons more easily than iron",
+            "hint": "Compare how easily magnesium and iron lose electrons.",
+            "any": [
+              [
+                "magnesium|mg|it",
+                "lose*|give* up|give* away|donate*",
+                "electron*",
+                "more easily|easily|readily|more readily|first|than iron|instead"
+              ],
+              [
+                "magnesium|mg",
+                "more reactive",
+                "electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "magnesium gains electrons|magnesium gain electrons|mg gains electrons"
+              ]
+            ]
+          },
+          {
+            "text": "magnesium is oxidised instead of iron, so the iron does not lose electrons / corrode",
+            "hint": "Which metal is oxidised, and what happens to the iron as a result?",
+            "any": [
+              [
+                "magnesium|mg|it",
+                "oxidis*|oxidiz*|corrod*|lose* electrons|loses electrons|react*",
+                "instead|rather than|in preference|sacrific*"
+              ],
+              [
+                "iron|fe|steel|pipe*",
+                "not|doesnt|dont|wont|never|cannot|cant|isnt|without|no",
+                "lose|lost|oxidis*|oxidiz*|corrode*|rust*"
+              ]
+            ],
+            "reject": [
+              [
+                "iron loses electrons instead|iron is oxidised instead|magnesium gains electrons|magnesium is reduced"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Magnesium is more reactive than iron, so it loses electrons more easily than iron does (Mg → Mg²⁺ + 2e⁻). Magnesium is oxidised instead of the iron, so the iron does not lose electrons and does not corrode.",
+        "tests": [
+          {
+            "answer": "Magnesium is more reactive than iron, so it loses electrons more easily than iron does (Mg → Mg²⁺ + 2e⁻). Magnesium is oxidised instead of the iron, so the iron does not lose electrons and does not corrode.",
+            "expect": 2
+          },
+          {
+            "answer": "Magnesium is oxidised instead of iron.",
+            "expect": 1
+          },
+          {
+            "answer": "Magnesium gains electrons so it is reduced.",
+            "expect": 0
+          },
+          {
+            "answer": "Magnesium is stronger than steel.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-corrosion-q21",
@@ -659,7 +994,77 @@
         "1 mark: the barrier is broken so iron is exposed to air and water",
         "1 mark: tin is less reactive than iron so does not give sacrificial protection"
       ],
-      "explanation": "Tin protects only as a barrier."
+      "explanation": "Tin protects only as a barrier.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the barrier is broken so iron is exposed to air and water",
+            "hint": "What can now reach the steel?",
+            "any": [
+              [
+                "iron|steel|metal",
+                "expos*|contact|reach*|get to|gets to",
+                "air|oxygen|water|moisture"
+              ],
+              [
+                "air|oxygen",
+                "water|moisture",
+                "reach*|get to|contact|expos*"
+              ]
+            ]
+          },
+          {
+            "text": "tin is less reactive than iron so does not give sacrificial protection",
+            "hint": "Compare the reactivity of tin and iron.",
+            "any": [
+              {
+                "terms": [
+                  "tin|sn",
+                  "less reactive|lower in the reactivity series|below iron"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "iron|fe|steel",
+                  "more reactive",
+                  "tin|sn"
+                ],
+                "ordered": true
+              },
+              [
+                "tin|sn",
+                "not|no|doesnt|cant|cannot|wont",
+                "sacrific*"
+              ]
+            ],
+            "reject": [
+              [
+                "tin is more reactive|iron is less reactive|steel is less reactive"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "When the coating is broken, the iron in the steel is exposed to air and water. Tin is less reactive than iron, so it does not give sacrificial protection, and the iron rusts.",
+        "tests": [
+          {
+            "answer": "When the coating is broken, the iron in the steel is exposed to air and water. Tin is less reactive than iron, so it does not give sacrificial protection, and the iron rusts.",
+            "expect": 2
+          },
+          {
+            "answer": "The steel is exposed to air and water.",
+            "expect": 1
+          },
+          {
+            "answer": "Tin is more reactive than iron so it does not protect it.",
+            "expect": 0
+          },
+          {
+            "answer": "The can gets damaged.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-corrosion-q22",
@@ -679,7 +1084,56 @@
         "1 mark: rust is weak and flakes off, exposing fresh iron to further rusting",
         "1 mark: aluminium oxide forms a tough layer that stays on and protects the metal from further corrosion"
       ],
-      "explanation": "The difference is whether the corrosion product protects or falls away."
+      "explanation": "The difference is whether the corrosion product protects or falls away.",
+      "rubric": {
+        "points": [
+          {
+            "text": "rust is weak and flakes off, exposing fresh iron to further rusting",
+            "hint": "What happens to the layer of rust, and what does that mean for the iron underneath?",
+            "any": [
+              [
+                "flak*|crumbl*|fall* off|peel*|break* off|come* off|comes away",
+                "expos*|fresh|underneath|new iron|more iron|further|below|beneath|more rust*|continu*|again"
+              ]
+            ]
+          },
+          {
+            "text": "aluminium oxide forms a tough layer that stays on and protects the metal from further corrosion",
+            "hint": "What does the corrosion product on aluminium do?",
+            "any": [
+              [
+                "alumin*|oxide",
+                "layer|coat*|film",
+                "protect*|stop*|prevent*|barrier|stay*|stick*|tough|impermeable|seal*|further"
+              ]
+            ],
+            "reject": [
+              [
+                "aluminium is unreactive|aluminium is not reactive|aluminium is less reactive|aluminium does not react|aluminium doesnt react|aluminium does not corrode at all"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Rust is weak and flakes off, which exposes fresh iron underneath to further rusting, so eventually all the iron rusts. Aluminium forms a tough layer of aluminium oxide that stays on the surface and protects the metal from further corrosion.",
+        "tests": [
+          {
+            "answer": "Rust is weak and flakes off, which exposes fresh iron underneath to further rusting, so eventually all the iron rusts. Aluminium forms a tough layer of aluminium oxide that stays on the surface and protects the metal from further corrosion.",
+            "expect": 2
+          },
+          {
+            "answer": "Aluminium has a protective oxide layer.",
+            "expect": 1
+          },
+          {
+            "answer": "Aluminium is unreactive so it does not corrode.",
+            "expect": 0
+          },
+          {
+            "answer": "Iron is weaker than aluminium.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-corrosion-q23",
@@ -694,7 +1148,180 @@
         "Level 2 (3 to 4 marks): at least two set-ups described with some reasons and some results.",
         "Level 1 (1 to 2 marks): simple description, for example 'put a nail in water and see if it rusts'."
       ],
-      "explanation": "Each tube removes one factor; comparing them with the control shows which factors are needed."
+      "explanation": "Each tube removes one factor; comparing them with the control shows which factors are needed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Iron nails placed in test tubes",
+            "hint": "Describe the basic set-up.",
+            "any": [
+              [
+                "nail*|iron",
+                "tube*|beaker*|jar*|water"
+              ]
+            ]
+          },
+          {
+            "text": "Tube 1: nail in tap water open to air (control)",
+            "hint": "Describe the tube with both air and water.",
+            "any": [
+              [
+                "nail*|iron",
+                "water",
+                "air|open|exposed|uncovered|control"
+              ],
+              [
+                "control",
+                "air|water"
+              ]
+            ]
+          },
+          {
+            "text": "Tube 2: boiled water (boiling removes dissolved air)",
+            "hint": "How is air removed from the water?",
+            "any": [
+              [
+                "boil*",
+                "remov*|drive* out|get rid|no air|no oxygen|dissolved|without air"
+              ]
+            ]
+          },
+          {
+            "text": "A layer of oil on top stops air dissolving back into the water",
+            "hint": "How is air kept out of the boiled water?",
+            "any": [
+              [
+                "oil",
+                "air|oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "Tube 3: anhydrous calcium chloride absorbs water; tube sealed with a bung",
+            "hint": "How is water removed from the third tube?",
+            "any": [
+              [
+                "calcium chloride|drying agent|desiccant|silica gel",
+                "absorb*|remov*|dry|dries|soak*|take*"
+              ]
+            ]
+          },
+          {
+            "text": "Result: the nail in tap water open to air rusts",
+            "hint": "Say which nail rusts.",
+            "any": [
+              [
+                "rust*",
+                "only|control|first|tube 1|tube a|both air and water|air and water|water and air|oxygen and water"
+              ]
+            ]
+          },
+          {
+            "text": "No rust in the boiled water tube, showing air is needed",
+            "hint": "Give the result for the tube without air.",
+            "any": [
+              [
+                "boil*|oil|without air|no air|without oxygen|no oxygen|tube 2|tube b",
+                "not|doesnt|dont|wont|never|cannot|cant|isnt|without|no|didnt",
+                "rust*"
+              ]
+            ]
+          },
+          {
+            "text": "No rust in the calcium chloride tube, showing water is needed",
+            "hint": "Give the result for the tube without water.",
+            "any": [
+              [
+                "calcium chloride|dry|without water|no water|drying|tube 3|tube c",
+                "not|doesnt|dont|wont|never|cannot|cant|isnt|without|no|didnt",
+                "rust*"
+              ]
+            ]
+          },
+          {
+            "text": "Conclusion: both air and water are needed",
+            "hint": "State what the results show.",
+            "any": [
+              [
+                "both|air and water|water and air|oxygen and water|water and oxygen",
+                "need*|necessary|required|essential"
+              ]
+            ]
+          },
+          {
+            "text": "Control variables: identical nails, same time, same temperature; leave for about a week",
+            "hint": "How would you make it a fair test?",
+            "any": [
+              [
+                "same|identical|control variable*",
+                "nail*|time|temperature|size|mass|type|length|room"
+              ],
+              [
+                "leave|left",
+                "week|days"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 8,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              4,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Set up three test tubes, each containing an identical iron nail. In tube 1, put the nail in tap water with the tube open to the air; this is the control. In tube 2, put the nail in water that has been boiled, because boiling removes the dissolved air, and add a layer of oil on top to stop air dissolving back into the water. In tube 3, put the nail with anhydrous calcium chloride, which absorbs water so the air is dry, and seal the tube with a bung. Keep the tubes at the same temperature and leave them for about a week. Only the nail in tube 1 rusts, because it has air and water. The nail in the boiled water does not rust, which shows that air is needed. The nail with calcium chloride does not rust, which shows that water is needed. So both air and water are needed for iron to rust.",
+        "tests": [
+          {
+            "answer": "Set up three test tubes, each containing an identical iron nail. In tube 1, put the nail in tap water with the tube open to the air; this is the control. In tube 2, put the nail in water that has been boiled, because boiling removes the dissolved air, and add a layer of oil on top to stop air dissolving back into the water. In tube 3, put the nail with anhydrous calcium chloride, which absorbs water so the air is dry, and seal the tube with a bung. Keep the tubes at the same temperature and leave them for about a week. Only the nail in tube 1 rusts, because it has air and water. The nail in the boiled water does not rust, which shows that air is needed. The nail with calcium chloride does not rust, which shows that water is needed. So both air and water are needed for iron to rust.",
+            "expect": 6
+          },
+          {
+            "answer": "Put a nail in boiled water with oil on top so there is no air. Put another nail with calcium chloride to dry the air. Neither nail rusts.",
+            "expect": 3
+          },
+          {
+            "answer": "Put a nail in water and see if it rusts.",
+            "expect": 1
+          },
+          {
+            "answer": "Leave some iron outside and see what happens.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-corrosion-q24",
@@ -708,7 +1335,150 @@
         "Level 2 (3 to 4 marks): clear comparison including the barrier idea and sacrificial protection explained using reactivity.",
         "Level 1 (1 to 2 marks): simple description of one or both methods."
       ],
-      "explanation": "The key difference is what happens when the coating is damaged."
+      "explanation": "The key difference is what happens when the coating is damaged.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both act as barriers to air and water",
+            "hint": "What do both methods have in common?",
+            "any": [
+              [
+                "both|each|either",
+                "barrier|air|oxygen|water"
+              ],
+              [
+                "barrier",
+                "air|oxygen|water|moisture"
+              ]
+            ]
+          },
+          {
+            "text": "Painting is cheap, easy to reapply and can be coloured",
+            "hint": "Give an advantage of painting.",
+            "any": [
+              [
+                "paint*",
+                "cheap*|easy|easily|colour*|color*|reappl*|repaint*|less expensive|low cost|decorat*"
+              ]
+            ]
+          },
+          {
+            "text": "If paint is scratched the iron is exposed and rusts",
+            "hint": "What happens when the paint is damaged?",
+            "any": [
+              [
+                "paint*",
+                "scratch*|chip*|damag*|crack*|peel*|broken|wear*",
+                "rust*|expos*|corrod*"
+              ]
+            ]
+          },
+          {
+            "text": "Galvanising coats with zinc, which is more reactive than iron",
+            "hint": "Compare the reactivity of zinc and iron.",
+            "any": [
+              {
+                "terms": [
+                  "zinc|zn",
+                  "more reactive|higher in the reactivity series|higher up the reactivity series|above iron"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "iron|fe|steel",
+                  "less reactive|lower in the reactivity series|below zinc",
+                  "zinc|zn"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "iron is more reactive|zinc is less reactive|steel is more reactive"
+              ]
+            ]
+          },
+          {
+            "text": "Zinc gives sacrificial protection even when scratched (zinc is oxidised instead of iron)",
+            "hint": "What happens to the zinc when a galvanised gate is scratched?",
+            "any": [
+              [
+                "zinc|zn|it",
+                "corrod*|oxidis*|oxidiz*|react*|lose* electrons",
+                "instead|rather than|in preference|first"
+              ],
+              [
+                "sacrificial"
+              ]
+            ],
+            "reject": [
+              [
+                "iron corrodes instead|iron is oxidised instead"
+              ],
+              [
+                "iron is more reactive|zinc is less reactive|steel is more reactive"
+              ]
+            ]
+          },
+          {
+            "text": "Galvanising is more expensive initially but longer lasting; the zinc is eventually used up",
+            "hint": "Compare the cost and lifetime of the two methods.",
+            "any": [
+              [
+                "galvanis*|galvaniz*|zinc",
+                "expensive|cost*|longer|last*|durable|years|used up"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              4,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Both painting and galvanising act as a barrier that keeps air and water away from the iron. Painting is cheap, easy to reapply and the gates can be coloured, but if the paint is scratched the iron is exposed and rusts. Galvanising coats the gate with zinc, which is more reactive than iron. So even if the coating is scratched, the zinc is oxidised instead of the iron, which is sacrificial protection. Galvanising is more expensive at first but lasts longer, although the zinc is eventually used up.",
+        "tests": [
+          {
+            "answer": "Both painting and galvanising act as a barrier that keeps air and water away from the iron. Painting is cheap, easy to reapply and the gates can be coloured, but if the paint is scratched the iron is exposed and rusts. Galvanising coats the gate with zinc, which is more reactive than iron. So even if the coating is scratched, the zinc is oxidised instead of the iron, which is sacrificial protection. Galvanising is more expensive at first but lasts longer, although the zinc is eventually used up.",
+            "expect": 4
+          },
+          {
+            "answer": "Painting is cheap. Galvanising is more expensive but lasts longer.",
+            "expect": 2
+          },
+          {
+            "answer": "Both are barriers. Zinc is more reactive than iron so the zinc corrodes instead of the iron.",
+            "expect": 3
+          },
+          {
+            "answer": "Both stop the gate from going rusty.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-corrosion-q25",
@@ -729,7 +1499,36 @@
       "markScheme": [
         "1 mark: for example chromium-plated taps / tin-plated food cans / silver-plated cutlery"
       ],
-      "explanation": "Electroplating gives a thin coating of a metal that resists corrosion."
+      "explanation": "Electroplating gives a thin coating of a metal that resists corrosion.",
+      "rubric": {
+        "firstN": 1,
+        "points": [
+          {
+            "text": "for example chromium-plated taps / tin-plated food cans / silver-plated cutlery",
+            "hint": "Name an everyday object with a thin metal coating.",
+            "any": [
+              [
+                "tap*|can|tin can*|food can*|cutlery|handlebar*|bumper*|jewellery|jewelry|knives|forks|spoons|trophy|trophies|wheel*|ring*|necklace*|kettle*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Chromium-plated taps.",
+        "tests": [
+          {
+            "answer": "Taps",
+            "expect": 1
+          },
+          {
+            "answer": "tin-plated food cans",
+            "expect": 1
+          },
+          {
+            "answer": "A bridge",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-corrosion-q26",
@@ -766,7 +1565,72 @@
         "1 mark: copper is less reactive than iron",
         "1 mark: so iron would be oxidised/corrode (faster) instead of copper"
       ],
-      "explanation": "Sacrificial protection only works with a more reactive metal such as zinc or magnesium."
+      "explanation": "Sacrificial protection only works with a more reactive metal such as zinc or magnesium.",
+      "rubric": {
+        "points": [
+          {
+            "text": "copper is less reactive than iron",
+            "hint": "Compare the reactivity of copper and iron.",
+            "any": [
+              {
+                "terms": [
+                  "copper|cu",
+                  "less reactive|lower in the reactivity series|below iron"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "iron|fe",
+                  "more reactive",
+                  "copper|cu"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "copper is more reactive|iron is less reactive"
+              ]
+            ]
+          },
+          {
+            "text": "so iron would be oxidised/corrode (faster) instead of copper",
+            "hint": "Which metal would be oxidised?",
+            "any": [
+              [
+                "iron|fe|boat|hull|steel",
+                "corrod*|oxidis*|oxidiz*|rust*|lose* electrons|react*",
+                "instead|rather than|in preference|first|faster|more|still|anyway"
+              ]
+            ],
+            "reject": [
+              [
+                "copper is more reactive|iron is less reactive|copper corrodes instead|copper would corrode instead"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Copper is less reactive than iron, so it cannot give sacrificial protection. The iron would be oxidised (corrode) instead of the copper, and might even rust faster.",
+        "tests": [
+          {
+            "answer": "Copper is less reactive than iron, so it cannot give sacrificial protection. The iron would be oxidised (corrode) instead of the copper, and might even rust faster.",
+            "expect": 2
+          },
+          {
+            "answer": "Copper is less reactive than iron.",
+            "expect": 1
+          },
+          {
+            "answer": "Copper is more reactive than iron so the iron would still rust.",
+            "expect": 0
+          },
+          {
+            "answer": "Copper is too expensive.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-corrosion-q28",

@@ -586,7 +586,48 @@
       "markScheme": [
         "1 mark: the object is stationary / not moving"
       ],
-      "explanation": "No change in distance means no movement."
+      "explanation": "No change in distance means no movement.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the object is stationary / not moving",
+            "hint": "Say what the object is doing.",
+            "any": [
+              [
+                "stationary|not moving|at rest|still|stopped|speed is zero|zero speed|speed of zero|no speed|isnt moving|doesnt move|does not move|has stopped|not move"
+              ]
+            ],
+            "reject": [
+              [
+                "constant speed|steady speed|constant velocity|moving at a constant|moving slowly"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The object is stationary.",
+        "tests": [
+          {
+            "answer": "The object is stationary.",
+            "expect": 1
+          },
+          {
+            "answer": "It is not moving.",
+            "expect": 1
+          },
+          {
+            "answer": "It is moving at a constant speed.",
+            "expect": 0
+          },
+          {
+            "answer": "It is flat.",
+            "expect": 0
+          },
+          {
+            "answer": "at rest",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p5-distance-time-graphs-q18",
@@ -604,7 +645,71 @@
         "1 mark: find the gradient of the line",
         "1 mark: gradient = change in distance ÷ change in time (using two points on the line)"
       ],
-      "explanation": "Speed is the gradient of a distance–time graph."
+      "explanation": "Speed is the gradient of a distance–time graph.",
+      "rubric": {
+        "points": [
+          {
+            "text": "find the gradient of the line",
+            "hint": "Name the feature of the graph that gives speed.",
+            "any": [
+              [
+                "gradient|slope"
+              ]
+            ]
+          },
+          {
+            "text": "gradient = change in distance ÷ change in time (using two points on the line)",
+            "hint": "Say how that feature is calculated.",
+            "any": [
+              {
+                "terms": [
+                  "change in distance|distance|change in y|rise|y",
+                  "divided by|over",
+                  "change in time|time|run|x"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "time|change in time|x",
+                  "divided by|over",
+                  "distance|change in distance|y"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Find the gradient of the line. Gradient = change in distance ÷ change in time, using two points on the line.",
+        "tests": [
+          {
+            "answer": "Find the gradient of the line. Gradient = change in distance ÷ change in time, using two points on the line.",
+            "expect": 2
+          },
+          {
+            "answer": "Find the gradient.",
+            "expect": 1
+          },
+          {
+            "answer": "Speed = distance ÷ time",
+            "expect": 1
+          },
+          {
+            "answer": "Read the speed off the graph.",
+            "expect": 0
+          },
+          {
+            "answer": "Find the gradient by doing time ÷ distance.",
+            "expect": 1
+          },
+          {
+            "answer": "Find the area under the line.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-distance-time-graphs-q19",
@@ -623,7 +728,67 @@
         "1 mark: gradient increases",
         "1 mark: so the speed is increasing / the object is accelerating"
       ],
-      "explanation": "The gradient is the speed, so an increasing gradient means increasing speed."
+      "explanation": "The gradient is the speed, so an increasing gradient means increasing speed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "gradient increases",
+            "hint": "Say what happens to the gradient.",
+            "any": [
+              [
+                "gradient|slope",
+                "increas*|steeper|bigger|larger|greater|getting higher"
+              ]
+            ],
+            "reject": [
+              [
+                "gradient decreases|gradient is decreasing|slope decreases"
+              ]
+            ]
+          },
+          {
+            "text": "so the speed is increasing / the object is accelerating",
+            "hint": "Say what this means for the motion.",
+            "any": [
+              [
+                "speed|velocity",
+                "increas*|faster|goes up|rising|getting bigger"
+              ],
+              [
+                "accelerat*|speeding up|speeds up|getting faster|gets faster"
+              ]
+            ],
+            "reject": [
+              [
+                "decelerat*|slowing|slows down|speed decreases|speed is decreasing|constant speed"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The gradient increases, so the speed is increasing: the object is accelerating.",
+        "tests": [
+          {
+            "answer": "The gradient increases, so the speed is increasing: the object is accelerating.",
+            "expect": 2
+          },
+          {
+            "answer": "It is accelerating.",
+            "expect": 1
+          },
+          {
+            "answer": "The gradient increases so the speed increases.",
+            "expect": 2
+          },
+          {
+            "answer": "It is going up.",
+            "expect": 0
+          },
+          {
+            "answer": "It is slowing down.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-distance-time-graphs-q20",
@@ -667,7 +832,73 @@
         "1 mark: so constant speed",
         "1 mark: speed = 2.4 ÷ 6 = 0.4 m/s"
       ],
-      "explanation": "Equal distances (0.8 m) in equal times (2 s) means a constant speed of 0.4 m/s."
+      "explanation": "Equal distances (0.8 m) in equal times (2 s) means a constant speed of 0.4 m/s.",
+      "rubric": {
+        "points": [
+          {
+            "text": "straight line through the origin",
+            "hint": "Describe the shape of the line and where it starts.",
+            "any": [
+              [
+                "straight",
+                "origin|0,0|0 , 0|zero|through 0|0 0"
+              ]
+            ]
+          },
+          {
+            "text": "so constant speed",
+            "hint": "Say what the shape tells you about the speed.",
+            "any": [
+              [
+                "constant|steady|uniform|same",
+                "speed|velocity"
+              ]
+            ],
+            "reject": [
+              [
+                "is accelerating|it accelerates|speeding up|speeds up|increasing speed|speed increases"
+              ]
+            ]
+          },
+          {
+            "text": "speed = 2.4 ÷ 6 = 0.4 m/s",
+            "hint": "Calculate the speed from the data.",
+            "any": [
+              [
+                "0.4"
+              ]
+            ],
+            "reject": [
+              [
+                "2.5"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The graph is a straight line through the origin, so the toy car moves at a constant speed. Speed = 2.4 ÷ 6 = 0.4 m/s.",
+        "tests": [
+          {
+            "answer": "The graph is a straight line through the origin, so the toy car moves at a constant speed. Speed = 2.4 ÷ 6 = 0.4 m/s.",
+            "expect": 3
+          },
+          {
+            "answer": "It is a straight line.",
+            "expect": 0
+          },
+          {
+            "answer": "Straight line through the origin. Speed = 0.4 m/s.",
+            "expect": 2
+          },
+          {
+            "answer": "It is a curve. Speed = 6 ÷ 2.4 = 2.5 m/s.",
+            "expect": 0
+          },
+          {
+            "answer": "A straight line through the origin, so a constant speed.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p5-distance-time-graphs-q21",
@@ -687,7 +918,95 @@
       "markScheme": [
         "1 mark each for any two: time on x-axis and distance on y-axis; label axes with quantity and unit; choose a scale using more than half the grid; plot points accurately; draw a line of best fit (straight or smooth curve)"
       ],
-      "explanation": "Good graph-drawing technique is assessed in AQA exams."
+      "explanation": "Good graph-drawing technique is assessed in AQA exams.",
+      "rubric": {
+        "points": [
+          {
+            "text": "time on x-axis and distance on y-axis",
+            "hint": "Think about which variable goes on which axis.",
+            "any": [
+              [
+                "time",
+                "x|horizontal|bottom|x-axis"
+              ],
+              [
+                "distance",
+                "y|vertical|side|y-axis"
+              ]
+            ]
+          },
+          {
+            "text": "label axes with quantity and unit",
+            "hint": "Think about what is written on the axes.",
+            "any": [
+              [
+                "label*",
+                "axes|axis|unit*|quantit*"
+              ],
+              [
+                "units",
+                "axes|axis"
+              ]
+            ]
+          },
+          {
+            "text": "choose a scale using more than half the grid",
+            "hint": "Think about how the axes are numbered.",
+            "any": [
+              [
+                "scale"
+              ],
+              [
+                "half",
+                "grid|paper"
+              ]
+            ]
+          },
+          {
+            "text": "plot points accurately",
+            "hint": "Think about how the points are marked.",
+            "any": [
+              [
+                "plot*|mark*",
+                "accurate*|carefully|precise*|correctly|crosses|small|neat*"
+              ]
+            ]
+          },
+          {
+            "text": "draw a line of best fit (straight or smooth curve)",
+            "hint": "Think about the line through the points.",
+            "any": [
+              [
+                "best fit|smooth curve|smooth line|ruler"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Label the axes with the quantity and unit. Draw a line of best fit.",
+        "tests": [
+          {
+            "answer": "Label the axes with the quantity and unit. Draw a line of best fit.",
+            "expect": 2
+          },
+          {
+            "answer": "Put time on the x-axis, use a sensible scale",
+            "expect": 2
+          },
+          {
+            "answer": "Use a pencil, label the axes",
+            "expect": 1
+          },
+          {
+            "answer": "Make it neat and use colours",
+            "expect": 0
+          },
+          {
+            "answer": "Plot the points accurately. Draw a line of best fit.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p5-distance-time-graphs-q22",
@@ -707,7 +1026,80 @@
         "1 mark: draw a large right-angled triangle on the tangent",
         "1 mark: speed = change in distance ÷ change in time for the triangle (gradient of the tangent)"
       ],
-      "explanation": "Because the car is accelerating, the graph is curved, so only the tangent gives the speed at one instant."
+      "explanation": "Because the car is accelerating, the graph is curved, so only the tangent gives the speed at one instant.",
+      "rubric": {
+        "points": [
+          {
+            "text": "draw a tangent to the curve at t = 5 s",
+            "hint": "Say what line to draw on the curve.",
+            "any": [
+              [
+                "tangent"
+              ]
+            ]
+          },
+          {
+            "text": "draw a large right-angled triangle on the tangent",
+            "hint": "Say what to draw so you can measure the gradient accurately.",
+            "any": [
+              [
+                "triangle"
+              ]
+            ]
+          },
+          {
+            "text": "speed = change in distance ÷ change in time for the triangle (gradient of the tangent)",
+            "hint": "Say how the speed is calculated.",
+            "any": [
+              {
+                "terms": [
+                  "change in distance|distance|change in y|rise|y",
+                  "divided by|over",
+                  "change in time|time|run|x"
+                ],
+                "ordered": true
+              },
+              [
+                "gradient|slope",
+                "tangent"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "time|change in time|x",
+                  "divided by|over",
+                  "distance|change in distance|y"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Draw a tangent to the curve at t = 5 s. Draw a large right-angled triangle on the tangent. The speed is the gradient of the tangent, so speed = change in distance ÷ change in time for the triangle.",
+        "tests": [
+          {
+            "answer": "Draw a tangent to the curve at t = 5 s. Draw a large right-angled triangle on the tangent. The speed is the gradient of the tangent, so speed = change in distance ÷ change in time for the triangle.",
+            "expect": 3
+          },
+          {
+            "answer": "Draw a tangent at 5 s and find its gradient.",
+            "expect": 2
+          },
+          {
+            "answer": "Read the distance at 5 s and divide by 5.",
+            "expect": 0
+          },
+          {
+            "answer": "Draw a tangent at 5 s.",
+            "expect": 1
+          },
+          {
+            "answer": "Find the area under the curve.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-distance-time-graphs-q23",
@@ -726,7 +1118,56 @@
         "1 mark: this gives the average speed from 0 to 10 s",
         "1 mark: the speed at 10 s is the gradient of a tangent at 10 s (it is greater than the average because the object is accelerating)"
       ],
-      "explanation": "Distance ÷ time from the origin is an average; instantaneous speed needs a tangent."
+      "explanation": "Distance ÷ time from the origin is an average; instantaneous speed needs a tangent.",
+      "rubric": {
+        "points": [
+          {
+            "text": "this gives the average speed from 0 to 10 s",
+            "hint": "Say what kind of speed this calculation gives.",
+            "any": [
+              [
+                "average|mean"
+              ]
+            ]
+          },
+          {
+            "text": "the speed at 10 s is the gradient of a tangent at 10 s (greater than the average because the object is accelerating)",
+            "hint": "Say how the speed at one instant should be found, or why it differs.",
+            "any": [
+              [
+                "tangent"
+              ],
+              [
+                "speed",
+                "chang*|increas*|not constant|varies|varying"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "This gives the average speed from 0 to 10 s. The speed at 10 s is the gradient of a tangent to the curve at 10 s, which is greater than the average because the object is accelerating.",
+        "tests": [
+          {
+            "answer": "This gives the average speed from 0 to 10 s. The speed at 10 s is the gradient of a tangent to the curve at 10 s, which is greater than the average because the object is accelerating.",
+            "expect": 2
+          },
+          {
+            "answer": "It gives the average speed.",
+            "expect": 1
+          },
+          {
+            "answer": "The speed is changing, so you need the gradient of a tangent at 10 s.",
+            "expect": 1
+          },
+          {
+            "answer": "The student used the wrong units.",
+            "expect": 0
+          },
+          {
+            "answer": "Because the graph is not a straight line it is the average speed. Draw a tangent instead.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p5-distance-time-graphs-q24",
@@ -746,7 +1187,111 @@
         "Level 1 (1 to 2 marks): one or two sections correctly described",
         "0 marks: no relevant content"
       ],
-      "explanation": "Each stage of motion has a characteristic shape: shallow slope, flat, steeper slope."
+      "explanation": "Each stage of motion has a characteristic shape: shallow slope, flat, steeper slope.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Axes: time on x-axis, distance on y-axis",
+            "hint": "Say what goes on each axis.",
+            "any": [
+              [
+                "time",
+                "x|horizontal|bottom|x-axis"
+              ],
+              [
+                "distance",
+                "y|vertical|y-axis"
+              ]
+            ]
+          },
+          {
+            "text": "First section: straight line with a shallow positive gradient (walking at constant speed)",
+            "hint": "Describe the part of the graph for walking.",
+            "any": [
+              [
+                "first|walk*",
+                "straight|shallow|gentle|gradient|slope|diagonal|line"
+              ]
+            ]
+          },
+          {
+            "text": "Second section: horizontal line (stationary while waiting)",
+            "hint": "Describe the part of the graph for waiting.",
+            "any": [
+              [
+                "horizontal|flat|level|zero gradient|gradient of zero|gradient is zero"
+              ]
+            ]
+          },
+          {
+            "text": "Third section: straight line with a steeper positive gradient (bus faster)",
+            "hint": "Describe the part of the graph for the bus.",
+            "any": [
+              [
+                "steeper|steep|greater gradient|larger gradient|bigger gradient"
+              ]
+            ]
+          },
+          {
+            "text": "Gradient represents speed so steeper means faster",
+            "hint": "Say what the gradient shows.",
+            "any": [
+              [
+                "gradient|slope|steep*",
+                "speed|faster|velocity"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Time goes on the x-axis and distance on the y-axis. The first section is a straight line with a shallow positive gradient, because she walks at a constant speed. The second section is a horizontal line because she is stationary while waiting. The third section is a straight line with a steeper positive gradient, because the bus is faster. The gradient represents speed, so steeper means faster.",
+        "tests": [
+          {
+            "answer": "Time goes on the x-axis and distance on the y-axis. The first section is a straight line with a shallow positive gradient, because she walks at a constant speed. The second section is a horizontal line because she is stationary while waiting. The third section is a straight line with a steeper positive gradient, because the bus is faster. The gradient represents speed, so steeper means faster.",
+            "expect": 4
+          },
+          {
+            "answer": "The line goes up, then is flat, then goes up again.",
+            "expect": 1
+          },
+          {
+            "answer": "First a straight line with a shallow slope, then a horizontal line, then a steeper straight line because the bus is faster.",
+            "expect": 4
+          },
+          {
+            "answer": "She walks and then gets on a bus.",
+            "expect": 0
+          },
+          {
+            "answer": "A curve.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-distance-time-graphs-q25",
@@ -768,7 +1313,129 @@
         "Level 1 (1 to 2 marks): one correct speed or a correct description",
         "0 marks: no relevant content"
       ],
-      "explanation": "Each straight section has a constant speed equal to its gradient; the average uses total distance and total time."
+      "explanation": "Each straight section has a constant speed equal to its gradient; the average uses total distance and total time.",
+      "rubric": {
+        "points": [
+          {
+            "text": "First part: constant speed; 180 ÷ 60 = 3.0 m/s",
+            "hint": "Calculate the speed in the first part.",
+            "any": [
+              [
+                "3.0|3 m divided by s|3 ms-1|3 m s-1|3 metres per second|3 meters per second|3 m s⁻¹|3 ms⁻¹"
+              ],
+              {
+                "terms": [
+                  "180",
+                  "divided by|over",
+                  "60"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Second part: constant but lower speed; 80 ÷ 40 = 2.0 m/s",
+            "hint": "Calculate the speed in the second part.",
+            "any": [
+              [
+                "2.0|2 m divided by s|2 ms-1|2 m s-1|2 metres per second|2 meters per second|2 m s⁻¹|2 ms⁻¹"
+              ],
+              {
+                "terms": [
+                  "80",
+                  "divided by|over",
+                  "40"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Second line is less steep, showing the runner slowed down at 60 s",
+            "hint": "Compare the steepness of the two parts.",
+            "any": [
+              [
+                "less steep|shallower|slower|slows|slowed|lower speed|smaller gradient|decrease*|lower gradient"
+              ]
+            ]
+          },
+          {
+            "text": "Average speed = 260 ÷ 100 = 2.6 m/s",
+            "hint": "Calculate the average speed for the whole run.",
+            "any": [
+              [
+                "2.6"
+              ],
+              {
+                "terms": [
+                  "260",
+                  "divided by|over",
+                  "100"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "each part is a constant speed",
+            "hint": "Describe the type of motion in each straight section.",
+            "any": [
+              [
+                "constant|steady|uniform",
+                "speed|velocity|pace"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "In the first part the runner moves at a constant speed of 180 ÷ 60 = 3.0 m/s. In the second part the runner moves at a constant but lower speed of (260 − 180) ÷ (100 − 60) = 80 ÷ 40 = 2.0 m/s, so the second line is less steep, showing the runner slowed down at 60 s. The average speed is 260 ÷ 100 = 2.6 m/s.",
+        "tests": [
+          {
+            "answer": "In the first part the runner moves at a constant speed of 180 ÷ 60 = 3.0 m/s. In the second part the runner moves at a constant but lower speed of (260 − 180) ÷ (100 − 60) = 80 ÷ 40 = 2.0 m/s, so the second line is less steep, showing the runner slowed down at 60 s. The average speed is 260 ÷ 100 = 2.6 m/s.",
+            "expect": 4
+          },
+          {
+            "answer": "The runner runs at a constant speed then slows down.",
+            "expect": 2
+          },
+          {
+            "answer": "First part 3.0 m/s, second part 2.0 m/s, average 2.6 m/s.",
+            "expect": 2
+          },
+          {
+            "answer": "The runner gets tired.",
+            "expect": 0
+          },
+          {
+            "answer": "Average speed = 100 ÷ 260 = 0.38 m/s",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-distance-time-graphs-q26",
@@ -790,7 +1457,166 @@
         "Level 1 (1 to 2 marks): simple statements, for example the trolley is speeding up",
         "0 marks: no relevant content"
       ],
-      "explanation": "This question tests the difference between average speed (total distance ÷ total time) and instantaneous speed (tangent gradient, Higher)."
+      "explanation": "This question tests the difference between average speed (total distance ÷ total time) and instantaneous speed (tangent gradient, Higher).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Curve getting steeper shows the gradient increasing, so the speed increases: the trolley is accelerating",
+            "hint": "Say what the shape of the graph shows about the motion.",
+            "any": [
+              [
+                "accelerat*|speed* up|speed increas*|getting faster|gets faster|speed is increasing"
+              ]
+            ],
+            "reject": [
+              [
+                "decelerat*|slowing down|slows down|constant speed"
+              ]
+            ]
+          },
+          {
+            "text": "the gradient of a distance–time graph is the speed",
+            "hint": "Say what the gradient represents.",
+            "any": [
+              [
+                "gradient|slope",
+                "speed|velocity"
+              ]
+            ]
+          },
+          {
+            "text": "(a) read distance at 2 s from the graph; average speed = distance ÷ 2 s",
+            "hint": "Say how to find the average speed over the first 2 seconds.",
+            "any": [
+              {
+                "terms": [
+                  "distance",
+                  "divided by|over",
+                  "2|time|two"
+                ],
+                "ordered": true
+              },
+              [
+                "average",
+                "distance",
+                "time|2|two"
+              ]
+            ]
+          },
+          {
+            "text": "(b) draw a tangent to the curve at t = 2 s with a ruler",
+            "hint": "Say what line to draw to find the speed at one instant.",
+            "any": [
+              [
+                "tangent"
+              ]
+            ]
+          },
+          {
+            "text": "Draw a large triangle on the tangent; speed = change in distance ÷ change in time",
+            "hint": "Say how to find the gradient of that line.",
+            "any": [
+              [
+                "triangle"
+              ],
+              {
+                "terms": [
+                  "change in distance",
+                  "divided by|over",
+                  "change in time"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "The instantaneous speed at 2 s is greater than the average over 0 to 2 s",
+            "hint": "Compare the two values.",
+            "any": [
+              [
+                "instant*|at 2 s|at exactly 2|at 2 seconds|tangent|at 2s",
+                "greater|higher|larger|bigger|more|faster"
+              ],
+              {
+                "terms": [
+                  "average",
+                  "less|smaller|lower|slower"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "because the trolley started from rest and was speeding up, so it was slower for most of the 2 s",
+            "hint": "Explain why the two values differ.",
+            "any": [
+              [
+                "rest|stationary|zero|slower|slow|0",
+                "start|beginning|first|most|earlier|began"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The curve gets steeper, so the gradient is increasing. The gradient of a distance–time graph is the speed, so the speed increases and the trolley is accelerating. (a) Read the distance at 2 s from the graph, then average speed = distance ÷ 2 s. (b) Draw a tangent to the curve at exactly 2 s with a ruler. Draw a large triangle on the tangent and calculate speed = change in distance ÷ change in time. The speed at 2 s is greater than the average speed over the first 2 s, because the trolley started from rest and was speeding up, so it was moving more slowly for most of the 2 s.",
+        "tests": [
+          {
+            "answer": "The curve gets steeper, so the gradient is increasing. The gradient of a distance–time graph is the speed, so the speed increases and the trolley is accelerating. (a) Read the distance at 2 s from the graph, then average speed = distance ÷ 2 s. (b) Draw a tangent to the curve at exactly 2 s with a ruler. Draw a large triangle on the tangent and calculate speed = change in distance ÷ change in time. The speed at 2 s is greater than the average speed over the first 2 s, because the trolley started from rest and was speeding up, so it was moving more slowly for most of the 2 s.",
+            "expect": 6
+          },
+          {
+            "answer": "The trolley is speeding up.",
+            "expect": 1
+          },
+          {
+            "answer": "The trolley is accelerating. For the average speed, divide the distance at 2 s by 2. For the speed at 2 s draw a tangent and find its gradient.",
+            "expect": 3
+          },
+          {
+            "answer": "It rolls down the ramp.",
+            "expect": 0
+          },
+          {
+            "answer": "The trolley is at a constant speed.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

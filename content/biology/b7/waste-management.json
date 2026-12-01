@@ -560,7 +560,59 @@
       "markScheme": [
         "1 mark: rapid growth in human population or an increase in the standard of living"
       ],
-      "explanation": "Either reason is credited: more people, or each person using more resources."
+      "explanation": "Either reason is credited: more people, or each person using more resources.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Rapid growth in human population",
+            "hint": "Think about the number of people.",
+            "any": [
+              [
+                "population",
+                "increas*|grow*|rise*|rising|bigger|larger"
+              ],
+              [
+                "more people"
+              ]
+            ],
+            "reject": [
+              [
+                "population",
+                "decreas*|fall*|smaller"
+              ]
+            ]
+          },
+          {
+            "text": "An increase in the standard of living",
+            "hint": "Think about how much each person uses.",
+            "any": [
+              [
+                "standard of living|living standard*|wealth*|richer|consum*|more resources|more product*|more goods"
+              ]
+            ]
+          }
+        ],
+        "firstN": 1,
+        "modelAnswer": "The human population is growing rapidly.",
+        "tests": [
+          {
+            "answer": "The human population is growing rapidly.",
+            "expect": 1
+          },
+          {
+            "answer": "A higher standard of living",
+            "expect": 1
+          },
+          {
+            "answer": "People are lazy.",
+            "expect": 0
+          },
+          {
+            "answer": "Pollution",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-waste-management-q17",
@@ -582,7 +634,67 @@
       "markScheme": [
         "1 mark each, up to 2: sewage; fertiliser; toxic chemicals (for example pesticides)"
       ],
-      "explanation": "AQA lists sewage, fertiliser and toxic chemicals as water pollutants."
+      "explanation": "AQA lists sewage, fertiliser and toxic chemicals as water pollutants.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Sewage",
+            "hint": "Think about human waste.",
+            "any": [
+              [
+                "sewage|faeces|feces|human waste"
+              ]
+            ]
+          },
+          {
+            "text": "Fertiliser",
+            "hint": "Think about farming chemicals that help crops grow.",
+            "any": [
+              [
+                "fertili*|nitrate*|phosphate*|slurry|manure"
+              ]
+            ]
+          },
+          {
+            "text": "Toxic chemicals (e.g. pesticides)",
+            "hint": "Think about poisonous chemicals.",
+            "any": [
+              [
+                "toxic|pesticide*|herbicide*|poison*|insecticide*|heavy metal*|mercury|lead"
+              ]
+            ]
+          },
+          {
+            "text": "Oil or detergents",
+            "hint": "Think about spills and cleaning products.",
+            "any": [
+              [
+                "oil|detergent*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Sewage and fertiliser.",
+        "tests": [
+          {
+            "answer": "Sewage and fertiliser.",
+            "expect": 2
+          },
+          {
+            "answer": "Pesticides; oil",
+            "expect": 2
+          },
+          {
+            "answer": "Carbon dioxide, fertiliser",
+            "expect": 1
+          },
+          {
+            "answer": "Smoke and sulfur dioxide",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-waste-management-q18",
@@ -601,7 +713,45 @@
       "markScheme": [
         "1 mark: land pollution / toxic chemicals leaking into soil or water / takes up land (habitat)"
       ],
-      "explanation": "Landfill is a source of land pollution; chemicals can also leak out and the site itself removes habitat."
+      "explanation": "Landfill is a source of land pollution; chemicals can also leak out and the site itself removes habitat.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Land pollution / toxic chemicals leaking into soil or water / takes up land (habitat)",
+            "hint": "Think about the land and what leaks out.",
+            "any": [
+              [
+                "land|soil"
+              ],
+              [
+                "chemical*|toxic*|poison*",
+                "leak*|seep*|escape*|enter*|soil|water"
+              ],
+              [
+                "habitat*"
+              ],
+              [
+                "methane"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Land pollution, as toxic chemicals leak into the soil.",
+        "tests": [
+          {
+            "answer": "Land pollution, as toxic chemicals leak into the soil.",
+            "expect": 1
+          },
+          {
+            "answer": "Noise",
+            "expect": 0
+          },
+          {
+            "answer": "Toxic chemicals leaking into water",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-waste-management-q19",
@@ -622,7 +772,57 @@
         "1 mark: acidic gases (such as sulfur dioxide) dissolve in rainwater to form acid rain",
         "1 mark: the lake becomes too acidic, so sensitive organisms die and fewer species survive"
       ],
-      "explanation": "Acid rain lowers the pH of lakes, killing organisms that cannot tolerate acidic water and reducing the number of species."
+      "explanation": "Acid rain lowers the pH of lakes, killing organisms that cannot tolerate acidic water and reducing the number of species.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Acidic gases (such as sulfur dioxide) dissolve in rainwater to form acid rain",
+            "hint": "Say how the gases reach the lake.",
+            "any": [
+              [
+                "acid rain"
+              ],
+              [
+                "dissolv*",
+                "rain*|water"
+              ]
+            ]
+          },
+          {
+            "text": "The lake becomes too acidic, so sensitive organisms die and fewer species survive",
+            "hint": "Say what this does to the organisms in the lake.",
+            "any": [
+              [
+                "organism*|fish|species|animal*|plant*|insect*|invertebrate*|life",
+                "die|dies|died|kill*|cannot surviv*|can't surviv*|cant surviv*|fewer|lost|harm*"
+              ],
+              [
+                "fewer|less|reduc*",
+                "species|biodiversity"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Acidic gases such as sulfur dioxide dissolve in rainwater to form acid rain. The lake becomes too acidic, so sensitive organisms die and fewer species survive.",
+        "tests": [
+          {
+            "answer": "Acidic gases such as sulfur dioxide dissolve in rainwater to form acid rain. The lake becomes too acidic, so sensitive organisms die and fewer species survive.",
+            "expect": 2
+          },
+          {
+            "answer": "They cause acid rain.",
+            "expect": 1
+          },
+          {
+            "answer": "The gases are poisonous.",
+            "expect": 0
+          },
+          {
+            "answer": "Acid rain makes the lake acidic so fish die.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-waste-management-q20",
@@ -643,7 +843,49 @@
         "1 mark: each person uses more resources (goods, energy, food, transport)",
         "1 mark: so more waste is produced (or more fuel is burned), which causes more pollution unless properly handled"
       ],
-      "explanation": "A higher standard of living increases consumption per person, so total waste rises even if the number of people does not."
+      "explanation": "A higher standard of living increases consumption per person, so total waste rises even if the number of people does not.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Each person uses more resources (goods, energy, food, transport)",
+            "hint": "Think about how much each person uses.",
+            "any": [
+              [
+                "more|increas*|greater",
+                "resource*|goods|energy|food|transport|product*|car*|electricit*|consum*|buy*|bought|packaging|fuel*"
+              ]
+            ]
+          },
+          {
+            "text": "So more waste is produced (or more fuel is burned), which causes more pollution",
+            "hint": "Link the extra use to waste or burning.",
+            "any": [
+              [
+                "waste|rubbish|landfill|fuel* burn*|burn* more|more fuel*|emission*|packaging"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Each person uses more resources, such as goods, energy and transport. So more waste is produced and more fuel is burned, which causes more pollution unless it is handled properly.",
+        "tests": [
+          {
+            "answer": "Each person uses more resources, such as goods, energy and transport. So more waste is produced and more fuel is burned, which causes more pollution unless it is handled properly.",
+            "expect": 2
+          },
+          {
+            "answer": "People buy more things.",
+            "expect": 1
+          },
+          {
+            "answer": "Richer people pollute.",
+            "expect": 0
+          },
+          {
+            "answer": "Each person uses more energy so more fuel is burned.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-waste-management-q21",
@@ -665,7 +907,66 @@
         "1 mark: a named route, for example pesticides or herbicides sprayed on crops, chemicals leaking from landfill, industrial waste released into rivers",
         "1 mark: a second route, or how they harm organisms: they poison and kill plants and animals in soil or water"
       ],
-      "explanation": "Toxic chemicals can pollute both land and water and kill organisms directly."
+      "explanation": "Toxic chemicals can pollute both land and water and kill organisms directly.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A named route, e.g. pesticides or herbicides sprayed on crops",
+            "hint": "Name a way farms add toxic chemicals.",
+            "any": [
+              [
+                "pesticide*|herbicide*|insecticide*|spray*"
+              ]
+            ]
+          },
+          {
+            "text": "A named route, e.g. chemicals leaking from landfill",
+            "hint": "Think about waste sites.",
+            "any": [
+              [
+                "landfill*|dump*|tip"
+              ]
+            ]
+          },
+          {
+            "text": "A named route, e.g. industrial waste released into rivers",
+            "hint": "Think about factories.",
+            "any": [
+              [
+                "industr*|factor*"
+              ]
+            ]
+          },
+          {
+            "text": "How they harm organisms: they poison and kill plants and animals in soil or water",
+            "hint": "Say what the chemicals do to living things.",
+            "any": [
+              [
+                "poison*|kill*|die|dies|toxic to|harm*|accumulat*|food chain*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Pesticides sprayed on crops can run off into soil and rivers. Toxic chemicals can also leak from landfill sites. These chemicals poison and kill plants and animals.",
+        "tests": [
+          {
+            "answer": "Pesticides sprayed on crops can run off into soil and rivers. Toxic chemicals can also leak from landfill sites. These chemicals poison and kill plants and animals.",
+            "expect": 2
+          },
+          {
+            "answer": "Pesticides are sprayed on crops.",
+            "expect": 1
+          },
+          {
+            "answer": "They get into the air.",
+            "expect": 0
+          },
+          {
+            "answer": "Factories release waste into rivers which kills fish.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-waste-management-q22",
@@ -690,7 +991,81 @@
         "1 mark: microorganisms (bacteria) decompose the sewage and dead organisms",
         "1 mark: decomposers use up dissolved oxygen, so fish die from lack of oxygen"
       ],
-      "explanation": "The key link is that respiration by decomposers removes oxygen from the water faster than it is replaced."
+      "explanation": "The key link is that respiration by decomposers removes oxygen from the water faster than it is replaced.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Sewage adds nutrients, causing rapid growth of algae (which block light so water plants die)",
+            "hint": "Think about what the nutrients in sewage cause to grow.",
+            "any": [
+              [
+                "alga*",
+                "grow*|bloom*|increas*|more|rapid*"
+              ],
+              [
+                "nutrient*|nitrate*|phosphate*",
+                "add*|increas*|more|grow*"
+              ],
+              [
+                "light",
+                "block*|less|reduc*"
+              ]
+            ]
+          },
+          {
+            "text": "Microorganisms (bacteria) decompose the sewage and dead organisms",
+            "hint": "Name the organisms that break down the sewage.",
+            "any": [
+              [
+                "bacteria|bacterium|microorganism*|micro-organism*|microb*|decomposer*|fung*"
+              ]
+            ]
+          },
+          {
+            "text": "Decomposers use up dissolved oxygen, so fish die from lack of oxygen",
+            "hint": "Explain what kills the fish.",
+            "any": [
+              [
+                "oxygen",
+                "less|lack|use* up|used up|reduc*|low*|deplet*|decreas*|remov*|run* out"
+              ],
+              [
+                "dont|not|cannot|cant|doesnt",
+                "enough|get",
+                "oxygen"
+              ],
+              [
+                "suffocat*"
+              ]
+            ],
+            "reject": [
+              [
+                "oxygen",
+                "more|increas*|produc*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Sewage adds nutrients to the water, causing rapid growth of algae, which block light so water plants die. Bacteria decompose the sewage and the dead plants. The bacteria use up the dissolved oxygen for respiration, so fish die from lack of oxygen.",
+        "tests": [
+          {
+            "answer": "Sewage adds nutrients to the water, causing rapid growth of algae, which block light so water plants die. Bacteria decompose the sewage and the dead plants. The bacteria use up the dissolved oxygen for respiration, so fish die from lack of oxygen.",
+            "expect": 3
+          },
+          {
+            "answer": "The sewage is poisonous to the fish.",
+            "expect": 0
+          },
+          {
+            "answer": "Bacteria break down the sewage and use up the oxygen.",
+            "expect": 2
+          },
+          {
+            "answer": "The fish don't have enough oxygen.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-waste-management-q23",
@@ -729,7 +1104,53 @@
         "1 mark: fertiliser, pesticides or animal waste from the farm ran off into the stream",
         "1 mark: this pollution killed organisms (directly or by reducing oxygen), so fewer species survived below the farm"
       ],
-      "explanation": "The difference points to pollution entering the stream from the farm, reducing biodiversity downstream."
+      "explanation": "The difference points to pollution entering the stream from the farm, reducing biodiversity downstream.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Fertiliser, pesticides or animal waste from the farm ran off into the stream",
+            "hint": "Name what could come from the farm.",
+            "any": [
+              [
+                "fertili*|pesticide*|herbicide*|slurry|manure|animal waste|sewage|toxic chemical*|run-off|runoff|run off|nitrate*"
+              ]
+            ]
+          },
+          {
+            "text": "This pollution killed organisms (directly or by reducing oxygen), so fewer species survived below the farm",
+            "hint": "Say what the pollution did to the invertebrates.",
+            "any": [
+              [
+                "organism*|invertebrate*|species|animal*|insect*|they",
+                "die|dies|died|kill*|poison*|cannot surviv*|can't surviv*|cant surviv*|fewer|lost"
+              ],
+              [
+                "oxygen",
+                "less|lack|use* up|used up|reduc*|low*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Fertiliser, pesticides or animal waste from the farm ran off into the stream. This pollution killed invertebrates, either directly or by reducing the oxygen in the water, so fewer species survived below the farm.",
+        "tests": [
+          {
+            "answer": "Fertiliser, pesticides or animal waste from the farm ran off into the stream. This pollution killed invertebrates, either directly or by reducing the oxygen in the water, so fewer species survived below the farm.",
+            "expect": 2
+          },
+          {
+            "answer": "Pesticides from the farm got into the stream.",
+            "expect": 1
+          },
+          {
+            "answer": "The water is different.",
+            "expect": 0
+          },
+          {
+            "answer": "Fertiliser ran off into the stream which killed some species.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-waste-management-q24",
@@ -743,7 +1164,127 @@
         "Level 2 (3 to 4 marks): sources of pollution described for all three of water, air and land, with some effects on organisms.",
         "Level 1 (1 to 2 marks): one or two sources named with little description."
       ],
-      "explanation": "A full answer covers all three areas from the specification and links them to the death of organisms."
+      "explanation": "A full answer covers all three areas from the specification and links them to the death of organisms.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Water: sewage, fertiliser run-off, toxic chemicals from industry or pesticides",
+            "hint": "Describe how water is polluted.",
+            "any": [
+              [
+                "sewage|fertili*|run-off|runoff|run off|oil spill*"
+              ],
+              [
+                "water|river*|lake*|sea|stream*",
+                "chemical*|toxic|pesticide*|waste|pollut*"
+              ]
+            ]
+          },
+          {
+            "text": "Air: smoke from burning fuels",
+            "hint": "Describe how burning pollutes the air.",
+            "any": [
+              [
+                "smoke|soot|particulate*"
+              ],
+              [
+                "burn*|combust*",
+                "fuel*|coal|oil|gas"
+              ]
+            ]
+          },
+          {
+            "text": "Air: acidic gases such as sulfur dioxide and nitrogen oxides (acid rain)",
+            "hint": "Name an acidic gas.",
+            "any": [
+              [
+                "sulfur dioxide|sulphur dioxide|so2|nitrogen oxide*|acid rain|acidic gas*"
+              ]
+            ]
+          },
+          {
+            "text": "Land: landfill sites",
+            "hint": "Describe where waste is put.",
+            "any": [
+              [
+                "landfill*|dump*|rubbish|litter"
+              ]
+            ]
+          },
+          {
+            "text": "Land: toxic chemicals such as pesticides and herbicides, chemicals leaking from waste",
+            "hint": "Describe chemicals on land.",
+            "any": [
+              [
+                "land|soil",
+                "chemical*|toxic|pesticide*|herbicide*|leak*"
+              ],
+              [
+                "chemical*",
+                "leak*"
+              ]
+            ]
+          },
+          {
+            "text": "Effect: kills plants and animals, reducing biodiversity",
+            "hint": "Say what pollution does to organisms.",
+            "any": [
+              [
+                "kill*|die|dies|poison*|harm*",
+                "plant*|animal*|organism*|fish|species|wildlife"
+              ],
+              [
+                "biodiversity|species",
+                "reduc*|less|fewer|lower|lost|loss"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              4,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Water is polluted by sewage, by fertiliser run-off from farms and by toxic chemicals from industry. Air is polluted by smoke from burning fuels and by acidic gases such as sulfur dioxide, which cause acid rain. Land is polluted by landfill sites and by toxic chemicals such as pesticides and herbicides, and chemicals can leak from waste. This pollution kills plants and animals, so biodiversity is reduced.",
+        "tests": [
+          {
+            "answer": "Water is polluted by sewage, by fertiliser run-off from farms and by toxic chemicals from industry. Air is polluted by smoke from burning fuels and by acidic gases such as sulfur dioxide, which cause acid rain. Land is polluted by landfill sites and by toxic chemicals such as pesticides and herbicides, and chemicals can leak from waste. This pollution kills plants and animals, so biodiversity is reduced.",
+            "expect": 4
+          },
+          {
+            "answer": "Sewage and landfill.",
+            "expect": 2
+          },
+          {
+            "answer": "Sewage pollutes rivers. Burning fuels releases sulfur dioxide which causes acid rain. Landfill sites pollute the land, so plants and animals die.",
+            "expect": 4
+          },
+          {
+            "answer": "Humans make a mess.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-waste-management-q25",
@@ -759,7 +1300,171 @@
         "Level 2 (3 to 4 marks): some sources and effects of pollution explained, with at least one management method.",
         "Level 1 (1 to 2 marks): simple statements about more waste or pollution with little explanation."
       ],
-      "explanation": "The best answers link cause to effect step by step and match management methods to particular types of pollution."
+      "explanation": "The best answers link cause to effect step by step and match management methods to particular types of pollution.",
+      "rubric": {
+        "points": [
+          {
+            "text": "More people and a higher standard of living mean more resources used and more waste produced",
+            "hint": "Link the changes to waste.",
+            "any": [
+              [
+                "more|increas*",
+                "waste|resource*|rubbish|pollut*"
+              ]
+            ]
+          },
+          {
+            "text": "Water pollution from sewage, fertiliser and toxic chemicals (algal growth, oxygen depletion, poisoning)",
+            "hint": "Describe water pollution and its effect.",
+            "any": [
+              [
+                "sewage|fertili*|run-off|runoff|alga*"
+              ],
+              [
+                "water|river*|lake*",
+                "chemical*|toxic|pesticide*|pollut*"
+              ]
+            ]
+          },
+          {
+            "text": "Air pollution from smoke and acidic gases (acid rain damages trees and acidifies lakes)",
+            "hint": "Describe air pollution and its effect.",
+            "any": [
+              [
+                "smoke|sulfur dioxide|sulphur dioxide|so2|acid rain|acidic gas*|nitrogen oxide*"
+              ]
+            ]
+          },
+          {
+            "text": "Land pollution from landfill and toxic chemicals (loss of habitat, poisoning)",
+            "hint": "Describe land pollution and its effect.",
+            "any": [
+              [
+                "landfill*|land pollution"
+              ],
+              [
+                "land|soil",
+                "chemical*|toxic|pesticide*|herbicide*"
+              ]
+            ]
+          },
+          {
+            "text": "Pollution kills plants and animals, which reduces biodiversity; knock-on effects on food webs",
+            "hint": "Link pollution to biodiversity.",
+            "any": [
+              [
+                "biodiversity|species",
+                "reduc*|less|fewer|lower|lost|loss"
+              ],
+              [
+                "food web*|food chain*"
+              ]
+            ]
+          },
+          {
+            "text": "Management: treat sewage before release",
+            "hint": "Suggest how to deal with sewage.",
+            "any": [
+              [
+                "sewage",
+                "treat*|clean*|process*"
+              ]
+            ]
+          },
+          {
+            "text": "Management: control fertiliser and pesticide use, avoid spreading near rivers",
+            "hint": "Suggest how farms can pollute less.",
+            "any": [
+              [
+                "fertili*|pesticide*",
+                "less|control*|reduc*|limit*|careful*|avoid|not near|away from|fewer"
+              ]
+            ]
+          },
+          {
+            "text": "Management: remove sulfur dioxide from waste gases",
+            "hint": "Suggest how to reduce air pollution.",
+            "any": [
+              [
+                "sulfur|sulphur|so2|gas*|smoke|chimney*",
+                "remov*|filter*|scrub*|clean*|reduc*"
+              ]
+            ]
+          },
+          {
+            "text": "Management: reduce, reuse and recycle; line and monitor landfill; safe disposal of toxic chemicals",
+            "hint": "Suggest how to deal with solid waste.",
+            "any": [
+              [
+                "recycl*|reuse|reusing|compost*"
+              ],
+              [
+                "landfill*",
+                "line*|lining|monitor*|less|reduc*"
+              ],
+              [
+                "safe*|careful*|proper*",
+                "dispos*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              5
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "More people and a higher standard of living mean more resources are used and more waste is produced, so unless it is handled properly there is more pollution. Water is polluted by sewage, fertiliser and toxic chemicals: fertiliser causes algal growth, which leads to oxygen depletion, and toxic chemicals poison organisms. Air is polluted by smoke and acidic gases such as sulfur dioxide, which form acid rain that damages trees and acidifies lakes. Land is polluted by landfill sites and toxic chemicals, which destroys habitats. This pollution kills plants and animals, so biodiversity is reduced, with knock-on effects on food webs. To manage waste, sewage should be treated before it is released. Farmers can control fertiliser use and avoid spreading it near rivers. Sulfur dioxide can be removed from waste gases at power stations. People can reduce, reuse and recycle so less goes to landfill, and landfill sites can be lined and monitored.",
+        "tests": [
+          {
+            "answer": "More people and a higher standard of living mean more resources are used and more waste is produced, so unless it is handled properly there is more pollution. Water is polluted by sewage, fertiliser and toxic chemicals: fertiliser causes algal growth, which leads to oxygen depletion, and toxic chemicals poison organisms. Air is polluted by smoke and acidic gases such as sulfur dioxide, which form acid rain that damages trees and acidifies lakes. Land is polluted by landfill sites and toxic chemicals, which destroys habitats. This pollution kills plants and animals, so biodiversity is reduced, with knock-on effects on food webs. To manage waste, sewage should be treated before it is released. Farmers can control fertiliser use and avoid spreading it near rivers. Sulfur dioxide can be removed from waste gases at power stations. People can reduce, reuse and recycle so less goes to landfill, and landfill sites can be lined and monitored.",
+            "expect": 6
+          },
+          {
+            "answer": "More people means more waste, so more pollution.",
+            "expect": 1
+          },
+          {
+            "answer": "More people means more waste. Sewage pollutes rivers and sulfur dioxide causes acid rain, so species die and biodiversity is reduced. We should recycle.",
+            "expect": 5
+          },
+          {
+            "answer": "There are too many people.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-waste-management-q26",
@@ -798,7 +1503,46 @@
       "markScheme": [
         "1 mark: recycle / reuse / reduce what is bought / compost food waste"
       ],
-      "explanation": "Reducing, reusing and recycling all cut the amount of waste that ends up in landfill."
+      "explanation": "Reducing, reusing and recycling all cut the amount of waste that ends up in landfill.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Recycle / reuse / reduce what is bought / compost food waste",
+            "hint": "Think about the three Rs.",
+            "any": [
+              [
+                "recycl*|reuse|reusing|re-use*|compost*|repair*|mend*"
+              ],
+              [
+                "buy*|bought|packaging",
+                "less|fewer|reduc*"
+              ],
+              [
+                "reduce"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Recycle plastic, glass and paper.",
+        "tests": [
+          {
+            "answer": "Recycle plastic, glass and paper.",
+            "expect": 1
+          },
+          {
+            "answer": "Burn it.",
+            "expect": 0
+          },
+          {
+            "answer": "Compost food waste.",
+            "expect": 1
+          },
+          {
+            "answer": "Throw it away.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }
