@@ -36,7 +36,9 @@ export function normalise(text) {
     .replace(/θ/g, " theta ").replace(/Ω/g, " ohm ").replace(/[μµ]/g, " micro").replace(/√/g, " root ")
     .replace(/'/g, "")
     .replace(/[“”"]/g, " ")
-    .replace(/[^a-z0-9.,%°\s→⁺⁻₀-₉²³+-]/g, " ")
+    .replace(/[−–]/g, "-")
+    .replace(/\bnon[\s-]+(?=[a-z])/g, "non")
+    .replace(/[^a-z0-9.,%°\s→⁺⁻₀-₉⁰¹²³⁴⁵⁶⁷⁸⁹+-]/g, " ")
     .replace(/,(?!\d)/g, " , ")
     .replace(/\s+/g, " ")
     .trim();

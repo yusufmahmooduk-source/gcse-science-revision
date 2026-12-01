@@ -524,7 +524,35 @@
       "markScheme": [
         "1 mark: MRSA"
       ],
-      "explanation": "MRSA is the example named in the specification."
+      "explanation": "MRSA is the example named in the specification.",
+      "rubric": {
+        "points": [
+          {
+            "text": "MRSA",
+            "hint": "Name the resistant strain of Staphylococcus aureus.",
+            "any": [
+              [
+                "mrsa|methicillin resistant|meticillin resistant|methicillin-resistant|meticillin-resistant"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "MRSA",
+        "tests": [
+          {
+            "answer": "MRSA",
+            "expect": 1
+          },
+          {
+            "answer": "methicillin-resistant Staphylococcus aureus",
+            "expect": 1
+          },
+          {
+            "answer": "Salmonella",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-resistant-bacteria-q17",
@@ -543,7 +571,66 @@
       "markScheme": [
         "1 mark each, any two: doctors should not prescribe antibiotics inappropriately (for non-serious or viral infections); patients should complete their course of antibiotics; restrict the agricultural use of antibiotics"
       ],
-      "explanation": "These three methods are given in the specification."
+      "explanation": "These three methods are given in the specification.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Doctors should not prescribe antibiotics inappropriately (for non-serious or viral infections)",
+            "hint": "Think about when doctors give out antibiotics.",
+            "any": [
+              [
+                "not|dont|never|avoid|stop|only|less|fewer|reduc*|cut|shouldnt",
+                "prescrib*|antibiotic*|use|using|give|giving",
+                "viral|virus*|non serious|minor|mild|unnecessar*|inappropriat*|needed|necessary|serious|cold*|flu"
+              ]
+            ]
+          },
+          {
+            "text": "Patients should complete their course of antibiotics",
+            "hint": "Think about what patients should do with their antibiotics.",
+            "any": [
+              [
+                "complet*|finish*|full|whole|all",
+                "course|antibiotic*|prescription|dose*|tablets"
+              ]
+            ]
+          },
+          {
+            "text": "Restrict the agricultural use of antibiotics",
+            "hint": "Think about antibiotic use outside medicine.",
+            "any": [
+              [
+                "restrict*|limit*|reduc*|less|ban*|not|stop*|fewer|control*|avoid|cut",
+                "farm*|agricultur*|animal*|livestock"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Doctors should not prescribe antibiotics for viral or non-serious infections. Patients should complete the full course of antibiotics.",
+        "tests": [
+          {
+            "answer": "Doctors should not prescribe antibiotics for viral or non-serious infections. Patients should complete the full course of antibiotics.",
+            "expect": 2
+          },
+          {
+            "answer": "Restrict the use of antibiotics in farming; finish the course.",
+            "expect": 2
+          },
+          {
+            "answer": "Wash your hands; complete the course of antibiotics.",
+            "expect": 1
+          },
+          {
+            "answer": "Use more antibiotics. Make vaccines.",
+            "expect": 0
+          },
+          {
+            "answer": "Prescribe antibiotics for viral infections.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-resistant-bacteria-q18",
@@ -560,7 +647,55 @@
       "markScheme": [
         "1 mark: so that all the bacteria are killed and none survive to mutate and form resistant strains"
       ],
-      "explanation": "Stopping early can leave some bacteria alive; these can mutate and become resistant."
+      "explanation": "Stopping early can leave some bacteria alive; these can mutate and become resistant.",
+      "rubric": {
+        "points": [
+          {
+            "text": "So that all the bacteria are killed and none survive to mutate and form resistant strains",
+            "hint": "Think about what happens to any bacteria left behind.",
+            "any": [
+              [
+                "all|every",
+                "bacteri*",
+                "kill*|dead|die*|destroy*|gone"
+              ],
+              [
+                "none|no|not",
+                "surviv*|left|remain*|alive"
+              ],
+              [
+                "some|few|remaining|surviv*",
+                "resist*|mutat*"
+              ]
+            ],
+            "reject": [
+              [
+                "body|person|patient|people|human*|you",
+                "becom* resistant|build* up resistance|builds resistance|gets used to|get used to|becom* immune"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "So that all the bacteria are killed and none survive to mutate and form resistant strains.",
+        "tests": [
+          {
+            "answer": "So that all the bacteria are killed and none survive to mutate and form resistant strains.",
+            "expect": 1
+          },
+          {
+            "answer": "Otherwise some bacteria survive and could mutate.",
+            "expect": 1
+          },
+          {
+            "answer": "So they get better.",
+            "expect": 0
+          },
+          {
+            "answer": "So the body does not become resistant to the antibiotic.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-resistant-bacteria-q19",
@@ -579,7 +714,67 @@
         "1 mark: antibiotics do not kill viruses so will not help",
         "1 mark: it kills non-resistant bacteria in the body, so resistant strains are more likely to develop / become common"
       ],
-      "explanation": "Inappropriate prescribing gives no benefit and adds to selection for resistant bacteria."
+      "explanation": "Inappropriate prescribing gives no benefit and adds to selection for resistant bacteria.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Antibiotics do not kill viruses so will not help",
+            "hint": "Think about what antibiotics can and cannot kill.",
+            "any": [
+              [
+                "not|dont|doesnt|cannot|cant|no|wont|unable|ineffective|useless",
+                "kill*|work*|effect*|affect*|treat*|destroy*|help*|cure*",
+                "virus*|viral"
+              ],
+              [
+                "only",
+                "kill*|work*|treat*|affect*",
+                "bacteri*"
+              ]
+            ],
+            "reject": [
+              [
+                "antibiotic* kill virus*|antibiotics can kill virus*"
+              ]
+            ]
+          },
+          {
+            "text": "It kills non-resistant bacteria in the body, so resistant strains are more likely to develop / become common",
+            "hint": "Think about what unnecessary use does to the bacteria in the body.",
+            "any": [
+              [
+                "resist*",
+                "develop*|common|more likely|increas*|select*|surviv*|spread*|evolv*|strain*"
+              ]
+            ],
+            "reject": [
+              [
+                "body|person|patient|people|human*|you",
+                "becom* resistant|build* up resistance|builds resistance|gets used to|get used to|becom* immune"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Antibiotics do not kill viruses, so they will not help. Using them kills non-resistant bacteria in the body, so resistant strains are more likely to develop and become common.",
+        "tests": [
+          {
+            "answer": "Antibiotics do not kill viruses, so they will not help. Using them kills non-resistant bacteria in the body, so resistant strains are more likely to develop and become common.",
+            "expect": 2
+          },
+          {
+            "answer": "Antibiotics only kill bacteria.",
+            "expect": 1
+          },
+          {
+            "answer": "It is a waste of money.",
+            "expect": 0
+          },
+          {
+            "answer": "Antibiotics don't work on viruses and the body becomes resistant to them.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b6-resistant-bacteria-q20",
@@ -603,6 +798,66 @@
       "explanation": "This is natural selection in three steps: variation by mutation, selection by the antibiotic, then reproduction of the survivors.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 480 225\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><circle cx=\"68\" cy=\"90\" r=\"62\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><ellipse cx=\"38\" cy=\"62\" rx=\"9\" ry=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"68\" cy=\"58\" rx=\"9\" ry=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"96\" cy=\"66\" rx=\"9\" ry=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"28\" cy=\"90\" rx=\"9\" ry=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"56\" cy=\"84\" rx=\"9\" ry=\"5\" fill=\"#c4b5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"84\" cy=\"92\" rx=\"9\" ry=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"108\" cy=\"94\" rx=\"9\" ry=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"40\" cy=\"116\" rx=\"9\" ry=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"70\" cy=\"114\" rx=\"9\" ry=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"96\" cy=\"118\" rx=\"9\" ry=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"54\" cy=\"134\" rx=\"9\" ry=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"82\" cy=\"40\" rx=\"9\" ry=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"240\" cy=\"90\" r=\"62\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><ellipse cx=\"228\" cy=\"84\" rx=\"9\" ry=\"5\" fill=\"#c4b5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"412\" cy=\"90\" r=\"62\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><ellipse cx=\"382\" cy=\"62\" rx=\"9\" ry=\"5\" fill=\"#c4b5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"412\" cy=\"58\" rx=\"9\" ry=\"5\" fill=\"#c4b5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"440\" cy=\"66\" rx=\"9\" ry=\"5\" fill=\"#c4b5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"372\" cy=\"90\" rx=\"9\" ry=\"5\" fill=\"#c4b5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"400\" cy=\"84\" rx=\"9\" ry=\"5\" fill=\"#c4b5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"428\" cy=\"92\" rx=\"9\" ry=\"5\" fill=\"#c4b5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"452\" cy=\"94\" rx=\"9\" ry=\"5\" fill=\"#c4b5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"384\" cy=\"116\" rx=\"9\" ry=\"5\" fill=\"#c4b5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"414\" cy=\"114\" rx=\"9\" ry=\"5\" fill=\"#c4b5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"440\" cy=\"118\" rx=\"9\" ry=\"5\" fill=\"#c4b5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"398\" cy=\"134\" rx=\"9\" ry=\"5\" fill=\"#c4b5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"1.3\"/><ellipse cx=\"426\" cy=\"40\" rx=\"9\" ry=\"5\" fill=\"#c4b5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"134\" y1=\"90\" x2=\"174\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M174 90L166.63 93.12L166.63 86.88Z\" fill=\"currentColor\"/><line x1=\"306\" y1=\"90\" x2=\"346\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M346 90L338.63 93.12L338.63 86.88Z\" fill=\"currentColor\"/><text x=\"68\" y=\"172\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Stage 1</text><text x=\"240\" y=\"172\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Stage 2</text><text x=\"412\" y=\"172\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Stage 3</text><text x=\"154\" y=\"20\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Antibiotic</text><text x=\"154\" y=\"34\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">added</text><line x1=\"154\" y1=\"40\" x2=\"154\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"326\" y=\"110\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Time</text><ellipse cx=\"60\" cy=\"205\" rx=\"9\" ry=\"5\" fill=\"#c4b5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"76\" y=\"209\" font-size=\"12\" fill=\"currentColor\">Resistant bacterium</text><ellipse cx=\"270\" cy=\"205\" rx=\"9\" ry=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"286\" y=\"209\" font-size=\"12\" fill=\"currentColor\">Non-resistant bacterium</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "A mutation produces a strain that is resistant to the antibiotic",
+            "hint": "Say how a resistant bacterium first arises.",
+            "any": [
+              [
+                "mutat*",
+                "resist*|strain*|variation|gene*|dna|allele*"
+              ]
+            ]
+          },
+          {
+            "text": "When the antibiotic is used, resistant bacteria are not killed (non-resistant ones are)",
+            "hint": "Say what the antibiotic does to the different bacteria.",
+            "any": [
+              [
+                "resistant",
+                "not|non|nonresistant|susceptible|survive*|unaffected|live|others|rest",
+                "kill*|die|dies|destroy*|survive*|affected"
+              ]
+            ],
+            "reject": [
+              [
+                "body|person|patient|people|human*|you",
+                "becom* resistant|build* up resistance|builds resistance|gets used to|get used to|becom* immune"
+              ]
+            ]
+          },
+          {
+            "text": "Resistant bacteria survive and reproduce, so the population of the resistant strain rises",
+            "hint": "Say what the surviving bacteria do next.",
+            "any": [
+              [
+                "reproduc*|multipl*|divid*|breed*",
+                "resist*|surviv*|population|strain|offspring|pass*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A mutation produces a bacterium that is resistant to the antibiotic. When the antibiotic is used, the non-resistant bacteria are killed but the resistant bacteria are not killed. The resistant bacteria survive and reproduce, so the population of the resistant strain rises.",
+        "tests": [
+          {
+            "answer": "A mutation produces a bacterium that is resistant to the antibiotic. When the antibiotic is used, the non-resistant bacteria are killed but the resistant bacteria are not killed. The resistant bacteria survive and reproduce, so the population of the resistant strain rises.",
+            "expect": 3
+          },
+          {
+            "answer": "Some bacteria mutate and become resistant. The resistant ones reproduce.",
+            "expect": 2
+          },
+          {
+            "answer": "The bacteria get used to the antibiotic.",
+            "expect": 0
+          },
+          {
+            "answer": "The resistant bacteria are killed by the antibiotic.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -621,7 +876,46 @@
         "1 mark: people are not immune to the new strain",
         "1 mark: there is no effective treatment (antibiotics do not kill it), so infections are not cured quickly"
       ],
-      "explanation": "People have no immunity to a new strain, and because the usual antibiotics do not work, infected people stay infectious for longer."
+      "explanation": "People have no immunity to a new strain, and because the usual antibiotics do not work, infected people stay infectious for longer.",
+      "rubric": {
+        "points": [
+          {
+            "text": "People are not immune to the new strain",
+            "hint": "Think about people's immune response to a new strain.",
+            "any": [
+              [
+                "not|no|lack|without|nobody|arent|none",
+                "immun*|antibod*"
+              ]
+            ]
+          },
+          {
+            "text": "There is no effective treatment (antibiotics do not kill it), so infections are not cured quickly",
+            "hint": "Think about whether the infection can be treated.",
+            "any": [
+              [
+                "no|not|dont|doesnt|cannot|cant|ineffective|wont|without|unable",
+                "treat*|cure*|work*|kill*|effective|antibiotic*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "People are not immune to the new strain. There is no effective treatment because antibiotics do not kill it, so infections are not cured quickly.",
+        "tests": [
+          {
+            "answer": "People are not immune to the new strain. There is no effective treatment because antibiotics do not kill it, so infections are not cured quickly.",
+            "expect": 2
+          },
+          {
+            "answer": "There is no treatment for it.",
+            "expect": 1
+          },
+          {
+            "answer": "It is very infectious.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-resistant-bacteria-q22",
@@ -641,7 +935,57 @@
         "1 mark: large numbers of bacteria are exposed to antibiotics, so resistant strains are selected / survive and reproduce",
         "1 mark: resistant bacteria can pass to humans (e.g. through food or contact with animals)"
       ],
-      "explanation": "This is why the specification says the agricultural use of antibiotics should be restricted."
+      "explanation": "This is why the specification says the agricultural use of antibiotics should be restricted.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Large numbers of bacteria are exposed to antibiotics, so resistant strains are selected / survive and reproduce",
+            "hint": "Think about what the antibiotics do to bacteria on the farm.",
+            "any": [
+              [
+                "select*|surviv*|reproduc*|multipl*|not killed",
+                "resist*"
+              ],
+              [
+                "many|lots|more|large number*|huge|large amount*",
+                "bacteri*",
+                "expos*|contact"
+              ]
+            ],
+            "reject": [
+              [
+                "body|person|patient|people|human*|you",
+                "becom* resistant|build* up resistance|builds resistance|gets used to|get used to|becom* immune"
+              ]
+            ]
+          },
+          {
+            "text": "Resistant bacteria can pass to humans (e.g. through food or contact with animals)",
+            "hint": "Think about how bacteria get from animals to people.",
+            "any": [
+              [
+                "pass*|spread*|transfer*|transmit*|infect*|get into|enter*|eat*|food|meat|milk|contact|catch",
+                "human*|people|person|us|consum*|farmer*|we"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Large numbers of bacteria are exposed to antibiotics, so resistant strains are selected because they survive and reproduce. These resistant bacteria can pass to humans through food or contact with the animals.",
+        "tests": [
+          {
+            "answer": "Large numbers of bacteria are exposed to antibiotics, so resistant strains are selected because they survive and reproduce. These resistant bacteria can pass to humans through food or contact with the animals.",
+            "expect": 2
+          },
+          {
+            "answer": "Resistant bacteria can get into people when they eat the meat.",
+            "expect": 1
+          },
+          {
+            "answer": "The animals become resistant to antibiotics.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-resistant-bacteria-q23",
@@ -661,7 +1005,47 @@
         "1 mark: developing new antibiotics is costly and slow (many years of testing)",
         "1 mark: bacteria reproduce quickly so can evolve resistance faster than new antibiotics are produced"
       ],
-      "explanation": "Compare the two timescales: years of development and testing against bacteria that can produce many generations in a day."
+      "explanation": "Compare the two timescales: years of development and testing against bacteria that can produce many generations in a day.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Developing new antibiotics is costly and slow (many years of testing)",
+            "hint": "Think about the time and money needed to make a new antibiotic.",
+            "any": [
+              [
+                "cost*|expensive|money|slow*|years|long time|time consuming|lot of time|lots of time|takes time|ages",
+                "develop*|test*|make*|making|produc*|discover*|research*|new antibiotic*|trial*|it|they"
+              ]
+            ]
+          },
+          {
+            "text": "Bacteria reproduce quickly so can evolve resistance faster than new antibiotics are produced",
+            "hint": "Think about how quickly bacteria can change.",
+            "any": [
+              [
+                "bacteri*|they|strain*",
+                "reproduc*|evolv*|mutat*|multipl*|divid*|generation*",
+                "fast*|quick*|rapid*|minutes|hour*|short time|speed"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Developing new antibiotics is expensive and slow because they need many years of testing. Bacteria reproduce very quickly, so they can evolve resistance faster than new antibiotics are made.",
+        "tests": [
+          {
+            "answer": "Developing new antibiotics is expensive and slow because they need many years of testing. Bacteria reproduce very quickly, so they can evolve resistance faster than new antibiotics are made.",
+            "expect": 2
+          },
+          {
+            "answer": "Bacteria multiply very fast.",
+            "expect": 1
+          },
+          {
+            "answer": "Scientists are lazy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-resistant-bacteria-q24",
@@ -685,6 +1069,62 @@
       "explanation": "The first doses kill the least resistant bacteria. Stopping early leaves the toughest survivors, which then multiply.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 480 320\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><path d=\"M72 20V264M91.4 20V264M110.8 20V264M130.2 20V264M149.6 20V264M169 20V264M188.4 20V264M207.8 20V264M227.2 20V264M246.6 20V264M266 20V264M285.4 20V264M304.8 20V264M324.2 20V264M343.6 20V264M363 20V264M382.4 20V264M401.8 20V264M421.2 20V264M440.6 20V264M460 20V264M72 264H460M72 251.8H460M72 239.6H460M72 227.4H460M72 215.2H460M72 203H460M72 190.8H460M72 178.6H460M72 166.4H460M72 154.2H460M72 142H460M72 129.8H460M72 117.6H460M72 105.4H460M72 93.2H460M72 81H460M72 68.8H460M72 56.6H460M72 44.4H460M72 32.2H460M72 20H460\" stroke=\"currentColor\" stroke-opacity=\"0.15\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M72 20V264M110.8 20V264M149.6 20V264M188.4 20V264M227.2 20V264M266 20V264M304.8 20V264M343.6 20V264M382.4 20V264M421.2 20V264M460 20V264M72 264H460M72 215.2H460M72 166.4H460M72 117.6H460M72 68.8H460M72 20H460\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"72\" y1=\"20\" x2=\"72\" y2=\"264\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"72\" y1=\"264\" x2=\"460\" y2=\"264\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"72\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">0</text><text x=\"110.8\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">1</text><text x=\"149.6\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2</text><text x=\"188.4\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">3</text><text x=\"227.2\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"266\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">5</text><text x=\"304.8\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6</text><text x=\"343.6\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">7</text><text x=\"382.4\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">8</text><text x=\"421.2\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">9</text><text x=\"460\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">10</text><text x=\"66\" y=\"268\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">0</text><text x=\"66\" y=\"219.2\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">20</text><text x=\"66\" y=\"170.4\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">40</text><text x=\"66\" y=\"121.6\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">60</text><text x=\"66\" y=\"72.8\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">80</text><text x=\"66\" y=\"24\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">100</text><text x=\"266\" y=\"308\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Time in days</text><text x=\"16\" y=\"142\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" transform=\"rotate(-90 16 142)\">Number of bacteria in millions</text><rect x=\"72\" y=\"20\" width=\"116.39999999999998\" height=\"244\" fill=\"#fde68a\" fill-opacity=\"0.5\"/><text x=\"130.2\" y=\"36\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Antibiotic taken</text><polyline points=\"72,68.8 110.8,142 149.6,190.8 188.4,215.2 227.2,200.56 266,181.04 304.8,156.64 343.6,127.36 382.4,98.08 421.2,68.8 460,39.52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M68 64.8L76 72.8M68 72.8L76 64.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M106.8 138L114.8 146M106.8 146L114.8 138\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M145.6 186.8L153.6 194.8M145.6 194.8L153.6 186.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M184.4 211.2L192.4 219.2M184.4 219.2L192.4 211.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M223.2 196.56L231.2 204.56M223.2 204.56L231.2 196.56\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M262 177.04L270 185.04M262 185.04L270 177.04\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M300.8 152.64L308.8 160.64M300.8 160.64L308.8 152.64\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M339.6 123.36L347.6 131.36M339.6 131.36L347.6 123.36\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M378.4 94.08L386.4 102.08M378.4 102.08L386.4 94.08\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M417.2 64.8L425.2 72.8M417.2 72.8L425.2 64.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M456 35.52L464 43.52M456 43.52L464 35.52\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Not all the bacteria have been killed",
+            "hint": "Think about the bacteria left after 3 days.",
+            "any": [
+              [
+                "not|some|few|remain*|surviv*",
+                "all|bacteri*",
+                "kill*|dead|die|surviv*|left|alive|remain*"
+              ]
+            ]
+          },
+          {
+            "text": "The surviving bacteria are likely to be the more resistant ones",
+            "hint": "Think about which bacteria are most likely to survive.",
+            "any": [
+              [
+                "surviv*|remain*|left|alive",
+                "more resistant|most resistant|resistant ones|toughest|strongest|stronger|least affected|partly resistant|partially resistant|some resistance|likely to be resistant|resistant bacteria"
+              ]
+            ],
+            "reject": [
+              [
+                "body|person|patient|people|human*|you",
+                "becom* resistant|build* up resistance|builds resistance|gets used to|get used to|becom* immune"
+              ]
+            ]
+          },
+          {
+            "text": "They can reproduce and mutate further, forming a resistant strain",
+            "hint": "Think about what the survivors do next.",
+            "any": [
+              [
+                "reproduc*|multipl*|divid*|mutat*|breed*",
+                "resist*|strain"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Not all the bacteria have been killed. The surviving bacteria are likely to be the most resistant ones. They can reproduce and mutate further, forming a resistant strain.",
+        "tests": [
+          {
+            "answer": "Not all the bacteria have been killed. The surviving bacteria are likely to be the most resistant ones. They can reproduce and mutate further, forming a resistant strain.",
+            "expect": 3
+          },
+          {
+            "answer": "Some bacteria are still alive and they could mutate into a resistant strain.",
+            "expect": 2
+          },
+          {
+            "answer": "Her body gets used to the antibiotic.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -721,6 +1161,44 @@
             "6"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Many antibiotics are used in hospitals, so resistant strains are selected",
+            "hint": "Think about how much antibiotic is used in hospitals.",
+            "any": [
+              [
+                "many|lots|lot|more|large amount*|frequent*|often|high|widely|regular*|most",
+                "antibiotic*"
+              ]
+            ]
+          },
+          {
+            "text": "Many patients are already ill / have weakened immune systems / wounds, and are in close contact, so infection spreads easily",
+            "hint": "Think about the patients in a hospital.",
+            "any": [
+              [
+                "ill|sick|weak* immun*|weakened|wound*|vulnerab*|close contact|close together|close to each other|crowded|surger*|operation*|elderly|old people|catheter*|spread* easily|spread* quickly|infected people|diseased"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Many antibiotics are used in hospitals, so resistant strains are selected. Many patients are already ill with weakened immune systems or wounds, and are in close contact, so infection spreads easily.",
+        "tests": [
+          {
+            "answer": "Many antibiotics are used in hospitals, so resistant strains are selected. Many patients are already ill with weakened immune systems or wounds, and are in close contact, so infection spreads easily.",
+            "expect": 2
+          },
+          {
+            "answer": "The patients are already ill.",
+            "expect": 1
+          },
+          {
+            "answer": "Hospitals are dirty.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -735,7 +1213,146 @@
         "Level 2 (3 to 4 marks): actions for at least two groups described with clear explanations.",
         "Level 1 (1 to 2 marks): actions listed with little or no explanation."
       ],
-      "explanation": "Cover all three groups in the question and give a reason for each action."
+      "explanation": "Cover all three groups in the question and give a reason for each action.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Doctors should not prescribe antibiotics inappropriately, e.g. for non-serious or viral infections",
+            "hint": "Say what doctors should do.",
+            "any": [
+              [
+                "not|dont|never|avoid|stop|only|less|fewer|reduc*|cut|shouldnt",
+                "prescrib*|antibiotic*|use|using|give|giving",
+                "viral|virus*|non serious|minor|mild|unnecessar*|inappropriat*|needed|necessary|serious|cold*|flu"
+              ]
+            ]
+          },
+          {
+            "text": "Because antibiotics do not kill viruses and unnecessary use selects resistant bacteria",
+            "hint": "Explain why the doctors' action helps.",
+            "any": [
+              [
+                "not|dont|doesnt|cannot|cant|no|wont|unable|ineffective|useless",
+                "kill*|work*|effect*|affect*|treat*|destroy*|help*|cure*",
+                "virus*|viral"
+              ],
+              [
+                "only",
+                "kill*|work*|treat*|affect*",
+                "bacteri*"
+              ],
+              [
+                "select*|surviv*|reproduc*|multipl*|not killed",
+                "resist*"
+              ]
+            ],
+            "reject": [
+              [
+                "body|person|patient|people|human*|you",
+                "becom* resistant|build* up resistance|builds resistance|gets used to|get used to|becom* immune"
+              ]
+            ]
+          },
+          {
+            "text": "Patients should complete their course of antibiotics",
+            "hint": "Say what patients should do.",
+            "any": [
+              [
+                "complet*|finish*|full|whole|all",
+                "course|antibiotic*|prescription|dose*|tablets"
+              ]
+            ]
+          },
+          {
+            "text": "So all bacteria are killed and none survive to mutate and form resistant strains",
+            "hint": "Explain why the patients' action helps.",
+            "any": [
+              [
+                "all|every",
+                "bacteri*",
+                "kill*|dead|die*|destroy*|gone"
+              ],
+              [
+                "none|no|not",
+                "surviv*|left|remain*|alive"
+              ],
+              [
+                "some|few|remaining|surviv*",
+                "resist*|mutat*"
+              ]
+            ],
+            "reject": [
+              [
+                "body|person|patient|people|human*|you",
+                "becom* resistant|build* up resistance|builds resistance|gets used to|get used to|becom* immune"
+              ]
+            ]
+          },
+          {
+            "text": "Agricultural use of antibiotics should be restricted",
+            "hint": "Say what farmers should do.",
+            "any": [
+              [
+                "restrict*|limit*|reduc*|less|ban*|not|stop*|fewer|control*|avoid|cut",
+                "farm*|agricultur*|animal*|livestock"
+              ]
+            ]
+          },
+          {
+            "text": "Because routine use exposes many bacteria to antibiotics and selects resistant strains that can pass to humans",
+            "hint": "Explain why the farmers' action helps.",
+            "any": [
+              [
+                "pass*|spread*|transfer*|transmit*|infect*|get into|enter*|eat*|food|meat|milk|contact|catch",
+                "human*|people|person|us|consum*|farmer*|we"
+              ],
+              [
+                "many|lots|more|large number*|huge",
+                "bacteri*",
+                "expos*|contact"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Doctors should not prescribe antibiotics for viral or non-serious infections, because antibiotics do not kill viruses and unnecessary use selects resistant bacteria. Patients should complete their course of antibiotics so that all the bacteria are killed and none survive to mutate and form resistant strains. Farmers should restrict the use of antibiotics in animals, because routine use exposes many bacteria to antibiotics and resistant strains can pass to humans through food.",
+        "tests": [
+          {
+            "answer": "Doctors should not prescribe antibiotics for viral or non-serious infections, because antibiotics do not kill viruses and unnecessary use selects resistant bacteria. Patients should complete their course of antibiotics so that all the bacteria are killed and none survive to mutate and form resistant strains. Farmers should restrict the use of antibiotics in animals, because routine use exposes many bacteria to antibiotics and resistant strains can pass to humans through food.",
+            "expect": 4
+          },
+          {
+            "answer": "Doctors should not give antibiotics for colds. Patients should finish the course. Farmers should use fewer antibiotics on animals.",
+            "expect": 2
+          },
+          {
+            "answer": "Patients should finish the course so that all the bacteria are killed. Doctors should not prescribe antibiotics for viral infections because antibiotics do not kill viruses.",
+            "expect": 3
+          },
+          {
+            "answer": "Everyone should wash their hands more.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-resistant-bacteria-q27",
@@ -753,6 +1370,195 @@
       "explanation": "Cover all three parts of the question. Use the correct sequence for natural selection, and include the point that new antibiotics are costly and slow to develop.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 480 320\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><path d=\"M64 20V264M97 20V264M130 20V264M163 20V264M196 20V264M229 20V264M262 20V264M295 20V264M328 20V264M361 20V264M394 20V264M427 20V264M460 20V264M64 264H460M64 254.24H460M64 244.48H460M64 234.72H460M64 224.96H460M64 215.2H460M64 205.44H460M64 195.68H460M64 185.92H460M64 176.16H460M64 166.4H460M64 156.64H460M64 146.88H460M64 137.12H460M64 127.36H460M64 117.6H460M64 107.84H460M64 98.08H460M64 88.32H460M64 78.56H460M64 68.8H460M64 59.04H460M64 49.28H460M64 39.52H460M64 29.76H460M64 20H460\" stroke=\"currentColor\" stroke-opacity=\"0.15\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M64 20V264M130 20V264M196 20V264M262 20V264M328 20V264M394 20V264M460 20V264M64 264H460M64 215.2H460M64 166.4H460M64 117.6H460M64 68.8H460M64 20H460\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"64\" y1=\"20\" x2=\"64\" y2=\"264\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"64\" y1=\"264\" x2=\"460\" y2=\"264\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"64\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">1994</text><text x=\"130\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">1996</text><text x=\"196\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">1998</text><text x=\"262\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2000</text><text x=\"328\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2002</text><text x=\"394\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2004</text><text x=\"460\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2006</text><text x=\"58\" y=\"268\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">0</text><text x=\"58\" y=\"219.2\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">10</text><text x=\"58\" y=\"170.4\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">20</text><text x=\"58\" y=\"121.6\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">30</text><text x=\"58\" y=\"72.8\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">40</text><text x=\"58\" y=\"24\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">50</text><text x=\"262\" y=\"308\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Year</text><text x=\"16\" y=\"142\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" transform=\"rotate(-90 16 142)\">Percentage of infections that were MRSA</text><polyline points=\"64,244.48 130,220.08 196,176.16 262,127.36 328,93.2 394,68.8 460,59.04\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M60 240.48L68 248.48M60 248.48L68 240.48\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M126 216.08L134 224.08M126 224.08L134 216.08\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M192 172.16L200 180.16M192 180.16L200 172.16\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M258 123.36L266 131.36M258 131.36L266 123.36\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M324 89.2L332 97.2M324 97.2L332 89.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M390 64.8L398 72.8M390 72.8L398 64.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M456 55.04L464 63.04M456 63.04L464 55.04\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Bacteria reproduce at a fast rate so they can evolve rapidly",
+            "hint": "Say how quickly bacteria reproduce.",
+            "any": [
+              [
+                "bacteri*|they",
+                "reproduc*|evolv*|multipl*|divid*",
+                "fast*|quick*|rapid*|minutes|short time"
+              ]
+            ]
+          },
+          {
+            "text": "Mutations of bacterial pathogens produce new strains, some resistant to antibiotics",
+            "hint": "Say how a resistant strain first arises.",
+            "any": [
+              [
+                "mutat*",
+                "resist*|strain*|new|gene*|dna"
+              ]
+            ]
+          },
+          {
+            "text": "When antibiotics are used the non-resistant bacteria are killed; resistant bacteria survive",
+            "hint": "Say what the antibiotic does to the different bacteria.",
+            "any": [
+              [
+                "resistant",
+                "not|non|nonresistant|susceptible|survive*|unaffected|live|others|rest",
+                "kill*|die|dies|destroy*|survive*|affected"
+              ]
+            ],
+            "reject": [
+              [
+                "body|person|patient|people|human*|you",
+                "becom* resistant|build* up resistance|builds resistance|gets used to|get used to|becom* immune"
+              ]
+            ]
+          },
+          {
+            "text": "Resistant bacteria reproduce and the population of the resistant strain rises",
+            "hint": "Say what happens to the resistant bacteria next.",
+            "any": [
+              [
+                "reproduc*|multipl*|divid*|breed*",
+                "resist*|surviv*|population|strain"
+              ],
+              [
+                "population|number*",
+                "resist*",
+                "increas*|rise*|grow*|go* up"
+              ]
+            ]
+          },
+          {
+            "text": "Spread: people are not immune, there is no effective treatment; spreads in hospitals with many antibiotics and vulnerable patients",
+            "hint": "Say why resistant strains spread.",
+            "any": [
+              [
+                "not|no|lack|without|nobody|arent",
+                "immun*"
+              ],
+              [
+                "hospital*",
+                "ill|sick|weak*|vulnerab*|close contact|many antibiotic*|lots of antibiotic*"
+              ],
+              [
+                "spread*",
+                "no|not|without|ineffective",
+                "treat*|cure*|work*"
+              ]
+            ]
+          },
+          {
+            "text": "Problem: infections become hard or impossible to treat; patients may die from once easily cured infections; operations riskier",
+            "hint": "Say why resistance is a problem for patients.",
+            "any": [
+              [
+                "hard*|difficult|impossible|cannot|cant|no|not|unable|ineffective",
+                "treat*|cure*|work*"
+              ],
+              [
+                "die|death*|deadly|fatal|kill*",
+                "patient*|people|infection*|person"
+              ],
+              [
+                "operation*|surger*|transplant*|chemotherapy",
+                "risk*|danger*"
+              ]
+            ]
+          },
+          {
+            "text": "New antibiotics are costly and slow to develop, so unlikely to keep up with new resistant strains",
+            "hint": "Say why we cannot simply make new antibiotics.",
+            "any": [
+              [
+                "cost*|expensive|money|slow*|years|long time|time consuming|takes time",
+                "new antibiotic*|develop*|test*|make*|making|produc*|discover*"
+              ]
+            ]
+          },
+          {
+            "text": "Inappropriate prescribing, not completing courses and agricultural use increase this",
+            "hint": "Say which human actions make resistance more likely.",
+            "any": [
+              [
+                "overprescri*|over prescri*|overus*|over us*|inappropriat*|unnecessar*"
+              ],
+              [
+                "prescri*",
+                "viral|virus*|cold*|minor|non serious"
+              ],
+              [
+                "not|dont|didnt|stop*|fail*",
+                "complet*|finish*",
+                "course*"
+              ],
+              [
+                "farm*|agricultur*|livestock|animal*",
+                "antibiotic*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              3,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              2,
+              3
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "requires": [
+              2,
+              3
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Bacteria reproduce at a fast rate, so they can evolve quickly. Mutations in bacteria produce new strains, and some are resistant to antibiotics. When an antibiotic is used, the non-resistant bacteria are killed but the resistant bacteria survive. The resistant bacteria reproduce, so the population of the resistant strain rises. Overprescribing antibiotics, not completing courses and using antibiotics in farming all make this more likely. Resistant strains spread because people are not immune to the new strain and there is no effective treatment, especially in hospitals where many antibiotics are used and patients are already ill. This is a serious problem because infections become hard to treat, so patients may die from infections that were once easily cured. New antibiotics are expensive and take many years to develop, so they are unlikely to keep up with new resistant strains.",
+        "tests": [
+          {
+            "answer": "Bacteria reproduce at a fast rate, so they can evolve quickly. Mutations in bacteria produce new strains, and some are resistant to antibiotics. When an antibiotic is used, the non-resistant bacteria are killed but the resistant bacteria survive. The resistant bacteria reproduce, so the population of the resistant strain rises. Overprescribing antibiotics, not completing courses and using antibiotics in farming all make this more likely. Resistant strains spread because people are not immune to the new strain and there is no effective treatment, especially in hospitals where many antibiotics are used and patients are already ill. This is a serious problem because infections become hard to treat, so patients may die from infections that were once easily cured. New antibiotics are expensive and take many years to develop, so they are unlikely to keep up with new resistant strains.",
+            "expect": 6
+          },
+          {
+            "answer": "A mutation makes some bacteria resistant. The antibiotic kills the other bacteria but the resistant ones survive and reproduce. People can die because the infection is hard to treat.",
+            "expect": 4
+          },
+          {
+            "answer": "Bacteria become immune to antibiotics. This means people die.",
+            "expect": 1
+          },
+          {
+            "answer": "MRSA is a type of virus that spreads in hospitals.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -785,6 +1591,139 @@
             "250",
             "45"
           ]
+        ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "For: routine use exposes huge numbers of bacteria to antibiotics, selecting for resistant strains",
+            "hint": "Give a reason for the ban linked to how resistance develops.",
+            "any": [
+              [
+                "select*|surviv*|reproduc*|multipl*|not killed",
+                "resist*"
+              ],
+              [
+                "many|lots|more|large number*|huge|large amount*",
+                "bacteri*",
+                "expos*|contact"
+              ]
+            ],
+            "reject": [
+              [
+                "body|person|patient|people|human*|you",
+                "becom* resistant|build* up resistance|builds resistance|gets used to|get used to|becom* immune"
+              ]
+            ]
+          },
+          {
+            "text": "For: resistant bacteria can pass to humans through food or contact",
+            "hint": "Say how this affects people.",
+            "any": [
+              [
+                "pass*|spread*|transfer*|transmit*|infect*|get into|enter*|eat*|food|meat|milk|contact|catch",
+                "human*|people|person|us|consum*|farmer*|we"
+              ]
+            ]
+          },
+          {
+            "text": "For: restricting use reduces the rate of resistance and protects antibiotics for human medicine (new antibiotics are costly and slow to develop)",
+            "hint": "Say what a ban would achieve for human medicine.",
+            "any": [
+              [
+                "reduc*|slow*|less|lower|decreas*|fewer",
+                "resist*"
+              ],
+              [
+                "protect*|preserv*|keep*|still work*|remain effective|stay effective",
+                "antibiotic*|medicine"
+              ],
+              [
+                "new antibiotic*",
+                "cost*|expensive|slow*|years|long time"
+              ]
+            ]
+          },
+          {
+            "text": "Against: sick animals may need antibiotics to treat bacterial infections, for animal welfare",
+            "hint": "Give a reason against a total ban, thinking about the animals.",
+            "any": [
+              [
+                "sick|ill|infect*|disease*",
+                "animal*|cow*|pig*|chicken*|livestock",
+                "treat*|need*|cure*|suffer*|pain"
+              ],
+              [
+                "welfare|suffer*|cruel*"
+              ]
+            ]
+          },
+          {
+            "text": "Against: animals could die, causing financial loss and higher food prices; disease could spread through herds",
+            "hint": "Give a reason against a total ban, thinking about farmers or food.",
+            "any": [
+              [
+                "die|death|dying|loss|lose|money|profit*|price*|cost*|expensive|income",
+                "animal*|farm*|food|livestock|meat"
+              ],
+              [
+                "spread*",
+                "herd*|flock*|animal*|farm*"
+              ]
+            ]
+          },
+          {
+            "text": "Conclusion: e.g. restrict use (ban routine use for growth or prevention) but allow vets to treat sick animals",
+            "hint": "Give a justified judgement on the proposal.",
+            "any": [
+              [
+                "restrict*|limit*|partial|allow*|instead|rather than|except*",
+                "ban|banned|banning|sick|treat*|routine|prevent*|growth"
+              ],
+              [
+                "overall|in conclusion|conclusion|on balance|i think|i would|i believe",
+                "ban*|restrict*|limit*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "For a ban: routine use on farms exposes huge numbers of bacteria to antibiotics, so resistant strains are selected. These resistant bacteria can pass to humans through food or contact with animals. Banning use would reduce the rate of development of resistance and protect antibiotics for human medicine, which matters because new antibiotics are expensive and slow to develop. Against a total ban: sick animals may need antibiotics to treat infections, for their welfare. Without them, animals could die, causing financial loss to farmers and higher food prices. In conclusion, I think routine use should be banned but vets should be allowed to treat sick animals, because this reduces resistance while protecting animal welfare.",
+        "tests": [
+          {
+            "answer": "For a ban: routine use on farms exposes huge numbers of bacteria to antibiotics, so resistant strains are selected. These resistant bacteria can pass to humans through food or contact with animals. Banning use would reduce the rate of development of resistance and protect antibiotics for human medicine, which matters because new antibiotics are expensive and slow to develop. Against a total ban: sick animals may need antibiotics to treat infections, for their welfare. Without them, animals could die, causing financial loss to farmers and higher food prices. In conclusion, I think routine use should be banned but vets should be allowed to treat sick animals, because this reduces resistance while protecting animal welfare.",
+            "expect": 4
+          },
+          {
+            "answer": "A ban would reduce antibiotic resistance. But sick animals need treatment, so animals might die and farmers lose money.",
+            "expect": 3
+          },
+          {
+            "answer": "Antibiotics should be banned because they are bad.",
+            "expect": 0
+          }
         ]
       }
     }

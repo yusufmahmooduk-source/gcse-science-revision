@@ -415,7 +415,86 @@
         "1 mark: (a) covalent",
         "1 mark: (b) metallic"
       ],
-      "explanation": "Water contains only non-metals, so the atoms share pairs of electrons (covalent). Iron is a metallic element, so it has metallic bonding."
+      "explanation": "Water contains only non-metals, so the atoms share pairs of electrons (covalent). Iron is a metallic element, so it has metallic bonding.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(a) covalent",
+            "hint": "Water is made of non-metal atoms only. What type of bonding does that give?",
+            "any": [
+              {
+                "terms": [
+                  "covalent",
+                  "metallic"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "water|h2o|h₂o",
+                  "covalent"
+                ],
+                "ordered": true
+              },
+              [
+                "a covalent|a is covalent"
+              ]
+            ],
+            "reject": [
+              [
+                "water is metallic|water is ionic|h2o is metallic|h₂o is metallic|h2o is ionic|h₂o is ionic|a is metallic|a is ionic|a ionic|a metallic"
+              ]
+            ]
+          },
+          {
+            "text": "(b) metallic",
+            "hint": "Iron is a metal element on its own. What type of bonding does that give?",
+            "any": [
+              {
+                "terms": [
+                  "covalent",
+                  "metallic"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "iron|fe",
+                  "metallic"
+                ],
+                "ordered": true
+              },
+              [
+                "b metallic|b is metallic"
+              ]
+            ],
+            "reject": [
+              [
+                "iron is covalent|iron is ionic|fe is covalent|fe is ionic|b is covalent|b is ionic|b covalent|b ionic"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "(a) Water has covalent bonding. (b) Iron has metallic bonding.",
+        "tests": [
+          {
+            "answer": "(a) covalent (b) metallic",
+            "expect": 2
+          },
+          {
+            "answer": "a) covalent b) ionic",
+            "expect": 1
+          },
+          {
+            "answer": "(a) metallic (b) covalent",
+            "expect": 0
+          },
+          {
+            "answer": "(a) ionic (b) ionic",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-chemical-bonds-q12",
@@ -433,7 +512,55 @@
       "markScheme": [
         "1 mark: a shared pair of electrons (between two atoms)"
       ],
-      "explanation": "A covalent bond is a pair of electrons shared between two atoms, usually non-metal atoms."
+      "explanation": "A covalent bond is a pair of electrons shared between two atoms, usually non-metal atoms.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A shared pair of electrons (between two atoms)",
+            "hint": "Say exactly what happens to the electrons, and how many.",
+            "any": [
+              [
+                "shar*",
+                "pair*",
+                "electron*"
+              ],
+              [
+                "shar*",
+                "two|2",
+                "electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "transfer*|lose*|lost|gain*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A covalent bond is a shared pair of electrons between two atoms.",
+        "tests": [
+          {
+            "answer": "A pair of electrons shared between two atoms.",
+            "expect": 1
+          },
+          {
+            "answer": "Two atoms share two electrons.",
+            "expect": 1
+          },
+          {
+            "answer": "A strong bond between atoms.",
+            "expect": 0
+          },
+          {
+            "answer": "Atoms share electrons.",
+            "expect": 0
+          },
+          {
+            "answer": "A pair of electrons is transferred from one atom to another.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-chemical-bonds-q13",
@@ -452,7 +579,82 @@
         "1 mark: metal atoms lose electrons to form positive ions",
         "1 mark: non-metal atoms gain electrons to form negative ions"
       ],
-      "explanation": "Losing negatively charged electrons leaves the metal ion with more protons than electrons, so it is positive. Gaining electrons makes the non-metal ion negative."
+      "explanation": "Losing negatively charged electrons leaves the metal ion with more protons than electrons, so it is positive. Gaining electrons makes the non-metal ion negative.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Metal atoms lose electrons to form positive ions",
+            "hint": "What charge do metal ions have, and why?",
+            "any": [
+              {
+                "terms": [
+                  "metal*",
+                  "positive*|cation*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "metal*",
+                  "los*|lost|give away|give up|donat*",
+                  "electron*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "non-metal* form* positive|non-metal* positive|non-metal* los*|non-metal* become* positive|non-metal* give*"
+              ]
+            ]
+          },
+          {
+            "text": "Non-metal atoms gain electrons to form negative ions",
+            "hint": "What charge do non-metal ions have, and why?",
+            "any": [
+              {
+                "terms": [
+                  "non-metal*|nonmetal*|non metal*",
+                  "negative*|anion*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "non-metal*|nonmetal*|non metal*",
+                  "gain*|accept*|receiv*|take*",
+                  "electron*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "non-metal* form* positive|non-metal* positive|non-metal* los*|non-metal* become* positive|non-metal* give*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Metal atoms lose electrons to form positive ions. Non-metal atoms gain electrons to form negative ions.",
+        "tests": [
+          {
+            "answer": "Metals form positive ions and non-metals form negative ions.",
+            "expect": 2
+          },
+          {
+            "answer": "Metal atoms lose electrons so they become positive.",
+            "expect": 1
+          },
+          {
+            "answer": "Metals form negative ions and non-metals form positive ions.",
+            "expect": 0
+          },
+          {
+            "answer": "They become charged.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-chemical-bonds-q14",
@@ -475,7 +677,129 @@
         "1 mark: (two) electrons are transferred from magnesium (atom) to oxygen (atom)",
         "1 mark: forming Mg²⁺ and O²⁻ ions / positive magnesium ion and negative oxide ion"
       ],
-      "explanation": "Magnesium is in Group 2 and loses its 2 outer electrons; oxygen is in Group 6 and gains 2 electrons. Both ions then have a full outer shell."
+      "explanation": "Magnesium is in Group 2 and loses its 2 outer electrons; oxygen is in Group 6 and gains 2 electrons. Both ions then have a full outer shell.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(Two) electrons are transferred from magnesium (atom) to oxygen (atom)",
+            "hint": "Say which way the electrons move, and between which atoms.",
+            "any": [
+              {
+                "terms": [
+                  "electron*",
+                  "from",
+                  "magnesium|mg",
+                  "to",
+                  "oxygen|o"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "magnesium|mg",
+                  "los*|lost|give*|gave|donat*|transfer*",
+                  "electron*",
+                  "to",
+                  "oxygen|o"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "magnesium|mg",
+                  "los*|lost|give*|gave",
+                  "electron*",
+                  "oxygen|o",
+                  "gain*|accept*|receiv*|take*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "oxygen|o",
+                  "los*|lost|give*|gave|donat*",
+                  "electron*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "from",
+                  "oxygen|o",
+                  "to",
+                  "magnesium|mg"
+                ],
+                "ordered": true
+              },
+              [
+                "shar*",
+                "electron*"
+              ]
+            ]
+          },
+          {
+            "text": "Forming Mg²⁺ and O²⁻ ions / a positive magnesium ion and a negative oxide ion",
+            "hint": "Name or give the charges of the two ions that form.",
+            "any": [
+              [
+                "mg²⁺|mg2+|mg 2+|mg+2",
+                "o²⁻|o2-|o 2-|o-2"
+              ],
+              [
+                "magnesium",
+                "positive|2+",
+                "oxide|oxygen",
+                "negative|2-"
+              ],
+              [
+                "2+",
+                "2-",
+                "ion*"
+              ]
+            ],
+            "reject": [
+              [
+                "mg²⁻|mg2-|o²⁺|o2+"
+              ],
+              {
+                "terms": [
+                  "magnesium",
+                  "negative"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "oxide|oxygen",
+                  "positive"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Two electrons are transferred from the magnesium atom to the oxygen atom. This forms a magnesium ion, Mg²⁺, and an oxide ion, O²⁻.",
+        "tests": [
+          {
+            "answer": "Magnesium gives two electrons to oxygen, forming Mg2+ and O2- ions.",
+            "expect": 2
+          },
+          {
+            "answer": "Two electrons are transferred from magnesium to oxygen.",
+            "expect": 1
+          },
+          {
+            "answer": "Oxygen loses two electrons to magnesium, forming Mg2+ and O2- ions.",
+            "expect": 1
+          },
+          {
+            "answer": "Magnesium and oxygen share electrons.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-chemical-bonds-q15",
@@ -494,7 +818,65 @@
         "1 mark: outer shell electrons (of the metal atoms)",
         "1 mark: are free to move through the whole structure / not tied to any one atom"
       ],
-      "explanation": "In a metal the outer shell electrons leave their atoms and move freely throughout the structure, shared by all the positive ions."
+      "explanation": "In a metal the outer shell electrons leave their atoms and move freely throughout the structure, shared by all the positive ions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Outer shell electrons (of the metal atoms)",
+            "hint": "Which electrons of each metal atom are these?",
+            "any": [
+              [
+                "outer*|valence|highest energy level",
+                "electron*|shell*"
+              ]
+            ],
+            "reject": [
+              [
+                "inner shell*|inner electron*|all the electrons|all electrons"
+              ]
+            ]
+          },
+          {
+            "text": "Are free to move through the whole structure / not tied to any one atom",
+            "hint": "Describe what these electrons are able to do.",
+            "any": [
+              [
+                "free|freely",
+                "mov*|travel*|flow*|roam*|drift*"
+              ],
+              [
+                "not|no longer|never|arent",
+                "attach*|tied|bound|held|fixed|belong*|stuck|associated|locked",
+                "one|single|particular|individual|specific",
+                "atom*|ion*"
+              ],
+              [
+                "mov*|travel*|flow*|roam*|drift*",
+                "throughout|through the whole|through the structure|whole structure|entire structure|whole metal|all over|anywhere"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Delocalised electrons are the outer shell electrons of the metal atoms. They are free to move through the whole structure and are not tied to any one atom.",
+        "tests": [
+          {
+            "answer": "They are the outer electrons, which are free to move through the metal.",
+            "expect": 2
+          },
+          {
+            "answer": "Electrons that are not attached to one particular atom.",
+            "expect": 1
+          },
+          {
+            "answer": "Electrons that are spread out.",
+            "expect": 0
+          },
+          {
+            "answer": "Electrons that are shared.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-chemical-bonds-q16",
@@ -513,7 +895,72 @@
         "1 mark: share pairs of electrons",
         "1 mark: delocalised"
       ],
-      "explanation": "These three sentences summarise the spec statement for 4.2.1.1. 'Ions' alone is acceptable for the first mark only if the idea of opposite charges is clear."
+      "explanation": "These three sentences summarise the spec statement for 4.2.1.1. 'Ions' alone is acceptable for the first mark only if the idea of opposite charges is clear.",
+      "rubric": {
+        "points": [
+          {
+            "text": "oppositely charged ions",
+            "hint": "Name the particles in ionic bonding and say what is special about their charges.",
+            "any": [
+              [
+                "opposite*|oppositely",
+                "charge*",
+                "ion*"
+              ],
+              [
+                "positive*",
+                "negative*",
+                "ion*"
+              ]
+            ]
+          },
+          {
+            "text": "share pairs of electrons",
+            "hint": "What do the atoms in covalent bonding do with their electrons? Be precise about how many.",
+            "any": [
+              [
+                "shar*",
+                "pair*",
+                "electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "covalent",
+                "transfer*"
+              ]
+            ]
+          },
+          {
+            "text": "delocalised",
+            "hint": "What word describes the electrons in a metal that are not tied to one atom?",
+            "any": [
+              [
+                "delocali*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In ionic bonding, the particles are oppositely charged ions. In covalent bonding, the particles are atoms which share pairs of electrons. In metallic bonding, the particles are atoms which share delocalised electrons.",
+        "tests": [
+          {
+            "answer": "oppositely charged ions; share pairs of electrons; delocalised",
+            "expect": 3
+          },
+          {
+            "answer": "ions; share electrons; delocalised",
+            "expect": 1
+          },
+          {
+            "answer": "positive and negative ions; share pairs of electrons; free",
+            "expect": 2
+          },
+          {
+            "answer": "atoms; lose electrons; outer",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-chemical-bonds-q17",
@@ -556,7 +1003,116 @@
         "2 marks: all four correct: (a) ionic (b) covalent (c) metallic (d) covalent",
         "1 mark: two or three correct"
       ],
-      "explanation": "Calcium is a metal with chlorine (ionic). NH₃ and CO contain only non-metals (covalent). Zinc on its own is metallic."
+      "explanation": "Calcium is a metal with chlorine (ionic). NH₃ and CO contain only non-metals (covalent). Zinc on its own is metallic.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(a) ionic",
+            "hint": "Calcium chloride: a metal combined with a non-metal.",
+            "any": [
+              {
+                "terms": [
+                  "ionic",
+                  "covalent",
+                  "metallic",
+                  "covalent"
+                ],
+                "ordered": true
+              },
+              [
+                "a ionic|a is ionic|a has ionic|a contains ionic|calcium chloride ionic|calcium chloride is ionic|calcium chloride has ionic|calcium chloride contains ionic|cacl2 ionic|cacl2 is ionic|cacl2 has ionic|cacl2 contains ionic|cacl₂ ionic|cacl₂ is ionic|cacl₂ has ionic|cacl₂ contains ionic"
+              ]
+            ]
+          },
+          {
+            "text": "(b) covalent",
+            "hint": "Ammonia: non-metals only.",
+            "any": [
+              {
+                "terms": [
+                  "ionic",
+                  "covalent",
+                  "metallic",
+                  "covalent"
+                ],
+                "ordered": true
+              },
+              [
+                "b covalent|b is covalent|b has covalent|b contains covalent|ammonia covalent|ammonia is covalent|ammonia has covalent|ammonia contains covalent|nh3 covalent|nh3 is covalent|nh3 has covalent|nh3 contains covalent|nh₃ covalent|nh₃ is covalent|nh₃ has covalent|nh₃ contains covalent"
+              ]
+            ]
+          },
+          {
+            "text": "(c) metallic",
+            "hint": "Zinc: a metal element on its own.",
+            "any": [
+              {
+                "terms": [
+                  "ionic",
+                  "covalent",
+                  "metallic",
+                  "covalent"
+                ],
+                "ordered": true
+              },
+              [
+                "c metallic|c is metallic|c has metallic|c contains metallic|zinc metallic|zinc is metallic|zinc has metallic|zinc contains metallic|zn metallic|zn is metallic|zn has metallic|zn contains metallic"
+              ]
+            ]
+          },
+          {
+            "text": "(d) covalent",
+            "hint": "Carbon monoxide: non-metals only.",
+            "any": [
+              {
+                "terms": [
+                  "ionic",
+                  "covalent",
+                  "metallic",
+                  "covalent"
+                ],
+                "ordered": true
+              },
+              [
+                "d covalent|d is covalent|d has covalent|d contains covalent|carbon monoxide covalent|carbon monoxide is covalent|carbon monoxide has covalent|carbon monoxide contains covalent|co covalent|co is covalent|co has covalent|co contains covalent"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 2
+          },
+          {
+            "points": 2,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "(a) ionic (b) covalent (c) metallic (d) covalent",
+        "tests": [
+          {
+            "answer": "ionic, covalent, metallic, covalent",
+            "expect": 2
+          },
+          {
+            "answer": "(a) ionic\n(b) covalent\n(c) metallic\n(d) covalent",
+            "expect": 2
+          },
+          {
+            "answer": "(a) ionic (b) covalent (c) metallic (d) ionic",
+            "expect": 1
+          },
+          {
+            "answer": "(a) covalent (b) ionic (c) metallic (d) ionic",
+            "expect": 0
+          },
+          {
+            "answer": "(a) covalent (b) covalent (c) covalent (d) covalent",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c2-chemical-bonds-q18",
@@ -577,7 +1133,119 @@
         "1 mark: an electron is transferred from sodium to chlorine (not shared)",
         "1 mark: forming Na⁺ and Cl⁻ ions held together by (electrostatic) attraction between opposite charges"
       ],
-      "explanation": "Covalent bonding only happens between non-metals. Sodium loses its single outer electron to chlorine, forming ions which attract each other."
+      "explanation": "Covalent bonding only happens between non-metals. Sodium loses its single outer electron to chlorine, forming ions which attract each other.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Sodium is a metal (and chlorine a non-metal) so the bonding is ionic",
+            "hint": "Think about which kind of element sodium is, and what bonding that gives.",
+            "any": [
+              [
+                "sodium|na",
+                "metal"
+              ],
+              [
+                "metal and a non-metal|metal and non-metal|metal with a non-metal|metal and chlorine",
+                "ionic"
+              ]
+            ],
+            "reject": [
+              [
+                "sodium is a non-metal|na is a non-metal|sodium is non-metal"
+              ]
+            ]
+          },
+          {
+            "text": "An electron is transferred from sodium to chlorine (not shared)",
+            "hint": "Describe what really happens to the electron, and in which direction.",
+            "any": [
+              {
+                "terms": [
+                  "sodium|na",
+                  "los*|lost|give*|gave|donat*|transfer*",
+                  "electron*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "electron*",
+                  "transfer*|mov*|pass*|given",
+                  "from",
+                  "sodium|na",
+                  "to",
+                  "chlorine|cl"
+                ],
+                "ordered": true
+              },
+              [
+                "electron*",
+                "transfer*"
+              ],
+              {
+                "terms": [
+                  "chlorine|cl",
+                  "gain*|accept*|receiv*|take*",
+                  "electron*",
+                  "from",
+                  "sodium|na"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "chlorine|cl",
+                  "los*|lost|give*|gave|donat*",
+                  "electron*",
+                  "to",
+                  "sodium|na"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "from",
+                  "chlorine|cl",
+                  "to",
+                  "sodium|na"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Forming Na⁺ and Cl⁻ ions held together by (electrostatic) attraction between opposite charges",
+            "hint": "What particles form, and what holds them together?",
+            "any": [
+              [
+                "attract*|electrostatic",
+                "ion*|na⁺|na+|cl⁻|cl-|opposite*|charge*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Sodium is a metal and chlorine is a non-metal, so the bonding is ionic, not covalent. Sodium transfers one electron to chlorine instead of sharing it. This forms Na⁺ and Cl⁻ ions, which are held together by strong electrostatic attraction between the oppositely charged ions.",
+        "tests": [
+          {
+            "answer": "Sodium is a metal, so it is ionic. Sodium loses an electron to chlorine to form Na+ and Cl- ions which attract each other.",
+            "expect": 3
+          },
+          {
+            "answer": "The electrons are transferred, not shared.",
+            "expect": 1
+          },
+          {
+            "answer": "Sodium chloride is ionic.",
+            "expect": 0
+          },
+          {
+            "answer": "Chlorine gives an electron to sodium.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-chemical-bonds-q19",
@@ -598,7 +1266,79 @@
         "1 mark: hydrogen and chlorine are both non-metals",
         "1 mark: the atoms share a pair of electrons (so HCl gas is made of molecules, not ions)"
       ],
-      "explanation": "The type of bonding depends on the elements: two non-metals share electrons. Ions only form later, when HCl reacts with water."
+      "explanation": "The type of bonding depends on the elements: two non-metals share electrons. Ions only form later, when HCl reacts with water.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Hydrogen and chlorine are both non-metals",
+            "hint": "What kind of elements are hydrogen and chlorine?",
+            "any": [
+              [
+                "both|two|only",
+                "non-metal*"
+              ],
+              [
+                "hydrogen|h",
+                "chlorine|cl",
+                "non-metal*"
+              ]
+            ],
+            "reject": [
+              [
+                "hydrogen is a metal|chlorine is a metal"
+              ]
+            ]
+          },
+          {
+            "text": "The atoms share a pair of electrons (so HCl gas is made of molecules, not ions)",
+            "hint": "What do the atoms do with their electrons in the molecule?",
+            "any": [
+              [
+                "shar*",
+                "pair*",
+                "electron*"
+              ],
+              [
+                "shar*",
+                "two|2",
+                "electron*"
+              ],
+              [
+                "molecule*",
+                "no|not|isnt|arent",
+                "ion*"
+              ]
+            ],
+            "reject": [
+              [
+                "hydrogen",
+                "transfer*|give*|gave|los*|lost",
+                "electron*",
+                "chlorine"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Hydrogen and chlorine are both non-metals, so the atoms share a pair of electrons. Hydrogen chloride gas is made of molecules, not ions.",
+        "tests": [
+          {
+            "answer": "They are both non-metals and they share a pair of electrons.",
+            "expect": 2
+          },
+          {
+            "answer": "The H and Cl atoms share a pair of electrons.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it forms H+ ions.",
+            "expect": 0
+          },
+          {
+            "answer": "Hydrogen gives its electron to chlorine.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-chemical-bonds-q20",
@@ -616,7 +1356,61 @@
         "1 mark: both atoms need to gain electrons (to get a full outer shell) / neither atom readily loses electrons",
         "1 mark: by sharing pairs of electrons both atoms gain a full outer shell"
       ],
-      "explanation": "Non-metal atoms have nearly full outer shells, so neither wants to lose electrons. Sharing lets both count the shared electrons towards a full shell."
+      "explanation": "Non-metal atoms have nearly full outer shells, so neither wants to lose electrons. Sharing lets both count the shared electrons towards a full shell.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both atoms need to gain electrons (to get a full outer shell) / neither atom readily loses electrons",
+            "hint": "Think about what each non-metal atom needs to do to get a full outer shell.",
+            "any": [
+              [
+                "both|each|all|they",
+                "gain*|need*|accept*|want*",
+                "electron*"
+              ],
+              [
+                "neither|not|cannot|cant|unable|too much energy|too many",
+                "los*|lose|give*|transfer*",
+                "electron*"
+              ],
+              [
+                "nearly full|almost full|close to full|nearly complete|almost complete",
+                "shell*"
+              ]
+            ]
+          },
+          {
+            "text": "By sharing pairs of electrons both atoms gain a full outer shell",
+            "hint": "How does sharing help both atoms at once?",
+            "any": [
+              [
+                "shar*",
+                "full|complete|stable|noble gas|8 electrons|eight electrons|octet",
+                "shell*|both|each|electron*|structure"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Both non-metal atoms need to gain electrons to get a full outer shell, so neither atom readily loses electrons. By sharing pairs of electrons, both atoms can gain a full outer shell at the same time.",
+        "tests": [
+          {
+            "answer": "Both atoms need to gain electrons, and by sharing both atoms get a full outer shell.",
+            "expect": 2
+          },
+          {
+            "answer": "Sharing lets both atoms have a full outer shell.",
+            "expect": 1
+          },
+          {
+            "answer": "Because sharing is easier.",
+            "expect": 0
+          },
+          {
+            "answer": "Non-metals like to share.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-chemical-bonds-q21",
@@ -631,7 +1425,40 @@
       "markScheme": [
         "1 mark: metallic"
       ],
-      "explanation": "Alloys are mixtures of metals (or a metal with small amounts of another element), and they keep metallic bonding."
+      "explanation": "Alloys are mixtures of metals (or a metal with small amounts of another element), and they keep metallic bonding.",
+      "rubric": {
+        "points": [
+          {
+            "text": "metallic",
+            "hint": "Alloys are mixtures of metals. What type of bonding do metals have?",
+            "any": [
+              [
+                "metallic"
+              ]
+            ],
+            "reject": [
+              [
+                "ionic|covalent"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Metallic bonding.",
+        "tests": [
+          {
+            "answer": "metallic",
+            "expect": 1
+          },
+          {
+            "answer": "covalent",
+            "expect": 0
+          },
+          {
+            "answer": "ionic and metallic",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-chemical-bonds-q22",
@@ -649,7 +1476,77 @@
       "markScheme": [
         "1 mark each, any two: both are strong; both contain positive (metal) ions; both involve the outer shell electrons of metal atoms; both involve electrostatic attraction between opposite charges"
       ],
-      "explanation": "Both have positive metal ions held by attraction to negative charge: in ionic compounds the negative charge is on non-metal ions; in metals it is the delocalised electrons."
+      "explanation": "Both have positive metal ions held by attraction to negative charge: in ionic compounds the negative charge is on non-metal ions; in metals it is the delocalised electrons.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Both are strong",
+            "hint": "Compare the strength of the two types of bond.",
+            "any": [
+              [
+                "strong*"
+              ]
+            ],
+            "reject": [
+              [
+                "weak"
+              ]
+            ]
+          },
+          {
+            "text": "Both contain positive (metal) ions",
+            "hint": "Think about the particles present in both.",
+            "any": [
+              [
+                "positive*|cation*",
+                "ion*|metal*"
+              ],
+              [
+                "metal ion*"
+              ]
+            ]
+          },
+          {
+            "text": "Both involve the outer shell electrons of metal atoms",
+            "hint": "Which electrons of the metal atom are involved in both?",
+            "any": [
+              [
+                "outer*|valence",
+                "electron*"
+              ]
+            ]
+          },
+          {
+            "text": "Both involve electrostatic attraction between opposite charges",
+            "hint": "What holds the particles together in both?",
+            "any": [
+              [
+                "attract*|electrostatic"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Both are strong bonds. Both contain positive metal ions.",
+        "tests": [
+          {
+            "answer": "Both are strong; both involve electrostatic attraction between opposite charges",
+            "expect": 2
+          },
+          {
+            "answer": "They both contain positive ions, they both share electrons",
+            "expect": 1
+          },
+          {
+            "answer": "Both share electrons, both are found in solids, both are strong",
+            "expect": 0
+          },
+          {
+            "answer": "They are both bonds.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-chemical-bonds-q23",
@@ -702,7 +1599,167 @@
         "Level 2 (3 to 4 marks): clear comparison of transfer versus sharing, with ions formed in ionic but not covalent bonding, and a correct example of each",
         "Level 1 (1 to 2 marks): basic statements such as 'ionic transfers, covalent shares', or one correct example"
       ],
-      "explanation": "The key contrast is transfer (forming charged ions) versus sharing (forming molecules or giant covalent structures). Examples must match: a metal + non-metal for ionic, non-metals only for covalent."
+      "explanation": "The key contrast is transfer (forming charged ions) versus sharing (forming molecules or giant covalent structures). Examples must match: a metal + non-metal for ionic, non-metals only for covalent.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Ionic: outer electrons transferred from metal atom to non-metal atom",
+            "hint": "Describe what happens to the electrons in ionic bonding.",
+            "any": [
+              [
+                "ionic",
+                "electron*",
+                "transfer*|los*|lost|gain*|give*|gave|donat*"
+              ],
+              {
+                "terms": [
+                  "metal*",
+                  "los*|lost|give*|gave|transfer*|donat*",
+                  "electron*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "ionic bond* shar*|ionic bonding electrons are shared|ionic bonding the electrons are shared|ionic bonding involves shar*|ionic bonding atoms share"
+              ]
+            ]
+          },
+          {
+            "text": "Metal forms a positive ion, non-metal forms a negative ion",
+            "hint": "What particles form in ionic bonding?",
+            "any": [
+              [
+                "positive*",
+                "negative*",
+                "ion*"
+              ],
+              [
+                "opposite*|oppositely",
+                "charge*",
+                "ion*"
+              ]
+            ]
+          },
+          {
+            "text": "Oppositely charged ions attract (electrostatic attraction)",
+            "hint": "What holds the ions together?",
+            "any": [
+              [
+                "attract*|electrostatic",
+                "ion*|charge*"
+              ]
+            ]
+          },
+          {
+            "text": "Covalent: atoms share pairs of electrons",
+            "hint": "Describe what happens to the electrons in covalent bonding.",
+            "any": [
+              [
+                "shar*",
+                "pair*",
+                "electron*"
+              ],
+              [
+                "covalent",
+                "shar*",
+                "electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "covalent bonding electrons are transferred|covalent bonding involves transfer*|covalent bond* transfer*"
+              ]
+            ]
+          },
+          {
+            "text": "No ions are formed in covalent bonding / each shared pair is one bond",
+            "hint": "What does NOT happen in covalent bonding that does in ionic?",
+            "any": [
+              [
+                "covalent|shar*|molecule*",
+                "no|not|without|never|neither",
+                "ion*|charge*"
+              ],
+              [
+                "each|one",
+                "shared pair",
+                "bond"
+              ]
+            ]
+          },
+          {
+            "text": "A correct example of an ionic substance",
+            "hint": "Give an example of a compound with ionic bonding.",
+            "any": [
+              [
+                "sodium chloride|nacl|magnesium oxide|mgo|potassium chloride|kcl|calcium chloride|cacl2|cacl₂|lithium fluoride|lif|sodium oxide|na2o|na₂o|magnesium chloride|mgcl2|mgcl₂|calcium oxide|cao|potassium bromide|kbr|sodium bromide|nabr|lithium chloride|licl|potassium iodide|ki|sodium fluoride|naf",
+                "ionic|example|eg|such as|for instance|like|found in"
+              ]
+            ]
+          },
+          {
+            "text": "A correct example of a covalent substance",
+            "hint": "Give an example of a substance with covalent bonding.",
+            "any": [
+              [
+                "water|h2o|h₂o|methane|ch4|ch₄|chlorine|cl2|cl₂|hydrogen|h2|h₂|ammonia|nh3|nh₃|carbon dioxide|co2|co₂|oxygen|o2|o₂|hydrogen chloride|hcl|diamond|nitrogen|n2|n₂|silicon dioxide|sio2|sio₂|ethane|graphite|carbon monoxide",
+                "covalent|example|eg|such as|for instance|like|found in"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              4,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              1,
+              4
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "In ionic bonding, outer shell electrons are transferred from a metal atom to a non-metal atom. The metal forms a positive ion and the non-metal forms a negative ion, and these oppositely charged ions attract each other by electrostatic attraction. An example is sodium chloride, which is ionic. In covalent bonding, however, non-metal atoms share pairs of electrons, so no ions are formed. An example of a covalent substance is water.",
+        "tests": [
+          {
+            "answer": "Ionic bonding transfers electrons from the metal to the non-metal, forming positive and negative ions which attract. For example sodium chloride. Whereas covalent bonding shares pairs of electrons, so no ions are made, for example methane.",
+            "expect": 4
+          },
+          {
+            "answer": "In ionic bonding electrons are transferred, so positive and negative ions form that attract. In covalent bonding atoms share pairs of electrons.",
+            "expect": 3
+          },
+          {
+            "answer": "Ionic transfers electrons, covalent shares them.",
+            "expect": 2
+          },
+          {
+            "answer": "Ionic bonds are stronger than covalent bonds.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-chemical-bonds-q25",
@@ -717,7 +1774,227 @@
         "Level 2 (3 to 4 marks): at least two bond types correctly described, or all three named with limited description of the electrons",
         "Level 1 (1 to 2 marks): one or two bond types named, with little or confused description"
       ],
-      "explanation": "This tests the whole of 4.2.1.1. The best answers name the particles (positive ions and delocalised electrons; atoms sharing a pair; oppositely charged ions) and describe the electron movement in each."
+      "explanation": "This tests the whole of 4.2.1.1. The best answers name the particles (positive ions and delocalised electrons; atoms sharing a pair; oppositely charged ions) and describe the electron movement in each.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Sodium: metallic bonding",
+            "hint": "Name the type of bonding in sodium.",
+            "any": [
+              [
+                "sodium|na",
+                "metallic"
+              ]
+            ],
+            "reject": [
+              [
+                "sodium is ionic|sodium has ionic|sodium is covalent|sodium has covalent"
+              ]
+            ]
+          },
+          {
+            "text": "Sodium: outer electron of each atom is delocalised, free to move through the structure of positive ions",
+            "hint": "What happens to the outer electrons in sodium metal?",
+            "any": [
+              [
+                "delocali*|sea of electron*|free electron*"
+              ],
+              [
+                "electron*",
+                "free|freely",
+                "mov*|travel*|flow*|roam*"
+              ]
+            ]
+          },
+          {
+            "text": "Sodium: strong attraction between positive ions and delocalised electrons",
+            "hint": "What holds the sodium ions together?",
+            "any": [
+              [
+                "attract*|electrostatic",
+                "delocali*|sea of electron*|free electron*",
+                "positive*|ion*|nuclei|nucleus"
+              ]
+            ]
+          },
+          {
+            "text": "Chlorine: covalent bonding",
+            "hint": "Name the type of bonding in chlorine.",
+            "any": [
+              [
+                "chlorine|cl2|cl₂",
+                "covalent"
+              ]
+            ],
+            "reject": [
+              [
+                "chlorine is ionic|chlorine has ionic|chlorine is metallic|chlorine has metallic"
+              ]
+            ]
+          },
+          {
+            "text": "Chlorine: two atoms share a pair of electrons",
+            "hint": "What do the chlorine atoms do with their electrons?",
+            "any": [
+              [
+                "shar*",
+                "pair*",
+                "electron*"
+              ]
+            ]
+          },
+          {
+            "text": "Chlorine: forms Cl₂ molecules / each atom gets a full outer shell",
+            "hint": "What particles does chlorine form, and what does each atom gain?",
+            "any": [
+              [
+                "diatomic|cl2|cl₂|chlorine molecule*|molecules of chlorine|small molecule*|simple molecule*"
+              ],
+              [
+                "full|complete",
+                "outer shell*"
+              ]
+            ]
+          },
+          {
+            "text": "Sodium chloride: ionic bonding",
+            "hint": "Name the type of bonding in sodium chloride.",
+            "any": [
+              [
+                "sodium chloride|nacl",
+                "ionic"
+              ]
+            ],
+            "reject": [
+              [
+                "sodium chloride is covalent|sodium chloride has covalent|nacl is covalent"
+              ]
+            ]
+          },
+          {
+            "text": "Sodium chloride: sodium transfers one electron to chlorine",
+            "hint": "What happens to the electrons when sodium chloride forms?",
+            "any": [
+              {
+                "terms": [
+                  "sodium|na",
+                  "los*|lost|give*|gave|transfer*|donat*",
+                  "electron*",
+                  "to|chlorine|cl"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "electron*",
+                  "transfer*|mov*|pass*|given",
+                  "from",
+                  "sodium|na",
+                  "to",
+                  "chlorine|cl"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "chlorine|cl",
+                  "gain*|accept*|receiv*|take*",
+                  "electron*",
+                  "from|sodium"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "chlorine|cl",
+                  "los*|lost|give*|gave|donat*",
+                  "electron*",
+                  "to",
+                  "sodium|na"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Sodium chloride: Na⁺ and Cl⁻ ions held by strong electrostatic attraction between opposite charges",
+            "hint": "What particles are in sodium chloride and what holds them together?",
+            "any": [
+              [
+                "attract*|electrostatic",
+                "oppositely|opposite*|na⁺|na+|cl⁻|cl-|positive and negative|sodium and chloride"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              4,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              1,
+              4,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Sodium has metallic bonding. It is a giant structure of positive sodium ions, and the outer electron of each atom is delocalised, so it is free to move through the whole structure. There is strong electrostatic attraction between the positive ions and the delocalised electrons. Chlorine has covalent bonding. Two chlorine atoms share a pair of electrons, so each atom gets a full outer shell and Cl₂ molecules form. Sodium chloride has ionic bonding. Each sodium atom transfers one electron to a chlorine atom, forming Na⁺ and Cl⁻ ions. These are held together by strong electrostatic attraction between the oppositely charged ions.",
+        "tests": [
+          {
+            "answer": "Sodium is metallic: positive ions in a sea of delocalised electrons. Chlorine is covalent because the two atoms share a pair of electrons. Sodium chloride is ionic because sodium gives an electron to chlorine, forming Na+ and Cl- ions which attract.",
+            "expect": 6
+          },
+          {
+            "answer": "Sodium is metallic with delocalised electrons. Chlorine is covalent because the atoms share a pair of electrons. Sodium chloride is ionic.",
+            "expect": 5
+          },
+          {
+            "answer": "Sodium is metallic. Chlorine is covalent. Sodium chloride is ionic.",
+            "expect": 3
+          },
+          {
+            "answer": "Sodium chloride is ionic so sodium loses an electron to chlorine.",
+            "expect": 2
+          },
+          {
+            "answer": "They all have strong bonds that hold them together.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-chemical-bonds-q26",
@@ -731,7 +2008,167 @@
         "Level 2 (3 to 4 marks): correct rule for all three types with appropriate examples and some reasoning about electrons",
         "Level 1 (1 to 2 marks): one or two rules stated, perhaps with an example"
       ],
-      "explanation": "The location in the periodic table tells you whether an element is a metal or non-metal, which decides the bond type."
+      "explanation": "The location in the periodic table tells you whether an element is a metal or non-metal, which decides the bond type.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Metals are on the left and in the centre of the periodic table",
+            "hint": "Where are the metals in the periodic table?",
+            "any": [
+              [
+                "metal*",
+                "left|centre|center|middle"
+              ]
+            ],
+            "reject": [
+              [
+                "non-metals are on the left|non-metals on the left|metals are on the right|metals on the right"
+              ]
+            ]
+          },
+          {
+            "text": "Non-metals are on the right",
+            "hint": "Where are the non-metals in the periodic table?",
+            "any": [
+              [
+                "non-metal*|nonmetal*|non metal*",
+                "right"
+              ]
+            ]
+          },
+          {
+            "text": "Metal + non-metal: ionic",
+            "hint": "What bonding forms between a metal and a non-metal?",
+            "any": [
+              [
+                "metal",
+                "non-metal*|nonmetal*",
+                "ionic"
+              ]
+            ],
+            "reject": [
+              [
+                "metal and a non-metal* * covalent|metal and non-metal* * covalent|metal and a non-metal* is covalent"
+              ]
+            ]
+          },
+          {
+            "text": "Non-metals only: covalent",
+            "hint": "What bonding forms between non-metal atoms?",
+            "any": [
+              [
+                "non-metal*|nonmetal*|non metal*",
+                "covalent"
+              ]
+            ]
+          },
+          {
+            "text": "Metal element or alloy: metallic",
+            "hint": "What bonding is in a metal element or alloy?",
+            "any": [
+              [
+                "metals|metal element*|metal atoms|alloy*|only metal*|metal on its own|pure metal*|single metal",
+                "metallic"
+              ]
+            ]
+          },
+          {
+            "text": "Ionic example, e.g. KCl, MgO",
+            "hint": "Give an example of an ionic compound.",
+            "any": [
+              [
+                "sodium chloride|nacl|magnesium oxide|mgo|potassium chloride|kcl|calcium chloride|cacl2|cacl₂|lithium fluoride|lif|sodium oxide|na2o|na₂o|magnesium chloride|mgcl2|mgcl₂|calcium oxide|cao|potassium bromide|kbr|sodium bromide|nabr|lithium chloride|licl|potassium iodide|ki|sodium fluoride|naf",
+                "ionic|example|eg|such as|for instance|like|found in"
+              ]
+            ]
+          },
+          {
+            "text": "Covalent example, e.g. H₂O, NH₃, Cl₂",
+            "hint": "Give an example of a covalent substance.",
+            "any": [
+              [
+                "water|h2o|h₂o|methane|ch4|ch₄|chlorine|cl2|cl₂|hydrogen|h2|h₂|ammonia|nh3|nh₃|carbon dioxide|co2|co₂|oxygen|o2|o₂|hydrogen chloride|hcl|diamond|nitrogen|n2|n₂|silicon dioxide|sio2|sio₂|ethane|graphite|carbon monoxide",
+                "covalent|example|eg|such as|for instance|like|found in"
+              ]
+            ]
+          },
+          {
+            "text": "Metallic example, e.g. Cu, Fe, steel",
+            "hint": "Give an example of a substance with metallic bonding.",
+            "any": [
+              [
+                "copper|cu|iron|fe|steel|zinc|magnesium|aluminium|aluminum|brass|bronze|gold|silver|sodium|potassium",
+                "metallic"
+              ]
+            ]
+          },
+          {
+            "text": "Reasoning: metals lose electrons easily; non-metals gain or share electrons",
+            "hint": "Explain why metals and non-metals behave differently with electrons.",
+            "any": [
+              [
+                "metal*",
+                "los*|lost|give*",
+                "electron*"
+              ],
+              [
+                "non-metal*|nonmetal*|non metal*",
+                "gain*|shar*",
+                "electron*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Metals are on the left and in the centre of the periodic table, and non-metals are on the right. A metal combined with a non-metal forms ionic bonding, because the metal loses electrons and the non-metal gains them, for example sodium chloride. A compound of non-metals only has covalent bonding because the non-metal atoms share electrons, for example water. Metals on their own or in alloys have metallic bonding, for example copper is metallic.",
+        "tests": [
+          {
+            "answer": "Metals are on the left and non-metals on the right. A metal and a non-metal make an ionic compound such as MgO because the metal loses electrons. Two non-metals make covalent bonds, e.g. water. Metals alone have metallic bonding, e.g. iron is metallic.",
+            "expect": 4
+          },
+          {
+            "answer": "A metal and a non-metal is ionic. Non-metals only is covalent. Metal atoms on their own are metallic.",
+            "expect": 2
+          },
+          {
+            "answer": "Metals are on the left. Metals with non-metals form ionic bonds.",
+            "expect": 2
+          },
+          {
+            "answer": "Elements in the same group bond the same way.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

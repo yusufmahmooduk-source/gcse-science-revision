@@ -467,7 +467,64 @@
         "1 mark: phototropism is a growth response to light",
         "1 mark: gravitropism / geotropism is a growth response to gravity"
       ],
-      "explanation": "Both are tropisms: directional growth responses. Saying 'movement' instead of 'growth' is not credited."
+      "explanation": "Both are tropisms: directional growth responses. Saying 'movement' instead of 'growth' is not credited.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Phototropism is a growth response to light",
+            "hint": "Say what phototropism is a response to, and what kind of response.",
+            "any": [
+              [
+                "phototropism|phototropic",
+                "grow*",
+                "light"
+              ]
+            ],
+            "reject": [
+              [
+                "phototropism",
+                "movement|moves|moving"
+              ]
+            ]
+          },
+          {
+            "text": "Gravitropism / geotropism is a growth response to gravity",
+            "hint": "Say what gravitropism is a response to, and what kind of response.",
+            "any": [
+              [
+                "gravitropism|geotropism|gravitropic|geotropic",
+                "grow*",
+                "gravity|gravitational"
+              ]
+            ],
+            "reject": [
+              [
+                "gravitropism|geotropism",
+                "movement|moves|moving"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Phototropism is a growth response to light. Gravitropism is a growth response to gravity.",
+        "tests": [
+          {
+            "answer": "Phototropism is a growth response to light. Gravitropism is a growth response to gravity.",
+            "expect": 2
+          },
+          {
+            "answer": "Phototropism is growth in response to light.",
+            "expect": 1
+          },
+          {
+            "answer": "Phototropism is a plant moving towards light. Gravitropism is a plant moving because of gravity.",
+            "expect": 0
+          },
+          {
+            "answer": "Phototropism is a growth response to light and gravitropism is a growth response to gravity.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b5-plant-hormones-control-and-coordination-q14",
@@ -483,7 +540,44 @@
       "markScheme": [
         "1 mark: leaves absorb more light for photosynthesis"
       ],
-      "explanation": "More photosynthesis means more glucose for respiration and growth."
+      "explanation": "More photosynthesis means more glucose for respiration and growth.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Leaves absorb more light for photosynthesis",
+            "hint": "What process needs the light?",
+            "any": [
+              [
+                "light",
+                "photosynthes*"
+              ],
+              [
+                "more",
+                "photosynthes*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The leaves absorb more light, so the plant can carry out more photosynthesis.",
+        "tests": [
+          {
+            "answer": "The leaves absorb more light, so the plant can carry out more photosynthesis.",
+            "expect": 1
+          },
+          {
+            "answer": "More light for photosynthesis.",
+            "expect": 1
+          },
+          {
+            "answer": "It gets more light.",
+            "expect": 0
+          },
+          {
+            "answer": "The plant grows taller.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-plant-hormones-control-and-coordination-q15",
@@ -504,7 +598,83 @@
         "1 mark: auxin stimulates cell elongation / cells on the shaded side elongate more",
         "1 mark: the shaded side grows faster, so the shoot bends towards the light"
       ],
-      "explanation": "The three marking points form a chain: auxin redistribution, more elongation, unequal growth causing bending."
+      "explanation": "The three marking points form a chain: auxin redistribution, more elongation, unequal growth causing bending.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Auxin moves to the shaded side of the shoot",
+            "hint": "Where does auxin collect?",
+            "any": [
+              [
+                "auxin",
+                "shade*|shadow*|dark*|away from the light|side away|furthest from the light|unlit|less light"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "auxin",
+                  "move*|collect*|build*|accumulat*|on|to",
+                  "light side|lit side|side facing the light|sunny side|bright side|side with light|side nearest the light|side closest to the light"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Auxin stimulates cell elongation / cells on the shaded side elongate more",
+            "hint": "What does auxin do to the cells in a shoot?",
+            "any": [
+              [
+                "auxin|it",
+                "elongat*|longer|stretch*|expand*|lengthen*",
+                "stimulat*|caus*|increas*|more|make*|promot*|faster"
+              ],
+              [
+                "shade*|shadow*|dark*|away from the light|side away|furthest from the light|unlit|less light",
+                "elongat*|lengthen*|stretch*|expand*|get longer|grow longer"
+              ]
+            ],
+            "reject": [
+              [
+                "auxin",
+                "inhibit*",
+                "elongat*|growth|grow*"
+              ]
+            ]
+          },
+          {
+            "text": "The shaded side grows faster, so the shoot bends towards the light",
+            "hint": "Compare the growth of the two sides and say what this does to the shoot.",
+            "any": [
+              [
+                "shade*|shadow*|dark*|away from the light|side away|furthest from the light|unlit|less light|one side|that side|this side",
+                "faster|more|quicker|longer",
+                "bend*|curv*|toward*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Auxin moves to the shaded side of the shoot. Auxin stimulates cell elongation, so cells on the shaded side elongate more. The shaded side grows faster than the side facing the light, so the shoot bends towards the light.",
+        "tests": [
+          {
+            "answer": "Auxin moves to the shaded side of the shoot. Auxin stimulates cell elongation, so cells on the shaded side elongate more. The shaded side grows faster than the side facing the light, so the shoot bends towards the light.",
+            "expect": 3
+          },
+          {
+            "answer": "Auxin moves to the shaded side and makes cells there elongate more.",
+            "expect": 2
+          },
+          {
+            "answer": "The plant bends towards the light to get more light.",
+            "expect": 0
+          },
+          {
+            "answer": "Auxin moves to the side facing the light and makes those cells grow faster.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-plant-hormones-control-and-coordination-q16",
@@ -522,7 +692,52 @@
         "1 mark: to anchor the plant in the soil",
         "1 mark: to reach water and mineral ions"
       ],
-      "explanation": "Water is needed for photosynthesis and support; mineral ions (such as nitrate) are needed for healthy growth."
+      "explanation": "Water is needed for photosynthesis and support; mineral ions (such as nitrate) are needed for healthy growth.",
+      "rubric": {
+        "points": [
+          {
+            "text": "To anchor the plant in the soil",
+            "hint": "How do roots help keep the plant in place?",
+            "any": [
+              [
+                "anchor*"
+              ],
+              [
+                "hold*|keep*|fix*|secure*|support*",
+                "soil|ground|place|upright"
+              ]
+            ]
+          },
+          {
+            "text": "To reach water and mineral ions",
+            "hint": "What do roots need to reach in the soil?",
+            "any": [
+              [
+                "water|mineral*|nitrate*|ions"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Roots growing downwards anchor the plant in the soil, and they can reach water and mineral ions in the soil.",
+        "tests": [
+          {
+            "answer": "Roots growing downwards anchor the plant in the soil, and they can reach water and mineral ions in the soil.",
+            "expect": 2
+          },
+          {
+            "answer": "To get water.",
+            "expect": 1
+          },
+          {
+            "answer": "To anchor the plant and absorb water and minerals.",
+            "expect": 2
+          },
+          {
+            "answer": "Because of gravity.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-plant-hormones-control-and-coordination-q17",
@@ -542,7 +757,71 @@
         "1 mark: in roots auxin inhibits cell elongation",
         "1 mark: so the upper side grows faster and the root bends downwards"
       ],
-      "explanation": "The key difference from shoots is that auxin inhibits elongation in roots. Many students lose a mark by saying auxin makes the lower side grow faster."
+      "explanation": "The key difference from shoots is that auxin inhibits elongation in roots. Many students lose a mark by saying auxin makes the lower side grow faster.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(Due to gravity) auxin collects on the lower side of the root",
+            "hint": "Where does auxin collect?",
+            "any": [
+              [
+                "auxin",
+                "lower|bottom|underside|down*|beneath"
+              ]
+            ]
+          },
+          {
+            "text": "In roots auxin inhibits cell elongation",
+            "hint": "What does auxin do to cells in a root?",
+            "any": [
+              [
+                "auxin|it",
+                "inhibit*|slow*|reduc*|less|stop*|prevent*|decreas*",
+                "elongat*|growth|grow*|longer|expan*|lengthen*"
+              ]
+            ]
+          },
+          {
+            "text": "So the upper side grows faster and the root bends downwards",
+            "hint": "Which side grows faster?",
+            "any": [
+              [
+                "upper|top|upper side|above",
+                "faster|more|quicker|longer|elongat*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "lower|bottom|underside",
+                  "grow*|elongat*",
+                  "faster|quicker"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Gravity causes auxin to collect on the lower side of the root. In roots, auxin inhibits cell elongation, so cells on the lower side elongate less. So the upper side grows faster and the root bends downwards.",
+        "tests": [
+          {
+            "answer": "Gravity causes auxin to collect on the lower side of the root. In roots, auxin inhibits cell elongation, so cells on the lower side elongate less. So the upper side grows faster and the root bends downwards.",
+            "expect": 3
+          },
+          {
+            "answer": "Auxin collects on the lower side because of gravity.",
+            "expect": 1
+          },
+          {
+            "answer": "Auxin collects on the lower side and makes the lower side grow faster, so the root bends down.",
+            "expect": 1
+          },
+          {
+            "answer": "The root grows towards gravity.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-plant-hormones-control-and-coordination-q18",
@@ -562,7 +841,88 @@
       "markScheme": [
         "1 mark each, any two: temperature; volume of water added; type/species of seed; age of seedlings; light intensity; number of seeds per dish"
       ],
-      "explanation": "Controlling these variables means only the direction of light affects how the seedlings grow, making it a fair test."
+      "explanation": "Controlling these variables means only the direction of light affects how the seedlings grow, making it a fair test.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Temperature",
+            "hint": "A specific control variable.",
+            "any": [
+              [
+                "temperature"
+              ]
+            ]
+          },
+          {
+            "text": "Volume of water added",
+            "hint": "A specific control variable.",
+            "any": [
+              [
+                "volume|amount|quantity",
+                "water"
+              ]
+            ]
+          },
+          {
+            "text": "Type / species of seed",
+            "hint": "A specific control variable.",
+            "any": [
+              [
+                "type|species|variety|kind",
+                "seed*|cress|plant*"
+              ]
+            ]
+          },
+          {
+            "text": "Age of seedlings",
+            "hint": "A specific control variable.",
+            "any": [
+              [
+                "age|how old"
+              ]
+            ]
+          },
+          {
+            "text": "Light intensity",
+            "hint": "A specific control variable.",
+            "any": [
+              [
+                "light intensity|intensity|brightness|strength of the light|strength of light|bright*"
+              ]
+            ]
+          },
+          {
+            "text": "Number of seeds per dish",
+            "hint": "A specific control variable.",
+            "any": [
+              [
+                "number|amount",
+                "seed*|seedling*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Temperature and the volume of water added.",
+        "tests": [
+          {
+            "answer": "Temperature and the volume of water added.",
+            "expect": 2
+          },
+          {
+            "answer": "temperature and light intensity",
+            "expect": 2
+          },
+          {
+            "answer": "direction of light, temperature",
+            "expect": 1
+          },
+          {
+            "answer": "the time and the size",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-plant-hormones-control-and-coordination-q19",
@@ -582,7 +942,60 @@
         "1 mark: measure the length of each seedling with a ruler (in mm) or the angle of bending with a protractor",
         "1 mark: at regular intervals / each day, and calculate a mean for each group"
       ],
-      "explanation": "Measuring several seedlings and calculating a mean reduces the effect of individual variation."
+      "explanation": "Measuring several seedlings and calculating a mean reduces the effect of individual variation.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Measure the length of each seedling with a ruler (in mm) or the angle of bending with a protractor",
+            "hint": "What instrument, measuring what?",
+            "any": [
+              [
+                "ruler",
+                "length|height|tall*|long|measur*|mm|cm|grow*"
+              ],
+              [
+                "protractor",
+                "angle|bend*|measur*|curv*"
+              ],
+              [
+                "angle",
+                "measur*"
+              ]
+            ]
+          },
+          {
+            "text": "At regular intervals / each day, and calculate a mean for each group",
+            "hint": "How often, and how are the results processed?",
+            "any": [
+              [
+                "every day|each day|daily|regular*|every 24 hours|same time each day|every hour|each week|interval*|every 2 days|every two days"
+              ],
+              [
+                "mean|average"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Measure the angle each seedling bends with a protractor, or its length in mm with a ruler, every day, and calculate the mean for each group.",
+        "tests": [
+          {
+            "answer": "Measure the angle each seedling bends with a protractor, or its length in mm with a ruler, every day, and calculate the mean for each group.",
+            "expect": 2
+          },
+          {
+            "answer": "Measure the angle of bending with a protractor.",
+            "expect": 1
+          },
+          {
+            "answer": "Measure the length of the seedlings with a ruler each day.",
+            "expect": 2
+          },
+          {
+            "answer": "See which way they grow.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-plant-hormones-control-and-coordination-q20",
@@ -600,7 +1013,64 @@
         "1 mark: the seed would not germinate (or germination would be delayed)",
         "1 mark: because gibberellins are needed to initiate seed germination"
       ],
-      "explanation": "Gibberellins start germination, so without them the seed stays dormant even if water, oxygen and warmth are available."
+      "explanation": "Gibberellins start germination, so without them the seed stays dormant even if water, oxygen and warmth are available.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The seed would not germinate (or germination would be delayed)",
+            "hint": "What would happen to the seed?",
+            "any": [
+              [
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable|fail*",
+                "germinat*"
+              ],
+              [
+                "dormant|dormancy"
+              ],
+              [
+                "germinat*",
+                "delay*|slow*|later"
+              ]
+            ],
+            "reject": [
+              [
+                "germinat*",
+                "faster|quicker|sooner|earlier"
+              ]
+            ]
+          },
+          {
+            "text": "Because gibberellins are needed to initiate seed germination",
+            "hint": "What do gibberellins normally do for a seed?",
+            "any": [
+              [
+                "gibberellin*|they|these hormones|the hormone",
+                "start*|initiat*|trigger*|needed|need*|cause*|stimulat*|begin*|break*|end*|switch*|required",
+                "germinat*|dormancy"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The seed would not germinate, because gibberellins are needed to initiate seed germination.",
+        "tests": [
+          {
+            "answer": "The seed would not germinate, because gibberellins are needed to initiate seed germination.",
+            "expect": 2
+          },
+          {
+            "answer": "It would not germinate.",
+            "expect": 1
+          },
+          {
+            "answer": "The seed would stay dormant because gibberellins start germination.",
+            "expect": 2
+          },
+          {
+            "answer": "It would grow towards the light.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-plant-hormones-control-and-coordination-q21",
@@ -619,7 +1089,58 @@
         "1 mark: seeds need water to germinate and grow",
         "1 mark: the lid reduces evaporation so the cotton wool does not dry out (keeping water a controlled variable)"
       ],
-      "explanation": "If some dishes dried out, water availability rather than light would affect growth, making the test unfair."
+      "explanation": "If some dishes dried out, water availability rather than light would affect growth, making the test unfair.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Seeds need water to germinate and grow",
+            "hint": "Why do seeds need the water?",
+            "any": [
+              [
+                "damp|water|moist*|wet",
+                "germinat*|grow*|growth|alive|survive|enzym*|swell*"
+              ]
+            ]
+          },
+          {
+            "text": "The lid reduces evaporation so the cotton wool does not dry out",
+            "hint": "What does the lid stop happening to the water?",
+            "any": [
+              [
+                "lid",
+                "evaporat*|dry*|dried|lose water|water loss|losing water|keep water|keeps water|keepes water|keeped water|keeping water|keepe water|keepd water|keep moisture|keeps moisture|keepes moisture|keeped moisture|keeping moisture|keepe moisture|keepd moisture|keep it damp|keeps it damp|keepes it damp|keeped it damp|keeping it damp|keepe it damp|keepd it damp|keep it moist|keeps it moist|keepes it moist|keeped it moist|keeping it moist|keepe it moist|keepd it moist|stays damp|stay damp|moisture in|water in"
+              ],
+              [
+                "evaporat*",
+                "reduc*|less|prevent*|stop*|slow*"
+              ],
+              [
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable",
+                "dry out|dry|dries out|dries"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Seeds need water to germinate and grow, so the cotton wool is kept damp. The lid reduces evaporation, so the cotton wool does not dry out and the volume of water stays controlled.",
+        "tests": [
+          {
+            "answer": "Seeds need water to germinate and grow, so the cotton wool is kept damp. The lid reduces evaporation, so the cotton wool does not dry out and the volume of water stays controlled.",
+            "expect": 2
+          },
+          {
+            "answer": "The seeds need water to germinate.",
+            "expect": 1
+          },
+          {
+            "answer": "The seeds need water to grow and the lid stops water evaporating.",
+            "expect": 2
+          },
+          {
+            "answer": "To keep them safe and clean.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-plant-hormones-control-and-coordination-q22",
@@ -791,7 +1312,172 @@
         "Level 1 (1 to 2 marks): basic steps such as putting seedlings near a light.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A good method can be followed by someone else. Include the control group, what is kept the same, what is measured, how and how often."
+      "explanation": "A good method can be followed by someone else. Include the control group, what is kept the same, what is measured, how and how often.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Place seeds of the same type on damp cotton wool in Petri dishes and allow them to germinate",
+            "hint": "How are the seedlings set up?",
+            "any": [
+              [
+                "seed*|seedling*|cress",
+                "cotton wool|petri dish*|dish*|tray*|compost|soil|pot*"
+              ],
+              [
+                "seedling*|seed*|cress",
+                "window|lamp|near a light|next to a light"
+              ]
+            ]
+          },
+          {
+            "text": "Place one dish in a light-proof box with a slit so light comes from one side only",
+            "hint": "How do you make light come from one side?",
+            "any": [
+              [
+                "box|cover*|light-proof|light proof|cardboard",
+                "slit|hole|gap|window|opening|one side"
+              ],
+              [
+                "light|lamp|torch",
+                "one side|from the side|to the side"
+              ]
+            ]
+          },
+          {
+            "text": "Control dish in light from all directions (or in a box with no slit)",
+            "hint": "What do you compare the test dish with?",
+            "any": [
+              [
+                "control"
+              ],
+              [
+                "all direction*|all sides|every direction|above|no slit|without a slit|evenly|all around|dark box|in the dark"
+              ]
+            ]
+          },
+          {
+            "text": "Keep temperature and water volume the same",
+            "hint": "Name a specific variable to keep the same.",
+            "any": [
+              [
+                "same|constant|equal|controlled|kept the same|keep the same|fixed|identical",
+                "temperature|volume|amount of water|water"
+              ]
+            ]
+          },
+          {
+            "text": "Keep light intensity, number and type of seeds the same",
+            "hint": "Name another specific variable to keep the same.",
+            "any": [
+              [
+                "same|constant|equal|controlled|kept the same|keep the same|fixed|identical",
+                "light intensity|intensity|distance|number|type|species|age|brightness"
+              ]
+            ]
+          },
+          {
+            "text": "Measure the length of each seedling with a ruler or the angle of bending with a protractor",
+            "hint": "What will you measure, and with what?",
+            "any": [
+              [
+                "ruler",
+                "length|height|tall*|long|measur*|mm|cm|grow*"
+              ],
+              [
+                "protractor",
+                "angle|bend*|measur*|curv*"
+              ],
+              [
+                "angle",
+                "measur*"
+              ]
+            ]
+          },
+          {
+            "text": "Measure each day for several days",
+            "hint": "How often will you measure?",
+            "any": [
+              [
+                "every day|each day|daily|regular*|every 24 hours|same time each day|every hour|each week|interval*|every 2 days|every two days"
+              ]
+            ]
+          },
+          {
+            "text": "Record results in a table, calculate the mean and compare the groups",
+            "hint": "How will you process the results?",
+            "any": [
+              [
+                "mean|average"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat the investigation",
+            "hint": "How will you check the results?",
+            "any": [
+              [
+                "repeat*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "requires": [
+              2,
+              3,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "requires": [
+              2,
+              3,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "method": true,
+        "modelAnswer": "Place 20 cress seeds of the same type on damp cotton wool in each of two Petri dishes and let them germinate. Put one dish in a light-proof box with a slit cut in one side, so light only comes from one side. Put the control dish under a lamp so it gets light from all directions. Keep the temperature and the volume of water added the same, and keep the light intensity the same for both dishes. Each day, measure the angle of bending of each seedling with a protractor and its length with a ruler. Record the results in a table, calculate the mean for each dish and compare the groups. Repeat the investigation to check the results.",
+        "tests": [
+          {
+            "answer": "Place 20 cress seeds of the same type on damp cotton wool in each of two Petri dishes and let them germinate. Put one dish in a light-proof box with a slit cut in one side, so light only comes from one side. Put the control dish under a lamp so it gets light from all directions. Keep the temperature and the volume of water added the same, and keep the light intensity the same for both dishes. Each day, measure the angle of bending of each seedling with a protractor and its length with a ruler. Record the results in a table, calculate the mean for each dish and compare the groups. Repeat the investigation to check the results.",
+            "expect": 6
+          },
+          {
+            "answer": "Put some seedlings near a window and see which way they grow.",
+            "expect": 1
+          },
+          {
+            "answer": "Grow cress seeds on cotton wool in a dish. Put the dish in a box with a slit in one side. Measure the angle of bending with a protractor every day and work out the average.",
+            "expect": 4
+          },
+          {
+            "answer": "Plants grow towards light.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-plant-hormones-control-and-coordination-q28",
@@ -807,7 +1493,165 @@
         "Level 1 (1 to 2 marks): simple statements, e.g. auxin moves due to gravity, or roots grow down.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Level 3 requires the contrast between shoots (auxin stimulates) and roots (auxin inhibits). Always link auxin concentration to cell elongation and then to the direction of bending."
+      "explanation": "Level 3 requires the contrast between shoots (auxin stimulates) and roots (auxin inhibits). Always link auxin concentration to cell elongation and then to the direction of bending.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Auxin is made in the tips of the shoot and root",
+            "hint": "Where is auxin made?",
+            "any": [
+              [
+                "auxin",
+                "tip*"
+              ]
+            ]
+          },
+          {
+            "text": "Gravity causes auxin to collect on the lower side of both the shoot and root",
+            "hint": "Where does auxin collect, and why?",
+            "any": [
+              [
+                "auxin",
+                "lower|bottom|underside|downward*|beneath"
+              ]
+            ]
+          },
+          {
+            "text": "This is gravitropism / geotropism",
+            "hint": "Name this type of response.",
+            "any": [
+              [
+                "gravitropism|geotropism|gravitropic|geotropic"
+              ]
+            ]
+          },
+          {
+            "text": "In the shoot, auxin stimulates cell elongation",
+            "hint": "What does auxin do in a shoot?",
+            "any": [
+              [
+                "shoot*|stem*",
+                "stimulat*|promot*|increas*|more|caus*|faster|speed*",
+                "elongat*|grow*|longer|expan*|lengthen*"
+              ]
+            ]
+          },
+          {
+            "text": "The lower side of the shoot grows faster, so the shoot bends upwards",
+            "hint": "Which side of the shoot grows faster?",
+            "any": [
+              [
+                "lower|bottom|underside",
+                "faster|more|quicker|longer",
+                "shoot*|stem*|upward*|up"
+              ]
+            ]
+          },
+          {
+            "text": "In the root, auxin inhibits cell elongation",
+            "hint": "What does auxin do in a root?",
+            "any": [
+              [
+                "root*",
+                "inhibit*|slow*|reduc*|less|stop*|prevent*|decreas*",
+                "elongat*|grow*|longer|expan*|lengthen*"
+              ]
+            ]
+          },
+          {
+            "text": "The upper side of the root grows faster, so the root bends downwards",
+            "hint": "Which side of the root grows faster?",
+            "any": [
+              [
+                "upper|top",
+                "faster|more|quicker|longer",
+                "root*|down*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "root*",
+                  "lower|bottom|underside",
+                  "grow*|elongat*",
+                  "faster|quicker"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Being in the dark means light does not affect growth (no phototropism)",
+            "hint": "Why was the seedling kept in the dark?",
+            "any": [
+              [
+                "dark*",
+                "light|phototropism|phototropic"
+              ],
+              [
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable",
+                "phototropism|light"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Auxin is made in the tips of the shoot and root. Gravity causes auxin to collect on the lower side of both the shoot and the root; this is gravitropism. In the shoot, auxin stimulates cell elongation, so the lower side of the shoot grows faster and the shoot bends upwards. In the root, auxin inhibits cell elongation, so cells on the lower side elongate less. The upper side of the root grows faster, so the root bends downwards. Keeping it in the dark means light does not affect the direction of growth.",
+        "tests": [
+          {
+            "answer": "Auxin is made in the tips of the shoot and root. Gravity causes auxin to collect on the lower side of both the shoot and the root; this is gravitropism. In the shoot, auxin stimulates cell elongation, so the lower side of the shoot grows faster and the shoot bends upwards. In the root, auxin inhibits cell elongation, so cells on the lower side elongate less. The upper side of the root grows faster, so the root bends downwards. Keeping it in the dark means light does not affect the direction of growth.",
+            "expect": 6
+          },
+          {
+            "answer": "Gravity makes auxin collect on the lower side. In the shoot auxin stimulates growth, so the lower side grows faster and the shoot bends up.",
+            "expect": 3
+          },
+          {
+            "answer": "Auxin moves to the bottom because of gravity.",
+            "expect": 1
+          },
+          {
+            "answer": "Shoots grow up and roots grow down.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-plant-hormones-control-and-coordination-q29",
@@ -822,7 +1666,122 @@
         "Level 1 (1 to 2 marks): correct role for one or two hormones.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Gibberellins and ethene are Higher tier content. Learn one key phrase for each: germination for gibberellins, ripening and cell division for ethene."
+      "explanation": "Gibberellins and ethene are Higher tier content. Learn one key phrase for each: germination for gibberellins, ripening and cell division for ethene.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Auxin controls growth responses to light (phototropism) and gravity (gravitropism)",
+            "hint": "What responses does auxin control?",
+            "any": [
+              [
+                "auxin",
+                "light|gravity|phototropism|gravitropism|geotropism|tropism*"
+              ]
+            ]
+          },
+          {
+            "text": "Unequal distribution of auxin causes unequal growth rates",
+            "hint": "How does auxin cause bending?",
+            "any": [
+              [
+                "unequal*|uneven*|different rate*|one side|other side|shaded side|lower side",
+                "grow*|auxin|distribut*|elongat*"
+              ]
+            ]
+          },
+          {
+            "text": "Auxin stimulates cell elongation in shoots and inhibits it in roots",
+            "hint": "What does auxin do to cells?",
+            "any": [
+              [
+                "auxin|it",
+                "elongat*|lengthen*|cells longer|cells grow longer"
+              ],
+              [
+                "root*",
+                "inhibit*"
+              ]
+            ]
+          },
+          {
+            "text": "Gibberellins are important in initiating seed germination",
+            "hint": "What do gibberellins start?",
+            "any": [
+              [
+                "gibberellin*",
+                "germinat*|dormancy"
+              ]
+            ]
+          },
+          {
+            "text": "Ethene controls cell division",
+            "hint": "What process in cells does ethene control?",
+            "any": [
+              [
+                "ethene|ethylene",
+                "cell division|divid*|division"
+              ]
+            ]
+          },
+          {
+            "text": "Ethene controls the ripening of fruits",
+            "hint": "What does ethene control in fruits?",
+            "any": [
+              [
+                "ethene|ethylene",
+                "ripen*|ripe"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              4,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              1,
+              4
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Auxin controls the growth responses to light (phototropism) and gravity (gravitropism). Unequal distribution of auxin causes unequal growth rates, because auxin stimulates cell elongation in shoots and inhibits it in roots. Gibberellins are important in initiating seed germination. Ethene controls cell division and the ripening of fruits.",
+        "tests": [
+          {
+            "answer": "Auxin controls the growth responses to light (phototropism) and gravity (gravitropism). Unequal distribution of auxin causes unequal growth rates, because auxin stimulates cell elongation in shoots and inhibits it in roots. Gibberellins are important in initiating seed germination. Ethene controls cell division and the ripening of fruits.",
+            "expect": 4
+          },
+          {
+            "answer": "Gibberellins start germination. Ethene ripens fruit.",
+            "expect": 2
+          },
+          {
+            "answer": "Auxin controls phototropism. Gibberellins start seed germination. Ethene controls ripening of fruit.",
+            "expect": 3
+          },
+          {
+            "answer": "They help plants grow.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

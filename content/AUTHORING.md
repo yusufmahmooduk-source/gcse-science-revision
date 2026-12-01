@@ -288,3 +288,4 @@ file if any test fails or the model answer is not full marks.
   or fewer, ignoring a/an/the): "vomiting and diarrhoea" is two answers, "keep raw and
   cooked food separate" is one.
 - Symbols are read as words: ½ "half", ρ "rho", λ "lambda", Δ "delta", θ "theta", Ω "ohm", μ "micro", √ "root". Write them in patterns as symbols or words, e.g. `["half|½", "m", "v²|v2|v squared"]`.
+- Minus signs (− and -) and superscript digits are kept ("electron −1", "Cl⁻", "¹⁴C"); write charges as "cl⁻|cl-". "non-metal"/"non metal" are read as one word "nonmetal", so "metal" never matches inside it; to credit non-metals write "nonmetal*|non-metal*".

@@ -476,7 +476,72 @@
         "1 mark: B = sugar",
         "1 mark: C = base (A, C, G or T)"
       ],
-      "explanation": "A nucleotide is a common sugar (B) and a phosphate group (A) with one of four bases (C) attached to the sugar."
+      "explanation": "A nucleotide is a common sugar (B) and a phosphate group (A) with one of four bases (C) attached to the sugar.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A = phosphate (group)",
+            "hint": "Name the part that alternates with the sugar along the strand.",
+            "any": [
+              [
+                "phosphat*"
+              ]
+            ],
+            "reject": [
+              [
+                "b is phosphat*|b is a phosphat*|b is the phosphat*|c is phosphat*|c is a phosphat*|c is the phosphat*"
+              ]
+            ]
+          },
+          {
+            "text": "B = sugar",
+            "hint": "Name the part the base is attached to.",
+            "any": [
+              [
+                "sugar|deoxyribose"
+              ]
+            ],
+            "reject": [
+              [
+                "a is sugar|a is a sugar|a is the sugar|a is deoxyribose|c is sugar|c is a sugar|c is the sugar"
+              ]
+            ]
+          },
+          {
+            "text": "C = base (A, C, G or T)",
+            "hint": "Name the part that varies between nucleotides.",
+            "any": [
+              [
+                "base|bases|adenine|thymine|cytosine|guanine|nitrogenous base"
+              ]
+            ],
+            "reject": [
+              [
+                "a is base|a is a base|a is the base|b is base|b is a base|b is the base"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A is a phosphate group, B is a sugar and C is a base.",
+        "tests": [
+          {
+            "answer": "A is a phosphate group, B is a sugar and C is a base.",
+            "expect": 3
+          },
+          {
+            "answer": "A phosphate, B sugar, C base",
+            "expect": 3
+          },
+          {
+            "answer": "A is a sugar, B is a phosphate, C is a base",
+            "expect": 1
+          },
+          {
+            "answer": "A is DNA, B is a gene, C is a chromosome",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-dna-structure-q13",
@@ -495,7 +560,66 @@
         "1 mark: A pairs with T",
         "1 mark: C pairs with G"
       ],
-      "explanation": "These are the complementary base pairs. They are always the same."
+      "explanation": "These are the complementary base pairs. They are always the same.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A pairs with T",
+            "hint": "Name the base that adenine (A) always pairs with.",
+            "any": [
+              [
+                "a t|a-t|a with t|a and t|a to t|a pairs with t|a pair with t|a joins with t|a joins t|a bonds with t|a bonds to t|a goes with t|a binds with t|a binds to t|a pairs to t|a is paired with t|a always pairs with t|a only pairs with t|a links with t|a links to t|t a|t-a|t with a|t and a|t to a|t pairs with a|t pair with a|t joins with a|t joins a|t bonds with a|t bonds to a|t goes with a|t binds with a|t binds to a|t pairs to a|t is paired with a|t always pairs with a|t only pairs with a|t links with a|t links to a|adenine thymine|adenine-thymine|adenine with thymine|adenine and thymine|adenine to thymine|adenine pairs with thymine|adenine pair with thymine|adenine joins with thymine|adenine joins thymine|adenine bonds with thymine|adenine bonds to thymine|adenine goes with thymine|adenine binds with thymine|adenine binds to thymine|adenine pairs to thymine|adenine is paired with thymine|adenine always pairs with thymine|adenine only pairs with thymine|adenine links with thymine|adenine links to thymine|thymine adenine|thymine-adenine|thymine with adenine|thymine and adenine|thymine to adenine|thymine pairs with adenine|thymine pair with adenine|thymine joins with adenine|thymine joins adenine|thymine bonds with adenine|thymine bonds to adenine|thymine goes with adenine|thymine binds with adenine|thymine binds to adenine|thymine pairs to adenine|thymine is paired with adenine|thymine always pairs with adenine|thymine only pairs with adenine|thymine links with adenine|thymine links to adenine|a thymine|a-thymine|a with thymine|a and thymine|a to thymine|a pairs with thymine|a pair with thymine|a joins with thymine|a joins thymine|a bonds with thymine|a bonds to thymine|a goes with thymine|a binds with thymine|a binds to thymine|a pairs to thymine|a is paired with thymine|a always pairs with thymine|a only pairs with thymine|a links with thymine|a links to thymine|adenine t|adenine-t|adenine with t|adenine and t|adenine to t|adenine pairs with t|adenine pair with t|adenine joins with t|adenine joins t|adenine bonds with t|adenine bonds to t|adenine goes with t|adenine binds with t|adenine binds to t|adenine pairs to t|adenine is paired with t|adenine always pairs with t|adenine only pairs with t|adenine links with t|adenine links to t"
+              ]
+            ],
+            "reject": [
+              [
+                "a-g|a with g|a pairs with g|a pair with g|a bonds with g|a joins with g|a goes with g|a binds with g|a binds to g|a bonds to g|a always pairs with g|a only pairs with g|a is paired with g|g-a|g with a|g pairs with a|g pair with a|g bonds with a|g joins with a|g goes with a|g binds with a|g binds to a|g bonds to a|g always pairs with a|g only pairs with a|g is paired with a|adenine-guanine|adenine with guanine|adenine pairs with guanine|adenine pair with guanine|adenine bonds with guanine|adenine joins with guanine|adenine goes with guanine|adenine binds with guanine|adenine binds to guanine|adenine bonds to guanine|adenine always pairs with guanine|adenine only pairs with guanine|adenine is paired with guanine|guanine-adenine|guanine with adenine|guanine pairs with adenine|guanine pair with adenine|guanine bonds with adenine|guanine joins with adenine|guanine goes with adenine|guanine binds with adenine|guanine binds to adenine|guanine bonds to adenine|guanine always pairs with adenine|guanine only pairs with adenine|guanine is paired with adenine|a-guanine|a with guanine|a pairs with guanine|a pair with guanine|a bonds with guanine|a joins with guanine|a goes with guanine|a binds with guanine|a binds to guanine|a bonds to guanine|a always pairs with guanine|a only pairs with guanine|a is paired with guanine|adenine-g|adenine with g|adenine pairs with g|adenine pair with g|adenine bonds with g|adenine joins with g|adenine goes with g|adenine binds with g|adenine binds to g|adenine bonds to g|adenine always pairs with g|adenine only pairs with g|adenine is paired with g|a-c|a with c|a pairs with c|a pair with c|a bonds with c|a joins with c|a goes with c|a binds with c|a binds to c|a bonds to c|a always pairs with c|a only pairs with c|a is paired with c|c-a|c with a|c pairs with a|c pair with a|c bonds with a|c joins with a|c goes with a|c binds with a|c binds to a|c bonds to a|c always pairs with a|c only pairs with a|c is paired with a|adenine-cytosine|adenine with cytosine|adenine pairs with cytosine|adenine pair with cytosine|adenine bonds with cytosine|adenine joins with cytosine|adenine goes with cytosine|adenine binds with cytosine|adenine binds to cytosine|adenine bonds to cytosine|adenine always pairs with cytosine|adenine only pairs with cytosine|adenine is paired with cytosine|cytosine-adenine|cytosine with adenine|cytosine pairs with adenine|cytosine pair with adenine|cytosine bonds with adenine|cytosine joins with adenine|cytosine goes with adenine|cytosine binds with adenine|cytosine binds to adenine|cytosine bonds to adenine|cytosine always pairs with adenine|cytosine only pairs with adenine|cytosine is paired with adenine|a-cytosine|a with cytosine|a pairs with cytosine|a pair with cytosine|a bonds with cytosine|a joins with cytosine|a goes with cytosine|a binds with cytosine|a binds to cytosine|a bonds to cytosine|a always pairs with cytosine|a only pairs with cytosine|a is paired with cytosine|adenine-c|adenine with c|adenine pairs with c|adenine pair with c|adenine bonds with c|adenine joins with c|adenine goes with c|adenine binds with c|adenine binds to c|adenine bonds to c|adenine always pairs with c|adenine only pairs with c|adenine is paired with c|t-g|t with g|t pairs with g|t pair with g|t bonds with g|t joins with g|t goes with g|t binds with g|t binds to g|t bonds to g|t always pairs with g|t only pairs with g|t is paired with g|g-t|g with t|g pairs with t|g pair with t|g bonds with t|g joins with t|g goes with t|g binds with t|g binds to t|g bonds to t|g always pairs with t|g only pairs with t|g is paired with t|thymine-guanine|thymine with guanine|thymine pairs with guanine|thymine pair with guanine|thymine bonds with guanine|thymine joins with guanine|thymine goes with guanine|thymine binds with guanine|thymine binds to guanine|thymine bonds to guanine|thymine always pairs with guanine|thymine only pairs with guanine|thymine is paired with guanine|guanine-thymine|guanine with thymine|guanine pairs with thymine|guanine pair with thymine|guanine bonds with thymine|guanine joins with thymine|guanine goes with thymine|guanine binds with thymine|guanine binds to thymine|guanine bonds to thymine|guanine always pairs with thymine|guanine only pairs with thymine|guanine is paired with thymine|t-guanine|t with guanine|t pairs with guanine|t pair with guanine|t bonds with guanine|t joins with guanine|t goes with guanine|t binds with guanine|t binds to guanine|t bonds to guanine|t always pairs with guanine|t only pairs with guanine|t is paired with guanine|thymine-g|thymine with g|thymine pairs with g|thymine pair with g|thymine bonds with g|thymine joins with g|thymine goes with g|thymine binds with g|thymine binds to g|thymine bonds to g|thymine always pairs with g|thymine only pairs with g|thymine is paired with g|t-c|t with c|t pairs with c|t pair with c|t bonds with c|t joins with c|t goes with c|t binds with c|t binds to c|t bonds to c|t always pairs with c|t only pairs with c|t is paired with c|c-t|c with t|c pairs with t|c pair with t|c bonds with t|c joins with t|c goes with t|c binds with t|c binds to t|c bonds to t|c always pairs with t|c only pairs with t|c is paired with t|thymine-cytosine|thymine with cytosine|thymine pairs with cytosine|thymine pair with cytosine|thymine bonds with cytosine|thymine joins with cytosine|thymine goes with cytosine|thymine binds with cytosine|thymine binds to cytosine|thymine bonds to cytosine|thymine always pairs with cytosine|thymine only pairs with cytosine|thymine is paired with cytosine|cytosine-thymine|cytosine with thymine|cytosine pairs with thymine|cytosine pair with thymine|cytosine bonds with thymine|cytosine joins with thymine|cytosine goes with thymine|cytosine binds with thymine|cytosine binds to thymine|cytosine bonds to thymine|cytosine always pairs with thymine|cytosine only pairs with thymine|cytosine is paired with thymine|t-cytosine|t with cytosine|t pairs with cytosine|t pair with cytosine|t bonds with cytosine|t joins with cytosine|t goes with cytosine|t binds with cytosine|t binds to cytosine|t bonds to cytosine|t always pairs with cytosine|t only pairs with cytosine|t is paired with cytosine|thymine-c|thymine with c|thymine pairs with c|thymine pair with c|thymine bonds with c|thymine joins with c|thymine goes with c|thymine binds with c|thymine binds to c|thymine bonds to c|thymine always pairs with c|thymine only pairs with c|thymine is paired with c"
+              ]
+            ]
+          },
+          {
+            "text": "C pairs with G",
+            "hint": "Name the base that cytosine (C) always pairs with.",
+            "any": [
+              [
+                "c g|c-g|c with g|c and g|c to g|c pairs with g|c pair with g|c joins with g|c joins g|c bonds with g|c bonds to g|c goes with g|c binds with g|c binds to g|c pairs to g|c is paired with g|c always pairs with g|c only pairs with g|c links with g|c links to g|g c|g-c|g with c|g and c|g to c|g pairs with c|g pair with c|g joins with c|g joins c|g bonds with c|g bonds to c|g goes with c|g binds with c|g binds to c|g pairs to c|g is paired with c|g always pairs with c|g only pairs with c|g links with c|g links to c|cytosine guanine|cytosine-guanine|cytosine with guanine|cytosine and guanine|cytosine to guanine|cytosine pairs with guanine|cytosine pair with guanine|cytosine joins with guanine|cytosine joins guanine|cytosine bonds with guanine|cytosine bonds to guanine|cytosine goes with guanine|cytosine binds with guanine|cytosine binds to guanine|cytosine pairs to guanine|cytosine is paired with guanine|cytosine always pairs with guanine|cytosine only pairs with guanine|cytosine links with guanine|cytosine links to guanine|guanine cytosine|guanine-cytosine|guanine with cytosine|guanine and cytosine|guanine to cytosine|guanine pairs with cytosine|guanine pair with cytosine|guanine joins with cytosine|guanine joins cytosine|guanine bonds with cytosine|guanine bonds to cytosine|guanine goes with cytosine|guanine binds with cytosine|guanine binds to cytosine|guanine pairs to cytosine|guanine is paired with cytosine|guanine always pairs with cytosine|guanine only pairs with cytosine|guanine links with cytosine|guanine links to cytosine|c guanine|c-guanine|c with guanine|c and guanine|c to guanine|c pairs with guanine|c pair with guanine|c joins with guanine|c joins guanine|c bonds with guanine|c bonds to guanine|c goes with guanine|c binds with guanine|c binds to guanine|c pairs to guanine|c is paired with guanine|c always pairs with guanine|c only pairs with guanine|c links with guanine|c links to guanine|cytosine g|cytosine-g|cytosine with g|cytosine and g|cytosine to g|cytosine pairs with g|cytosine pair with g|cytosine joins with g|cytosine joins g|cytosine bonds with g|cytosine bonds to g|cytosine goes with g|cytosine binds with g|cytosine binds to g|cytosine pairs to g|cytosine is paired with g|cytosine always pairs with g|cytosine only pairs with g|cytosine links with g|cytosine links to g"
+              ]
+            ],
+            "reject": [
+              [
+                "a-g|a with g|a pairs with g|a pair with g|a bonds with g|a joins with g|a goes with g|a binds with g|a binds to g|a bonds to g|a always pairs with g|a only pairs with g|a is paired with g|g-a|g with a|g pairs with a|g pair with a|g bonds with a|g joins with a|g goes with a|g binds with a|g binds to a|g bonds to a|g always pairs with a|g only pairs with a|g is paired with a|adenine-guanine|adenine with guanine|adenine pairs with guanine|adenine pair with guanine|adenine bonds with guanine|adenine joins with guanine|adenine goes with guanine|adenine binds with guanine|adenine binds to guanine|adenine bonds to guanine|adenine always pairs with guanine|adenine only pairs with guanine|adenine is paired with guanine|guanine-adenine|guanine with adenine|guanine pairs with adenine|guanine pair with adenine|guanine bonds with adenine|guanine joins with adenine|guanine goes with adenine|guanine binds with adenine|guanine binds to adenine|guanine bonds to adenine|guanine always pairs with adenine|guanine only pairs with adenine|guanine is paired with adenine|a-guanine|a with guanine|a pairs with guanine|a pair with guanine|a bonds with guanine|a joins with guanine|a goes with guanine|a binds with guanine|a binds to guanine|a bonds to guanine|a always pairs with guanine|a only pairs with guanine|a is paired with guanine|adenine-g|adenine with g|adenine pairs with g|adenine pair with g|adenine bonds with g|adenine joins with g|adenine goes with g|adenine binds with g|adenine binds to g|adenine bonds to g|adenine always pairs with g|adenine only pairs with g|adenine is paired with g|a-c|a with c|a pairs with c|a pair with c|a bonds with c|a joins with c|a goes with c|a binds with c|a binds to c|a bonds to c|a always pairs with c|a only pairs with c|a is paired with c|c-a|c with a|c pairs with a|c pair with a|c bonds with a|c joins with a|c goes with a|c binds with a|c binds to a|c bonds to a|c always pairs with a|c only pairs with a|c is paired with a|adenine-cytosine|adenine with cytosine|adenine pairs with cytosine|adenine pair with cytosine|adenine bonds with cytosine|adenine joins with cytosine|adenine goes with cytosine|adenine binds with cytosine|adenine binds to cytosine|adenine bonds to cytosine|adenine always pairs with cytosine|adenine only pairs with cytosine|adenine is paired with cytosine|cytosine-adenine|cytosine with adenine|cytosine pairs with adenine|cytosine pair with adenine|cytosine bonds with adenine|cytosine joins with adenine|cytosine goes with adenine|cytosine binds with adenine|cytosine binds to adenine|cytosine bonds to adenine|cytosine always pairs with adenine|cytosine only pairs with adenine|cytosine is paired with adenine|a-cytosine|a with cytosine|a pairs with cytosine|a pair with cytosine|a bonds with cytosine|a joins with cytosine|a goes with cytosine|a binds with cytosine|a binds to cytosine|a bonds to cytosine|a always pairs with cytosine|a only pairs with cytosine|a is paired with cytosine|adenine-c|adenine with c|adenine pairs with c|adenine pair with c|adenine bonds with c|adenine joins with c|adenine goes with c|adenine binds with c|adenine binds to c|adenine bonds to c|adenine always pairs with c|adenine only pairs with c|adenine is paired with c|t-g|t with g|t pairs with g|t pair with g|t bonds with g|t joins with g|t goes with g|t binds with g|t binds to g|t bonds to g|t always pairs with g|t only pairs with g|t is paired with g|g-t|g with t|g pairs with t|g pair with t|g bonds with t|g joins with t|g goes with t|g binds with t|g binds to t|g bonds to t|g always pairs with t|g only pairs with t|g is paired with t|thymine-guanine|thymine with guanine|thymine pairs with guanine|thymine pair with guanine|thymine bonds with guanine|thymine joins with guanine|thymine goes with guanine|thymine binds with guanine|thymine binds to guanine|thymine bonds to guanine|thymine always pairs with guanine|thymine only pairs with guanine|thymine is paired with guanine|guanine-thymine|guanine with thymine|guanine pairs with thymine|guanine pair with thymine|guanine bonds with thymine|guanine joins with thymine|guanine goes with thymine|guanine binds with thymine|guanine binds to thymine|guanine bonds to thymine|guanine always pairs with thymine|guanine only pairs with thymine|guanine is paired with thymine|t-guanine|t with guanine|t pairs with guanine|t pair with guanine|t bonds with guanine|t joins with guanine|t goes with guanine|t binds with guanine|t binds to guanine|t bonds to guanine|t always pairs with guanine|t only pairs with guanine|t is paired with guanine|thymine-g|thymine with g|thymine pairs with g|thymine pair with g|thymine bonds with g|thymine joins with g|thymine goes with g|thymine binds with g|thymine binds to g|thymine bonds to g|thymine always pairs with g|thymine only pairs with g|thymine is paired with g|t-c|t with c|t pairs with c|t pair with c|t bonds with c|t joins with c|t goes with c|t binds with c|t binds to c|t bonds to c|t always pairs with c|t only pairs with c|t is paired with c|c-t|c with t|c pairs with t|c pair with t|c bonds with t|c joins with t|c goes with t|c binds with t|c binds to t|c bonds to t|c always pairs with t|c only pairs with t|c is paired with t|thymine-cytosine|thymine with cytosine|thymine pairs with cytosine|thymine pair with cytosine|thymine bonds with cytosine|thymine joins with cytosine|thymine goes with cytosine|thymine binds with cytosine|thymine binds to cytosine|thymine bonds to cytosine|thymine always pairs with cytosine|thymine only pairs with cytosine|thymine is paired with cytosine|cytosine-thymine|cytosine with thymine|cytosine pairs with thymine|cytosine pair with thymine|cytosine bonds with thymine|cytosine joins with thymine|cytosine goes with thymine|cytosine binds with thymine|cytosine binds to thymine|cytosine bonds to thymine|cytosine always pairs with thymine|cytosine only pairs with thymine|cytosine is paired with thymine|t-cytosine|t with cytosine|t pairs with cytosine|t pair with cytosine|t bonds with cytosine|t joins with cytosine|t goes with cytosine|t binds with cytosine|t binds to cytosine|t bonds to cytosine|t always pairs with cytosine|t only pairs with cytosine|t is paired with cytosine|thymine-c|thymine with c|thymine pairs with c|thymine pair with c|thymine bonds with c|thymine joins with c|thymine goes with c|thymine binds with c|thymine binds to c|thymine bonds to c|thymine always pairs with c|thymine only pairs with c|thymine is paired with c"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A pairs with T, and C pairs with G.",
+        "tests": [
+          {
+            "answer": "A pairs with T, and C pairs with G.",
+            "expect": 2
+          },
+          {
+            "answer": "A-T and G-C",
+            "expect": 2
+          },
+          {
+            "answer": "adenine with thymine",
+            "expect": 1
+          },
+          {
+            "answer": "A with G and C with T",
+            "expect": 0
+          },
+          {
+            "answer": "A with T and C with T",
+            "expect": 0
+          },
+          {
+            "answer": "The bases pair up.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-dna-structure-q14",
@@ -514,7 +638,74 @@
         "1 mark: a sequence of three bases codes for a particular amino acid",
         "1 mark: the order of bases controls the order of amino acids in the protein"
       ],
-      "explanation": "The genetic code is read in threes; the order of these triplets sets the order of amino acids."
+      "explanation": "The genetic code is read in threes; the order of these triplets sets the order of amino acids.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A sequence of three bases codes for a particular amino acid",
+            "hint": "Say how many bases code for one amino acid.",
+            "any": [
+              [
+                "three|3|triplet*|codon*",
+                "amino acid*|aminoacid*"
+              ],
+              [
+                "three|3|triplet*|codon*",
+                "base*",
+                "cod*"
+              ]
+            ],
+            "reject": [
+              [
+                "two bases code|one base codes|four bases code|each base codes for an amino"
+              ]
+            ]
+          },
+          {
+            "text": "The order of bases controls the order of amino acids in the protein",
+            "hint": "Link the order of bases to the protein that is made.",
+            "any": [
+              {
+                "terms": [
+                  "order|sequence",
+                  "base*|triplet*|codon*",
+                  "order|sequence|determin*|control*|decid*",
+                  "amino acid*|aminoacid*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "order|sequence",
+                  "amino acid*|aminoacid*",
+                  "determin*|control*|depend*|set|decid*",
+                  "base*|triplet*|codon*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "A sequence of three bases codes for a particular amino acid. The order of the bases controls the order in which amino acids are joined to make the protein.",
+        "tests": [
+          {
+            "answer": "A sequence of three bases codes for a particular amino acid. The order of the bases controls the order in which amino acids are joined to make the protein.",
+            "expect": 2
+          },
+          {
+            "answer": "Three bases code for one amino acid.",
+            "expect": 1
+          },
+          {
+            "answer": "DNA has the code for proteins in it.",
+            "expect": 0
+          },
+          {
+            "answer": "Each base codes for an amino acid.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-dna-structure-q15",
@@ -537,7 +728,72 @@
         "1 mark: carrier molecules bring specific amino acids to the ribosome",
         "1 mark: amino acids are joined in the order set by the template / chain folds into a unique shape when complete"
       ],
-      "explanation": "This is the simple description required: template to ribosome, carrier molecules bring amino acids in the correct order, chain then folds."
+      "explanation": "This is the simple description required: template to ribosome, carrier molecules bring amino acids in the correct order, chain then folds.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A copy of the gene (template) is made and moves from the nucleus to a ribosome",
+            "hint": "Say what leaves the nucleus and where it goes.",
+            "any": [
+              [
+                "copy|template|mrna|messenger rna|rna",
+                "ribosome*|cytoplasm|nucleus|leave*"
+              ]
+            ]
+          },
+          {
+            "text": "Carrier molecules bring specific amino acids to the ribosome",
+            "hint": "Say how amino acids get to the ribosome.",
+            "any": [
+              [
+                "carrier*|trna|transfer rna",
+                "amino acid*|aminoacid*"
+              ],
+              [
+                "carrier*|trna|transfer rna",
+                "bring*|brought|carr*|deliver*|take*"
+              ]
+            ]
+          },
+          {
+            "text": "Amino acids are joined in the order set by the template; the chain folds into a unique shape",
+            "hint": "Say how the amino acids are put together and what the chain does.",
+            "any": [
+              {
+                "terms": [
+                  "amino acid*|aminoacid*",
+                  "join*|bond*|link*|attach*|chain|connect*",
+                  "order|sequence|template|code|correct"
+                ],
+                "ordered": true
+              },
+              [
+                "chain|protein|polypeptide",
+                "fold*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A copy of the gene, called a template, is made in the nucleus and moves out to a ribosome in the cytoplasm. Carrier molecules bring specific amino acids to the ribosome. The amino acids are joined together in the order set by the template, and when the chain is complete it folds into a unique shape.",
+        "tests": [
+          {
+            "answer": "A copy of the gene, called a template, is made in the nucleus and moves out to a ribosome in the cytoplasm. Carrier molecules bring specific amino acids to the ribosome. The amino acids are joined together in the order set by the template, and when the chain is complete it folds into a unique shape.",
+            "expect": 3
+          },
+          {
+            "answer": "A template leaves the nucleus and goes to a ribosome, where amino acids join.",
+            "expect": 1
+          },
+          {
+            "answer": "Carrier molecules bring amino acids. The protein then folds up.",
+            "expect": 2
+          },
+          {
+            "answer": "The DNA makes the protein in the nucleus.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-dna-structure-q16",
@@ -562,7 +818,75 @@
         "1 mark: the protein folds into a different shape",
         "1 mark: the active site changes shape so the substrate no longer fits (binds)"
       ],
-      "explanation": "The mutation has changed one base (G to C) in the second triplet. The chain of cause and effect is: base change → amino acid change → different folding → different active site shape → substrate does not fit."
+      "explanation": "The mutation has changed one base (G to C) in the second triplet. The chain of cause and effect is: base change → amino acid change → different folding → different active site shape → substrate does not fit.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A different amino acid may be coded for / the amino acid sequence changes",
+            "hint": "Say what the changed base does to the protein's building blocks.",
+            "any": [
+              [
+                "different|chang*|wrong|alter*|another",
+                "amino acid*|aminoacid*"
+              ],
+              [
+                "amino acid*|aminoacid*",
+                "sequence|order",
+                "chang*|different|alter*"
+              ]
+            ]
+          },
+          {
+            "text": "The protein folds into a different shape",
+            "hint": "Say what happens when the chain folds.",
+            "any": [
+              [
+                "fold*",
+                "different*|chang*|wrong*|incorrect*|alter*"
+              ],
+              [
+                "different|chang*|alter*|wrong",
+                "shape",
+                "protein|enzyme"
+              ]
+            ]
+          },
+          {
+            "text": "The active site changes shape so the substrate no longer fits (binds)",
+            "hint": "Say what happens to the part of the enzyme the substrate binds to.",
+            "any": [
+              [
+                "active site*",
+                "chang*|different|alter*|wrong|deform*|lost|lose*|denature*|no longer|not|doesnt|cannot|cant"
+              ],
+              [
+                "substrate*",
+                "no longer|not|doesnt|cannot|cant|wont|unable",
+                "fit*|bind*|attach*|complementary|match*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The mutation changes a triplet, so a different amino acid may be coded for and the sequence of amino acids changes. The protein then folds into a different shape. The active site changes shape, so the substrate no longer fits and the enzyme does not work.",
+        "tests": [
+          {
+            "answer": "The mutation changes a triplet, so a different amino acid may be coded for and the sequence of amino acids changes. The protein then folds into a different shape. The active site changes shape, so the substrate no longer fits and the enzyme does not work.",
+            "expect": 3
+          },
+          {
+            "answer": "The active site changes shape so the substrate can't fit.",
+            "expect": 1
+          },
+          {
+            "answer": "It codes for a different amino acid so the enzyme folds differently.",
+            "expect": 2
+          },
+          {
+            "answer": "The enzyme is killed by the mutation.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-dna-structure-q17",
@@ -583,7 +907,60 @@
         "1 mark: the unique shape enables the protein to do its job",
         "1 mark: example, for example an enzyme's active site fits its substrate / a hormone fits its receptor / collagen's shape gives strength"
       ],
-      "explanation": "Proteins fold into unique shapes, and their function depends on that shape: enzymes, hormones and structural proteins such as collagen."
+      "explanation": "Proteins fold into unique shapes, and their function depends on that shape: enzymes, hormones and structural proteins such as collagen.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The unique shape enables the protein to do its job",
+            "hint": "Link the protein's shape to what it does.",
+            "any": [
+              [
+                "shape|fold*|structure",
+                "function*|job|work*|role|do its|carry out|perform*|specific|fit*|bind*"
+              ]
+            ]
+          },
+          {
+            "text": "Example: an enzyme's active site fits its substrate / a hormone fits its receptor / collagen's shape gives strength",
+            "hint": "Give a specific named example.",
+            "any": [
+              [
+                "active site*|substrate*"
+              ],
+              [
+                "hormone*|receptor*"
+              ],
+              [
+                "collagen|keratin|structural",
+                "strength|strong|support*|shape"
+              ],
+              [
+                "antibod*",
+                "antigen*"
+              ],
+              [
+                "haemoglobin|hemoglobin",
+                "oxygen"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Each protein folds into a unique shape, which enables it to do its job. For example, an enzyme's active site has a shape that fits its specific substrate.",
+        "tests": [
+          {
+            "answer": "Each protein folds into a unique shape, which enables it to do its job. For example, an enzyme's active site has a shape that fits its specific substrate.",
+            "expect": 2
+          },
+          {
+            "answer": "So the enzyme's active site fits the substrate.",
+            "expect": 1
+          },
+          {
+            "answer": "So it looks right.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-dna-structure-q18",
@@ -603,7 +980,56 @@
         "1 mark: variants in coding DNA can alter the activity of a protein",
         "1 mark: variants in non-coding DNA can alter how genes are expressed (switched on or off)"
       ],
-      "explanation": "These are the two routes given in the specification: changing a protein itself, or changing whether and how much a gene is expressed."
+      "explanation": "These are the two routes given in the specification: changing a protein itself, or changing whether and how much a gene is expressed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Variants in coding DNA can alter the activity of a protein",
+            "hint": "Think about variants in the part of DNA that codes for a protein.",
+            "any": [
+              [
+                "coding",
+                "protein*|enzyme*|activity|amino acid*"
+              ],
+              [
+                "alter*|chang*|affect*|different",
+                "activity|function|shape",
+                "protein*|enzyme*"
+              ]
+            ],
+            "reject": [
+              [
+                "non coding dna can alter the activity|non-coding dna can alter the activity"
+              ]
+            ]
+          },
+          {
+            "text": "Variants in non-coding DNA can alter how genes are expressed (switched on or off)",
+            "hint": "Think about variants in DNA that does not code for a protein.",
+            "any": [
+              [
+                "non coding|non-coding|noncoding|switch*|turn* on|turn* off|express*",
+                "gene*|switch*|on|off|express*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Variants in coding DNA can alter the activity of a protein. Variants in non-coding DNA can alter how genes are expressed, by switching them on or off.",
+        "tests": [
+          {
+            "answer": "Variants in coding DNA can alter the activity of a protein. Variants in non-coding DNA can alter how genes are expressed, by switching them on or off.",
+            "expect": 2
+          },
+          {
+            "answer": "They can switch genes on or off.",
+            "expect": 1
+          },
+          {
+            "answer": "They change what you look like.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-dna-structure-q19",
@@ -624,7 +1050,49 @@
         "1 mark: the collagen (structural protein) may lose its strength",
         "1 mark: so tissues such as skin, bones or tendons may be weaker / damaged more easily"
       ],
-      "explanation": "The specification states that a structural protein with a different shape may lose its strength."
+      "explanation": "The specification states that a structural protein with a different shape may lose its strength.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The collagen (structural protein) may lose its strength",
+            "hint": "Say what happens to the property of collagen.",
+            "any": [
+              [
+                "los*|less|lower|reduc*|weak*|no longer|not as|decreas*",
+                "strength|strong|weak*|support*"
+              ],
+              [
+                "weaker|weak|fragile|brittle"
+              ]
+            ]
+          },
+          {
+            "text": "So tissues such as skin, bones or tendons may be weaker / damaged more easily",
+            "hint": "Say which body tissues are affected and how.",
+            "any": [
+              [
+                "skin|bone*|tendon*|ligament*|cartilage|blood vessel*|artery|arteries|joint*|connective tissue*|teeth|eyes",
+                "weak*|damag*|break*|tear*|fragile|brittle|stretch*|injur*|fracture*|less strong|los*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The collagen may lose its strength, because it is a structural protein. So tissues such as skin, bones and tendons may be weaker and damaged more easily.",
+        "tests": [
+          {
+            "answer": "The collagen may lose its strength, because it is a structural protein. So tissues such as skin, bones and tendons may be weaker and damaged more easily.",
+            "expect": 2
+          },
+          {
+            "answer": "The collagen would be weaker.",
+            "expect": 1
+          },
+          {
+            "answer": "The person would get ill.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-dna-structure-q20",
@@ -770,7 +1238,138 @@
         "Level 1 (1 to 2 marks): simple statements, for example that DNA has two strands and four bases.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Build up from the smallest unit: nucleotide (sugar, phosphate, base), then strand (alternating sugar and phosphate), then two strands joined by complementary base pairs, twisted into a double helix."
+      "explanation": "Build up from the smallest unit: nucleotide (sugar, phosphate, base), then strand (alternating sugar and phosphate), then two strands joined by complementary base pairs, twisted into a double helix.",
+      "rubric": {
+        "points": [
+          {
+            "text": "DNA is a polymer made of repeating nucleotide units",
+            "hint": "Name the repeating unit DNA is built from.",
+            "any": [
+              [
+                "nucleotide*"
+              ],
+              [
+                "polymer"
+              ]
+            ]
+          },
+          {
+            "text": "Each nucleotide is a sugar, a phosphate group and one of four bases (base attached to the sugar)",
+            "hint": "Name the three parts of each unit.",
+            "any": [
+              [
+                "sugar|deoxyribose",
+                "phosphat*",
+                "base*"
+              ]
+            ]
+          },
+          {
+            "text": "Four bases: A, C, G and T",
+            "hint": "Name the four bases.",
+            "any": [
+              [
+                "four|4|adenine|thymine|cytosine|guanine",
+                "base*|a c g|a t c g|a c g t|a t g c|thymine|guanine|cytosine"
+              ]
+            ]
+          },
+          {
+            "text": "Each strand has alternating sugar and phosphate sections (backbone)",
+            "hint": "Describe what forms the backbone of each strand.",
+            "any": [
+              [
+                "alternat*|backbone",
+                "sugar|phosphat*"
+              ]
+            ]
+          },
+          {
+            "text": "Two strands",
+            "hint": "Say how many strands DNA has.",
+            "any": [
+              [
+                "two|2|double",
+                "strand*"
+              ]
+            ]
+          },
+          {
+            "text": "Bases pair: A with T and C with G (complementary)",
+            "hint": "Say which bases pair together.",
+            "any": [
+              [
+                "a t|a-t|a with t|a and t|a to t|a pairs with t|a pair with t|a joins with t|a joins t|a bonds with t|a bonds to t|a goes with t|a binds with t|a binds to t|a pairs to t|a is paired with t|a always pairs with t|a only pairs with t|a links with t|a links to t|t a|t-a|t with a|t and a|t to a|t pairs with a|t pair with a|t joins with a|t joins a|t bonds with a|t bonds to a|t goes with a|t binds with a|t binds to a|t pairs to a|t is paired with a|t always pairs with a|t only pairs with a|t links with a|t links to a|adenine thymine|adenine-thymine|adenine with thymine|adenine and thymine|adenine to thymine|adenine pairs with thymine|adenine pair with thymine|adenine joins with thymine|adenine joins thymine|adenine bonds with thymine|adenine bonds to thymine|adenine goes with thymine|adenine binds with thymine|adenine binds to thymine|adenine pairs to thymine|adenine is paired with thymine|adenine always pairs with thymine|adenine only pairs with thymine|adenine links with thymine|adenine links to thymine|thymine adenine|thymine-adenine|thymine with adenine|thymine and adenine|thymine to adenine|thymine pairs with adenine|thymine pair with adenine|thymine joins with adenine|thymine joins adenine|thymine bonds with adenine|thymine bonds to adenine|thymine goes with adenine|thymine binds with adenine|thymine binds to adenine|thymine pairs to adenine|thymine is paired with adenine|thymine always pairs with adenine|thymine only pairs with adenine|thymine links with adenine|thymine links to adenine|a thymine|a-thymine|a with thymine|a and thymine|a to thymine|a pairs with thymine|a pair with thymine|a joins with thymine|a joins thymine|a bonds with thymine|a bonds to thymine|a goes with thymine|a binds with thymine|a binds to thymine|a pairs to thymine|a is paired with thymine|a always pairs with thymine|a only pairs with thymine|a links with thymine|a links to thymine|adenine t|adenine-t|adenine with t|adenine and t|adenine to t|adenine pairs with t|adenine pair with t|adenine joins with t|adenine joins t|adenine bonds with t|adenine bonds to t|adenine goes with t|adenine binds with t|adenine binds to t|adenine pairs to t|adenine is paired with t|adenine always pairs with t|adenine only pairs with t|adenine links with t|adenine links to t"
+              ],
+              [
+                "c g|c-g|c with g|c and g|c to g|c pairs with g|c pair with g|c joins with g|c joins g|c bonds with g|c bonds to g|c goes with g|c binds with g|c binds to g|c pairs to g|c is paired with g|c always pairs with g|c only pairs with g|c links with g|c links to g|g c|g-c|g with c|g and c|g to c|g pairs with c|g pair with c|g joins with c|g joins c|g bonds with c|g bonds to c|g goes with c|g binds with c|g binds to c|g pairs to c|g is paired with c|g always pairs with c|g only pairs with c|g links with c|g links to c|cytosine guanine|cytosine-guanine|cytosine with guanine|cytosine and guanine|cytosine to guanine|cytosine pairs with guanine|cytosine pair with guanine|cytosine joins with guanine|cytosine joins guanine|cytosine bonds with guanine|cytosine bonds to guanine|cytosine goes with guanine|cytosine binds with guanine|cytosine binds to guanine|cytosine pairs to guanine|cytosine is paired with guanine|cytosine always pairs with guanine|cytosine only pairs with guanine|cytosine links with guanine|cytosine links to guanine|guanine cytosine|guanine-cytosine|guanine with cytosine|guanine and cytosine|guanine to cytosine|guanine pairs with cytosine|guanine pair with cytosine|guanine joins with cytosine|guanine joins cytosine|guanine bonds with cytosine|guanine bonds to cytosine|guanine goes with cytosine|guanine binds with cytosine|guanine binds to cytosine|guanine pairs to cytosine|guanine is paired with cytosine|guanine always pairs with cytosine|guanine only pairs with cytosine|guanine links with cytosine|guanine links to cytosine|c guanine|c-guanine|c with guanine|c and guanine|c to guanine|c pairs with guanine|c pair with guanine|c joins with guanine|c joins guanine|c bonds with guanine|c bonds to guanine|c goes with guanine|c binds with guanine|c binds to guanine|c pairs to guanine|c is paired with guanine|c always pairs with guanine|c only pairs with guanine|c links with guanine|c links to guanine|cytosine g|cytosine-g|cytosine with g|cytosine and g|cytosine to g|cytosine pairs with g|cytosine pair with g|cytosine joins with g|cytosine joins g|cytosine bonds with g|cytosine bonds to g|cytosine goes with g|cytosine binds with g|cytosine binds to g|cytosine pairs to g|cytosine is paired with g|cytosine always pairs with g|cytosine only pairs with g|cytosine links with g|cytosine links to g"
+              ],
+              [
+                "complementary",
+                "base*|pair*"
+              ]
+            ],
+            "reject": [
+              [
+                "a-g|a with g|a pairs with g|a pair with g|a bonds with g|a joins with g|a goes with g|a binds with g|a binds to g|a bonds to g|a always pairs with g|a only pairs with g|a is paired with g|g-a|g with a|g pairs with a|g pair with a|g bonds with a|g joins with a|g goes with a|g binds with a|g binds to a|g bonds to a|g always pairs with a|g only pairs with a|g is paired with a|adenine-guanine|adenine with guanine|adenine pairs with guanine|adenine pair with guanine|adenine bonds with guanine|adenine joins with guanine|adenine goes with guanine|adenine binds with guanine|adenine binds to guanine|adenine bonds to guanine|adenine always pairs with guanine|adenine only pairs with guanine|adenine is paired with guanine|guanine-adenine|guanine with adenine|guanine pairs with adenine|guanine pair with adenine|guanine bonds with adenine|guanine joins with adenine|guanine goes with adenine|guanine binds with adenine|guanine binds to adenine|guanine bonds to adenine|guanine always pairs with adenine|guanine only pairs with adenine|guanine is paired with adenine|a-guanine|a with guanine|a pairs with guanine|a pair with guanine|a bonds with guanine|a joins with guanine|a goes with guanine|a binds with guanine|a binds to guanine|a bonds to guanine|a always pairs with guanine|a only pairs with guanine|a is paired with guanine|adenine-g|adenine with g|adenine pairs with g|adenine pair with g|adenine bonds with g|adenine joins with g|adenine goes with g|adenine binds with g|adenine binds to g|adenine bonds to g|adenine always pairs with g|adenine only pairs with g|adenine is paired with g|a-c|a with c|a pairs with c|a pair with c|a bonds with c|a joins with c|a goes with c|a binds with c|a binds to c|a bonds to c|a always pairs with c|a only pairs with c|a is paired with c|c-a|c with a|c pairs with a|c pair with a|c bonds with a|c joins with a|c goes with a|c binds with a|c binds to a|c bonds to a|c always pairs with a|c only pairs with a|c is paired with a|adenine-cytosine|adenine with cytosine|adenine pairs with cytosine|adenine pair with cytosine|adenine bonds with cytosine|adenine joins with cytosine|adenine goes with cytosine|adenine binds with cytosine|adenine binds to cytosine|adenine bonds to cytosine|adenine always pairs with cytosine|adenine only pairs with cytosine|adenine is paired with cytosine|cytosine-adenine|cytosine with adenine|cytosine pairs with adenine|cytosine pair with adenine|cytosine bonds with adenine|cytosine joins with adenine|cytosine goes with adenine|cytosine binds with adenine|cytosine binds to adenine|cytosine bonds to adenine|cytosine always pairs with adenine|cytosine only pairs with adenine|cytosine is paired with adenine|a-cytosine|a with cytosine|a pairs with cytosine|a pair with cytosine|a bonds with cytosine|a joins with cytosine|a goes with cytosine|a binds with cytosine|a binds to cytosine|a bonds to cytosine|a always pairs with cytosine|a only pairs with cytosine|a is paired with cytosine|adenine-c|adenine with c|adenine pairs with c|adenine pair with c|adenine bonds with c|adenine joins with c|adenine goes with c|adenine binds with c|adenine binds to c|adenine bonds to c|adenine always pairs with c|adenine only pairs with c|adenine is paired with c|t-g|t with g|t pairs with g|t pair with g|t bonds with g|t joins with g|t goes with g|t binds with g|t binds to g|t bonds to g|t always pairs with g|t only pairs with g|t is paired with g|g-t|g with t|g pairs with t|g pair with t|g bonds with t|g joins with t|g goes with t|g binds with t|g binds to t|g bonds to t|g always pairs with t|g only pairs with t|g is paired with t|thymine-guanine|thymine with guanine|thymine pairs with guanine|thymine pair with guanine|thymine bonds with guanine|thymine joins with guanine|thymine goes with guanine|thymine binds with guanine|thymine binds to guanine|thymine bonds to guanine|thymine always pairs with guanine|thymine only pairs with guanine|thymine is paired with guanine|guanine-thymine|guanine with thymine|guanine pairs with thymine|guanine pair with thymine|guanine bonds with thymine|guanine joins with thymine|guanine goes with thymine|guanine binds with thymine|guanine binds to thymine|guanine bonds to thymine|guanine always pairs with thymine|guanine only pairs with thymine|guanine is paired with thymine|t-guanine|t with guanine|t pairs with guanine|t pair with guanine|t bonds with guanine|t joins with guanine|t goes with guanine|t binds with guanine|t binds to guanine|t bonds to guanine|t always pairs with guanine|t only pairs with guanine|t is paired with guanine|thymine-g|thymine with g|thymine pairs with g|thymine pair with g|thymine bonds with g|thymine joins with g|thymine goes with g|thymine binds with g|thymine binds to g|thymine bonds to g|thymine always pairs with g|thymine only pairs with g|thymine is paired with g|t-c|t with c|t pairs with c|t pair with c|t bonds with c|t joins with c|t goes with c|t binds with c|t binds to c|t bonds to c|t always pairs with c|t only pairs with c|t is paired with c|c-t|c with t|c pairs with t|c pair with t|c bonds with t|c joins with t|c goes with t|c binds with t|c binds to t|c bonds to t|c always pairs with t|c only pairs with t|c is paired with t|thymine-cytosine|thymine with cytosine|thymine pairs with cytosine|thymine pair with cytosine|thymine bonds with cytosine|thymine joins with cytosine|thymine goes with cytosine|thymine binds with cytosine|thymine binds to cytosine|thymine bonds to cytosine|thymine always pairs with cytosine|thymine only pairs with cytosine|thymine is paired with cytosine|cytosine-thymine|cytosine with thymine|cytosine pairs with thymine|cytosine pair with thymine|cytosine bonds with thymine|cytosine joins with thymine|cytosine goes with thymine|cytosine binds with thymine|cytosine binds to thymine|cytosine bonds to thymine|cytosine always pairs with thymine|cytosine only pairs with thymine|cytosine is paired with thymine|t-cytosine|t with cytosine|t pairs with cytosine|t pair with cytosine|t bonds with cytosine|t joins with cytosine|t goes with cytosine|t binds with cytosine|t binds to cytosine|t bonds to cytosine|t always pairs with cytosine|t only pairs with cytosine|t is paired with cytosine|thymine-c|thymine with c|thymine pairs with c|thymine pair with c|thymine bonds with c|thymine joins with c|thymine goes with c|thymine binds with c|thymine binds to c|thymine bonds to c|thymine always pairs with c|thymine only pairs with c|thymine is paired with c"
+              ]
+            ]
+          },
+          {
+            "text": "The two strands form a double helix",
+            "hint": "Describe the overall shape.",
+            "any": [
+              [
+                "double helix|double helical|helix|helical|twist*|spiral"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              4,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "DNA is a polymer made of repeating nucleotide units. Each nucleotide is made of a sugar and a phosphate group, with one of four bases attached to the sugar. The four bases are A, C, G and T. Each strand has alternating sugar and phosphate sections, which form the backbone. There are two strands, held together because the bases pair up: A pairs with T and C pairs with G, so the strands are complementary. The two strands are twisted into a double helix.",
+        "tests": [
+          {
+            "answer": "DNA is a polymer made of repeating nucleotide units. Each nucleotide is made of a sugar and a phosphate group, with one of four bases attached to the sugar. The four bases are A, C, G and T. Each strand has alternating sugar and phosphate sections, which form the backbone. There are two strands, held together because the bases pair up: A pairs with T and C pairs with G, so the strands are complementary. The two strands are twisted into a double helix.",
+            "expect": 4
+          },
+          {
+            "answer": "DNA is made of nucleotides, each with a sugar, phosphate and base. It has two strands in a double helix, so it is a polymer.",
+            "expect": 3
+          },
+          {
+            "answer": "DNA has two strands and four bases.",
+            "expect": 2
+          },
+          {
+            "answer": "DNA is found in the nucleus.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-dna-structure-q26",
@@ -786,7 +1385,175 @@
         "Level 1 (1 to 2 marks): simple statements, for example that genes code for proteins and mutations change them.",
         "0 marks: no relevant content."
       ],
-      "explanation": "This question tests the full Higher tier chain: base sequence → amino acid sequence (via template, ribosome and carrier molecules) → folding → unique shape → function, and how altering the first step may (or may not) alter the last."
+      "explanation": "This question tests the full Higher tier chain: base sequence → amino acid sequence (via template, ribosome and carrier molecules) → folding → unique shape → function, and how altering the first step may (or may not) alter the last.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Three bases code for one amino acid; the order of bases determines the order of amino acids",
+            "hint": "Link the base sequence to the amino acid sequence.",
+            "any": [
+              [
+                "three|3|triplet*|codon*",
+                "amino acid*|aminoacid*"
+              ],
+              {
+                "terms": [
+                  "order|sequence",
+                  "base*",
+                  "amino acid*|aminoacid*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "A copy of the gene (template) goes to a ribosome",
+            "hint": "Say where the protein is made.",
+            "any": [
+              [
+                "template|copy|mrna|messenger rna",
+                "ribosome*"
+              ]
+            ]
+          },
+          {
+            "text": "Carrier molecules bring specific amino acids in the correct order and they are joined into a chain",
+            "hint": "Say how the amino acids are assembled.",
+            "any": [
+              [
+                "carrier*|trna|transfer rna",
+                "amino acid*|aminoacid*"
+              ],
+              [
+                "amino acid*|aminoacid*",
+                "join*|bond*|link*|chain",
+                "order|sequence|template"
+              ]
+            ]
+          },
+          {
+            "text": "The chain folds into a unique shape which determines its function (e.g. enzyme active site fits substrate, hormone, collagen strength)",
+            "hint": "Link the protein's shape to its job.",
+            "any": [
+              [
+                "fold*|shape",
+                "unique|specific|particular|function*|job|work*|active site|determin*"
+              ]
+            ]
+          },
+          {
+            "text": "A mutation is a change in the base sequence",
+            "hint": "Say what a mutation is.",
+            "any": [
+              [
+                "mutation*",
+                "chang*|alter*|different|wrong|swap*|substitut*|delet*|insert*",
+                "base*|dna|sequence|triplet*|code|gene"
+              ]
+            ]
+          },
+          {
+            "text": "Most mutations do not alter the protein, or alter it only slightly, so its function is unchanged",
+            "hint": "Say what usually happens after a mutation.",
+            "any": [
+              [
+                "most|many|usually|often|majority|some",
+                "mutation*|no effect|not affect|not alter|not change|slightly|little effect|same amino acid|unchanged|no change|doesnt|does not|dont|do not"
+              ]
+            ]
+          },
+          {
+            "text": "Some change an amino acid so the protein folds into a different shape",
+            "hint": "Explain how a mutation can change the protein's shape.",
+            "any": [
+              [
+                "different|chang*|alter*|wrong",
+                "amino acid*|aminoacid*"
+              ],
+              [
+                "fold*|shape",
+                "different*|chang*|alter*|wrong"
+              ]
+            ]
+          },
+          {
+            "text": "An enzyme may no longer fit its substrate / a structural protein may lose strength / non-coding mutations may switch genes on or off",
+            "hint": "Give a specific effect on function.",
+            "any": [
+              [
+                "active site*|substrate*",
+                "fit*|bind*|chang*|different|shape|no longer|not"
+              ],
+              [
+                "structural|collagen",
+                "strength|weak*|strong"
+              ],
+              [
+                "non coding|non-coding|switch*|express*",
+                "gene*|on|off|express*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              4,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              1,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Three bases code for one amino acid, so the order of bases in the gene determines the order of amino acids in the protein. A copy of the gene, the template, goes to a ribosome. Carrier molecules bring specific amino acids, and they are joined into a chain in the order set by the template. The chain folds into a unique shape, which determines its function; for example an enzyme's active site fits its substrate. A mutation is a change in the base sequence of the DNA. Most mutations do not alter the protein, or only alter it slightly, so its function is unchanged. However, a few mutations change an amino acid, so the protein folds into a different shape. As a result, an enzyme's active site may change shape so the substrate no longer fits, or a structural protein such as collagen may lose its strength.",
+        "tests": [
+          {
+            "answer": "Three bases code for one amino acid, so the order of bases in the gene determines the order of amino acids in the protein. A copy of the gene, the template, goes to a ribosome. Carrier molecules bring specific amino acids, and they are joined into a chain in the order set by the template. The chain folds into a unique shape, which determines its function; for example an enzyme's active site fits its substrate. A mutation is a change in the base sequence of the DNA. Most mutations do not alter the protein, or only alter it slightly, so its function is unchanged. However, a few mutations change an amino acid, so the protein folds into a different shape. As a result, an enzyme's active site may change shape so the substrate no longer fits, or a structural protein such as collagen may lose its strength.",
+            "expect": 6
+          },
+          {
+            "answer": "Three bases code for an amino acid. The protein folds into a shape that determines its function. A mutation changes the bases, so a different amino acid is made and the protein folds into a different shape.",
+            "expect": 4
+          },
+          {
+            "answer": "Genes code for proteins. A mutation changes the DNA so the protein might not work.",
+            "expect": 1
+          },
+          {
+            "answer": "Mutations are bad for you.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-dna-structure-q27",
@@ -821,7 +1588,39 @@
       "markScheme": [
         "1 mark: four"
       ],
-      "explanation": "The four bases are A, C, G and T."
+      "explanation": "The four bases are A, C, G and T.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Four",
+            "hint": "Count the different bases in DNA.",
+            "any": [
+              [
+                "four|4"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Four",
+        "tests": [
+          {
+            "answer": "Four",
+            "expect": 1
+          },
+          {
+            "answer": "4",
+            "expect": 1
+          },
+          {
+            "answer": "Two",
+            "expect": 0
+          },
+          {
+            "answer": "20",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

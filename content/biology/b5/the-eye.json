@@ -505,7 +505,65 @@
         "1 mark: controls the size of the pupil / amount of light entering",
         "1 mark: makes pupil smaller in bright light to protect the retina from damage"
       ],
-      "explanation": "The iris adjusts the size of the pupil. In bright light the pupil is made smaller so that less light reaches the retina, preventing damage."
+      "explanation": "The iris adjusts the size of the pupil. In bright light the pupil is made smaller so that less light reaches the retina, preventing damage.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Controls the size of the pupil / amount of light entering",
+            "hint": "What does the iris change?",
+            "any": [
+              [
+                "control*|change*|adjust*|alter*|regulat*|determin*",
+                "pupil|light"
+              ]
+            ]
+          },
+          {
+            "text": "Makes pupil smaller in bright light to protect the retina from damage",
+            "hint": "Why must less light get in when it is bright?",
+            "any": [
+              [
+                "smaller|constrict*|narrow*|less light|reduc*|decreas*|contract*|limit*",
+                "protect*|damage*|harm*|hurt*"
+              ],
+              [
+                "protect*|damage*|harm*|hurt*",
+                "retina|receptor*"
+              ]
+            ],
+            "reject": [
+              [
+                "pupil*",
+                "bigger|larger|dilat*|wider|widen*",
+                "bright"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The iris controls the size of the pupil, and so the amount of light entering the eye. In bright light it makes the pupil smaller, so less light enters and the retina is protected from damage.",
+        "tests": [
+          {
+            "answer": "The iris controls the size of the pupil, and so the amount of light entering the eye. In bright light it makes the pupil smaller, so less light enters and the retina is protected from damage.",
+            "expect": 2
+          },
+          {
+            "answer": "It controls the size of the pupil.",
+            "expect": 1
+          },
+          {
+            "answer": "It changes the size of the pupil. In bright light the pupil gets smaller to stop the retina being damaged.",
+            "expect": 2
+          },
+          {
+            "answer": "It is the coloured part of the eye.",
+            "expect": 0
+          },
+          {
+            "answer": "It focuses light.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-eye-q16",
@@ -524,7 +582,45 @@
       "markScheme": [
         "1 mark: connect the lens to the ciliary muscles / hold the lens in place"
       ],
-      "explanation": "Suspensory ligaments hold the lens and transmit the pull from the ciliary muscles to change its shape."
+      "explanation": "Suspensory ligaments hold the lens and transmit the pull from the ciliary muscles to change its shape.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Connect the lens to the ciliary muscles / hold the lens in place",
+            "hint": "What do they attach to and hold?",
+            "any": [
+              [
+                "lens",
+                "hold*|connect*|attach*|suspend*|support*|keep*|join*|place"
+              ],
+              [
+                "ciliary",
+                "lens",
+                "connect*|attach*|join*|link*|pull*|transmit*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "They connect the lens to the ciliary muscles and hold the lens in place.",
+        "tests": [
+          {
+            "answer": "They connect the lens to the ciliary muscles and hold the lens in place.",
+            "expect": 1
+          },
+          {
+            "answer": "They hold the lens in place.",
+            "expect": 1
+          },
+          {
+            "answer": "They control the amount of light.",
+            "expect": 0
+          },
+          {
+            "answer": "They help you focus.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-eye-q17",
@@ -544,7 +640,78 @@
         "1 mark: suspensory ligaments are pulled tight",
         "1 mark: lens is pulled thin, so it refracts light only slightly"
       ],
-      "explanation": "For distant objects light arrives nearly parallel and needs little refraction, so the lens is pulled thin."
+      "explanation": "For distant objects light arrives nearly parallel and needs little refraction, so the lens is pulled thin.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Ciliary muscles relax",
+            "hint": "What happens to the ciliary muscles?",
+            "any": [
+              [
+                "ciliary",
+                "relax*"
+              ]
+            ],
+            "reject": [
+              [
+                "ciliary",
+                "contract*|tighten*"
+              ]
+            ]
+          },
+          {
+            "text": "Suspensory ligaments are pulled tight",
+            "hint": "What happens to the suspensory ligaments?",
+            "any": [
+              [
+                "suspensory|ligament*",
+                "tight*|taut|tense|pulled|stretch*"
+              ]
+            ],
+            "reject": [
+              [
+                "ligament*",
+                "loose*|slack*"
+              ]
+            ]
+          },
+          {
+            "text": "Lens is pulled thin, so it refracts light only slightly",
+            "hint": "What shape does the lens become?",
+            "any": [
+              [
+                "lens",
+                "thin*|flat*|less round*|less curved"
+              ]
+            ],
+            "reject": [
+              [
+                "lens",
+                "thicker|fatter|more round*|more curved"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The ciliary muscles relax, so the suspensory ligaments are pulled tight. This pulls the lens thin, so it refracts light only slightly.",
+        "tests": [
+          {
+            "answer": "The ciliary muscles relax, so the suspensory ligaments are pulled tight. This pulls the lens thin, so it refracts light only slightly.",
+            "expect": 3
+          },
+          {
+            "answer": "The ciliary muscles relax and the lens becomes thin.",
+            "expect": 2
+          },
+          {
+            "answer": "The ciliary muscles contract, the suspensory ligaments loosen and the lens gets thicker.",
+            "expect": 0
+          },
+          {
+            "answer": "The eye focuses on the object.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-eye-q18",
@@ -566,7 +733,60 @@
         "1 mark: concave lens spreads out / diverges the light rays before they enter the eye",
         "1 mark: so the rays are focused further back, on the retina"
       ],
-      "explanation": "In myopia rays focus in front of the retina. A diverging lens spreads them out so the eye's focus moves back onto the retina."
+      "explanation": "In myopia rays focus in front of the retina. A diverging lens spreads them out so the eye's focus moves back onto the retina.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Concave lens spreads out / diverges the light rays before they enter the eye",
+            "hint": "What does a concave lens do to the rays?",
+            "any": [
+              [
+                "diverg*|spread*|outward*|apart",
+                "ray*|light|lens|beam*"
+              ]
+            ],
+            "reject": [
+              [
+                "concave",
+                "converg*"
+              ]
+            ]
+          },
+          {
+            "text": "So the rays are focused further back, on the retina",
+            "hint": "Where do the rays now focus?",
+            "any": [
+              [
+                "focus*|land*|meet*|image|converge*|brought",
+                "on the retina|onto the retina|at the retina|further back|back onto|on to the retina|reach the retina|reaches the retina"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The concave lens spreads out (diverges) the light rays before they enter the eye. So the eye focuses them further back, on the retina, instead of in front of it.",
+        "tests": [
+          {
+            "answer": "The concave lens spreads out (diverges) the light rays before they enter the eye. So the eye focuses them further back, on the retina, instead of in front of it.",
+            "expect": 2
+          },
+          {
+            "answer": "It spreads out the light rays.",
+            "expect": 1
+          },
+          {
+            "answer": "The lens diverges the rays so they focus on the retina.",
+            "expect": 2
+          },
+          {
+            "answer": "It makes the image clearer.",
+            "expect": 0
+          },
+          {
+            "answer": "The concave lens converges the light.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-eye-q19",
@@ -584,7 +804,78 @@
       "markScheme": [
         "1 mark each, max 2: hard contact lenses; soft contact lenses; laser surgery to change the shape of the cornea; replacement lens"
       ],
-      "explanation": "AQA names hard and soft contact lenses, laser surgery to change the shape of the cornea and replacement lenses."
+      "explanation": "AQA names hard and soft contact lenses, laser surgery to change the shape of the cornea and replacement lenses.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Hard contact lenses",
+            "hint": "A technology.",
+            "any": [
+              [
+                "hard",
+                "contact*|lens*"
+              ]
+            ]
+          },
+          {
+            "text": "Soft contact lenses",
+            "hint": "A technology.",
+            "any": [
+              [
+                "soft",
+                "contact*|lens*"
+              ]
+            ]
+          },
+          {
+            "text": "Contact lenses",
+            "hint": "A technology.",
+            "any": [
+              [
+                "contact*"
+              ]
+            ]
+          },
+          {
+            "text": "Laser surgery to change the shape of the cornea",
+            "hint": "A technology.",
+            "any": [
+              [
+                "laser*"
+              ]
+            ]
+          },
+          {
+            "text": "Replacement lens",
+            "hint": "A technology.",
+            "any": [
+              [
+                "replac*|implant*|artificial lens|new lens|lens transplant|lens surgery"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Contact lenses and laser surgery to change the shape of the cornea.",
+        "tests": [
+          {
+            "answer": "Contact lenses and laser surgery to change the shape of the cornea.",
+            "expect": 2
+          },
+          {
+            "answer": "laser surgery, replacement lens",
+            "expect": 2
+          },
+          {
+            "answer": "glasses, contact lenses",
+            "expect": 1
+          },
+          {
+            "answer": "eye drops, eye tests",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-eye-q20",
@@ -604,7 +895,54 @@
         "1 mark: light rays from a near object are spreading out / diverging more",
         "1 mark: so they need to be refracted more strongly (by a thicker lens) to focus on the retina"
       ],
-      "explanation": "Rays from a distant object are almost parallel. Rays from a near object spread out, so a more strongly refracting (thicker) lens is needed to bring them to a focus on the retina."
+      "explanation": "Rays from a distant object are almost parallel. Rays from a near object spread out, so a more strongly refracting (thicker) lens is needed to bring them to a focus on the retina.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Light rays from a near object are spreading out / diverging more",
+            "hint": "How do rays from a near object differ from those from a distant one?",
+            "any": [
+              [
+                "diverg*|spread*|spreading|not parallel|wider angle|angle",
+                "near|close|more"
+              ],
+              [
+                "distant|far",
+                "parallel"
+              ]
+            ]
+          },
+          {
+            "text": "So they need to be refracted more strongly (by a thicker lens) to focus on the retina",
+            "hint": "What must the lens do to these rays?",
+            "any": [
+              [
+                "refract*|bend*|bent",
+                "more|strong*|greater"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Light rays from a near object are spreading out (diverging) more when they reach the eye, whereas rays from a distant object are almost parallel. So they need to be refracted more strongly by a thicker lens to focus them on the retina.",
+        "tests": [
+          {
+            "answer": "Light rays from a near object are spreading out (diverging) more when they reach the eye, whereas rays from a distant object are almost parallel. So they need to be refracted more strongly by a thicker lens to focus them on the retina.",
+            "expect": 2
+          },
+          {
+            "answer": "The rays from a near object need more refraction.",
+            "expect": 1
+          },
+          {
+            "answer": "Rays from a near object diverge more, so a thicker lens is needed to refract them more.",
+            "expect": 2
+          },
+          {
+            "answer": "Because the object is closer.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-eye-q21",
@@ -627,7 +965,48 @@
         "1 mark: advantage: permanent / no need to wear or buy glasses / no lenses to lose or break",
         "1 mark: disadvantage: risk of damage to the eye / infection / cannot be reversed / expensive"
       ],
-      "explanation": "Surgery removes the need for glasses, but like any surgery it carries risks and cannot easily be undone."
+      "explanation": "Surgery removes the need for glasses, but like any surgery it carries risks and cannot easily be undone.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Advantage: permanent / no need to wear or buy glasses / no lenses to lose or break",
+            "hint": "Think about what the person no longer needs.",
+            "any": [
+              [
+                "permanent*|no need|dont need|do not need|wont need|not need|no longer need|no glasses|no spectacles|lose|break|convenient|forever|long term|lasts"
+              ]
+            ]
+          },
+          {
+            "text": "Disadvantage: risk of damage to the eye / infection / cannot be reversed / expensive",
+            "hint": "Think about the risks or cost of an operation.",
+            "any": [
+              [
+                "risk*|damage*|infect*|revers*|undo*|undone|expensive|cost*|complication*|pain|harm*|go wrong|goes wrong|side effect*|dry eye*|not suitable"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "An advantage is that it is permanent, so there is no need to wear glasses. A disadvantage is that there is a risk of damage to the eye, and it cannot be reversed.",
+        "tests": [
+          {
+            "answer": "An advantage is that it is permanent, so there is no need to wear glasses. A disadvantage is that there is a risk of damage to the eye, and it cannot be reversed.",
+            "expect": 2
+          },
+          {
+            "answer": "You don't need glasses any more.",
+            "expect": 1
+          },
+          {
+            "answer": "It is permanent but it is expensive.",
+            "expect": 2
+          },
+          {
+            "answer": "It is better and easier.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-eye-q22",
@@ -649,7 +1028,52 @@
         "1 mark: advantage: not easily seen / do not get knocked off or steam up / good for sport",
         "1 mark: risk: eye infection if not cleaned / irritation or damage to the cornea"
       ],
-      "explanation": "Contact lenses sit on the cornea, so they are convenient but need careful hygiene."
+      "explanation": "Contact lenses sit on the cornea, so they are convenient but need careful hygiene.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Advantage: not easily seen / do not get knocked off or steam up / good for sport",
+            "hint": "Think about appearance or activities.",
+            "any": [
+              [
+                "invisible|unnoticeable|steam*|fog*|knocked off|fall off|sport*|field of view|peripheral|appearance|look better|looks better|lookes better|looked better|looking better|looke better|lookd better"
+              ],
+              [
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable",
+                "seen|visible|noticeable|steam*|fog*|knocked off|fall off|falls off|falles off|falled off|falling off|falle off|falld off"
+              ]
+            ]
+          },
+          {
+            "text": "Risk: eye infection if not cleaned / irritation or damage to the cornea",
+            "hint": "Think about what is touching the eye.",
+            "any": [
+              [
+                "infect*|irritat*|damage*|scratch*|cornea|clean*|hygien*|dry|sore|ulcer*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "An advantage is that contact lenses are not easily seen and do not steam up. A risk is that the eye could get an infection if the lenses are not cleaned properly.",
+        "tests": [
+          {
+            "answer": "An advantage is that contact lenses are not easily seen and do not steam up. A risk is that the eye could get an infection if the lenses are not cleaned properly.",
+            "expect": 2
+          },
+          {
+            "answer": "They don't steam up.",
+            "expect": 1
+          },
+          {
+            "answer": "They are good for sport but can cause eye infections.",
+            "expect": 2
+          },
+          {
+            "answer": "They are better.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-eye-q23",
@@ -687,7 +1111,75 @@
         "1 mark: muscles in the iris change the pupil size (automatically, by a reflex)",
         "1 mark: less light reaches the retina, so the retina is not damaged"
       ],
-      "explanation": "Table 1 shows the pupil diameter falling from 7 mm to 2 mm. In bright light, muscles in the iris automatically make the pupil smaller. This reduces the amount of light reaching the retina, so the receptor cells are not damaged. In dim light the pupil widens to let in more light."
+      "explanation": "Table 1 shows the pupil diameter falling from 7 mm to 2 mm. In bright light, muscles in the iris automatically make the pupil smaller. This reduces the amount of light reaching the retina, so the receptor cells are not damaged. In dim light the pupil widens to let in more light.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The pupils become smaller",
+            "hint": "Describe the change in pupil size.",
+            "any": [
+              [
+                "pupil*",
+                "smaller|decreas*|constrict*|narrow*|reduc*|shrink*|shrank|got small*|less wide|fell|fall*|from 7"
+              ]
+            ],
+            "reject": [
+              [
+                "pupil*",
+                "bigger|larger|dilat*|wider|increas*"
+              ]
+            ]
+          },
+          {
+            "text": "Muscles in the iris change the pupil size (automatically, by a reflex)",
+            "hint": "What changes the pupil size, and how?",
+            "any": [
+              [
+                "iris",
+                "muscle*|contract*|relax*|reflex|automatic*"
+              ],
+              [
+                "reflex|automatic*",
+                "pupil*|eye*"
+              ]
+            ]
+          },
+          {
+            "text": "Less light reaches the retina, so the retina is not damaged",
+            "hint": "Why is this change useful?",
+            "any": [
+              [
+                "protect*|damage*|harm*|hurt*",
+                "retina|receptor*|cell*|eye*"
+              ],
+              [
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable",
+                "damage*|harm*|hurt*",
+                "retina|receptor*|cell*|eye*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The pupil becomes smaller, from 7 mm to 2 mm. Muscles in the iris change the size of the pupil automatically, by a reflex. This means less light reaches the retina, so the retina is not damaged.",
+        "tests": [
+          {
+            "answer": "The pupil becomes smaller, from 7 mm to 2 mm. Muscles in the iris change the size of the pupil automatically, by a reflex. This means less light reaches the retina, so the retina is not damaged.",
+            "expect": 3
+          },
+          {
+            "answer": "The pupil gets smaller so less light gets in.",
+            "expect": 1
+          },
+          {
+            "answer": "The pupil gets smaller because the iris muscles contract, which protects the retina from damage.",
+            "expect": 3
+          },
+          {
+            "answer": "The pupil gets bigger to let more light in.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-eye-q24",
@@ -707,7 +1199,63 @@
         "1 mark: the lens cannot become thicker / cannot accommodate",
         "1 mark: so light from near objects (such as a book) is not refracted enough to focus on the retina / focuses behind the retina"
       ],
-      "explanation": "Reading requires accommodation for a near object. A rigid lens is usually set for distant vision, so a convex reading lens provides the extra refraction."
+      "explanation": "Reading requires accommodation for a near object. A rigid lens is usually set for distant vision, so a convex reading lens provides the extra refraction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The lens cannot become thicker / cannot accommodate",
+            "hint": "What can the lens not do?",
+            "any": [
+              [
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable",
+                "thick*|fatter|round*|accommodat*|bulge|more curved"
+              ],
+              [
+                "stays thin|always thin|remains thin|set for distant|set for distance|set for far|fixed for distan*"
+              ]
+            ]
+          },
+          {
+            "text": "So light from near objects (such as a book) is not refracted enough to focus on the retina / focuses behind the retina",
+            "hint": "What happens to light from the book?",
+            "any": [
+              [
+                "behind",
+                "retina"
+              ],
+              [
+                "not|isnt|insufficient*|enough|less|weak*",
+                "refract*|bent|bend*"
+              ],
+              [
+                "near|close|book|reading|page",
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable",
+                "focus*",
+                "retina"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The lens cannot become thicker, so it cannot accommodate. So light from near objects, such as a book, is not refracted enough and would focus behind the retina; spectacles add the extra refraction.",
+        "tests": [
+          {
+            "answer": "The lens cannot become thicker, so it cannot accommodate. So light from near objects, such as a book, is not refracted enough and would focus behind the retina; spectacles add the extra refraction.",
+            "expect": 2
+          },
+          {
+            "answer": "The lens can't get thicker.",
+            "expect": 1
+          },
+          {
+            "answer": "The lens cannot get thicker so light from the book focuses behind the retina.",
+            "expect": 2
+          },
+          {
+            "answer": "Their eyes are old.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-eye-q25",
@@ -729,7 +1277,58 @@
         "1 mark: hyperopia / long-sightedness",
         "1 mark: convex / converging lens"
       ],
-      "explanation": "Focus behind the retina means the light is not refracted enough, which is hyperopia. A convex lens adds extra refraction."
+      "explanation": "Focus behind the retina means the light is not refracted enough, which is hyperopia. A convex lens adds extra refraction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Hyperopia / long-sightedness",
+            "hint": "Name the defect.",
+            "any": [
+              [
+                "hyperop*|hypermetrop*|long sight*|long-sight*|longsight*|far sight*|farsight*"
+              ]
+            ],
+            "reject": [
+              [
+                "myopi*|short sight*|short-sight*|shortsight*"
+              ]
+            ]
+          },
+          {
+            "text": "Convex / converging lens",
+            "hint": "Name the lens type.",
+            "any": [
+              [
+                "convex|converging"
+              ]
+            ],
+            "reject": [
+              [
+                "concave|diverging"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Hyperopia (long-sightedness). It is corrected with a convex (converging) lens.",
+        "tests": [
+          {
+            "answer": "Hyperopia (long-sightedness). It is corrected with a convex (converging) lens.",
+            "expect": 2
+          },
+          {
+            "answer": "Long-sightedness.",
+            "expect": 1
+          },
+          {
+            "answer": "Hyperopia, convex lens.",
+            "expect": 2
+          },
+          {
+            "answer": "Myopia, concave lens.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-eye-q26",
@@ -746,7 +1345,48 @@
       "markScheme": [
         "1 mark: refracts light (as it enters the eye) / transparent to let light in"
       ],
-      "explanation": "The cornea is transparent and curved, so it lets light in and refracts it."
+      "explanation": "The cornea is transparent and curved, so it lets light in and refracts it.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Refracts light (as it enters the eye) / transparent to let light in",
+            "hint": "What does the cornea do to light?",
+            "any": [
+              [
+                "refract*|bend*|bent|focus*",
+                "light|ray*"
+              ],
+              [
+                "transparent|clear|see-through|see through"
+              ],
+              [
+                "let*|allow*",
+                "light",
+                "in|enter*|through"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The cornea is transparent and refracts light as it enters the eye.",
+        "tests": [
+          {
+            "answer": "The cornea is transparent and refracts light as it enters the eye.",
+            "expect": 1
+          },
+          {
+            "answer": "It refracts light.",
+            "expect": 1
+          },
+          {
+            "answer": "It protects the eye.",
+            "expect": 0
+          },
+          {
+            "answer": "It controls how much light gets in.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-eye-q27",
@@ -761,7 +1401,151 @@
         "Level 1 (1 to 2 marks): some correct changes described, but with errors in sequence or missing links.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Make sure each step causes the next: muscles contract, so ligaments loosen, so the lens gets thicker, so it refracts light more strongly."
+      "explanation": "Make sure each step causes the next: muscles contract, so ligaments loosen, so the lens gets thicker, so it refracts light more strongly.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Light enters through the cornea, which refracts light",
+            "hint": "What happens at the front of the eye?",
+            "any": [
+              [
+                "cornea",
+                "refract*|bend*|bent"
+              ]
+            ]
+          },
+          {
+            "text": "Light passes through the pupil",
+            "hint": "Which opening does light pass through?",
+            "any": [
+              [
+                "pupil"
+              ]
+            ]
+          },
+          {
+            "text": "Ciliary muscles contract",
+            "hint": "What do the ciliary muscles do?",
+            "any": [
+              [
+                "ciliary",
+                "contract*|tighten*"
+              ]
+            ],
+            "reject": [
+              [
+                "ciliary",
+                "relax*"
+              ]
+            ]
+          },
+          {
+            "text": "Suspensory ligaments loosen / slacken",
+            "hint": "What happens to the suspensory ligaments?",
+            "any": [
+              [
+                "ligament*|suspensory",
+                "loose*|slack*|relax*"
+              ]
+            ],
+            "reject": [
+              [
+                "ligament*",
+                "tight*|taut"
+              ]
+            ]
+          },
+          {
+            "text": "Lens becomes thicker / more rounded",
+            "hint": "What happens to the shape of the lens?",
+            "any": [
+              [
+                "lens",
+                "thick*|fat*|round*|curved|bulge*"
+              ]
+            ],
+            "reject": [
+              [
+                "lens",
+                "thinner|flatter|pulled thin"
+              ]
+            ]
+          },
+          {
+            "text": "Lens refracts light more strongly",
+            "hint": "How does the lens's effect on light change?",
+            "any": [
+              [
+                "refract*|bend*|bent",
+                "more|strong*|greater"
+              ]
+            ]
+          },
+          {
+            "text": "Light is focused on the retina",
+            "hint": "Where is the light focused?",
+            "any": [
+              [
+                "focus*|image|land*|meet*",
+                "retina"
+              ]
+            ]
+          },
+          {
+            "text": "Receptors in the retina are stimulated and impulses travel along the optic nerve to the brain",
+            "hint": "What happens after the light reaches the retina?",
+            "any": [
+              [
+                "optic nerve|receptor*|impulse*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Light enters through the cornea, which refracts it, and passes through the pupil. The ciliary muscles contract, so the suspensory ligaments loosen. This means the lens becomes thicker and more rounded, so it refracts light more strongly. The light is focused on the retina, where receptors are stimulated and impulses travel along the optic nerve to the brain.",
+        "tests": [
+          {
+            "answer": "Light enters through the cornea, which refracts it, and passes through the pupil. The ciliary muscles contract, so the suspensory ligaments loosen. This means the lens becomes thicker and more rounded, so it refracts light more strongly. The light is focused on the retina, where receptors are stimulated and impulses travel along the optic nerve to the brain.",
+            "expect": 4
+          },
+          {
+            "answer": "The ciliary muscles contract so the suspensory ligaments loosen. The lens gets thicker.",
+            "expect": 3
+          },
+          {
+            "answer": "The lens changes shape.",
+            "expect": 0
+          },
+          {
+            "answer": "The ciliary muscles relax, the ligaments tighten and the lens goes thin to focus on the retina.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-eye-q28",
@@ -777,7 +1561,222 @@
         "Level 1 (1 to 2 marks): simple statements about one or both defects, for example naming a lens type.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A comparison should mention similarities (both fail to focus light on the retina, both can be treated by similar technologies) and differences (where rays focus, which objects are blurred, which lens corrects it)."
+      "explanation": "A comparison should mention similarities (both fail to focus light on the retina, both can be treated by similar technologies) and differences (where rays focus, which objects are blurred, which lens corrects it).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both are defects where light rays do not focus on the retina",
+            "hint": "What do the two defects have in common?",
+            "any": [
+              [
+                "both",
+                "retina|focus*|blur*|defect*|lens*|treat*|correct*"
+              ]
+            ]
+          },
+          {
+            "text": "Myopia is short-sightedness: distant objects blurred, near objects clear",
+            "hint": "Which objects look blurred with myopia?",
+            "any": [
+              [
+                "myopi*|short sight*|short-sight*|shortsight*",
+                "distant|far|distance"
+              ]
+            ]
+          },
+          {
+            "text": "In myopia, rays focus in front of the retina",
+            "hint": "Where do the rays focus in myopia?",
+            "any": [
+              {
+                "terms": [
+                  "myopi*|short sight*|short-sight*|shortsight*",
+                  "in front of"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "in front of",
+                  "myopi*|short sight*|short-sight*|shortsight*"
+                ],
+                "ordered": true
+              },
+              [
+                "in front of",
+                "retina"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "hyperop*|hypermetrop*|long sight*|long-sight*|longsight*|far sight*|farsight*",
+                  "in front of the retina"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Myopia is caused by the lens being too curved / refracting too much, or the eyeball being too long",
+            "hint": "What causes myopia?",
+            "any": [
+              [
+                "too curved|too thick|too strong*|too much|too long|too round*|too powerful"
+              ]
+            ]
+          },
+          {
+            "text": "Myopia is corrected with a concave (diverging) lens that spreads rays out",
+            "hint": "Which lens corrects myopia?",
+            "any": [
+              {
+                "terms": [
+                  "myopi*|short sight*|short-sight*|shortsight*",
+                  "concave|diverg*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "concave|diverg*",
+                  "myopi*|short sight*|short-sight*|shortsight*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Hyperopia is long-sightedness: near objects blurred, distant objects clear",
+            "hint": "Which objects look blurred with hyperopia?",
+            "any": [
+              [
+                "hyperop*|hypermetrop*|long sight*|long-sight*|longsight*|far sight*|farsight*",
+                "near|close"
+              ]
+            ]
+          },
+          {
+            "text": "In hyperopia, rays would focus behind the retina",
+            "hint": "Where do the rays focus in hyperopia?",
+            "any": [
+              [
+                "behind",
+                "retina"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "myopi*|short sight*|short-sight*|shortsight*",
+                  "behind the retina"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Hyperopia is caused by the lens being too flat / not refracting enough, or the eyeball being too short",
+            "hint": "What causes hyperopia?",
+            "any": [
+              [
+                "too flat|too thin|too weak*|not enough|too short|too little|not refract enough|not refracts enough|not refractes enough|not refracted enough|not refracting enough|not refracte enough|not refractd enough|isnt refract*"
+              ]
+            ]
+          },
+          {
+            "text": "Hyperopia is corrected with a convex (converging) lens",
+            "hint": "Which lens corrects hyperopia?",
+            "any": [
+              {
+                "terms": [
+                  "hyperop*|hypermetrop*|long sight*|long-sight*|longsight*|far sight*|farsight*",
+                  "convex|converging lens*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "convex|converging lens*",
+                  "hyperop*|hypermetrop*|long sight*|long-sight*|longsight*|far sight*|farsight*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Both can also be treated with contact lenses, laser surgery or a replacement lens",
+            "hint": "What other technologies can treat both?",
+            "any": [
+              [
+                "contact lens*|laser*|replacement lens*|surgery"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              5,
+              7,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              5,
+              9
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Both myopia and hyperopia are defects in which light rays do not focus on the retina, so objects look blurred. Myopia is short-sightedness: distant objects are blurred. Rays focus in front of the retina because the lens is too curved or the eyeball is too long. Myopia is corrected with a concave lens, which spreads the rays out so they focus on the retina. Hyperopia is long-sightedness: near objects are blurred. Rays would focus behind the retina because the lens is too flat or the eyeball is too short. Hyperopia is corrected with a convex lens, which converges the rays so they focus on the retina. Both can also be treated with contact lenses, laser surgery to change the shape of the cornea, or a replacement lens.",
+        "tests": [
+          {
+            "answer": "Both myopia and hyperopia are defects in which light rays do not focus on the retina, so objects look blurred. Myopia is short-sightedness: distant objects are blurred. Rays focus in front of the retina because the lens is too curved or the eyeball is too long. Myopia is corrected with a concave lens, which spreads the rays out so they focus on the retina. Hyperopia is long-sightedness: near objects are blurred. Rays would focus behind the retina because the lens is too flat or the eyeball is too short. Hyperopia is corrected with a convex lens, which converges the rays so they focus on the retina. Both can also be treated with contact lenses, laser surgery to change the shape of the cornea, or a replacement lens.",
+            "expect": 6
+          },
+          {
+            "answer": "Myopia is short-sightedness and is corrected with a concave lens. Hyperopia is long-sightedness and is corrected with a convex lens.",
+            "expect": 2
+          },
+          {
+            "answer": "In myopia light focuses in front of the retina so a concave lens is used. In hyperopia light focuses behind the retina so a convex lens is used.",
+            "expect": 4
+          },
+          {
+            "answer": "They are both problems with your eyes.",
+            "expect": 0
+          },
+          {
+            "answer": "Myopia is when light focuses behind the retina and hyperopia is when light focuses in front of the retina.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

@@ -511,7 +511,44 @@
       "markScheme": [
         "1 mark: three"
       ],
-      "explanation": "Each carbon atom is covalently bonded to three others within its layer."
+      "explanation": "Each carbon atom is covalently bonded to three others within its layer.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Three",
+            "hint": "Count the bonds around one carbon atom in a layer.",
+            "any": [
+              [
+                "three|3"
+              ]
+            ],
+            "reject": [
+              [
+                "four|4"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Three",
+        "tests": [
+          {
+            "answer": "three",
+            "expect": 1
+          },
+          {
+            "answer": "3",
+            "expect": 1
+          },
+          {
+            "answer": "four",
+            "expect": 0
+          },
+          {
+            "answer": "two",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-graphite-q17",
@@ -528,7 +565,50 @@
       "markScheme": [
         "1 mark: pencils / lubricant / electrodes"
       ],
-      "explanation": "Pencils and lubricants use the sliding layers; electrodes use conductivity and high melting point."
+      "explanation": "Pencils and lubricants use the sliding layers; electrodes use conductivity and high melting point.",
+      "rubric": {
+        "firstN": 1,
+        "points": [
+          {
+            "text": "Pencils / lubricant / electrodes",
+            "hint": "Think about the sliding layers or its conductivity.",
+            "any": [
+              [
+                "pencil*"
+              ],
+              [
+                "lubricant*|lubricat*"
+              ],
+              [
+                "electrode*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Graphite is used in pencils.",
+        "tests": [
+          {
+            "answer": "pencils",
+            "expect": 1
+          },
+          {
+            "answer": "as a lubricant",
+            "expect": 1
+          },
+          {
+            "answer": "electrodes",
+            "expect": 1
+          },
+          {
+            "answer": "cutting tools",
+            "expect": 0
+          },
+          {
+            "answer": "jewellery, pencils",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-graphite-q18",
@@ -550,7 +630,71 @@
         "1 mark: there are no covalent bonds between the layers / only weak forces between layers",
         "1 mark: so the layers can slide over each other"
       ],
-      "explanation": "Two linked points: weak forces between layers, and therefore layers slide."
+      "explanation": "Two linked points: weak forces between layers, and therefore layers slide.",
+      "rubric": {
+        "points": [
+          {
+            "text": "No covalent bonds between the layers / only weak forces between layers",
+            "hint": "Describe the forces between the layers.",
+            "any": [
+              [
+                "weak",
+                "between|layer*"
+              ],
+              [
+                "no|not|none|without|neither|cannot|cant|nor",
+                "covalent|bond*",
+                "between"
+              ]
+            ],
+            "reject": [
+              [
+                "weak",
+                "covalent"
+              ],
+              [
+                "strong",
+                "between layer*|between the layers"
+              ]
+            ]
+          },
+          {
+            "text": "So the layers can slide over each other",
+            "hint": "Say what the layers can do.",
+            "any": [
+              [
+                "layer*|sheet*",
+                "slide*|slip*|move over|moves over|move past|moves past|move across|rub* off"
+              ]
+            ],
+            "reject": [
+              [
+                "atom*",
+                "slide*|slip*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "There are no covalent bonds between the layers, only weak forces, so the layers can slide over each other easily.",
+        "tests": [
+          {
+            "answer": "There are only weak forces between the layers so the layers can slide over each other.",
+            "expect": 2
+          },
+          {
+            "answer": "The layers slide over each other.",
+            "expect": 1
+          },
+          {
+            "answer": "It has layers.",
+            "expect": 0
+          },
+          {
+            "answer": "There are weak covalent bonds between the layers.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-graphite-q19",
@@ -572,7 +716,58 @@
         "1 mark: one electron from each carbon atom is delocalised",
         "1 mark: delocalised electrons can move (through the layers) and carry charge"
       ],
-      "explanation": "The answer must say why there are delocalised electrons and what they do."
+      "explanation": "The answer must say why there are delocalised electrons and what they do.",
+      "rubric": {
+        "points": [
+          {
+            "text": "One electron from each carbon atom is delocalised",
+            "hint": "Explain where the delocalised electrons come from.",
+            "any": [
+              [
+                "one|each|every|per|spare|fourth|4th|three|3|left over|unbonded|not used",
+                "delocali*|free|mobile",
+                "electron*"
+              ]
+            ]
+          },
+          {
+            "text": "Delocalised electrons can move (through the layers) and carry charge",
+            "hint": "Say what the delocalised electrons can do.",
+            "any": [
+              [
+                "electron*",
+                "move|moving|moves|flow*|carry|carries|travel*",
+                "charge|current|electricity|through|along|layer*|structure"
+              ]
+            ],
+            "reject": [
+              [
+                "ion*",
+                "move|moving|carry|flow"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Each carbon atom forms only three bonds, so one electron from each carbon atom is delocalised. These delocalised electrons can move through the layers and carry charge.",
+        "tests": [
+          {
+            "answer": "One electron from each carbon atom is delocalised. The delocalised electrons can move through the layers and carry charge.",
+            "expect": 2
+          },
+          {
+            "answer": "It has delocalised electrons that can move and carry charge.",
+            "expect": 1
+          },
+          {
+            "answer": "It is a conductor.",
+            "expect": 0
+          },
+          {
+            "answer": "It has ions that can move and carry charge.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-graphite-q20",
@@ -591,7 +786,67 @@
         "1 mark: many strong covalent bonds (within the layers)",
         "1 mark: must be broken, which needs a lot of energy"
       ],
-      "explanation": "Melting graphite needs the covalent bonds in the layers to break, not just the weak forces between them."
+      "explanation": "Melting graphite needs the covalent bonds in the layers to break, not just the weak forces between them.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Many strong covalent bonds (within the layers)",
+            "hint": "Name the type and strength of bonds holding the atoms in each layer.",
+            "any": [
+              [
+                "strong|many|lot|lots",
+                "covalent"
+              ],
+              [
+                "giant",
+                "covalent"
+              ]
+            ],
+            "reject": [
+              [
+                "strong",
+                "intermolecular"
+              ]
+            ]
+          },
+          {
+            "text": "Must be broken, which needs a lot of energy",
+            "hint": "Say what is needed to break these bonds, and how much.",
+            "any": [
+              [
+                "lot|lots|large amount*|great deal|much|large|huge|high amount|massive amount*|more|loads",
+                "energy|heat",
+                "break|breaks|breaking|broken|overcome|overcoming|overcomes"
+              ]
+            ],
+            "reject": [
+              [
+                "weak force*|forces between layer*|forces between the layers|intermolecular",
+                "break|breaks|breaking|broken|overcome|overcoming|overcomes"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Graphite has many strong covalent bonds within its layers. These must be broken to melt it, which needs a lot of energy.",
+        "tests": [
+          {
+            "answer": "It has many strong covalent bonds which need a lot of energy to break.",
+            "expect": 2
+          },
+          {
+            "answer": "It has lots of strong covalent bonds.",
+            "expect": 1
+          },
+          {
+            "answer": "It needs a lot of energy to melt.",
+            "expect": 0
+          },
+          {
+            "answer": "A lot of energy is needed to break the weak forces between the layers.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-graphite-q21",
@@ -609,7 +864,59 @@
         "1 mark: graphite has delocalised electrons (like metals)",
         "1 mark: so it conducts electricity (and thermal energy)"
       ],
-      "explanation": "The AQA specification highlights this similarity: graphite, like metals, has delocalised electrons."
+      "explanation": "The AQA specification highlights this similarity: graphite, like metals, has delocalised electrons.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Graphite has delocalised electrons (like metals)",
+            "hint": "Name the particles graphite and metals both have.",
+            "any": [
+              [
+                "delocali*|free|mobile",
+                "electron*"
+              ],
+              [
+                "sea",
+                "electron*"
+              ]
+            ]
+          },
+          {
+            "text": "So it conducts electricity (and thermal energy)",
+            "hint": "Name the property this gives graphite.",
+            "any": [
+              [
+                "conduct*"
+              ]
+            ],
+            "reject": [
+              [
+                "no|not|none|without|neither|cannot|cant|nor",
+                "conduct*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Graphite has delocalised electrons, like metals, so it conducts electricity and thermal energy.",
+        "tests": [
+          {
+            "answer": "Like metals it has delocalised electrons so it conducts electricity.",
+            "expect": 2
+          },
+          {
+            "answer": "It conducts electricity.",
+            "expect": 1
+          },
+          {
+            "answer": "It is shiny.",
+            "expect": 0
+          },
+          {
+            "answer": "It has ions like metals.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-graphite-q22",
@@ -633,7 +940,84 @@
         "1 mark: in graphite one electron per carbon atom is delocalised and can carry charge",
         "1 mark: in diamond all outer electrons are used in bonding, so there are no delocalised electrons"
       ],
-      "explanation": "The number of bonds per carbon atom decides whether an electron is left over to be delocalised."
+      "explanation": "The number of bonds per carbon atom decides whether an electron is left over to be delocalised.",
+      "rubric": {
+        "points": [
+          {
+            "text": "In graphite each carbon forms 3 covalent bonds (in layers); in diamond each carbon forms 4 covalent bonds",
+            "hint": "Compare the number of bonds each carbon atom forms in the two structures.",
+            "any": [
+              [
+                "three|3",
+                "four|4"
+              ],
+              [
+                "three|3",
+                "bond*|bonded|other carbon*|covalent",
+                "layer*"
+              ]
+            ]
+          },
+          {
+            "text": "In graphite one electron per carbon atom is delocalised and can carry charge",
+            "hint": "Explain what happens to the spare electron in graphite.",
+            "any": [
+              [
+                "one|each|every|per|spare|fourth|4th|left over|unbonded",
+                "delocali*|free|mobile",
+                "electron*"
+              ],
+              [
+                "delocali*|free|mobile",
+                "electron*",
+                "move|moving|flow|carry|carries"
+              ]
+            ],
+            "reject": [
+              [
+                "diamond",
+                "has|have|contain*",
+                "delocali*"
+              ]
+            ]
+          },
+          {
+            "text": "In diamond all outer electrons are used in bonding, so there are no delocalised electrons",
+            "hint": "Explain why diamond has no charge carriers.",
+            "any": [
+              [
+                "no|not|none|without|neither|cannot|cant|nor",
+                "delocali*|free|mobile",
+                "electron*"
+              ],
+              [
+                "all|every|four|4",
+                "electron*",
+                "bond*|used|shared"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In graphite each carbon atom forms three covalent bonds, in layers, but in diamond each carbon atom forms four covalent bonds. In graphite one electron per carbon atom is delocalised, and these electrons can move and carry charge. In diamond all four outer electrons are used in bonding, so there are no delocalised electrons and it does not conduct.",
+        "tests": [
+          {
+            "answer": "In graphite each carbon forms 3 bonds but in diamond it forms 4. Graphite has one delocalised electron per carbon that can carry charge. Diamond has no delocalised electrons.",
+            "expect": 3
+          },
+          {
+            "answer": "Graphite has delocalised electrons that can move but diamond has none.",
+            "expect": 1
+          },
+          {
+            "answer": "Graphite has free electrons. Diamond has no free electrons.",
+            "expect": 1
+          },
+          {
+            "answer": "Graphite is soft and diamond is hard.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-graphite-q23",
@@ -650,7 +1034,171 @@
         "Level 2 (3 to 4 marks): a clear and detailed description including three bonds per carbon, hexagonal rings in layers, weak forces between layers and delocalised electrons.",
         "Level 1 (1 to 2 marks): some correct features, such as layers or covalent bonds, but incomplete or with errors."
       ],
-      "explanation": "A complete description covers bonding within layers, between layers, and the delocalised electrons."
+      "explanation": "A complete description covers bonding within layers, between layers, and the delocalised electrons.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Giant covalent structure",
+            "hint": "Name the type of structure.",
+            "any": [
+              [
+                "giant",
+                "covalent|structure|lattice"
+              ],
+              [
+                "macromolecul*"
+              ]
+            ]
+          },
+          {
+            "text": "Each carbon atom forms three covalent bonds with three other carbon atoms",
+            "hint": "Say how many bonds each carbon atom forms.",
+            "any": [
+              [
+                "three|3",
+                "bond*|bonded|other carbon*|other atoms|covalent"
+              ]
+            ]
+          },
+          {
+            "text": "Forming hexagonal rings",
+            "hint": "Describe the shape of the rings the atoms form.",
+            "any": [
+              [
+                "hexagon*|six membered|rings of six|6 membered|six carbon*|6 carbon*"
+              ]
+            ]
+          },
+          {
+            "text": "Arranged in flat layers",
+            "hint": "Describe how the rings are arranged.",
+            "any": [
+              [
+                "layer*|sheet*"
+              ]
+            ]
+          },
+          {
+            "text": "Strong covalent bonds within layers",
+            "hint": "Describe the bonds within each layer.",
+            "any": [
+              [
+                "strong",
+                "covalent"
+              ]
+            ],
+            "reject": [
+              [
+                "strong",
+                "intermolecular"
+              ],
+              [
+                "weak",
+                "covalent"
+              ]
+            ]
+          },
+          {
+            "text": "No covalent bonds between the layers / only weak forces between layers",
+            "hint": "Describe the forces between the layers.",
+            "any": [
+              [
+                "weak",
+                "between|layer*"
+              ],
+              [
+                "no|not|none|without|neither|cannot|cant|nor",
+                "covalent|bond*",
+                "between"
+              ]
+            ],
+            "reject": [
+              [
+                "weak",
+                "covalent"
+              ],
+              [
+                "strong",
+                "between layer*|between the layers"
+              ]
+            ]
+          },
+          {
+            "text": "One electron from each carbon atom is delocalised",
+            "hint": "Say what happens to the outer electron not used in bonding.",
+            "any": [
+              [
+                "delocali*|free|mobile",
+                "electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "no|not|none|without|neither|cannot|cant|nor",
+                "delocali*|free|mobile",
+                "electron*"
+              ]
+            ]
+          },
+          {
+            "text": "Delocalised electrons free to move along the layers",
+            "hint": "Say what the delocalised electrons can do.",
+            "any": [
+              [
+                "electron*",
+                "move|moving|moves|flow*|carry|carries|travel*",
+                "charge|current|electricity|through|along|layer*|structure"
+              ]
+            ],
+            "reject": [
+              [
+                "ion*",
+                "move|moving|carry|flow"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Graphite has a giant covalent structure. Each carbon atom forms three strong covalent bonds with three other carbon atoms, making hexagonal rings arranged in flat layers. There are no covalent bonds between the layers, only weak forces. Because each carbon atom uses only three of its outer electrons in bonding, one electron from each carbon atom is delocalised, and these electrons can move along the layers.",
+        "tests": [
+          {
+            "answer": "Each carbon atom forms three covalent bonds in hexagonal rings which form layers. There are weak forces between the layers. One electron from each carbon is delocalised so it can move along the layers.",
+            "expect": 4
+          },
+          {
+            "answer": "Graphite has layers with strong covalent bonds.",
+            "expect": 2
+          },
+          {
+            "answer": "Graphite is soft and grey.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-graphite-q24",
@@ -665,7 +1213,189 @@
         "Level 2 (3 to 4 marks): explains two uses clearly, or all three with some errors or missing links.",
         "Level 1 (1 to 2 marks): simple statements about properties with little link to structure."
       ],
-      "explanation": "Top answers match each use to the right feature: sliding layers (pencils, lubricant), delocalised electrons and strong covalent bonds (electrodes)."
+      "explanation": "Top answers match each use to the right feature: sliding layers (pencils, lubricant), delocalised electrons and strong covalent bonds (electrodes).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Each carbon atom forms three covalent bonds with three other carbon atoms",
+            "hint": "Say how many bonds each carbon atom forms.",
+            "any": [
+              [
+                "three|3",
+                "bond*|bonded|other carbon*|other atoms|covalent"
+              ]
+            ]
+          },
+          {
+            "text": "No covalent bonds between the layers / only weak forces between layers",
+            "hint": "Describe the forces between the layers.",
+            "any": [
+              [
+                "weak",
+                "between|layer*"
+              ],
+              [
+                "no|not|none|without|neither|cannot|cant|nor",
+                "covalent|bond*",
+                "between"
+              ]
+            ],
+            "reject": [
+              [
+                "weak",
+                "covalent"
+              ],
+              [
+                "strong",
+                "between layer*|between the layers"
+              ]
+            ]
+          },
+          {
+            "text": "Layers slide over each other easily, so graphite is soft and slippery",
+            "hint": "Say what the layers can do.",
+            "any": [
+              [
+                "layer*|sheet*",
+                "slide*|slip*|move over|moves over|move past|moves past|move across|rub* off"
+              ]
+            ],
+            "reject": [
+              [
+                "atom*",
+                "slide*|slip*"
+              ]
+            ]
+          },
+          {
+            "text": "Pencils: layers rub off onto paper leaving a mark",
+            "hint": "Explain how a pencil leaves a mark.",
+            "any": [
+              [
+                "layer*|graphite|flake*",
+                "paper|mark*|rub* off|flake* off|left|leave*"
+              ]
+            ]
+          },
+          {
+            "text": "Lubricant: layers slide, reducing friction between surfaces",
+            "hint": "Explain what a lubricant does.",
+            "any": [
+              [
+                "friction|slippery"
+              ]
+            ]
+          },
+          {
+            "text": "Electrodes: one electron per carbon atom delocalised",
+            "hint": "Say which particles let graphite conduct.",
+            "any": [
+              [
+                "delocali*|free|mobile",
+                "electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "no|not|none|without|neither|cannot|cant|nor",
+                "delocali*|free|mobile",
+                "electron*"
+              ]
+            ]
+          },
+          {
+            "text": "Delocalised electrons move and carry charge, so graphite conducts electricity",
+            "hint": "Explain how graphite conducts.",
+            "any": [
+              [
+                "electron*",
+                "move|moving|moves|flow*|carry|carries|travel*",
+                "charge|current|electricity|through|along|layer*|structure"
+              ],
+              [
+                "conduct*"
+              ]
+            ],
+            "reject": [
+              [
+                "no|not|none|without|neither|cannot|cant|nor",
+                "conduct*"
+              ],
+              [
+                "ion*",
+                "move|moving|carry|flow"
+              ]
+            ]
+          },
+          {
+            "text": "Many strong covalent bonds within layers so very high melting point; does not melt in electrolysis",
+            "hint": "Think about the high temperature of electrolysis.",
+            "any": [
+              [
+                "high",
+                "melting point|melt*"
+              ],
+              [
+                "no|not|none|without|neither|cannot|cant|nor",
+                "melt*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "In graphite each carbon atom forms three covalent bonds with other carbon atoms, in layers of hexagonal rings. There are no covalent bonds between the layers, only weak forces, so the layers slide over each other easily and graphite is soft and slippery. In a pencil, layers rub off onto the paper and leave a mark. As a lubricant, the sliding layers reduce friction between surfaces. One electron from each carbon atom is delocalised, and these delocalised electrons can move and carry charge, so graphite conducts electricity and can be used for electrodes. The many strong covalent bonds within the layers give it a very high melting point, so it does not melt at the high temperatures of electrolysis.",
+        "tests": [
+          {
+            "answer": "There are weak forces between the layers so the layers slide over each other. This means layers rub off onto paper in pencils and reduce friction as a lubricant. Graphite has delocalised electrons that can move and carry charge, so it conducts for electrodes.",
+            "expect": 6
+          },
+          {
+            "answer": "The layers can slide so it is slippery and used in pencils.",
+            "expect": 2
+          },
+          {
+            "answer": "Graphite is black and soft.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-graphite-q25",
@@ -685,7 +1415,53 @@
       "markScheme": [
         "1 mark: (strong) covalent bonds"
       ],
-      "explanation": "Within each layer the carbon atoms share pairs of electrons, forming strong covalent bonds. Only weak forces act between layers."
+      "explanation": "Within each layer the carbon atoms share pairs of electrons, forming strong covalent bonds. Only weak forces act between layers.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(Strong) covalent bonds",
+            "hint": "Name the type of bond formed by sharing pairs of electrons.",
+            "any": [
+              [
+                "covalent"
+              ]
+            ],
+            "reject": [
+              [
+                "ionic"
+              ],
+              [
+                "metallic"
+              ],
+              [
+                "intermolecular"
+              ],
+              [
+                "weak"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Y is a strong covalent bond.",
+        "tests": [
+          {
+            "answer": "covalent",
+            "expect": 1
+          },
+          {
+            "answer": "strong covalent bonds",
+            "expect": 1
+          },
+          {
+            "answer": "weak intermolecular forces",
+            "expect": 0
+          },
+          {
+            "answer": "ionic",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-graphite-q26",
@@ -704,7 +1480,63 @@
         "1 mark: advantage, e.g. it is dry so does not attract dust or dirt / does not evaporate or drip",
         "1 mark: the layers slide over each other easily because there are only weak forces between them"
       ],
-      "explanation": "A dry solid lubricant avoids sticky residues; it works because graphite layers slide easily."
+      "explanation": "A dry solid lubricant avoids sticky residues; it works because graphite layers slide easily.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Advantage, e.g. it is dry so does not attract dust or dirt / does not evaporate or drip",
+            "hint": "Think about the problems a liquid oil can cause in a lock.",
+            "any": [
+              [
+                "dry"
+              ],
+              [
+                "no|not|none|without|neither|cannot|cant|nor",
+                "attract*|collect*|pick* up|drip*|evaporat*|leak*|run|runs|sticky|clog*|freez*|mess*|dirt*|dust*|gum*"
+              ]
+            ]
+          },
+          {
+            "text": "The layers slide over each other easily because there are only weak forces between them",
+            "hint": "Say what the layers can do.",
+            "any": [
+              [
+                "layer*|sheet*",
+                "slide*|slip*|move over|moves over|move past|moves past|move across|rub* off"
+              ]
+            ],
+            "reject": [
+              [
+                "weak",
+                "covalent"
+              ],
+              [
+                "atom*",
+                "slide*|slip*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Graphite is dry, so it does not attract dust or dirt into the lock. It works as a lubricant because there are only weak forces between its layers, so the layers slide over each other easily.",
+        "tests": [
+          {
+            "answer": "It is dry so it doesn't attract dirt. The layers slide over each other because there are weak forces between them.",
+            "expect": 2
+          },
+          {
+            "answer": "The layers can slide over each other easily.",
+            "expect": 1
+          },
+          {
+            "answer": "It is better than oil.",
+            "expect": 0
+          },
+          {
+            "answer": "It is cheaper and it is slippery.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-graphite-q27",

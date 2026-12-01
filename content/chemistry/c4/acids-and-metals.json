@@ -524,7 +524,54 @@
         "1 mark: zinc sulfate",
         "1 mark: hydrogen"
       ],
-      "explanation": "Metal + acid → salt + hydrogen. Sulfuric acid gives sulfate salts."
+      "explanation": "Metal + acid → salt + hydrogen. Sulfuric acid gives sulfate salts.",
+      "rubric": {
+        "points": [
+          {
+            "text": "zinc sulfate",
+            "hint": "Name the salt: metal first, then the part from sulfuric acid.",
+            "any": [
+              [
+                "zinc sulfate|zinc sulphate|znso4|znso₄"
+              ]
+            ],
+            "reject": [
+              [
+                "zinc sulfide|zinc sulphide|zinc sulfite|zinc chloride"
+              ]
+            ]
+          },
+          {
+            "text": "hydrogen",
+            "hint": "Name the gas given off when a metal reacts with an acid.",
+            "any": [
+              [
+                "hydrogen|h2|h₂"
+              ]
+            ],
+            "reject": [
+              [
+                "hydrogen sulfate|hydrogen sulphate|water|oxygen"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "zinc + sulfuric acid → zinc sulfate + hydrogen",
+        "tests": [
+          {
+            "answer": "zinc sulfate + hydrogen",
+            "expect": 2
+          },
+          {
+            "answer": "zinc sulfate and water",
+            "expect": 1
+          },
+          {
+            "answer": "zinc sulfide and oxygen",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-acids-and-metals-q17",
@@ -540,7 +587,44 @@
       "markScheme": [
         "1 mark: magnesium chloride"
       ],
-      "explanation": "The metal gives the first part of the name and hydrochloric acid gives 'chloride'."
+      "explanation": "The metal gives the first part of the name and hydrochloric acid gives 'chloride'.",
+      "rubric": {
+        "points": [
+          {
+            "text": "magnesium chloride",
+            "hint": "Name the salt: metal first, then the part from hydrochloric acid.",
+            "any": [
+              [
+                "magnesium chloride|mgcl2|mgcl₂"
+              ]
+            ],
+            "reject": [
+              [
+                "magnesium chlorine|magnesium chlorate|magnesium sulfate"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Magnesium chloride (MgCl₂).",
+        "tests": [
+          {
+            "answer": "magnesium chloride",
+            "expect": 1
+          },
+          {
+            "answer": "MgCl2",
+            "expect": 1
+          },
+          {
+            "answer": "magnesium chlorine",
+            "expect": 0
+          },
+          {
+            "answer": "hydrogen",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-acids-and-metals-q18",
@@ -563,7 +647,59 @@
       "markScheme": [
         "1 mark each for any two: fizzing / bubbles; magnesium gets smaller / disappears; test tube gets warm"
       ],
-      "explanation": "Observations describe what you see or feel. 'Hydrogen is produced' is not an observation; 'bubbles' is."
+      "explanation": "Observations describe what you see or feel. 'Hydrogen is produced' is not an observation; 'bubbles' is.",
+      "rubric": {
+        "points": [
+          {
+            "text": "fizzing / bubbles",
+            "hint": "What would you see in the acid?",
+            "any": [
+              [
+                "fizz*|bubbl*|effervesc*|froth*"
+              ]
+            ]
+          },
+          {
+            "text": "magnesium gets smaller / disappears",
+            "hint": "What happens to the magnesium ribbon?",
+            "any": [
+              [
+                "magnesium|ribbon|metal|it|mg",
+                "smaller|disappear*|dissolv*|shrink*|shrank|gets used up|vanish*|goes away"
+              ]
+            ]
+          },
+          {
+            "text": "test tube gets warm",
+            "hint": "What would you feel if you held the tube?",
+            "any": [
+              [
+                "warm*|hot*|heat*|temperature rise*|temperature increase*|temperature goes up|temperature went up"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Fizzing (bubbles of gas) and the magnesium gets smaller until it disappears.",
+        "tests": [
+          {
+            "answer": "Fizzing. The magnesium disappears.",
+            "expect": 2
+          },
+          {
+            "answer": "Bubbles. The test tube gets warm.",
+            "expect": 2
+          },
+          {
+            "answer": "Hydrogen is produced. The tube gets warm.",
+            "expect": 1
+          },
+          {
+            "answer": "Hydrogen gas is made. Magnesium chloride forms.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-acids-and-metals-q19",
@@ -580,7 +716,60 @@
         "1 mark: Fe + H₂SO₄ → FeSO₄ + H₂",
         "1 mark: state symbols (s), (aq), (aq), (g)"
       ],
-      "explanation": "This equation is already balanced with one of each substance. The salt dissolves in water, so it is (aq)."
+      "explanation": "This equation is already balanced with one of each substance. The salt dissolves in water, so it is (aq).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Fe + H₂SO₄ → FeSO₄ + H₂",
+            "hint": "Write the formula of each substance in the right order.",
+            "any": [
+              {
+                "terms": [
+                  "fe",
+                  "h2so4|h₂so₄",
+                  "feso4|feso₄",
+                  "h2|h₂"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "state symbols (s), (aq), (aq), (g)",
+            "hint": "Add a state symbol after each formula.",
+            "any": [
+              {
+                "terms": [
+                  "fe s",
+                  "h2so4 aq|h₂so₄ aq",
+                  "feso4 aq|feso₄ aq",
+                  "h2 g|h₂ g"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Fe(s) + H₂SO₄(aq) → FeSO₄(aq) + H₂(g)",
+        "tests": [
+          {
+            "answer": "Fe(s) + H2SO4(aq) -> FeSO4(aq) + H2(g)",
+            "expect": 2
+          },
+          {
+            "answer": "Fe + H₂SO₄ → FeSO₄ + H₂",
+            "expect": 1
+          },
+          {
+            "answer": "Fe(s) + H2SO4(aq) -> FeSO4(s) + H2(g)",
+            "expect": 1
+          },
+          {
+            "answer": "iron + sulfuric acid → iron sulfate + hydrogen",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-acids-and-metals-q20",
@@ -597,7 +786,60 @@
         "1 mark: Zn + 2HCl → ZnCl₂ + H₂",
         "1 mark: state symbols (s), (aq), (aq), (g)"
       ],
-      "explanation": "Zinc chloride is ZnCl₂, so two HCl are needed to supply 2 Cl and 2 H (which form H₂)."
+      "explanation": "Zinc chloride is ZnCl₂, so two HCl are needed to supply 2 Cl and 2 H (which form H₂).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Zn + 2HCl → ZnCl₂ + H₂",
+            "hint": "Check the formula of zinc chloride and balance the chlorine.",
+            "any": [
+              {
+                "terms": [
+                  "zn",
+                  "2hcl|2 hcl",
+                  "zncl2|zncl₂",
+                  "h2|h₂"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "state symbols (s), (aq), (aq), (g)",
+            "hint": "Add a state symbol after each formula.",
+            "any": [
+              {
+                "terms": [
+                  "zn s",
+                  "2hcl aq|2 hcl aq|hcl aq",
+                  "zncl2 aq|zncl₂ aq",
+                  "h2 g|h₂ g"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g)",
+        "tests": [
+          {
+            "answer": "Zn(s) + 2HCl(aq) → ZnCl2(aq) + H2(g)",
+            "expect": 2
+          },
+          {
+            "answer": "Zn + 2HCl → ZnCl₂ + H₂",
+            "expect": 1
+          },
+          {
+            "answer": "Zn(s) + HCl(aq) → ZnCl₂(aq) + H₂(g)",
+            "expect": 1
+          },
+          {
+            "answer": "Zn + HCl → ZnCl + H",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-acids-and-metals-q21",
@@ -614,7 +856,56 @@
         "1 mark: Mg + 2H⁺ → Mg²⁺ + H₂",
         "1 mark: correct state symbols (s), (aq), (aq), (g)"
       ],
-      "explanation": "Chloride ions are spectator ions and are left out. Charge balances: 2+ on each side."
+      "explanation": "Chloride ions are spectator ions and are left out. Charge balances: 2+ on each side.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Mg + 2H⁺ → Mg²⁺ + H₂",
+            "hint": "Leave out the spectator ions and balance the charges.",
+            "any": [
+              {
+                "terms": [
+                  "mg",
+                  "2h+|2 h+|2h⁺|2 h⁺",
+                  "mg2+|mg²⁺|mg 2+",
+                  "h2|h₂"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "correct state symbols (s), (aq), (aq), (g)",
+            "hint": "Add a state symbol after each species.",
+            "any": [
+              {
+                "terms": [
+                  "mg s",
+                  "2h+ aq|2 h+ aq|2h⁺ aq|2 h⁺ aq",
+                  "mg2+ aq|mg²⁺ aq|mg 2+ aq",
+                  "h2 g|h₂ g"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g)",
+        "tests": [
+          {
+            "answer": "Mg(s) + 2H+(aq) → Mg2+(aq) + H2(g)",
+            "expect": 2
+          },
+          {
+            "answer": "Mg + 2H⁺ → Mg²⁺ + H₂",
+            "expect": 1
+          },
+          {
+            "answer": "Mg + 2HCl → MgCl2 + H2",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-acids-and-metals-q22",
@@ -636,7 +927,110 @@
         "1 mark: hydrogen ions gain electrons to form hydrogen (H₂), so H⁺ ions are reduced",
         "1 mark: oxidation and reduction happen at the same time / electrons are transferred from zinc to hydrogen ions"
       ],
-      "explanation": "Zn → Zn²⁺ + 2e⁻ and 2H⁺ + 2e⁻ → H₂. The sulfate ions are spectators and do not change."
+      "explanation": "Zn → Zn²⁺ + 2e⁻ and 2H⁺ + 2e⁻ → H₂. The sulfate ions are spectators and do not change.",
+      "rubric": {
+        "points": [
+          {
+            "text": "zinc atoms lose (two) electrons to form Zn²⁺ ions, so zinc is oxidised",
+            "hint": "What happens to the electrons of the zinc atoms?",
+            "any": [
+              {
+                "terms": [
+                  "zinc|zn",
+                  "lose*|lost|give* away|gave away|donat*",
+                  "electron*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "zn",
+                  "zn2+|zn²⁺|zn 2+",
+                  "2e-|2e⁻|2e|2 e-|2 e⁻|2 electrons|2e−"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "zinc gains electron*|zinc atoms gain electron*|zinc is reduced|zinc atoms are reduced|zinc gain*"
+              ]
+            ]
+          },
+          {
+            "text": "hydrogen ions gain electrons to form hydrogen (H₂), so H⁺ ions are reduced",
+            "hint": "What happens to the hydrogen ions?",
+            "any": [
+              {
+                "terms": [
+                  "hydrogen|h+|h⁺",
+                  "gain*|accept*|take*|receive*",
+                  "electron*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "2h+|2 h+|2h⁺|2 h⁺",
+                  "2e-|2e⁻|2e|2 e-|2 e⁻|2 electrons|2e−",
+                  "h2|h₂"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "hydrogen ions lose electron*|hydrogen ions are oxidised|hydrogen is oxidised|h+ ions are oxidised|hydrogen ions oxidised"
+              ]
+            ]
+          },
+          {
+            "text": "oxidation and reduction happen at the same time / electrons are transferred from zinc to hydrogen ions",
+            "hint": "Link the two changes together.",
+            "any": [
+              [
+                "oxidation",
+                "reduction",
+                "same time|together|both|simultaneous*"
+              ],
+              {
+                "terms": [
+                  "electron*",
+                  "transfer*|move*|pass*|go|given|lost",
+                  "from",
+                  "zinc|zn",
+                  "to",
+                  "hydrogen|h+|h⁺"
+                ],
+                "ordered": true
+              },
+              [
+                "redox",
+                "both|same time|oxidi*|reduc*|transfer*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Zinc atoms lose two electrons to form Zn²⁺ ions, so zinc is oxidised. Hydrogen ions gain electrons to form hydrogen gas, so H⁺ ions are reduced. Oxidation and reduction happen at the same time because electrons are transferred from zinc to hydrogen ions.",
+        "tests": [
+          {
+            "answer": "Zn → Zn²⁺ + 2e⁻ so zinc is oxidised. 2H⁺ + 2e⁻ → H₂ so hydrogen ions are reduced. Electrons are transferred from zinc to hydrogen ions.",
+            "expect": 3
+          },
+          {
+            "answer": "Zinc loses electrons and hydrogen ions gain electrons.",
+            "expect": 2
+          },
+          {
+            "answer": "Zinc is oxidised because it gains oxygen.",
+            "expect": 0
+          },
+          {
+            "answer": "Zinc gains electrons and hydrogen ions gain electrons.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c4-acids-and-metals-q23",
@@ -653,7 +1047,51 @@
       "markScheme": [
         "1 mark: they are spectator ions / they do not change during the reaction"
       ],
-      "explanation": "Cl⁻ ions are in solution at the start (from HCl) and at the end (in FeCl₂ solution), unchanged."
+      "explanation": "Cl⁻ ions are in solution at the start (from HCl) and at the end (in FeCl₂ solution), unchanged.",
+      "rubric": {
+        "points": [
+          {
+            "text": "they are spectator ions / they do not change during the reaction",
+            "hint": "What happens to the chloride ions during the reaction?",
+            "any": [
+              [
+                "spectator*"
+              ],
+              [
+                "not|dont|doesnt|never",
+                "change*|react*|take part|involved|participate*|altered"
+              ],
+              [
+                "unchanged|stay the same|remain the same|same at the start and end|same before and after"
+              ]
+            ],
+            "reject": [
+              [
+                "chloride ions react|chloride ions are oxidised|chloride ions are reduced"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "They are spectator ions: they are in solution at the start and at the end and do not change during the reaction.",
+        "tests": [
+          {
+            "answer": "They are spectator ions.",
+            "expect": 1
+          },
+          {
+            "answer": "They do not take part in the reaction.",
+            "expect": 1
+          },
+          {
+            "answer": "They are not important.",
+            "expect": 0
+          },
+          {
+            "answer": "Chloride ions react with the iron.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-acids-and-metals-q24",
@@ -671,7 +1109,203 @@
         "Level 2 (3 to 4 marks): a workable method with some control variables and measurement, may lack the prediction or the gas test.",
         "Level 1 (1 to 2 marks): basic statements such as add metals to acid and see which bubbles most."
       ],
-      "explanation": "The independent variable is the metal; the dependent variable is the volume of hydrogen (or rate). Keeping acid concentration, volume, temperature and the metal's mass and surface area the same makes it fair."
+      "explanation": "The independent variable is the metal; the dependent variable is the volume of hydrogen (or rate). Keeping acid concentration, volume, temperature and the metal's mass and surface area the same makes it fair.",
+      "rubric": {
+        "points": [
+          {
+            "text": "same volume and concentration of acid",
+            "hint": "How will you keep the acid the same each time?",
+            "any": [
+              [
+                "same|fixed|equal|constant|control*|known",
+                "volume|concentration|amount|cm³|cm3",
+                "acid|hcl"
+              ],
+              [
+                "25 cm³|25cm³|25 cm3|25cm3",
+                "acid|hcl"
+              ]
+            ]
+          },
+          {
+            "text": "same mass and surface area of metal",
+            "hint": "How will you keep the metal samples fair?",
+            "any": [
+              [
+                "same|equal|fixed|known|constant",
+                "mass|surface area|size|length|particle size|amount|powder"
+              ],
+              [
+                "all|each",
+                "powder*"
+              ]
+            ]
+          },
+          {
+            "text": "collect gas in a gas syringe or upturned measuring cylinder",
+            "hint": "Name the apparatus used to measure the volume of gas.",
+            "any": [
+              [
+                "gas syringe"
+              ],
+              [
+                "upturned|inverted|upside down|displacement|over water|full of water",
+                "measuring cylinder|burette"
+              ],
+              [
+                "collect*",
+                "gas|hydrogen",
+                "syringe|cylinder|burette"
+              ]
+            ]
+          },
+          {
+            "text": "record volume of gas at regular times using a stop clock",
+            "hint": "How will you measure the rate?",
+            "any": [
+              [
+                "record*|measur*|read*|note|take",
+                "volume",
+                "every|each|interval*|after|time*|minute*|second*|stopwatch|stop clock|timer|10 s|20 s"
+              ],
+              [
+                "time",
+                "how long|taken|takes",
+                "collect*|produce*|make|fill"
+              ]
+            ]
+          },
+          {
+            "text": "keep temperature the same",
+            "hint": "Name another control variable.",
+            "any": [
+              [
+                "same|constant|room|control*|fixed|equal",
+                "temperature"
+              ]
+            ]
+          },
+          {
+            "text": "expected results: magnesium fastest, then zinc, then iron slowest",
+            "hint": "Predict the order of the rates.",
+            "any": [
+              {
+                "terms": [
+                  "magnesium|mg",
+                  "fast*|quick*|most|highest|greatest|vigorous*",
+                  "zinc|zn",
+                  "iron|fe"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "fast*|quick*|most|highest|greatest|vigorous*",
+                  "magnesium|mg",
+                  "zinc|zn",
+                  "iron|fe"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "iron|fe",
+                  "slow*|least|lowest",
+                  "zinc|zn",
+                  "magnesium|mg"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "iron fastest|iron will be fastest|iron is fastest|iron will react fastest|iron most reactive|iron is the most reactive|zinc fastest|zinc will be fastest|zinc is fastest|magnesium slowest|magnesium will be slowest|magnesium is slowest"
+              ]
+            ]
+          },
+          {
+            "text": "test the gas with a lighted splint: squeaky pop shows hydrogen",
+            "hint": "How do you test for hydrogen?",
+            "any": [
+              [
+                "squeaky pop"
+              ],
+              [
+                "lit|light*|burning|flame",
+                "splint",
+                "pop*"
+              ]
+            ],
+            "reject": [
+              [
+                "glowing splint|relight*|limewater"
+              ]
+            ]
+          },
+          {
+            "text": "repeat for each metal and calculate a mean",
+            "hint": "How can you make the results more repeatable?",
+            "any": [
+              [
+                "repeat*"
+              ],
+              [
+                "mean|average"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "requires": [
+              6,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "method": true,
+        "modelAnswer": "Measure 25 cm³ of the same concentration of hydrochloric acid into a conical flask, and keep the temperature the same each time. Add a known, equal mass of magnesium powder and quickly fit a bung and delivery tube connected to a gas syringe. Start a stop clock and record the volume of gas every 10 s. Repeat with the same mass of zinc powder and iron powder, and repeat each metal to calculate a mean rate. Magnesium will react fastest, then zinc, and iron will be slowest. Test the gas with a lighted splint: a squeaky pop shows hydrogen.",
+        "tests": [
+          {
+            "answer": "Use 25 cm³ of the same acid each time and the same mass of each metal powder at the same temperature. Collect the gas in a gas syringe and record the volume every 10 seconds. Magnesium will be fastest, then zinc, then iron. A lighted splint gives a squeaky pop.",
+            "expect": 6
+          },
+          {
+            "answer": "Put the same mass of each metal in acid and collect the gas in a gas syringe. Record the volume every 10 seconds.",
+            "expect": 3
+          },
+          {
+            "answer": "Add the metals to acid and see which bubbles most.",
+            "expect": 0
+          },
+          {
+            "answer": "Use 25 cm³ of acid and the same mass of metal at the same temperature. Collect the gas in a gas syringe and record the volume every 10 seconds. Iron will be fastest. Test with a glowing splint.",
+            "expect": 5
+          }
+        ]
+      }
     },
     {
       "id": "c4-acids-and-metals-q25",
@@ -685,7 +1319,168 @@
         "Level 2 (3 to 4 marks): correct ionic equation and half equations with correct identification of the species oxidised and reduced.",
         "Level 1 (1 to 2 marks): partial answer, for example iron is oxidised, with limited use of equations."
       ],
-      "explanation": "Removing the spectator Cl⁻ ions shows the real change: electrons pass from Fe atoms to H⁺ ions."
+      "explanation": "Removing the spectator Cl⁻ ions shows the real change: electrons pass from Fe atoms to H⁺ ions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "chloride ions are spectator ions",
+            "hint": "Which ions do not change?",
+            "any": [
+              [
+                "spectator*"
+              ],
+              [
+                "chloride|cl-|cl⁻",
+                "not|dont|doesnt",
+                "change*|react*|take part|involved"
+              ]
+            ]
+          },
+          {
+            "text": "ionic equation Fe(s) + 2H⁺(aq) → Fe²⁺(aq) + H₂(g)",
+            "hint": "Write the equation without the spectator ions.",
+            "any": [
+              {
+                "terms": [
+                  "fe",
+                  "2h+|2 h+|2h⁺|2 h⁺",
+                  "fe2+|fe²⁺|fe 2+",
+                  "h2|h₂"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Fe → Fe²⁺ + 2e⁻ (loss of electrons, oxidation)",
+            "hint": "Write the half equation for iron.",
+            "any": [
+              {
+                "terms": [
+                  "fe",
+                  "fe2+|fe²⁺|fe 2+",
+                  "2e-|2e⁻|2e|2 e-|2 e⁻|2 electrons|2e−"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "2H⁺ + 2e⁻ → H₂ (gain of electrons, reduction)",
+            "hint": "Write the half equation for the hydrogen ions.",
+            "any": [
+              {
+                "terms": [
+                  "2h+|2 h+|2h⁺|2 h⁺",
+                  "2e-|2e⁻|2e|2 e-|2 e⁻|2 electrons|2e−",
+                  "h2|h₂"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "iron atoms are oxidised (lose electrons)",
+            "hint": "Say which species is oxidised.",
+            "any": [
+              {
+                "terms": [
+                  "iron|fe",
+                  "oxidi*|lose* electron*|lost electron*|loses 2 electrons|loses two electrons"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "iron is reduced|iron atoms are reduced|fe is reduced|iron gains electron*|iron atoms gain electron*|iron reduced"
+              ]
+            ]
+          },
+          {
+            "text": "hydrogen ions are reduced (gain electrons)",
+            "hint": "Say which species is reduced.",
+            "any": [
+              {
+                "terms": [
+                  "hydrogen|h+|h⁺",
+                  "reduc*|gain* electron*|gains 2 electrons|gain two electrons"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "hydrogen ions are oxidised|hydrogen is oxidised|h+ ions are oxidised|h⁺ ions are oxidised|hydrogen ions lose electron*|hydrogen ions oxidised"
+              ]
+            ]
+          },
+          {
+            "text": "electrons transfer from iron to hydrogen ions, so it is a redox reaction",
+            "hint": "Link the two half equations.",
+            "any": [
+              {
+                "terms": [
+                  "electron*",
+                  "from",
+                  "iron|fe",
+                  "to",
+                  "hydrogen|h+|h⁺"
+                ],
+                "ordered": true
+              },
+              [
+                "redox",
+                "both|same time|transfer*|because|so"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "In solution the ions are H⁺, Cl⁻ and Fe²⁺; the chloride ions are spectator ions. The ionic equation is Fe(s) + 2H⁺(aq) → Fe²⁺(aq) + H₂(g). Fe → Fe²⁺ + 2e⁻, so iron atoms lose electrons and are oxidised. 2H⁺ + 2e⁻ → H₂, so hydrogen ions gain electrons and are reduced. Electrons transfer from iron to hydrogen ions, so it is a redox reaction.",
+        "tests": [
+          {
+            "answer": "Fe + 2H⁺ → Fe²⁺ + H₂. Fe → Fe²⁺ + 2e⁻ so iron is oxidised. 2H⁺ + 2e⁻ → H₂ so hydrogen ions are reduced.",
+            "expect": 4
+          },
+          {
+            "answer": "Iron is oxidised and hydrogen ions are reduced.",
+            "expect": 2
+          },
+          {
+            "answer": "Iron reacts with acid to make a salt.",
+            "expect": 0
+          },
+          {
+            "answer": "Fe → Fe²⁺ + 2e⁻ so iron is reduced because it gains electrons. Hydrogen is oxidised.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c4-acids-and-metals-q26",
@@ -738,7 +1533,161 @@
         "Level 2 (3 to 4 marks): a clear comparison using data from the table, a correct conclusion about reactivity and an explanation of the final volume or slowing rate.",
         "Level 1 (1 to 2 marks): simple statement that magnesium is faster or more reactive, with little use of data."
       ],
-      "explanation": "The initial rate (gradient) compares reactivity. The final volume depends on the limiting reactant: here the acid, which was the same in both."
+      "explanation": "The initial rate (gradient) compares reactivity. The final volume depends on the limiting reactant: here the acid, which was the same in both.",
+      "rubric": {
+        "points": [
+          {
+            "text": "magnesium produces gas faster at the start",
+            "hint": "Which metal gives gas more quickly?",
+            "any": [
+              {
+                "terms": [
+                  "magnesium|mg",
+                  "fast*|quick*|higher rate|greater rate|steeper|more rapid*|more gas in|more hydrogen in"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "zinc|zn",
+                  "slow*|lower rate|less steep"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "zinc is faster|zinc faster|zinc reacts faster|zinc reacted faster|zinc was faster|magnesium is slower|magnesium was slower|magnesium reacts slower"
+              ]
+            ]
+          },
+          {
+            "text": "data: 40 cm³ compared with 12 cm³ in the first 20 s (about 3 times as fast)",
+            "hint": "Quote data from the table to compare.",
+            "any": [
+              [
+                "40",
+                "12"
+              ],
+              [
+                "3 times|three times|triple"
+              ]
+            ]
+          },
+          {
+            "text": "magnesium finishes by about 80 s (stays at 72 cm³) while zinc is still producing gas at 100 s",
+            "hint": "Compare when each reaction finishes.",
+            "any": [
+              [
+                "72",
+                "stop*|finish*|complet*|level*|constant|same|stays|plateau*|no more"
+              ],
+              [
+                "80 s|80 seconds|80",
+                "stop*|finish*|complet*|level*|constant|stays|plateau*|no more"
+              ],
+              [
+                "zinc|zn",
+                "still",
+                "produc*|going|react*|increas*|making|giving"
+              ]
+            ]
+          },
+          {
+            "text": "so magnesium is more reactive than zinc (matches the reactivity series)",
+            "hint": "What do the results show about reactivity?",
+            "any": [
+              {
+                "terms": [
+                  "magnesium|mg",
+                  "more reactive|higher in the reactivity series|higher up the reactivity series|above zinc"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "zinc|zn",
+                  "less reactive|lower in the reactivity series|below magnesium"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "zinc is more reactive|zinc more reactive|magnesium is less reactive"
+              ]
+            ]
+          },
+          {
+            "text": "the zinc reaction would eventually produce the same final volume because the same amount of acid was used up",
+            "hint": "Think about the final volume and what limits it.",
+            "any": [
+              [
+                "same|equal|also",
+                "final|total|end|eventual*|overall|in the end",
+                "volume|amount of gas|amount of hydrogen|hydrogen|72"
+              ],
+              [
+                "zinc|zn",
+                "eventually|would reach|reach 72|catch up|72 cm"
+              ]
+            ]
+          },
+          {
+            "text": "the rate of the magnesium reaction slows as the acid is used up",
+            "hint": "Why does the rate fall over time?",
+            "any": [
+              [
+                "slow*|decreas*|less steep",
+                "acid|reactant*|concentration",
+                "used up|runs out|run out|less|fewer|decreas*|lower|react*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Magnesium produces gas faster at the start: 40 cm³ in the first 20 s compared with 12 cm³ for zinc, about 3 times as fast. The magnesium reaction finishes by about 80 s because the volume stays at 72 cm³, but zinc is still producing gas at 100 s. This shows magnesium is more reactive than zinc, which matches the reactivity series. Zinc would eventually produce the same final volume of 72 cm³ because the same amount of acid was used up in both.",
+        "tests": [
+          {
+            "answer": "Magnesium is faster, 40 cm³ in 20 s compared with 12 cm³ for zinc, so magnesium is more reactive than zinc. Magnesium stops at 72 cm³ but zinc is still producing gas.",
+            "expect": 4
+          },
+          {
+            "answer": "Magnesium reacted faster so it is more reactive.",
+            "expect": 2
+          },
+          {
+            "answer": "Zinc made less gas so it is worse.",
+            "expect": 0
+          },
+          {
+            "answer": "Zinc is faster so zinc is more reactive.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-acids-and-metals-q27",

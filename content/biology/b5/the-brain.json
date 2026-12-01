@@ -484,7 +484,57 @@
         "1 mark: controls unconscious activities",
         "1 mark: such as heartbeat / breathing"
       ],
-      "explanation": "The medulla controls unconscious activities, for example heartbeat and breathing."
+      "explanation": "The medulla controls unconscious activities, for example heartbeat and breathing.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Controls unconscious activities",
+            "hint": "What kind of activities does the medulla control?",
+            "any": [
+              [
+                "unconscious*|involuntary|automatic*|subconscious*"
+              ],
+              [
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable",
+                "conscious*|thinking|thought"
+              ]
+            ],
+            "reject": [
+              [
+                "memory|language|intelligence|balance|muscle coordination|coordinat muscle*|coordinats muscle*|coordinates muscle*|coordinated muscle*|coordinating muscle*|coordinate muscle*|coordinatd muscle*|coordinat movement*|coordinats movement*|coordinates movement*|coordinated movement*|coordinating movement*|coordinate movement*|coordinatd movement*"
+              ]
+            ]
+          },
+          {
+            "text": "Such as heartbeat / breathing",
+            "hint": "Give an example of one of these activities.",
+            "any": [
+              [
+                "heart*|breath*|ventilat*|blood pressure"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The medulla controls unconscious activities, such as heartbeat and breathing.",
+        "tests": [
+          {
+            "answer": "The medulla controls unconscious activities, such as heartbeat and breathing.",
+            "expect": 2
+          },
+          {
+            "answer": "It controls breathing.",
+            "expect": 1
+          },
+          {
+            "answer": "It controls unconscious activities like the heart rate.",
+            "expect": 2
+          },
+          {
+            "answer": "It controls balance and memory.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-brain-q15",
@@ -502,7 +552,73 @@
       "markScheme": [
         "1 mark each, max 2: consciousness; intelligence; memory; language"
       ],
-      "explanation": "The cerebral cortex is responsible for consciousness, intelligence, memory and language."
+      "explanation": "The cerebral cortex is responsible for consciousness, intelligence, memory and language.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Consciousness",
+            "hint": "A function of the cerebral cortex.",
+            "any": [
+              [
+                "conscious*"
+              ]
+            ],
+            "reject": [
+              [
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable",
+                "conscious*"
+              ]
+            ]
+          },
+          {
+            "text": "Intelligence",
+            "hint": "A function of the cerebral cortex.",
+            "any": [
+              [
+                "intelligen*|thinking|reasoning|problem solving"
+              ]
+            ]
+          },
+          {
+            "text": "Memory",
+            "hint": "A function of the cerebral cortex.",
+            "any": [
+              [
+                "memory|memories|remember*"
+              ]
+            ]
+          },
+          {
+            "text": "Language",
+            "hint": "A function of the cerebral cortex.",
+            "any": [
+              [
+                "language|speech|speak*|talk*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Memory and language.",
+        "tests": [
+          {
+            "answer": "Memory and language.",
+            "expect": 2
+          },
+          {
+            "answer": "consciousness, intelligence",
+            "expect": 2
+          },
+          {
+            "answer": "heartbeat, memory",
+            "expect": 1
+          },
+          {
+            "answer": "balance and breathing",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-brain-q16",
@@ -545,7 +661,56 @@
         "1 mark: identify which area of the brain is damaged (for example after death or with a scan)",
         "1 mark: link it to the ability / function the patient has lost"
       ],
-      "explanation": "Scientists locate the damaged area (with a scan, or after death) and match it to the function the patient has lost. Table 1 shows that damage to particular areas is linked to particular lost abilities, for example a small area of the left cerebral cortex with speech, so that area must be involved in speaking."
+      "explanation": "Scientists locate the damaged area (with a scan, or after death) and match it to the function the patient has lost. Table 1 shows that damage to particular areas is linked to particular lost abilities, for example a small area of the left cerebral cortex with speech, so that area must be involved in speaking.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Identify which area of the brain is damaged (for example after death or with a scan)",
+            "hint": "What do scientists find out about each patient's brain?",
+            "any": [
+              [
+                "area*|region*|part*|where|which",
+                "damage*|injur*|lesion*|stroke|tumour*",
+                "identify*|find*|found|locat*|scan*|death|died|post mortem|look*|see|seen|observ*|know*|study|studied|examin*"
+              ]
+            ]
+          },
+          {
+            "text": "Link it to the ability / function the patient has lost",
+            "hint": "What do they compare the damage with?",
+            "any": [
+              [
+                "function*|abilit*|skill*|behaviour*|behavior*|speech|speak*|language|memory|movement|vision|sight|personality|talk*",
+                "lost|loss|lose|cannot|cant|unable|affected|missing|stopped|impaired|problem*|damaged"
+              ],
+              [
+                "area*|region*|part*",
+                "responsible|control*|involved|link*|match*|associat*",
+                "function*|abilit*|skill*|behaviour*|behavior*|speech|speak*|language|memory|movement|vision|sight|personality|talk*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Scientists identify which area of the brain is damaged, for example with a scan or after the patient dies. They link that area to the ability or function the patient has lost, so that area must control that function.",
+        "tests": [
+          {
+            "answer": "Scientists identify which area of the brain is damaged, for example with a scan or after the patient dies. They link that area to the ability or function the patient has lost, so that area must control that function.",
+            "expect": 2
+          },
+          {
+            "answer": "They found which area of the brain was damaged using a scan.",
+            "expect": 1
+          },
+          {
+            "answer": "They scan to find which area is damaged and link it to the function the patient has lost.",
+            "expect": 2
+          },
+          {
+            "answer": "They looked at their brains.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-brain-q17",
@@ -567,7 +732,50 @@
         "1 mark: an electrode is used to pass a small electric current into / onto an area of the brain",
         "1 mark: the response (for example a movement, sensation or memory) is observed and linked to that area"
       ],
-      "explanation": "Stimulating one area at a time and recording the result builds up a map of what each area does."
+      "explanation": "Stimulating one area at a time and recording the result builds up a map of what each area does.",
+      "rubric": {
+        "points": [
+          {
+            "text": "An electrode is used to pass a small electric current into / onto an area of the brain",
+            "hint": "What is used to stimulate the brain, and how?",
+            "any": [
+              [
+                "electrode*|current|electricity|voltage|electric signal*|electrics signal*|electrices signal*|electriced signal*|electricing signal*|electrice signal*|electricd signal*|electric impulse*|electrics impulse*|electrices impulse*|electriced impulse*|electricing impulse*|electrice impulse*|electricd impulse*|electric shock*",
+                "brain|area|region|part|cortex|into|onto|apply|applied|pass*"
+              ]
+            ]
+          },
+          {
+            "text": "The response (for example a movement, sensation or memory) is observed and linked to that area",
+            "hint": "What do scientists look for?",
+            "any": [
+              [
+                "observ*|see|seen|watch*|record*|note*|monitor*|look*|ask*|report*",
+                "response|movement|move*|sensation|feel*|memory|memories|happen*|effect*|react*|twitch*|result*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "An electrode is used to pass a small electric current into one area of the brain. The response, such as a movement, sensation or memory, is observed and linked to that area.",
+        "tests": [
+          {
+            "answer": "An electrode is used to pass a small electric current into one area of the brain. The response, such as a movement, sensation or memory, is observed and linked to that area.",
+            "expect": 2
+          },
+          {
+            "answer": "They put an electrode on part of the brain.",
+            "expect": 1
+          },
+          {
+            "answer": "A small current is passed into an area of the brain with an electrode, and the movement it causes is recorded.",
+            "expect": 2
+          },
+          {
+            "answer": "They stimulate the brain to see what it does.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-brain-q18",
@@ -587,7 +795,50 @@
         "1 mark: person is scanned while carrying out a language task (for example speaking or reading)",
         "1 mark: areas that are active / have increased activity show up on the image, so they are linked to language"
       ],
-      "explanation": "MRI produces detailed images and can show which areas are most active during a task, linking those areas to the function."
+      "explanation": "MRI produces detailed images and can show which areas are most active during a task, linking those areas to the function.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Person is scanned while carrying out a language task (for example speaking or reading)",
+            "hint": "What is the person doing during the scan?",
+            "any": [
+              [
+                "scan*|mri|machine|scanner",
+                "speak*|talk*|read*|language task|task|listen*|writ*|word*|say*|conversation"
+              ]
+            ]
+          },
+          {
+            "text": "Areas that are active / have increased activity show up on the image, so they are linked to language",
+            "hint": "What shows up on the image?",
+            "any": [
+              [
+                "active|activity|light up|lights up|lightes up|lighted up|lighting up|lighte up|lightd up|blood flow|highlight*|lit up|brighter|show up|shows up|showes up|showed up|showing up|showe up|showd up",
+                "area*|region*|part*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The person is scanned while carrying out a language task, such as speaking or reading. The areas of the brain that are active show up on the image, so those areas are linked to language.",
+        "tests": [
+          {
+            "answer": "The person is scanned while carrying out a language task, such as speaking or reading. The areas of the brain that are active show up on the image, so those areas are linked to language.",
+            "expect": 2
+          },
+          {
+            "answer": "They are scanned while they talk.",
+            "expect": 1
+          },
+          {
+            "answer": "The person reads aloud in the MRI scanner and the areas that light up are the language areas.",
+            "expect": 2
+          },
+          {
+            "answer": "MRI takes a picture of the brain.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-brain-q19",
@@ -608,7 +859,90 @@
       "markScheme": [
         "1 mark each, max 3: damage to healthy brain tissue; loss of other functions such as memory, speech or movement; infection; bleeding; damage may be permanent as neurones rarely repair; the procedure may not cure the problem"
       ],
-      "explanation": "Because the brain is complex and delicate, surgery can damage areas other than the target, and the damage may be permanent."
+      "explanation": "Because the brain is complex and delicate, surgery can damage areas other than the target, and the damage may be permanent.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Damage to healthy brain tissue",
+            "hint": "A risk.",
+            "any": [
+              [
+                "damage*|harm*|injur*|destroy*|kill*|cut*|remov*",
+                "healthy|other|surrounding|nearby|neighbouring|wrong|normal"
+              ]
+            ]
+          },
+          {
+            "text": "Loss of other functions such as memory, speech or movement",
+            "hint": "A risk.",
+            "any": [
+              [
+                "memory|speech|movement|personality|vision|sight|language|function*|abilit*|disab*|senses",
+                "loss|lose|lost|affect*|damage*|impair*|problem*|change*|stop*|harm*"
+              ],
+              [
+                "paraly*|brain damage"
+              ]
+            ]
+          },
+          {
+            "text": "Infection",
+            "hint": "A risk.",
+            "any": [
+              [
+                "infect*"
+              ]
+            ]
+          },
+          {
+            "text": "Bleeding",
+            "hint": "A risk.",
+            "any": [
+              [
+                "bleed*|haemorrhag*|hemorrhag*|blood loss"
+              ]
+            ]
+          },
+          {
+            "text": "Damage may be permanent as neurones rarely repair",
+            "hint": "A risk.",
+            "any": [
+              [
+                "permanent*|irreversible|cannot be undone|not repair*|dont repair|cannot repair|cant repair|doesnt heal|not heal|rarely repair*|cannot heal|cant heal|cannot regrow|not regrow|cannot be repaired|cant be repaired|not be repaired|cannot be replaced|not replaced"
+              ]
+            ]
+          },
+          {
+            "text": "The procedure may not cure the problem",
+            "hint": "A risk.",
+            "any": [
+              [
+                "not work|not cure|not succe*|fail*|unsuccessful|not fix|doesnt work|ineffective|not solve"
+              ]
+            ]
+          }
+        ],
+        "firstN": 3,
+        "modelAnswer": "It could damage healthy brain tissue, it could cause infection, and the damage may be permanent because neurones rarely repair.",
+        "tests": [
+          {
+            "answer": "It could damage healthy brain tissue, it could cause infection, and the damage may be permanent because neurones rarely repair.",
+            "expect": 3
+          },
+          {
+            "answer": "infection, bleeding, damage to healthy tissue",
+            "expect": 3
+          },
+          {
+            "answer": "pain, infection, bleeding",
+            "expect": 2
+          },
+          {
+            "answer": "it is expensive, it takes a long time, it hurts",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-brain-q20",
@@ -630,7 +964,48 @@
         "1 mark: advantage: non-invasive / no surgery needed / can be used on healthy volunteers",
         "1 mark: disadvantage: expensive / person must lie still in an enclosed scanner / cannot be used with some metal implants"
       ],
-      "explanation": "MRI avoids opening the skull, but scanners are expensive and some people cannot be scanned."
+      "explanation": "MRI avoids opening the skull, but scanners are expensive and some people cannot be scanned.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Advantage: non-invasive / no surgery needed / can be used on healthy volunteers",
+            "hint": "Think about whether the skull has to be opened.",
+            "any": [
+              [
+                "non-invasive|non invasive|noninvasive|no surgery|without surgery|not invasive|no need to open|doesnt need surgery|does not need surgery|no operation|without opening|healthy volunteer*|healthy people|no cut*|not cut*|doesnt open|does not open|not open"
+              ]
+            ]
+          },
+          {
+            "text": "Disadvantage: expensive / person must lie still in an enclosed scanner / cannot be used with some metal implants",
+            "hint": "Think about cost, or who cannot be scanned.",
+            "any": [
+              [
+                "expensive|cost*|lie still|stay still|keep still|enclosed|claustrophob*|metal|implant*|pacemaker*|less precise|noisy|loud"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "An advantage is that MRI is non-invasive, so no surgery is needed. A disadvantage is that MRI scanners are expensive.",
+        "tests": [
+          {
+            "answer": "An advantage is that MRI is non-invasive, so no surgery is needed. A disadvantage is that MRI scanners are expensive.",
+            "expect": 2
+          },
+          {
+            "answer": "It is non-invasive.",
+            "expect": 1
+          },
+          {
+            "answer": "No surgery is needed, but it is very expensive.",
+            "expect": 2
+          },
+          {
+            "answer": "It is better and more modern.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-brain-q21",
@@ -650,7 +1025,55 @@
         "1 mark: made of billions of interconnected neurones (so huge amounts of information can be processed)",
         "1 mark: different regions carry out different / specialised functions and work together"
       ],
-      "explanation": "Complex behaviour needs lots of information to be processed and coordinated at once, which is possible because of the number and connections of neurones and the specialisation of regions."
+      "explanation": "Complex behaviour needs lots of information to be processed and coordinated at once, which is possible because of the number and connections of neurones and the specialisation of regions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Made of billions of interconnected neurones (so huge amounts of information can be processed)",
+            "hint": "What is the brain made of, and how many?",
+            "any": [
+              [
+                "billion*|millions|huge number|large number|lot*|many|vast|network*|interconnect*|connect*",
+                "neurone*|neuron*|nerve cell*|cells"
+              ]
+            ]
+          },
+          {
+            "text": "Different regions carry out different / specialised functions and work together",
+            "hint": "How are the jobs shared out in the brain?",
+            "any": [
+              [
+                "area*|region*|part*",
+                "different|specialis*|specializ*|specific",
+                "function*|job*|role*|task*|control*|together|thing*|responsib*"
+              ],
+              [
+                "area*|region*|part*",
+                "work together|communicat*|coordinat*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The brain is made of billions of interconnected neurones, so it can process huge amounts of information. Different regions carry out different, specialised functions and work together.",
+        "tests": [
+          {
+            "answer": "The brain is made of billions of interconnected neurones, so it can process huge amounts of information. Different regions carry out different, specialised functions and work together.",
+            "expect": 2
+          },
+          {
+            "answer": "It has billions of neurones.",
+            "expect": 1
+          },
+          {
+            "answer": "It has billions of interconnected neurones and different areas do different jobs.",
+            "expect": 2
+          },
+          {
+            "answer": "It is very big and clever.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-brain-q22",
@@ -669,7 +1092,59 @@
         "1 mark: (part of) the cerebral cortex",
         "1 mark: a specific part of the brain controls a specific function / different parts of language are controlled by different areas"
       ],
-      "explanation": "Language is a function of the cerebral cortex. Losing speech but not understanding shows that different areas are responsible for different parts of language, which is evidence that brain regions are specialised."
+      "explanation": "Language is a function of the cerebral cortex. Losing speech but not understanding shows that different areas are responsible for different parts of language, which is evidence that brain regions are specialised.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(Part of) the cerebral cortex",
+            "hint": "Which region controls language?",
+            "any": [
+              [
+                "cerebral cortex|cortex|cerebrum"
+              ]
+            ],
+            "reject": [
+              [
+                "cerebellum|medulla"
+              ]
+            ]
+          },
+          {
+            "text": "A specific part of the brain controls a specific function / different parts of language are controlled by different areas",
+            "hint": "What does this tell us about how jobs are shared in the brain?",
+            "any": [
+              [
+                "specific|particular|different|separate|certain|one|own|small",
+                "area*|region*|part*",
+                "function*|job*|control*|speech|language|task*|responsib*|role*|specialis*"
+              ],
+              [
+                "specialis*|specializ*",
+                "area*|region*|part*|brain"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Part of the cerebral cortex was damaged. This tells scientists that a specific area of the brain controls a specific function, and different parts of language are controlled by different areas.",
+        "tests": [
+          {
+            "answer": "Part of the cerebral cortex was damaged. This tells scientists that a specific area of the brain controls a specific function, and different parts of language are controlled by different areas.",
+            "expect": 2
+          },
+          {
+            "answer": "The cerebral cortex.",
+            "expect": 1
+          },
+          {
+            "answer": "The cerebral cortex. Different areas of the brain control different functions.",
+            "expect": 2
+          },
+          {
+            "answer": "The cerebellum. It controls speech.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-brain-q23",
@@ -688,7 +1163,58 @@
         "1 mark: the medulla controls heartbeat / breathing",
         "1 mark: these are vital processes, so if they stop or become irregular the person may die"
       ],
-      "explanation": "The medulla controls unconscious but vital activities. Without them, cells would not get oxygen."
+      "explanation": "The medulla controls unconscious but vital activities. Without them, cells would not get oxygen.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The medulla controls heartbeat / breathing",
+            "hint": "What does the medulla control?",
+            "any": [
+              [
+                "control*|regulat*|responsib*|keep*|maintain*|in charge",
+                "heart*|breath*|ventilat*"
+              ]
+            ]
+          },
+          {
+            "text": "These are vital processes, so if they stop or become irregular the person may die",
+            "hint": "Why does it matter if these stop?",
+            "any": [
+              [
+                "vital|essential|life|alive|survival"
+              ],
+              [
+                "stop*|irregular*|fail*|no longer|cannot|cant|not",
+                "die|death|dead|kill*|fatal|surviv*"
+              ],
+              [
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable",
+                "oxygen",
+                "cell*|organ*|brain|tissue*|body"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The medulla controls heartbeat and breathing. These are vital processes, so if they stop or become irregular the person may die.",
+        "tests": [
+          {
+            "answer": "The medulla controls heartbeat and breathing. These are vital processes, so if they stop or become irregular the person may die.",
+            "expect": 2
+          },
+          {
+            "answer": "It controls the heartbeat.",
+            "expect": 1
+          },
+          {
+            "answer": "It controls breathing, so if breathing stops the person dies.",
+            "expect": 2
+          },
+          {
+            "answer": "It is an important part of the brain.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-brain-q24",
@@ -709,7 +1235,76 @@
       "markScheme": [
         "1 mark each, max 2: the brain is very complex (billions of interconnected neurones); it is delicate / easily damaged; it is unethical to damage or experiment on healthy brains; many methods are invasive; regions work together so it is hard to isolate one function"
       ],
-      "explanation": "The complexity and delicacy of the brain, together with ethical limits, make experiments difficult."
+      "explanation": "The complexity and delicacy of the brain, together with ethical limits, make experiments difficult.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The brain is very complex (billions of interconnected neurones)",
+            "hint": "A reason.",
+            "any": [
+              [
+                "complex*|complicated|billion*"
+              ]
+            ]
+          },
+          {
+            "text": "It is delicate / easily damaged",
+            "hint": "A reason.",
+            "any": [
+              [
+                "delicate|easily damaged|fragile|damage*"
+              ]
+            ]
+          },
+          {
+            "text": "It is unethical to damage or experiment on healthy brains",
+            "hint": "A reason.",
+            "any": [
+              [
+                "ethic*|consent|moral*"
+              ]
+            ]
+          },
+          {
+            "text": "Many methods are invasive",
+            "hint": "A reason.",
+            "any": [
+              [
+                "invasive|surgery|open the skull|opens the skull|openes the skull|opened the skull|opening the skull|opene the skull|opend the skull|inside the skull|skull"
+              ]
+            ]
+          },
+          {
+            "text": "Regions work together, so it is hard to isolate one function",
+            "hint": "A reason.",
+            "any": [
+              [
+                "together|interconnect*|connected|isolate*|overlap*|more than one"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "The brain is very complex, with billions of interconnected neurones. It is also unethical to experiment on healthy human brains.",
+        "tests": [
+          {
+            "answer": "The brain is very complex, with billions of interconnected neurones. It is also unethical to experiment on healthy human brains.",
+            "expect": 2
+          },
+          {
+            "answer": "It is complex and it is delicate.",
+            "expect": 2
+          },
+          {
+            "answer": "It is small, it is complex",
+            "expect": 1
+          },
+          {
+            "answer": "It is hidden and nobody knows.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-brain-q25",
@@ -731,7 +1326,79 @@
         "1 mark: B: cerebellum",
         "1 mark: C: medulla"
       ],
-      "explanation": "A is the cerebral cortex, the large folded outer layer of the brain. B is the cerebellum, at the back underneath the cerebral cortex. C is the medulla, at the base of the brain where it joins the spinal cord."
+      "explanation": "A is the cerebral cortex, the large folded outer layer of the brain. B is the cerebellum, at the back underneath the cerebral cortex. C is the medulla, at the base of the brain where it joins the spinal cord.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A: cerebral cortex",
+            "hint": "Name region A.",
+            "any": [
+              [
+                "a cerebral cortex|a is the cerebral cortex|a is cerebral cortex|a the cerebral cortex|a is the cerebrum|a cerebrum|a is cerebrum"
+              ],
+              {
+                "terms": [
+                  "cerebral cortex|cerebrum",
+                  "cerebellum"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "B: cerebellum",
+            "hint": "Name region B.",
+            "any": [
+              [
+                "b cerebellum|b is the cerebellum|b is cerebellum|b the cerebellum"
+              ],
+              {
+                "terms": [
+                  "cerebral cortex|cerebrum",
+                  "cerebellum",
+                  "medulla"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "C: medulla",
+            "hint": "Name region C.",
+            "any": [
+              [
+                "c medulla|c is the medulla|c is medulla|c the medulla"
+              ],
+              {
+                "terms": [
+                  "cerebellum",
+                  "medulla"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "A is the cerebral cortex, B is the cerebellum and C is the medulla.",
+        "tests": [
+          {
+            "answer": "A is the cerebral cortex, B is the cerebellum and C is the medulla.",
+            "expect": 3
+          },
+          {
+            "answer": "A cerebral cortex, B cerebellum, C medulla",
+            "expect": 3
+          },
+          {
+            "answer": "A cerebellum, B cerebral cortex, C medulla",
+            "expect": 1
+          },
+          {
+            "answer": "A brain, B spinal cord, C nerve",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-brain-q26",
@@ -746,7 +1413,128 @@
         "Level 1 (1 to 2 marks): one or more methods named or described simply, with little link to function.",
         "0 marks: no relevant content."
       ],
-      "explanation": "For each method, say what is done and how it links a particular region to a particular function."
+      "explanation": "For each method, say what is done and how it links a particular region to a particular function.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Studying patients with brain damage: identify the area damaged",
+            "hint": "Describe the first method: what is studied?",
+            "any": [
+              [
+                "damage*|injur*|stroke|tumour*|lesion*",
+                "patient*|people|person|area|region|part"
+              ]
+            ]
+          },
+          {
+            "text": "Link the damaged area to the function lost",
+            "hint": "How is the damaged area linked to a function?",
+            "any": [
+              [
+                "function*|abilit*|skill*|behaviour*|behavior*|speech|speak*|language|memory|movement|vision|sight|personality|talk*",
+                "lost|loss|lose|cannot|cant|unable|affected|missing|stopped|impaired|problem*|damaged"
+              ],
+              [
+                "area*|region*|part*",
+                "responsible|control*|involved|link*|match*|associat*",
+                "function*|abilit*|skill*|behaviour*|behavior*|speech|speak*|language|memory|movement|vision|sight|personality|talk*"
+              ]
+            ]
+          },
+          {
+            "text": "Electrical stimulation: an electrode passes a small current into an area",
+            "hint": "Describe the second method.",
+            "any": [
+              [
+                "electrode*|current|electricity|voltage|electric signal*|electrics signal*|electrices signal*|electriced signal*|electricing signal*|electrice signal*|electricd signal*|electric impulse*|electrics impulse*|electrices impulse*|electriced impulse*|electricing impulse*|electrice impulse*|electricd impulse*|electric shock*",
+                "brain|area|region|part|cortex|into|onto|apply|applied|pass*"
+              ]
+            ]
+          },
+          {
+            "text": "Observe the movement, sensation or memory produced",
+            "hint": "What is observed in the second method?",
+            "any": [
+              [
+                "observ*|see|seen|watch*|record*|note*|monitor*|look*|ask*|report*",
+                "response|movement|move*|sensation|feel*|memory|memories|happen*|effect*|react*|twitch*|result*"
+              ]
+            ]
+          },
+          {
+            "text": "MRI scanning produces detailed images",
+            "hint": "Name the third method.",
+            "any": [
+              [
+                "mri|magnetic resonance|scan*"
+              ]
+            ]
+          },
+          {
+            "text": "Scanning during a task shows which areas are active",
+            "hint": "How does a scan link an area to a function?",
+            "any": [
+              [
+                "active|activity|light up|lights up|lightes up|lighted up|lighting up|lighte up|lightd up|blood flow|highlight*|lit up|brighter|show up|shows up|showes up|showed up|showing up|showe up|showd up",
+                "area*|region*|part*"
+              ]
+            ]
+          },
+          {
+            "text": "MRI is non-invasive",
+            "hint": "What is an advantage of scanning?",
+            "any": [
+              [
+                "non-invasive|non invasive|noninvasive|no surgery|without surgery"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Scientists study patients with brain damage: they identify which area is damaged and link it to the function the patient has lost, so that area must control that function. In electrical stimulation, an electrode passes a small electric current into one area of the brain, and the movement, sensation or memory produced is observed. MRI scanning produces detailed images of the brain, which is non-invasive. If the person is scanned while doing a task, the areas that are active show up, so those areas are linked to that task.",
+        "tests": [
+          {
+            "answer": "Scientists study patients with brain damage: they identify which area is damaged and link it to the function the patient has lost, so that area must control that function. In electrical stimulation, an electrode passes a small electric current into one area of the brain, and the movement, sensation or memory produced is observed. MRI scanning produces detailed images of the brain, which is non-invasive. If the person is scanned while doing a task, the areas that are active show up, so those areas are linked to that task.",
+            "expect": 4
+          },
+          {
+            "answer": "Studying people with brain damage. Using an electrode to stimulate parts of the brain. MRI scans.",
+            "expect": 2
+          },
+          {
+            "answer": "MRI scans show which areas are active when a person does a task, so those areas are linked to the task. Patients with damage to an area lose a function.",
+            "expect": 3
+          },
+          {
+            "answer": "They look at the brain with a microscope.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-the-brain-q27",
@@ -762,7 +1550,163 @@
         "Level 1 (1 to 2 marks): simple statements of a benefit or a risk.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Evaluate means weighing both sides and reaching a conclusion. The best answers link risks to what the cerebral cortex does and explain how scans can reduce the risk."
+      "explanation": "Evaluate means weighing both sides and reaching a conclusion. The best answers link risks to what the cerebral cortex does and explain how scans can reduce the risk.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Removing the tumour may stop it growing and pressing on the brain",
+            "hint": "What would happen if the tumour stayed?",
+            "any": [
+              [
+                "stop*|prevent*|no longer",
+                "grow*|spread*|press*|bigger"
+              ]
+            ]
+          },
+          {
+            "text": "May prolong life or cure the patient",
+            "hint": "What is the main benefit to the patient?",
+            "any": [
+              [
+                "cure*|prolong*|live longer|save their life|saves their life|savees their life|saveed their life|saveing their life|savee their life|saved their life|save the patient|saves the patient|savees the patient|saveed the patient|saveing the patient|savee the patient|saved the patient|surviv*|life"
+              ]
+            ]
+          },
+          {
+            "text": "May relieve symptoms such as headaches or seizures",
+            "hint": "What else could improve?",
+            "any": [
+              [
+                "symptom*|headache*|seizure*|fits|pain",
+                "reliev*|reduc*|stop*|improv*|less|ease*|fewer"
+              ]
+            ]
+          },
+          {
+            "text": "MRI scans can locate the tumour precisely so surgeons avoid nearby areas",
+            "hint": "How can doctors reduce the risk?",
+            "any": [
+              [
+                "mri|scan*",
+                "locat*|find|map*|precise*|exact*|where|avoid*|plan*"
+              ]
+            ]
+          },
+          {
+            "text": "Surgery may damage healthy tissue in the cerebral cortex",
+            "hint": "What could go wrong with the brain tissue?",
+            "any": [
+              [
+                "damage*|harm*|destroy*|cut*|remov*",
+                "healthy|other|surrounding|nearby|normal"
+              ]
+            ]
+          },
+          {
+            "text": "This could affect consciousness, intelligence, memory or language",
+            "hint": "Which functions of the cerebral cortex could be affected?",
+            "any": [
+              [
+                "consciousness|intelligen*|memory|memories|language|speech|personality"
+              ]
+            ]
+          },
+          {
+            "text": "Neurones rarely repair, so damage may be permanent",
+            "hint": "Could the damage be undone?",
+            "any": [
+              [
+                "permanent*|irreversible|cannot be undone|not repair*|dont repair|cannot repair|cant repair|doesnt heal|not heal|rarely repair*|cannot heal|cant heal|cannot regrow|not regrow|cannot be repaired|cant be repaired|not be repaired|cannot be replaced|not replaced"
+              ]
+            ]
+          },
+          {
+            "text": "Infection, bleeding or anaesthetic risks",
+            "hint": "Give a general risk of surgery.",
+            "any": [
+              [
+                "infect*|bleed*|haemorrhag*|hemorrhag*|anaesthe*|anesthe*"
+              ]
+            ]
+          },
+          {
+            "text": "It may not be possible to remove all of the tumour",
+            "hint": "Is surgery always successful?",
+            "any": [
+              [
+                "all of the tumour|whole tumour|entire tumour|all the tumour|grow back|grows back|come back|comes back|return*|left behind|remaining|not all"
+              ]
+            ]
+          },
+          {
+            "text": "Justified conclusion: surgery is justified if the benefits outweigh the risks, depending on size and position of the tumour and the patient's wishes",
+            "hint": "Weigh up the two sides and reach a judgement.",
+            "any": [
+              [
+                "outweigh*|worth|justified|depend*|overall|conclusion|on balance|recommend*|i think|should have"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              5,
+              10
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              2,
+              5,
+              10
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Removing the tumour may stop it growing and pressing on the brain, which could cure the patient or prolong their life, and relieve symptoms such as headaches or seizures. MRI scans can locate the tumour precisely, so surgeons can avoid nearby areas. However, the brain is delicate, so surgery may damage healthy tissue in the cerebral cortex. This could affect consciousness, intelligence, memory or language, and because neurones rarely repair, the damage may be permanent. There is also a risk of infection or bleeding, and it may not be possible to remove all of the tumour. Overall, surgery is justified if the benefits outweigh the risks, which depends on the size and position of the tumour and on the patient's wishes.",
+        "tests": [
+          {
+            "answer": "Removing the tumour may stop it growing and pressing on the brain, which could cure the patient or prolong their life, and relieve symptoms such as headaches or seizures. MRI scans can locate the tumour precisely, so surgeons can avoid nearby areas. However, the brain is delicate, so surgery may damage healthy tissue in the cerebral cortex. This could affect consciousness, intelligence, memory or language, and because neurones rarely repair, the damage may be permanent. There is also a risk of infection or bleeding, and it may not be possible to remove all of the tumour. Overall, surgery is justified if the benefits outweigh the risks, which depends on the size and position of the tumour and on the patient's wishes.",
+            "expect": 6
+          },
+          {
+            "answer": "Surgery could cure the patient. But it might damage healthy tissue so they could lose their memory.",
+            "expect": 3
+          },
+          {
+            "answer": "It could cure them but there is a risk of infection.",
+            "expect": 2
+          },
+          {
+            "answer": "Surgery is dangerous.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }
