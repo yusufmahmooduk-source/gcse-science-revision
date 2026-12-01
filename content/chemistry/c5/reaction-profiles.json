@@ -542,7 +542,41 @@
       "markScheme": [
         "1 mark: the minimum amount of energy that particles must have to react"
       ],
-      "explanation": "The key word is minimum. Particles with less energy than this bounce apart without reacting."
+      "explanation": "The key word is minimum. Particles with less energy than this bounce apart without reacting.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the minimum amount of energy that particles must have to react",
+            "hint": "Which word describes how much energy is needed?",
+            "any": [
+              [
+                "minimum|least|smallest|lowest",
+                "energy",
+                "react*|collid*|collision*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The minimum amount of energy that particles must have to react.",
+        "tests": [
+          {
+            "answer": "The minimum energy needed for particles to react.",
+            "expect": 1
+          },
+          {
+            "answer": "The least energy particles need when they collide to react.",
+            "expect": 1
+          },
+          {
+            "answer": "The energy needed to start a reaction.",
+            "expect": 0
+          },
+          {
+            "answer": "The energy released in a reaction.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-reaction-profiles-q18",
@@ -559,7 +593,55 @@
       "markScheme": [
         "1 mark each, any two: relative energies of reactants and products; activation energy; overall energy change (energy released or taken in)"
       ],
-      "explanation": "A reaction profile shows the energy of the reactants and products, the activation energy and the overall energy change."
+      "explanation": "A reaction profile shows the energy of the reactants and products, the activation energy and the overall energy change.",
+      "rubric": {
+        "points": [
+          {
+            "text": "relative energies of reactants and products",
+            "hint": "What does it show about reactants and products?",
+            "any": [
+              [
+                "energ*|level*|position*",
+                "reactant*|product*"
+              ]
+            ]
+          },
+          {
+            "text": "activation energy",
+            "hint": "What does the peak show?",
+            "any": [
+              [
+                "activation energy|activation energies|ea"
+              ]
+            ]
+          },
+          {
+            "text": "overall energy change (energy released or taken in)",
+            "hint": "What does the difference between start and finish show?",
+            "any": [
+              [
+                "overall|energy change|energy released|energy taken in|enthalpy|delta h|energy given out|exothermic|endothermic"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "The activation energy and the overall energy change.",
+        "tests": [
+          {
+            "answer": "Activation energy, overall energy change",
+            "expect": 2
+          },
+          {
+            "answer": "The activation energy and the rate",
+            "expect": 1
+          },
+          {
+            "answer": "The rate, the temperature",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-reaction-profiles-q19",
@@ -574,7 +656,44 @@
       "markScheme": [
         "1 mark: endothermic"
       ],
-      "explanation": "Products higher than reactants means energy has been taken in from the surroundings, so the reaction is endothermic."
+      "explanation": "Products higher than reactants means energy has been taken in from the surroundings, so the reaction is endothermic.",
+      "rubric": {
+        "points": [
+          {
+            "text": "endothermic",
+            "hint": "Have the products gained or lost energy?",
+            "any": [
+              [
+                "endothermic"
+              ]
+            ],
+            "reject": [
+              [
+                "exothermic"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Endothermic.",
+        "tests": [
+          {
+            "answer": "endothermic",
+            "expect": 1
+          },
+          {
+            "answer": "It is endothermic because energy is taken in.",
+            "expect": 1
+          },
+          {
+            "answer": "exothermic",
+            "expect": 0
+          },
+          {
+            "answer": "neither",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-reaction-profiles-q20",
@@ -591,7 +710,108 @@
         "1 mark: the products are at a lower energy than the reactants",
         "1 mark: so the difference in energy has been transferred (released) to the surroundings"
       ],
-      "explanation": "The products have less energy than the reactants. The missing energy was transferred to the surroundings."
+      "explanation": "The products have less energy than the reactants. The missing energy was transferred to the surroundings.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the products are at a lower energy than the reactants",
+            "hint": "Compare the energy levels of products and reactants.",
+            "any": [
+              {
+                "terms": [
+                  "product*",
+                  "lower|less energy|below|smaller energy|beneath",
+                  "reactant*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "reactant*",
+                  "higher|more energy|above|greater energy",
+                  "product*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "product*",
+                  "higher|more energy|above|greater energy",
+                  "reactant*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "reactant*",
+                  "lower|less energy|below|beneath",
+                  "product*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "so the difference in energy has been transferred (released) to the surroundings",
+            "hint": "Where has the energy difference gone?",
+            "any": [
+              {
+                "terms": [
+                  "transfer*|releas*|give* out|given out|giv* off|gave out|los*|lost|escap*|pass*|move*|go*|flows",
+                  "to|into",
+                  "surround*|environment|the water|the solution|the mixture|the air"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "surround*|environment|the water|the solution|the mixture|the air",
+                  "gain*|receiv*|absorb*|take* in|warm*|heat* up"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "tak*|taken|took|absorb*|transfer*|gain*|draw*|comes|came",
+                  "from the surround*|from surround*|from its surround*|from the environment|from environment|from its environment|from the water|from its water|from the solution|from its solution|from the mixture|from its mixture|from the air|from its air"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "surround*|environment|the water|the solution|the mixture|the air",
+                  "los*|lost|transfer*|giv*|cool*",
+                  "to the reaction|to the reactants|to the reacting|into the reaction|energy"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The products are at a lower energy than the reactants, so the difference in energy has been transferred to the surroundings.",
+        "tests": [
+          {
+            "answer": "The products are lower than the reactants so energy is released to the surroundings.",
+            "expect": 2
+          },
+          {
+            "answer": "The products are lower in energy than the reactants.",
+            "expect": 1
+          },
+          {
+            "answer": "The curve goes up then down.",
+            "expect": 0
+          },
+          {
+            "answer": "The products are higher than the reactants.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-reaction-profiles-q21",
@@ -609,7 +829,47 @@
         "1 mark: particles must collide to react",
         "1 mark: the collision must have energy equal to or greater than the activation energy; collisions with less energy do not lead to a reaction"
       ],
-      "explanation": "Only collisions with at least the activation energy result in a reaction. Other collisions do not have enough energy, so the particles simply bounce apart."
+      "explanation": "Only collisions with at least the activation energy result in a reaction. Other collisions do not have enough energy, so the particles simply bounce apart.",
+      "rubric": {
+        "points": [
+          {
+            "text": "particles must collide to react",
+            "hint": "What must particles do before they can react?",
+            "any": [
+              [
+                "particle*|they|molecule*|atom*",
+                "collid*|collision*",
+                "must|need*|have to|only|react*"
+              ]
+            ]
+          },
+          {
+            "text": "the collision must have energy equal to or greater than the activation energy; collisions with less energy do not lead to a reaction",
+            "hint": "How much energy must a collision have?",
+            "any": [
+              [
+                "activation energy|activation energies|ea",
+                "equal|greater|more|at least|enough|exceed*|reach*|above|overcome|minimum|less|lower|not|bounce"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Particles must collide to react. The collision must have energy equal to or greater than the activation energy, otherwise the particles just bounce apart without reacting.",
+        "tests": [
+          {
+            "answer": "Particles must collide, and the collision must have at least the activation energy.",
+            "expect": 2
+          },
+          {
+            "answer": "Particles have to collide to react.",
+            "expect": 1
+          },
+          {
+            "answer": "Particles need to be hot.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-reaction-profiles-q22",
@@ -630,7 +890,109 @@
         "1 mark: a curve that rises to a peak above both levels, with activation energy shown from reactants to peak",
         "1 mark: overall energy change shown as an upward arrow from reactants to products (energy taken in)"
       ],
-      "explanation": "For an endothermic reaction the product line is higher than the reactant line. The activation energy and overall energy change arrows both start from the reactant level."
+      "explanation": "For an endothermic reaction the product line is higher than the reactant line. The activation energy and overall energy change arrows both start from the reactant level.",
+      "rubric": {
+        "points": [
+          {
+            "text": "reactants (CaCO₃) lower and products (CaO + CO₂) higher",
+            "hint": "Where are the products compared with the reactants?",
+            "any": [
+              {
+                "terms": [
+                  "product*",
+                  "higher|more energy|above|greater energy",
+                  "reactant*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "reactant*",
+                  "lower|less energy|below|beneath",
+                  "product*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "product*",
+                  "lower|less energy|below|smaller energy|beneath",
+                  "reactant*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "reactant*",
+                  "higher|more energy|above|greater energy",
+                  "product*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "a curve that rises to a peak above both levels, with activation energy shown from reactants to peak",
+            "hint": "Describe the shape of the curve and where the activation energy is.",
+            "any": [
+              {
+                "terms": [
+                  "activation energy|activation energies|ea",
+                  "reactant*",
+                  "peak|top|maximum|highest point|hump"
+                ],
+                "ordered": true
+              },
+              [
+                "curve|line|it",
+                "peak|hump|rises|goes up|maximum",
+                "above|higher than|both"
+              ]
+            ]
+          },
+          {
+            "text": "overall energy change shown as an upward arrow from reactants to products (energy taken in)",
+            "hint": "How is the overall energy change shown?",
+            "any": [
+              [
+                "energy change|arrow|energy taken in|energy absorbed",
+                "up|upward*|upwards|points up|pointing up"
+              ],
+              {
+                "terms": [
+                  "energy change|arrow",
+                  "from",
+                  "reactant*",
+                  "to",
+                  "product*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The reactants (CaCO₃) are at a lower energy level and the products (CaO + CO₂) are higher. The curve rises to a peak above both levels, with the activation energy shown from the reactants to the peak. The overall energy change is an upward arrow from the reactants to the products, because energy is taken in.",
+        "tests": [
+          {
+            "answer": "The products are higher than the reactants. The curve rises to a peak and the activation energy goes from the reactants to the peak. The energy change arrow points up.",
+            "expect": 3
+          },
+          {
+            "answer": "The products are higher than the reactants.",
+            "expect": 1
+          },
+          {
+            "answer": "It is a curve.",
+            "expect": 0
+          },
+          {
+            "answer": "The products are lower than the reactants. The energy change arrow points up.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c5-reaction-profiles-q23",
@@ -648,7 +1010,63 @@
         "1 mark: the reaction is exothermic and releases energy",
         "1 mark: this energy gives more reactant particles enough energy to overcome the activation energy, so the reaction keeps going"
       ],
-      "explanation": "The spark only supplies the activation energy at the start. The energy released by the reaction then supplies the activation energy for more particles."
+      "explanation": "The spark only supplies the activation energy at the start. The energy released by the reaction then supplies the activation energy for more particles.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the reaction is exothermic and releases energy",
+            "hint": "What type of reaction is combustion?",
+            "any": [
+              [
+                "exothermic"
+              ],
+              [
+                "releas*|give* out|given out|giv* off|produc*",
+                "energy|heat"
+              ]
+            ],
+            "reject": [
+              [
+                "endothermic"
+              ]
+            ]
+          },
+          {
+            "text": "this energy gives more reactant particles enough energy to overcome the activation energy, so the reaction keeps going",
+            "hint": "What does the released energy do for the rest of the fuel?",
+            "any": [
+              {
+                "terms": [
+                  "energy|heat",
+                  "releas*|given out|produc*|give* out",
+                  "activation energy|activation energies|ea"
+                ],
+                "ordered": true
+              },
+              [
+                "activation energy|activation energies|ea",
+                "more|other|further|rest|remaining|next|new|neighbouring",
+                "particle*|molecule*|reactant*|fuel"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Combustion is exothermic and releases energy. This energy gives more reactant particles enough energy to overcome the activation energy, so the reaction keeps going.",
+        "tests": [
+          {
+            "answer": "It is exothermic. The energy released provides the activation energy for more particles.",
+            "expect": 2
+          },
+          {
+            "answer": "It is exothermic so it releases energy.",
+            "expect": 1
+          },
+          {
+            "answer": "The fuel keeps burning because it is hot.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-reaction-profiles-q24",
@@ -691,7 +1109,65 @@
         "1 mark: P",
         "1 mark: it is exothermic (releases energy) and has a low activation energy so it starts easily at room temperature; Q needs too much energy to start and R is endothermic"
       ],
-      "explanation": "A hand warmer must release energy, which rules out R. Q releases a similar amount of energy to P but has a very high activation energy, so it would not start without heating."
+      "explanation": "A hand warmer must release energy, which rules out R. Q releases a similar amount of energy to P but has a very high activation energy, so it would not start without heating.",
+      "rubric": {
+        "points": [
+          {
+            "text": "P",
+            "hint": "Choose one reaction.",
+            "any": [
+              [
+                "p"
+              ]
+            ],
+            "reject": [
+              [
+                "q would be best|r would be best|q is the best|r is the best|q is best|r is best|use q|use r|choose q|choose r|reaction q is best|reaction r is best|q best|r best"
+              ]
+            ]
+          },
+          {
+            "text": "it is exothermic (releases energy) and has a low activation energy so it starts easily; Q needs too much energy to start and R is endothermic",
+            "hint": "Use both columns of the table in your reason.",
+            "any": [
+              [
+                "exothermic|releases energy|gives out energy|negative|releases heat",
+                "low*|small*|less|only 20",
+                "activation energy|activation energies|ea|energy to start"
+              ],
+              [
+                "q",
+                "high|too much|large|200",
+                "activation energy|activation energies|ea|energy to start"
+              ],
+              [
+                "exothermic|releases energy|gives out energy|releases heat",
+                "little|small amount|not much|low",
+                "energy to start|to start|start*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Reaction P, because it is exothermic and has a low activation energy, so it starts easily at room temperature. Q needs too much energy to start and R is endothermic.",
+        "tests": [
+          {
+            "answer": "P because it is exothermic and has a low activation energy.",
+            "expect": 2
+          },
+          {
+            "answer": "P",
+            "expect": 1
+          },
+          {
+            "answer": "Q because it releases the most energy.",
+            "expect": 0
+          },
+          {
+            "answer": "R because it has a low activation energy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-reaction-profiles-q25",
@@ -706,7 +1182,161 @@
         "Level 2 (3 to 4 marks): describes both profiles with some correct features, with some explanation of energy changes.",
         "Level 1 (1 to 2 marks): simple statements about one or both profiles, for example products lower for exothermic."
       ],
-      "explanation": "The key difference is the position of the products relative to the reactants. Both profiles share the same axes and both show an activation energy, which explains why both types of reaction may need energy to start."
+      "explanation": "The key difference is the position of the products relative to the reactants. Both profiles share the same axes and both show an activation energy, which explains why both types of reaction may need energy to start.",
+      "rubric": {
+        "points": [
+          {
+            "text": "both profiles have energy on the y-axis and progress of reaction on the x-axis",
+            "hint": "What are the axes?",
+            "any": [
+              [
+                "energy",
+                "progress|axis|axes"
+              ]
+            ]
+          },
+          {
+            "text": "activation energy is shown in both, from the reactant level to the peak",
+            "hint": "What feature do both profiles share?",
+            "any": [
+              [
+                "activation energy|activation energies|ea",
+                "both|each|peak|reactant*"
+              ]
+            ]
+          },
+          {
+            "text": "activation energy is the minimum energy particles need to react",
+            "hint": "What is activation energy?",
+            "any": [
+              [
+                "minimum|least",
+                "energy",
+                "react*|collid*"
+              ]
+            ]
+          },
+          {
+            "text": "exothermic: products lower than reactants",
+            "hint": "Where are the products in an exothermic profile?",
+            "any": [
+              [
+                "exothermic",
+                "product*",
+                "lower|below|less energy|beneath"
+              ]
+            ],
+            "reject": [
+              [
+                "exothermic the products are higher|exothermic reaction the products are higher|exothermic products are higher|exothermic reactions the products are higher"
+              ]
+            ]
+          },
+          {
+            "text": "exothermic: arrow points down; energy transferred to the surroundings, so the temperature of the surroundings increases",
+            "hint": "What does the exothermic profile show about energy transfer?",
+            "any": [
+              [
+                "exothermic",
+                "surround*|downward*|down|temperature increas*|temperature rise*|warm*|hotter"
+              ]
+            ]
+          },
+          {
+            "text": "endothermic: products higher than reactants",
+            "hint": "Where are the products in an endothermic profile?",
+            "any": [
+              [
+                "endothermic",
+                "product*",
+                "higher|above|more energy|greater energy"
+              ]
+            ],
+            "reject": [
+              [
+                "endothermic the products are lower|endothermic reaction the products are lower|endothermic products are lower|endothermic reactions the products are lower"
+              ]
+            ]
+          },
+          {
+            "text": "endothermic: arrow points up; energy taken in from the surroundings, so the temperature of the surroundings decreases",
+            "hint": "What does the endothermic profile show about energy transfer?",
+            "any": [
+              [
+                "endothermic",
+                "surround*|upward*|up|temperature decreas*|temperature fall*|cool*|colder"
+              ]
+            ]
+          },
+          {
+            "text": "the height of the peak does not decide whether a reaction is exothermic or endothermic",
+            "hint": "Does the peak height tell you the type of reaction?",
+            "any": [
+              [
+                "height|size|peak|activation energy",
+                "not|doesnt|does not|no",
+                "decide|determine|affect|tell|show*|whether"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Both profiles have energy on the y-axis and progress of reaction on the x-axis, and both show a curve rising to a peak. In both, the activation energy is shown from the reactants to the peak; it is the minimum energy particles need to react. In an exothermic profile the products are lower than the reactants, so the overall energy change arrow points down, because energy is transferred to the surroundings and their temperature increases. In an endothermic profile the products are higher than the reactants, so the arrow points up, because energy is taken in from the surroundings and their temperature decreases.",
+        "tests": [
+          {
+            "answer": "Both have activation energy shown from the reactants to the peak. In an exothermic reaction the products are lower than the reactants because energy is given to the surroundings. In an endothermic reaction the products are higher than the reactants because energy is taken in from the surroundings.",
+            "expect": 6
+          },
+          {
+            "answer": "In exothermic the products are lower than the reactants. In endothermic the products are higher.",
+            "expect": 2
+          },
+          {
+            "answer": "They are both curves.",
+            "expect": 0
+          },
+          {
+            "answer": "In exothermic the products are higher than the reactants. In endothermic the products are lower than the reactants.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-reaction-profiles-q26",
@@ -720,7 +1350,143 @@
         "Level 2 (3 to 4 marks): clear explanation linking activation energy to both the lack of reaction at room temperature and the effect of the spark, with the role of the energy released.",
         "Level 1 (1 to 2 marks): simple statements, for example the spark provides energy, with limited explanation."
       ],
-      "explanation": "The mixture is stable at room temperature because collisions do not have enough energy to reach the activation energy. The spark starts the reaction, and the large amount of energy released supplies the activation energy for the rest of the mixture."
+      "explanation": "The mixture is stable at room temperature because collisions do not have enough energy to reach the activation energy. The spark starts the reaction, and the large amount of energy released supplies the activation energy for the rest of the mixture.",
+      "rubric": {
+        "points": [
+          {
+            "text": "at room temperature particles collide but very few collisions have energy greater than or equal to the activation energy",
+            "hint": "Why is there no reaction at room temperature?",
+            "any": [
+              [
+                "not enough|dont have enough|do not have enough|doesnt have enough|does not have enough|insufficient|few|too little|less than|lack|not have enough|dont reach|do not reach",
+                "energy|activation energy|activation energies|ea"
+              ]
+            ]
+          },
+          {
+            "text": "the activation energy is high",
+            "hint": "What can you say about the size of the activation energy?",
+            "any": [
+              [
+                "activation energy|activation energies|ea",
+                "high|large|big"
+              ]
+            ]
+          },
+          {
+            "text": "the spark gives some particles enough energy to overcome the activation energy, so they react",
+            "hint": "What does the spark do?",
+            "any": [
+              [
+                "spark",
+                "activation energy|activation energies|ea|enough energy|overcome"
+              ]
+            ]
+          },
+          {
+            "text": "the reaction is exothermic and releases a large amount of energy",
+            "hint": "What happens to energy once the reaction starts?",
+            "any": [
+              [
+                "releas*|give* out|given out|giv* off",
+                "energy|heat"
+              ],
+              [
+                "exothermic",
+                "energy|releas*|large|lot|heat"
+              ]
+            ]
+          },
+          {
+            "text": "this energy gives more particles enough energy to react, so the reaction spreads very quickly (explosion)",
+            "hint": "How does the reaction spread through the mixture?",
+            "any": [
+              {
+                "terms": [
+                  "energy|heat",
+                  "releas*|given out|produc*|give* out",
+                  "activation energy|activation energies|ea|enough energy|more particles|other particles|rest"
+                ],
+                "ordered": true
+              },
+              [
+                "activation energy|activation energies|ea|enough energy",
+                "more|other|rest|remaining|further|neighbouring|surrounding|next"
+              ]
+            ]
+          },
+          {
+            "text": "on a reaction profile, the products are much lower than the reactants and the peak is well above the reactants",
+            "hint": "Describe the reaction profile.",
+            "any": [
+              {
+                "terms": [
+                  "product*",
+                  "lower|less energy|below|smaller energy|beneath",
+                  "reactant*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "reactant*",
+                  "higher|more energy|above|greater energy",
+                  "product*"
+                ],
+                "ordered": true
+              },
+              [
+                "peak|hump",
+                "high|above|well above"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "At room temperature the particles collide, but very few collisions have energy greater than or equal to the activation energy, because the activation energy is high, so there is no noticeable reaction. The spark gives some particles enough energy to overcome the activation energy, so they react. The reaction is exothermic and releases a large amount of energy. This energy gives more particles enough energy to overcome the activation energy, so the reaction spreads very quickly and the mixture explodes. On a reaction profile the products are much lower than the reactants.",
+        "tests": [
+          {
+            "answer": "At room temperature the collisions do not have enough energy to overcome the activation energy. The spark gives particles enough energy to overcome the activation energy. The reaction is exothermic, so the energy released gives more particles the activation energy.",
+            "expect": 4
+          },
+          {
+            "answer": "The spark provides the activation energy.",
+            "expect": 1
+          },
+          {
+            "answer": "Hydrogen is explosive.",
+            "expect": 0
+          },
+          {
+            "answer": "The spark gives particles enough energy to overcome the activation energy. The reaction releases a lot of energy.",
+            "expect": 2
+          }
+        ]
+      }
     }
   ]
 }

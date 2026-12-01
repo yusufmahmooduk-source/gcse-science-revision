@@ -535,7 +535,79 @@
         "1 mark: if the resultant force on an object is zero",
         "1 mark: a stationary object stays stationary and a moving object continues at the same speed and in the same direction"
       ],
-      "explanation": "Both parts are needed for full marks."
+      "explanation": "Both parts are needed for full marks.",
+      "rubric": {
+        "points": [
+          {
+            "text": "If the resultant force on an object is zero",
+            "hint": "State the condition about the forces on the object.",
+            "any": [
+              [
+                "resultant|net|overall",
+                "zero|0 n|0"
+              ],
+              [
+                "forces",
+                "balanced"
+              ],
+              [
+                "no",
+                "resultant|net|unbalanced"
+              ]
+            ]
+          },
+          {
+            "text": "A stationary object stays stationary and a moving object continues at the same speed and in the same direction",
+            "hint": "Say what happens to an object at rest AND to a moving object.",
+            "any": [
+              [
+                "stationary|at rest|still|not moving",
+                "stay*|remain*|continue*",
+                "moving",
+                "same|constant|steady",
+                "speed|velocity",
+                "direction|straight line"
+              ],
+              [
+                "stationary|at rest|still",
+                "stay*|remain*",
+                "moving",
+                "constant|same|steady|uniform",
+                "velocity|motion"
+              ]
+            ],
+            "reject": [
+              [
+                "slow* down|stop*",
+                "moving object|moving objects"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "If the resultant force on an object is zero, a stationary object stays stationary and a moving object continues to move at the same speed and in the same direction.",
+        "tests": [
+          {
+            "answer": "If the resultant force on an object is zero, a stationary object stays stationary and a moving object continues to move at the same speed and in the same direction.",
+            "expect": 2
+          },
+          {
+            "answer": "If the resultant force is zero, an object at rest stays at rest and a moving object carries on at a constant velocity.",
+            "expect": 2
+          },
+          {
+            "answer": "If the resultant force on an object is zero it stays still.",
+            "expect": 1
+          },
+          {
+            "answer": "Every action has an equal and opposite reaction.",
+            "expect": 0
+          },
+          {
+            "answer": "Force equals mass times acceleration.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-first-law-q18",
@@ -552,7 +624,44 @@
       "markScheme": [
         "1 mark: air resistance / drag / friction"
       ],
-      "explanation": "Resistive forces oppose motion."
+      "explanation": "Resistive forces oppose motion.",
+      "rubric": {
+        "points": [
+          {
+            "text": "air resistance / drag / friction",
+            "hint": "Name a force that opposes the motion.",
+            "any": [
+              [
+                "air resistance|drag|friction*|air friction|rolling resistance"
+              ]
+            ]
+          }
+        ],
+        "firstN": 1,
+        "modelAnswer": "Air resistance",
+        "tests": [
+          {
+            "answer": "Air resistance",
+            "expect": 1
+          },
+          {
+            "answer": "friction",
+            "expect": 1
+          },
+          {
+            "answer": "drag",
+            "expect": 1
+          },
+          {
+            "answer": "weight",
+            "expect": 0
+          },
+          {
+            "answer": "driving force",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-first-law-q19",
@@ -568,7 +677,51 @@
       "markScheme": [
         "1 mark: a resultant force / unbalanced force"
       ],
-      "explanation": "Newton's First Law: velocity only changes if there is a resultant force."
+      "explanation": "Newton's First Law: velocity only changes if there is a resultant force.",
+      "rubric": {
+        "points": [
+          {
+            "text": "a resultant force / unbalanced force",
+            "hint": "Name the type of force needed.",
+            "any": [
+              [
+                "resultant|unbalanced|net"
+              ],
+              [
+                "forces",
+                "not balanced|unequal"
+              ]
+            ],
+            "reject": [
+              [
+                "balanced forces"
+              ],
+              [
+                "no resultant|zero resultant"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A resultant (unbalanced) force.",
+        "tests": [
+          {
+            "answer": "A resultant (unbalanced) force.",
+            "expect": 1
+          },
+          {
+            "answer": "an unbalanced force",
+            "expect": 1
+          },
+          {
+            "answer": "A force",
+            "expect": 0
+          },
+          {
+            "answer": "balanced forces",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-first-law-q20",
@@ -589,6 +742,67 @@
       "explanation": "Constant speed does not mean constant velocity; a change of direction needs a resultant force.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"currentColor\"/></marker></defs><circle cx=\"200\" cy=\"150\" r=\"60\" fill=\"#86efac\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"200\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"6 5\"/><text x=\"200\" y=\"154\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">roundabout</text><rect x=\"296\" y=\"130\" width=\"18\" height=\"36\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\" rx=\"3\"/><line x1=\"305\" y1=\"168\" x2=\"305\" y2=\"218\" stroke=\"currentColor\" stroke-width=\"2.5\" marker-end=\"url(#ar)\"/><text x=\"318\" y=\"205\" font-size=\"12\" fill=\"currentColor\">10 m/s</text><rect x=\"182\" y=\"32\" width=\"36\" height=\"18\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\" rx=\"3\"/><line x1=\"220\" y1=\"41\" x2=\"270\" y2=\"41\" stroke=\"currentColor\" stroke-width=\"2.5\" marker-end=\"url(#ar)\"/><text x=\"262\" y=\"30\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"start\">10 m/s</text><text x=\"285\" y=\"152\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">car</text><text x=\"170\" y=\"30\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">car</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "The direction of motion changes, so the velocity changes",
+            "hint": "Think about what is changing as the car goes round the roundabout, and what that means for velocity.",
+            "any": [
+              [
+                "direction",
+                "chang*|turn*|different"
+              ],
+              [
+                "velocity",
+                "chang*|not constant"
+              ]
+            ],
+            "reject": [
+              [
+                "constant velocity|velocity is constant|velocity stays the same|velocity is the same|same velocity"
+              ]
+            ]
+          },
+          {
+            "text": "A change in velocity requires a resultant force (Newton's First Law)",
+            "hint": "Link the change you described to the law about forces and motion.",
+            "any": [
+              [
+                "velocity|direction|motion",
+                "chang*",
+                "resultant|unbalanced|net"
+              ],
+              [
+                "resultant|unbalanced|net",
+                "need*|requir*|cause*|must|only"
+              ],
+              [
+                "first law",
+                "resultant|unbalanced|force"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The direction of the car keeps changing, so its velocity changes even though its speed is constant. A change in velocity needs a resultant force, by Newton's First Law.",
+        "tests": [
+          {
+            "answer": "The direction of the car keeps changing, so its velocity changes even though its speed is constant. A change in velocity needs a resultant force, by Newton's First Law.",
+            "expect": 2
+          },
+          {
+            "answer": "The car is changing direction so its velocity is changing.",
+            "expect": 1
+          },
+          {
+            "answer": "It is moving at a constant speed so the forces are balanced.",
+            "expect": 0
+          },
+          {
+            "answer": "Because it is moving.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -608,7 +822,62 @@
         "1 mark: friction / air resistance still act (no forward force)",
         "1 mark: so there is a resultant force opposite to the motion, which causes deceleration"
       ],
-      "explanation": "Without the forward force, the resistive forces are unbalanced."
+      "explanation": "Without the forward force, the resistive forces are unbalanced.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Friction / air resistance still act (no forward force)",
+            "hint": "Name the forces that still act on her.",
+            "any": [
+              [
+                "friction|air resistance|drag|resistive"
+              ]
+            ]
+          },
+          {
+            "text": "So there is a resultant force opposite to the motion, which causes deceleration",
+            "hint": "Say what the overall force is now and which way it acts.",
+            "any": [
+              [
+                "resultant|net|unbalanced|overall",
+                "backward*|opposite|opposes|against"
+              ],
+              [
+                "no forward force|no driving force|no longer pedalling|forces are unbalanced|not balanced",
+                "decelerat*|slow*"
+              ],
+              [
+                "resultant|net|unbalanced",
+                "decelerat*"
+              ]
+            ],
+            "reject": [
+              [
+                "forward resultant|resultant force forward*|resultant forward*|resultant force acting forward*|resultant force is forward*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Friction and air resistance still act on her but there is no forward force, so there is a resultant force acting backwards, opposite to her motion, which makes her decelerate.",
+        "tests": [
+          {
+            "answer": "Friction and air resistance still act on her but there is no forward force, so there is a resultant force acting backwards, opposite to her motion, which makes her decelerate.",
+            "expect": 2
+          },
+          {
+            "answer": "Air resistance acts on her.",
+            "expect": 1
+          },
+          {
+            "answer": "She runs out of energy.",
+            "expect": 0
+          },
+          {
+            "answer": "Because she stops pedalling.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-first-law-q22",
@@ -632,6 +901,74 @@
       "explanation": "Moving at a constant velocity upwards needs no resultant force, only balanced forces.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 420 310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"currentColor\"/></marker></defs><rect x=\"130\" y=\"20\" width=\"140\" height=\"260\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"20\" x2=\"200\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"208\" y=\"60\" font-size=\"12\" fill=\"currentColor\">cable</text><rect x=\"150\" y=\"110\" width=\"100\" height=\"90\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\" rx=\"2\"/><text x=\"200\" y=\"160\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">lift</text><line x1=\"300\" y1=\"180\" x2=\"300\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"2.5\" marker-end=\"url(#ar)\"/><text x=\"310\" y=\"140\" font-size=\"12\" fill=\"currentColor\">direction</text><text x=\"310\" y=\"155\" font-size=\"12\" fill=\"currentColor\">of motion</text><text x=\"140\" y=\"295\" font-size=\"12\" fill=\"currentColor\">lift shaft</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Weight acts downwards and tension in the cable acts upwards",
+            "hint": "Name the two forces and give their directions.",
+            "any": [
+              [
+                "weight|gravit*",
+                "down*",
+                "tension|cable|upward force|lift force",
+                "up*"
+              ]
+            ]
+          },
+          {
+            "text": "The lift moves at constant velocity",
+            "hint": "Describe the motion of the lift.",
+            "any": [
+              [
+                "constant|steady|same|uniform",
+                "velocity|speed"
+              ]
+            ]
+          },
+          {
+            "text": "So the resultant force is zero and tension = weight",
+            "hint": "Compare the sizes of the two forces.",
+            "any": [
+              [
+                "resultant|net|overall",
+                "zero|0"
+              ],
+              [
+                "tension|upward force|forces",
+                "equal*|same|balanced"
+              ],
+              [
+                "balanced"
+              ]
+            ],
+            "reject": [
+              [
+                "tension",
+                "greater|bigger|larger|more than"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Weight acts downwards and the tension in the cable acts upwards. The lift moves at a constant velocity, so the resultant force is zero and the tension is equal to the weight.",
+        "tests": [
+          {
+            "answer": "Weight acts downwards and the tension in the cable acts upwards. The lift moves at a constant velocity, so the resultant force is zero and the tension is equal to the weight.",
+            "expect": 3
+          },
+          {
+            "answer": "Weight acts down and tension acts up. The tension is bigger than the weight because it is going up.",
+            "expect": 1
+          },
+          {
+            "answer": "The forces are balanced.",
+            "expect": 1
+          },
+          {
+            "answer": "The lift is going up so the upward force is bigger.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -652,7 +989,64 @@
         "1 mark: because of inertia, passengers tend to continue moving forwards at the original speed",
         "1 mark: the seat belt provides the force needed to slow them down with the car (stopping them hitting the windscreen)"
       ],
-      "explanation": "Inertia is the tendency to continue in uniform motion; a force is needed to change the passenger's velocity."
+      "explanation": "Inertia is the tendency to continue in uniform motion; a force is needed to change the passenger's velocity.",
+      "rubric": {
+        "points": [
+          {
+            "text": "In a crash or sudden stop, the car slows down quickly",
+            "hint": "Describe what happens to the car.",
+            "any": [
+              [
+                "crash*|collision|collid*|brak*|stop*|decelerat*",
+                "car|suddenly|quickly"
+              ]
+            ]
+          },
+          {
+            "text": "Because of inertia, passengers tend to continue moving forwards at the original speed",
+            "hint": "Use inertia to say what the passengers' bodies tend to do.",
+            "any": [
+              [
+                "continu*|keep*|carry on|stay*|remain*|tend*",
+                "moving|motion|forward*|same speed|same velocity|original speed"
+              ]
+            ]
+          },
+          {
+            "text": "The seat belt provides the force needed to slow them down with the car",
+            "hint": "Say what the seat belt does in terms of forces.",
+            "any": [
+              [
+                "seat belt|seatbelt|belt",
+                "force"
+              ],
+              [
+                "seat belt|seatbelt|belt",
+                "slow*|decelerat*|stop*|hold*|restrain*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In a crash or sudden stop, the car slows down very quickly. Because of inertia, the passengers tend to continue moving forwards at the original speed. The seat belt provides the force needed to slow them down with the car, so they do not hit the windscreen.",
+        "tests": [
+          {
+            "answer": "In a crash or sudden stop, the car slows down very quickly. Because of inertia, the passengers tend to continue moving forwards at the original speed. The seat belt provides the force needed to slow them down with the car, so they do not hit the windscreen.",
+            "expect": 3
+          },
+          {
+            "answer": "When the car stops suddenly the passengers keep moving forwards.",
+            "expect": 2
+          },
+          {
+            "answer": "They keep you safe.",
+            "expect": 0
+          },
+          {
+            "answer": "Inertia.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-first-law-q24",
@@ -669,7 +1063,39 @@
       "markScheme": [
         "1 mark: zero / 0 N"
       ],
-      "explanation": "Constant velocity means the forces are balanced (Newton's First Law)."
+      "explanation": "Constant velocity means the forces are balanced (Newton's First Law).",
+      "rubric": {
+        "points": [
+          {
+            "text": "zero / 0 N",
+            "hint": "Constant velocity tells you about the forces.",
+            "any": [
+              [
+                "zero|0|0 n|nothing"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Zero (0 N)",
+        "tests": [
+          {
+            "answer": "Zero (0 N)",
+            "expect": 1
+          },
+          {
+            "answer": "0 N",
+            "expect": 1
+          },
+          {
+            "answer": "the push force",
+            "expect": 0
+          },
+          {
+            "answer": "10 N forwards",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-first-law-q25",
@@ -693,6 +1119,120 @@
       "explanation": "The key link is: resultant force ≠ 0 gives a change in velocity; resultant force = 0 gives constant velocity.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 460 320\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M82.3 20V265M94.7 20V265M107 20V265M119.3 20V265M144 20V265M156.3 20V265M168.7 20V265M181 20V265M205.7 20V265M218 20V265M230.3 20V265M242.7 20V265M267.3 20V265M279.7 20V265M292 20V265M304.3 20V265M329 20V265M341.3 20V265M353.7 20V265M366 20V265M390.7 20V265M403 20V265M415.3 20V265M427.7 20V265M70 252.8H440M70 240.5H440M70 228.3H440M70 216H440M70 191.5H440M70 179.3H440M70 167H440M70 154.8H440M70 130.3H440M70 118H440M70 105.8H440M70 93.5H440M70 69H440M70 56.8H440M70 44.5H440M70 32.3H440\" stroke=\"currentColor\" stroke-opacity=\"0.18\" stroke-width=\"0.8\" fill=\"none\"/><path d=\"M70 20V265M131.7 20V265M193.3 20V265M255 20V265M316.7 20V265M378.3 20V265M440 20V265M70 265H440M70 203.8H440M70 142.5H440M70 81.3H440M70 20H440\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"70\" y1=\"265\" x2=\"440\" y2=\"265\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"20\" x2=\"70\" y2=\"265\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">0</text><text x=\"131.66666666666666\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">5</text><text x=\"193.33333333333331\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">10</text><text x=\"255\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">15</text><text x=\"316.66666666666663\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">20</text><text x=\"378.33333333333337\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">25</text><text x=\"440\" y=\"282\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">30</text><text x=\"64\" y=\"269\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">0</text><text x=\"64\" y=\"207.75\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">5</text><text x=\"64\" y=\"146.5\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">10</text><text x=\"64\" y=\"85.25\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">15</text><text x=\"64\" y=\"24\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">20</text><text x=\"255\" y=\"308\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Time in s</text><text x=\"16\" y=\"142.5\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" transform=\"rotate(-90 16 142.5)\">Velocity in m/s</text><polyline points=\"70,265 131.7,265 131.7,265 147.1,198.8 162.5,152.4 177.9,120 193.3,97.3 208.8,81.5 224.2,70.4 239.6,62.6 255,57.2 270.4,53.4 285.8,50.7 301.3,48.8 316.7,47.5 440,44.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"100.83333333333333\" y=\"240.5\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"187.16666666666666\" y=\"154.75\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">B</text><text x=\"378.33333333333337\" y=\"69\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">C</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "At rest, the resultant force is zero, so it stays at rest",
+            "hint": "Describe the forces when the car is not moving.",
+            "any": [
+              [
+                "rest|stationary|not moving|still",
+                "resultant|net|balanced|zero"
+              ]
+            ]
+          },
+          {
+            "text": "To start moving, the driving force must be larger than the resistive forces",
+            "hint": "Compare the driving force with the resistive forces as the car speeds up.",
+            "any": [
+              {
+                "terms": [
+                  "driving force|forward force|thrust",
+                  "greater|larger|bigger|more",
+                  "resist*|friction|air resistance|drag|backward"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "The car accelerates while there is a forward resultant force",
+            "hint": "Link the resultant force to the change in motion.",
+            "any": [
+              [
+                "accelerat*|speed* up|velocity increases",
+                "resultant|net|unbalanced"
+              ]
+            ]
+          },
+          {
+            "text": "As speed increases, air resistance increases",
+            "hint": "Think about how the resistive forces change with speed.",
+            "any": [
+              {
+                "terms": [
+                  "air resistance|drag|resistive force*|friction",
+                  "increas*|bigger|larger|greater"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Eventually driving force = resistive forces; resultant force is zero",
+            "hint": "What happens to the forces in the section where the line is flat?",
+            "any": [
+              [
+                "driving force|forward force|forces",
+                "equal*|balanced|same"
+              ],
+              [
+                "resultant|net",
+                "zero|0"
+              ]
+            ]
+          },
+          {
+            "text": "The car then travels at a constant velocity (Newton's First Law)",
+            "hint": "Describe the motion when the forces are balanced.",
+            "any": [
+              [
+                "constant|steady|same",
+                "velocity|speed"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "In section A the car is at rest, so the resultant force is zero. To start moving the driving force must be greater than the resistive forces, so there is a forward resultant force and the car accelerates. As the speed increases, the air resistance increases. Eventually the driving force equals the resistive forces, so the resultant force is zero. This means the car travels at a constant velocity, as Newton's First Law says.",
+        "tests": [
+          {
+            "answer": "In section A the car is at rest, so the resultant force is zero. To start moving the driving force must be greater than the resistive forces, so there is a forward resultant force and the car accelerates. As the speed increases, the air resistance increases. Eventually the driving force equals the resistive forces, so the resultant force is zero. This means the car travels at a constant velocity, as Newton's First Law says.",
+            "expect": 4
+          },
+          {
+            "answer": "The driving force is bigger than air resistance. Then the forces are balanced.",
+            "expect": 2
+          },
+          {
+            "answer": "The car goes faster then stays at a constant speed.",
+            "expect": 1
+          },
+          {
+            "answer": "The car moves along the road.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -714,7 +1254,114 @@
         "Level 1 (1 to 2 marks): identifies one error",
         "0 marks: no relevant content"
       ],
-      "explanation": "A common misconception is that motion needs a force; in fact a change of motion needs a resultant force."
+      "explanation": "A common misconception is that motion needs a force; in fact a change of motion needs a resultant force.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The statement is incorrect",
+            "hint": "Give your overall judgement of the statement.",
+            "any": [
+              [
+                "wrong|incorrect|not correct|not right|not true|false|disagree|misconception"
+              ]
+            ],
+            "reject": [
+              [
+                "student is right|student is correct|statement is correct|statement is right|agree with"
+              ]
+            ]
+          },
+          {
+            "text": "With zero resultant force, a moving object keeps moving at the same speed and direction",
+            "hint": "Say what Newton's First Law says happens to a moving object with no resultant force.",
+            "any": [
+              [
+                "no force*|zero|balanced|no resultant",
+                "continu*|keep*|carry on|stay*|remain*",
+                "moving|motion|same speed|same velocity|constant velocity|constant speed"
+              ]
+            ]
+          },
+          {
+            "text": "Objects on Earth slow down because friction and air resistance act",
+            "hint": "Explain why everyday objects do slow down.",
+            "any": [
+              [
+                "friction|air resistance|drag|resistive",
+                "slow*|stop*|decelerat*|backward*|resultant"
+              ]
+            ]
+          },
+          {
+            "text": "To keep moving at constant speed the forward force must equal (not exceed) the backward forces",
+            "hint": "Compare the forward and backward forces needed for steady motion.",
+            "any": [
+              [
+                "forward|driving",
+                "equal*|same|balance*"
+              ]
+            ]
+          },
+          {
+            "text": "A forward force bigger than the backward forces would make the object accelerate",
+            "hint": "What would a bigger forward force actually do?",
+            "any": [
+              [
+                "bigger|greater|larger|more",
+                "accelerat*|speed* up"
+              ]
+            ]
+          },
+          {
+            "text": "Example: a spacecraft in deep space keeps moving with engines off",
+            "hint": "Give an example where there is no resistance.",
+            "any": [
+              [
+                "space*|vacuum|ice|puck"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The student's statement is incorrect. Newton's First Law says that if there is no resultant force, a moving object keeps moving at the same speed and in the same direction. Objects on Earth slow down because friction and air resistance act on them, giving a backward resultant force. To keep moving at a constant speed, the forward force only needs to equal the backward forces. A forward force bigger than the backward forces would make the object accelerate. For example, a spacecraft in deep space keeps moving with its engines off.",
+        "tests": [
+          {
+            "answer": "The student's statement is incorrect. Newton's First Law says that if there is no resultant force, a moving object keeps moving at the same speed and in the same direction. Objects on Earth slow down because friction and air resistance act on them, giving a backward resultant force. To keep moving at a constant speed, the forward force only needs to equal the backward forces. A forward force bigger than the backward forces would make the object accelerate. For example, a spacecraft in deep space keeps moving with its engines off.",
+            "expect": 4
+          },
+          {
+            "answer": "The student is wrong. It slows down because of friction.",
+            "expect": 2
+          },
+          {
+            "answer": "The student is correct because things always stop.",
+            "expect": 0
+          },
+          {
+            "answer": "The student is wrong.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-first-law-q27",
@@ -738,7 +1385,146 @@
         "Level 1 (1 to 2 marks): simple statements about the motion or forces",
         "0 marks: no relevant content"
       ],
-      "explanation": "This links forces on the bus (First Law) with the inertia of passengers (Higher)."
+      "explanation": "This links forces on the bus (First Law) with the inertia of passengers (Higher).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Accelerating: driving force greater than resistive forces; forward resultant force",
+            "hint": "Compare the forces on the bus as it pulls away.",
+            "any": [
+              {
+                "terms": [
+                  "driving force|forward force|engine force|thrust",
+                  "greater|larger|bigger|more",
+                  "resist*|friction|air resistance|drag|backward"
+                ],
+                "ordered": true
+              },
+              [
+                "resultant|net|unbalanced",
+                "forward*"
+              ]
+            ]
+          },
+          {
+            "text": "Passengers tend to stay at rest (inertia), so they seem to fall backwards",
+            "hint": "What do the passengers feel as the bus accelerates?",
+            "any": [
+              [
+                "passenger*|they|people|bodies|body",
+                "fall* back*|lurch* back*|thrown back*|mov* back*|jolt* back*|pushed back*|lean* back*|go* back*|stay* at rest|remain* at rest|stay* still|stay* where|stay* behind"
+              ]
+            ]
+          },
+          {
+            "text": "Constant speed: driving force = resistive forces; resultant force zero",
+            "hint": "Compare the forces while the bus travels at a steady speed.",
+            "any": [
+              [
+                "driving force|forward force|forces",
+                "equal*|balanced|same"
+              ],
+              [
+                "resultant|net",
+                "zero|0"
+              ]
+            ]
+          },
+          {
+            "text": "Passengers also move at constant velocity and need no resultant force, so they can stand easily",
+            "hint": "What do the passengers experience at constant speed?",
+            "any": [
+              [
+                "passenger*|they|people",
+                "easily|comfortabl*|normal*|no force|steady|balanced|nothing|same velocity|constant velocity|same speed|don't feel|do not feel|dont feel"
+              ]
+            ]
+          },
+          {
+            "text": "Braking: braking force gives a large backward resultant force; the bus decelerates",
+            "hint": "Describe the forces when the driver brakes.",
+            "any": [
+              [
+                "brak*",
+                "resultant|net|unbalanced|decelerat*|backward*|slow*"
+              ]
+            ]
+          },
+          {
+            "text": "Passengers tend to continue moving forwards at the original speed (inertia), so they lurch forwards",
+            "hint": "What do the passengers do when the bus brakes?",
+            "any": [
+              [
+                "passenger*|they|people|bodies|body",
+                "lurch* forward*|fall* forward*|thrown forward*|jolt* forward*|mov* forward*|go* forward*|pushed forward*|flung forward*|lean* forward*|keep* moving|continu* moving|carry on moving|continu* to move|keep* going|continu* forward*"
+              ]
+            ]
+          },
+          {
+            "text": "A force from handrails or seats is needed to slow the passengers down",
+            "hint": "What provides the force to change the passengers' motion?",
+            "any": [
+              [
+                "handrail*|rail*|pole*|seat*|hold*|grab*|floor|strap*",
+                "force|slow*|stop*|push*"
+              ]
+            ]
+          },
+          {
+            "text": "Inertia: tendency of objects to continue in their state of rest or uniform motion",
+            "hint": "Use the idea of inertia clearly.",
+            "any": [
+              [
+                "inertia"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "When the bus accelerates, the driving force is greater than the resistive forces, so there is a forward resultant force. Because of inertia, the passengers tend to stay at rest, so they seem to fall backwards until the floor and handrails push them forwards. At constant speed the driving force equals the resistive forces, so the resultant force is zero. The passengers also move at constant velocity, so they need no resultant force and can stand easily. When the driver brakes, the braking force gives a large backward resultant force, so the bus decelerates. The passengers tend to continue moving at the original speed because of their inertia, so they lurch forwards. A force from the handrails or seats is needed to slow the passengers down.",
+        "tests": [
+          {
+            "answer": "When the bus accelerates, the driving force is greater than the resistive forces, so there is a forward resultant force. Because of inertia, the passengers tend to stay at rest, so they seem to fall backwards until the floor and handrails push them forwards. At constant speed the driving force equals the resistive forces, so the resultant force is zero. The passengers also move at constant velocity, so they need no resultant force and can stand easily. When the driver brakes, the braking force gives a large backward resultant force, so the bus decelerates. The passengers tend to continue moving at the original speed because of their inertia, so they lurch forwards. A force from the handrails or seats is needed to slow the passengers down.",
+            "expect": 6
+          },
+          {
+            "answer": "When the bus speeds up the passengers fall backwards. When it brakes the passengers move forwards because of inertia.",
+            "expect": 3
+          },
+          {
+            "answer": "The passengers fall over.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

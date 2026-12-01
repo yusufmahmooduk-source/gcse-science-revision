@@ -470,7 +470,67 @@
         "1 mark: A: photosynthesis",
         "1 mark: B: combustion (allow burning)"
       ],
-      "explanation": "Arrow A takes carbon dioxide out of the air into green plants, so it is photosynthesis. Arrow B releases carbon dioxide from fossil fuels into the air, so it is combustion. The other arrows into the air are respiration by plants, animals and decomposers."
+      "explanation": "Arrow A takes carbon dioxide out of the air into green plants, so it is photosynthesis. Arrow B releases carbon dioxide from fossil fuels into the air, so it is combustion. The other arrows into the air are respiration by plants, animals and decomposers.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A: photosynthesis",
+            "hint": "Name the process that takes carbon dioxide out of the air.",
+            "any": [
+              [
+                "photosynth*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "b",
+                  "photosynth*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "B: combustion (allow burning)",
+            "hint": "Name the process that releases carbon dioxide from fossil fuels.",
+            "any": [
+              [
+                "combust*|burn*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "a",
+                  "combust*|burn*",
+                  "b"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "A: photosynthesis\nB: combustion",
+        "tests": [
+          {
+            "answer": "A: photosynthesis\nB: combustion",
+            "expect": 2
+          },
+          {
+            "answer": "A photosynthesis, B respiration",
+            "expect": 1
+          },
+          {
+            "answer": "A combustion, B photosynthesis",
+            "expect": 0
+          },
+          {
+            "answer": "A is photosynthesis and B is burning",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-how-materials-are-cycled-q13",
@@ -487,7 +547,49 @@
         "1 mark: bacteria",
         "1 mark: fungi"
       ],
-      "explanation": "Bacteria and fungi are the main microorganisms that decompose dead material."
+      "explanation": "Bacteria and fungi are the main microorganisms that decompose dead material.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Bacteria",
+            "hint": "Name a group of single-celled microorganisms.",
+            "any": [
+              [
+                "bacteri*|bacterium"
+              ]
+            ]
+          },
+          {
+            "text": "Fungi",
+            "hint": "Name the group that includes moulds and mushrooms.",
+            "any": [
+              [
+                "fung*|mould*|mold*|mushroom*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Bacteria and fungi.",
+        "tests": [
+          {
+            "answer": "Bacteria and fungi.",
+            "expect": 2
+          },
+          {
+            "answer": "Fungi, bacteria",
+            "expect": 2
+          },
+          {
+            "answer": "Worms and bacteria",
+            "expect": 1
+          },
+          {
+            "answer": "Worms and woodlice",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-how-materials-are-cycled-q14",
@@ -506,7 +608,54 @@
         "1 mark: they break down (decompose) dead organisms and waste and release carbon dioxide into the atmosphere through respiration",
         "1 mark: they return mineral ions to the soil"
       ],
-      "explanation": "Both parts are needed: carbon to the atmosphere as CO₂, and mineral ions to the soil."
+      "explanation": "Both parts are needed: carbon to the atmosphere as CO₂, and mineral ions to the soil.",
+      "rubric": {
+        "points": [
+          {
+            "text": "They break down (decompose) dead organisms and waste and release carbon dioxide into the atmosphere through respiration",
+            "hint": "Say what process returns carbon to the air, and as what.",
+            "any": [
+              [
+                "respir*",
+                "carbon dioxide|co2|co₂|carbon"
+              ],
+              [
+                "decompos*|break* down|decay*",
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "They return mineral ions to the soil",
+            "hint": "Say what else they return, and where to.",
+            "any": [
+              [
+                "mineral*|nitrate*|magnesium|ion*",
+                "return*|releas*|back|soil|recycl*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Microorganisms break down dead organisms and waste, and release carbon dioxide into the atmosphere through respiration. They also return mineral ions to the soil.",
+        "tests": [
+          {
+            "answer": "Microorganisms break down dead organisms and waste, and release carbon dioxide into the atmosphere through respiration. They also return mineral ions to the soil.",
+            "expect": 2
+          },
+          {
+            "answer": "They return mineral ions to the soil.",
+            "expect": 1
+          },
+          {
+            "answer": "They help things rot.",
+            "expect": 0
+          },
+          {
+            "answer": "They decompose dead things and respire, releasing carbon dioxide, and they put mineral ions back into the soil.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-how-materials-are-cycled-q15",
@@ -526,7 +675,52 @@
         "1 mark: it provides fresh water on land (through precipitation) before it drains into the sea",
         "1 mark: plants need water for photosynthesis or support, and animals need water to drink / chemical reactions happen in solution"
       ],
-      "explanation": "Sea water is too salty for most land organisms. The water cycle turns it into fresh water and delivers it to land as rain."
+      "explanation": "Sea water is too salty for most land organisms. The water cycle turns it into fresh water and delivers it to land as rain.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It provides fresh water on land (through precipitation) before it drains into the sea",
+            "hint": "Say what the cycle provides on land.",
+            "any": [
+              [
+                "fresh water|freshwater|fresh-water"
+              ],
+              [
+                "rain*|precipitation",
+                "land|provid*|suppl*|bring*|deliver*"
+              ]
+            ]
+          },
+          {
+            "text": "Plants need water for photosynthesis or support, animals need water to drink / reactions happen in solution",
+            "hint": "Say what organisms use the water for.",
+            "any": [
+              [
+                "photosynthes*|drink*|support|turgid*|solution|reaction*|transport*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The water cycle provides fresh water on land through precipitation, before it drains back into the sea. Plants need this water for photosynthesis and support, animals need it to drink, and the chemical reactions in cells happen in solution.",
+        "tests": [
+          {
+            "answer": "The water cycle provides fresh water on land through precipitation, before it drains back into the sea. Plants need this water for photosynthesis and support, animals need it to drink, and the chemical reactions in cells happen in solution.",
+            "expect": 2
+          },
+          {
+            "answer": "Animals need water to drink.",
+            "expect": 1
+          },
+          {
+            "answer": "It makes clouds.",
+            "expect": 0
+          },
+          {
+            "answer": "Rain provides fresh water on land, which plants use for photosynthesis.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-how-materials-are-cycled-q16",
@@ -547,7 +741,59 @@
         "1 mark: they use the carbon compounds in respiration",
         "1 mark: releasing carbon dioxide into the atmosphere"
       ],
-      "explanation": "The key link is that decomposers respire, which is what releases the carbon as CO₂."
+      "explanation": "The key link is that decomposers respire, which is what releases the carbon as CO₂.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Decomposers (bacteria and fungi) feed on / digest the dead rabbit",
+            "hint": "Name the organisms that break down the body.",
+            "any": [
+              [
+                "decomposer*|bacteri*|fung*|microorganism*|microbe*|micro organism*|micro-organism*|maggot*|detritivore*",
+                "feed*|digest*|break* down|decompos*|eat*|decay*"
+              ]
+            ]
+          },
+          {
+            "text": "They use the carbon compounds in respiration",
+            "hint": "Name the process the decomposers carry out.",
+            "any": [
+              [
+                "respir*"
+              ]
+            ]
+          },
+          {
+            "text": "Releasing carbon dioxide into the atmosphere",
+            "hint": "Say what form the carbon is in when it returns to the air.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "releas*|return*|give* out|gives off|produc*|air|atmosphere|back"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Decomposers such as bacteria and fungi feed on and digest the dead rabbit. They use the carbon compounds in respiration, which releases carbon dioxide into the atmosphere.",
+        "tests": [
+          {
+            "answer": "Decomposers such as bacteria and fungi feed on and digest the dead rabbit. They use the carbon compounds in respiration, which releases carbon dioxide into the atmosphere.",
+            "expect": 3
+          },
+          {
+            "answer": "Bacteria break down the rabbit and carbon dioxide is released.",
+            "expect": 2
+          },
+          {
+            "answer": "The rabbit rots away.",
+            "expect": 0
+          },
+          {
+            "answer": "Decomposers respire.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-how-materials-are-cycled-q17",
@@ -568,7 +814,60 @@
         "1 mark: mineral ions would not be returned to the soil, so plants would lack them (for example nitrate for proteins)",
         "1 mark: less carbon dioxide would be returned to the air for photosynthesis, so plant growth would decrease"
       ],
-      "explanation": "Decomposers recycle both mineral ions and carbon. Without them, these materials stay locked in dead material and plants are starved of them."
+      "explanation": "Decomposers recycle both mineral ions and carbon. Without them, these materials stay locked in dead material and plants are starved of them.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Dead organisms and waste would build up / not decay",
+            "hint": "Say what happens to dead material.",
+            "any": [
+              [
+                "dead|waste|remains|leaves|bodies|bodys",
+                "build* up|pile* up|accumulat*|not|remain|stay"
+              ]
+            ]
+          },
+          {
+            "text": "Mineral ions would not be returned to the soil, so plants would lack them",
+            "hint": "Think about what plants absorb from the soil.",
+            "any": [
+              [
+                "mineral*|nitrate*|magnesium|ion*",
+                "not|no|less|fewer|lack*|run out|deficien*"
+              ]
+            ]
+          },
+          {
+            "text": "Less carbon dioxide would be returned to the air for photosynthesis, so plant growth would decrease",
+            "hint": "Think about the gas plants need for photosynthesis.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "less|not|no|reduc*|fewer"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Dead organisms and waste would build up because they would not decay. Mineral ions would not be returned to the soil, so plants would lack them, for example nitrate to make proteins. Less carbon dioxide would be returned to the air for photosynthesis, so plant growth would decrease.",
+        "tests": [
+          {
+            "answer": "Dead organisms and waste would build up because they would not decay. Mineral ions would not be returned to the soil, so plants would lack them, for example nitrate to make proteins. Less carbon dioxide would be returned to the air for photosynthesis, so plant growth would decrease.",
+            "expect": 3
+          },
+          {
+            "answer": "Plants would die.",
+            "expect": 0
+          },
+          {
+            "answer": "Dead leaves would build up and minerals would not be returned to the soil.",
+            "expect": 2
+          },
+          {
+            "answer": "The plants would lack mineral ions.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-how-materials-are-cycled-q18",
@@ -589,7 +888,66 @@
         "1 mark: fewer trees means less photosynthesis, so less carbon dioxide is removed (and burning or decay of trees releases more)",
         "1 mark: so the concentration of carbon dioxide in the atmosphere increases"
       ],
-      "explanation": "Both changes shift the balance: more CO₂ is added and less is removed, so atmospheric CO₂ rises."
+      "explanation": "Both changes shift the balance: more CO₂ is added and less is removed, so atmospheric CO₂ rises.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Combustion of fossil fuels releases carbon dioxide (carbon locked up for millions of years)",
+            "hint": "Say what burning fossil fuels does.",
+            "any": [
+              [
+                "fossil fuel*|coal|oil|gas|petrol",
+                "carbon dioxide|co2|co₂|carbon|releas*"
+              ]
+            ]
+          },
+          {
+            "text": "Fewer trees means less photosynthesis, so less carbon dioxide is removed (and burning or decay of trees releases more)",
+            "hint": "Think about the process that removes carbon dioxide.",
+            "any": [
+              [
+                "photosynthes*",
+                "less|fewer|reduc*|decreas*|not"
+              ],
+              [
+                "less|fewer",
+                "carbon dioxide|co2|co₂",
+                "absorb*|remov*|taken|take*|used|use"
+              ]
+            ]
+          },
+          {
+            "text": "So the concentration of carbon dioxide in the atmosphere increases",
+            "hint": "Say what happens overall to the level of the gas in the air.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "increas*|more|higher|rise*|rising|build* up",
+                "atmosphere|air|concentration|level*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Combustion of fossil fuels releases carbon dioxide that was locked up for millions of years. Cutting down forests means fewer trees, so there is less photosynthesis and less carbon dioxide is removed. So the concentration of carbon dioxide in the atmosphere increases.",
+        "tests": [
+          {
+            "answer": "Combustion of fossil fuels releases carbon dioxide that was locked up for millions of years. Cutting down forests means fewer trees, so there is less photosynthesis and less carbon dioxide is removed. So the concentration of carbon dioxide in the atmosphere increases.",
+            "expect": 3
+          },
+          {
+            "answer": "Burning fossil fuels releases carbon dioxide. Fewer trees photosynthesise.",
+            "expect": 2
+          },
+          {
+            "answer": "It releases carbon dioxide.",
+            "expect": 0
+          },
+          {
+            "answer": "There is more carbon dioxide in the atmosphere.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-how-materials-are-cycled-q19",
@@ -604,7 +962,39 @@
       "markScheme": [
         "1 mark: evaporation"
       ],
-      "explanation": "Heat from the Sun evaporates sea water, forming water vapour; the salt is left behind."
+      "explanation": "Heat from the Sun evaporates sea water, forming water vapour; the salt is left behind.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Evaporation",
+            "hint": "Name the process that turns liquid water into vapour.",
+            "any": [
+              [
+                "evaporat*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Evaporation",
+        "tests": [
+          {
+            "answer": "Evaporation",
+            "expect": 1
+          },
+          {
+            "answer": "It evaporates",
+            "expect": 1
+          },
+          {
+            "answer": "Transpiration",
+            "expect": 0
+          },
+          {
+            "answer": "Condensation",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-how-materials-are-cycled-q20",
@@ -624,7 +1014,56 @@
         "1 mark: carbon dioxide is used in photosynthesis to make glucose",
         "1 mark: glucose is used (with nitrate ions) to make amino acids, which form proteins"
       ],
-      "explanation": "Photosynthesis traps carbon in glucose, which is then converted into other carbon compounds such as proteins, starch, cellulose and lipids."
+      "explanation": "Photosynthesis traps carbon in glucose, which is then converted into other carbon compounds such as proteins, starch, cellulose and lipids.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Carbon dioxide is used in photosynthesis to make glucose",
+            "hint": "Name the process that first traps the carbon, and what it makes.",
+            "any": [
+              [
+                "photosynthes*",
+                "glucose|sugar*|carbohydrate*"
+              ]
+            ]
+          },
+          {
+            "text": "Glucose is used (with nitrate ions) to make amino acids, which form proteins",
+            "hint": "Say how the product is turned into protein.",
+            "any": [
+              [
+                "amino acid*"
+              ],
+              [
+                "nitrate*"
+              ],
+              [
+                "glucose|sugar*",
+                "protein*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Carbon dioxide is used in photosynthesis to make glucose. The glucose is combined with nitrate ions to make amino acids, which form proteins.",
+        "tests": [
+          {
+            "answer": "Carbon dioxide is used in photosynthesis to make glucose. The glucose is combined with nitrate ions to make amino acids, which form proteins.",
+            "expect": 2
+          },
+          {
+            "answer": "Photosynthesis makes glucose.",
+            "expect": 1
+          },
+          {
+            "answer": "By photosynthesis.",
+            "expect": 0
+          },
+          {
+            "answer": "Photosynthesis makes glucose, which is turned into amino acids using nitrates.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-how-materials-are-cycled-q21",
@@ -642,7 +1081,39 @@
       "markScheme": [
         "1 mark: transpiration"
       ],
-      "explanation": "Process B is the loss of water vapour from the leaves of the tree into the air, which is transpiration. Process A is evaporation from the sea and process C is precipitation."
+      "explanation": "Process B is the loss of water vapour from the leaves of the tree into the air, which is transpiration. Process A is evaporation from the sea and process C is precipitation.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Transpiration",
+            "hint": "Name the loss of water vapour from leaves.",
+            "any": [
+              [
+                "transpir*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Transpiration",
+        "tests": [
+          {
+            "answer": "Transpiration",
+            "expect": 1
+          },
+          {
+            "answer": "transpiration from the leaves",
+            "expect": 1
+          },
+          {
+            "answer": "Evaporation",
+            "expect": 0
+          },
+          {
+            "answer": "Condensation",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-how-materials-are-cycled-q22",
@@ -661,7 +1132,58 @@
         "1 mark: plants absorb water from the soil through their roots",
         "1 mark: water vapour is lost from the leaves by transpiration into the atmosphere"
       ],
-      "explanation": "Plants move water from the soil into the air, adding to the water vapour that later condenses and falls as precipitation."
+      "explanation": "Plants move water from the soil into the air, adding to the water vapour that later condenses and falls as precipitation.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Plants absorb water from the soil through their roots",
+            "hint": "Say how water gets into the plant.",
+            "any": [
+              [
+                "root*",
+                "absorb*|take* up|took up|taken up|uptake|draw*|soak*"
+              ],
+              [
+                "absorb*|take* up|taken up",
+                "water",
+                "soil"
+              ]
+            ]
+          },
+          {
+            "text": "Water vapour is lost from the leaves by transpiration into the atmosphere",
+            "hint": "Say how water leaves the plant.",
+            "any": [
+              [
+                "transpir*"
+              ],
+              [
+                "water vapour|evaporat*",
+                "leaves|leaf|stomata"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Plants absorb water from the soil through their roots. Water vapour is then lost from the leaves into the atmosphere by transpiration.",
+        "tests": [
+          {
+            "answer": "Plants absorb water from the soil through their roots. Water vapour is then lost from the leaves into the atmosphere by transpiration.",
+            "expect": 2
+          },
+          {
+            "answer": "By transpiration.",
+            "expect": 1
+          },
+          {
+            "answer": "Plants need water.",
+            "expect": 0
+          },
+          {
+            "answer": "Roots take up water and it evaporates from the leaves.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-how-materials-are-cycled-q23",
@@ -682,7 +1204,54 @@
         "1 mark: decomposers break down the grass, releasing mineral ions (such as nitrate) into the compost",
         "1 mark: plants absorb the mineral ions through their roots and use them for growth (for example nitrate to make proteins)"
       ],
-      "explanation": "Compost works as a natural fertiliser because decomposers recycle the mineral ions locked up in dead plant material."
+      "explanation": "Compost works as a natural fertiliser because decomposers recycle the mineral ions locked up in dead plant material.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Decomposers break down the grass, releasing mineral ions (such as nitrate) into the compost",
+            "hint": "Say what the decomposers release from the grass.",
+            "any": [
+              [
+                "decomposer*|bacteri*|fung*|microorganism*|microbe*|micro organism*|micro-organism*|decompos*|decay*|break* down|broke* down|rot*",
+                "mineral*|nitrate*|magnesium|ion*"
+              ]
+            ]
+          },
+          {
+            "text": "Plants absorb the mineral ions through their roots and use them for growth (e.g. nitrate to make proteins)",
+            "hint": "Say how the plants take in and use these ions.",
+            "any": [
+              [
+                "root*|absorb*|take* up|taken up|uptake",
+                "mineral*|nitrate*|magnesium|ion*"
+              ],
+              [
+                "mineral*|nitrate*|magnesium|ion*",
+                "protein*|chlorophyll|amino acid*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Decomposers break down the grass cuttings, releasing mineral ions such as nitrate into the compost. Plants absorb the mineral ions through their roots and use them for growth, for example nitrate to make proteins.",
+        "tests": [
+          {
+            "answer": "Decomposers break down the grass cuttings, releasing mineral ions such as nitrate into the compost. Plants absorb the mineral ions through their roots and use them for growth, for example nitrate to make proteins.",
+            "expect": 2
+          },
+          {
+            "answer": "Decomposers release mineral ions from the grass.",
+            "expect": 1
+          },
+          {
+            "answer": "It is a natural fertiliser.",
+            "expect": 0
+          },
+          {
+            "answer": "Bacteria break the grass down to release nitrates, which the roots absorb.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-how-materials-are-cycled-q24",
@@ -721,7 +1290,39 @@
       "markScheme": [
         "1 mark: carbon dioxide"
       ],
-      "explanation": "Carbon dioxide is taken in through the stomata and used to make glucose."
+      "explanation": "Carbon dioxide is taken in through the stomata and used to make glucose.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Carbon dioxide",
+            "hint": "Name the gas used to make glucose.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Carbon dioxide",
+        "tests": [
+          {
+            "answer": "Carbon dioxide",
+            "expect": 1
+          },
+          {
+            "answer": "CO2",
+            "expect": 1
+          },
+          {
+            "answer": "Oxygen",
+            "expect": 0
+          },
+          {
+            "answer": "Carbon monoxide",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-how-materials-are-cycled-q26",
@@ -739,7 +1340,158 @@
         "Level 2 (3 to 4 marks): describes most processes correctly but with some omissions, for example missing fossil fuels or decomposer respiration.",
         "Level 1 (1 to 2 marks): names one or two processes with little description."
       ],
-      "explanation": "Name the process for every transfer, and make sure arrows into the atmosphere are respiration or combustion, while the arrow out of the atmosphere is photosynthesis."
+      "explanation": "Name the process for every transfer, and make sure arrows into the atmosphere are respiration or combustion, while the arrow out of the atmosphere is photosynthesis.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Carbon dioxide in the atmosphere is absorbed by green plants and algae in photosynthesis",
+            "hint": "Name the process that removes carbon dioxide from the air.",
+            "any": [
+              [
+                "photosynthes*",
+                "carbon dioxide|co2|co₂|absorb*|take* in|remov*"
+              ]
+            ]
+          },
+          {
+            "text": "Used to make glucose, then carbohydrates, fats and proteins",
+            "hint": "Say what the carbon becomes in plants.",
+            "any": [
+              [
+                "glucose|carbohydrate*|protein*|fat*|lipid*|starch|cellulose|biomass"
+              ]
+            ]
+          },
+          {
+            "text": "Animals eat plants, so carbon passes along food chains",
+            "hint": "Say how carbon gets into animals.",
+            "any": [
+              [
+                "animal*|consumer*|herbivore*",
+                "eat*|feed*|consum*|food chain*"
+              ]
+            ]
+          },
+          {
+            "text": "Plants and animals respire, releasing carbon dioxide into the atmosphere",
+            "hint": "Name the process in living things that releases carbon dioxide.",
+            "any": [
+              [
+                "respir*",
+                "carbon dioxide|co2|co₂|releas*"
+              ]
+            ]
+          },
+          {
+            "text": "Decomposers (bacteria and fungi) feed on dead organisms and waste",
+            "hint": "Say what happens to dead organisms and waste.",
+            "any": [
+              [
+                "decomposer*|bacteri*|fung*|microorganism*|microbe*|micro organism*|micro-organism*",
+                "dead|waste|decay*|feed*|break* down|decompos*"
+              ]
+            ]
+          },
+          {
+            "text": "Decomposers respire, returning carbon dioxide to the atmosphere",
+            "hint": "Say how carbon leaves the decomposers.",
+            "any": [
+              [
+                "decomposer*|bacteri*|fung*|microorganism*|microbe*|micro organism*|micro-organism*",
+                "respir*"
+              ]
+            ]
+          },
+          {
+            "text": "Some dead organisms do not decay and are compressed over millions of years into fossil fuels",
+            "hint": "Say how fossil fuels form.",
+            "any": [
+              [
+                "fossil fuel*|coal|oil",
+                "form*|million*|compress*|pressure|buried|not decay*|not rot*"
+              ]
+            ]
+          },
+          {
+            "text": "Combustion of fossil fuels releases carbon dioxide",
+            "hint": "Say how carbon gets out of fossil fuels.",
+            "any": [
+              [
+                "combust*|burn*",
+                "carbon dioxide|co2|co₂|releas*|fossil fuel*"
+              ]
+            ]
+          },
+          {
+            "text": "Names the processes (photosynthesis, feeding, respiration, decay, combustion)",
+            "hint": "Name the processes that move carbon.",
+            "any": [
+              [
+                "photosynthes*|respir*|combust*|decay*|decompos*|feeding"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              4,
+              6,
+              8
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              1,
+              6,
+              8
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Carbon dioxide in the atmosphere is absorbed by green plants and algae in photosynthesis. It is used to make glucose, which is turned into carbohydrates, fats and proteins. Animals eat the plants, so the carbon passes along food chains. Plants and animals respire, releasing carbon dioxide into the atmosphere. When plants and animals die or produce waste, decomposers such as bacteria and fungi feed on them. The decomposers respire, so carbon dioxide is returned to the atmosphere. Some dead organisms do not decay and are compressed over millions of years into fossil fuels. Combustion of fossil fuels releases carbon dioxide back into the atmosphere.",
+        "tests": [
+          {
+            "answer": "Carbon dioxide in the atmosphere is absorbed by green plants and algae in photosynthesis. It is used to make glucose, which is turned into carbohydrates, fats and proteins. Animals eat the plants, so the carbon passes along food chains. Plants and animals respire, releasing carbon dioxide into the atmosphere. When plants and animals die or produce waste, decomposers such as bacteria and fungi feed on them. The decomposers respire, so carbon dioxide is returned to the atmosphere. Some dead organisms do not decay and are compressed over millions of years into fossil fuels. Combustion of fossil fuels releases carbon dioxide back into the atmosphere.",
+            "expect": 6
+          },
+          {
+            "answer": "Photosynthesis and respiration.",
+            "expect": 1
+          },
+          {
+            "answer": "Plants take in carbon dioxide by photosynthesis. Animals eat plants. Animals and plants respire, so carbon dioxide is released. Decomposers break down dead things.",
+            "expect": 4
+          },
+          {
+            "answer": "Carbon goes round and round.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-how-materials-are-cycled-q27",
@@ -753,7 +1505,132 @@
         "Level 2 (3 to 4 marks): correct sequence of evaporation (and transpiration), condensation and precipitation, with a clear explanation of importance to organisms.",
         "Level 1 (1 to 2 marks): names some stages or gives a simple statement of importance."
       ],
-      "explanation": "Use the correct process names in order, then link the cycle to fresh water supply on land for plants and animals."
+      "explanation": "Use the correct process names in order, then link the cycle to fresh water supply on land for plants and animals.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Water evaporates from seas, lakes and rivers using heat from the Sun",
+            "hint": "Name the first stage.",
+            "any": [
+              [
+                "evaporat*"
+              ]
+            ]
+          },
+          {
+            "text": "Plants lose water vapour by transpiration",
+            "hint": "Name the stage involving plants.",
+            "any": [
+              [
+                "transpir*"
+              ]
+            ]
+          },
+          {
+            "text": "Water vapour rises, cools and condenses to form clouds",
+            "hint": "Name what happens to the vapour in the air.",
+            "any": [
+              [
+                "condens*"
+              ]
+            ]
+          },
+          {
+            "text": "Water falls as precipitation (rain, snow)",
+            "hint": "Name how water returns to the ground.",
+            "any": [
+              [
+                "precipitat*|rain*|snow*"
+              ]
+            ]
+          },
+          {
+            "text": "It provides fresh water on land",
+            "hint": "Say what kind of water this supplies.",
+            "any": [
+              [
+                "fresh water|freshwater|fresh-water"
+              ]
+            ]
+          },
+          {
+            "text": "Plants absorb water through their roots; animals drink it",
+            "hint": "Say how organisms take in the water.",
+            "any": [
+              [
+                "root*|drink*"
+              ]
+            ]
+          },
+          {
+            "text": "Water flows back to the sea through rivers and soil",
+            "hint": "Say how the water gets back to the sea.",
+            "any": [
+              [
+                "river*|flow*|run* off|runoff|back to the sea"
+              ]
+            ]
+          },
+          {
+            "text": "Importance: water needed for photosynthesis, transport and support in plants, and reactions in cells happen in solution",
+            "hint": "Explain why organisms need the water.",
+            "any": [
+              [
+                "photosynthes*|support|turgid*|reaction*|solution|transport*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              3,
+              4,
+              8
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              1,
+              4
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Water evaporates from seas, lakes and rivers using heat from the Sun, and plants lose water vapour by transpiration. The water vapour rises, cools and condenses to form clouds. It then falls as precipitation, such as rain, which provides fresh water on land. Plants absorb it through their roots and animals drink it, and it flows back to the sea through rivers. This is important because plants need water for photosynthesis and support, and the chemical reactions in cells happen in solution.",
+        "tests": [
+          {
+            "answer": "Water evaporates from seas, lakes and rivers using heat from the Sun, and plants lose water vapour by transpiration. The water vapour rises, cools and condenses to form clouds. It then falls as precipitation, such as rain, which provides fresh water on land. Plants absorb it through their roots and animals drink it, and it flows back to the sea through rivers. This is important because plants need water for photosynthesis and support, and the chemical reactions in cells happen in solution.",
+            "expect": 4
+          },
+          {
+            "answer": "Evaporation, condensation, precipitation.",
+            "expect": 2
+          },
+          {
+            "answer": "Water evaporates, condenses into clouds and falls as rain. This gives fresh water so plants can photosynthesise.",
+            "expect": 4
+          },
+          {
+            "answer": "Water goes round in a circle.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-how-materials-are-cycled-q28",
@@ -768,7 +1645,170 @@
         "Level 2 (3 to 4 marks): explains the role of decomposers in returning carbon or mineral ions, with some links to other organisms.",
         "Level 1 (1 to 2 marks): simple statements such as 'the tree rots' or 'bacteria break it down'."
       ],
-      "explanation": "Top answers give the mechanism (decomposers digest and respire), both products (CO₂ to air and mineral ions to soil), and how other organisms use them."
+      "explanation": "Top answers give the mechanism (decomposers digest and respire), both products (CO₂ to air and mineral ions to soil), and how other organisms use them.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Decomposers (bacteria and fungi) feed on the dead wood",
+            "hint": "Name the organisms that break down the trunk.",
+            "any": [
+              [
+                "decomposer*|bacteri*|fung*|microorganism*|microbe*|micro organism*|micro-organism*",
+                "feed*|digest*|break*|broke*|decompos*|eat*|decay*|rot*|wood|tree"
+              ]
+            ]
+          },
+          {
+            "text": "They secrete enzymes to digest it and absorb the products",
+            "hint": "Say how the decomposers digest the wood.",
+            "any": [
+              [
+                "enzym*"
+              ]
+            ]
+          },
+          {
+            "text": "Decomposers use the carbon compounds in respiration",
+            "hint": "Name the process the decomposers carry out.",
+            "any": [
+              [
+                "respir*"
+              ]
+            ]
+          },
+          {
+            "text": "Respiration releases carbon dioxide into the atmosphere",
+            "hint": "Say what form the carbon returns to the air in.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "releas*|return*|atmosphere|air|give* out|gives off|produc*"
+              ]
+            ]
+          },
+          {
+            "text": "This carbon dioxide is absorbed by other plants for photosynthesis",
+            "hint": "Say how other plants use it.",
+            "any": [
+              [
+                "photosynthes*"
+              ]
+            ]
+          },
+          {
+            "text": "Photosynthesis produces glucose used for growth",
+            "hint": "Say what the plants make with it.",
+            "any": [
+              [
+                "glucose|sugar*"
+              ]
+            ]
+          },
+          {
+            "text": "Mineral ions (e.g. nitrate, magnesium) are released into the soil",
+            "hint": "Say what else is released, and where to.",
+            "any": [
+              [
+                "mineral*|nitrate*|magnesium|ion*",
+                "soil|releas*|return*"
+              ]
+            ]
+          },
+          {
+            "text": "These are absorbed by roots of other plants",
+            "hint": "Say how other plants take them in.",
+            "any": [
+              [
+                "root*",
+                "absorb*|take* up|taken up|uptake"
+              ]
+            ]
+          },
+          {
+            "text": "Nitrate used to make proteins, magnesium for chlorophyll",
+            "hint": "Say what the plants use the ions for.",
+            "any": [
+              [
+                "protein*|chlorophyll|amino acid*"
+              ]
+            ]
+          },
+          {
+            "text": "More plant growth provides food and shelter for animals; detritivores feeding on wood are food for others",
+            "hint": "Link to benefits for animals.",
+            "any": [
+              [
+                "animal*|insect*|woodlice|woodlouse|detritivore*|bird*|herbivore*",
+                "food|shelter|habitat*|eat*|feed*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              4,
+              7,
+              10
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3,
+              4,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Decomposers such as bacteria and fungi feed on the dead wood. They secrete enzymes to digest it and absorb the products. They use the carbon compounds in respiration, which releases carbon dioxide into the atmosphere. This carbon dioxide is absorbed by other plants for photosynthesis, which produces glucose used for growth. Mineral ions such as nitrate and magnesium are released into the soil, so they are absorbed by the roots of other plants. Nitrate is used to make proteins and magnesium to make chlorophyll. So the plants grow more, which provides food and shelter for animals.",
+        "tests": [
+          {
+            "answer": "Decomposers such as bacteria and fungi feed on the dead wood. They secrete enzymes to digest it and absorb the products. They use the carbon compounds in respiration, which releases carbon dioxide into the atmosphere. This carbon dioxide is absorbed by other plants for photosynthesis, which produces glucose used for growth. Mineral ions such as nitrate and magnesium are released into the soil, so they are absorbed by the roots of other plants. Nitrate is used to make proteins and magnesium to make chlorophyll. So the plants grow more, which provides food and shelter for animals.",
+            "expect": 6
+          },
+          {
+            "answer": "Bacteria break it down.",
+            "expect": 1
+          },
+          {
+            "answer": "Decomposers feed on the wood and respire, releasing carbon dioxide. Plants use the carbon dioxide for photosynthesis. Mineral ions are released into the soil.",
+            "expect": 3
+          },
+          {
+            "answer": "Decomposers feed on the wood and respire, so carbon dioxide is released. Mineral ions are released into the soil.",
+            "expect": 4
+          },
+          {
+            "answer": "The tree just disappears.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }
