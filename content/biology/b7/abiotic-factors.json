@@ -475,7 +475,94 @@
       "markScheme": [
         "1 mark each for any three from: light intensity; temperature; moisture level; soil pH; soil mineral content; wind intensity or direction; carbon dioxide level"
       ],
-      "explanation": "Any three from the AQA list earn the marks. Do not give biotic factors such as herbivores or disease."
+      "explanation": "Any three from the AQA list earn the marks. Do not give biotic factors such as herbivores or disease.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Light intensity",
+            "hint": "Think about what plants need for photosynthesis that comes from the Sun.",
+            "any": [
+              [
+                "light|sunlight"
+              ]
+            ]
+          },
+          {
+            "text": "Temperature",
+            "hint": "Think about how hot or cold it is.",
+            "any": [
+              [
+                "temperature|heat"
+              ]
+            ]
+          },
+          {
+            "text": "Moisture level",
+            "hint": "Think about how wet the soil or air is.",
+            "any": [
+              [
+                "moisture|water|rainfall|humidity"
+              ]
+            ]
+          },
+          {
+            "text": "Soil pH",
+            "hint": "Think about how acidic or alkaline the soil is.",
+            "any": [
+              [
+                "ph|acidity|alkalinity"
+              ]
+            ]
+          },
+          {
+            "text": "Soil mineral content",
+            "hint": "Think about substances plants absorb from the soil.",
+            "any": [
+              [
+                "mineral*|nutrient*|nitrate*"
+              ]
+            ]
+          },
+          {
+            "text": "Wind intensity or direction",
+            "hint": "Think about the movement of air.",
+            "any": [
+              [
+                "wind*"
+              ]
+            ]
+          },
+          {
+            "text": "Carbon dioxide level",
+            "hint": "Think about the gases plants use.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          }
+        ],
+        "firstN": 3,
+        "modelAnswer": "Light intensity, temperature and soil pH.",
+        "tests": [
+          {
+            "answer": "Light intensity, temperature and soil pH.",
+            "expect": 3
+          },
+          {
+            "answer": "Temperature, moisture level and carbon dioxide level",
+            "expect": 3
+          },
+          {
+            "answer": "Herbivores, light intensity and temperature",
+            "expect": 2
+          },
+          {
+            "answer": "Disease, predators and competition",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-abiotic-factors-q12",
@@ -491,7 +578,43 @@
       "markScheme": [
         "1 mark: non-living"
       ],
-      "explanation": "Abiotic means non-living. Biotic means living."
+      "explanation": "Abiotic means non-living. Biotic means living.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Non-living",
+            "hint": "Say whether the factor comes from living or non-living parts of the environment.",
+            "any": [
+              [
+                "non living|non-living|nonliving"
+              ],
+              [
+                "not|no",
+                "living|alive"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A non-living factor in the environment that can affect a community.",
+        "tests": [
+          {
+            "answer": "A non-living factor in the environment that can affect a community.",
+            "expect": 1
+          },
+          {
+            "answer": "A factor that is not living, such as temperature.",
+            "expect": 1
+          },
+          {
+            "answer": "A living factor, such as predators.",
+            "expect": 0
+          },
+          {
+            "answer": "Something in the environment that affects organisms.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-abiotic-factors-q13",
@@ -510,7 +633,69 @@
         "1 mark: carbon dioxide is used in photosynthesis / rate of photosynthesis increases (if CO₂ is limiting)",
         "1 mark: more glucose made for growth (e.g. for respiration or making cellulose and proteins)"
       ],
-      "explanation": "Carbon dioxide is a reactant in photosynthesis. More of it can raise the rate, giving more glucose to use for growth."
+      "explanation": "Carbon dioxide is a reactant in photosynthesis. More of it can raise the rate, giving more glucose to use for growth.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Carbon dioxide is used in photosynthesis / rate of photosynthesis increases",
+            "hint": "Name the process that uses carbon dioxide and say how its rate changes.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "photosynthes*",
+                "used|use|uses|needed|need*|reactant|raw material|requir*|limit*"
+              ],
+              [
+                "photosynthes*",
+                "increas*|more|faster|higher|speed* up|quicker"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "photosynthes*",
+                  "produc*|releas*|give* out|gives off|makes",
+                  "carbon dioxide|co2|co₂"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "More glucose made for growth",
+            "hint": "Say what extra product the plant makes and uses to grow.",
+            "any": [
+              [
+                "more|increas*|extra",
+                "glucose|sugar*|starch|carbohydrate*"
+              ],
+              [
+                "more|increas*|extra",
+                "cellulose|protein*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Carbon dioxide is a reactant in photosynthesis, so if it is the limiting factor the rate of photosynthesis increases. More glucose is made, which the plant uses for respiration and to make cellulose and proteins for growth.",
+        "tests": [
+          {
+            "answer": "Carbon dioxide is a reactant in photosynthesis, so if it is the limiting factor the rate of photosynthesis increases. More glucose is made, which the plant uses for respiration and to make cellulose and proteins for growth.",
+            "expect": 2
+          },
+          {
+            "answer": "The rate of photosynthesis increases.",
+            "expect": 1
+          },
+          {
+            "answer": "Plants breathe in carbon dioxide so they grow more.",
+            "expect": 0
+          },
+          {
+            "answer": "Photosynthesis produces carbon dioxide so more glucose is made.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-abiotic-factors-q14",
@@ -530,7 +715,64 @@
         "1 mark: enzyme-controlled reactions (such as photosynthesis and respiration) are slower",
         "1 mark: so less glucose is made or used for growth"
       ],
-      "explanation": "At low temperatures molecules move more slowly and there are fewer successful collisions between enzymes and substrates, so photosynthesis and growth slow down."
+      "explanation": "At low temperatures molecules move more slowly and there are fewer successful collisions between enzymes and substrates, so photosynthesis and growth slow down.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Enzyme-controlled reactions (such as photosynthesis and respiration) are slower",
+            "hint": "Say what happens to the rate of the reactions in the plant, and what controls them.",
+            "any": [
+              [
+                "enzym*|photosynthes*|respir*|reaction*",
+                "slow*|less active|decreas*|reduc*|lower rate"
+              ],
+              [
+                "fewer|less",
+                "collision*"
+              ]
+            ],
+            "reject": [
+              [
+                "denatur*"
+              ]
+            ]
+          },
+          {
+            "text": "So less glucose is made or used for growth",
+            "hint": "Say what the plant has less of for growth.",
+            "any": [
+              [
+                "less|reduc*|decreas*|lower|slower",
+                "glucose|sugar*|starch"
+              ],
+              [
+                "less|reduc*|lower",
+                "energy",
+                "releas*|transfer*|for growth|available"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "At a low temperature, enzyme-controlled reactions such as photosynthesis and respiration are slower. So less glucose is made and used for growth.",
+        "tests": [
+          {
+            "answer": "At a low temperature, enzyme-controlled reactions such as photosynthesis and respiration are slower. So less glucose is made and used for growth.",
+            "expect": 2
+          },
+          {
+            "answer": "Enzymes work more slowly.",
+            "expect": 1
+          },
+          {
+            "answer": "The enzymes are denatured by the cold so less glucose is made.",
+            "expect": 1
+          },
+          {
+            "answer": "Plants don't like the cold so they grow less.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-abiotic-factors-q15",
@@ -549,7 +791,60 @@
         "1 mark: wind increases the rate of transpiration / evaporation from leaves",
         "1 mark: so the plant loses more water and may wilt if it cannot replace it"
       ],
-      "explanation": "Wind removes water vapour from around the leaf, keeping a steep concentration gradient, so water evaporates and diffuses out faster."
+      "explanation": "Wind removes water vapour from around the leaf, keeping a steep concentration gradient, so water evaporates and diffuses out faster.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Wind increases the rate of transpiration / evaporation from leaves",
+            "hint": "Name the process by which leaves lose water and say how wind changes it.",
+            "any": [
+              [
+                "transpir*|evaporat*",
+                "increas*|more|faster|higher|quick*|speed* up"
+              ]
+            ],
+            "reject": [
+              [
+                "transpir*|evaporat*",
+                "decreas*|less|slow*|reduc*"
+              ]
+            ]
+          },
+          {
+            "text": "So the plant loses more water and may wilt",
+            "hint": "Say what happens to the plant's water content.",
+            "any": [
+              [
+                "water",
+                "los*",
+                "more|faster|quick*|increas*|greater"
+              ],
+              [
+                "wilt*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Strong wind increases the rate of transpiration, because it blows water vapour away from the leaves. So the plant loses more water and may wilt if it cannot replace it.",
+        "tests": [
+          {
+            "answer": "Strong wind increases the rate of transpiration, because it blows water vapour away from the leaves. So the plant loses more water and may wilt if it cannot replace it.",
+            "expect": 2
+          },
+          {
+            "answer": "Wind increases transpiration.",
+            "expect": 1
+          },
+          {
+            "answer": "The wind could blow the plant over.",
+            "expect": 0
+          },
+          {
+            "answer": "Wind reduces transpiration so the plant loses more water.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-abiotic-factors-q16",
@@ -573,7 +868,66 @@
         "1 mark: they respire aerobically, using up dissolved oxygen",
         "1 mark: fish do not get enough oxygen for aerobic respiration, so they die or move away"
       ],
-      "explanation": "The abiotic factor that changes is the oxygen level of the water. The chain is: more food for bacteria, more bacterial respiration, less oxygen, fish die."
+      "explanation": "The abiotic factor that changes is the oxygen level of the water. The chain is: more food for bacteria, more bacterial respiration, less oxygen, fish die.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Bacteria / microorganisms feed on (decompose) the sewage and increase in number",
+            "hint": "Say which organisms use the sewage as food and what happens to them.",
+            "any": [
+              [
+                "bacteri*|microorganism*|microbe*|decomposer*|micro organism*",
+                "feed*|decompos*|break* down|broke down|digest*|food|increas*|multipl*|reproduc*|grow*"
+              ]
+            ]
+          },
+          {
+            "text": "They respire aerobically, using up dissolved oxygen",
+            "hint": "Say what process those organisms carry out and what it does to the water.",
+            "any": [
+              [
+                "bacteri*|microorganism*|microbe*|decomposer*|micro organism*",
+                "respir*|use*|using|consum*|take*",
+                "oxygen"
+              ],
+              [
+                "use* up|used up|using up|consum*|deplet*",
+                "oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "Fish do not get enough oxygen for aerobic respiration, so they die or move away",
+            "hint": "Say why the change matters to the fish.",
+            "any": [
+              [
+                "fish",
+                "oxygen|respir*",
+                "not|cannot|cant|no|less|lack*|die*|suffocat*|move*|leave*|swim away"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Bacteria feed on and decompose the sewage, so they increase in number. They respire aerobically and use up the dissolved oxygen in the water. So the fish cannot get enough oxygen for aerobic respiration, and they die or move away.",
+        "tests": [
+          {
+            "answer": "Bacteria feed on and decompose the sewage, so they increase in number. They respire aerobically and use up the dissolved oxygen in the water. So the fish cannot get enough oxygen for aerobic respiration, and they die or move away.",
+            "expect": 3
+          },
+          {
+            "answer": "Bacteria feed on the sewage and use up the oxygen.",
+            "expect": 2
+          },
+          {
+            "answer": "There is less oxygen so the fish die.",
+            "expect": 1
+          },
+          {
+            "answer": "The sewage is poisonous so the fish die.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-abiotic-factors-q17",
@@ -598,7 +952,80 @@
         "1 mark: but correlation does not prove causation / other abiotic factors (for example light intensity, soil pH, temperature) may also change along the transect",
         "1 mark: suggestion to measure other factors or repeat transects / carry out a controlled experiment"
       ],
-      "explanation": "Field data usually show correlations. To claim moisture is the cause you need to rule out other factors that change in the same direction."
+      "explanation": "Field data usually show correlations. To claim moisture is the cause you need to rule out other factors that change in the same direction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The data show a positive correlation between moisture and moss number",
+            "hint": "Describe the pattern shown by the data.",
+            "any": [
+              [
+                "positive|direct",
+                "correlat*|relationship|trend|link"
+              ],
+              [
+                "moisture|moist|wet*",
+                "more|increas*|higher|greater",
+                "moss*"
+              ]
+            ]
+          },
+          {
+            "text": "Correlation does not prove causation / other abiotic factors may also change along the transect",
+            "hint": "Explain why the data cannot prove the cause.",
+            "any": [
+              [
+                "correlat*",
+                "not|doesnt|dont|cannot|no",
+                "caus*|prove*|mean*"
+              ],
+              [
+                "other|another|different",
+                "factor*|variable*"
+              ],
+              [
+                "light|ph|temperature|shade|mineral*|nutrient*",
+                "also|may|might|could|change*|affect*|vary|varies"
+              ]
+            ]
+          },
+          {
+            "text": "Suggestion to measure other factors, repeat transects or carry out a controlled experiment",
+            "hint": "Suggest how the investigation could be improved.",
+            "any": [
+              [
+                "measure*|record*|control*",
+                "other|light|ph|temperature|variable*|factor*"
+              ],
+              [
+                "repeat*|more transect*|another transect|more quadrat*|bigger sample|larger sample"
+              ],
+              [
+                "controlled experiment|control* variable*|lab* experiment"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The data show a positive correlation, because as soil moisture increases the number of moss plants increases. But correlation does not prove causation, as other factors such as light intensity or soil pH may also change along the transect. The student should measure these other factors as well and repeat the transect.",
+        "tests": [
+          {
+            "answer": "The data show a positive correlation, because as soil moisture increases the number of moss plants increases. But correlation does not prove causation, as other factors such as light intensity or soil pH may also change along the transect. The student should measure these other factors as well and repeat the transect.",
+            "expect": 3
+          },
+          {
+            "answer": "There is a positive correlation but other factors like light could affect the moss.",
+            "expect": 2
+          },
+          {
+            "answer": "The conclusion is correct because the graph goes up.",
+            "expect": 0
+          },
+          {
+            "answer": "The student should repeat the transect.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-abiotic-factors-q18",
@@ -616,7 +1043,39 @@
       "markScheme": [
         "1 mark: nitrate or magnesium (allow phosphate or potassium)"
       ],
-      "explanation": "Nitrate ions are used to make proteins and magnesium ions to make chlorophyll. Soil mineral content is an abiotic factor."
+      "explanation": "Nitrate ions are used to make proteins and magnesium ions to make chlorophyll. Soil mineral content is an abiotic factor.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Nitrate or magnesium (allow phosphate or potassium)",
+            "hint": "Name a specific ion, not an element or a food.",
+            "any": [
+              [
+                "nitrate*|magnesium|phosphate*|potassium"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Nitrate ions",
+        "tests": [
+          {
+            "answer": "Nitrate ions",
+            "expect": 1
+          },
+          {
+            "answer": "Magnesium",
+            "expect": 1
+          },
+          {
+            "answer": "Nitrogen",
+            "expect": 0
+          },
+          {
+            "answer": "Glucose",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-abiotic-factors-q19",
@@ -790,7 +1249,143 @@
         "1 mark: named equipment (for example light meter, thermometer or temperature probe, pH probe or indicator kit, moisture meter, anemometer)",
         "1 mark: matching factor (light intensity, temperature, soil pH, moisture, wind speed)"
       ],
-      "explanation": "Abiotic factors can be measured directly. The equipment must match the factor, for example a light meter for light intensity."
+      "explanation": "Abiotic factors can be measured directly. The equipment must match the factor, for example a light meter for light intensity.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Named equipment",
+            "hint": "Name a piece of measuring equipment.",
+            "any": [
+              [
+                "light meter|light sensor|light probe|thermometer|temperature probe|temperature sensor|ph probe|ph meter|indicator|soil test kit|testing kit|test kit|ph paper|moisture meter|moisture probe|moisture sensor|anemometer|oxygen meter|oxygen probe|oxygen sensor|rain gauge|data logger"
+              ]
+            ]
+          },
+          {
+            "text": "Matching factor",
+            "hint": "Say which abiotic factor that piece of equipment measures.",
+            "any": [
+              {
+                "terms": [
+                  "light meter|light sensor|light probe",
+                  "light"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "light",
+                  "light meter|light sensor|light probe"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "thermometer|temperature probe|temperature sensor",
+                  "temperature|hot*|warm*|cold*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "temperature|hot*|warm*|cold*",
+                  "thermometer|temperature probe|temperature sensor"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "ph probe|ph meter|indicator|soil test kit|testing kit|test kit|ph paper",
+                  "ph|acid*|alkalin*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "ph|acid*|alkalin*",
+                  "ph probe|ph meter|indicator|soil test kit|testing kit|test kit|ph paper"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "moisture meter|moisture probe|moisture sensor",
+                  "moisture|water|wet*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "moisture|water|wet*",
+                  "moisture meter|moisture probe|moisture sensor"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "anemometer",
+                  "wind*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "wind*",
+                  "anemometer"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "oxygen meter|oxygen probe|oxygen sensor",
+                  "oxygen"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "oxygen",
+                  "oxygen meter|oxygen probe|oxygen sensor"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "rain gauge",
+                  "rain*|precipitation"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "rain*|precipitation",
+                  "rain gauge"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "A light meter, which measures light intensity.",
+        "tests": [
+          {
+            "answer": "A light meter, which measures light intensity.",
+            "expect": 2
+          },
+          {
+            "answer": "A thermometer to measure temperature",
+            "expect": 2
+          },
+          {
+            "answer": "A light meter to measure temperature",
+            "expect": 1
+          },
+          {
+            "answer": "A quadrat to count the plants",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-abiotic-factors-q24",
@@ -843,7 +1438,52 @@
       "markScheme": [
         "1 mark: not enough water for photosynthesis or to keep cells turgid / plants wilt (allow: mineral ions are absorbed dissolved in water)"
       ],
-      "explanation": "Moisture level is an abiotic factor. Water is needed for photosynthesis, for support, and to carry mineral ions into the roots."
+      "explanation": "Moisture level is an abiotic factor. Water is needed for photosynthesis, for support, and to carry mineral ions into the roots.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Not enough water for photosynthesis or to keep cells turgid / plants wilt (allow mineral ions absorbed dissolved in water)",
+            "hint": "Say what the plant needs water for.",
+            "any": [
+              [
+                "not|no|lack*|little|insufficient|less|shortage",
+                "water",
+                "photosynthes*"
+              ],
+              [
+                "wilt*"
+              ],
+              [
+                "turgid*|turgor"
+              ],
+              [
+                "cannot|cant|not|no|less|fewer|lack*",
+                "mineral*|ion*|nutrient*",
+                "absorb*|dissolv*|take* up|uptake|taken up"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "There is not enough water for photosynthesis, so the plants wilt.",
+        "tests": [
+          {
+            "answer": "There is not enough water for photosynthesis, so the plants wilt.",
+            "expect": 1
+          },
+          {
+            "answer": "The plants would wilt.",
+            "expect": 1
+          },
+          {
+            "answer": "There isn't enough water.",
+            "expect": 0
+          },
+          {
+            "answer": "The soil is too dry.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-abiotic-factors-q26",
@@ -857,7 +1497,149 @@
         "Level 2 (3 to 4 marks): describes at least two abiotic changes and explains their effects on plants using processes such as photosynthesis or water loss.",
         "Level 1 (1 to 2 marks): states one or two changes with little explanation."
       ],
-      "explanation": "The main change is more light, which increases photosynthesis. Good answers also consider temperature, moisture and wind, and how different species respond."
+      "explanation": "The main change is more light, which increases photosynthesis. Good answers also consider temperature, moisture and wind, and how different species respond.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Light intensity increases",
+            "hint": "Say how the amount of light reaching the floor changes.",
+            "any": [
+              [
+                "light|sunlight",
+                "more|increas*|higher|brighter"
+              ]
+            ]
+          },
+          {
+            "text": "So rate of photosynthesis increases for ground plants",
+            "hint": "Name the process in plants that this change speeds up.",
+            "any": [
+              [
+                "photosynthes*",
+                "increas*|more|faster|higher|quicker"
+              ]
+            ]
+          },
+          {
+            "text": "More glucose so faster growth",
+            "hint": "Say what the plants make more of, and the effect on them.",
+            "any": [
+              [
+                "glucose|sugar*|biomass|starch",
+                "more|increas*"
+              ],
+              [
+                "grow*",
+                "faster|more|quick*|increas*|better"
+              ]
+            ]
+          },
+          {
+            "text": "Light-loving species can now grow; shade species may decline",
+            "hint": "Say how the types of plants on the floor might change.",
+            "any": [
+              [
+                "new|different|light loving|light-loving|sun loving|other",
+                "species|plant*",
+                "grow*|colonis*|coloniz*|appear*|move* in|thrive*|survive*"
+              ],
+              [
+                "shade",
+                "declin*|die*|decreas*|outcompet*|fewer|less|cannot|cant|not|no longer"
+              ]
+            ]
+          },
+          {
+            "text": "Temperature may increase in the day",
+            "hint": "Say how the temperature on the floor might change.",
+            "any": [
+              [
+                "warmer|hotter"
+              ],
+              [
+                "temperature",
+                "increas*|rise*|higher|goes up|go up"
+              ]
+            ]
+          },
+          {
+            "text": "Soil moisture may fall (more evaporation) or rise (tree no longer takes up water)",
+            "hint": "Say how the soil water might change, and why.",
+            "any": [
+              [
+                "soil|ground|moisture",
+                "evaporat*|dri*|drier|less water|lose* water|wetter|more water"
+              ],
+              [
+                "tree",
+                "water",
+                "no longer|not|stop*"
+              ]
+            ]
+          },
+          {
+            "text": "Wind intensity increases",
+            "hint": "Say how the movement of air near the ground changes.",
+            "any": [
+              [
+                "wind*",
+                "more|increas*|stronger|exposed|higher"
+              ]
+            ]
+          },
+          {
+            "text": "More water loss by transpiration",
+            "hint": "Say how the plants' water loss might change.",
+            "any": [
+              [
+                "transpir*|wilt*|water loss|lose water|loses water|lose more water"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "More light reaches the woodland floor, so the rate of photosynthesis increases in the ground plants. This means they make more glucose and grow faster, and new light-loving species can now grow there. The temperature may also increase in the day, and the wind is stronger, so more water evaporates from the soil and the plants lose more water by transpiration. Species that need shade may decline.",
+        "tests": [
+          {
+            "answer": "More light reaches the woodland floor, so the rate of photosynthesis increases in the ground plants. This means they make more glucose and grow faster, and new light-loving species can now grow there. The temperature may also increase in the day, and the wind is stronger, so more water evaporates from the soil and the plants lose more water by transpiration. Species that need shade may decline.",
+            "expect": 4
+          },
+          {
+            "answer": "More light gets to the floor so the plants photosynthesise more.",
+            "expect": 2
+          },
+          {
+            "answer": "There is more light, more photosynthesis, more wind and it is warmer.",
+            "expect": 2
+          },
+          {
+            "answer": "The plants will grow differently because the tree has gone.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-abiotic-factors-q27",
@@ -872,7 +1654,177 @@
         "Level 2 (3 to 4 marks): explains at least one physiological effect and one effect on distribution or other species.",
         "Level 1 (1 to 2 marks): simple statements, for example fish move away or die, with little explanation."
       ],
-      "explanation": "Two abiotic links are expected: less dissolved oxygen in warm water, and the effect of temperature on enzymes. Then follow the change through the community via predators, prey and competitors."
+      "explanation": "Two abiotic links are expected: less dissolved oxygen in warm water, and the effect of temperature on enzymes. Then follow the change through the community via predators, prey and competitors.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Warmer water holds less dissolved oxygen",
+            "hint": "Say how temperature affects the gas dissolved in the water.",
+            "any": [
+              [
+                "warm*|temperature|heat*|hotter",
+                "less|lower|reduc*|decreas*",
+                "oxygen"
+              ],
+              [
+                "less|lower|reduc*|decreas*",
+                "dissolved oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "Less oxygen for aerobic respiration in fish",
+            "hint": "Name the process in fish that needs this gas.",
+            "any": [
+              [
+                "respir*",
+                "less|not|cannot|cant|reduc*|slow*|lack*|harder|without"
+              ]
+            ]
+          },
+          {
+            "text": "Fish may be less active or die",
+            "hint": "Say what happens to the fish themselves.",
+            "any": [
+              [
+                "fish",
+                "die*|death|less active|suffocat*|fewer|decreas*|declin*"
+              ]
+            ]
+          },
+          {
+            "text": "Temperature affects enzyme activity in fish",
+            "hint": "Name the molecules in the fish that are affected by temperature.",
+            "any": [
+              [
+                "enzym*",
+                "faster|activity|rate|metabolis*|reaction*|affect*|work*"
+              ]
+            ]
+          },
+          {
+            "text": "Above the optimum enzymes may denature, so metabolism and growth are affected",
+            "hint": "Say what happens to these molecules at too high a temperature.",
+            "any": [
+              [
+                "denatur*"
+              ],
+              [
+                "active site*",
+                "chang*|shape"
+              ]
+            ]
+          },
+          {
+            "text": "Fish move to cooler water where conditions suit them",
+            "hint": "Say how the distribution of fish changes.",
+            "any": [
+              [
+                "move*|migrat*|swim*|shift*|distribut*|relocat*|leave*",
+                "cool*|cold*|deeper|deep|north*|south*|equator|pole*|polar"
+              ]
+            ]
+          },
+          {
+            "text": "Predators that eat the fish (seabirds, seals) are affected",
+            "hint": "Follow the change up the food chain.",
+            "any": [
+              [
+                "predator*|seabird*|seal*|bird*|eat the fish|eat them|feed on the fish",
+                "decreas*|fewer|less|declin*|starv*|die*|move*|affect*|food"
+              ]
+            ]
+          },
+          {
+            "text": "Prey of the fish may increase / new species move in and compete",
+            "hint": "Think about what the fish eat and what other species might do.",
+            "any": [
+              [
+                "prey|invertebrate*|smaller fish|plankton",
+                "increas*|more|grow*"
+              ],
+              [
+                "new|other|different|warm water|tropical",
+                "species",
+                "move* in|arriv*|compet*|replac*|colonis*|coloniz*|invad*"
+              ],
+              [
+                "compet*"
+              ]
+            ]
+          },
+          {
+            "text": "Coral may be damaged, removing habitats",
+            "hint": "Think about other organisms that provide habitats in the sea.",
+            "any": [
+              [
+                "coral*",
+                "bleach*|damag*|die*|death|habitat*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              4
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              1,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Warmer water holds less dissolved oxygen, so there is less oxygen for aerobic respiration in the fish. This means fish may become less active or die. Temperature also affects enzyme activity, and above the optimum the enzymes denature, so metabolism and growth are affected. As a result fish move to cooler, deeper water further from the equator. Predators such as seabirds and seals then have less food and decline, while the prey of the fish may increase. New species from warmer areas may move in and compete, so the whole community changes.",
+        "tests": [
+          {
+            "answer": "Warmer water holds less dissolved oxygen, so there is less oxygen for aerobic respiration in the fish. This means fish may become less active or die. Temperature also affects enzyme activity, and above the optimum the enzymes denature, so metabolism and growth are affected. As a result fish move to cooler, deeper water further from the equator. Predators such as seabirds and seals then have less food and decline, while the prey of the fish may increase. New species from warmer areas may move in and compete, so the whole community changes.",
+            "expect": 6
+          },
+          {
+            "answer": "Warmer water holds less oxygen so the fish cannot respire. The fish move to colder water.",
+            "expect": 4
+          },
+          {
+            "answer": "The fish move to deeper water and the seabirds that eat them have less food.",
+            "expect": 2
+          },
+          {
+            "answer": "The fish don't like the heat.",
+            "expect": 0
+          },
+          {
+            "answer": "Warmer water holds less dissolved oxygen so fish cannot respire and die. The fish move to cooler water, so seals have less food and decline.",
+            "expect": 4
+          }
+        ]
+      }
     },
     {
       "id": "b7-abiotic-factors-q28",
@@ -889,7 +1841,140 @@
         "Level 2 (3 to 4 marks): compares two or more abiotic factors between the sites and links them to which plants can survive.",
         "Level 1 (1 to 2 marks): names one or two factors that differ without clear explanation."
       ],
-      "explanation": "Compare wind, moisture and mineral content between the two sites, and link each to survival. Only adapted plants survive the harsher conditions on the dune top."
+      "explanation": "Compare wind, moisture and mineral content between the two sites, and link each to survival. Only adapted plants survive the harsher conditions on the dune top.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The dune top is more exposed to strong wind",
+            "hint": "Compare how windy the two sites are.",
+            "any": [
+              [
+                "windy|windier|exposed|strong wind*|more wind|high wind*|wind speed*|wind intensity"
+              ]
+            ]
+          },
+          {
+            "text": "Wind increases water loss by transpiration",
+            "hint": "Say how the wind affects the plants' water loss.",
+            "any": [
+              [
+                "transpir*|evaporat*",
+                "more|increas*|faster|higher"
+              ],
+              [
+                "los*",
+                "water",
+                "more|faster|increas*"
+              ]
+            ]
+          },
+          {
+            "text": "Sand drains quickly so moisture level is low",
+            "hint": "Compare how much water is in the ground at the two sites.",
+            "any": [
+              [
+                "drain*|dry|drier|dries|low moisture|less moisture|little water|less water"
+              ]
+            ]
+          },
+          {
+            "text": "Few mineral ions in loose sand",
+            "hint": "Compare the nutrients in the ground at the two sites.",
+            "any": [
+              [
+                "mineral*|nutrient*|nitrate*",
+                "few*|less|low*|little|lack*|poor"
+              ]
+            ]
+          },
+          {
+            "text": "Salt spray from the sea",
+            "hint": "Think about what the sea adds to the exposed dune top.",
+            "any": [
+              [
+                "salt*"
+              ]
+            ]
+          },
+          {
+            "text": "Only plants adapted to dry, windy, salty conditions survive (e.g. marram grass)",
+            "hint": "Say what kind of plant can live at the top.",
+            "any": [
+              [
+                "adapt*|marram|xerophyt*|tolerat*"
+              ]
+            ]
+          },
+          {
+            "text": "The hollow is sheltered, moister and has more organic matter and mineral ions",
+            "hint": "Describe the conditions in the hollow.",
+            "any": [
+              [
+                "sheltered|shelter*|protected from|less wind*|moister|wetter|organic matter|humus|more mineral*|more nutrient*"
+              ],
+              [
+                "hollow|b",
+                "more water|more moisture"
+              ]
+            ]
+          },
+          {
+            "text": "So a wider range of plants can grow there and compete",
+            "hint": "Say how the plant community in the hollow differs.",
+            "any": [
+              [
+                "more|wider|greater|larger|bigger",
+                "species|variety|range|diversity|types of plant*|kinds of plant*"
+              ],
+              [
+                "compet*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The top of the dune, A, is more exposed to strong wind, which increases water loss by transpiration. The sand drains quickly so the moisture level is low, and there are few mineral ions and lots of salt spray. So only plants adapted to dry, windy, salty conditions, such as marram grass, can survive there. The hollow, B, is sheltered and moister and has more organic matter and mineral ions, so a wider range of plant species can grow there and compete.",
+        "tests": [
+          {
+            "answer": "The top of the dune, A, is more exposed to strong wind, which increases water loss by transpiration. The sand drains quickly so the moisture level is low, and there are few mineral ions and lots of salt spray. So only plants adapted to dry, windy, salty conditions, such as marram grass, can survive there. The hollow, B, is sheltered and moister and has more organic matter and mineral ions, so a wider range of plant species can grow there and compete.",
+            "expect": 4
+          },
+          {
+            "answer": "The top is windy and dry so only marram grass grows there.",
+            "expect": 3
+          },
+          {
+            "answer": "The top is windy so plants lose more water.",
+            "expect": 2
+          },
+          {
+            "answer": "The plants at B are bigger.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

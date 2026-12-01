@@ -387,7 +387,40 @@
       "markScheme": [
         "1 mark: meiosis"
       ],
-      "explanation": "Gametes are made by meiosis in the reproductive organs."
+      "explanation": "Gametes are made by meiosis in the reproductive organs.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Meiosis",
+            "hint": "Name the type of cell division that halves the chromosome number.",
+            "any": [
+              [
+                "meiosis"
+              ]
+            ],
+            "reject": [
+              [
+                "mitosis"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Meiosis",
+        "tests": [
+          {
+            "answer": "Meiosis",
+            "expect": 1
+          },
+          {
+            "answer": "Mitosis",
+            "expect": 0
+          },
+          {
+            "answer": "Cell division",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-meiosis-q11",
@@ -406,7 +439,58 @@
         "1 mark: two gametes join / fuse at fertilisation",
         "1 mark: so the fertilised egg has the normal (full) number of chromosomes / number does not double each generation"
       ],
-      "explanation": "Each gamete brings one set; together they give the full set. If gametes had the full number, the chromosome number would double every generation."
+      "explanation": "Each gamete brings one set; together they give the full set. If gametes had the full number, the chromosome number would double every generation.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Two gametes join / fuse at fertilisation",
+            "hint": "Say what happens to the gametes when they meet.",
+            "any": [
+              [
+                "gamete*|sex cell*|sperm|egg*",
+                "join*|fuse*|fusion|combin*|meet*|fertilis*|fertiliz*|unite*"
+              ]
+            ]
+          },
+          {
+            "text": "So the fertilised egg has the normal (full) number of chromosomes / the number does not double each generation",
+            "hint": "Say what this means for the chromosome number of the new cell.",
+            "any": [
+              [
+                "full|normal|correct|right number|complete|diploid|46|restor*|original|two sets|23 pairs|back to",
+                "number|chromosome*|set*"
+              ],
+              [
+                "not|never|no|wont|doesnt|dont|stop*|prevent*",
+                "doubl*"
+              ],
+              [
+                "otherwise|would|else",
+                "doubl*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "At fertilisation two gametes fuse together, so the fertilised egg has the full number of chromosomes and the number does not double each generation.",
+        "tests": [
+          {
+            "answer": "At fertilisation two gametes fuse together, so the fertilised egg has the full number of chromosomes and the number does not double each generation.",
+            "expect": 2
+          },
+          {
+            "answer": "The sperm and egg join together.",
+            "expect": 1
+          },
+          {
+            "answer": "Otherwise the number of chromosomes would double every generation.",
+            "expect": 1
+          },
+          {
+            "answer": "So they are smaller and can move faster.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-meiosis-q12",
@@ -427,7 +511,85 @@
         "1 mark: the cell divides twice to form four gametes",
         "1 mark: each gamete has a single set of chromosomes / gametes are genetically different"
       ],
-      "explanation": "This is the spec sequence for meiosis: copy, divide twice, four genetically different gametes, each with one set of chromosomes."
+      "explanation": "This is the spec sequence for meiosis: copy, divide twice, four genetically different gametes, each with one set of chromosomes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Copies of the genetic information (chromosomes) are made",
+            "hint": "Say what happens to the genetic information before the cell divides.",
+            "any": [
+              [
+                "cop*|replicat*|duplicat*",
+                "chromosome*|genetic information|genetic material|dna|genes"
+              ]
+            ]
+          },
+          {
+            "text": "The cell divides twice to form four gametes",
+            "hint": "Say how many times the cell divides and how many cells form.",
+            "any": [
+              [
+                "twice|two division*|2 division*|two times|divides two|second division"
+              ],
+              [
+                "four|4",
+                "gamete*|cell*|sperm|egg*|daughter*"
+              ]
+            ],
+            "reject": [
+              [
+                "divides once|one division|single division|two gametes|2 gametes|two cells are|two daughter cells|2 cells"
+              ]
+            ]
+          },
+          {
+            "text": "Each gamete has a single set of chromosomes / gametes are genetically different",
+            "hint": "Describe the chromosomes or genetic make-up of the gametes.",
+            "any": [
+              [
+                "half|halve*|halving|haploid|single set|one set|one of each pair|one from each pair|one copy of each|23",
+                "chromosome*|genetic*|dna"
+              ],
+              [
+                "single set|one set|haploid"
+              ],
+              [
+                "genetically|genetic",
+                "different|unique|vary|varied|not identical|non identical"
+              ]
+            ],
+            "reject": [
+              [
+                "gamete*|cells",
+                "genetically identical|identical to each other|clones|identical to the parent"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "First, copies of the chromosomes are made. Then the cell divides twice to form four gametes. Each gamete has a single set of chromosomes and they are all genetically different.",
+        "tests": [
+          {
+            "answer": "First, copies of the chromosomes are made. Then the cell divides twice to form four gametes. Each gamete has a single set of chromosomes and they are all genetically different.",
+            "expect": 3
+          },
+          {
+            "answer": "The cell divides twice to make four gametes.",
+            "expect": 1
+          },
+          {
+            "answer": "The DNA is replicated and then the cell splits into four sex cells, each with half the number of chromosomes.",
+            "expect": 3
+          },
+          {
+            "answer": "The cell divides to make gametes.",
+            "expect": 0
+          },
+          {
+            "answer": "The chromosomes are copied and the cell divides once to make two genetically identical cells.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b6-meiosis-q13",
@@ -445,7 +607,210 @@
       "markScheme": [
         "1 mark each, any two (must compare): mitosis makes 2 cells, meiosis makes 4; mitosis cells genetically identical, meiosis cells genetically different; mitosis cells have the full number of chromosomes, meiosis cells have half; mitosis makes body cells, meiosis makes gametes"
       ],
-      "explanation": "Differences must refer to both processes. Compare number of cells, chromosome number and whether they are genetically identical."
+      "explanation": "Differences must refer to both processes. Compare number of cells, chromosome number and whether they are genetically identical.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Mitosis makes 2 cells, meiosis makes 4",
+            "hint": "Compare how many cells each process makes.",
+            "any": [
+              {
+                "terms": [
+                  "mitosis",
+                  "two|2",
+                  "meiosis",
+                  "four|4"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "meiosis",
+                  "four|4",
+                  "mitosis",
+                  "two|2"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "mitosis",
+                  "two|2",
+                  "four|4",
+                  "meiosis"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "meiosis",
+                  "four|4",
+                  "two|2",
+                  "mitosis"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "mitosis",
+                  "four|4",
+                  "meiosis",
+                  "two|2"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Mitosis cells are genetically identical, meiosis cells are genetically different",
+            "hint": "Compare whether the cells are genetically identical.",
+            "any": [
+              {
+                "terms": [
+                  "mitosis",
+                  "identical|clones|clone|the same",
+                  "meiosis",
+                  "different|unique|varied|vary|varies|variation|not identical|non identical"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "meiosis",
+                  "different|unique|varied|vary|varies|variation|not identical|non identical",
+                  "mitosis",
+                  "identical|clones|clone|the same"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "mitosis",
+                  "identical|clones|clone|the same",
+                  "different|unique|varied|vary|varies|variation|not identical|non identical",
+                  "meiosis"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "meiosis",
+                  "different|unique|varied|vary|varies|variation|not identical|non identical",
+                  "identical|clones|clone|the same",
+                  "mitosis"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "meiosis",
+                  "identical",
+                  "mitosis",
+                  "different"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Mitosis cells have the full number of chromosomes, meiosis cells have half",
+            "hint": "Compare the number of chromosomes in the cells.",
+            "any": [
+              {
+                "terms": [
+                  "mitosis",
+                  "full|same number|46|diploid|two sets|pairs|paired|complete|normal|all the chromosomes|whole",
+                  "meiosis",
+                  "half|halve*|haploid|23|single set|one set"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "meiosis",
+                  "half|halve*|haploid|23|single set|one set",
+                  "mitosis",
+                  "full|same number|46|diploid|two sets|pairs|paired|complete|normal|all the chromosomes|whole"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "mitosis",
+                  "half",
+                  "meiosis",
+                  "full|46"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Mitosis makes body cells, meiosis makes gametes",
+            "hint": "Compare what type of cells each process makes.",
+            "any": [
+              {
+                "terms": [
+                  "mitosis",
+                  "body cell*|growth|grow*|repair*|somatic|asexual",
+                  "meiosis",
+                  "gamete*|sex cell*|sperm|egg*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "meiosis",
+                  "gamete*|sex cell*|sperm|egg*",
+                  "mitosis",
+                  "body cell*|growth|grow*|repair*|somatic|asexual"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "mitosis",
+                  "gamete*",
+                  "meiosis",
+                  "body cell*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Mitosis produces two cells whereas meiosis produces four. Mitosis produces genetically identical cells but meiosis produces genetically different cells.",
+        "tests": [
+          {
+            "answer": "Mitosis produces two cells whereas meiosis produces four. Mitosis produces genetically identical cells but meiosis produces genetically different cells.",
+            "expect": 2
+          },
+          {
+            "answer": "Mitosis makes body cells but meiosis makes gametes. Mitosis cells have the full number of chromosomes but meiosis cells have half.",
+            "expect": 2
+          },
+          {
+            "answer": "Mitosis produces two cells whereas meiosis produces four.",
+            "expect": 1
+          },
+          {
+            "answer": "Mitosis is used for growth. Meiosis is different.",
+            "expect": 0
+          },
+          {
+            "answer": "Mitosis makes four cells and meiosis makes two cells.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-meiosis-q14",
@@ -464,7 +829,61 @@
         "1 mark: divides by mitosis / number of cells increases (to form an embryo)",
         "1 mark: cells differentiate (become specialised) as the embryo develops"
       ],
-      "explanation": "The new cell divides by mitosis to make an embryo, and as it develops its cells differentiate into specialised cells."
+      "explanation": "The new cell divides by mitosis to make an embryo, and as it develops its cells differentiate into specialised cells.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Divides by mitosis / the number of cells increases (to form an embryo)",
+            "hint": "Say how the fertilised egg makes more cells.",
+            "any": [
+              [
+                "mitosis"
+              ],
+              [
+                "number of cells|cell number|more cells|many cells|lots of cells",
+                "increas*|grow*|rise*|make*|form*|produce*"
+              ],
+              [
+                "divid*|division|split*",
+                "embryo|many|more|repeated*|again|ball of cells"
+              ]
+            ],
+            "reject": [
+              [
+                "by meiosis|undergoes meiosis|meiosis occurs|meiosis happens|through meiosis|using meiosis|divides by meiosis"
+              ]
+            ]
+          },
+          {
+            "text": "Cells differentiate (become specialised) as the embryo develops",
+            "hint": "Say what happens to the cells as the embryo develops.",
+            "any": [
+              [
+                "differentiat*|specialis*|specializ*|different types of cell*|different kinds of cell*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The fertilised egg divides by mitosis, so the number of cells increases to form an embryo. As the embryo develops, the cells differentiate into specialised cells.",
+        "tests": [
+          {
+            "answer": "The fertilised egg divides by mitosis, so the number of cells increases to form an embryo. As the embryo develops, the cells differentiate into specialised cells.",
+            "expect": 2
+          },
+          {
+            "answer": "It divides by mitosis to form an embryo.",
+            "expect": 1
+          },
+          {
+            "answer": "It divides by meiosis and the cells become specialised.",
+            "expect": 1
+          },
+          {
+            "answer": "It grows into a baby.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-meiosis-q15",
@@ -486,7 +905,74 @@
         "1 mark: fertilisation joins two gametes, restoring the full (paired) number",
         "1 mark: gametes are genetically different and fusion of gametes from two parents (random) gives new combinations, so offspring vary"
       ],
-      "explanation": "Halving then restoring keeps the number constant. Variation arises because each gamete has a unique combination of chromosomes and fertilisation randomly brings together gametes from two parents."
+      "explanation": "Halving then restoring keeps the number constant. Variation arises because each gamete has a unique combination of chromosomes and fertilisation randomly brings together gametes from two parents.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Meiosis halves the chromosome number / gametes have one set",
+            "hint": "Say what meiosis does to the number of chromosomes.",
+            "any": [
+              [
+                "meiosis|gamete*|sex cell*|sperm|egg*",
+                "half|halve*|halving|haploid|single set|one set|one of each pair|one from each pair|one copy of each|23"
+              ]
+            ]
+          },
+          {
+            "text": "Fertilisation joins two gametes, restoring the full (paired) number",
+            "hint": "Say what fertilisation does to the chromosome number.",
+            "any": [
+              [
+                "fertilis*|fertiliz*|fuse*|fusion|join*|combin*",
+                "full|normal|correct|right number|complete|diploid|46|restor*|original|two sets|23 pairs|back to"
+              ]
+            ]
+          },
+          {
+            "text": "Gametes are genetically different and random fusion of gametes from two parents gives new combinations, so offspring vary",
+            "hint": "Explain where the variation comes from.",
+            "any": [
+              [
+                "gamete*|sex cell*|sperm|egg*",
+                "genetically|genetic",
+                "different|unique|vary|varied|variety"
+              ],
+              [
+                "random*",
+                "fertilis*|fertiliz*|fuse*|fusion|join*|combin*|gamete*|sperm|egg*"
+              ],
+              [
+                "new|different|unique",
+                "combination*|mix*"
+              ],
+              [
+                "mix*|combin*",
+                "genetic information|gene*|allele*|chromosome*|dna",
+                "two parents|both parents|each parent|mother and father|parents"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Meiosis halves the chromosome number, so each gamete has a single set of chromosomes. At fertilisation two gametes fuse, which restores the full number of chromosomes in pairs. The gametes are genetically different and fertilisation is random, so genetic information from two parents is mixed and the offspring show variation.",
+        "tests": [
+          {
+            "answer": "Meiosis halves the chromosome number, so each gamete has a single set of chromosomes. At fertilisation two gametes fuse, which restores the full number of chromosomes in pairs. The gametes are genetically different and fertilisation is random, so genetic information from two parents is mixed and the offspring show variation.",
+            "expect": 3
+          },
+          {
+            "answer": "Gametes have half the number of chromosomes. When they join at fertilisation the full number is restored.",
+            "expect": 2
+          },
+          {
+            "answer": "Meiosis makes gametes with 23 chromosomes.",
+            "expect": 1
+          },
+          {
+            "answer": "The chromosomes stay the same and the babies look different.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-meiosis-q16",
@@ -520,6 +1006,48 @@
             "Donkey",
             "62"
           ]
+        ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "32 + 31 = 63",
+            "hint": "Add the chromosomes from each parent's gamete.",
+            "any": [
+              [
+                "63"
+              ]
+            ]
+          },
+          {
+            "text": "Chromosomes are not in matching pairs (odd number), so they cannot separate properly into gametes",
+            "hint": "Think about what chromosomes must do during meiosis.",
+            "any": [
+              [
+                "chromosome*|they",
+                "not|cannot|cant|unable|no|unmatched|unpaired|odd",
+                "pair*|match*|homologous|separat*"
+              ],
+              [
+                "odd number"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "32 + 31 = 63 chromosomes. The mule has an odd number of chromosomes that are not in matching pairs, so they cannot separate properly into gametes during meiosis.",
+        "tests": [
+          {
+            "answer": "32 + 31 = 63 chromosomes. The mule has an odd number of chromosomes that are not in matching pairs, so they cannot separate properly into gametes during meiosis.",
+            "expect": 2
+          },
+          {
+            "answer": "63",
+            "expect": 1
+          },
+          {
+            "answer": "126. The mule is too old.",
+            "expect": 0
+          }
         ]
       }
     },
@@ -705,7 +1233,40 @@
       "markScheme": [
         "1 mark: anther or ovary (accept ovule, stamen)"
       ],
-      "explanation": "Plant gametes are made in the anthers (pollen) and the ovaries (egg cells), so meiosis happens there."
+      "explanation": "Plant gametes are made in the anthers (pollen) and the ovaries (egg cells), so meiosis happens there.",
+      "rubric": {
+        "firstN": 1,
+        "points": [
+          {
+            "text": "Anther or ovary (accept ovule, stamen)",
+            "hint": "Name a part of the flower where gametes are made.",
+            "any": [
+              [
+                "anther*|ovary|ovaries|ovule*|stamen*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Anther",
+        "tests": [
+          {
+            "answer": "Anther",
+            "expect": 1
+          },
+          {
+            "answer": "the ovary",
+            "expect": 1
+          },
+          {
+            "answer": "Petal",
+            "expect": 0
+          },
+          {
+            "answer": "stigma and anther",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-meiosis-q25",
@@ -720,7 +1281,272 @@
         "Level 1 (1 to 2 marks): simple statements, mostly about one process.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Good answers use comparative language ('whereas', 'but') and cover number of cells, chromosome number, genetic identity and where or why each happens."
+      "explanation": "Good answers use comparative language ('whereas', 'but') and cover number of cells, chromosome number, genetic identity and where or why each happens.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Mitosis one division, meiosis two divisions",
+            "hint": "Compare the number of divisions.",
+            "any": [
+              {
+                "terms": [
+                  "mitosis",
+                  "one|once|single",
+                  "meiosis",
+                  "two|twice"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "meiosis",
+                  "two|twice",
+                  "mitosis",
+                  "one|once|single"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Mitosis two cells, meiosis four",
+            "hint": "Compare the number of cells made.",
+            "any": [
+              {
+                "terms": [
+                  "mitosis",
+                  "two|2",
+                  "meiosis",
+                  "four|4"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "meiosis",
+                  "four|4",
+                  "mitosis",
+                  "two|2"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "mitosis",
+                  "two|2",
+                  "four|4",
+                  "meiosis"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "meiosis",
+                  "four|4",
+                  "two|2",
+                  "mitosis"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Mitosis full chromosome number, meiosis half",
+            "hint": "Compare the chromosome number of the cells made.",
+            "any": [
+              {
+                "terms": [
+                  "mitosis",
+                  "full|same number|46|diploid|two sets|pairs|paired|complete|normal|all the chromosomes|whole",
+                  "meiosis",
+                  "half|halve*|haploid|23|single set|one set"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "meiosis",
+                  "half|halve*|haploid|23|single set|one set",
+                  "mitosis",
+                  "full|same number|46|diploid|two sets|pairs|paired|complete|normal|all the chromosomes|whole"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Mitosis cells genetically identical, meiosis cells genetically different",
+            "hint": "Compare whether the cells made are genetically identical.",
+            "any": [
+              {
+                "terms": [
+                  "mitosis",
+                  "identical|clones|clone|the same",
+                  "meiosis",
+                  "different|unique|varied|vary|varies|variation|not identical|non identical"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "meiosis",
+                  "different|unique|varied|vary|varies|variation|not identical|non identical",
+                  "mitosis",
+                  "identical|clones|clone|the same"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "mitosis",
+                  "identical|clones|clone|the same",
+                  "different|unique|varied|vary|varies|variation|not identical|non identical",
+                  "meiosis"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "meiosis",
+                  "different|unique|varied|vary|varies|variation|not identical|non identical",
+                  "identical|clones|clone|the same",
+                  "mitosis"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Mitosis for growth, repair and asexual reproduction, meiosis makes gametes",
+            "hint": "Compare what each type of division is used for.",
+            "any": [
+              {
+                "terms": [
+                  "mitosis",
+                  "body cell*|growth|grow*|repair*|somatic|asexual",
+                  "meiosis",
+                  "gamete*|sex cell*|sperm|egg*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "meiosis",
+                  "gamete*|sex cell*|sperm|egg*",
+                  "mitosis",
+                  "body cell*|growth|grow*|repair*|somatic|asexual"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Mitosis throughout the body, meiosis only in reproductive organs",
+            "hint": "Compare where in the body each happens.",
+            "any": [
+              [
+                "meiosis",
+                "testes|testis|testicle*|ovary|ovaries|reproductive organ*|sex organ*"
+              ]
+            ]
+          },
+          {
+            "text": "Both involve copying genetic information first",
+            "hint": "Say what both processes do before dividing.",
+            "any": [
+              [
+                "both",
+                "cop*|replicat*|duplicat*"
+              ]
+            ]
+          },
+          {
+            "text": "Level 1: a correct simple statement about one process",
+            "hint": "Give at least one correct fact about mitosis or meiosis.",
+            "any": [
+              [
+                "meiosis",
+                "four|4|gamete*|sex cell*|half|haploid|23|different|two divisions|twice|reproductive organ*|testes|ovar*"
+              ],
+              [
+                "mitosis",
+                "two|2|identical|clone*|growth|repair*|full|46|body cell*|one division|once"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "mitosis",
+                  "four|4",
+                  "meiosis",
+                  "two|2"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "meiosis",
+                  "identical",
+                  "mitosis",
+                  "different"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "mitosis",
+                  "gamete*",
+                  "meiosis",
+                  "body cell*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Mitosis involves one division whereas meiosis involves two divisions, so mitosis makes two cells but meiosis makes four. Mitosis cells have the full number of chromosomes, whereas meiosis cells have half. Mitosis produces genetically identical cells but meiosis produces genetically different cells. Mitosis is for growth and repair, whereas meiosis makes gametes in the reproductive organs.",
+        "tests": [
+          {
+            "answer": "Mitosis involves one division whereas meiosis involves two divisions, so mitosis makes two cells but meiosis makes four. Mitosis cells have the full number of chromosomes, whereas meiosis cells have half. Mitosis produces genetically identical cells but meiosis produces genetically different cells. Mitosis is for growth and repair, whereas meiosis makes gametes in the reproductive organs.",
+            "expect": 4
+          },
+          {
+            "answer": "Mitosis makes two cells but meiosis makes four. Mitosis makes identical cells but meiosis makes different cells. Mitosis is for growth but meiosis makes gametes.",
+            "expect": 3
+          },
+          {
+            "answer": "Mitosis makes two identical cells. Meiosis makes four cells.",
+            "expect": 1
+          },
+          {
+            "answer": "They are both types of cell division.",
+            "expect": 0
+          },
+          {
+            "answer": "Mitosis makes four cells and meiosis makes two.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-meiosis-q26",
@@ -736,7 +1562,177 @@
         "Level 1 (1 to 2 marks): simple statements, for example that sperm and egg each have 23 chromosomes and join.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The answer must link the process to both outcomes: the constant number (halving by meiosis, restoring at fertilisation, kept by mitosis) and variation (different gametes, random fusion, genes from two parents)."
+      "explanation": "The answer must link the process to both outcomes: the constant number (halving by meiosis, restoring at fertilisation, kept by mitosis) and variation (different gametes, random fusion, genes from two parents).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Meiosis in testes and ovaries makes gametes",
+            "hint": "Name the type of division that makes sperm and eggs, and where.",
+            "any": [
+              [
+                "meiosis",
+                "testes|testis|testicle*|ovary|ovaries|reproductive organ*|sex organ*|gamete*|sperm|egg*|sex cell*"
+              ]
+            ]
+          },
+          {
+            "text": "Each gamete has 23 chromosomes (a single set, one of each pair)",
+            "hint": "Give the number of chromosomes in each gamete.",
+            "any": [
+              [
+                "half|halve*|halving|haploid|single set|one set|one of each pair|one from each pair|one copy of each|23",
+                "chromosome*|gamete*|sperm|egg*|set"
+              ]
+            ]
+          },
+          {
+            "text": "Genetic information is copied and the cell divides twice to make four gametes",
+            "hint": "Describe the steps of the division that makes gametes.",
+            "any": [
+              [
+                "twice|two division*|second division|four|4",
+                "divid*|division*|gamete*|cells"
+              ],
+              [
+                "cop*|replicat*|duplicat*",
+                "genetic information|chromosome*|dna"
+              ]
+            ]
+          },
+          {
+            "text": "Gametes are genetically different (different combinations of chromosomes)",
+            "hint": "Describe how the gametes differ from each other.",
+            "any": [
+              [
+                "gamete*|sex cell*|sperm|egg*",
+                "genetically|genetic",
+                "different|unique|vary|varied"
+              ],
+              [
+                "gamete*|sex cell*|sperm|egg*",
+                "different combination*|unique combination*"
+              ]
+            ]
+          },
+          {
+            "text": "Fertilisation: sperm (23) and egg (23) fuse to give 46 (23 pairs)",
+            "hint": "Say what happens to the chromosome number at fertilisation.",
+            "any": [
+              [
+                "fertilis*|fertiliz*|fuse*|fusion|join*|combin*",
+                "46|full|restor*|23 pairs|normal|diploid"
+              ]
+            ]
+          },
+          {
+            "text": "One of each pair from each parent; random fusion mixes genetic information, giving variation",
+            "hint": "Explain why the child is genetically different from both parents.",
+            "any": [
+              [
+                "random*",
+                "fertilis*|fertiliz*|fuse*|fusion|join*|combin*|gamete*|sperm|egg*"
+              ],
+              [
+                "mix*|combin*",
+                "genetic*|gene*|allele*|chromosome*|dna",
+                "parent*|mother|father"
+              ],
+              [
+                "one|half",
+                "each parent|from the mother|from the father|both parents"
+              ]
+            ]
+          },
+          {
+            "text": "The fertilised egg divides by mitosis, so the number of cells increases to form an embryo, all with 46 chromosomes",
+            "hint": "Say how the fertilised egg becomes an embryo.",
+            "any": [
+              [
+                "mitosis"
+              ]
+            ],
+            "reject": [
+              [
+                "fertilised egg|zygote|embryo",
+                "meiosis"
+              ]
+            ]
+          },
+          {
+            "text": "Cells differentiate as the embryo develops",
+            "hint": "Say what happens to the embryo's cells as it develops.",
+            "any": [
+              [
+                "differentiat*|specialis*|specializ*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              2,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "requires": [
+              2,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              2,
+              5
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Gametes are made by meiosis in the testes and ovaries. The genetic information is copied and the cell divides twice to make four gametes. Each gamete has 23 chromosomes, a single set with one of each pair, so the number is halved. The gametes are all genetically different. At fertilisation a sperm with 23 chromosomes fuses with an egg with 23 chromosomes, which restores the full number of 46 in 23 pairs. Fertilisation is random and genetic information from both parents is mixed, so the child is genetically different from both parents. The fertilised egg then divides by mitosis, which copies the chromosomes exactly so every body cell has 46, and the number of cells increases to form an embryo. As the embryo develops its cells differentiate.",
+        "tests": [
+          {
+            "answer": "Gametes are made by meiosis in the testes and ovaries. The genetic information is copied and the cell divides twice to make four gametes. Each gamete has 23 chromosomes, a single set with one of each pair, so the number is halved. The gametes are all genetically different. At fertilisation a sperm with 23 chromosomes fuses with an egg with 23 chromosomes, which restores the full number of 46 in 23 pairs. Fertilisation is random and genetic information from both parents is mixed, so the child is genetically different from both parents. The fertilised egg then divides by mitosis, which copies the chromosomes exactly so every body cell has 46, and the number of cells increases to form an embryo. As the embryo develops its cells differentiate.",
+            "expect": 6
+          },
+          {
+            "answer": "Meiosis makes sperm and eggs with 23 chromosomes. They join at fertilisation to give 46 chromosomes. The gametes are genetically different.",
+            "expect": 4
+          },
+          {
+            "answer": "The sperm and egg each have 23 chromosomes.",
+            "expect": 1
+          },
+          {
+            "answer": "The parents have a baby that looks like both of them.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-meiosis-q27",
@@ -771,7 +1767,44 @@
       "markScheme": [
         "1 mark: twice"
       ],
-      "explanation": "Meiosis involves two divisions, which is why four gametes are formed."
+      "explanation": "Meiosis involves two divisions, which is why four gametes are formed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Twice",
+            "hint": "Count the number of divisions in meiosis.",
+            "any": [
+              [
+                "twice|two|2"
+              ]
+            ],
+            "reject": [
+              [
+                "once|three|3|thrice|one time"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Twice",
+        "tests": [
+          {
+            "answer": "Twice",
+            "expect": 1
+          },
+          {
+            "answer": "2",
+            "expect": 1
+          },
+          {
+            "answer": "Once",
+            "expect": 0
+          },
+          {
+            "answer": "Four times",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

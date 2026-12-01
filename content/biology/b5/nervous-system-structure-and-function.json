@@ -613,7 +613,46 @@
       "markScheme": [
         "1 mark: brain and spinal cord (both needed)"
       ],
-      "explanation": "The CNS is made up of the brain and the spinal cord."
+      "explanation": "The CNS is made up of the brain and the spinal cord.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Brain and spinal cord (both needed)",
+            "hint": "Name both parts.",
+            "any": [
+              [
+                "brain",
+                "spinal cord"
+              ]
+            ],
+            "reject": [
+              [
+                "nerve*|neurone*|neuron*|heart|receptor*",
+                "brain"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The brain and the spinal cord.",
+        "tests": [
+          {
+            "answer": "The brain and the spinal cord.",
+            "expect": 1
+          },
+          {
+            "answer": "brain and spinal cord",
+            "expect": 1
+          },
+          {
+            "answer": "The brain.",
+            "expect": 0
+          },
+          {
+            "answer": "Brain and nerves.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-nervous-system-structure-and-function-q19",
@@ -631,7 +670,55 @@
         "1 mark: muscles contract",
         "1 mark: glands secrete (release) hormones / chemicals"
       ],
-      "explanation": "The CNS coordinates the response of effectors: muscles contract and glands secrete hormones."
+      "explanation": "The CNS coordinates the response of effectors: muscles contract and glands secrete hormones.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Muscles contract",
+            "hint": "What does a muscle do when it gets an impulse?",
+            "any": [
+              [
+                "muscle*",
+                "contract*|shorten*"
+              ]
+            ]
+          },
+          {
+            "text": "Glands secrete (release) hormones / chemicals",
+            "hint": "What does a gland do when it gets an impulse?",
+            "any": [
+              [
+                "gland*",
+                "secret*|releas*|produc*|make*|making",
+                "hormone*|chemical*|substance*|enzyme*|sweat|saliva|tear*|adrenaline|juice*|fluid*"
+              ],
+              [
+                "gland*",
+                "secret*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A muscle contracts. A gland secretes (releases) a hormone or other chemical.",
+        "tests": [
+          {
+            "answer": "A muscle contracts. A gland secretes (releases) a hormone or other chemical.",
+            "expect": 2
+          },
+          {
+            "answer": "The muscle contracts.",
+            "expect": 1
+          },
+          {
+            "answer": "The muscle moves and the gland reacts.",
+            "expect": 0
+          },
+          {
+            "answer": "Muscles contract and glands secrete hormones.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b5-nervous-system-structure-and-function-q20",
@@ -655,7 +742,71 @@
         "1 mark: the chemical diffuses across the gap",
         "1 mark: chemical binds to receptors on the next neurone, starting a new electrical impulse"
       ],
-      "explanation": "The impulse is electrical in the neurone, but chemical across the synapse. The chemical triggers a new electrical impulse in the next neurone."
+      "explanation": "The impulse is electrical in the neurone, but chemical across the synapse. The chemical triggers a new electrical impulse in the next neurone.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Electrical impulse reaches the end of the first neurone and a chemical is released",
+            "hint": "What is released when the impulse reaches the end of neurone 1?",
+            "any": [
+              [
+                "chemical*|neurotransmitter*|transmitter*",
+                "releas*|secret*|produc*"
+              ]
+            ]
+          },
+          {
+            "text": "The chemical diffuses across the gap",
+            "hint": "How does it cross the gap?",
+            "any": [
+              [
+                "diffus*",
+                "gap|synapse*|synaptic|cleft|across"
+              ]
+            ],
+            "reject": [
+              [
+                "impulse*|electric*|signal*",
+                "jump*"
+              ]
+            ]
+          },
+          {
+            "text": "Chemical binds to receptors on the next neurone, starting a new electrical impulse",
+            "hint": "What does it do when it reaches neurone 2?",
+            "any": [
+              [
+                "bind*|bound|attach*|fit*|lock*|join*",
+                "receptor*"
+              ],
+              [
+                "chemical*|neurotransmitter*|transmitter*|it",
+                "trigger*|start*|generat*|stimulat*|caus*|initiat*|set off|sets off|setes off|seted off|seting off|sete off|setd off",
+                "impulse*|signal*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "When the electrical impulse reaches the end of neurone 1, a chemical is released. The chemical diffuses across the gap (synapse). It binds to receptors on neurone 2, which starts a new electrical impulse.",
+        "tests": [
+          {
+            "answer": "When the electrical impulse reaches the end of neurone 1, a chemical is released. The chemical diffuses across the gap (synapse). It binds to receptors on neurone 2, which starts a new electrical impulse.",
+            "expect": 3
+          },
+          {
+            "answer": "A chemical is released and diffuses across the gap.",
+            "expect": 2
+          },
+          {
+            "answer": "The electrical impulse jumps across the gap to the next neurone.",
+            "expect": 0
+          },
+          {
+            "answer": "The signal goes from one neurone to the other.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-nervous-system-structure-and-function-q21",
@@ -675,7 +826,53 @@
         "1 mark: they are rapid / automatic (no conscious thought)",
         "1 mark: so they protect the body from harm / danger, for example from burns"
       ],
-      "explanation": "Because they are automatic and rapid, reflexes reduce damage, for example by pulling a hand away from heat before it is badly burned."
+      "explanation": "Because they are automatic and rapid, reflexes reduce damage, for example by pulling a hand away from heat before it is badly burned.",
+      "rubric": {
+        "points": [
+          {
+            "text": "They are rapid / automatic (no conscious thought)",
+            "hint": "Say what is special about how fast or how consciously they happen.",
+            "any": [
+              [
+                "rapid*|fast|quick*|automatic*|involuntary|unconscious*|instant*|very short time"
+              ],
+              [
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable",
+                "think*|thought|conscious*|brain"
+              ]
+            ]
+          },
+          {
+            "text": "So they protect the body from harm / danger, for example from burns",
+            "hint": "What do they stop happening to the body?",
+            "any": [
+              [
+                "protect*|prevent*|reduc*|avoid*|minimi*|less|stop*|limit*|away from",
+                "harm*|damage*|injur*|danger*|burn*|hurt*|pain|predator*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Reflex actions are rapid and automatic, with no conscious thought, so they protect the body from harm, for example by pulling a hand away from a hot object before it is badly burned.",
+        "tests": [
+          {
+            "answer": "Reflex actions are rapid and automatic, with no conscious thought, so they protect the body from harm, for example by pulling a hand away from a hot object before it is badly burned.",
+            "expect": 2
+          },
+          {
+            "answer": "They are very fast.",
+            "expect": 1
+          },
+          {
+            "answer": "They are automatic so they reduce damage to the body.",
+            "expect": 2
+          },
+          {
+            "answer": "They help you survive.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-nervous-system-structure-and-function-q22",
@@ -700,7 +897,77 @@
         "1 mark: ruler dropped without warning and caught; distance fallen is read",
         "1 mark: repeat several times, calculate a mean and convert distance to time using a conversion table"
       ],
-      "explanation": "The distance the ruler falls depends on how long the person takes to react, so it can be converted into a reaction time."
+      "explanation": "The distance the ruler falls depends on how long the person takes to react, so it can be converted into a reaction time.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Person rests arm on table edge with finger and thumb apart and the zero of the ruler level with the top of the thumb",
+            "hint": "Describe the starting position of the ruler and hand.",
+            "any": [
+              [
+                "zero|0|0 cm|0cm",
+                "thumb*|finger*|hand"
+              ],
+              [
+                "ruler",
+                "between",
+                "finger*|thumb*"
+              ]
+            ]
+          },
+          {
+            "text": "Ruler dropped without warning and caught; distance fallen is read",
+            "hint": "What happens to the ruler, and what is read?",
+            "any": [
+              [
+                "catch*|caught|grab*",
+                "distance|cm|mm|read*|record*|measur*|number|value"
+              ],
+              [
+                "drop*|fall*|fell",
+                "distance|cm|mm|read*|record*|measur*"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat several times, calculate a mean and convert distance to time using a conversion table",
+            "hint": "How are the readings processed into a reaction time?",
+            "any": [
+              [
+                "repeat*|several times|many times|more times|again|five times|5 times|three times|3 times|ten times|10 times",
+                "mean|average"
+              ],
+              [
+                "repeat*|several times|many times|more times|again|five times|5 times|three times|3 times|ten times|10 times",
+                "convert*|conversion|conversion table|conversion chart|turn into time|turns into time|turnes into time|turned into time|turning into time|turne into time|turnd into time|turn into a time|turns into a time|turnes into a time|turned into a time|turning into a time|turne into a time|turnd into a time|change into time|changes into time|changees into time|changeed into time|changeing into time|changee into time|changed into time|change into a time|changes into a time|changees into a time|changeed into a time|changeing into a time|changee into a time|changed into a time|into reaction time*|to reaction time*|into a reaction time|work out the reaction time|work out reaction time"
+              ],
+              [
+                "mean|average",
+                "convert*|conversion|conversion table|conversion chart|turn into time|turns into time|turnes into time|turned into time|turning into time|turne into time|turnd into time|turn into a time|turns into a time|turnes into a time|turned into a time|turning into a time|turne into a time|turnd into a time|change into time|changes into time|changees into time|changeed into time|changeing into time|changee into time|changed into time|change into a time|changes into a time|changees into a time|changeed into a time|changeing into a time|changee into a time|changed into a time|into reaction time*|to reaction time*|into a reaction time|work out the reaction time|work out reaction time"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The person rests their arm on the edge of a table with finger and thumb apart, and the zero of the ruler is held level with the top of their thumb. The ruler is dropped without warning and the person catches it; the distance it fell is read from the top of the thumb. This is repeated several times, a mean distance is calculated and it is converted to a reaction time using a conversion table.",
+        "tests": [
+          {
+            "answer": "The person rests their arm on the edge of a table with finger and thumb apart, and the zero of the ruler is held level with the top of their thumb. The ruler is dropped without warning and the person catches it; the distance it fell is read from the top of the thumb. This is repeated several times, a mean distance is calculated and it is converted to a reaction time using a conversion table.",
+            "expect": 3
+          },
+          {
+            "answer": "Hold the ruler with the zero between their finger and thumb. Drop it and they catch it, then read the distance.",
+            "expect": 2
+          },
+          {
+            "answer": "Drop a ruler and see how fast they catch it.",
+            "expect": 0
+          },
+          {
+            "answer": "Repeat it and work out the average.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b5-nervous-system-structure-and-function-q23",
@@ -722,7 +989,106 @@
       "markScheme": [
         "1 mark each, max 2: same hand used; same ruler; same starting position of the ruler / fingers; same person dropping the ruler; same volume of drink; same time after drinking; same person tested"
       ],
-      "explanation": "Control variables are kept the same so that only caffeine affects reaction time. They must be specific, for example \"same hand\" not just \"same conditions\"."
+      "explanation": "Control variables are kept the same so that only caffeine affects reaction time. They must be specific, for example \"same hand\" not just \"same conditions\".",
+      "rubric": {
+        "points": [
+          {
+            "text": "Same hand used",
+            "hint": "A specific control variable.",
+            "any": [
+              [
+                "same|identical|constant|controlled|fixed|equal|kept the same|keep the same",
+                "hand"
+              ]
+            ]
+          },
+          {
+            "text": "Same ruler",
+            "hint": "A specific control variable.",
+            "any": [
+              [
+                "same|identical|constant|controlled|fixed|equal|kept the same|keep the same",
+                "ruler"
+              ]
+            ]
+          },
+          {
+            "text": "Same starting position of the ruler / fingers",
+            "hint": "A specific control variable.",
+            "any": [
+              [
+                "same|identical|constant|controlled|fixed|equal|kept the same|keep the same",
+                "position|start*|height|distance between|gap"
+              ]
+            ]
+          },
+          {
+            "text": "Same person dropping the ruler",
+            "hint": "A specific control variable.",
+            "any": [
+              [
+                "same|identical|constant|controlled|fixed|equal|kept the same|keep the same",
+                "dropper|person dropping|person who drops|dropping"
+              ]
+            ]
+          },
+          {
+            "text": "Same volume of drink / amount of caffeine",
+            "hint": "A specific control variable.",
+            "any": [
+              [
+                "same|identical|constant|controlled|fixed|equal|kept the same|keep the same",
+                "volume|amount|quantity|mass",
+                "drink|caffeine|coffee|cola|liquid"
+              ]
+            ]
+          },
+          {
+            "text": "Same time after drinking / time of day",
+            "hint": "A specific control variable.",
+            "any": [
+              [
+                "same|identical|constant|controlled|fixed|equal|kept the same|keep the same",
+                "time after|time of day|waiting time|time to wait|wait*|time before|time between"
+              ]
+            ]
+          },
+          {
+            "text": "Same person tested",
+            "hint": "A specific control variable.",
+            "any": [
+              [
+                "same|identical|constant|controlled|fixed|equal|kept the same|keep the same",
+                "person|participant|individual|subject|student|catcher|person catching|person tested"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Use the same hand each time, and the same volume of drink.",
+        "tests": [
+          {
+            "answer": "Use the same hand each time, and the same volume of drink.",
+            "expect": 2
+          },
+          {
+            "answer": "same hand, same ruler",
+            "expect": 2
+          },
+          {
+            "answer": "the caffeine, same hand, same ruler",
+            "expect": 1
+          },
+          {
+            "answer": "the same conditions and a fair test",
+            "expect": 0
+          },
+          {
+            "answer": "same person tested and same time of day",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b5-nervous-system-structure-and-function-q24",
@@ -742,7 +1108,66 @@
         "1 mark: so the person catching cannot predict / anticipate when it will be dropped",
         "1 mark: so the result measures a true reaction to the stimulus / is valid"
       ],
-      "explanation": "If the drop came after the same delay each time, the catcher could learn when to close their fingers, giving a time shorter than their real reaction time."
+      "explanation": "If the drop came after the same delay each time, the catcher could learn when to close their fingers, giving a time shorter than their real reaction time.",
+      "rubric": {
+        "points": [
+          {
+            "text": "So the person catching cannot predict / anticipate when it will be dropped",
+            "hint": "What must the catcher not be able to do?",
+            "any": [
+              [
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable",
+                "predict*|anticipat*|guess*|know when|expect*|tell when|learn when|prepare"
+              ],
+              [
+                "prevent*|stop*|avoid*",
+                "predict*|anticipat*|guess*|expect*"
+              ],
+              [
+                "unpredictable"
+              ]
+            ]
+          },
+          {
+            "text": "So the result measures a true reaction to the stimulus / is valid",
+            "hint": "What does this make the result?",
+            "any": [
+              [
+                "valid*|accurat*|true|real|actual|genuine",
+                "reaction*|result*|measure*|time|data"
+              ],
+              [
+                "only|just",
+                "react*",
+                "stimulus|drop*|fall*|see*|seeing"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "So the person catching cannot predict or anticipate when the ruler will be dropped. This means the result measures their true reaction time to the stimulus, so it is valid.",
+        "tests": [
+          {
+            "answer": "So the person catching cannot predict or anticipate when the ruler will be dropped. This means the result measures their true reaction time to the stimulus, so it is valid.",
+            "expect": 2
+          },
+          {
+            "answer": "So they can't guess when it will drop.",
+            "expect": 1
+          },
+          {
+            "answer": "So that the person can't predict when it will fall, so it measures their real reaction time.",
+            "expect": 2
+          },
+          {
+            "answer": "To make it a fair test.",
+            "expect": 0
+          },
+          {
+            "answer": "So it is more reliable.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-nervous-system-structure-and-function-q25",
@@ -767,7 +1192,71 @@
         "1 mark: myelin sheath insulates the axon / speeds up the impulse",
         "1 mark: branched endings / dendrites connect with many other cells (muscle fibres or neurones)"
       ],
-      "explanation": "Each structural feature links to the job of carrying impulses quickly from the CNS to an effector."
+      "explanation": "Each structural feature links to the job of carrying impulses quickly from the CNS to an effector.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Long axon carries impulses over long distances (from CNS to effector)",
+            "hint": "Which feature lets the impulse travel a long way?",
+            "any": [
+              [
+                "long",
+                "axon*|fibre*|fiber*",
+                "distance*|carr*|reach*|travel*|transmit*|from|effector*|muscle*|cns|spinal cord|body"
+              ]
+            ]
+          },
+          {
+            "text": "Myelin sheath insulates the axon / speeds up the impulse",
+            "hint": "Which covering affects the speed of the impulse?",
+            "any": [
+              [
+                "myelin*|fatty sheath|fatty layer|fatty coat*",
+                "insulat*|speed*|faster|quick*|rapid*|increas*"
+              ]
+            ],
+            "reject": [
+              [
+                "myelin*",
+                "slow*"
+              ]
+            ]
+          },
+          {
+            "text": "Branched endings / dendrites connect with many other cells (muscle fibres or neurones)",
+            "hint": "Which feature lets it connect with other cells?",
+            "any": [
+              [
+                "branch*|dendrite*|dendron*|nerve ending*|terminal*",
+                "connect*|many|lots|several|synaps*|link*|communicat*|muscle fibre*|other neurone*|other neuron*|other cell*|join*|contact*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It has a long axon, so it can carry impulses over long distances from the CNS to an effector. The axon has a myelin sheath, which insulates it and speeds up the impulse. It has branched endings and dendrites, so it can connect with many other cells such as muscle fibres or other neurones.",
+        "tests": [
+          {
+            "answer": "It has a long axon, so it can carry impulses over long distances from the CNS to an effector. The axon has a myelin sheath, which insulates it and speeds up the impulse. It has branched endings and dendrites, so it can connect with many other cells such as muscle fibres or other neurones.",
+            "expect": 3
+          },
+          {
+            "answer": "It has a long axon so it carries impulses a long distance, and a myelin sheath that insulates it.",
+            "expect": 2
+          },
+          {
+            "answer": "It is long and has a sheath.",
+            "expect": 0
+          },
+          {
+            "answer": "It has many dendrites to connect to other neurones.",
+            "expect": 1
+          },
+          {
+            "answer": "The myelin sheath slows the impulse down.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-nervous-system-structure-and-function-q26",
@@ -786,7 +1275,57 @@
         "1 mark: impulses from the brain cannot pass down the spinal cord (past the damage)",
         "1 mark: so motor neurones do not carry impulses to the leg muscles / effectors are not stimulated"
       ],
-      "explanation": "The spinal cord carries impulses between the brain and the body. Below the damage, motor neurones receive no impulses, so the muscles do not contract."
+      "explanation": "The spinal cord carries impulses between the brain and the body. Below the damage, motor neurones receive no impulses, so the muscles do not contract.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Impulses from the brain cannot pass down the spinal cord (past the damage)",
+            "hint": "Where are the impulses blocked?",
+            "any": [
+              [
+                "impulse*|signal*|message*|information",
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable|stop*|block*|prevent*",
+                "spinal cord|cord|damage*|past|injur*"
+              ]
+            ]
+          },
+          {
+            "text": "So motor neurones do not carry impulses to the leg muscles / effectors are not stimulated",
+            "hint": "What doesn't reach the leg muscles?",
+            "any": [
+              [
+                "muscle*|effector*|leg*",
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable|stop*",
+                "impulse*|signal*|stimulat*|message*"
+              ],
+              [
+                "motor neurone*|motor neuron*|motor nerve*",
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable|stop*",
+                "impulse*|signal*|carr*|transmit*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Impulses from the brain cannot pass down the spinal cord past the damage. So the motor neurones do not carry impulses to the leg muscles, and these effectors are not stimulated to contract.",
+        "tests": [
+          {
+            "answer": "Impulses from the brain cannot pass down the spinal cord past the damage. So the motor neurones do not carry impulses to the leg muscles, and these effectors are not stimulated to contract.",
+            "expect": 2
+          },
+          {
+            "answer": "The impulses can't get past the damaged part of the spinal cord.",
+            "expect": 1
+          },
+          {
+            "answer": "Impulses from the brain cannot pass the damage in the spinal cord, so no impulses reach the leg muscles.",
+            "expect": 2
+          },
+          {
+            "answer": "Their legs are paralysed.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-nervous-system-structure-and-function-q27",
@@ -806,7 +1345,52 @@
       "markScheme": [
         "1 mark: carries impulses from sensory neurones to motor neurones (within the CNS)"
       ],
-      "explanation": "Relay neurones link sensory and motor neurones in the CNS."
+      "explanation": "Relay neurones link sensory and motor neurones in the CNS.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Carries impulses from sensory neurones to motor neurones (within the CNS)",
+            "hint": "Which two neurones does it link?",
+            "any": [
+              [
+                "sensory",
+                "motor",
+                "connect*|link*|between|join*|pass*|carr*|transmit*|from|relay*|send*|transfer*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "from",
+                  "motor",
+                  "to",
+                  "sensory"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "A relay neurone carries impulses from the sensory neurone to the motor neurone, within the CNS.",
+        "tests": [
+          {
+            "answer": "A relay neurone carries impulses from the sensory neurone to the motor neurone, within the CNS.",
+            "expect": 1
+          },
+          {
+            "answer": "It connects the sensory neurone to the motor neurone.",
+            "expect": 1
+          },
+          {
+            "answer": "It relays the message.",
+            "expect": 0
+          },
+          {
+            "answer": "It carries impulses from the motor neurone to the sensory neurone.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-nervous-system-structure-and-function-q28",
@@ -821,7 +1405,171 @@
         "Level 1 (1 to 2 marks): some correct parts named but the sequence is incomplete or partly wrong.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Strong answers follow the impulse step by step and name each neurone, the synapses and the effector (muscle contracts)."
+      "explanation": "Strong answers follow the impulse step by step and name each neurone, the synapses and the effector (muscle contracts).",
+      "rubric": {
+        "points": [
+          {
+            "text": "The stimulus is heat (from the pan)",
+            "hint": "What is the stimulus?",
+            "any": [
+              [
+                "stimulus|stimuli",
+                "heat|hot|pan|temperature"
+              ]
+            ]
+          },
+          {
+            "text": "Receptors (pain or temperature receptors) in the skin detect the stimulus",
+            "hint": "What detects the heat?",
+            "any": [
+              [
+                "receptor*",
+                "detect*|sense*|skin|stimul*|heat"
+              ]
+            ]
+          },
+          {
+            "text": "Electrical impulses travel along a sensory neurone",
+            "hint": "Which neurone carries the impulse first?",
+            "any": [
+              [
+                "sensory neurone*|sensory neuron*|sensory nerve*"
+              ]
+            ]
+          },
+          {
+            "text": "To the spinal cord (CNS)",
+            "hint": "Which part of the CNS is involved?",
+            "any": [
+              [
+                "spinal cord|cns|central nervous system"
+              ]
+            ]
+          },
+          {
+            "text": "Impulse passes across a synapse by a chemical diffusing",
+            "hint": "How does the impulse pass between neurones?",
+            "any": [
+              [
+                "synapse*|synaptic"
+              ]
+            ]
+          },
+          {
+            "text": "To a relay neurone",
+            "hint": "Which neurone is in the middle?",
+            "any": [
+              [
+                "relay|interneurone*|interneuron*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "motor neurone*|motor neuron*",
+                  "then|to|onto",
+                  "relay"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "relay",
+                  "then|to|onto",
+                  "sensory neurone*|sensory neuron*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Across another synapse to a motor neurone, which carries the impulse to the effector",
+            "hint": "Which neurone carries the impulse to the effector?",
+            "any": [
+              [
+                "motor neurone*|motor neuron*|motor nerve*"
+              ]
+            ]
+          },
+          {
+            "text": "The effector is a muscle (in the arm), which contracts and the hand is pulled away",
+            "hint": "What is the effector and what does it do?",
+            "any": [
+              [
+                "muscle*",
+                "contract*"
+              ]
+            ],
+            "reject": [
+              [
+                "muscle*",
+                "relax*"
+              ]
+            ]
+          },
+          {
+            "text": "The conscious part of the brain is not involved, so it is rapid and automatic",
+            "hint": "Why is it so fast?",
+            "any": [
+              [
+                "automatic*|rapid*|fast|quick*|involuntary|unconscious*"
+              ],
+              [
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable",
+                "brain|conscious*|think*|thought"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "requires": [
+              3,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The heat from the pan is the stimulus. Receptors in the skin detect the heat, so electrical impulses travel along a sensory neurone to the spinal cord. At a synapse a chemical diffuses across the gap to a relay neurone. The impulse then crosses another synapse to a motor neurone, which carries it to the effector. The effector is a muscle in the arm, which contracts so the hand is pulled away. The conscious brain is not involved, so the response is rapid and automatic.",
+        "tests": [
+          {
+            "answer": "The heat from the pan is the stimulus. Receptors in the skin detect the heat, so electrical impulses travel along a sensory neurone to the spinal cord. At a synapse a chemical diffuses across the gap to a relay neurone. The impulse then crosses another synapse to a motor neurone, which carries it to the effector. The effector is a muscle in the arm, which contracts so the hand is pulled away. The conscious brain is not involved, so the response is rapid and automatic.",
+            "expect": 4
+          },
+          {
+            "answer": "Receptors detect the heat. An impulse goes along the sensory neurone to the relay neurone then to the motor neurone. The muscle contracts.",
+            "expect": 3
+          },
+          {
+            "answer": "The impulse goes from the motor neurone to the relay neurone to the sensory neurone.",
+            "expect": 2
+          },
+          {
+            "answer": "You feel the heat and move your hand.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-nervous-system-structure-and-function-q29",
@@ -837,7 +1585,189 @@
         "Level 1 (1 to 2 marks): simple statements about dropping a ruler and drinking caffeine with little detail.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A top-level plan says exactly what is changed, measured and controlled, how many repeats are done and how the results are processed. Mentioning that practice can also improve reaction time, and how to deal with it, shows high-level thinking."
+      "explanation": "A top-level plan says exactly what is changed, measured and controlled, how many repeats are done and how the results are processed. Mentioning that practice can also improve reaction time, and how to deal with it, shows high-level thinking.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Independent variable is caffeine: drink with caffeine versus the same drink without caffeine (or before and after)",
+            "hint": "What will you compare?",
+            "any": [
+              [
+                "caffeine|coffee|cola|energy drink",
+                "without|no|decaf*|caffeine free|caffeine-free|water|before"
+              ],
+              [
+                "before",
+                "after",
+                "drink*|caffeine|coffee"
+              ],
+              {
+                "terms": [
+                  "test|drop*|measur*",
+                  "drink*|caffeine|coffee",
+                  "again|repeat*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Dependent variable is the distance the ruler falls / reaction time",
+            "hint": "What will you measure?",
+            "any": [
+              [
+                "measur*|record*|read*|note*|look at",
+                "distance|cm|reaction time|how far"
+              ]
+            ]
+          },
+          {
+            "text": "Forearm on table edge, thumb and finger apart, zero of ruler level with top of thumb",
+            "hint": "Describe the starting position.",
+            "any": [
+              [
+                "zero|0|0 cm|0cm",
+                "thumb*|finger*|hand"
+              ],
+              [
+                "ruler",
+                "between",
+                "finger*|thumb*"
+              ],
+              [
+                "arm|elbow",
+                "table|desk|bench"
+              ]
+            ]
+          },
+          {
+            "text": "Ruler dropped without warning, after varying delays",
+            "hint": "How should the ruler be dropped?",
+            "any": [
+              [
+                "drop*|release*|let go|fall*",
+                "without warning|no warning|warning|unexpected*|random*|different time*|vary*|varied|varying|unpredict*|without telling|not telling|not told|surprise"
+              ]
+            ]
+          },
+          {
+            "text": "Convert distance to reaction time using a conversion table",
+            "hint": "How do you turn the distance into a time?",
+            "any": [
+              [
+                "convert*|conversion|conversion table|conversion chart|turn into time|turns into time|turnes into time|turned into time|turning into time|turne into time|turnd into time|turn into a time|turns into a time|turnes into a time|turned into a time|turning into a time|turne into a time|turnd into a time|change into time|changes into time|changees into time|changeed into time|changeing into time|changee into time|changed into time|change into a time|changes into a time|changees into a time|changeed into a time|changeing into a time|changee into a time|changed into a time|into reaction time*|to reaction time*|into a reaction time|work out the reaction time|work out reaction time"
+              ],
+              [
+                "table|chart|graph",
+                "reaction time*"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat at least 5 times and calculate a mean",
+            "hint": "How will you make the results more reliable?",
+            "any": [
+              [
+                "mean|average"
+              ]
+            ]
+          },
+          {
+            "text": "Drink the caffeinated drink, wait a fixed time (e.g. 10 minutes) and repeat the test",
+            "hint": "What happens between drinking and testing?",
+            "any": [
+              [
+                "wait*|after|later|leave",
+                "minute*|min|mins|hour*|fixed time|set time|same time"
+              ]
+            ]
+          },
+          {
+            "text": "Control variables: same person, same hand, same ruler",
+            "hint": "Name specific variables to keep the same.",
+            "any": [
+              [
+                "same|identical|constant|controlled|fixed|equal|kept the same|keep the same",
+                "hand|person|participant|individual|ruler|subject"
+              ]
+            ]
+          },
+          {
+            "text": "Control variables: same volume of drink, same dropper, same time of day",
+            "hint": "Name other specific variables to keep the same.",
+            "any": [
+              [
+                "same|identical|constant|controlled|fixed|equal|kept the same|keep the same",
+                "volume|amount|time of day|dropper|person dropping|temperature|quantity|mass"
+              ]
+            ]
+          },
+          {
+            "text": "Deal with practice effect / test several people / safety and consent",
+            "hint": "How could you improve validity, or keep it safe?",
+            "any": [
+              [
+                "practi*|several people|different people|more people|many people|group*|safety|medical|consent|agree*|health*|safe"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 8,
+            "mark": 6,
+            "requires": [
+              1,
+              6,
+              8
+            ]
+          },
+          {
+            "points": 7,
+            "mark": 5,
+            "requires": [
+              1,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "method": true,
+        "modelAnswer": "The independent variable is caffeine, so I would compare a drink with caffeine against the same drink without caffeine. The dependent variable is the distance the ruler falls, which I would measure and convert to a reaction time using a conversion table. The person sits with their forearm on the edge of a table, with their thumb and finger apart. A partner holds the ruler with the zero level with the top of their thumb. The ruler is dropped without warning, after a different delay each time, and the person catches it. I would read the distance at the top of the thumb. I would repeat this 5 times and calculate a mean. Then the person drinks the caffeinated drink, waits 10 minutes and repeats the test. I would keep the same person, the same hand and the same ruler, and use the same volume of drink at the same time of day. The person should practise first so that practice does not improve their results, and check they have no medical condition and agree to take part.",
+        "tests": [
+          {
+            "answer": "The independent variable is caffeine, so I would compare a drink with caffeine against the same drink without caffeine. The dependent variable is the distance the ruler falls, which I would measure and convert to a reaction time using a conversion table. The person sits with their forearm on the edge of a table, with their thumb and finger apart. A partner holds the ruler with the zero level with the top of their thumb. The ruler is dropped without warning, after a different delay each time, and the person catches it. I would read the distance at the top of the thumb. I would repeat this 5 times and calculate a mean. Then the person drinks the caffeinated drink, waits 10 minutes and repeats the test. I would keep the same person, the same hand and the same ruler, and use the same volume of drink at the same time of day. The person should practise first so that practice does not improve their results, and check they have no medical condition and agree to take part.",
+            "expect": 6
+          },
+          {
+            "answer": "Do the ruler drop test, then drink coffee and do it again.",
+            "expect": 1
+          },
+          {
+            "answer": "Test the person with a drink without caffeine and then with caffeine. Hold the ruler with zero between their finger and thumb and drop it without warning. Read the distance and convert it to a reaction time with a conversion table. Repeat 5 times and work out the mean.",
+            "expect": 4
+          },
+          {
+            "answer": "See if caffeine makes you faster.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

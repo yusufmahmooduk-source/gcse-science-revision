@@ -287,3 +287,4 @@ file if any test fails or the model answer is not full marks.
 - `firstN` splits a list item at "and"/"or" only when both sides are short (two words
   or fewer, ignoring a/an/the): "vomiting and diarrhoea" is two answers, "keep raw and
   cooked food separate" is one.
+- Symbols are read as words: ½ "half", ρ "rho", λ "lambda", Δ "delta", θ "theta", Ω "ohm", μ "micro", √ "root". Write them in patterns as symbols or words, e.g. `["half|½", "m", "v²|v2|v squared"]`.

@@ -32,6 +32,8 @@ export function normalise(text) {
     .replace(/\b([a-z])\.([a-z])\.?(?![a-z])/g, "$1$2")
     .replace(/÷|\bdivided by\b|(?<=[a-z0-9)\]]\s*)\/(?=\s*[a-z0-9(])/g, " divided by ")
     .replace(/×|\bmultiplied by\b/g, " times ")
+    .replace(/½/g, " half ").replace(/ρ/g, " rho ").replace(/λ/g, " lambda ").replace(/[Δδ]/g, " delta ")
+    .replace(/θ/g, " theta ").replace(/Ω/g, " ohm ").replace(/[μµ]/g, " micro").replace(/√/g, " root ")
     .replace(/'/g, "")
     .replace(/[“”"]/g, " ")
     .replace(/[^a-z0-9.,%°\s→⁺⁻₀-₉²³+-]/g, " ")
@@ -122,7 +124,7 @@ function findPattern(patterns, sents) {
 
 /** For "Give two..." questions: keep only the first N answers the student listed. */
 function firstAnswers(answer, n) {
-  const clean = (arr) => arr.map((x) => x.trim()).filter((x) => x.length > 1);
+  const clean = (arr) => arr.map((x) => x.trim()).filter((x) => x.length > 0);
   const items = clean(String(answer).split(/\n+|;|,|\.\s|\b\d+[.)]\s+/)).flatMap((item) => {
     // "vomiting and diarrhoea" is two answers; "keep raw and cooked food separate" is one
     const parts = item.split(/\s+(?:and|also|or)\s+/);
