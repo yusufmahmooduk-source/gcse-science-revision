@@ -641,7 +641,53 @@
         "1 mark: measure the volume of gas produced over time (gas syringe or upturned measuring cylinder)",
         "1 mark: measure the loss in mass over time using a balance"
       ],
-      "explanation": "Both methods follow the amount of carbon dioxide formed over time."
+      "explanation": "Both methods follow the amount of carbon dioxide formed over time.",
+      "rubric": {
+        "points": [
+          {
+            "text": "measure the volume of gas produced over time (gas syringe or upturned measuring cylinder)",
+            "hint": "How could the gas be collected and measured?",
+            "any": [
+              [
+                "volume",
+                "gas|carbon dioxide|co2|co₂"
+              ],
+              [
+                "gas syringe|upturned|collect* the gas|collect* gas"
+              ]
+            ]
+          },
+          {
+            "text": "measure the loss in mass over time using a balance",
+            "hint": "What happens to the mass of the flask as the gas escapes?",
+            "any": [
+              [
+                "mass",
+                "loss|lost|los*|decrease*|change*|falls|balance|weigh*|goes down"
+              ],
+              [
+                "balance|weigh*|scales"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Measure the volume of gas produced over time with a gas syringe. Measure the loss in mass over time using a balance.",
+        "tests": [
+          {
+            "answer": "Measure the volume of gas with a gas syringe, measure the loss in mass on a balance",
+            "expect": 2
+          },
+          {
+            "answer": "Time how long it takes, measure the volume of gas",
+            "expect": 1
+          },
+          {
+            "answer": "Watch it fizz, see how long it takes",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-calculating-rates-q22",
@@ -656,7 +702,55 @@
       "markScheme": [
         "1 mark: mean rate = quantity of reactant used ÷ time taken"
       ],
-      "explanation": "This is one of the two forms of the mean rate equation; the other uses the quantity of product formed."
+      "explanation": "This is one of the two forms of the mean rate equation; the other uses the quantity of product formed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "mean rate = quantity of reactant used ÷ time taken",
+            "hint": "Write it as one quantity divided by another.",
+            "any": [
+              {
+                "terms": [
+                  "reactant*",
+                  "used|used up|consumed",
+                  "divided by",
+                  "time"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "time",
+                  "divided by",
+                  "reactant*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Mean rate of reaction = quantity of reactant used ÷ time taken.",
+        "tests": [
+          {
+            "answer": "mean rate = quantity of reactant used ÷ time taken",
+            "expect": 1
+          },
+          {
+            "answer": "rate = amount of reactant used / time",
+            "expect": 1
+          },
+          {
+            "answer": "rate = time taken ÷ quantity of reactant used",
+            "expect": 0
+          },
+          {
+            "answer": "rate = quantity of product formed ÷ time taken",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-calculating-rates-q23",
@@ -676,7 +770,92 @@
         "1 mark: reactants are being used up / concentration of reactants decreases",
         "1 mark: so the rate of reaction decreases (fewer successful collisions per second)"
       ],
-      "explanation": "As reactants are used up there are fewer reactant particles to collide, so less gas is produced each second and the curve gets less steep."
+      "explanation": "As reactants are used up there are fewer reactant particles to collide, so less gas is produced each second and the curve gets less steep.",
+      "rubric": {
+        "points": [
+          {
+            "text": "reactants are being used up / concentration of reactants decreases",
+            "hint": "What is happening to the reactants?",
+            "any": [
+              [
+                "reactant*|acid|reagent*|calcium carbonate|marble|magnesium|zinc",
+                "used up|run* out|ran out|being used|get used|gets used|consumed"
+              ],
+              [
+                "concentration",
+                "decreas*|lower|less|falls|drops|goes down|reduc*"
+              ],
+              [
+                "fewer|less",
+                "reactant*|reacting particles|particles of reactant|acid particles|particles left"
+              ]
+            ]
+          },
+          {
+            "text": "so the rate of reaction decreases (fewer successful collisions per second)",
+            "hint": "What does this do to the rate, and why?",
+            "any": [
+              [
+                "rate",
+                "decreas*|slow*|lower|less|falls|drops|goes down|reduc*"
+              ],
+              [
+                "slows down|slower|slowing down|slowed down"
+              ],
+              [
+                "less frequent*",
+                "collision*|collid*|collide"
+              ],
+              [
+                "collision*|collid*|collide",
+                "less often|less frequently"
+              ],
+              [
+                "fewer|less",
+                "collision*|collid*|collide",
+                "per second|per unit time|in a given time|in a certain time|each second|every second|per minute|per s|a second|in the same time|per unit of time|in a set time"
+              ],
+              [
+                "frequency",
+                "collision*|collid*|collide",
+                "decreas*|lower|less|goes down|falls|smaller"
+              ],
+              [
+                "lower|less|decreas*|smaller",
+                "rate of collision*|collision rate|collision frequency"
+              ],
+              [
+                "fewer|less",
+                "collision*|collid*|collide"
+              ]
+            ],
+            "reject": [
+              [
+                "rate increases|rate of reaction increases|more collisions|reaction speeds up"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The reactants are being used up, so the concentration of reactants decreases. So there are fewer successful collisions per second and the rate of reaction decreases.",
+        "tests": [
+          {
+            "answer": "The reactants get used up so there are fewer collisions per second.",
+            "expect": 2
+          },
+          {
+            "answer": "The reaction slows down.",
+            "expect": 1
+          },
+          {
+            "answer": "The line is going flat.",
+            "expect": 0
+          },
+          {
+            "answer": "The acid is used up so there are more collisions.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c6-calculating-rates-q24",
@@ -698,7 +877,51 @@
         "1 mark: add zinc to the acid in a flask, quickly put in a bung connected to a gas syringe and start a timer",
         "1 mark: record the volume of gas in the syringe at regular time intervals (for example every 10 s)"
       ],
-      "explanation": "Readings at regular intervals let you plot a graph of volume against time and calculate rates."
+      "explanation": "Readings at regular intervals let you plot a graph of volume against time and calculate rates.",
+      "rubric": {
+        "points": [
+          {
+            "text": "add zinc to the acid in a flask, quickly put in a bung connected to a gas syringe and start a timer",
+            "hint": "How should the reaction be started and timed?",
+            "any": [
+              [
+                "timer|stopwatch|stop clock|clock|timing",
+                "start*|begin*|same time|immediately|at once"
+              ],
+              [
+                "bung|syringe|connect*",
+                "quick*|immediately|straight away|at once"
+              ]
+            ]
+          },
+          {
+            "text": "record the volume of gas in the syringe at regular time intervals (for example every 10 s)",
+            "hint": "What should be recorded, and when?",
+            "any": [
+              [
+                "record*|measur*|read*|note*|write*|take|check*",
+                "volume|gas|reading*|syringe",
+                "every|regular|interval*|each|10 s|10 seconds|30 s|30 seconds|minute"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Add the zinc to the acid in the flask, quickly put in the bung connected to the gas syringe and start a timer. Record the volume of gas in the syringe every 10 seconds.",
+        "tests": [
+          {
+            "answer": "Put the zinc in the acid, put the bung in quickly and start the timer. Record the volume of gas every 10 s.",
+            "expect": 2
+          },
+          {
+            "answer": "Record the volume of gas in the syringe every 10 seconds.",
+            "expect": 1
+          },
+          {
+            "answer": "See how much gas is made.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-calculating-rates-q25",
@@ -719,7 +942,51 @@
       "markScheme": [
         "1 mark: gas escapes before the bung is put in / leaks from joints / some gas dissolves in the solution / plunger sticks"
       ],
-      "explanation": "Any loss of gas before or during collection means the measured volume is lower than the true volume."
+      "explanation": "Any loss of gas before or during collection means the measured volume is lower than the true volume.",
+      "rubric": {
+        "points": [
+          {
+            "text": "gas escapes before the bung is put in / leaks from joints / some gas dissolves in the solution / plunger sticks",
+            "hint": "Where could some gas have gone?",
+            "any": [
+              [
+                "escap*|leak*|lost|loss|los*",
+                "gas|bung|joint*|connection*|tube|seal*|syringe|flask"
+              ],
+              [
+                "dissolv*|soluble",
+                "gas|carbon dioxide|co2|solution|water|it"
+              ],
+              [
+                "plunger|syringe",
+                "stick*|stuck|friction|jam*"
+              ],
+              [
+                "not airtight|not sealed|not tight|loose|gap*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Some gas escapes before the bung is put in.",
+        "tests": [
+          {
+            "answer": "Gas escapes before the bung is put in.",
+            "expect": 1
+          },
+          {
+            "answer": "Some of the gas dissolves in the solution.",
+            "expect": 1
+          },
+          {
+            "answer": "Human error.",
+            "expect": 0
+          },
+          {
+            "answer": "The reaction was too slow.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-calculating-rates-q26",
@@ -739,7 +1006,86 @@
         "1 mark: choose two points far apart on the tangent and find the change in y and change in x",
         "1 mark: rate = gradient = change in y ÷ change in x, in cm³/s"
       ],
-      "explanation": "The rate at an instant is the gradient of the curve at that point, found from the tangent."
+      "explanation": "The rate at an instant is the gradient of the curve at that point, found from the tangent.",
+      "rubric": {
+        "points": [
+          {
+            "text": "draw a tangent to the curve at 30 s (a straight line touching the curve at that point)",
+            "hint": "What line do you draw at 30 s?",
+            "any": [
+              [
+                "tangent"
+              ],
+              [
+                "straight line",
+                "touch*|just touch*"
+              ]
+            ]
+          },
+          {
+            "text": "choose two points far apart on the tangent and find the change in y and change in x",
+            "hint": "How do you find the values for the gradient?",
+            "any": [
+              [
+                "two points|2 points|triangle|far apart"
+              ],
+              {
+                "terms": [
+                  "change in|difference in",
+                  "y|volume",
+                  "and",
+                  "change in|difference in",
+                  "x|time"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "rate = gradient = change in y ÷ change in x, in cm³/s",
+            "hint": "How do you calculate the rate from the line?",
+            "any": [
+              {
+                "terms": [
+                  "y|volume|rise",
+                  "divided by",
+                  "x|time|run"
+                ],
+                "ordered": true
+              },
+              [
+                "gradient",
+                "rate|cm³|cm3|steepness|calculat*|work* out|find"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "x|time",
+                  "divided by",
+                  "y|volume"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Draw a tangent to the curve at 30 s. Choose two points far apart on the tangent and find the change in y and the change in x. The rate is the gradient: change in y ÷ change in x, in cm³/s.",
+        "tests": [
+          {
+            "answer": "Draw a tangent at 30 s. Pick two points far apart on it. Gradient = change in y ÷ change in x.",
+            "expect": 3
+          },
+          {
+            "answer": "Draw a tangent at 30 s and work out its gradient.",
+            "expect": 2
+          },
+          {
+            "answer": "Read the volume at 30 s and divide by 30.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-calculating-rates-q27",
@@ -794,7 +1140,66 @@
         "1 mark: first 10 s: 22 ÷ 10 = 2.2 cm³/s; 40 to 50 s: (52 − 50) ÷ 10 = 0.2 cm³/s",
         "1 mark: rate is lower later because reactants have been used up / concentration of reactants is lower"
       ],
-      "explanation": "The rate falls from 2.2 cm³/s to 0.2 cm³/s because there are fewer reactant particles left to react."
+      "explanation": "The rate falls from 2.2 cm³/s to 0.2 cm³/s because there are fewer reactant particles left to react.",
+      "rubric": {
+        "points": [
+          {
+            "text": "first 10 s: 22 ÷ 10 = 2.2 cm³/s; 40 to 50 s: (52 − 50) ÷ 10 = 0.2 cm³/s",
+            "hint": "Calculate both mean rates.",
+            "any": [
+              [
+                "2.2",
+                "0.2"
+              ],
+              [
+                "0.2"
+              ]
+            ],
+            "reject": [
+              [
+                "22 cm³ divided by s|22 cm3 divided by s|first rate is 22|rate of 22|= 22 cm|0.22|2.0 cm|5.2"
+              ]
+            ]
+          },
+          {
+            "text": "rate is lower later because reactants have been used up / concentration of reactants is lower",
+            "hint": "Why is the later rate lower?",
+            "any": [
+              [
+                "reactant*|acid|reagent*|calcium carbonate|marble|magnesium|zinc",
+                "used up|run* out|ran out|being used|get used|gets used|consumed"
+              ],
+              [
+                "concentration",
+                "decreas*|lower|less|falls|drops|goes down|reduc*"
+              ],
+              [
+                "fewer|less",
+                "reactant*|reacting particles|particles of reactant|acid particles|particles left"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The mean rate in the first 10 s is 2.2 cm³/s and between 40 s and 50 s it is 0.2 cm³/s. The rate is lower later because the reactants have been used up, so the concentration of reactants is lower.",
+        "tests": [
+          {
+            "answer": "2.2 cm³/s and 0.2 cm³/s. The rate is lower later because the reactants are used up.",
+            "expect": 2
+          },
+          {
+            "answer": "The rate is lower at the end because the acid has been used up.",
+            "expect": 1
+          },
+          {
+            "answer": "22 and 52. It slows down.",
+            "expect": 0
+          },
+          {
+            "answer": "First 10 s: 22 ÷ 10 = 2.2 cm³/s. Between 40 and 50 s: 2 ÷ 10 = 0.2 cm³/s.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c6-calculating-rates-q28",
@@ -809,7 +1214,188 @@
         "Level 2 (3 to 4 marks): a method with the main steps and some idea of how to calculate rate, but some detail missing.",
         "Level 1 (1 to 2 marks): some relevant steps, for example using a balance and timer, with little or no processing of results."
       ],
-      "explanation": "The key points are recording the mass at regular time intervals, explaining why the mass falls (carbon dioxide escapes), and calculating mean rate = mass lost ÷ time with the unit g/s."
+      "explanation": "The key points are recording the mass at regular time intervals, explaining why the mass falls (carbon dioxide escapes), and calculating mean rate = mass lost ÷ time with the unit g/s.",
+      "rubric": {
+        "points": [
+          {
+            "text": "measure a known volume of hydrochloric acid with a measuring cylinder into a conical flask",
+            "hint": "How is the acid measured?",
+            "any": [
+              [
+                "measuring cylinder|pipette|burette|cm³|cm3",
+                "acid|hydrochloric|hcl"
+              ]
+            ]
+          },
+          {
+            "text": "weigh a known mass of marble chips",
+            "hint": "How much marble?",
+            "any": [
+              [
+                "weigh*|known mass|fixed mass|same mass|mass of",
+                "marble|chips|calcium carbonate"
+              ]
+            ]
+          },
+          {
+            "text": "place the flask on a balance and add the chips",
+            "hint": "Where does the flask go?",
+            "any": [
+              [
+                "balance|scale*",
+                "flask|place*|put|stand*"
+              ]
+            ]
+          },
+          {
+            "text": "put a loose cotton wool plug in the neck to let carbon dioxide out but stop acid spray escaping",
+            "hint": "How do you stop acid spray escaping?",
+            "any": [
+              [
+                "cotton wool"
+              ]
+            ]
+          },
+          {
+            "text": "start a timer and record the mass at regular intervals (for example every 30 s)",
+            "hint": "What do you record, and how often?",
+            "any": [
+              [
+                "record*|measur*|read*|note*|take|write*",
+                "mass|reading*|balance",
+                "every|regular|interval*|each|30 s|30 seconds|10 s|10 seconds|minute"
+              ]
+            ]
+          },
+          {
+            "text": "until the mass stops changing",
+            "hint": "When do you stop?",
+            "any": [
+              [
+                "until|when",
+                "mass|reading|balance",
+                "stop*|constant|same|no longer|unchanged|steady"
+              ]
+            ]
+          },
+          {
+            "text": "mass lost = starting mass − mass at that time (carbon dioxide escapes)",
+            "hint": "How do you find the mass lost?",
+            "any": [
+              [
+                "mass lost|loss in mass|mass loss|lost mass|decrease in mass|change in mass",
+                "start*|initial|minus|subtract*|take away|difference|carbon dioxide|co2|gas"
+              ],
+              [
+                "carbon dioxide|co2|co₂|gas",
+                "escap*|leav*|given off|released|lost"
+              ]
+            ]
+          },
+          {
+            "text": "plot mass lost (or mass) against time and draw a curve of best fit",
+            "hint": "How should the results be presented?",
+            "any": [
+              [
+                "graph|plot*"
+              ]
+            ]
+          },
+          {
+            "text": "mean rate = total mass lost ÷ time taken",
+            "hint": "How is the mean rate calculated?",
+            "any": [
+              {
+                "terms": [
+                  "mass",
+                  "divided by",
+                  "time"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "time",
+                  "divided by",
+                  "mass"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "unit of rate: g/s",
+            "hint": "Give the unit.",
+            "any": [
+              [
+                "g divided by s|grams per second|g per second|g per s|g s-1|g s⁻¹|gs-1|g/s"
+              ]
+            ]
+          },
+          {
+            "text": "repeat and take means; keep temperature, acid concentration and chip size the same",
+            "hint": "How do you make it a valid test?",
+            "any": [
+              [
+                "same|constant|control*|keep*|kept",
+                "temperature|concentration|size|surface area|volume"
+              ],
+              [
+                "repeat*",
+                "mean|average"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "requires": [
+              5,
+              9
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "method": true,
+        "modelAnswer": "Measure 50 cm³ of hydrochloric acid with a measuring cylinder into a conical flask. Weigh 10 g of marble chips. Place the flask on a balance, add the marble chips and put a loose cotton wool plug in the neck. Start a timer straight away and record the mass every 30 seconds until the mass stops changing. The mass falls because carbon dioxide escapes. Calculate the mass lost at each time by subtracting from the starting mass, and plot mass lost against time. Mean rate = total mass lost ÷ time taken, in g/s. Keep the temperature, acid concentration and chip size the same, and repeat to calculate a mean.",
+        "tests": [
+          {
+            "answer": "Put 50 cm³ of acid in a conical flask on a balance. Add the marble chips and a cotton wool plug. Start the timer and record the mass every 30 s until it stops changing. Mean rate = mass lost ÷ time taken in g/s.",
+            "expect": 6
+          },
+          {
+            "answer": "Put the flask on a balance and record the mass every 30 seconds.",
+            "expect": 2
+          },
+          {
+            "answer": "Mix the marble and acid and time it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-calculating-rates-q29",
@@ -859,7 +1445,153 @@
         "Level 2 (3 to 4 marks): correct description of the change in rate using the data, correct mean rate of 1.5 cm³/s, and a clear explanation of the shape.",
         "Level 1 (1 to 2 marks): a simple description (for example the reaction slows down) or a correct calculation with little explanation."
       ],
-      "explanation": "The volume collected in each 10 s interval decreases, showing the rate falls. Mean rate over the first 30 s = 45 ÷ 30 = 1.5 cm³/s."
+      "explanation": "The volume collected in each 10 s interval decreases, showing the rate falls. Mean rate over the first 30 s = 45 ÷ 30 = 1.5 cm³/s.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the rate is fastest at the start (22 cm³ in the first 10 s)",
+            "hint": "When is the rate highest?",
+            "any": [
+              [
+                "fast*|quick*|highest|greatest|steep*|most",
+                "start|beginning|first|initially"
+              ]
+            ]
+          },
+          {
+            "text": "the rate decreases with time (14 cm³ in the next 10 s, then 9, 5, 2, 0)",
+            "hint": "How does the rate change, with data?",
+            "any": [
+              [
+                "decreas*|slow*|falls|drops|gets slower|less|smaller|lower",
+                "rate|reaction|each 10|every 10|gas produced|volume produced"
+              ]
+            ]
+          },
+          {
+            "text": "the reaction stops at about 50 s, when no more gas is produced",
+            "hint": "When does the reaction stop?",
+            "any": [
+              [
+                "50|52",
+                "stop*|finish*|complete*|no more|constant|level*|same|plateau*|ends|ended"
+              ]
+            ]
+          },
+          {
+            "text": "mean rate for the first 30 s = 45 ÷ 30 = 1.5 cm³/s",
+            "hint": "Calculate the mean rate.",
+            "any": [
+              [
+                "1.5"
+              ]
+            ]
+          },
+          {
+            "text": "the graph is a curve that is steep at the start, gets less steep and then becomes horizontal at 52 cm³",
+            "hint": "Describe the shape of the graph.",
+            "any": [
+              [
+                "curve|graph|line|gradient",
+                "steep*|horizontal|flat|level*|plateau*"
+              ]
+            ]
+          },
+          {
+            "text": "the rate decreases because reactants are used up so the concentration of reactants falls and there are fewer collisions per second",
+            "hint": "Explain why the rate decreases.",
+            "any": [
+              [
+                "reactant*|acid|reagent*|calcium carbonate|marble|magnesium|zinc",
+                "used up|run* out|ran out|being used|get used|gets used|consumed"
+              ],
+              [
+                "concentration",
+                "decreas*|lower|less|falls|drops|goes down|reduc*"
+              ],
+              [
+                "fewer|less",
+                "reactant*|reacting particles|particles of reactant|acid particles|particles left"
+              ],
+              [
+                "less frequent*",
+                "collision*|collid*|collide"
+              ],
+              [
+                "collision*|collid*|collide",
+                "less often|less frequently"
+              ],
+              [
+                "fewer|less",
+                "collision*|collid*|collide",
+                "per second|per unit time|in a given time|in a certain time|each second|every second|per minute|per s|a second|in the same time|per unit of time|in a set time"
+              ],
+              [
+                "frequency",
+                "collision*|collid*|collide",
+                "decreas*|lower|less|goes down|falls|smaller"
+              ],
+              [
+                "lower|less|decreas*|smaller",
+                "rate of collision*|collision rate|collision frequency"
+              ]
+            ]
+          },
+          {
+            "text": "the line becomes horizontal because one reactant has been completely used up",
+            "hint": "Explain why the line becomes horizontal.",
+            "any": [
+              [
+                "horizontal|flat|level*|plateau*|stops|stop*|finish*",
+                "used up|run* out|ran out|all react*|completely|no more reactant|no reactant"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The rate is fastest at the start, with 22 cm³ in the first 10 s. The rate then decreases with time: 14 cm³ in the next 10 s, then 9, 5, 2 and 0 cm³. The reaction stops at about 50 s, when no more gas is produced. Mean rate for the first 30 s = 45 ÷ 30 = 1.5 cm³/s. The graph is a curve that is steep at the start, gets less steep and then becomes horizontal at 52 cm³. The rate decreases because the reactants are used up, so there are fewer collisions per second. The line becomes horizontal because one reactant has been completely used up.",
+        "tests": [
+          {
+            "answer": "The rate is fastest at the start and then slows down. Mean rate = 45 ÷ 30 = 1.5 cm³/s. The curve is steep at first then levels off because the reactants are used up.",
+            "expect": 4
+          },
+          {
+            "answer": "The reaction slows down. 1.5 cm³/s",
+            "expect": 2
+          },
+          {
+            "answer": "The volume goes up.",
+            "expect": 0
+          },
+          {
+            "answer": "The rate is fastest at the start. Mean rate = 52 ÷ 30 = 1.7 cm³/s.",
+            "expect": 1
+          }
+        ]
+      }
     }
   ]
 }

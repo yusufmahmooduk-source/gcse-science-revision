@@ -83,7 +83,7 @@ function termRegex(term) {
         .join("\\s+(?:,\\s+)?"),
     )
     .filter(Boolean);
-  const re = new RegExp(`(?:^|[^a-z0-9])(${alts.join("|")})(?![a-z0-9])`, "g");
+  const re = new RegExp(`(?:^|[^a-z0-9])(${alts.join("|")})(?![a-z0-9]|,\\d)`, "g");
   cache.set(term, re);
   return re;
 }

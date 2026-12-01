@@ -551,7 +551,68 @@
         "1 mark: (a) boiling",
         "1 mark: (b) condensing"
       ],
-      "explanation": "Both boiling and condensing take place at the boiling point."
+      "explanation": "Both boiling and condensing take place at the boiling point.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(a) boiling",
+            "hint": "Name the change from liquid to gas.",
+            "any": [
+              {
+                "terms": [
+                  "boil*",
+                  "condens*"
+                ],
+                "ordered": true
+              },
+              [
+                "a boil*|a is boil*|a is the boil*"
+              ]
+            ],
+            "reject": [
+              [
+                "a condens*|a is condens*|a melt*|a is melt*|a freez*|a is freez*"
+              ]
+            ]
+          },
+          {
+            "text": "(b) condensing",
+            "hint": "Name the change from gas to liquid.",
+            "any": [
+              {
+                "terms": [
+                  "boil*",
+                  "condens*"
+                ],
+                "ordered": true
+              },
+              [
+                "b condens*|b is condens*"
+              ]
+            ],
+            "reject": [
+              [
+                "b boil*|b is boil*|b freez*|b is freez*|b melt*|b evaporat*|b is evaporat*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "(a) boiling (b) condensing",
+        "tests": [
+          {
+            "answer": "(a) boiling (b) condensation",
+            "expect": 2
+          },
+          {
+            "answer": "(a) boiling (b) freezing",
+            "expect": 1
+          },
+          {
+            "answer": "(a) condensing (b) boiling",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-states-of-matter-q16",
@@ -570,7 +631,55 @@
         "1 mark: far apart / randomly arranged",
         "1 mark: moving quickly in all directions"
       ],
-      "explanation": "Gas particles have the most energy and are widely spaced."
+      "explanation": "Gas particles have the most energy and are widely spaced.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Far apart / randomly arranged",
+            "hint": "Describe how the particles are arranged.",
+            "any": [
+              [
+                "far apart|spread out|widely spaced|large gaps|lots of space|big gaps|far from each other|randomly arranged|random arrangement|arranged randomly|no pattern|random order|very far"
+              ]
+            ],
+            "reject": [
+              [
+                "close together|regular arrangement|regular pattern|touching"
+              ]
+            ]
+          },
+          {
+            "text": "Moving quickly in all directions",
+            "hint": "Describe how the particles move.",
+            "any": [
+              [
+                "mov*|travel*",
+                "quick*|fast*|rapid*|high speed|all directions|random*|every direction|any direction"
+              ]
+            ],
+            "reject": [
+              [
+                "vibrate in fixed|only vibrate|fixed position*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The particles are far apart and randomly arranged. They move quickly in all directions.",
+        "tests": [
+          {
+            "answer": "They are spread out and move quickly in all directions.",
+            "expect": 2
+          },
+          {
+            "answer": "The particles are far apart.",
+            "expect": 1
+          },
+          {
+            "answer": "The particles are close together and vibrate in fixed positions.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-states-of-matter-q17",
@@ -585,7 +694,40 @@
       "markScheme": [
         "1 mark: as small solid spheres"
       ],
-      "explanation": "The model uses small, solid spheres for all particles (atoms, ions or molecules)."
+      "explanation": "The model uses small, solid spheres for all particles (atoms, ions or molecules).",
+      "rubric": {
+        "points": [
+          {
+            "text": "As small solid spheres",
+            "hint": "Describe the shape and nature of the particles in the model.",
+            "any": [
+              [
+                "sphere*|ball*",
+                "solid|hard|inelastic"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The particles are represented as small solid spheres.",
+        "tests": [
+          {
+            "answer": "Small solid spheres.",
+            "expect": 1
+          },
+          {
+            "answer": "Hard balls.",
+            "expect": 1
+          },
+          {
+            "answer": "Dots.",
+            "expect": 0
+          },
+          {
+            "answer": "As atoms.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-states-of-matter-q18",
@@ -604,7 +746,69 @@
         "1 mark: (water) particles gain energy / vibrate more",
         "1 mark: some forces between particles are overcome so particles can move around each other"
       ],
-      "explanation": "Energy transferred to the ice allows the particles to break out of their fixed positions."
+      "explanation": "Energy transferred to the ice allows the particles to break out of their fixed positions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(Water) particles gain energy / vibrate more",
+            "hint": "What happens to the energy of the particles?",
+            "any": [
+              [
+                "gain*|absorb*|more|take in|takes in|receive*|given",
+                "energy"
+              ],
+              [
+                "vibrat*",
+                "more|faster|increase*|quicker"
+              ]
+            ],
+            "reject": [
+              [
+                "particles melt|particles expand|particles get bigger|molecules melt|molecules expand"
+              ]
+            ]
+          },
+          {
+            "text": "Some forces between particles are overcome so particles can move around each other",
+            "hint": "What happens to the forces, and how can the particles now move?",
+            "any": [
+              [
+                "force*|bond*|attract*",
+                "overcome|break*|weaken*|broken"
+              ],
+              [
+                "mov*|slide*|flow*",
+                "around|past|over each other|freely"
+              ]
+            ],
+            "reject": [
+              [
+                "covalent bond*",
+                "break*|broken"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The water particles gain energy and vibrate more. Some of the forces between the particles are overcome, so the particles can move around each other.",
+        "tests": [
+          {
+            "answer": "The particles gain energy so they can overcome some of the forces between them and move around each other.",
+            "expect": 2
+          },
+          {
+            "answer": "The particles vibrate more.",
+            "expect": 1
+          },
+          {
+            "answer": "The ice gets warmer and turns to water.",
+            "expect": 0
+          },
+          {
+            "answer": "The particles gain energy and the covalent bonds break.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c2-states-of-matter-q19",
@@ -622,7 +826,56 @@
         "1 mark: the forces between particles have different strengths (because of different bonding/structure)",
         "1 mark: stronger forces need more energy to overcome, giving a higher melting point"
       ],
-      "explanation": "The type of particle and bonding determines the strength of the forces."
+      "explanation": "The type of particle and bonding determines the strength of the forces.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The forces between particles have different strengths (because of different bonding / structure)",
+            "hint": "What differs between substances?",
+            "any": [
+              [
+                "force*|bond*|attract*",
+                "different|vary|varies|stronger|weaker|strength*"
+              ],
+              [
+                "different",
+                "bonding|structure*|types of particle*"
+              ]
+            ]
+          },
+          {
+            "text": "Stronger forces need more energy to overcome, giving a higher melting point",
+            "hint": "Link the strength of the forces to the energy and the melting point.",
+            "any": [
+              [
+                "stronger|strong",
+                "more|lot*|greater",
+                "energy"
+              ],
+              [
+                "stronger",
+                "higher",
+                "melting"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The forces between the particles have different strengths because the substances have different bonding and structures. Stronger forces need more energy to overcome, so the melting point is higher.",
+        "tests": [
+          {
+            "answer": "The forces between the particles are different strengths, and stronger forces need more energy to overcome.",
+            "expect": 2
+          },
+          {
+            "answer": "They have different bonding.",
+            "expect": 1
+          },
+          {
+            "answer": "They are made of different things.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-states-of-matter-q20",
@@ -665,7 +918,99 @@
         "1 mark: B solid",
         "1 mark: C gas"
       ],
-      "explanation": "A: 25 is between −95 and 56 (liquid). B: 25 is below 801 (solid). C: 25 is above −196 (gas)."
+      "explanation": "A: 25 is between −95 and 56 (liquid). B: 25 is below 801 (solid). C: 25 is above −196 (gas).",
+      "rubric": {
+        "points": [
+          {
+            "text": "A liquid",
+            "hint": "Compare 25 °C with the melting and boiling points of A.",
+            "any": [
+              {
+                "terms": [
+                  "liquid",
+                  "solid",
+                  "gas"
+                ],
+                "ordered": true
+              },
+              [
+                "a is liquid|a is a liquid|a is l|a - liquid"
+              ],
+              {
+                "terms": [
+                  "a liquid",
+                  "b"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "a is solid|a is a solid|a is gas|a is a gas|a - solid|a - gas"
+              ]
+            ]
+          },
+          {
+            "text": "B solid",
+            "hint": "Compare 25 °C with the melting point of B.",
+            "any": [
+              {
+                "terms": [
+                  "liquid",
+                  "solid",
+                  "gas"
+                ],
+                "ordered": true
+              },
+              [
+                "b solid|b is solid|b is a solid|b is s|b - solid"
+              ]
+            ],
+            "reject": [
+              [
+                "b liquid|b is liquid|b is a liquid|b gas|b is gas|b is a gas|b - liquid|b - gas"
+              ]
+            ]
+          },
+          {
+            "text": "C gas",
+            "hint": "Compare 25 °C with the boiling point of C.",
+            "any": [
+              {
+                "terms": [
+                  "liquid",
+                  "solid",
+                  "gas"
+                ],
+                "ordered": true
+              },
+              [
+                "c gas|c is gas|c is a gas|c is g|c - gas"
+              ]
+            ],
+            "reject": [
+              [
+                "c liquid|c is liquid|c is a liquid|c solid|c is solid|c is a solid|c - liquid|c - solid"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A is a liquid, B is a solid and C is a gas.",
+        "tests": [
+          {
+            "answer": "A liquid, B solid, C gas",
+            "expect": 3
+          },
+          {
+            "answer": "A liquid, B solid, C liquid",
+            "expect": 2
+          },
+          {
+            "answer": "A gas, B liquid, C solid",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-states-of-matter-q21",
@@ -683,7 +1028,137 @@
         "1 mark: (a) ions and (b) molecules",
         "1 mark: sodium chloride (ionic bonds are much stronger than the forces between water molecules)"
       ],
-      "explanation": "The nature of the particles depends on the bonding: ionic compounds contain ions; water contains small molecules."
+      "explanation": "The nature of the particles depends on the bonding: ionic compounds contain ions; water contains small molecules.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(a) sodium chloride: ions",
+            "hint": "Think about the bonding in sodium chloride.",
+            "any": [
+              [
+                "sodium chloride|nacl",
+                "ion*"
+              ],
+              [
+                "a ion*|a is ion*|a contains ion*|a - ion*"
+              ],
+              {
+                "terms": [
+                  "ion*",
+                  "molecule*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "sodium chloride molecule*|nacl molecule*|sodium chloride contains molecules|sodium chloride is molecules|sodium chloride has molecules|a molecule*|a is molecule*"
+              ]
+            ]
+          },
+          {
+            "text": "(b) water: molecules",
+            "hint": "Think about the bonding in water.",
+            "any": [
+              [
+                "water|h2o|h₂o",
+                "molecule*"
+              ],
+              [
+                "b molecule*|b is molecule*|b contains molecule*|b - molecule*"
+              ],
+              {
+                "terms": [
+                  "ion*",
+                  "molecule*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "water ions|water has ions|water contains ions|water is ions|b ions|b is ions"
+              ]
+            ]
+          },
+          {
+            "text": "Sodium chloride has stronger forces between its particles (ionic bonds are much stronger than the forces between water molecules)",
+            "hint": "Which has the stronger forces?",
+            "any": [
+              {
+                "terms": [
+                  "sodium chloride|nacl",
+                  "stronger"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "stronger",
+                  "sodium chloride|nacl"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "water",
+                  "weaker"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "water",
+                  "stronger"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 3,
+            "mark": 2
+          },
+          {
+            "points": 2,
+            "mark": 1,
+            "requires": [
+              1,
+              2
+            ]
+          },
+          {
+            "points": 1,
+            "mark": 1,
+            "requires": [
+              3
+            ]
+          }
+        ],
+        "modelAnswer": "(a) Sodium chloride contains ions. (b) Water contains molecules. Sodium chloride has stronger forces between its particles.",
+        "tests": [
+          {
+            "answer": "Sodium chloride has ions and water has molecules. Sodium chloride is stronger.",
+            "expect": 2
+          },
+          {
+            "answer": "(a) ions (b) molecules. Water has stronger forces.",
+            "expect": 1
+          },
+          {
+            "answer": "(a) atoms (b) molecules. Sodium chloride has stronger forces.",
+            "expect": 1
+          },
+          {
+            "answer": "(a) molecules (b) atoms",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-states-of-matter-q22",
@@ -706,7 +1181,65 @@
         "1 mark: all particles are represented as spheres",
         "1 mark: the spheres are solid (inelastic)"
       ],
-      "explanation": "These are the three limitations named in the specification. Real particles attract each other, have different shapes and are not solid."
+      "explanation": "These are the three limitations named in the specification. Real particles attract each other, have different shapes and are not solid.",
+      "rubric": {
+        "firstN": 3,
+        "points": [
+          {
+            "text": "There are no forces between the particles",
+            "hint": "Think about what holds particles together in reality.",
+            "any": [
+              [
+                "no|not|without|ignores|ignore|doesnt|dont|isnt|arent|none",
+                "force*|attract*"
+              ]
+            ]
+          },
+          {
+            "text": "All particles are represented as spheres",
+            "hint": "Think about the shape of the particles.",
+            "any": [
+              [
+                "sphere*|round|ball*",
+                "all|same|every|identical"
+              ],
+              [
+                "particle*|they",
+                "not|arent",
+                "sphere*|round"
+              ]
+            ]
+          },
+          {
+            "text": "The spheres are solid (inelastic)",
+            "hint": "Think about what the spheres are made of.",
+            "any": [
+              [
+                "inelastic"
+              ],
+              [
+                "not|arent|isnt",
+                "solid|hard|rigid"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "There are no forces between the particles. All particles are shown as spheres. The spheres are solid and inelastic.",
+        "tests": [
+          {
+            "answer": "It shows no forces between particles. All particles are drawn as spheres. Real particles are not solid.",
+            "expect": 3
+          },
+          {
+            "answer": "There are no forces. It is in 2D.",
+            "expect": 1
+          },
+          {
+            "answer": "It is too simple. It is not accurate. It is hard to see.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-states-of-matter-q23",
@@ -724,7 +1257,53 @@
         "1 mark: energy is needed to overcome the forces (of attraction) between particles when melting",
         "1 mark: the model has no forces, so it gives no reason why energy is needed / why melting points differ"
       ],
-      "explanation": "In reality melting needs energy to overcome attractions. A model without forces cannot account for this or for differences in melting point."
+      "explanation": "In reality melting needs energy to overcome attractions. A model without forces cannot account for this or for differences in melting point.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Energy is needed to overcome the forces (of attraction) between particles when melting",
+            "hint": "What is the energy used for when a solid melts?",
+            "any": [
+              [
+                "energy",
+                "overcome|break*|weaken*",
+                "force*|attract*|bond*"
+              ]
+            ],
+            "reject": [
+              [
+                "covalent bond*",
+                "break*|broken"
+              ]
+            ]
+          },
+          {
+            "text": "The model has no forces, so it gives no reason why energy is needed / why melting points differ",
+            "hint": "What is missing from the model?",
+            "any": [
+              [
+                "no|not|without|ignores|ignore|doesnt|dont|isnt|arent|none",
+                "force*|attract*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "When a solid melts, energy is needed to overcome the forces of attraction between the particles. The model has no forces between the particles, so it gives no reason why energy is needed.",
+        "tests": [
+          {
+            "answer": "Energy is needed to overcome the forces between particles, but the model has no forces.",
+            "expect": 2
+          },
+          {
+            "answer": "The model doesn't include forces between particles.",
+            "expect": 1
+          },
+          {
+            "answer": "The spheres are too small.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-states-of-matter-q24",
@@ -743,7 +1322,58 @@
         "1 mark: colour and state are bulk properties of the substance",
         "1 mark: they depend on large numbers of particles and how they are arranged; a single molecule does not have them"
       ],
-      "explanation": "Atoms and molecules do not have bulk properties such as state, colour or melting point."
+      "explanation": "Atoms and molecules do not have bulk properties such as state, colour or melting point.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Colour and state are bulk properties of the substance",
+            "hint": "What kind of properties are colour and state?",
+            "any": [
+              [
+                "bulk"
+              ],
+              [
+                "propert*",
+                "whole substance|whole sample|large amount|lots of particles|many particles|large number*"
+              ]
+            ]
+          },
+          {
+            "text": "They depend on large numbers of particles and how they are arranged; a single molecule does not have them",
+            "hint": "Can one molecule have a colour or a state?",
+            "any": [
+              [
+                "many|large number*|lots of|billions|millions|huge number*",
+                "particles|molecules"
+              ],
+              [
+                "single|one|individual|a molecule|each molecule|a bromine molecule|one molecule",
+                "not|cannot|cant|doesnt|dont|isnt|no|arent",
+                "colour|color|state|liquid|propert*|red"
+              ],
+              [
+                "arrange*",
+                "particles|molecules"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Colour and state are bulk properties of the substance. They depend on large numbers of particles and how they are arranged, so a single molecule does not have a colour or a state.",
+        "tests": [
+          {
+            "answer": "Colour and state are bulk properties. A single molecule cannot be a liquid.",
+            "expect": 2
+          },
+          {
+            "answer": "One molecule does not have a colour.",
+            "expect": 1
+          },
+          {
+            "answer": "Bromine is a gas.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-states-of-matter-q25",
@@ -757,7 +1387,130 @@
         "Level 2 (3 to 4 marks): accurate descriptions of all three states plus a clear explanation of boiling in terms of energy and forces",
         "Level 1 (1 to 2 marks): some correct descriptions of the states with limited or no explanation of boiling"
       ],
-      "explanation": "Full answers describe both arrangement and movement for each state, then link boiling to energy overcoming forces between particles."
+      "explanation": "Full answers describe both arrangement and movement for each state, then link boiling to energy overcoming forces between particles.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Solid: regular, close together, vibrate in fixed positions",
+            "hint": "Describe the particles in a solid.",
+            "any": [
+              [
+                "solid",
+                "vibrat*|fixed|regular"
+              ]
+            ]
+          },
+          {
+            "text": "Liquid: random, close together, move around each other",
+            "hint": "Describe the particles in a liquid.",
+            "any": [
+              [
+                "liquid",
+                "mov* around|move past|slide|around each other|past each other|random*|flow*"
+              ]
+            ]
+          },
+          {
+            "text": "Gas: random, far apart, move quickly in all directions",
+            "hint": "Describe the particles in a gas.",
+            "any": [
+              [
+                "gas*",
+                "far apart|spread out|widely spaced|quick*|fast|all directions|large gaps"
+              ]
+            ]
+          },
+          {
+            "text": "Boiling: particles gain energy and move faster",
+            "hint": "What happens to the particles as the liquid is heated?",
+            "any": [
+              [
+                "gain*|absorb*|more|take in|takes in",
+                "energy"
+              ],
+              [
+                "mov*",
+                "faster|more quickly|quicker"
+              ]
+            ]
+          },
+          {
+            "text": "At the boiling point the particles have enough energy to overcome the forces between them",
+            "hint": "What is overcome when a liquid boils?",
+            "any": [
+              [
+                "overcome|break*|weaken*",
+                "force*|attract*|bond*"
+              ]
+            ],
+            "reject": [
+              [
+                "covalent bond*",
+                "break*|broken"
+              ]
+            ]
+          },
+          {
+            "text": "Particles separate and become a gas",
+            "hint": "What happens to the particles after boiling?",
+            "any": [
+              [
+                "separate|escape*|spread out|move apart|far apart|leave",
+                "gas|surface|liquid|each other"
+              ],
+              [
+                "become*|turn* into|form*|change* into",
+                "gas"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "In a solid, the particles are close together in a regular arrangement and vibrate in fixed positions. In a liquid, the particles are close together but randomly arranged, and they move around each other. In a gas, the particles are randomly arranged and far apart, and they move quickly in all directions. When a liquid is heated, the particles gain energy and move faster. At the boiling point they have enough energy to overcome the forces between them, so they separate and become a gas.",
+        "tests": [
+          {
+            "answer": "Solid particles vibrate in fixed positions. Liquid particles move around each other. Gas particles are far apart and move quickly. When a liquid boils the particles gain energy so they can overcome the forces between them.",
+            "expect": 4
+          },
+          {
+            "answer": "Solid particles vibrate in fixed positions. Liquid particles move around each other. Gas particles are far apart.",
+            "expect": 2
+          },
+          {
+            "answer": "The particles gain energy so they overcome the forces between them and become a gas.",
+            "expect": 3
+          },
+          {
+            "answer": "The liquid gets hot and bubbles.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-states-of-matter-q26",
@@ -788,7 +1541,202 @@
         "Level 2 (3 to 4 marks): a correct explanation for both substances in terms of strength of forces, with limited evaluation of the model",
         "Level 1 (1 to 2 marks): simple statements, for example 'sodium chloride has stronger bonds', with little explanation"
       ],
-      "explanation": "This combines 4.2.2.1 with the Higher-tier limitations. The key idea is that the model has no forces, yet forces are exactly what determine melting point."
+      "explanation": "This combines 4.2.2.1 with the Higher-tier limitations. The key idea is that the model has no forces, yet forces are exactly what determine melting point.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Sodium chloride: giant ionic lattice",
+            "hint": "Describe the structure of sodium chloride.",
+            "any": [
+              [
+                "giant|lattice"
+              ]
+            ]
+          },
+          {
+            "text": "Particles are Na⁺ and Cl⁻ ions",
+            "hint": "Name the particles in sodium chloride.",
+            "any": [
+              [
+                "na⁺|na+|sodium ion*|positive ion*",
+                "cl⁻|cl-|chloride ion*|negative ion*"
+              ],
+              [
+                "opposite* charged ion*|oppositely charged ion*"
+              ]
+            ]
+          },
+          {
+            "text": "Strong electrostatic forces between oppositely charged ions in all directions",
+            "hint": "What holds the ions together?",
+            "any": [
+              [
+                "strong*",
+                "electrostatic|attract*|ionic bond*"
+              ]
+            ],
+            "reject": [
+              [
+                "strong intermolecular"
+              ]
+            ]
+          },
+          {
+            "text": "Large amount of energy needed to overcome them; high melting point",
+            "hint": "Link the forces to the energy needed to melt sodium chloride.",
+            "any": [
+              [
+                "lot of energy|lots of energy|large amount of energy|large amounts of energy|much energy|more energy|great deal of energy|huge amount of energy|a lot of heat|lots of heat"
+              ]
+            ]
+          },
+          {
+            "text": "Oxygen: small molecules (O₂)",
+            "hint": "Describe the particles in oxygen.",
+            "any": [
+              [
+                "small|simple",
+                "molecule*"
+              ]
+            ]
+          },
+          {
+            "text": "Weak forces between molecules",
+            "hint": "What forces must be overcome to melt oxygen?",
+            "any": [
+              [
+                "weak*",
+                "intermolecular|forces between molecules|forces between the molecules|attraction between molecules|attractions between molecules|forces between oxygen molecules|forces between the oxygen molecules"
+              ]
+            ],
+            "reject": [
+              [
+                "weak covalent|covalent bonds are weak|weak bonds"
+              ]
+            ]
+          },
+          {
+            "text": "Little energy needed to overcome them; covalent bonds are not broken",
+            "hint": "Link the forces to the energy needed to melt oxygen.",
+            "any": [
+              [
+                "little|small amount|not much|less|very little",
+                "energy"
+              ],
+              [
+                "covalent bond*",
+                "not|dont|doesnt|arent|no|never",
+                "break*|broken|overcome"
+              ]
+            ],
+            "reject": [
+              [
+                "covalent bond*",
+                "break*|broken"
+              ]
+            ]
+          },
+          {
+            "text": "The simple model has no forces between particles, so it cannot explain why energy is needed or why the melting points differ",
+            "hint": "Evaluate the model: what does it leave out?",
+            "any": [
+              [
+                "no|not|without|ignores|ignore|doesnt|dont|isnt|arent|none",
+                "force*|attract*"
+              ]
+            ]
+          },
+          {
+            "text": "All particles are shown as identical spheres, but ions and molecules differ in size, shape and charge; real particles are not solid",
+            "hint": "Evaluate the model: how are the particles shown?",
+            "any": [
+              [
+                "same|identical|all",
+                "sphere*"
+              ],
+              [
+                "no|not|without|ignores|ignore|doesnt|dont|isnt|arent|none",
+                "charge*|shape*|size*"
+              ],
+              [
+                "not|arent|isnt",
+                "solid"
+              ]
+            ]
+          },
+          {
+            "text": "The model is useful for showing arrangement and movement but not for explaining melting points",
+            "hint": "Give a judgement on how useful the model is.",
+            "any": [
+              [
+                "useful|good|helpful|shows|fine",
+                "arrangement|movement|states|how particles|arranged"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              6,
+              8
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Sodium chloride is a giant ionic lattice of Na⁺ and Cl⁻ ions. There are strong electrostatic forces between the oppositely charged ions in all directions, so a large amount of energy is needed to overcome them and the melting point is high. Oxygen is made of small O₂ molecules with only weak forces between the molecules, so little energy is needed to overcome them and the melting point is low. The covalent bonds are not broken. The simple particle model shows particles as solid spheres with no forces between them, so it cannot explain why energy is needed to melt a solid or why the melting points differ. It also shows all particles as identical spheres, even though ions and molecules differ in size, shape and charge. The model is useful for showing the arrangement and movement of particles, but not for explaining melting points.",
+        "tests": [
+          {
+            "answer": "Sodium chloride is a giant lattice with strong electrostatic forces between ions, so it needs lots of energy to melt. Oxygen is small molecules with weak intermolecular forces, so little energy is needed. The simple model has no forces between the particles, so it cannot explain the difference.",
+            "expect": 6
+          },
+          {
+            "answer": "Sodium chloride has strong electrostatic attraction between ions so it needs a lot of energy to melt. Oxygen has weak intermolecular forces so it melts easily.",
+            "expect": 3
+          },
+          {
+            "answer": "Sodium chloride has stronger bonds than oxygen.",
+            "expect": 0
+          },
+          {
+            "answer": "Sodium chloride is a giant lattice. Oxygen is small molecules.",
+            "expect": 2
+          }
+        ]
+      }
     }
   ]
 }

@@ -610,7 +610,62 @@
         "1 mark: directly proportional to the resultant force",
         "1 mark: inversely proportional to the mass"
       ],
-      "explanation": "This is Newton's Second Law in words."
+      "explanation": "This is Newton's Second Law in words.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Directly proportional to the resultant force",
+            "hint": "Describe the link between acceleration and force using the correct mathematical word.",
+            "any": [
+              [
+                "proportional to the resultant force|proportional to resultant force|proportional to the force|proportional to force|proportional to the net force|proportional to the overall force"
+              ]
+            ],
+            "reject": [
+              [
+                "inversely proportional to the resultant force|inversely proportional to resultant force|inversely proportional to the force|inversely proportional to force"
+              ]
+            ]
+          },
+          {
+            "text": "Inversely proportional to the mass",
+            "hint": "Describe the link between acceleration and mass using the correct mathematical word.",
+            "any": [
+              [
+                "inversely proportional to the mass|inversely proportional to mass|inversely proportional to its mass|inversely proportional to the object mass"
+              ]
+            ],
+            "reject": [
+              [
+                "directly proportional to the mass|directly proportional to mass|directly proportional to its mass"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The acceleration is directly proportional to the resultant force, and inversely proportional to the mass of the object.",
+        "tests": [
+          {
+            "answer": "The acceleration is directly proportional to the resultant force, and inversely proportional to the mass of the object.",
+            "expect": 2
+          },
+          {
+            "answer": "Acceleration is directly proportional to the resultant force. Acceleration is inversely proportional to mass.",
+            "expect": 2
+          },
+          {
+            "answer": "It is directly proportional to the force.",
+            "expect": 1
+          },
+          {
+            "answer": "More force means more acceleration and more mass means less acceleration.",
+            "expect": 0
+          },
+          {
+            "answer": "It is inversely proportional to force and directly proportional to mass.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-second-law-q20",
@@ -626,7 +681,47 @@
       "markScheme": [
         "1 mark: mass (of the trolley)"
       ],
-      "explanation": "The independent variable is the one the student changes."
+      "explanation": "The independent variable is the one the student changes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "mass (of the trolley)",
+            "hint": "Which variable does the student change?",
+            "any": [
+              [
+                "mass"
+              ]
+            ],
+            "reject": [
+              [
+                "acceleration"
+              ],
+              [
+                "hanging mass|mass on the hanger|mass hanger"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The mass of the trolley.",
+        "tests": [
+          {
+            "answer": "The mass of the trolley.",
+            "expect": 1
+          },
+          {
+            "answer": "mass",
+            "expect": 1
+          },
+          {
+            "answer": "acceleration",
+            "expect": 0
+          },
+          {
+            "answer": "the force",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-second-law-q21",
@@ -649,6 +744,84 @@
       "explanation": "Only the mass on the trolley should change.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 520 250\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"150\" width=\"420\" height=\"10\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"30\" y1=\"160\" x2=\"30\" y2=\"215\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"430\" y1=\"160\" x2=\"430\" y2=\"215\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"215\" x2=\"470\" y2=\"215\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"450\" cy=\"150\" r=\"10\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"440\" y1=\"150\" x2=\"430\" y2=\"155\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"60\" y=\"120\" width=\"80\" height=\"24\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\" rx=\"3\"/><circle cx=\"78\" cy=\"147\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"122\" cy=\"147\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"95\" y=\"92\" width=\"4\" height=\"28\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"140\" y1=\"140\" x2=\"450\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"460\" y1=\"150\" x2=\"460\" y2=\"185\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"450\" y=\"185\" width=\"20\" height=\"22\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"206\" y=\"82\" width=\"8\" height=\"62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"200\" y=\"74\" width=\"20\" height=\"10\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"336\" y=\"82\" width=\"8\" height=\"62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"330\" y=\"74\" width=\"20\" height=\"10\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"210\" y=\"66\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">light gate 1</text><text x=\"340\" y=\"66\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">light gate 2</text><text x=\"97\" y=\"86\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">card</text><text x=\"100\" y=\"180\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">trolley</text><text x=\"250\" y=\"180\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">runway</text><text x=\"450\" y=\"115\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">pulley</text><text x=\"480\" y=\"228\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">hanging</text><text x=\"480\" y=\"243\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">masses</text><text x=\"290\" y=\"133\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">string</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "accelerating force / hanging mass",
+            "hint": "Think about what pulls the trolley.",
+            "any": [
+              [
+                "hanging|hanger|accelerating|pulling|slotted",
+                "mass*|weight*|force"
+              ],
+              [
+                "force"
+              ]
+            ]
+          },
+          {
+            "text": "slope of runway",
+            "hint": "Think about the angle of the runway.",
+            "any": [
+              [
+                "slope|angle|tilt|gradient|incline|height"
+              ]
+            ]
+          },
+          {
+            "text": "surface of runway",
+            "hint": "Think about the runway surface.",
+            "any": [
+              [
+                "surface|friction|material"
+              ]
+            ]
+          },
+          {
+            "text": "distance between light gates",
+            "hint": "Think about the light gates.",
+            "any": [
+              [
+                "distance|gap|space|separation",
+                "light gate*|gate*"
+              ]
+            ]
+          },
+          {
+            "text": "length of card",
+            "hint": "Think about the card on the trolley.",
+            "any": [
+              [
+                "card|interrupt*|mask"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "The hanging mass (accelerating force) and the angle of the runway.",
+        "tests": [
+          {
+            "answer": "The hanging mass (accelerating force) and the angle of the runway.",
+            "expect": 2
+          },
+          {
+            "answer": "the hanging mass, the distance between the light gates",
+            "expect": 2
+          },
+          {
+            "answer": "the mass of the trolley, the length of the card",
+            "expect": 1
+          },
+          {
+            "answer": "the mass of the trolley, the acceleration, the length of the card",
+            "expect": 0
+          },
+          {
+            "answer": "temperature and time",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -667,7 +840,55 @@
         "1 mark: to compensate for (balance) friction",
         "1 mark: so the resultant force on the trolley is equal to the weight of the hanging masses"
       ],
-      "explanation": "This removes the effect of friction, so the accelerating force is known accurately."
+      "explanation": "This removes the effect of friction, so the accelerating force is known accurately.",
+      "rubric": {
+        "points": [
+          {
+            "text": "To compensate for (balance) friction",
+            "hint": "Which force is the tilt cancelling out?",
+            "any": [
+              [
+                "friction|resistive|resistance|drag",
+                "compensat*|balanc*|cancel*|counteract*|overcome|offset|equal*|remove*|eliminat*|cancel out"
+              ]
+            ],
+            "reject": [
+              [
+                "increase* friction|more friction|to speed up|go faster"
+              ]
+            ]
+          },
+          {
+            "text": "So the resultant force on the trolley is equal to the weight of the hanging masses",
+            "hint": "Say what the resultant force on the trolley then equals.",
+            "any": [
+              [
+                "resultant|net|accelerating|only force|overall",
+                "hanging|hanger|masses|mass on the string|weight of the mass*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The tilt compensates for friction, so that the resultant force on the trolley is equal to the weight of the hanging masses.",
+        "tests": [
+          {
+            "answer": "The tilt compensates for friction, so that the resultant force on the trolley is equal to the weight of the hanging masses.",
+            "expect": 2
+          },
+          {
+            "answer": "To balance the friction.",
+            "expect": 1
+          },
+          {
+            "answer": "To make the trolley go faster.",
+            "expect": 0
+          },
+          {
+            "answer": "So the trolley moves.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-second-law-q23",
@@ -714,6 +935,83 @@
             "1.24"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Acceleration increases as force increases",
+            "hint": "Describe the trend in the results.",
+            "any": [
+              [
+                "force|it",
+                "increas*|bigger|greater|more|higher|doubl*",
+                "acceleration",
+                "increas*|bigger|greater|more|higher|doubl*"
+              ],
+              [
+                "positive correlation"
+              ],
+              [
+                "directly proportional|proportional"
+              ]
+            ],
+            "reject": [
+              [
+                "acceleration decreas*"
+              ],
+              [
+                "inversely proportional"
+              ]
+            ]
+          },
+          {
+            "text": "Acceleration is directly proportional to force",
+            "hint": "Use the precise mathematical word for this relationship.",
+            "any": [
+              [
+                "directly proportional|proportional|∝"
+              ]
+            ],
+            "reject": [
+              [
+                "inversely proportional"
+              ]
+            ]
+          },
+          {
+            "text": "Plot acceleration (y) against force (x): straight line through the origin",
+            "hint": "Describe the shape of the graph and where it passes.",
+            "any": [
+              [
+                "straight",
+                "origin|0,0|0 , 0|zero|nought"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "As the force increases the acceleration increases. The acceleration is directly proportional to the force. A graph of acceleration against force would be a straight line through the origin.",
+        "tests": [
+          {
+            "answer": "As the force increases the acceleration increases. The acceleration is directly proportional to the force. A graph of acceleration against force would be a straight line through the origin.",
+            "expect": 3
+          },
+          {
+            "answer": "When the force increases the acceleration increases. The graph is a straight line.",
+            "expect": 1
+          },
+          {
+            "answer": "Acceleration is directly proportional to force so it is a straight line through the origin.",
+            "expect": 3
+          },
+          {
+            "answer": "The acceleration goes up and down.",
+            "expect": 0
+          },
+          {
+            "answer": "They are inversely proportional so the graph curves.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -734,7 +1032,69 @@
         "1 mark: F = 20 000 × 2.5",
         "1 mark: ~50 000 N"
       ],
-      "explanation": "This shows why large vehicles need powerful brakes and long stopping distances."
+      "explanation": "This shows why large vehicles need powerful brakes and long stopping distances.",
+      "rubric": {
+        "points": [
+          {
+            "text": "a = 25 ÷ 10 = 2.5 m/s²",
+            "hint": "Start by working out the deceleration.",
+            "any": [
+              [
+                "2.5"
+              ],
+              [
+                "50 000|50000|50,000|50 kn|50kn|5 times 10⁴|5 x 10⁴|5 times 10 4|5 x 10^4|5 times 10^4|5 x 104"
+              ]
+            ]
+          },
+          {
+            "text": "F = 20 000 × 2.5",
+            "hint": "Use F = m a with the deceleration.",
+            "any": [
+              [
+                "20 000|20000|20,000",
+                "times|x",
+                "2.5"
+              ],
+              [
+                "50 000|50000|50,000|50 kn|50kn|5 times 10⁴|5 x 10⁴|5 times 10 4|5 x 10^4|5 times 10^4|5 x 104"
+              ]
+            ]
+          },
+          {
+            "text": "~50 000 N",
+            "hint": "Give the final force.",
+            "any": [
+              [
+                "50 000|50000|50,000|50 kn|50kn|5 times 10⁴|5 x 10⁴|5 times 10 4|5 x 10^4|5 times 10^4|5 x 104"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "a = 25 ÷ 10 = 2.5 m/s². F = m a = 20 000 × 2.5 = 50 000 N.",
+        "tests": [
+          {
+            "answer": "a = 25 ÷ 10 = 2.5 m/s². F = m a = 20 000 × 2.5 = 50 000 N.",
+            "expect": 3
+          },
+          {
+            "answer": "a = 25/10 = 2.5 m/s². F = 20000 + 2.5 = 20002.5 N",
+            "expect": 1
+          },
+          {
+            "answer": "F = 20 000 × 2.5 = 5000 N",
+            "expect": 2
+          },
+          {
+            "answer": "50 000 N",
+            "expect": 3
+          },
+          {
+            "answer": "F = 20000 × 25 = 500 000 N",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-second-law-q25",
@@ -753,7 +1113,62 @@
         "1 mark: the full trolley has a greater inertial mass",
         "1 mark: so it is harder to change its velocity: the same force gives a smaller acceleration (a = F ÷ m)"
       ],
-      "explanation": "Inertial mass measures how difficult it is to change velocity."
+      "explanation": "Inertial mass measures how difficult it is to change velocity.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The full trolley has a greater inertial mass",
+            "hint": "Compare the inertial masses.",
+            "any": [
+              [
+                "greater|more|bigger|larger|higher",
+                "mass|inertia"
+              ]
+            ],
+            "reject": [
+              [
+                "less inertia|smaller inertial mass|less inertial mass"
+              ]
+            ]
+          },
+          {
+            "text": "So it is harder to change its velocity: the same force gives a smaller acceleration (a = F ÷ m)",
+            "hint": "Link the mass to how the trolley responds to a force.",
+            "any": [
+              [
+                "smaller|less|lower",
+                "acceleration"
+              ],
+              [
+                "harder|more difficult|difficult|more force|bigger force|greater force|larger force",
+                "chang*|start*|accelerat*"
+              ],
+              [
+                "a = f divided by m|f divided by m|a equals f divided by m"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The full trolley has a greater inertial mass. So it is harder to change its velocity: the same force gives it a smaller acceleration, because a = F ÷ m.",
+        "tests": [
+          {
+            "answer": "The full trolley has a greater inertial mass. So it is harder to change its velocity: the same force gives it a smaller acceleration, because a = F ÷ m.",
+            "expect": 2
+          },
+          {
+            "answer": "It has more inertial mass.",
+            "expect": 1
+          },
+          {
+            "answer": "It is heavier.",
+            "expect": 0
+          },
+          {
+            "answer": "There is more friction.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-second-law-q26",
@@ -774,7 +1189,142 @@
         "Level 1 (1 to 2 marks): simple statement, for example heavier things accelerate slower",
         "0 marks: no relevant content"
       ],
-      "explanation": "Acceleration depends on mass as well as force."
+      "explanation": "Acceleration depends on mass as well as force.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Newton's Second Law: a = F ÷ m; acceleration inversely proportional to mass",
+            "hint": "Quote the law as an equation or a proportionality.",
+            "any": [
+              [
+                "a = f divided by m|f divided by m|f = ma|f = m a|f = m times a|force = mass times acceleration|acceleration = force divided by mass"
+              ],
+              [
+                "inversely proportional",
+                "mass"
+              ]
+            ]
+          },
+          {
+            "text": "The lorry has a much larger mass than the car",
+            "hint": "Compare the masses of the two vehicles.",
+            "any": [
+              {
+                "terms": [
+                  "lorry",
+                  "larger|greater|bigger|more|heavier",
+                  "mass|car"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "car",
+                  "smaller|less|lower|lighter",
+                  "mass|lorry"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Same force on a larger mass gives a smaller acceleration",
+            "hint": "Link the mass to the acceleration for the same force.",
+            "any": [
+              [
+                "larger|greater|bigger|more|heavier",
+                "mass",
+                "smaller|less|lower",
+                "acceleration"
+              ],
+              [
+                "smaller|less|lower",
+                "mass",
+                "greater|larger|bigger|more|higher",
+                "acceleration"
+              ]
+            ]
+          },
+          {
+            "text": "Resistive forces (air resistance) also reduce the resultant force",
+            "hint": "Think about the other forces acting.",
+            "any": [
+              [
+                "air resistance|drag|friction|resistive",
+                "resultant|reduce*|less|smaller"
+              ]
+            ]
+          },
+          {
+            "text": "With a heavy load the car's mass increases",
+            "hint": "What does the load change?",
+            "any": [
+              [
+                "load|carrying",
+                "mass",
+                "increas*|bigger|greater|larger|more"
+              ]
+            ]
+          },
+          {
+            "text": "So for the same resultant force, its acceleration decreases",
+            "hint": "Say what happens to the loaded car's acceleration.",
+            "any": [
+              [
+                "load*|carrying|heav*",
+                "acceleration",
+                "decreas*|smaller|less|lower|reduc*"
+              ],
+              [
+                "accelerat*",
+                "slower|less quickly"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Newton's Second Law says a = F ÷ m, so acceleration is inversely proportional to mass. The lorry has a much larger mass than the car. So the same force on a larger mass gives a smaller acceleration. If the car carries a heavy load, its mass increases. Therefore for the same resultant force the loaded car's acceleration decreases.",
+        "tests": [
+          {
+            "answer": "Newton's Second Law says a = F ÷ m, so acceleration is inversely proportional to mass. The lorry has a much larger mass than the car. So the same force on a larger mass gives a smaller acceleration. If the car carries a heavy load, its mass increases. Therefore for the same resultant force the loaded car's acceleration decreases.",
+            "expect": 4
+          },
+          {
+            "answer": "The lorry is heavier so it accelerates slower. With a load the car accelerates slower too.",
+            "expect": 1
+          },
+          {
+            "answer": "The lorry has a bigger mass than the car, so the same force gives it a smaller acceleration. With a heavy load the car's acceleration would decrease.",
+            "expect": 3
+          },
+          {
+            "answer": "The car is faster because it has a better engine.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-second-law-q27",
@@ -803,6 +1353,165 @@
       "explanation": "Key marks: how force is varied while total mass is kept constant, how acceleration is measured, and the a against F graph.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 520 250\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"150\" width=\"420\" height=\"10\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"30\" y1=\"160\" x2=\"30\" y2=\"215\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"430\" y1=\"160\" x2=\"430\" y2=\"215\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"215\" x2=\"470\" y2=\"215\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"450\" cy=\"150\" r=\"10\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"440\" y1=\"150\" x2=\"430\" y2=\"155\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"60\" y=\"120\" width=\"80\" height=\"24\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\" rx=\"3\"/><circle cx=\"78\" cy=\"147\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"122\" cy=\"147\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"95\" y=\"92\" width=\"4\" height=\"28\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"140\" y1=\"140\" x2=\"450\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"460\" y1=\"150\" x2=\"460\" y2=\"185\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"450\" y=\"185\" width=\"20\" height=\"22\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"206\" y=\"82\" width=\"8\" height=\"62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"200\" y=\"74\" width=\"20\" height=\"10\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"336\" y=\"82\" width=\"8\" height=\"62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"330\" y=\"74\" width=\"20\" height=\"10\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"210\" y=\"66\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">light gate 1</text><text x=\"340\" y=\"66\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">light gate 2</text><text x=\"97\" y=\"86\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">card</text><text x=\"100\" y=\"180\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">trolley</text><text x=\"250\" y=\"180\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">runway</text><text x=\"450\" y=\"115\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">pulley</text><text x=\"480\" y=\"228\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">hanging</text><text x=\"480\" y=\"243\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">masses</text><text x=\"290\" y=\"133\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">string</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Trolley on a runway (tilted slightly to compensate for friction) with a string over a pulley to a mass hanger",
+            "hint": "Describe how the apparatus is set up.",
+            "any": [
+              [
+                "string|pulley",
+                "hang*|mass*|weight*"
+              ],
+              [
+                "tilt*|slope",
+                "friction"
+              ]
+            ]
+          },
+          {
+            "text": "Accelerating force = weight of hanging masses (W = m g)",
+            "hint": "Say how you know the force on the trolley.",
+            "any": [
+              [
+                "force",
+                "weight|mg|m g|m times g"
+              ]
+            ]
+          },
+          {
+            "text": "Fix a card of known length on the trolley; two light gates connected to a data logger (or use a ticker timer)",
+            "hint": "Say what equipment measures the motion.",
+            "any": [
+              [
+                "light gate*|ticker|data logger|datalogger"
+              ]
+            ]
+          },
+          {
+            "text": "Velocity at each gate = card length ÷ time beam is blocked; acceleration = change in velocity ÷ time between gates",
+            "hint": "Explain how the acceleration is calculated from the measurements.",
+            "any": [
+              [
+                "acceleration",
+                "change in velocity|change in speed"
+              ],
+              [
+                "velocity|speed",
+                "card|length",
+                "time"
+              ]
+            ]
+          },
+          {
+            "text": "Release the trolley from the same position each time",
+            "hint": "Think about the starting point.",
+            "any": [
+              [
+                "same",
+                "position|place|point|start*"
+              ]
+            ]
+          },
+          {
+            "text": "Increase the force by moving masses one at a time from the trolley to the hanger, keeping total mass constant",
+            "hint": "Explain how you change the force without changing the mass being accelerated.",
+            "any": [
+              [
+                "move*|transfer*|take*",
+                "trolley",
+                "hanger|string|hanging"
+              ],
+              [
+                "total mass|mass of the system|overall mass",
+                "constant|same"
+              ]
+            ]
+          },
+          {
+            "text": "Control variables: total mass, runway slope and surface, distance between gates, card length",
+            "hint": "Name the control variables.",
+            "any": [
+              [
+                "same|constant|control*|keep",
+                "slope|angle|surface|runway|distance between|card|total mass|mass of the trolley"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat each force and calculate a mean acceleration",
+            "hint": "How do you make the results more reliable?",
+            "any": [
+              [
+                "repeat*",
+                "mean|average"
+              ]
+            ]
+          },
+          {
+            "text": "Plot acceleration against force: expect a straight line through the origin (a ∝ F)",
+            "hint": "Say how you process the results.",
+            "any": [
+              [
+                "plot*|graph",
+                "acceleration",
+                "force"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "requires": [
+              4,
+              6,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "requires": [
+              4,
+              9
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "method": true,
+        "modelAnswer": "Set up the trolley on a runway, tilted slightly to compensate for friction, with a string over a pulley to a mass hanger. The accelerating force is the weight of the hanging masses, W = m g. Fix a card of known length on the trolley and use two light gates connected to a data logger. The velocity at each gate is the card length ÷ the time the beam is blocked, and acceleration = change in velocity ÷ time between the gates. Release the trolley from the same position each time. Increase the force by moving masses one at a time from the trolley to the hanger, so the total mass stays constant. Keep the runway slope, the distance between the gates and the card length the same. Repeat each force three times and calculate a mean acceleration. Plot a graph of acceleration against force, which should be a straight line through the origin.",
+        "tests": [
+          {
+            "answer": "Set up the trolley on a runway, tilted slightly to compensate for friction, with a string over a pulley to a mass hanger. The accelerating force is the weight of the hanging masses, W = m g. Fix a card of known length on the trolley and use two light gates connected to a data logger. The velocity at each gate is the card length ÷ the time the beam is blocked, and acceleration = change in velocity ÷ time between the gates. Release the trolley from the same position each time. Increase the force by moving masses one at a time from the trolley to the hanger, so the total mass stays constant. Keep the runway slope, the distance between the gates and the card length the same. Repeat each force three times and calculate a mean acceleration. Plot a graph of acceleration against force, which should be a straight line through the origin.",
+            "expect": 6
+          },
+          {
+            "answer": "Hang masses on a string over a pulley. Use light gates to measure the acceleration. Add more masses and plot a graph of acceleration against force.",
+            "expect": 3
+          },
+          {
+            "answer": "Push the trolley and see how fast it goes.",
+            "expect": 0
+          }
+        ]
       }
     }
   ]

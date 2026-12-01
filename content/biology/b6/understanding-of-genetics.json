@@ -567,7 +567,40 @@
       "markScheme": [
         "1 mark: (Gregor) Mendel"
       ],
-      "explanation": "Gregor Mendel was a monk who bred pea plants. Do not confuse him with Darwin or Wallace, who proposed natural selection."
+      "explanation": "Gregor Mendel was a monk who bred pea plants. Do not confuse him with Darwin or Wallace, who proposed natural selection.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(Gregor) Mendel",
+            "hint": "Name the monk who bred pea plants.",
+            "any": [
+              [
+                "mendel*"
+              ]
+            ],
+            "reject": [
+              [
+                "darwin|wallace|lamarck"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Gregor Mendel",
+        "tests": [
+          {
+            "answer": "Gregor Mendel",
+            "expect": 1
+          },
+          {
+            "answer": "Mendel",
+            "expect": 1
+          },
+          {
+            "answer": "Darwin",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-understanding-of-genetics-q18",
@@ -586,7 +619,50 @@
         "1 mark: the inheritance of each characteristic is determined by units",
         "1 mark: which are passed on to descendants unchanged"
       ],
-      "explanation": "Mendel's key idea was that each characteristic is controlled by units passed on unchanged, not blended. Both parts are needed for 2 marks."
+      "explanation": "Mendel's key idea was that each characteristic is controlled by units passed on unchanged, not blended. Both parts are needed for 2 marks.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The inheritance of each characteristic is determined by units",
+            "hint": "Say what Mendel thought controlled each characteristic.",
+            "any": [
+              [
+                "unit*|factor*|particle*",
+                "characteristic*|trait*|feature*|determin*|control*|inherit*"
+              ]
+            ]
+          },
+          {
+            "text": "Which are passed on to descendants unchanged",
+            "hint": "Say what happens to these units when they are passed on.",
+            "any": [
+              [
+                "unchanged|unaltered|intact|not blend*|didnt blend*|dont blend*|doesnt blend*|without blending|not changed|wasnt changed|without being changed|not change|dont change"
+              ]
+            ],
+            "reject": [
+              [
+                "blend* together|characteristics blend|units blend|mix together|mixed together"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The inheritance of each characteristic is determined by units, which are passed on to descendants unchanged.",
+        "tests": [
+          {
+            "answer": "The inheritance of each characteristic is determined by units, which are passed on to descendants unchanged.",
+            "expect": 2
+          },
+          {
+            "answer": "Characteristics are inherited as units.",
+            "expect": 1
+          },
+          {
+            "answer": "Characteristics from the parents blend together.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-understanding-of-genetics-q19",
@@ -603,7 +679,36 @@
       "markScheme": [
         "1 mark: the behaviour of chromosomes during cell division"
       ],
-      "explanation": "Improved microscopes allowed scientists to watch chromosomes during cell division in the late 19th century."
+      "explanation": "Improved microscopes allowed scientists to watch chromosomes during cell division in the late 19th century.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The behaviour of chromosomes during cell division",
+            "hint": "Say what process scientists watched chromosomes during.",
+            "any": [
+              [
+                "chromosome*",
+                "cell division|divid*|mitosis|meiosis|cells divide|split*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "They observed the behaviour of chromosomes during cell division.",
+        "tests": [
+          {
+            "answer": "They observed the behaviour of chromosomes during cell division.",
+            "expect": 1
+          },
+          {
+            "answer": "How chromosomes behave when cells divide.",
+            "expect": 1
+          },
+          {
+            "answer": "That chromosomes are made of DNA.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-understanding-of-genetics-q20",
@@ -623,7 +728,58 @@
         "1 mark: the dwarf unit was still present in the first generation but hidden (by the dominant tall unit)",
         "1 mark: it was passed on unchanged / not blended, so it showed again when a plant inherited two dwarf units"
       ],
-      "explanation": "If characteristics blended, the dwarf unit would have been lost. Its reappearance shows it was carried, unchanged, through the tall generation."
+      "explanation": "If characteristics blended, the dwarf unit would have been lost. Its reappearance shows it was carried, unchanged, through the tall generation.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The dwarf unit was still present in the first generation but hidden (by the dominant tall unit)",
+            "hint": "Think about where the dwarf unit was in the first generation.",
+            "any": [
+              [
+                "dwarf|short|it|unit*|factor*",
+                "hidden|masked|recessive|carried|still there|still present|not lost|wasnt lost|covered|present|dominant"
+              ]
+            ],
+            "reject": [
+              [
+                "dwarf* is dominant|dwarf* was dominant|dwarf unit is dominant|tall is recessive|tall was recessive"
+              ]
+            ]
+          },
+          {
+            "text": "It was passed on unchanged / not blended, so it showed again when a plant inherited two dwarf units",
+            "hint": "Explain why the dwarf characteristic could reappear.",
+            "any": [
+              [
+                "unchanged|unaltered|intact|not blend*|didnt blend*|dont blend*|doesnt blend*|without blending|not changed|wasnt changed|without being changed|not change|dont change"
+              ],
+              [
+                "two|2|both",
+                "dwarf|recessive|unit*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The dwarf unit was still present in the first generation but hidden by the dominant tall unit. It was passed on unchanged and not blended, so it showed again when a plant inherited two dwarf units.",
+        "tests": [
+          {
+            "answer": "The dwarf unit was still present in the first generation but hidden by the dominant tall unit. It was passed on unchanged and not blended, so it showed again when a plant inherited two dwarf units.",
+            "expect": 2
+          },
+          {
+            "answer": "The dwarf unit was hidden.",
+            "expect": 1
+          },
+          {
+            "answer": "Dwarf is dominant so it came back.",
+            "expect": 0
+          },
+          {
+            "answer": "The plants changed.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-understanding-of-genetics-q21",
@@ -645,7 +801,77 @@
       "markScheme": [
         "1 mark each, any three: published in a little-known / obscure journal; he was a monk / not a well-known scientist; chromosomes, genes and DNA had not been discovered so there was no mechanism for his units; his mathematical approach was unusual in biology; most scientists believed in blending inheritance"
       ],
-      "explanation": "Each reason needs to be specific. 'People did not believe him' is too vague; say why, for example that there was no known structure in cells to explain his units."
+      "explanation": "Each reason needs to be specific. 'People did not believe him' is too vague; say why, for example that there was no known structure in cells to explain his units.",
+      "rubric": {
+        "firstN": 3,
+        "points": [
+          {
+            "text": "Published in a little-known / obscure journal",
+            "hint": "Think about where he published.",
+            "any": [
+              [
+                "journal*|obscure|little known|little-known|not widely read|few people read|not many people read|few scientists read|local natural history"
+              ]
+            ]
+          },
+          {
+            "text": "He was a monk / not a well-known scientist",
+            "hint": "Think about who Mendel was.",
+            "any": [
+              [
+                "monk|priest|not a well known|not a well-known|not well known|unknown scientist|not famous|amateur|not a scientist|not respected|not a proper scientist|not a professional"
+              ]
+            ]
+          },
+          {
+            "text": "Chromosomes, genes and DNA had not been discovered so there was no mechanism for his units",
+            "hint": "Think about what had not yet been discovered.",
+            "any": [
+              [
+                "gene*|chromosome*|dna|mechanism",
+                "not|unknown|didnt|no|hadnt|wasnt|werent|before|nobody|undiscovered"
+              ]
+            ]
+          },
+          {
+            "text": "His mathematical approach was unusual in biology",
+            "hint": "Think about how he analysed results.",
+            "any": [
+              [
+                "math*|statistic*|numbers|ratios"
+              ]
+            ]
+          },
+          {
+            "text": "Most scientists believed in blending inheritance",
+            "hint": "Think about what other scientists believed.",
+            "any": [
+              [
+                "blend*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "He published in a little-known journal. He was a monk and not a well-known scientist. Genes and chromosomes had not been discovered so there was no mechanism for his units.",
+        "tests": [
+          {
+            "answer": "He published in a little-known journal. He was a monk and not a well-known scientist. Genes and chromosomes had not been discovered so there was no mechanism for his units.",
+            "expect": 3
+          },
+          {
+            "answer": "He was a monk. Most scientists believed in blending.",
+            "expect": 2
+          },
+          {
+            "answer": "People did not believe him. He was wrong.",
+            "expect": 0
+          },
+          {
+            "answer": "He was French. He was a monk. Most scientists believed in blending. He used maths.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b6-understanding-of-genetics-q22",
@@ -664,7 +890,53 @@
         "1 mark: both chromosomes and units occur in pairs / one of each pair comes from each parent",
         "1 mark: both pairs separate so that each gamete gets one, so scientists concluded the units were carried on chromosomes"
       ],
-      "explanation": "Because the patterns matched so closely, scientists inferred that the units (genes) must be located on chromosomes."
+      "explanation": "Because the patterns matched so closely, scientists inferred that the units (genes) must be located on chromosomes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both chromosomes and units occur in pairs / one of each pair comes from each parent",
+            "hint": "Think about how chromosomes and units are arranged.",
+            "any": [
+              [
+                "pair*"
+              ],
+              [
+                "one|each",
+                "each parent|from each|both parents|from the mother|from the father"
+              ]
+            ]
+          },
+          {
+            "text": "Both pairs separate so that each gamete gets one, so scientists concluded the units were carried on chromosomes",
+            "hint": "Think about what happens to the pairs when gametes form.",
+            "any": [
+              [
+                "separat*|split|divide*|segregat*",
+                "gamete*|sperm|egg*|sex cell*|meiosis"
+              ],
+              [
+                "gamete*|sperm|egg*|sex cell*",
+                "one|only one|single"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Both chromosomes and units occur in pairs, with one of each pair from each parent. Both pairs separate when gametes form, so each gamete gets one, so scientists concluded the units were carried on chromosomes.",
+        "tests": [
+          {
+            "answer": "Both chromosomes and units occur in pairs, with one of each pair from each parent. Both pairs separate when gametes form, so each gamete gets one, so scientists concluded the units were carried on chromosomes.",
+            "expect": 2
+          },
+          {
+            "answer": "They both come in pairs.",
+            "expect": 1
+          },
+          {
+            "answer": "They behave the same.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-understanding-of-genetics-q23",
@@ -685,7 +957,52 @@
         "1 mark: different scientists made different discoveries (e.g. Mendel's units, chromosome behaviour, DNA structure)",
         "1 mark: each built on earlier evidence over a long period (about 100 years)"
       ],
-      "explanation": "No single person could have developed the theory: it needed Mendel's breeding results, chromosome observations, the link between them and the structure of DNA."
+      "explanation": "No single person could have developed the theory: it needed Mendel's breeding results, chromosome observations, the link between them and the structure of DNA.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Different scientists made different discoveries (e.g. Mendel's units, chromosome behaviour, DNA structure)",
+            "hint": "Give examples of the separate discoveries.",
+            "any": [
+              [
+                "different|each|various|separate",
+                "discover*|contribut*|found|findings|part"
+              ],
+              [
+                "mendel|watson|crick|franklin|chromosome*|dna structure|structure of dna"
+              ]
+            ]
+          },
+          {
+            "text": "Each built on earlier evidence over a long period (about 100 years)",
+            "hint": "Think about how the discoveries were connected over time.",
+            "any": [
+              [
+                "built on|build* on|building on|added to|developed|extended|improved",
+                "earlier|previous|other*|work|idea*|evidence|discover*"
+              ],
+              [
+                "long time|100 years|hundred years|decades|many years|over time|long period"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Different scientists made different discoveries, such as Mendel's units, the behaviour of chromosomes and the structure of DNA. Each built on earlier evidence over a long period of about 100 years.",
+        "tests": [
+          {
+            "answer": "Different scientists made different discoveries, such as Mendel's units, the behaviour of chromosomes and the structure of DNA. Each built on earlier evidence over a long period of about 100 years.",
+            "expect": 2
+          },
+          {
+            "answer": "It took about 100 years.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is complicated.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-understanding-of-genetics-q24",
@@ -705,7 +1022,49 @@
         "1 mark: a large sample reduces the effect of chance / anomalous results",
         "1 mark: so the ratios are closer to the true / expected ratio (e.g. 3 : 1) and the results are more reliable / repeatable"
       ],
-      "explanation": "Inheritance involves chance. With only a few plants the ratio could be far from 3 : 1 by luck; with thousands, chance effects even out."
+      "explanation": "Inheritance involves chance. With only a few plants the ratio could be far from 3 : 1 by luck; with thousands, chance effects even out.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A large sample reduces the effect of chance / anomalous results",
+            "hint": "Think about the effect of chance or odd results.",
+            "any": [
+              [
+                "chance|random*|luck*|anomal*|outlier*|odd result*|unusual result*",
+                "less|reduc*|smaller|minimi*|lower|even* out|average*|effect"
+              ]
+            ]
+          },
+          {
+            "text": "So the ratios are closer to the true / expected ratio (e.g. 3 : 1) and the results are more reliable / repeatable",
+            "hint": "Think about how close the results are to the expected ratio.",
+            "any": [
+              [
+                "closer|close|accurate|true|nearer|near",
+                "ratio*|3 1|expected|result*|value"
+              ],
+              [
+                "reliab*|repeatab*|reproducib*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A large sample reduces the effect of chance and anomalous results. So the ratios are closer to the expected ratio, such as 3 : 1, and the results are more repeatable.",
+        "tests": [
+          {
+            "answer": "A large sample reduces the effect of chance and anomalous results. So the ratios are closer to the expected ratio, such as 3 : 1, and the results are more repeatable.",
+            "expect": 2
+          },
+          {
+            "answer": "The results are more reliable.",
+            "expect": 1
+          },
+          {
+            "answer": "He had lots of plants.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-understanding-of-genetics-q25",
@@ -727,7 +1086,68 @@
         "1 mark: genes were shown to be sections of DNA / the mechanism of gene function was worked out",
         "1 mark: the sequence of bases codes for the sequence of amino acids in a protein, which controls a characteristic / DNA can be copied so genes are passed on unchanged"
       ],
-      "explanation": "Mendel showed what happens; DNA structure explained how. Genes are DNA base sequences that code for proteins, and DNA copying explains why units are passed on unchanged."
+      "explanation": "Mendel showed what happens; DNA structure explained how. Genes are DNA base sequences that code for proteins, and DNA copying explains why units are passed on unchanged.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The structure of DNA was determined (1953)",
+            "hint": "Name the molecule whose structure was worked out.",
+            "any": [
+              [
+                "structure|shape|double helix|1953|watson|crick|franklin",
+                "dna|helix"
+              ],
+              [
+                "double helix|1953"
+              ]
+            ]
+          },
+          {
+            "text": "Genes were shown to be sections of DNA / the mechanism of gene function was worked out",
+            "hint": "Say what genes were shown to be.",
+            "any": [
+              [
+                "gene*",
+                "dna",
+                "section*|part*|length*|piece*|region*|made of|made from"
+              ],
+              [
+                "mechanism|how genes work|how genes function|gene function"
+              ]
+            ]
+          },
+          {
+            "text": "The sequence of bases codes for the sequence of amino acids in a protein / DNA can be copied so genes are passed on unchanged",
+            "hint": "Say how a gene controls a characteristic or is passed on.",
+            "any": [
+              [
+                "base*|code*|triplet*",
+                "amino acid*|protein*"
+              ],
+              [
+                "dna|gene*",
+                "cop*|replicat*",
+                "unchanged|exact*|identical|passed"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The structure of DNA was determined in 1953. Genes were shown to be sections of DNA. The sequence of bases codes for the sequence of amino acids in a protein, which controls a characteristic.",
+        "tests": [
+          {
+            "answer": "The structure of DNA was determined in 1953. Genes were shown to be sections of DNA. The sequence of bases codes for the sequence of amino acids in a protein, which controls a characteristic.",
+            "expect": 3
+          },
+          {
+            "answer": "The double helix was discovered. Genes are short sections of DNA.",
+            "expect": 2
+          },
+          {
+            "answer": "Mendel was proved right.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-understanding-of-genetics-q26",
@@ -741,7 +1161,122 @@
         "Level 2 (3 to 4 marks): a clear, chronological description covering at least three of the four stages with correct detail.",
         "Level 1 (1 to 2 marks): one or two relevant stages described, possibly out of order."
       ],
-      "explanation": "Organise your answer by time period. Each stage builds on the one before: units, then chromosomes, then genes on chromosomes, then DNA."
+      "explanation": "Organise your answer by time period. Each stage builds on the one before: units, then chromosomes, then genes on chromosomes, then DNA.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Mid-19th century: Mendel's breeding experiments on pea plants",
+            "hint": "Start with the first experiments.",
+            "any": [
+              [
+                "mendel",
+                "pea*|breed*|bred|plant*|experiment*|cross*"
+              ]
+            ]
+          },
+          {
+            "text": "Each characteristic is determined by units passed on unchanged",
+            "hint": "Say what Mendel concluded.",
+            "any": [
+              [
+                "unit*|factor*",
+                "characteristic*|unchanged|determin*|inherit*|passed"
+              ]
+            ]
+          },
+          {
+            "text": "Late 19th century: the behaviour of chromosomes during cell division was observed",
+            "hint": "Say what was seen in the late 19th century.",
+            "any": [
+              [
+                "chromosome*",
+                "cell division|divid*|mitosis|meiosis|cells divide|split*"
+              ]
+            ]
+          },
+          {
+            "text": "Mendel's work rediscovered (1900)",
+            "hint": "Say what happened to Mendel's work around 1900.",
+            "any": [
+              [
+                "rediscover*|1900|re-discover*"
+              ]
+            ]
+          },
+          {
+            "text": "Early 20th century: chromosomes and units behave in similar ways, so units (genes) are on chromosomes",
+            "hint": "Say what link was made in the early 20th century.",
+            "any": [
+              [
+                "gene*|unit*|factor*",
+                "chromosome*",
+                "on|carried|located|found|similar*|same way|behav*|pairs"
+              ]
+            ]
+          },
+          {
+            "text": "Mid-20th century: structure of DNA determined (1953) and mechanism of gene function worked out",
+            "hint": "Say what was discovered in the mid-20th century.",
+            "any": [
+              [
+                "structure|shape|double helix|1953|watson|crick|franklin",
+                "dna|helix"
+              ],
+              [
+                "double helix|1953"
+              ]
+            ]
+          },
+          {
+            "text": "Work of many scientists led to the gene theory",
+            "hint": "Say who developed the gene theory.",
+            "any": [
+              [
+                "many|several|lots of|different|number of",
+                "scientists"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "In the mid-19th century, Mendel carried out breeding experiments on pea plants. He concluded that each characteristic is determined by units that are passed on unchanged. In the late 19th century, the behaviour of chromosomes during cell division was observed, and Mendel's work was rediscovered in 1900. In the early 20th century, scientists saw that chromosomes and Mendel's units behave in similar ways, so they concluded that the units, called genes, are located on chromosomes. In the mid-20th century, the structure of DNA was determined in 1953 and the mechanism of gene function was worked out. The work of many scientists led to the gene theory.",
+        "tests": [
+          {
+            "answer": "In the mid-19th century, Mendel carried out breeding experiments on pea plants. He concluded that each characteristic is determined by units that are passed on unchanged. In the late 19th century, the behaviour of chromosomes during cell division was observed, and Mendel's work was rediscovered in 1900. In the early 20th century, scientists saw that chromosomes and Mendel's units behave in similar ways, so they concluded that the units, called genes, are located on chromosomes. In the mid-20th century, the structure of DNA was determined in 1953 and the mechanism of gene function was worked out. The work of many scientists led to the gene theory.",
+            "expect": 4
+          },
+          {
+            "answer": "Mendel bred pea plants. Later chromosomes were seen during cell division. Then the structure of DNA was found.",
+            "expect": 3
+          },
+          {
+            "answer": "Mendel did experiments with peas.",
+            "expect": 1
+          },
+          {
+            "answer": "Darwin went to the Galapagos.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-understanding-of-genetics-q27",
@@ -756,7 +1291,149 @@
         "Level 2 (3 to 4 marks): some reasons and some later discoveries, with limited linking.",
         "Level 1 (1 to 2 marks): simple statements about Mendel or later discoveries, with little explanation."
       ],
-      "explanation": "The best answers link the two halves: a key reason the work was ignored was the lack of a mechanism, and later discoveries (chromosomes, genes, DNA) provided exactly that mechanism."
+      "explanation": "The best answers link the two halves: a key reason the work was ignored was the lack of a mechanism, and later discoveries (chromosomes, genes, DNA) provided exactly that mechanism.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Published in a little-known journal, so few scientists read it",
+            "hint": "Give a reason linked to where he published.",
+            "any": [
+              [
+                "journal*|obscure|little known|little-known|not widely read|few people read|not many people read|few scientists read|local natural history"
+              ]
+            ]
+          },
+          {
+            "text": "Mendel was a monk / not a well-known scientist",
+            "hint": "Give a reason linked to who Mendel was.",
+            "any": [
+              [
+                "monk|priest|not a well known|not a well-known|not well known|unknown scientist|not famous|amateur|not a scientist|not respected|not a proper scientist|not a professional"
+              ]
+            ]
+          },
+          {
+            "text": "Chromosomes, genes and DNA were not known, so there was no mechanism to explain his units",
+            "hint": "Give a reason linked to what was not yet known.",
+            "any": [
+              [
+                "gene*|chromosome*|dna|mechanism",
+                "not|unknown|didnt|no|hadnt|wasnt|werent|before|nobody|undiscovered"
+              ]
+            ]
+          },
+          {
+            "text": "His mathematical approach was unusual; most scientists believed in blending inheritance",
+            "hint": "Give a reason linked to scientists' ideas or methods.",
+            "any": [
+              [
+                "math*|statistic*|blend*"
+              ]
+            ]
+          },
+          {
+            "text": "Late 19th century: the behaviour of chromosomes in cell division was observed",
+            "hint": "Describe a late 19th century discovery.",
+            "any": [
+              [
+                "chromosome*",
+                "cell division|divid*|mitosis|meiosis|cells divide|split*"
+              ]
+            ]
+          },
+          {
+            "text": "His work was rediscovered (1900)",
+            "hint": "Say what happened around 1900.",
+            "any": [
+              [
+                "rediscover*|1900|re-discover*"
+              ]
+            ]
+          },
+          {
+            "text": "Early 20th century: chromosomes and units behave in similar ways (in pairs, separating into gametes), so units (genes) are on chromosomes",
+            "hint": "Describe the link made in the early 20th century.",
+            "any": [
+              [
+                "gene*|unit*|factor*",
+                "chromosome*",
+                "on|carried|located|found|similar*|same way|behav*|pairs"
+              ]
+            ]
+          },
+          {
+            "text": "Mid-20th century: structure of DNA determined and how genes work explained, showing how units are copied and passed on unchanged",
+            "hint": "Describe the mid-20th century discoveries.",
+            "any": [
+              [
+                "structure|shape|double helix|1953|watson|crick|franklin",
+                "dna|helix"
+              ],
+              [
+                "double helix|1953"
+              ],
+              [
+                "dna|gene*",
+                "cop*|replicat*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              8
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Mendel's work was published in a little-known journal, so few scientists read it. He was a monk, not a well-known scientist. Most importantly, chromosomes, genes and DNA had not been discovered, so there was no mechanism to explain his units, and most scientists believed in blending inheritance. In the late 19th century, the behaviour of chromosomes during cell division was observed. His work was rediscovered in 1900. In the early 20th century, scientists saw that chromosomes and units behave in similar ways, as both are in pairs that separate into gametes, so they concluded that units, now called genes, are on chromosomes. In the mid-20th century the structure of DNA was determined, which explained how genes work and how DNA is copied, so units are passed on unchanged.",
+        "tests": [
+          {
+            "answer": "Mendel's work was published in a little-known journal, so few scientists read it. He was a monk, not a well-known scientist. Most importantly, chromosomes, genes and DNA had not been discovered, so there was no mechanism to explain his units, and most scientists believed in blending inheritance. In the late 19th century, the behaviour of chromosomes during cell division was observed. His work was rediscovered in 1900. In the early 20th century, scientists saw that chromosomes and units behave in similar ways, as both are in pairs that separate into gametes, so they concluded that units, now called genes, are on chromosomes. In the mid-20th century the structure of DNA was determined, which explained how genes work and how DNA is copied, so units are passed on unchanged.",
+            "expect": 6
+          },
+          {
+            "answer": "He was a monk and genes had not been discovered. Later the structure of DNA was found. Chromosomes were seen during cell division.",
+            "expect": 4
+          },
+          {
+            "answer": "He was a monk.",
+            "expect": 1
+          },
+          {
+            "answer": "His plants died.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-understanding-of-genetics-q28",
@@ -785,6 +1462,141 @@
             "Wrinkled",
             "1850"
           ]
+        ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Round unit is dominant (R), wrinkled is recessive (r)",
+            "hint": "Say which characteristic is dominant.",
+            "any": [
+              [
+                "round",
+                "dominant"
+              ],
+              [
+                "wrinkled",
+                "recessive"
+              ]
+            ],
+            "reject": [
+              [
+                "round* is recessive|round* was recessive|wrinkled is dominant|wrinkled was dominant|wrinkled seeds are dominant|round seeds are recessive"
+              ]
+            ]
+          },
+          {
+            "text": "Pure-breeding parents are RR and rr",
+            "hint": "Give the genotypes of the pure-breeding parents.",
+            "any": [
+              [
+                "=RR",
+                "=rr"
+              ]
+            ]
+          },
+          {
+            "text": "Each parent passes on one unit, so the first generation are all Rr and have round seeds",
+            "hint": "Give the genotype of the first generation.",
+            "any": [
+              [
+                "=Rr|rR",
+                "first|f1|all|offspring|generation|round"
+              ]
+            ]
+          },
+          {
+            "text": "Rr × Rr gives RR, Rr, Rr, rr",
+            "hint": "Show the cross between the first-generation plants.",
+            "any": [
+              [
+                "=RR, Rr, Rr, rr|RR, Rr, Rr and rr|RR Rr Rr rr|RR, Rr, rR, rr|RR, 2 Rr, rr|RR, 2Rr, rr|1 RR : 2 Rr : 1 rr|1RR:2Rr:1rr|1 RR, 2 Rr, 1 rr|RR, Rr and rr|RR : 2Rr : rr|1 RR: 2 Rr: 1 rr|RR, Rr, Rr, and rr"
+              ],
+              [
+                "=Rr × Rr|Rr x Rr|Rr X Rr|Rr and Rr|Rr with Rr|Rr crossed with Rr",
+                "=RR",
+                "=rr"
+              ]
+            ]
+          },
+          {
+            "text": "Expected ratio 3 round : 1 wrinkled",
+            "hint": "Give the expected ratio of round to wrinkled.",
+            "any": [
+              [
+                "3 1|3 to 1|three to one|75%|3 round|three round|0.75|three quarters|3 divided by 4"
+              ]
+            ]
+          },
+          {
+            "text": "5474 ÷ 1850 = 2.96, which is close to 3 : 1",
+            "hint": "Use the data in the table.",
+            "any": [
+              [
+                "2.96|2.9|2.95|2.958|2.959|2.97"
+              ],
+              [
+                "close|similar|approximately|roughly|about|near|matches|agrees",
+                "3 1|3 to 1|ratio|expected|data|results"
+              ]
+            ]
+          },
+          {
+            "text": "The wrinkled unit was passed on unchanged through the first generation",
+            "hint": "Say what happened to the wrinkled unit in the first generation.",
+            "any": [
+              [
+                "wrinkled|recessive|unit*",
+                "unchanged|hidden|carried|still present|not lost|masked|not blend*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              4,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The round unit is dominant (R) and the wrinkled unit is recessive (r). The pure-breeding parents are RR and rr. Each parent passes on one unit, so the first generation are all Rr and have round seeds. Rr × Rr gives RR, Rr, Rr and rr, so the expected ratio is 3 round : 1 wrinkled. 5474 ÷ 1850 = 2.96, which is close to 3 : 1. The wrinkled unit was passed on unchanged through the first generation.",
+        "tests": [
+          {
+            "answer": "The round unit is dominant (R) and the wrinkled unit is recessive (r). The pure-breeding parents are RR and rr. Each parent passes on one unit, so the first generation are all Rr and have round seeds. Rr × Rr gives RR, Rr, Rr and rr, so the expected ratio is 3 round : 1 wrinkled. 5474 ÷ 1850 = 2.96, which is close to 3 : 1. The wrinkled unit was passed on unchanged through the first generation.",
+            "expect": 4
+          },
+          {
+            "answer": "Round is dominant. The first generation are all Rr. The ratio is 3:1.",
+            "expect": 3
+          },
+          {
+            "answer": "Round is dominant.",
+            "expect": 1
+          },
+          {
+            "answer": "The parents are rr and rr and the offspring are all rr.",
+            "expect": 0
+          },
+          {
+            "answer": "The seeds grew differently.",
+            "expect": 0
+          }
         ]
       }
     }
