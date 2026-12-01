@@ -564,7 +564,45 @@
       "markScheme": [
         "1 mark: a base that dissolves in water / a soluble base (e.g. soluble metal hydroxide)"
       ],
-      "explanation": "All alkalis are bases, but only soluble bases are alkalis. Their solutions contain hydroxide ions."
+      "explanation": "All alkalis are bases, but only soluble bases are alkalis. Their solutions contain hydroxide ions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "a base that dissolves in water / a soluble base (e.g. soluble metal hydroxide)",
+            "hint": "How is an alkali different from other bases?",
+            "any": [
+              [
+                "soluble|dissolv*",
+                "base|hydroxide"
+              ]
+            ],
+            "reject": [
+              [
+                "insoluble base|base that does not dissolve|base that doesnt dissolve"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "An alkali is a base that dissolves in water (a soluble base), such as a soluble metal hydroxide.",
+        "tests": [
+          {
+            "answer": "A soluble base",
+            "expect": 1
+          },
+          {
+            "answer": "A base that dissolves in water",
+            "expect": 1
+          },
+          {
+            "answer": "Something with a pH above 7",
+            "expect": 0
+          },
+          {
+            "answer": "An insoluble base",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-neutralisation-and-salts-q17",
@@ -580,7 +618,44 @@
       "markScheme": [
         "1 mark: magnesium sulfate"
       ],
-      "explanation": "Magnesium comes from the base and sulfate comes from sulfuric acid. The other product is water."
+      "explanation": "Magnesium comes from the base and sulfate comes from sulfuric acid. The other product is water.",
+      "rubric": {
+        "points": [
+          {
+            "text": "magnesium sulfate",
+            "hint": "The salt is named from the metal and the acid.",
+            "any": [
+              [
+                "magnesium sulfate|magnesium sulphate|mgso4|mgso₄"
+              ]
+            ],
+            "reject": [
+              [
+                "magnesium sulfide|magnesium sulphide|magnesium sulfite"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Magnesium sulfate (MgSO₄).",
+        "tests": [
+          {
+            "answer": "magnesium sulfate",
+            "expect": 1
+          },
+          {
+            "answer": "MgSO4",
+            "expect": 1
+          },
+          {
+            "answer": "magnesium sulfide",
+            "expect": 0
+          },
+          {
+            "answer": "magnesium oxide",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-neutralisation-and-salts-q18",
@@ -599,7 +674,44 @@
         "1 mark: nitric acid",
         "1 mark: copper oxide / copper hydroxide / copper carbonate"
       ],
-      "explanation": "Nitrates come from nitric acid. Copper metal does not react with dilute acids, so a copper base or carbonate is used."
+      "explanation": "Nitrates come from nitric acid. Copper metal does not react with dilute acids, so a copper base or carbonate is used.",
+      "rubric": {
+        "points": [
+          {
+            "text": "nitric acid",
+            "hint": "Which acid makes nitrates?",
+            "any": [
+              [
+                "nitric acid|hno3|hno₃"
+              ]
+            ]
+          },
+          {
+            "text": "copper oxide / copper hydroxide / copper carbonate",
+            "hint": "Copper metal does not react with dilute acids. What copper compound could be used?",
+            "any": [
+              [
+                "copper oxide|copper ii oxide|copper hydroxide|copper ii hydroxide|copper carbonate|copper ii carbonate|cuo|cu oh 2|cu oh ₂|cuco3|cuco₃"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Nitric acid and copper oxide.",
+        "tests": [
+          {
+            "answer": "nitric acid and copper oxide",
+            "expect": 2
+          },
+          {
+            "answer": "nitric acid and copper",
+            "expect": 1
+          },
+          {
+            "answer": "hydrochloric acid and copper sulfate",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-neutralisation-and-salts-q19",
@@ -614,7 +726,41 @@
       "markScheme": [
         "1 mark: potassium hydroxide + hydrochloric acid → potassium chloride + water"
       ],
-      "explanation": "Alkali + acid → salt + water. Hydrochloric acid gives chlorides."
+      "explanation": "Alkali + acid → salt + water. Hydrochloric acid gives chlorides.",
+      "rubric": {
+        "points": [
+          {
+            "text": "potassium hydroxide + hydrochloric acid → potassium chloride + water",
+            "hint": "Alkali + acid gives a salt and what else?",
+            "any": [
+              {
+                "terms": [
+                  "potassium hydroxide|koh",
+                  "hydrochloric acid|hcl",
+                  "potassium chloride|kcl",
+                  "water|h2o|h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "potassium hydroxide + hydrochloric acid → potassium chloride + water",
+        "tests": [
+          {
+            "answer": "potassium hydroxide + hydrochloric acid → potassium chloride + water",
+            "expect": 1
+          },
+          {
+            "answer": "potassium hydroxide + hydrochloric acid → potassium chloride + hydrogen",
+            "expect": 0
+          },
+          {
+            "answer": "salt and water",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-neutralisation-and-salts-q20",
@@ -631,7 +777,60 @@
         "1 mark: correct formulae and balancing: 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O",
         "1 mark: state symbols (aq), (aq), (aq), (l)"
       ],
-      "explanation": "Sodium sulfate is Na₂SO₄, so 2NaOH are needed. The 2 OH and 2 H from the acid make 2H₂O."
+      "explanation": "Sodium sulfate is Na₂SO₄, so 2NaOH are needed. The 2 OH and 2 H from the acid make 2H₂O.",
+      "rubric": {
+        "points": [
+          {
+            "text": "correct formulae and balancing: 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O",
+            "hint": "Check the formula of sodium sulfate, then balance.",
+            "any": [
+              {
+                "terms": [
+                  "2naoh|2 naoh",
+                  "h2so4|h₂so₄",
+                  "na2so4|na₂so₄",
+                  "2h2o|2 h2o|2h₂o|2 h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "state symbols (aq), (aq), (aq), (l)",
+            "hint": "Add a state symbol after each formula.",
+            "any": [
+              {
+                "terms": [
+                  "naoh aq|2naoh aq|2 naoh aq",
+                  "h2so4 aq|h₂so₄ aq",
+                  "na2so4 aq|na₂so₄ aq",
+                  "h2o l|h₂o l|2h2o l|2 h2o l|2h₂o l|2 h₂o l"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "2NaOH(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + 2H₂O(l)",
+        "tests": [
+          {
+            "answer": "2NaOH(aq) + H2SO4(aq) → Na2SO4(aq) + 2H2O(l)",
+            "expect": 2
+          },
+          {
+            "answer": "2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O",
+            "expect": 1
+          },
+          {
+            "answer": "NaOH(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + H₂O(l)",
+            "expect": 1
+          },
+          {
+            "answer": "NaOH + H2SO4 → NaSO4 + H2O",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-neutralisation-and-salts-q21",
@@ -649,7 +848,54 @@
         "1 mark: iron(III) chloride",
         "1 mark: FeCl₃"
       ],
-      "explanation": "The hydroxide formula Fe(OH)₃ shows that iron is Fe³⁺ here. Three Cl⁻ ions balance one Fe³⁺."
+      "explanation": "The hydroxide formula Fe(OH)₃ shows that iron is Fe³⁺ here. Three Cl⁻ ions balance one Fe³⁺.",
+      "rubric": {
+        "points": [
+          {
+            "text": "iron(III) chloride",
+            "hint": "Name the salt from the metal and the acid.",
+            "any": [
+              [
+                "iron iii chloride|iron chloride|iron 3 chloride|ferric chloride"
+              ]
+            ],
+            "reject": [
+              [
+                "iron ii chloride|iron chlorine"
+              ]
+            ]
+          },
+          {
+            "text": "FeCl₃",
+            "hint": "Fe(OH)₃ shows the charge on the iron ion. How many Cl⁻ ions balance it?",
+            "any": [
+              [
+                "fecl3|fecl₃"
+              ]
+            ],
+            "reject": [
+              [
+                "fecl2|fecl₂|fe3cl|fe₃cl"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Iron(III) chloride, FeCl₃.",
+        "tests": [
+          {
+            "answer": "iron(III) chloride, FeCl3",
+            "expect": 2
+          },
+          {
+            "answer": "iron chloride, FeCl2",
+            "expect": 1
+          },
+          {
+            "answer": "iron hydroxide, FeOH",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-neutralisation-and-salts-q22",
@@ -670,7 +916,54 @@
         "1 mark: carbon dioxide (gas) is produced",
         "1 mark: it escapes into the air, so mass is lost from the beaker"
       ],
-      "explanation": "Mass is conserved overall, but the gas leaves the open container so the balance no longer measures it."
+      "explanation": "Mass is conserved overall, but the gas leaves the open container so the balance no longer measures it.",
+      "rubric": {
+        "points": [
+          {
+            "text": "carbon dioxide (gas) is produced",
+            "hint": "Name the gas made when a carbonate reacts with an acid.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂"
+              ]
+            ],
+            "reject": [
+              [
+                "hydrogen is produced|oxygen is produced|hydrogen gas"
+              ]
+            ]
+          },
+          {
+            "text": "it escapes into the air, so mass is lost from the beaker",
+            "hint": "Where does the gas go?",
+            "any": [
+              [
+                "gas|carbon dioxide|co2|co₂|it",
+                "escap*|leaves|leave|lost|into the air|out of the beaker|out of the container"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Carbon dioxide gas is produced. It escapes from the open beaker into the air, so mass is lost from the beaker.",
+        "tests": [
+          {
+            "answer": "Carbon dioxide is made and escapes into the air.",
+            "expect": 2
+          },
+          {
+            "answer": "A gas escapes.",
+            "expect": 1
+          },
+          {
+            "answer": "The zinc carbonate dissolves.",
+            "expect": 0
+          },
+          {
+            "answer": "Hydrogen is produced.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-neutralisation-and-salts-q23",
@@ -687,7 +980,56 @@
         "1 mark: MgO + 2HNO₃ → Mg(NO₃)₂ + H₂O",
         "1 mark: state symbols (s), (aq), (aq), (l)"
       ],
-      "explanation": "Magnesium nitrate is Mg(NO₃)₂, so 2HNO₃ are needed. The 2 H atoms and the O from the oxide make one H₂O."
+      "explanation": "Magnesium nitrate is Mg(NO₃)₂, so 2HNO₃ are needed. The 2 H atoms and the O from the oxide make one H₂O.",
+      "rubric": {
+        "points": [
+          {
+            "text": "MgO + 2HNO₃ → Mg(NO₃)₂ + H₂O",
+            "hint": "Check the formula of magnesium nitrate, then balance.",
+            "any": [
+              {
+                "terms": [
+                  "mgo",
+                  "2hno3|2 hno3|2hno₃|2 hno₃",
+                  "mg no3 2|mg no₃ ₂|mgno32|mgno₃₂|mg no3 ₂",
+                  "h2o|h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "state symbols (s), (aq), (aq), (l)",
+            "hint": "Add a state symbol after each formula.",
+            "any": [
+              {
+                "terms": [
+                  "mgo s",
+                  "hno3 aq|hno₃ aq|2hno3 aq|2 hno3 aq|2hno₃ aq|2 hno₃ aq",
+                  "mg no3 2 aq|mg no₃ ₂ aq|mgno32 aq|mgno₃₂ aq|mg no3 ₂ aq",
+                  "h2o l|h₂o l"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "MgO(s) + 2HNO₃(aq) → Mg(NO₃)₂(aq) + H₂O(l)",
+        "tests": [
+          {
+            "answer": "MgO(s) + 2HNO3(aq) → Mg(NO3)2(aq) + H2O(l)",
+            "expect": 2
+          },
+          {
+            "answer": "MgO + 2HNO₃ → Mg(NO₃)₂ + H₂O",
+            "expect": 1
+          },
+          {
+            "answer": "MgO + HNO3 → MgNO3 + H2O",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-neutralisation-and-salts-q24",
@@ -702,7 +1044,187 @@
         "Level 2 (3 to 4 marks): at least two reactions correctly described with products and some observations or comparison.",
         "Level 1 (1 to 2 marks): simple statements about products, such as a salt is made, with limited detail."
       ],
-      "explanation": "All three neutralise the acid and make chlorides. Alkalis and bases give salt + water; carbonates also give carbon dioxide, which is why they fizz."
+      "explanation": "All three neutralise the acid and make chlorides. Alkalis and bases give salt + water; carbonates also give carbon dioxide, which is why they fizz.",
+      "rubric": {
+        "points": [
+          {
+            "text": "sodium hydroxide is an alkali (soluble base)",
+            "hint": "What type of substance is sodium hydroxide?",
+            "any": [
+              [
+                "sodium hydroxide|naoh",
+                "alkali*|soluble base"
+              ]
+            ]
+          },
+          {
+            "text": "sodium hydroxide + hydrochloric acid → sodium chloride + water",
+            "hint": "Word equation for sodium hydroxide.",
+            "any": [
+              {
+                "terms": [
+                  "sodium hydroxide",
+                  "hydrochloric acid",
+                  "sodium chloride",
+                  "water"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "no visible change (colourless solution stays colourless) but the mixture warms",
+            "hint": "What would you see or feel with sodium hydroxide?",
+            "any": [
+              [
+                "no visible change|no change|stays colourless|remains colourless|nothing seen|no fizzing|no bubbles|nothing visible"
+              ],
+              [
+                "warm*|hot*|temperature rise*|temperature increase*|heats up|exothermic"
+              ]
+            ]
+          },
+          {
+            "text": "copper oxide is a base (insoluble metal oxide)",
+            "hint": "What type of substance is copper oxide?",
+            "any": [
+              [
+                "copper oxide|cuo",
+                "base|insoluble|metal oxide"
+              ]
+            ]
+          },
+          {
+            "text": "copper oxide + hydrochloric acid → copper chloride + water",
+            "hint": "Word equation for copper oxide.",
+            "any": [
+              {
+                "terms": [
+                  "copper oxide",
+                  "hydrochloric acid",
+                  "copper chloride",
+                  "water"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "black solid disappears and solution turns blue-green",
+            "hint": "What would you see with copper oxide?",
+            "any": [
+              [
+                "blue|green"
+              ],
+              [
+                "black",
+                "disappear*|dissolv*"
+              ]
+            ]
+          },
+          {
+            "text": "calcium carbonate + hydrochloric acid → calcium chloride + water + carbon dioxide",
+            "hint": "Word equation for calcium carbonate.",
+            "any": [
+              {
+                "terms": [
+                  "calcium carbonate",
+                  "hydrochloric acid",
+                  "calcium chloride",
+                  "water",
+                  "carbon dioxide"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "calcium carbonate",
+                  "hydrochloric acid",
+                  "calcium chloride",
+                  "carbon dioxide",
+                  "water"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "fizzing, solid disappears, gas turns limewater milky",
+            "hint": "What would you see with calcium carbonate?",
+            "any": [
+              [
+                "fizz*|bubbl*|effervesc*"
+              ],
+              [
+                "limewater",
+                "milky|cloudy"
+              ]
+            ]
+          },
+          {
+            "text": "all three are neutralisation reactions producing a chloride salt and water; only the carbonate gives carbon dioxide",
+            "hint": "Compare the three reactions.",
+            "any": [
+              [
+                "all|each|every|three",
+                "salt|chloride|water|neutralis*"
+              ],
+              [
+                "only",
+                "carbonate|calcium carbonate",
+                "carbon dioxide|gas|fizz*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Sodium hydroxide is an alkali (a soluble base): sodium hydroxide + hydrochloric acid → sodium chloride + water. There is no visible change but the mixture warms up. Copper oxide is a base (an insoluble metal oxide): copper oxide + hydrochloric acid → copper chloride + water. The black solid disappears and the solution turns blue-green. Calcium carbonate is a metal carbonate: calcium carbonate + hydrochloric acid → calcium chloride + water + carbon dioxide. It fizzes, the solid disappears, and the gas turns limewater milky. All three are neutralisation reactions that make a chloride salt and water, but only the carbonate also gives carbon dioxide, so only the carbonate fizzes.",
+        "tests": [
+          {
+            "answer": "Sodium hydroxide is an alkali: sodium hydroxide + hydrochloric acid → sodium chloride + water, with no visible change. Copper oxide is a base: copper oxide + hydrochloric acid → copper chloride + water, and the solution turns blue. Calcium carbonate + hydrochloric acid → calcium chloride + water + carbon dioxide, so it fizzes. All three make a salt and water, but only the carbonate makes carbon dioxide.",
+            "expect": 6
+          },
+          {
+            "answer": "They all make a salt and water. Calcium carbonate fizzes.",
+            "expect": 2
+          },
+          {
+            "answer": "They all react with the acid.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-neutralisation-and-salts-q25",
@@ -716,7 +1238,136 @@
         "Level 2 (3 to 4 marks): clear method, correct observations for both powders and explanation linked to carbon dioxide being produced only by the carbonate.",
         "Level 1 (1 to 2 marks): states that one fizzes or that carbonates give carbon dioxide, with little method or explanation."
       ],
-      "explanation": "Both are neutralised by acid, but only the carbonate releases carbon dioxide, so fizzing (and a positive limewater test) identifies it."
+      "explanation": "Both are neutralised by acid, but only the carbonate releases carbon dioxide, so fizzing (and a positive limewater test) identifies it.",
+      "rubric": {
+        "points": [
+          {
+            "text": "add a small spatula of each powder to separate test tubes of dilute hydrochloric acid",
+            "hint": "Describe how to test each powder.",
+            "any": [
+              [
+                "powder*|each|both|separate*|spatula|sample*",
+                "acid|hcl"
+              ]
+            ]
+          },
+          {
+            "text": "magnesium carbonate fizzes (gives off a gas)",
+            "hint": "What would you see with the carbonate?",
+            "any": [
+              {
+                "terms": [
+                  "carbonate",
+                  "fizz*|bubbl*|effervesc*|gas"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "fizz*|bubbl*|effervesc*",
+                  "carbonate"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "carbonate does not fizz|carbonate doesnt fizz|carbonate will not fizz|oxide fizzes|oxide will fizz|oxide bubbles"
+              ]
+            ]
+          },
+          {
+            "text": "magnesium oxide does not fizz",
+            "hint": "What would you see with the oxide?",
+            "any": [
+              [
+                "oxide",
+                "no|not|doesnt|wont|without|neither",
+                "fizz*|bubbl*|gas|effervesc*"
+              ]
+            ],
+            "reject": [
+              [
+                "oxide fizzes|oxide will fizz|oxide bubbles|carbonate does not fizz|carbonate doesnt fizz|carbonate will not fizz"
+              ]
+            ]
+          },
+          {
+            "text": "bubble the gas through limewater, which turns milky, confirming carbon dioxide",
+            "hint": "How do you confirm the gas?",
+            "any": [
+              [
+                "limewater",
+                "milky|cloudy"
+              ]
+            ]
+          },
+          {
+            "text": "carbonate + acid → salt + water + carbon dioxide",
+            "hint": "Explain why the carbonate fizzes.",
+            "any": [
+              [
+                "carbonate",
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "oxide + acid → salt + water only",
+            "hint": "What does the oxide produce?",
+            "any": [
+              [
+                "oxide",
+                "salt and water|chloride and water|water only|only water|no gas|no carbon dioxide|not carbon dioxide|only salt"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Add a small spatula of each powder to separate test tubes of dilute hydrochloric acid. Magnesium carbonate fizzes because it gives off carbon dioxide gas: magnesium carbonate + hydrochloric acid → magnesium chloride + water + carbon dioxide. Bubble the gas through limewater, which turns milky. Magnesium oxide does not fizz, because the oxide only gives a salt and water: magnesium chloride + water. Both powders dissolve to give colourless solutions.",
+        "tests": [
+          {
+            "answer": "Add each powder to acid. The carbonate fizzes because it makes carbon dioxide, which turns limewater milky. The oxide does not fizz.",
+            "expect": 4
+          },
+          {
+            "answer": "One of them fizzes.",
+            "expect": 0
+          },
+          {
+            "answer": "Add each powder to acid in separate test tubes. Magnesium carbonate fizzes.",
+            "expect": 2
+          },
+          {
+            "answer": "Add each to acid. Magnesium oxide fizzes and the carbonate does not.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c4-neutralisation-and-salts-q26",
@@ -730,7 +1381,114 @@
         "Level 2 (3 to 4 marks): correct products and correctly balanced equations for both reactions.",
         "Level 1 (1 to 2 marks): correct products for one or both reactions, with equations missing or incorrect."
       ],
-      "explanation": "Li⁺ and NO₃⁻ give LiNO₃; Zn²⁺ and SO₄²⁻ give ZnSO₄. Both equations balance with one of each reactant."
+      "explanation": "Li⁺ and NO₃⁻ give LiNO₃; Zn²⁺ and SO₄²⁻ give ZnSO₄. Both equations balance with one of each reactant.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(a) lithium nitrate and water",
+            "hint": "Name the products of (a).",
+            "any": [
+              [
+                "lithium nitrate|lino3|lino₃"
+              ]
+            ],
+            "reject": [
+              [
+                "lithium nitride|lithium nitrite"
+              ]
+            ]
+          },
+          {
+            "text": "LiOH + HNO₃ → LiNO₃ + H₂O",
+            "hint": "Write the equation for (a).",
+            "any": [
+              {
+                "terms": [
+                  "lioh",
+                  "hno3|hno₃",
+                  "lino3|lino₃",
+                  "h2o|h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "(b) zinc sulfate, water and carbon dioxide",
+            "hint": "Name the products of (b).",
+            "any": [
+              [
+                "zinc sulfate|zinc sulphate|znso4|znso₄",
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "ZnCO₃ + H₂SO₄ → ZnSO₄ + H₂O + CO₂",
+            "hint": "Write the equation for (b).",
+            "any": [
+              {
+                "terms": [
+                  "znco3|znco₃",
+                  "h2so4|h₂so₄",
+                  "znso4|znso₄",
+                  "h2o|h₂o",
+                  "co2|co₂"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "znco3|znco₃",
+                  "h2so4|h₂so₄",
+                  "znso4|znso₄",
+                  "co2|co₂",
+                  "h2o|h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "requires": [
+              2,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "method": true,
+        "modelAnswer": "(a) Lithium nitrate and water: LiOH + HNO₃ → LiNO₃ + H₂O\n(b) Zinc sulfate, water and carbon dioxide: ZnCO₃ + H₂SO₄ → ZnSO₄ + H₂O + CO₂",
+        "tests": [
+          {
+            "answer": "(a) LiOH + HNO3 → LiNO3 + H2O\n(b) ZnCO3 + H2SO4 → ZnSO4 + H2O + CO2",
+            "expect": 4
+          },
+          {
+            "answer": "(a) lithium nitrate and water\n(b) zinc sulfate, water and carbon dioxide",
+            "expect": 2
+          },
+          {
+            "answer": "(a) a salt and water\n(b) a salt and hydrogen",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-neutralisation-and-salts-q27",

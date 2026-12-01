@@ -552,7 +552,44 @@
       "markScheme": [
         "1 mark: vector"
       ],
-      "explanation": "Velocity has both magnitude and direction."
+      "explanation": "Velocity has both magnitude and direction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "vector",
+            "hint": "Does velocity have a direction?",
+            "any": [
+              [
+                "vector"
+              ]
+            ],
+            "reject": [
+              [
+                "scalar"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Vector",
+        "tests": [
+          {
+            "answer": "Vector",
+            "expect": 1
+          },
+          {
+            "answer": "It is a vector.",
+            "expect": 1
+          },
+          {
+            "answer": "scalar",
+            "expect": 0
+          },
+          {
+            "answer": "scalar or vector",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-velocity-q17",
@@ -571,7 +608,60 @@
         "1 mark: speed is a scalar / has magnitude only",
         "1 mark: velocity is a vector / is speed in a given direction"
       ],
-      "explanation": "The single difference is direction: velocity includes it, speed does not."
+      "explanation": "The single difference is direction: velocity includes it, speed does not.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Speed is a scalar / has magnitude only",
+            "hint": "What kind of quantity is speed?",
+            "any": [
+              [
+                "speed",
+                "scalar|magnitude only|only magnitude|only a magnitude|no direction|only size|just size|without direction|without a direction"
+              ]
+            ],
+            "reject": [
+              [
+                "speed is a vector|speed has direction|speed has a direction"
+              ]
+            ]
+          },
+          {
+            "text": "Velocity is a vector / is speed in a given direction",
+            "hint": "What does velocity include?",
+            "any": [
+              [
+                "velocity",
+                "vector|direction"
+              ]
+            ],
+            "reject": [
+              [
+                "velocity is a scalar|velocity has no direction|velocity does not have a direction"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Speed is a scalar, so it has magnitude only. Velocity is a vector: it is speed in a given direction.",
+        "tests": [
+          {
+            "answer": "Speed is a scalar, so it has magnitude only. Velocity is a vector: it is speed in a given direction.",
+            "expect": 2
+          },
+          {
+            "answer": "Velocity has a direction.",
+            "expect": 1
+          },
+          {
+            "answer": "Velocity is faster than speed.",
+            "expect": 0
+          },
+          {
+            "answer": "Speed is a vector and velocity is a scalar.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-velocity-q18",
@@ -587,7 +677,44 @@
       "markScheme": [
         "1 mark: m/s"
       ],
-      "explanation": "Velocity has the same unit as speed."
+      "explanation": "Velocity has the same unit as speed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "m/s",
+            "hint": "Velocity has the same unit as speed.",
+            "any": [
+              [
+                "m divided by s|metres per second|meters per second|metre per second|ms⁻¹|ms-1|m s⁻¹|m s-1"
+              ]
+            ],
+            "reject": [
+              [
+                "s²|s2|squared|per second per second|s⁻²|s-2"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "m/s (metres per second)",
+        "tests": [
+          {
+            "answer": "m/s (metres per second)",
+            "expect": 1
+          },
+          {
+            "answer": "metres per second",
+            "expect": 1
+          },
+          {
+            "answer": "m/s²",
+            "expect": 0
+          },
+          {
+            "answer": "metres",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-velocity-q19",
@@ -607,7 +734,59 @@
         "1 mark: same speed / magnitude of 12 m/s",
         "1 mark: velocity is different because the direction is opposite (12 m/s up compared with 12 m/s down)"
       ],
-      "explanation": "The magnitudes are equal but the directions are opposite, so the velocities are different."
+      "explanation": "The magnitudes are equal but the directions are opposite, so the velocities are different.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Same speed / magnitude of 12 m/s",
+            "hint": "Compare the sizes.",
+            "any": [
+              [
+                "same|equal",
+                "speed|magnitude|size|12"
+              ]
+            ]
+          },
+          {
+            "text": "Velocity is different because the direction is opposite (12 m/s up compared with 12 m/s down)",
+            "hint": "Compare the directions, and say what this means for the velocities.",
+            "any": [
+              [
+                "opposite|different",
+                "direction*"
+              ],
+              [
+                "up*",
+                "down*"
+              ]
+            ],
+            "reject": [
+              [
+                "velocit* are the same|same velocity|velocity is the same|velocities are equal"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The ball has the same speed, 12 m/s, at both moments. But the velocity is different because the direction is opposite: 12 m/s upwards compared with 12 m/s downwards.",
+        "tests": [
+          {
+            "answer": "The ball has the same speed, 12 m/s, at both moments. But the velocity is different because the direction is opposite: 12 m/s upwards compared with 12 m/s downwards.",
+            "expect": 2
+          },
+          {
+            "answer": "The speed is the same.",
+            "expect": 1
+          },
+          {
+            "answer": "They have the same velocity.",
+            "expect": 0
+          },
+          {
+            "answer": "One is 12 m/s upwards and the other is 12 m/s downwards.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p5-velocity-q20",
@@ -627,7 +806,49 @@
         "1 mark: change in speed (speeding up or slowing down)",
         "1 mark: change in direction (turning)"
       ],
-      "explanation": "Velocity has magnitude and direction, so changing either changes the velocity."
+      "explanation": "Velocity has magnitude and direction, so changing either changes the velocity.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Change in speed (speeding up or slowing down)",
+            "hint": "Think about the magnitude.",
+            "any": [
+              [
+                "speed* up|slow* down|accelerat*|decelerat*|brak*|pedal* faster|go* faster|go* slower|stop*|chang* speed|speed chang*|chang* the speed|faster|slower"
+              ]
+            ]
+          },
+          {
+            "text": "Change in direction (turning)",
+            "hint": "Think about the direction.",
+            "any": [
+              [
+                "direction|turn*|corner|bend|steer*|round"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "By changing speed (speeding up or slowing down) and by changing direction (turning).",
+        "tests": [
+          {
+            "answer": "By changing speed (speeding up or slowing down) and by changing direction (turning).",
+            "expect": 2
+          },
+          {
+            "answer": "Speed up, turn a corner",
+            "expect": 2
+          },
+          {
+            "answer": "Speed up, slow down",
+            "expect": 1
+          },
+          {
+            "answer": "Ring the bell, get off",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-velocity-q21",
@@ -645,7 +866,59 @@
         "1 mark: the velocity is not constant / changes",
         "1 mark: because the direction of motion changes (even though the speed is constant)"
       ],
-      "explanation": "A speedometer shows speed only. Going round a bend changes the direction, so the velocity changes."
+      "explanation": "A speedometer shows speed only. Going round a bend changes the direction, so the velocity changes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The velocity is not constant / changes",
+            "hint": "Give your answer to the question.",
+            "any": [
+              [
+                "no|not|isnt|isn't",
+                "constant"
+              ],
+              [
+                "velocity",
+                "chang*|not constant|isnt constant"
+              ]
+            ],
+            "reject": [
+              [
+                "velocity is constant|yes it is constant|yes, it is constant|velocity stays the same"
+              ]
+            ]
+          },
+          {
+            "text": "Because the direction of motion changes (even though the speed is constant)",
+            "hint": "What is changing as the car goes round the bend?",
+            "any": [
+              [
+                "direction",
+                "chang*|turn*|different|not constant|not the same|varies|vary"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "No, the velocity is not constant. This is because the direction of motion changes as the car goes round the bend, even though the speed is constant.",
+        "tests": [
+          {
+            "answer": "No, the velocity is not constant. This is because the direction of motion changes as the car goes round the bend, even though the speed is constant.",
+            "expect": 2
+          },
+          {
+            "answer": "No.",
+            "expect": 0
+          },
+          {
+            "answer": "The direction changes.",
+            "expect": 1
+          },
+          {
+            "answer": "Yes, because the speed is constant.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-velocity-q22",
@@ -667,7 +940,59 @@
         "1 mark: its direction is continuously changing, so its velocity changes",
         "1 mark: acceleration is a change in velocity (per second), so the object is accelerating"
       ],
-      "explanation": "Velocity is a vector, so a change in direction alone is a change in velocity, and therefore an acceleration."
+      "explanation": "Velocity is a vector, so a change in direction alone is a change in velocity, and therefore an acceleration.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Example of circular motion at constant speed (for example satellite in orbit, car on a roundabout, ball on a string)",
+            "hint": "Give a real example.",
+            "any": [
+              [
+                "circl*|circular|orbit*|roundabout|string|bend|corner|merry go round|carousel|ferris wheel|round a track|loop"
+              ]
+            ]
+          },
+          {
+            "text": "Its direction is continuously changing, so its velocity changes",
+            "hint": "What is changing even though speed is constant?",
+            "any": [
+              [
+                "direction",
+                "chang*|turn*|different|not constant|not the same|varies|vary"
+              ]
+            ]
+          },
+          {
+            "text": "Acceleration is a change in velocity (per second), so the object is accelerating",
+            "hint": "Link the change you described to acceleration.",
+            "any": [
+              [
+                "acceleration|accelerat*",
+                "change* in velocity|velocity chang*|rate of change of velocity|chang* velocity|velocity is changing"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "For example, a satellite in orbit moves in a circle at constant speed. Its direction is continuously changing, so its velocity changes. Acceleration is a change in velocity per second, so the satellite is accelerating.",
+        "tests": [
+          {
+            "answer": "For example, a satellite in orbit moves in a circle at constant speed. Its direction is continuously changing, so its velocity changes. Acceleration is a change in velocity per second, so the satellite is accelerating.",
+            "expect": 3
+          },
+          {
+            "answer": "A car on a roundabout. Its direction changes.",
+            "expect": 2
+          },
+          {
+            "answer": "It is going fast.",
+            "expect": 0
+          },
+          {
+            "answer": "A car going in a straight line at constant speed.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-velocity-q23",
@@ -689,6 +1014,53 @@
       "explanation": "In circular motion the velocity points along the tangent, perpendicular to the radius, and so it changes direction all the time.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 380 300\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"190\" cy=\"150\" r=\"30\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"190\" y=\"154\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Earth</text><circle cx=\"190\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"6 5\"/><circle cx=\"268\" cy=\"72\" r=\"12\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"286\" y=\"62\" font-size=\"12\" fill=\"currentColor\">Moon</text><text x=\"190\" y=\"290\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">orbit of the Moon</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Along the tangent to its orbit",
+            "hint": "Use the mathematical word for a line that just touches a circle.",
+            "any": [
+              [
+                "tangent*"
+              ]
+            ]
+          },
+          {
+            "text": "At right angles to the line joining it to the centre of the Earth (direction continually changing)",
+            "hint": "Compare the direction with the line to the Earth.",
+            "any": [
+              [
+                "right angle*|perpendicular|90",
+                "earth|centre|center|radius|line"
+              ]
+            ],
+            "reject": [
+              [
+                "towards the earth|towards the centre|towards the center"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The velocity is along the tangent to its orbit, at right angles to the line joining the Moon to the centre of the Earth, so its direction is continually changing.",
+        "tests": [
+          {
+            "answer": "The velocity is along the tangent to its orbit, at right angles to the line joining the Moon to the centre of the Earth, so its direction is continually changing.",
+            "expect": 2
+          },
+          {
+            "answer": "Along a tangent to the circle.",
+            "expect": 1
+          },
+          {
+            "answer": "Towards the Earth.",
+            "expect": 0
+          },
+          {
+            "answer": "Around the Earth.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -709,7 +1081,125 @@
         "Level 1 (1 to 2 marks): a correct definition or one correct example",
         "0 marks: no relevant content"
       ],
-      "explanation": "The motorway shows a case where speed and velocity behave alike; the roundabout shows that velocity can change while speed stays constant."
+      "explanation": "The motorway shows a case where speed and velocity behave alike; the roundabout shows that velocity can change while speed stays constant.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Speed is a scalar: it has magnitude only",
+            "hint": "Define speed in terms of scalars and vectors.",
+            "any": [
+              [
+                "speed",
+                "scalar|magnitude only|only magnitude|no direction|only size|just size"
+              ]
+            ],
+            "reject": [
+              [
+                "speed is a vector"
+              ]
+            ]
+          },
+          {
+            "text": "Velocity is a vector: speed in a given direction",
+            "hint": "Define velocity.",
+            "any": [
+              [
+                "velocity",
+                "vector|direction"
+              ]
+            ],
+            "reject": [
+              [
+                "velocity is a scalar"
+              ]
+            ]
+          },
+          {
+            "text": "On a straight motorway at a constant speed, the direction does not change, so velocity is constant",
+            "hint": "What happens to the velocity on the straight motorway?",
+            "any": [
+              [
+                "motorway|straight",
+                "velocity",
+                "constant|same|not change|doesnt change|does not change"
+              ],
+              [
+                "motorway|straight",
+                "direction",
+                "same|constant|not change|doesnt change|does not change"
+              ]
+            ]
+          },
+          {
+            "text": "If the car speeds up or slows down on the motorway, both speed and velocity change",
+            "hint": "What if the car changes speed on the motorway?",
+            "any": [
+              [
+                "speed* up|slow* down|accelerat*|brak*",
+                "velocity|both"
+              ]
+            ]
+          },
+          {
+            "text": "On a roundabout at constant speed, the direction changes, so the velocity changes but the speed does not",
+            "hint": "What happens to the velocity on the roundabout?",
+            "any": [
+              [
+                "roundabout|circle|bend",
+                "direction|velocity",
+                "chang*|not constant|different"
+              ],
+              [
+                "direction",
+                "chang*|turn*|different|not constant|not the same|varies|vary"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Speed is a scalar, so it has magnitude only. Velocity is a vector: it is speed in a given direction. On a straight motorway at a constant speed, the direction does not change, so the velocity is constant. If the car speeds up or slows down on the motorway, both the speed and the velocity change. On a roundabout at a constant speed, the direction changes, so the velocity changes but the speed does not.",
+        "tests": [
+          {
+            "answer": "Speed is a scalar, so it has magnitude only. Velocity is a vector: it is speed in a given direction. On a straight motorway at a constant speed, the direction does not change, so the velocity is constant. If the car speeds up or slows down on the motorway, both the speed and the velocity change. On a roundabout at a constant speed, the direction changes, so the velocity changes but the speed does not.",
+            "expect": 4
+          },
+          {
+            "answer": "Velocity has a direction. On a roundabout the car's direction changes so its velocity changes.",
+            "expect": 2
+          },
+          {
+            "answer": "Speed is a scalar and velocity is a vector. On the motorway the velocity is constant because the direction stays the same. On the roundabout the direction changes so the velocity changes.",
+            "expect": 4
+          },
+          {
+            "answer": "The car goes faster on the motorway.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-velocity-q25",
@@ -754,6 +1244,123 @@
             "5"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Total distance = 800 m",
+            "hint": "Find the total distance.",
+            "any": [
+              [
+                "800"
+              ]
+            ]
+          },
+          {
+            "text": "Total time = 12 minutes = 720 s (includes time in the shop)",
+            "hint": "Find the total time in seconds.",
+            "any": [
+              [
+                "720"
+              ]
+            ]
+          },
+          {
+            "text": "Average speed = 800 ÷ 720 = 1.1 m/s",
+            "hint": "Calculate the average speed.",
+            "any": [
+              [
+                "1.1|1.11|1.12"
+              ]
+            ]
+          },
+          {
+            "text": "Displacement = 0 because she returns home",
+            "hint": "What is her displacement for the whole trip?",
+            "any": [
+              [
+                "displacement",
+                "zero|0|nothing|none"
+              ],
+              [
+                "return*|back home|back where|same place|ends where|back to the start",
+                "displacement"
+              ]
+            ]
+          },
+          {
+            "text": "Average velocity = 0",
+            "hint": "What is her average velocity?",
+            "any": [
+              [
+                "velocity",
+                "zero|0|nothing"
+              ]
+            ],
+            "reject": [
+              [
+                "velocity is 1.1|velocity = 1.1|velocity of 1.1"
+              ]
+            ]
+          },
+          {
+            "text": "Velocity uses displacement (vector); speed uses distance (scalar)",
+            "hint": "Explain why the two values are different.",
+            "any": [
+              [
+                "velocity",
+                "displacement|vector|direction"
+              ],
+              [
+                "speed",
+                "distance|scalar"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Total distance = 800 m and total time = 12 minutes = 720 s, including the time in the shop. So average speed = 800 ÷ 720 = 1.1 m/s. Her displacement is 0 because she returns home, so her average velocity = 0. Velocity uses displacement, which is a vector, but speed uses distance, which is a scalar.",
+        "tests": [
+          {
+            "answer": "Total distance = 800 m and total time = 12 minutes = 720 s, including the time in the shop. So average speed = 800 ÷ 720 = 1.1 m/s. Her displacement is 0 because she returns home, so her average velocity = 0. Velocity uses displacement, which is a vector, but speed uses distance, which is a scalar.",
+            "expect": 4
+          },
+          {
+            "answer": "Her average velocity is zero.",
+            "expect": 1
+          },
+          {
+            "answer": "Average speed = 800 ÷ 720 = 1.1 m/s. Her displacement is zero because she ends up back home, so her average velocity is zero.",
+            "expect": 4
+          },
+          {
+            "answer": "Her speed and velocity are the same.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -777,7 +1384,161 @@
         "Level 1 (1 to 2 marks): simple relevant statements, for example the child goes round in a circle at constant speed",
         "0 marks: no relevant content"
       ],
-      "explanation": "This is the Higher-tier idea that circular motion at constant speed involves a changing velocity, linked to acceleration and to the need for a resultant force."
+      "explanation": "This is the Higher-tier idea that circular motion at constant speed involves a changing velocity, linked to acceleration and to the need for a resultant force.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The child moves in a circle at a constant speed",
+            "hint": "Describe the child's path and speed.",
+            "any": [
+              [
+                "circle|circular|round",
+                "constant|same|steady"
+              ],
+              [
+                "speed",
+                "constant|same|does not change|doesnt change|stays"
+              ]
+            ]
+          },
+          {
+            "text": "At every instant the child's velocity is along the tangent to the circle",
+            "hint": "Which way does the velocity point at any instant?",
+            "any": [
+              [
+                "tangent*"
+              ]
+            ]
+          },
+          {
+            "text": "The direction of motion is continuously changing",
+            "hint": "What is changing all the time?",
+            "any": [
+              [
+                "direction",
+                "chang*|turn*|different|not constant|not the same|varies|vary"
+              ]
+            ]
+          },
+          {
+            "text": "Velocity is a vector, so a change in direction is a change in velocity",
+            "hint": "Link the direction to the velocity.",
+            "any": [
+              [
+                "velocity",
+                "vector"
+              ],
+              [
+                "velocity",
+                "chang*|not constant"
+              ]
+            ],
+            "reject": [
+              [
+                "velocity is constant|velocity stays the same|constant velocity"
+              ]
+            ]
+          },
+          {
+            "text": "Acceleration is a change in velocity, so the child is accelerating even though the speed is constant",
+            "hint": "Explain why the child is accelerating.",
+            "any": [
+              [
+                "accelerat*",
+                "change* in velocity|velocity chang*|rate of change of velocity|chang* velocity|velocity is changing|direction"
+              ]
+            ]
+          },
+          {
+            "text": "A changing velocity needs a resultant force (Newton's first law)",
+            "hint": "What does the acceleration tell you about the forces?",
+            "any": [
+              [
+                "resultant|unbalanced|net",
+                "force"
+              ]
+            ],
+            "reject": [
+              [
+                "no resultant force|forces are balanced|resultant force is zero"
+              ]
+            ]
+          },
+          {
+            "text": "The force acts towards the centre of the circle, provided by the child gripping the roundabout",
+            "hint": "Which way does the force act?",
+            "any": [
+              [
+                "toward*|into",
+                "centre|center|middle"
+              ],
+              [
+                "centripetal"
+              ]
+            ],
+            "reject": [
+              [
+                "outward*|away from the centre|away from the center"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The child moves in a circle at a constant speed. At every instant the child's velocity is along the tangent to the circle, so the direction of motion is continuously changing. Velocity is a vector, so a change in direction is a change in velocity, even though the speed stays the same. Acceleration is a change in velocity, so the child is accelerating. A changing velocity needs a resultant force, by Newton's first law. This force acts towards the centre of the circle and is provided by the child gripping the roundabout.",
+        "tests": [
+          {
+            "answer": "The child moves in a circle at a constant speed. At every instant the child's velocity is along the tangent to the circle, so the direction of motion is continuously changing. Velocity is a vector, so a change in direction is a change in velocity, even though the speed stays the same. Acceleration is a change in velocity, so the child is accelerating. A changing velocity needs a resultant force, by Newton's first law. This force acts towards the centre of the circle and is provided by the child gripping the roundabout.",
+            "expect": 6
+          },
+          {
+            "answer": "The child goes round in a circle at constant speed. The direction keeps changing so the velocity changes.",
+            "expect": 3
+          },
+          {
+            "answer": "The child goes round and round.",
+            "expect": 0
+          },
+          {
+            "answer": "The child goes round in a circle at constant speed.",
+            "expect": 1
+          }
+        ]
+      }
     }
   ]
 }

@@ -458,7 +458,63 @@
         "1 mark: contact force acts when the objects are touching",
         "1 mark: non-contact force acts when the objects are physically separated"
       ],
-      "explanation": "The classification depends only on whether the objects must touch for the force to act."
+      "explanation": "The classification depends only on whether the objects must touch for the force to act.",
+      "rubric": {
+        "points": [
+          {
+            "text": "contact force acts when the objects are touching",
+            "hint": "Say what must be true of the objects for a contact force to act.",
+            "any": [
+              [
+                "contact",
+                "touch*|in contact|physically|meet"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "contact force*",
+                  "act* at a distance|separated|apart"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "non-contact force acts when the objects are physically separated",
+            "hint": "Say what is true of the objects for a non-contact force to act.",
+            "any": [
+              [
+                "noncontact|non-contact",
+                "separat*|apart|distance|not touching|dont touch|do not touch|without touching|gap|not in contact|not physically touching|dont need to touch|do not need to touch|dont have to touch|do not have to touch"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A contact force acts when the objects are touching. A non-contact force acts when the objects are physically separated.",
+        "tests": [
+          {
+            "answer": "A contact force acts when the objects are touching. A non-contact force acts when the objects are physically separated.",
+            "expect": 2
+          },
+          {
+            "answer": "Contact forces need the objects to touch.",
+            "expect": 1
+          },
+          {
+            "answer": "Non-contact forces act at a distance.",
+            "expect": 1
+          },
+          {
+            "answer": "One touches and one doesn't.",
+            "expect": 0
+          },
+          {
+            "answer": "Contact forces are stronger.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-contact-and-non-contact-forces-q14",
@@ -476,7 +532,62 @@
       "markScheme": [
         "1 mark each for any two: gravitational (weight), electrostatic, magnetic"
       ],
-      "explanation": "These three forces all act across a gap. Friction, air resistance, tension and normal contact force would not score."
+      "explanation": "These three forces all act across a gap. Friction, air resistance, tension and normal contact force would not score.",
+      "rubric": {
+        "points": [
+          {
+            "text": "gravitational (weight)",
+            "hint": "Think about the force that pulls objects towards the Earth.",
+            "any": [
+              [
+                "gravit*|weight"
+              ]
+            ]
+          },
+          {
+            "text": "electrostatic",
+            "hint": "Think about charged objects.",
+            "any": [
+              [
+                "electrostatic|electric*|static"
+              ]
+            ]
+          },
+          {
+            "text": "magnetic",
+            "hint": "Think about magnets.",
+            "any": [
+              [
+                "magnet*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Gravitational force (weight); magnetic force.",
+        "tests": [
+          {
+            "answer": "Gravitational force (weight); magnetic force.",
+            "expect": 2
+          },
+          {
+            "answer": "magnetism and gravity",
+            "expect": 2
+          },
+          {
+            "answer": "friction, magnetic",
+            "expect": 1
+          },
+          {
+            "answer": "air resistance and tension",
+            "expect": 0
+          },
+          {
+            "answer": "electrostatic, weight",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p5-contact-and-non-contact-forces-q15",
@@ -492,7 +603,43 @@
       "markScheme": [
         "1 mark: it has both magnitude (size) and direction"
       ],
-      "explanation": "A force always acts in a direction, for example 10 N downwards, so it is a vector."
+      "explanation": "A force always acts in a direction, for example 10 N downwards, so it is a vector.",
+      "rubric": {
+        "points": [
+          {
+            "text": "it has both magnitude (size) and direction",
+            "hint": "Think about what a force has as well as a size.",
+            "any": [
+              [
+                "direction"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A force has both magnitude (size) and direction.",
+        "tests": [
+          {
+            "answer": "A force has both magnitude (size) and direction.",
+            "expect": 1
+          },
+          {
+            "answer": "It has a size and a direction.",
+            "expect": 1
+          },
+          {
+            "answer": "It has a size.",
+            "expect": 0
+          },
+          {
+            "answer": "Because it is measured in newtons.",
+            "expect": 0
+          },
+          {
+            "answer": "It has no direction.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-contact-and-non-contact-forces-q16",
@@ -513,7 +660,53 @@
         "1 mark: friction",
         "1 mark: normal contact force (accept air resistance)"
       ],
-      "explanation": "The floor exerts two forces: friction parallel to the floor opposing motion, and the normal contact force upwards at right angles to the floor."
+      "explanation": "The floor exerts two forces: friction parallel to the floor opposing motion, and the normal contact force upwards at right angles to the floor.",
+      "rubric": {
+        "points": [
+          {
+            "text": "friction",
+            "hint": "Think about the force from the rough floor opposing the motion.",
+            "any": [
+              [
+                "friction"
+              ]
+            ]
+          },
+          {
+            "text": "normal contact force (accept air resistance)",
+            "hint": "Think about the force from the floor holding the box up.",
+            "any": [
+              [
+                "normal|reaction|support force|air resistance|drag"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Friction; normal contact force.",
+        "tests": [
+          {
+            "answer": "Friction; normal contact force.",
+            "expect": 2
+          },
+          {
+            "answer": "friction and the normal force",
+            "expect": 2
+          },
+          {
+            "answer": "weight, friction",
+            "expect": 1
+          },
+          {
+            "answer": "gravity and push",
+            "expect": 0
+          },
+          {
+            "answer": "reaction force, friction",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p5-contact-and-non-contact-forces-q17",
@@ -531,7 +724,57 @@
         "1 mark: air resistance (accept drag)",
         "1 mark: contact force"
       ],
-      "explanation": "Air particles collide with the car's surface, so air resistance is a contact force that opposes motion."
+      "explanation": "Air particles collide with the car's surface, so air resistance is a contact force that opposes motion.",
+      "rubric": {
+        "points": [
+          {
+            "text": "air resistance (accept drag)",
+            "hint": "Name the force from the air.",
+            "any": [
+              [
+                "air resistance|drag|air friction"
+              ]
+            ]
+          },
+          {
+            "text": "contact force",
+            "hint": "Say whether the air must touch the car for this force to act.",
+            "any": [
+              [
+                "contact"
+              ]
+            ],
+            "reject": [
+              [
+                "noncontact|non-contact"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Air resistance. It is a contact force.",
+        "tests": [
+          {
+            "answer": "Air resistance. It is a contact force.",
+            "expect": 2
+          },
+          {
+            "answer": "Drag, contact.",
+            "expect": 2
+          },
+          {
+            "answer": "Air resistance, non-contact.",
+            "expect": 1
+          },
+          {
+            "answer": "Friction, contact or non-contact.",
+            "expect": 0
+          },
+          {
+            "answer": "Gravity.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-contact-and-non-contact-forces-q18",
@@ -555,7 +798,69 @@
         "1 mark: tension in the cable acting upwards (contact)",
         "1 mark: the forces are equal in size (balanced)"
       ],
-      "explanation": "The Earth pulls down on the lamp (weight). The cable pulls up (tension). The lamp is at rest, so these forces are balanced."
+      "explanation": "The Earth pulls down on the lamp (weight). The cable pulls up (tension). The lamp is at rest, so these forces are balanced.",
+      "rubric": {
+        "points": [
+          {
+            "text": "weight acting downwards (non-contact / gravitational)",
+            "hint": "Name the force from the Earth and give its direction.",
+            "any": [
+              [
+                "weight|gravit*",
+                "down*"
+              ]
+            ]
+          },
+          {
+            "text": "tension in the cable acting upwards (contact)",
+            "hint": "Name the force from the cable and give its direction.",
+            "any": [
+              [
+                "tension|cable|wire|string",
+                "up*"
+              ]
+            ]
+          },
+          {
+            "text": "the forces are equal in size (balanced)",
+            "hint": "Compare the sizes of the two forces.",
+            "any": [
+              [
+                "equal|same size|same magnitude|balanced|balance|the same"
+              ]
+            ],
+            "reject": [
+              [
+                "tension|weight|one",
+                "greater than|bigger than|larger than|more than|less than|smaller than"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The weight of the lamp acts downwards; it is a non-contact, gravitational force. The tension in the cable acts upwards; it is a contact force. The forces are equal in size, so they are balanced.",
+        "tests": [
+          {
+            "answer": "The weight of the lamp acts downwards; it is a non-contact, gravitational force. The tension in the cable acts upwards; it is a contact force. The forces are equal in size, so they are balanced.",
+            "expect": 3
+          },
+          {
+            "answer": "Weight acts downwards and tension acts upwards.",
+            "expect": 2
+          },
+          {
+            "answer": "Gravity and the cable.",
+            "expect": 0
+          },
+          {
+            "answer": "Weight acts down and tension acts up, and the tension is bigger than the weight.",
+            "expect": 2
+          },
+          {
+            "answer": "The forces are balanced.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p5-contact-and-non-contact-forces-q19",
@@ -573,7 +878,54 @@
         "1 mark: air is made of particles",
         "1 mark: which collide with / touch the surface of the moving object"
       ],
-      "explanation": "Although air is invisible, its particles physically hit the object, so the force needs contact."
+      "explanation": "Although air is invisible, its particles physically hit the object, so the force needs contact.",
+      "rubric": {
+        "points": [
+          {
+            "text": "air is made of particles",
+            "hint": "Say what air is made of.",
+            "any": [
+              [
+                "air",
+                "particle*|molecule*"
+              ]
+            ]
+          },
+          {
+            "text": "which collide with / touch the surface of the moving object",
+            "hint": "Say what these do to the object.",
+            "any": [
+              [
+                "particle*|molecule*|they|air",
+                "collid*|collision*|hit*|touch*|bump*|strike*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Air is made of particles, which collide with the surface of the moving object.",
+        "tests": [
+          {
+            "answer": "Air is made of particles, which collide with the surface of the moving object.",
+            "expect": 2
+          },
+          {
+            "answer": "Air is made of particles.",
+            "expect": 1
+          },
+          {
+            "answer": "Because air pushes against things.",
+            "expect": 0
+          },
+          {
+            "answer": "Air particles hit the surface of the object.",
+            "expect": 2
+          },
+          {
+            "answer": "It slows things down.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-contact-and-non-contact-forces-q20",
@@ -595,7 +947,90 @@
         "1 mark: the apple pulls the Earth with a force of equal size in the opposite direction (upwards)",
         "1 mark: the Earth's mass is so large that the effect on it is too small to notice"
       ],
-      "explanation": "Forces come from interactions, so they come in pairs. The apple's pull on the Earth is the same size as the Earth's pull on the apple, but the Earth hardly responds because it is so massive."
+      "explanation": "Forces come from interactions, so they come in pairs. The apple's pull on the Earth is the same size as the Earth's pull on the apple, but the Earth hardly responds because it is so massive.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the gravitational force is an interaction between the apple and the Earth",
+            "hint": "Say what forces come from.",
+            "any": [
+              [
+                "interaction|interact*|pair of forces|force pair|third law|pairs"
+              ],
+              [
+                "between",
+                "apple",
+                "earth"
+              ]
+            ]
+          },
+          {
+            "text": "the apple pulls the Earth with a force of equal size in the opposite direction (upwards)",
+            "hint": "Describe the force the apple exerts on the Earth.",
+            "any": [
+              [
+                "equal|same size|same magnitude|the same",
+                "opposite|upward*|up"
+              ],
+              [
+                "apple",
+                "pull*|attract*|force",
+                "earth",
+                "equal|same|up*|opposite"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "apple",
+                  "pull*|force",
+                  "earth",
+                  "smaller|less|weaker"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "the Earth's mass is so large that the effect on it is too small to notice",
+            "hint": "Explain why we do not see the Earth move.",
+            "any": [
+              [
+                "earth",
+                "mass|massive|heavy|big|large*",
+                "small|tiny|notice*|negligible|hardly|barely|little|doesnt move|does not move|not move|unnoticeable|cant see|cannot see"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The gravitational force is an interaction between the apple and the Earth. So the apple pulls the Earth with a force of equal size in the opposite direction, upwards. The Earth's mass is so large that the effect on it is too small to notice.",
+        "tests": [
+          {
+            "answer": "The gravitational force is an interaction between the apple and the Earth. So the apple pulls the Earth with a force of equal size in the opposite direction, upwards. The Earth's mass is so large that the effect on it is too small to notice.",
+            "expect": 3
+          },
+          {
+            "answer": "The apple pulls the Earth with an equal and opposite force.",
+            "expect": 1
+          },
+          {
+            "answer": "The apple is too small to pull.",
+            "expect": 0
+          },
+          {
+            "answer": "The apple does pull on the Earth but the Earth has a huge mass so it hardly moves.",
+            "expect": 1
+          },
+          {
+            "answer": "It is an interaction pair, so the apple pulls the Earth up with an equal force.",
+            "expect": 2
+          },
+          {
+            "answer": "The apple pulls the Earth but the force is smaller.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-contact-and-non-contact-forces-q21",
@@ -615,7 +1050,66 @@
         "1 mark: the book presses down on the table surface (interaction / table slightly compressed)",
         "1 mark: so the table pushes up on the book with a normal contact force (at right angles to surface)"
       ],
-      "explanation": "The book and table are in contact and interact: the book pushes on the table and the table pushes back on the book with the normal contact force."
+      "explanation": "The book and table are in contact and interact: the book pushes on the table and the table pushes back on the book with the normal contact force.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the book presses down on the table surface (interaction / table slightly compressed)",
+            "hint": "Say what the book does to the table.",
+            "any": [
+              {
+                "terms": [
+                  "book",
+                  "push*|press*|weight|force|squash*|compress*|exert*",
+                  "table|down*"
+                ],
+                "ordered": true
+              },
+              [
+                "table",
+                "compress*|squash*|deform*"
+              ]
+            ]
+          },
+          {
+            "text": "so the table pushes up on the book with a normal contact force (at right angles to surface)",
+            "hint": "Say what the table does in return, and name the force.",
+            "any": [
+              [
+                "table",
+                "push*|force|exert*",
+                "up*|back"
+              ],
+              [
+                "normal|reaction force|support force"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The book presses down on the table surface, slightly compressing it. So the table pushes up on the book with a normal contact force at right angles to the surface.",
+        "tests": [
+          {
+            "answer": "The book presses down on the table surface, slightly compressing it. So the table pushes up on the book with a normal contact force at right angles to the surface.",
+            "expect": 2
+          },
+          {
+            "answer": "The book's weight pushes down on the table.",
+            "expect": 1
+          },
+          {
+            "answer": "Because the table is solid.",
+            "expect": 0
+          },
+          {
+            "answer": "The table pushes up on the book.",
+            "expect": 1
+          },
+          {
+            "answer": "Gravity.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-contact-and-non-contact-forces-q22",
@@ -635,7 +1129,61 @@
         "1 mark: non-contact force",
         "1 mark: the balloon is (electrically) charged"
       ],
-      "explanation": "Rubbing transfers charge, so the balloon becomes charged. Charged objects exert electrostatic forces across a gap, so the hair is attracted without touching."
+      "explanation": "Rubbing transfers charge, so the balloon becomes charged. Charged objects exert electrostatic forces across a gap, so the hair is attracted without touching.",
+      "rubric": {
+        "points": [
+          {
+            "text": "electrostatic force",
+            "hint": "Name the force between charged objects.",
+            "any": [
+              [
+                "electrostatic|electric force|electrical force|electric*"
+              ]
+            ]
+          },
+          {
+            "text": "non-contact force",
+            "hint": "Say whether the balloon touches the hair.",
+            "any": [
+              [
+                "noncontact|non-contact"
+              ]
+            ]
+          },
+          {
+            "text": "the balloon is (electrically) charged",
+            "hint": "Give the property the balloon gained when it was rubbed.",
+            "any": [
+              [
+                "charge*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Electrostatic force. It is a non-contact force. The balloon is electrically charged.",
+        "tests": [
+          {
+            "answer": "Electrostatic force. It is a non-contact force. The balloon is electrically charged.",
+            "expect": 3
+          },
+          {
+            "answer": "Electrostatic, non-contact.",
+            "expect": 2
+          },
+          {
+            "answer": "Magnetic, contact, the balloon is magnetic.",
+            "expect": 0
+          },
+          {
+            "answer": "Static, non-contact, it is charged.",
+            "expect": 2
+          },
+          {
+            "answer": "It is a force.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-contact-and-non-contact-forces-q23",
@@ -650,7 +1198,39 @@
       "markScheme": [
         "1 mark: tension"
       ],
-      "explanation": "A stretched string, rope or cable pulls with a force called tension."
+      "explanation": "A stretched string, rope or cable pulls with a force called tension.",
+      "rubric": {
+        "points": [
+          {
+            "text": "tension",
+            "hint": "Name the pulling force in a stretched string.",
+            "any": [
+              [
+                "tension"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "tension",
+        "tests": [
+          {
+            "answer": "tension",
+            "expect": 1
+          },
+          {
+            "answer": "Tension",
+            "expect": 1
+          },
+          {
+            "answer": "Friction",
+            "expect": 0
+          },
+          {
+            "answer": "Weight",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-contact-and-non-contact-forces-q24",
@@ -670,7 +1250,127 @@
         "Level 2 (3 to 4 marks): both forces named with correct directions, causes and classifications.",
         "Level 1 (1 to 2 marks): one or both forces named, with some correct detail."
       ],
-      "explanation": "Two forces act: weight (Earth's pull, non-contact, down) and air resistance (from the air, contact, up). Air resistance acts opposite to her motion."
+      "explanation": "Two forces act: weight (Earth's pull, non-contact, down) and air resistance (from the air, contact, up). Air resistance acts opposite to her motion.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Weight acts downwards",
+            "hint": "Give the direction of the force from the Earth.",
+            "any": [
+              [
+                "weight|gravit*",
+                "down*"
+              ]
+            ]
+          },
+          {
+            "text": "Weight is caused by the Earth's gravitational pull on her mass",
+            "hint": "Say what causes her weight.",
+            "any": [
+              [
+                "earth",
+                "gravit*|pull*|attract*"
+              ]
+            ]
+          },
+          {
+            "text": "Weight is a non-contact force",
+            "hint": "Classify the force from the Earth.",
+            "any": [
+              [
+                "weight|gravit*",
+                "noncontact|non-contact"
+              ]
+            ]
+          },
+          {
+            "text": "Air resistance acts upwards (opposite to the direction of motion)",
+            "hint": "Give the direction of the force from the air.",
+            "any": [
+              [
+                "air resistance|drag",
+                "up*|opposite|oppos*"
+              ]
+            ]
+          },
+          {
+            "text": "Air resistance is caused by air particles colliding with her and the parachute",
+            "hint": "Say what causes the force from the air.",
+            "any": [
+              [
+                "particle*|molecule*",
+                "collid*|collision*|hit*|bump*|strike*"
+              ]
+            ]
+          },
+          {
+            "text": "Air resistance is a contact force",
+            "hint": "Classify the force from the air.",
+            "any": [
+              [
+                "air resistance|drag",
+                "contact"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "air resistance|drag",
+                  "is a noncontact|is noncontact|is a non-contact|is non-contact"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Her weight acts downwards. Weight is caused by the Earth's gravitational pull on her mass, and it is a non-contact force because the Earth does not need to touch her. Air resistance acts upwards, opposite to her motion. Air resistance is caused by air particles colliding with her and the parachute, so air resistance is a contact force.",
+        "tests": [
+          {
+            "answer": "Her weight acts downwards. Weight is caused by the Earth's gravitational pull on her mass, and it is a non-contact force because the Earth does not need to touch her. Air resistance acts upwards, opposite to her motion. Air resistance is caused by air particles colliding with her and the parachute, so air resistance is a contact force.",
+            "expect": 4
+          },
+          {
+            "answer": "Weight acts down and air resistance acts up.",
+            "expect": 2
+          },
+          {
+            "answer": "Weight acts downwards because of the Earth's gravity, and weight is non-contact. Air resistance acts upwards.",
+            "expect": 3
+          },
+          {
+            "answer": "Gravity and the parachute.",
+            "expect": 0
+          },
+          {
+            "answer": "There are forces on her.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-contact-and-non-contact-forces-q25",
@@ -695,7 +1395,148 @@
         "Level 2 (3 to 4 marks): at least three forces with mostly correct sources or classifications and directions.",
         "Level 1 (1 to 2 marks): one or two forces named with limited detail."
       ],
-      "explanation": "The sledge is touched by the rope, the snow and the air, giving contact forces, and is pulled down by the Earth from a distance. Each force is shown as a vector arrow starting on the sledge."
+      "explanation": "The sledge is touched by the rope, the snow and the air, giving contact forces, and is pulled down by the Earth from a distance. Each force is shown as a vector arrow starting on the sledge.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Weight: exerted by the Earth, non-contact (gravitational), arrow vertically downwards",
+            "hint": "Describe the force from the Earth: source, type and direction.",
+            "any": [
+              [
+                "weight|gravitational force|gravity",
+                "earth|noncontact|non-contact",
+                "down*"
+              ]
+            ]
+          },
+          {
+            "text": "Normal contact force: exerted by the snow/ground, contact, arrow vertically upwards",
+            "hint": "Describe the force from the ground that supports the sledge.",
+            "any": [
+              [
+                "normal|reaction|support",
+                "snow|ground|contact|surface",
+                "up*|right angle*|perpendicular"
+              ]
+            ]
+          },
+          {
+            "text": "Tension: exerted by the rope, contact, arrow along the rope in the direction the child pulls",
+            "hint": "Describe the force from the rope.",
+            "any": [
+              [
+                "tension|rope",
+                "rope|contact|child",
+                "along|direction|forward*|horizontal*|towards|parallel|right"
+              ]
+            ]
+          },
+          {
+            "text": "Friction: exerted by the snow, contact, arrow parallel to the ground opposite to the motion",
+            "hint": "Describe the force from the snow that opposes motion.",
+            "any": [
+              [
+                "friction",
+                "snow|ground|contact|surface",
+                "oppos*|backward*|opposite|parallel|left|against"
+              ]
+            ]
+          },
+          {
+            "text": "Air resistance: exerted by the air, contact, opposite to the motion",
+            "hint": "Describe the force from the air.",
+            "any": [
+              [
+                "air resistance|drag",
+                "air|contact|particle*",
+                "oppos*|backward*|opposite|against|left"
+              ]
+            ]
+          },
+          {
+            "text": "Arrows start on the sledge; length of each arrow represents the size of the force",
+            "hint": "Describe how the arrows on a free body diagram show the size of each force.",
+            "any": [
+              [
+                "length|longer|long|arrow size|bigger arrow",
+                "size|magnitude|strength|bigger|larger|force"
+              ],
+              [
+                "scale"
+              ]
+            ]
+          },
+          {
+            "text": "Weight and normal contact force arrows have equal length (vertical forces balanced)",
+            "hint": "Compare the vertical forces.",
+            "any": [
+              [
+                "weight",
+                "normal|reaction|support",
+                "equal|same|balanced|balance"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Weight is exerted by the Earth, and it is a non-contact gravitational force, drawn as an arrow vertically downwards. The normal contact force is exerted by the snow, and it is a contact force, drawn as an arrow vertically upwards, at right angles to the surface. Tension is exerted by the rope, and it is a contact force, drawn as an arrow along the rope in the direction the child pulls. Friction is exerted by the snow, and it is a contact force, drawn parallel to the ground, opposite to the motion. Air resistance is exerted by the air, and it is a contact force, opposite to the motion. Each arrow starts on the sledge, and the length of each arrow represents the size of the force, so the arrows are drawn to scale. The weight and normal contact force arrows are equal in length because the vertical forces are balanced.",
+        "tests": [
+          {
+            "answer": "Weight is exerted by the Earth, and it is a non-contact gravitational force, drawn as an arrow vertically downwards. The normal contact force is exerted by the snow, and it is a contact force, drawn as an arrow vertically upwards, at right angles to the surface. Tension is exerted by the rope, and it is a contact force, drawn as an arrow along the rope in the direction the child pulls. Friction is exerted by the snow, and it is a contact force, drawn parallel to the ground, opposite to the motion. Air resistance is exerted by the air, and it is a contact force, opposite to the motion. Each arrow starts on the sledge, and the length of each arrow represents the size of the force, so the arrows are drawn to scale. The weight and normal contact force arrows are equal in length because the vertical forces are balanced.",
+            "expect": 6
+          },
+          {
+            "answer": "Weight, friction, tension.",
+            "expect": 0
+          },
+          {
+            "answer": "Weight is from the Earth and is non-contact, acting downwards. Friction from the snow is a contact force acting opposite to the motion. Tension from the rope is contact, acting along the rope towards the child.",
+            "expect": 3
+          },
+          {
+            "answer": "The child pulls the sledge.",
+            "expect": 0
+          },
+          {
+            "answer": "Weight acts downwards from the Earth.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p5-contact-and-non-contact-forces-q26",
@@ -715,7 +1556,122 @@
         "Level 2 (3 to 4 marks): a similarity and clear differences in what causes each force and whether it attracts or repels.",
         "Level 1 (1 to 2 marks): simple statements, e.g. all are non-contact."
       ],
-      "explanation": "A comparison needs similarities and differences. They are all non-contact forces, but each is caused by a different property (mass, charge, magnetism) and only gravity is always attractive."
+      "explanation": "A comparison needs similarities and differences. They are all non-contact forces, but each is caused by a different property (mass, charge, magnetism) and only gravity is always attractive.",
+      "rubric": {
+        "points": [
+          {
+            "text": "All three are non-contact forces; they act between objects that are separated",
+            "hint": "Give a similarity between all three forces.",
+            "any": [
+              [
+                "all|each|they|three|both|every",
+                "noncontact|non-contact|at a distance|without touching"
+              ]
+            ]
+          },
+          {
+            "text": "Gravitational force acts between any objects with mass",
+            "hint": "Say what causes a gravitational force.",
+            "any": [
+              [
+                "gravit*",
+                "mass*"
+              ]
+            ]
+          },
+          {
+            "text": "Gravitational force is always attractive",
+            "hint": "Say whether gravity can attract, repel or both.",
+            "any": [
+              [
+                "gravit*",
+                "attract*"
+              ]
+            ],
+            "reject": [
+              [
+                "gravity can repel|gravitational force can repel|gravity repels|gravitational forces can repel|gravity can attract or repel|gravitational forces can attract or repel|gravitational force can attract or repel"
+              ]
+            ]
+          },
+          {
+            "text": "Electrostatic force acts between charged objects; it can attract or repel",
+            "hint": "Say what causes an electrostatic force, and whether it attracts or repels.",
+            "any": [
+              [
+                "electrostatic|electric*|static",
+                "charge*|repel*"
+              ]
+            ]
+          },
+          {
+            "text": "Magnetic force acts between magnets, or a magnet and a magnetic material (iron, steel, nickel, cobalt); it can attract or repel",
+            "hint": "Say what causes a magnetic force, and whether it attracts or repels.",
+            "any": [
+              [
+                "magnet*",
+                "iron|steel|nickel|cobalt|magnetic material*|magnets|repel*|poles"
+              ]
+            ]
+          },
+          {
+            "text": "All are vectors and are produced as interaction pairs",
+            "hint": "Give another similarity.",
+            "any": [
+              [
+                "vector*|interaction pair*|pairs|equal and opposite"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              3
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "All three are non-contact forces, because they act between objects that are separated. They are all vectors and come in interaction pairs. The gravitational force acts between any objects with mass, and it is always attractive. However, the electrostatic force acts between charged objects, and it can attract or repel. The magnetic force acts between magnets, or between a magnet and a magnetic material such as iron, and it can also attract or repel.",
+        "tests": [
+          {
+            "answer": "All three are non-contact forces, because they act between objects that are separated. They are all vectors and come in interaction pairs. The gravitational force acts between any objects with mass, and it is always attractive. However, the electrostatic force acts between charged objects, and it can attract or repel. The magnetic force acts between magnets, or between a magnet and a magnetic material such as iron, and it can also attract or repel.",
+            "expect": 4
+          },
+          {
+            "answer": "They are all non-contact forces.",
+            "expect": 1
+          },
+          {
+            "answer": "They are all non-contact. Gravity acts between masses and only attracts, whereas electrostatic forces act between charges and can attract or repel.",
+            "expect": 4
+          },
+          {
+            "answer": "They are all different.",
+            "expect": 0
+          },
+          {
+            "answer": "Gravity can attract or repel.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-contact-and-non-contact-forces-q27",

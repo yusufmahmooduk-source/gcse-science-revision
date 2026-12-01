@@ -641,7 +641,61 @@
       "markScheme": [
         "1 mark: pressure = force normal to a surface ÷ area of that surface (p = F/A)"
       ],
-      "explanation": "This equation must be recalled."
+      "explanation": "This equation must be recalled.",
+      "rubric": {
+        "points": [
+          {
+            "text": "pressure = force normal to a surface ÷ area of that surface (p = F/A)",
+            "hint": "Write the equation with pressure as the subject.",
+            "any": [
+              {
+                "terms": [
+                  "pressure|p",
+                  "force|f",
+                  "divided by|over",
+                  "area|a"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "times|multipl*"
+              ],
+              {
+                "terms": [
+                  "area",
+                  "divided by",
+                  "force"
+                ],
+                "ordered": true
+              },
+              [
+                "a divided by f"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "pressure = force normal to a surface ÷ area of that surface (p = F/A)",
+        "tests": [
+          {
+            "answer": "pressure = force normal to a surface ÷ area of that surface (p = F/A)",
+            "expect": 1
+          },
+          {
+            "answer": "p = F/A",
+            "expect": 1
+          },
+          {
+            "answer": "pressure = force × area",
+            "expect": 0
+          },
+          {
+            "answer": "p = A/F",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-pressure-in-fluids-q22",
@@ -659,7 +713,71 @@
         "1 mark: a sharp blade has a smaller area (in contact with the food)",
         "1 mark: so for the same force the pressure is greater"
       ],
-      "explanation": "p = F/A: reducing the area increases the pressure, which breaks through the food more easily."
+      "explanation": "p = F/A: reducing the area increases the pressure, which breaks through the food more easily.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A sharp blade has a smaller area (in contact with the food)",
+            "hint": "Compare the area of the sharp and blunt blades.",
+            "any": [
+              [
+                "sharp|edge|blade|it",
+                "smaller|less|lower|reduc*|decreas*|tiny|thin*",
+                "area"
+              ],
+              [
+                "small* area|less area|tiny area"
+              ]
+            ],
+            "reject": [
+              [
+                "sharp",
+                "larger area|bigger area|greater area|more area"
+              ]
+            ]
+          },
+          {
+            "text": "So for the same force the pressure is greater",
+            "hint": "Say what happens to the pressure.",
+            "any": [
+              [
+                "pressure",
+                "greater|bigger|larger|more|higher|increas*"
+              ],
+              [
+                "more pressure|greater pressure|higher pressure|bigger pressure|larger pressure"
+              ]
+            ],
+            "reject": [
+              [
+                "less pressure|smaller pressure|lower pressure|pressure is less|pressure is lower|pressure is smaller"
+              ],
+              [
+                "more force|greater force|bigger force|larger force|force is greater|force is bigger"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A sharp blade has a much smaller area in contact with the food. So for the same force, the pressure on the food is greater.",
+        "tests": [
+          {
+            "answer": "A sharp blade has a much smaller area in contact with the food. So for the same force, the pressure on the food is greater.",
+            "expect": 2
+          },
+          {
+            "answer": "It has a smaller area.",
+            "expect": 1
+          },
+          {
+            "answer": "The sharp knife has a smaller area so it exerts more force.",
+            "expect": 1
+          },
+          {
+            "answer": "It is sharper so it cuts better.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-pressure-in-fluids-q23",
@@ -679,7 +797,66 @@
         "1 mark: forces act at right angles (normal) to each surface",
         "1 mark: outwards / horizontally on the walls and downwards on the floor"
       ],
-      "explanation": "Fluid pressure always produces a force normal to the surface, so the walls are pushed outwards and the floor downwards."
+      "explanation": "Fluid pressure always produces a force normal to the surface, so the walls are pushed outwards and the floor downwards.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Forces act at right angles (normal) to each surface",
+            "hint": "Describe the angle between the force and the surface.",
+            "any": [
+              [
+                "right angle*|perpendicular|normal|90"
+              ]
+            ],
+            "reject": [
+              [
+                "parallel to the surface|parallel to the wall|along the surface"
+              ]
+            ]
+          },
+          {
+            "text": "Outwards / horizontally on the walls and downwards on the floor",
+            "hint": "Give the direction of the force on the walls and on the floor.",
+            "any": [
+              [
+                "wall*",
+                "outward*|horizontal*|sideways|away from the water",
+                "floor|bottom",
+                "down*"
+              ]
+            ],
+            "reject": [
+              [
+                "wall*",
+                "inward*|upward*"
+              ],
+              [
+                "floor|bottom",
+                "upward*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The forces act at right angles (normal) to each surface: outwards (horizontally) on the walls and downwards on the floor.",
+        "tests": [
+          {
+            "answer": "The forces act at right angles (normal) to each surface: outwards (horizontally) on the walls and downwards on the floor.",
+            "expect": 2
+          },
+          {
+            "answer": "At right angles to the surfaces.",
+            "expect": 1
+          },
+          {
+            "answer": "Outwards on the walls and downwards on the floor.",
+            "expect": 1
+          },
+          {
+            "answer": "Downwards on everything.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-pressure-in-fluids-q24",
@@ -701,6 +878,75 @@
       "explanation": "The same force acts at both ends, but the different areas give very different pressures.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 380 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"60\" y=\"50\" width=\"20\" height=\"90\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"80\" y1=\"95\" x2=\"240\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M240 90L280 95L240 100Z\" fill=\"currentColor\"/><text x=\"70\" y=\"40\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"285\" y=\"80\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">B</text><text x=\"70\" y=\"160\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">head</text><text x=\"270\" y=\"125\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">point</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "The point has a small area so the pressure on the board is large, so it goes in easily",
+            "hint": "Link the area of the point to the pressure it produces.",
+            "any": [
+              [
+                "point|sharp|tip",
+                "smaller|less|lower|reduc*|decreas*|small|tiny",
+                "area",
+                "pressure",
+                "greater|bigger|larger|more|higher|increas*"
+              ],
+              [
+                "point|sharp|tip",
+                "small|tiny|smaller",
+                "area",
+                "large|high|big|great"
+              ],
+              [
+                "=B",
+                "smaller|less|lower|reduc*|decreas*|small|tiny",
+                "area",
+                "pressure",
+                "greater|bigger|larger|more|higher|increas*"
+              ]
+            ]
+          },
+          {
+            "text": "The head has a large area so the pressure on the thumb is small, so it does not hurt",
+            "hint": "Link the area of the head to the pressure on the thumb.",
+            "any": [
+              [
+                "head|flat|wide|thumb",
+                "large|big|wide|greater|bigger|larger",
+                "area",
+                "pressure",
+                "smaller|less|lower|reduc*|decreas*|small|low"
+              ],
+              [
+                "=A",
+                "large|big|wide|greater|bigger|larger",
+                "area",
+                "pressure",
+                "smaller|less|lower|reduc*|decreas*|small|low"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The point has a small area, so the pressure on the board is large and it goes in easily. The head has a large area, so the pressure on the thumb is small and it does not hurt.",
+        "tests": [
+          {
+            "answer": "The point has a small area, so the pressure on the board is large and it goes in easily. The head has a large area, so the pressure on the thumb is small and it does not hurt.",
+            "expect": 2
+          },
+          {
+            "answer": "The point has a small area so it has a big pressure.",
+            "expect": 1
+          },
+          {
+            "answer": "The point is sharp to go in and the head is flat to push on.",
+            "expect": 0
+          },
+          {
+            "answer": "The head has a small area so the pressure on the thumb is small.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -725,6 +971,78 @@
       "explanation": "Pressure increases with depth, so the deepest hole has the highest pressure pushing water out.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 400 270\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M120 20V250H240V20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"122\" y=\"40\" width=\"116\" height=\"208\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"180\" y=\"34\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">water surface</text><circle cx=\"240\" cy=\"90\" r=\"4\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"255\" y=\"94\" font-size=\"13\" fill=\"currentColor\" font-weight=\"bold\">A</text><circle cx=\"240\" cy=\"150\" r=\"4\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"255\" y=\"154\" font-size=\"13\" fill=\"currentColor\" font-weight=\"bold\">B</text><circle cx=\"240\" cy=\"210\" r=\"4\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"255\" y=\"214\" font-size=\"13\" fill=\"currentColor\" font-weight=\"bold\">C</text><line x1=\"80\" y1=\"250\" x2=\"320\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "The lowest hole is at the greatest depth",
+            "hint": "Compare the position of hole C with the others.",
+            "any": [
+              [
+                "c|it|hole|lowest",
+                "deep*|depth|lowest|bottom|lower down|further down"
+              ]
+            ]
+          },
+          {
+            "text": "So there is a greater height (weight) of water above it and the pressure is greater (p = hρg)",
+            "hint": "Say what is different about the pressure at hole C.",
+            "any": [
+              [
+                "pressure",
+                "greater|bigger|larger|more|higher|increas*"
+              ],
+              [
+                "more|greater|higher|bigger|larger|most|greatest|highest",
+                "pressure"
+              ],
+              [
+                "more|greater|taller",
+                "water|height",
+                "above"
+              ]
+            ],
+            "reject": [
+              [
+                "pressure",
+                "less|lower|smaller|same|equal"
+              ]
+            ]
+          },
+          {
+            "text": "So the water is pushed out with a greater force/speed and travels further",
+            "hint": "Say how the pressure affects the water leaving the hole.",
+            "any": [
+              [
+                "force|speed|faster|velocity|harder",
+                "greater|bigger|larger|more|higher|faster|harder|greatest"
+              ],
+              [
+                "pushed out|forced out|leaves",
+                "faster|harder|more quickly"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Hole C is the lowest, so it is at the greatest depth. There is a greater height of water above it, so the pressure is greater (p = hρg). So the water is pushed out with a greater force and speed, and travels further.",
+        "tests": [
+          {
+            "answer": "Hole C is the lowest, so it is at the greatest depth. There is a greater height of water above it, so the pressure is greater (p = hρg). So the water is pushed out with a greater force and speed, and travels further.",
+            "expect": 3
+          },
+          {
+            "answer": "Hole C is deepest so the pressure is greatest there.",
+            "expect": 2
+          },
+          {
+            "answer": "Because there is more water.",
+            "expect": 0
+          },
+          {
+            "answer": "Gravity pulls it down further.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -748,6 +1066,75 @@
       "explanation": "The deepest water has the greatest column of water above it and so the greatest pressure on the dam.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 440 250\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M200 30H240L300 220H200Z\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"50\" width=\"170\" height=\"170\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"30\" y1=\"50\" x2=\"200\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"115\" y=\"42\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">water surface</text><text x=\"250\" y=\"25\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">dam wall</text><line x1=\"20\" y1=\"220\" x2=\"420\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"115\" y=\"140\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">water</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Water pressure increases with depth (p = hρg)",
+            "hint": "How does water pressure change as you go deeper?",
+            "any": [
+              [
+                "pressure",
+                "greater|bigger|larger|more|higher|increas*",
+                "deep*|depth|lowest|bottom|lower down|further down"
+              ],
+              [
+                "pressure",
+                "greatest|highest|largest|biggest",
+                "deep*|depth|lowest|bottom|lower down|further down"
+              ],
+              [
+                "h rho g|h times rho times g"
+              ]
+            ],
+            "reject": [
+              [
+                "pressure",
+                "decreas*",
+                "deep*|depth|lowest|bottom|lower down|further down"
+              ]
+            ]
+          },
+          {
+            "text": "So the force on the wall is greatest at the bottom",
+            "hint": "Say where the force on the wall is largest.",
+            "any": [
+              [
+                "force|push*",
+                "greatest|largest|biggest|highest|greater|larger|bigger|more|most",
+                "bottom|lower|base|deep*"
+              ]
+            ]
+          },
+          {
+            "text": "The wall must be thicker/stronger there to withstand the larger force",
+            "hint": "Say why the wall needs to be thicker.",
+            "any": [
+              [
+                "withstand|resist|hold back|hold|support|stop*|prevent*|stronger|strong enough|not break|without breaking|collaps*|break*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Water pressure increases with depth (p = hρg). So the force on the wall is greatest at the bottom. The wall must be thicker and stronger there to withstand this larger force.",
+        "tests": [
+          {
+            "answer": "Water pressure increases with depth (p = hρg). So the force on the wall is greatest at the bottom. The wall must be thicker and stronger there to withstand this larger force.",
+            "expect": 3
+          },
+          {
+            "answer": "The pressure is greater at the bottom so it needs to be stronger.",
+            "expect": 2
+          },
+          {
+            "answer": "There is more water at the bottom.",
+            "expect": 0
+          },
+          {
+            "answer": "To make it stable.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -768,7 +1155,78 @@
         "1 mark: so the pressure (and force) on the bottom surface is greater than on the top",
         "1 mark: giving a resultant upward force (upthrust)"
       ],
-      "explanation": "Pressure increases with depth, so the upward push on the bottom exceeds the downward push on the top."
+      "explanation": "Pressure increases with depth, so the upward push on the bottom exceeds the downward push on the top.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The bottom surface of the object is deeper than the top surface",
+            "hint": "Compare the depths of the top and bottom of the object.",
+            "any": [
+              [
+                "bottom|lower|base",
+                "deeper|greater depth|further down|lower"
+              ],
+              [
+                "top",
+                "less deep|shallower|less depth"
+              ]
+            ]
+          },
+          {
+            "text": "So the pressure (and force) on the bottom surface is greater than on the top",
+            "hint": "Compare the pressures on the top and bottom.",
+            "any": [
+              {
+                "terms": [
+                  "pressure|force",
+                  "greater|bigger|larger|more|higher|increas*",
+                  "bottom|underneath|below|lower"
+                ],
+                "ordered": false
+              },
+              [
+                "bottom|underneath|lower",
+                "more|greater|higher|larger|bigger",
+                "pressure"
+              ]
+            ],
+            "reject": [
+              [
+                "greater pressure on the top|more pressure on the top|higher pressure on the top|pressure on the top is greater|pressure on the top is higher|pressure on the top is bigger|pressure on the top is larger|pressure is greater on the top|pressure is greater at the top|pressure is higher at the top"
+              ]
+            ]
+          },
+          {
+            "text": "Giving a resultant upward force (upthrust)",
+            "hint": "What is the overall effect of the forces on the object?",
+            "any": [
+              [
+                "resultant|net|overall|unbalanced",
+                "up*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The bottom surface of the object is deeper than the top surface. So the pressure, and the force, on the bottom surface is greater than on the top. This gives a resultant upward force, which is the upthrust.",
+        "tests": [
+          {
+            "answer": "The bottom surface of the object is deeper than the top surface. So the pressure, and the force, on the bottom surface is greater than on the top. This gives a resultant upward force, which is the upthrust.",
+            "expect": 3
+          },
+          {
+            "answer": "The pressure on the bottom is greater than the pressure on the top so there is an upward force.",
+            "expect": 1
+          },
+          {
+            "answer": "Water pushes it up.",
+            "expect": 0
+          },
+          {
+            "answer": "The object is less dense than water so it floats.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-pressure-in-fluids-q28",
@@ -789,7 +1247,124 @@
         "Level 2 (3 to 4 marks): both examples explained using force and area to compare pressure.",
         "Level 1 (1 to 2 marks): one example explained, or both described without a clear link to area."
       ],
-      "explanation": "Pressure depends on both force and area. A huge force on a large area can give a small pressure, while a small force on a tiny area can give a very large pressure."
+      "explanation": "Pressure depends on both force and area. A huge force on a large area can give a small pressure, while a small force on a tiny area can give a very large pressure.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Pressure = force ÷ area (p = F/A)",
+            "hint": "Quote the equation for pressure.",
+            "any": [
+              {
+                "terms": [
+                  "pressure|p",
+                  "force|f|weight",
+                  "divided by|over|per",
+                  "area|a"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "The tractor is very heavy (large weight/force)",
+            "hint": "What do you know about the tractor's weight?",
+            "any": [
+              [
+                "tractor",
+                "heavy|weight|force|mass"
+              ]
+            ]
+          },
+          {
+            "text": "Wide tyres give a large area in contact with the ground",
+            "hint": "What do the wide tyres change?",
+            "any": [
+              [
+                "tyre*|tire|tires|wide",
+                "large|big|greater|bigger|larger|more|increas*",
+                "area"
+              ]
+            ]
+          },
+          {
+            "text": "So the pressure on the soft ground is reduced, so the tractor does not sink",
+            "hint": "What happens to the pressure on the ground?",
+            "any": [
+              [
+                "pressure",
+                "smaller|less|lower|reduc*|decreas*|small|low|spread"
+              ],
+              [
+                "sink|sinking|stuck"
+              ]
+            ]
+          },
+          {
+            "text": "A stiletto heel has a very small area",
+            "hint": "Describe the heel's area.",
+            "any": [
+              [
+                "heel|stiletto",
+                "small|tiny|smaller|little",
+                "area"
+              ]
+            ]
+          },
+          {
+            "text": "Even a moderate weight on a tiny area gives a very large pressure, which can dent the floor",
+            "hint": "What does the small area do to the pressure on the floor?",
+            "any": [
+              [
+                "pressure",
+                "large|high|big|great|huge|greater|higher|bigger|larger|increas*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Pressure = force ÷ area. The tractor is very heavy, so it has a large weight. Its wide tyres give a large area in contact with the ground, so the pressure on the soft ground is reduced and the tractor does not sink. A stiletto heel has a very small area. So even a moderate weight on this tiny area gives a very large pressure, which can dent the wooden floor.",
+        "tests": [
+          {
+            "answer": "Pressure = force ÷ area. The tractor is very heavy, so it has a large weight. Its wide tyres give a large area in contact with the ground, so the pressure on the soft ground is reduced and the tractor does not sink. A stiletto heel has a very small area. So even a moderate weight on this tiny area gives a very large pressure, which can dent the wooden floor.",
+            "expect": 4
+          },
+          {
+            "answer": "The tractor tyres have a large area so the pressure is low. The heel has a small area so the pressure is high.",
+            "expect": 4
+          },
+          {
+            "answer": "The tractor is heavy so it needs big tyres.",
+            "expect": 1
+          },
+          {
+            "answer": "The heels are sharp and the tyres are big.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-pressure-in-fluids-q29",
@@ -814,7 +1389,181 @@
         "Level 2 (3 to 4 marks): explains upthrust or compares weight and upthrust with some reference to density.",
         "Level 1 (1 to 2 marks): simple statements, e.g. less dense objects float."
       ],
-      "explanation": "Floating depends on whether upthrust, which comes from the pressure difference between top and bottom, can balance the weight. That happens when the object is less dense than the liquid."
+      "explanation": "Floating depends on whether upthrust, which comes from the pressure difference between top and bottom, can balance the weight. That happens when the object is less dense than the liquid.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Pressure in a liquid increases with depth (p = hρg)",
+            "hint": "How does pressure in a liquid change with depth?",
+            "any": [
+              [
+                "pressure",
+                "greater|bigger|larger|more|higher|increas*",
+                "deep*|depth|lowest|bottom|lower down|further down"
+              ],
+              [
+                "h rho g|h times rho times g"
+              ]
+            ]
+          },
+          {
+            "text": "A submerged object has a greater pressure on its bottom surface than its top surface",
+            "hint": "Compare the pressure on the top and bottom of the object.",
+            "any": [
+              [
+                "pressure|force",
+                "greater|bigger|larger|more|higher|increas*",
+                "bottom|underneath|lower surface"
+              ],
+              [
+                "bottom|underneath|lower surface",
+                "more|greater|higher|larger|bigger",
+                "pressure"
+              ]
+            ]
+          },
+          {
+            "text": "This gives a resultant upward force: upthrust",
+            "hint": "What does the pressure difference produce?",
+            "any": [
+              [
+                "resultant|net|overall|unbalanced",
+                "up*"
+              ],
+              [
+                "upthrust",
+                "pressure"
+              ]
+            ]
+          },
+          {
+            "text": "The upthrust equals the weight of water displaced",
+            "hint": "What is the upthrust equal to?",
+            "any": [
+              [
+                "upthrust|it",
+                "weight",
+                "displac*"
+              ]
+            ]
+          },
+          {
+            "text": "If weight is greater than the maximum upthrust the object sinks",
+            "hint": "When does an object sink?",
+            "any": [
+              {
+                "terms": [
+                  "weight",
+                  "greater|bigger|larger|more",
+                  "upthrust"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "upthrust",
+                  "less|smaller|lower",
+                  "weight"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "An object floats when upthrust equals weight",
+            "hint": "When does an object float?",
+            "any": [
+              [
+                "upthrust|weight",
+                "equal*|same|balance*"
+              ]
+            ]
+          },
+          {
+            "text": "An object less dense than water floats",
+            "hint": "Link floating to density.",
+            "any": [
+              [
+                "less dense|lower density|smaller density|density less|density is less|density lower|density is lower",
+                "float*"
+              ]
+            ],
+            "reject": [
+              [
+                "less dense",
+                "sink*"
+              ]
+            ]
+          },
+          {
+            "text": "An object denser than water cannot displace enough water, so it sinks",
+            "hint": "Link sinking to density.",
+            "any": [
+              [
+                "denser|more dense|greater density|higher density|density greater|density is greater|density higher|density is higher",
+                "sink*"
+              ]
+            ],
+            "reject": [
+              [
+                "more dense|denser",
+                "float*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Pressure in a liquid increases with depth (p = hρg). So a submerged object has a greater pressure on its bottom surface than on its top surface. This gives a resultant upward force, called upthrust. The upthrust equals the weight of water displaced. If the weight is greater than the upthrust when the object is fully submerged, the object sinks. An object floats when the upthrust equals its weight. An object that is less dense than water floats because it displaces its own weight of water before it is fully under. An object that is denser than water cannot displace enough water, so it sinks.",
+        "tests": [
+          {
+            "answer": "Pressure in a liquid increases with depth (p = hρg). So a submerged object has a greater pressure on its bottom surface than on its top surface. This gives a resultant upward force, called upthrust. The upthrust equals the weight of water displaced. If the weight is greater than the upthrust when the object is fully submerged, the object sinks. An object floats when the upthrust equals its weight. An object that is less dense than water floats because it displaces its own weight of water before it is fully under. An object that is denser than water cannot displace enough water, so it sinks.",
+            "expect": 6
+          },
+          {
+            "answer": "Objects that are less dense than water float. Objects that are denser than water sink.",
+            "expect": 2
+          },
+          {
+            "answer": "Pressure increases with depth so there is a greater pressure on the bottom of the object. This gives a resultant upward force called upthrust. If the upthrust equals the weight the object floats.",
+            "expect": 4
+          },
+          {
+            "answer": "Heavy things sink and light things float.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

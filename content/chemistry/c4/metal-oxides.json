@@ -544,7 +544,45 @@
       "markScheme": [
         "1 mark: (a reaction in which a substance) gains oxygen"
       ],
-      "explanation": "Oxidation is the gain of oxygen. Simply saying 'reacting with oxygen' is weaker; the key idea is gaining oxygen."
+      "explanation": "Oxidation is the gain of oxygen. Simply saying 'reacting with oxygen' is weaker; the key idea is gaining oxygen.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(a reaction in which a substance) gains oxygen",
+            "hint": "Is oxygen gained or lost?",
+            "any": [
+              [
+                "gain*|gained|add*|combin*|accept*",
+                "oxygen"
+              ]
+            ],
+            "reject": [
+              [
+                "loss of oxygen|lose* oxygen|lost oxygen|gain* electron*|loss of electron*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Oxidation is a reaction in which a substance gains oxygen.",
+        "tests": [
+          {
+            "answer": "Gain of oxygen",
+            "expect": 1
+          },
+          {
+            "answer": "When oxygen is added to a substance",
+            "expect": 1
+          },
+          {
+            "answer": "Loss of oxygen",
+            "expect": 0
+          },
+          {
+            "answer": "Losing electrons",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-metal-oxides-q17",
@@ -560,7 +598,40 @@
       "markScheme": [
         "1 mark: copper + oxygen → copper oxide"
       ],
-      "explanation": "The copper reacts with oxygen from the air to form black copper oxide."
+      "explanation": "The copper reacts with oxygen from the air to form black copper oxide.",
+      "rubric": {
+        "points": [
+          {
+            "text": "copper + oxygen → copper oxide",
+            "hint": "Write the reactants and the product.",
+            "any": [
+              {
+                "terms": [
+                  "copper",
+                  "oxygen|o2|o₂",
+                  "copper oxide|copper ii oxide|cuo"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "copper + oxygen → copper oxide",
+        "tests": [
+          {
+            "answer": "copper + oxygen → copper oxide",
+            "expect": 1
+          },
+          {
+            "answer": "copper → copper oxide",
+            "expect": 0
+          },
+          {
+            "answer": "copper + air → black stuff",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-metal-oxides-q18",
@@ -576,7 +647,51 @@
       "markScheme": [
         "1 mark: 4Na(s) + O₂(g) → 2Na₂O(s)"
       ],
-      "explanation": "O₂ has two oxygen atoms, so 2Na₂O are needed. 2Na₂O contains 4 sodium atoms, so 4Na are needed on the left."
+      "explanation": "O₂ has two oxygen atoms, so 2Na₂O are needed. 2Na₂O contains 4 sodium atoms, so 4Na are needed on the left.",
+      "rubric": {
+        "points": [
+          {
+            "text": "4Na(s) + O₂(g) → 2Na₂O(s)",
+            "hint": "Balance the oxygen first, then the sodium.",
+            "any": [
+              {
+                "terms": [
+                  "4na|4 na",
+                  "o2|o₂",
+                  "2na2o|2 na2o|2na₂o|2 na₂o"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "4",
+                  "2"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "4Na(s) + O₂(g) → 2Na₂O(s)",
+        "tests": [
+          {
+            "answer": "4Na + O₂ → 2Na₂O",
+            "expect": 1
+          },
+          {
+            "answer": "4 and 2",
+            "expect": 1
+          },
+          {
+            "answer": "2Na + O₂ → 2Na₂O",
+            "expect": 0
+          },
+          {
+            "answer": "2 and 4",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-metal-oxides-q19",
@@ -593,7 +708,56 @@
         "1 mark: carbon is oxidised (gains oxygen)",
         "1 mark: zinc oxide is reduced (loses oxygen)"
       ],
-      "explanation": "Carbon becomes carbon monoxide, gaining oxygen. Zinc oxide becomes zinc, losing oxygen."
+      "explanation": "Carbon becomes carbon monoxide, gaining oxygen. Zinc oxide becomes zinc, losing oxygen.",
+      "rubric": {
+        "points": [
+          {
+            "text": "carbon is oxidised (gains oxygen)",
+            "hint": "Which substance gains oxygen?",
+            "any": [
+              [
+                "carbon",
+                "oxidi*|gain* oxygen|gains oxygen|gained oxygen"
+              ]
+            ],
+            "reject": [
+              [
+                "carbon is reduced|carbon reduced|zinc oxide is oxidised|carbon loses oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "zinc oxide is reduced (loses oxygen)",
+            "hint": "Which substance loses oxygen?",
+            "any": [
+              [
+                "zinc oxide|zno",
+                "reduc*|lose* oxygen|loses oxygen|lost oxygen"
+              ]
+            ],
+            "reject": [
+              [
+                "zinc oxide is oxidised|carbon is reduced|zinc oxide gains oxygen"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Carbon is oxidised because it gains oxygen. Zinc oxide is reduced because it loses oxygen.",
+        "tests": [
+          {
+            "answer": "Carbon is oxidised. Zinc oxide is reduced.",
+            "expect": 2
+          },
+          {
+            "answer": "Carbon is oxidised. Zinc is made.",
+            "expect": 1
+          },
+          {
+            "answer": "Carbon is reduced and zinc oxide is oxidised.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-metal-oxides-q20",
@@ -613,7 +777,60 @@
         "1 mark: copper oxide loses oxygen so it is reduced",
         "1 mark: hydrogen gains oxygen so it is oxidised (both happen in the same reaction)"
       ],
-      "explanation": "Redox means reduction and oxidation happening together. The oxygen moves from the copper oxide to the hydrogen."
+      "explanation": "Redox means reduction and oxidation happening together. The oxygen moves from the copper oxide to the hydrogen.",
+      "rubric": {
+        "points": [
+          {
+            "text": "copper oxide loses oxygen so it is reduced",
+            "hint": "What happens to the copper oxide?",
+            "any": [
+              [
+                "copper oxide|copper ii oxide|cuo",
+                "reduc*|lose* oxygen|loses its oxygen|lost oxygen|oxygen is removed|oxygen removed"
+              ]
+            ],
+            "reject": [
+              [
+                "copper oxide is oxidised|copper oxide gains oxygen|hydrogen is reduced"
+              ]
+            ]
+          },
+          {
+            "text": "hydrogen gains oxygen so it is oxidised (both happen in the same reaction)",
+            "hint": "What happens to the hydrogen?",
+            "any": [
+              [
+                "hydrogen|h2|h₂",
+                "oxidi*|gain* oxygen|gains oxygen|gained oxygen"
+              ]
+            ],
+            "reject": [
+              [
+                "hydrogen is reduced|hydrogen loses oxygen|copper oxide is oxidised"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Copper oxide loses oxygen, so it is reduced. Hydrogen gains oxygen, so it is oxidised. Both reduction and oxidation happen in the same reaction, so it is a redox reaction.",
+        "tests": [
+          {
+            "answer": "Copper oxide loses oxygen so is reduced. Hydrogen gains oxygen so is oxidised.",
+            "expect": 2
+          },
+          {
+            "answer": "Copper oxide is reduced.",
+            "expect": 1
+          },
+          {
+            "answer": "Copper oxide is oxidised and hydrogen is reduced.",
+            "expect": 0
+          },
+          {
+            "answer": "It makes water.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-metal-oxides-q21",
@@ -635,7 +852,50 @@
         "1 mark: lifting the lid lets air / oxygen in so the magnesium can react",
         "1 mark: keeping the lid mostly on stops (white) magnesium oxide smoke escaping, which would make the final mass too low"
       ],
-      "explanation": "The magnesium needs oxygen to react, but some product forms as a fine white smoke. If that escaped, the mass of product measured would be too low."
+      "explanation": "The magnesium needs oxygen to react, but some product forms as a fine white smoke. If that escaped, the mass of product measured would be too low.",
+      "rubric": {
+        "points": [
+          {
+            "text": "lifting the lid lets air / oxygen in so the magnesium can react",
+            "hint": "What does the magnesium need to react?",
+            "any": [
+              [
+                "air|oxygen",
+                "in|enter*|reach*|react*|supply|get to|get into|inside"
+              ]
+            ]
+          },
+          {
+            "text": "keeping the lid mostly on stops (white) magnesium oxide smoke escaping, which would make the final mass too low",
+            "hint": "What could be lost if the lid were removed?",
+            "any": [
+              [
+                "magnesium oxide|smoke|product|white powder|powder|solid|fumes",
+                "escap*|lost|loss|leav*|getting out|get out|blow* away|blew away"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Lifting the lid lets air in, so oxygen can reach the magnesium and react. Keeping the lid mostly on stops the white magnesium oxide smoke escaping, which would make the final mass too low.",
+        "tests": [
+          {
+            "answer": "To let oxygen in. To stop magnesium oxide escaping.",
+            "expect": 2
+          },
+          {
+            "answer": "To let air in.",
+            "expect": 1
+          },
+          {
+            "answer": "To stop it getting too hot.",
+            "expect": 0
+          },
+          {
+            "answer": "To let the magnesium escape.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-metal-oxides-q22",
@@ -652,7 +912,58 @@
         "1 mark: correct formulae and balancing: 4Al + 3O₂ → 2Al₂O₃",
         "1 mark: correct state symbols (s), (g), (s)"
       ],
-      "explanation": "Al₂O₃ has 3 oxygen atoms, and O₂ has 2, so the lowest common multiple is 6: 3O₂ and 2Al₂O₃. 2Al₂O₃ has 4 aluminium atoms, so 4Al."
+      "explanation": "Al₂O₃ has 3 oxygen atoms, and O₂ has 2, so the lowest common multiple is 6: 3O₂ and 2Al₂O₃. 2Al₂O₃ has 4 aluminium atoms, so 4Al.",
+      "rubric": {
+        "points": [
+          {
+            "text": "correct formulae and balancing: 4Al + 3O₂ → 2Al₂O₃",
+            "hint": "Balance the oxygen atoms first.",
+            "any": [
+              {
+                "terms": [
+                  "4al|4 al",
+                  "3o2|3 o2|3o₂|3 o₂",
+                  "2al2o3|2 al2o3|2al₂o₃|2 al₂o₃"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "correct state symbols (s), (g), (s)",
+            "hint": "Add a state symbol after each formula.",
+            "any": [
+              {
+                "terms": [
+                  "al s|4al s|4 al s|2al s|2 al s",
+                  "o2 g|o₂ g|3o2 g|3 o2 g|3o₂ g|3 o₂ g",
+                  "al2o3 s|al₂o₃ s|2al2o3 s|2 al2o3 s|2al₂o₃ s|2 al₂o₃ s"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "4Al(s) + 3O₂(g) → 2Al₂O₃(s)",
+        "tests": [
+          {
+            "answer": "4Al(s) + 3O2(g) → 2Al2O3(s)",
+            "expect": 2
+          },
+          {
+            "answer": "4Al + 3O₂ → 2Al₂O₃",
+            "expect": 1
+          },
+          {
+            "answer": "2Al(s) + O₂(g) → Al₂O₃(s)",
+            "expect": 1
+          },
+          {
+            "answer": "Al + O2 → Al2O3",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-metal-oxides-q23",
@@ -672,7 +983,59 @@
         "1 mark: some magnesium oxide (smoke) escaped from the crucible",
         "1 mark: not all the magnesium reacted / not heated to constant mass / not enough oxygen let in"
       ],
-      "explanation": "Lost product lowers the final mass directly. If some magnesium has not reacted, less oxygen has been added, so the mass increase is smaller than it should be. Heating until the mass stops changing ensures the reaction is complete."
+      "explanation": "Lost product lowers the final mass directly. If some magnesium has not reacted, less oxygen has been added, so the mass increase is smaller than it should be. Heating until the mass stops changing ensures the reaction is complete.",
+      "rubric": {
+        "points": [
+          {
+            "text": "some magnesium oxide (smoke) escaped from the crucible",
+            "hint": "Could some of the product have been lost?",
+            "any": [
+              [
+                "magnesium oxide|smoke|product|powder|solid|fumes",
+                "escap*|lost|loss|leav*|blew|blow*|got out"
+              ],
+              [
+                "lid",
+                "removed|off|taken off|open*|lifted too"
+              ]
+            ]
+          },
+          {
+            "text": "not all the magnesium reacted / not heated to constant mass / not enough oxygen let in",
+            "hint": "Did the reaction finish?",
+            "any": [
+              [
+                "not|didnt|incomplete*|unreacted|some",
+                "react*|burn*|combust*"
+              ],
+              [
+                "not|didnt|insufficient",
+                "heated|heat|long enough|constant mass"
+              ],
+              [
+                "not enough|insufficient|too little|lack of",
+                "oxygen|air"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Some magnesium oxide smoke escaped from the crucible. Not all the magnesium reacted.",
+        "tests": [
+          {
+            "answer": "Some magnesium oxide smoke escaped. Not all of the magnesium reacted.",
+            "expect": 2
+          },
+          {
+            "answer": "Some smoke escaped. Human error.",
+            "expect": 1
+          },
+          {
+            "answer": "Human error. The scale was wrong.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-metal-oxides-q24",
@@ -689,7 +1052,54 @@
         "1 mark: copper oxide",
         "1 mark: oxidised (because it has gained oxygen)"
       ],
-      "explanation": "Copper reacts with oxygen in the air to form black copper oxide. Gaining oxygen is oxidation."
+      "explanation": "Copper reacts with oxygen in the air to form black copper oxide. Gaining oxygen is oxidation.",
+      "rubric": {
+        "points": [
+          {
+            "text": "copper oxide",
+            "hint": "Name the compound formed when copper reacts with oxygen.",
+            "any": [
+              [
+                "copper oxide|copper ii oxide|cuo"
+              ]
+            ],
+            "reject": [
+              [
+                "copper carbonate|carbon"
+              ]
+            ]
+          },
+          {
+            "text": "oxidised (because it has gained oxygen)",
+            "hint": "Has the copper gained or lost oxygen?",
+            "any": [
+              [
+                "oxidi*"
+              ]
+            ],
+            "reject": [
+              [
+                "reduced|reduction"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Copper oxide. The copper has been oxidised because it has gained oxygen.",
+        "tests": [
+          {
+            "answer": "Copper oxide, oxidised",
+            "expect": 2
+          },
+          {
+            "answer": "Copper oxide, reduced",
+            "expect": 1
+          },
+          {
+            "answer": "Carbon, reduced",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-metal-oxides-q25",
@@ -706,7 +1116,129 @@
         "Level 2 (3 to 4 marks): a clear, logically ordered method including weighing before and after, heating with the lid lifted occasionally, and comparing masses.",
         "Level 1 (1 to 2 marks): some relevant steps, such as heating magnesium and weighing, but the method is incomplete or in an unclear order."
       ],
-      "explanation": "The key is measuring the mass of magnesium and of the product in the same crucible, while letting oxygen in but not letting the product escape. Heating to constant mass shows the reaction is complete."
+      "explanation": "The key is measuring the mass of magnesium and of the product in the same crucible, while letting oxygen in but not letting the product escape. Heating to constant mass shows the reaction is complete.",
+      "rubric": {
+        "points": [
+          {
+            "text": "weigh an empty crucible and lid",
+            "hint": "What do you weigh first?",
+            "any": [
+              [
+                "weigh*|mass|balance",
+                "crucible|empty|lid"
+              ]
+            ]
+          },
+          {
+            "text": "add a coiled piece of magnesium ribbon and reweigh",
+            "hint": "What do you weigh next?",
+            "any": [
+              [
+                "magnesium|ribbon",
+                "weigh*|mass|reweigh*|balance"
+              ]
+            ]
+          },
+          {
+            "text": "heat strongly on a pipe-clay triangle on a tripod using a Bunsen burner",
+            "hint": "How do you heat it?",
+            "any": [
+              [
+                "heat*",
+                "strong*|bunsen|tripod|pipe clay|pipe-clay|triangle"
+              ]
+            ]
+          },
+          {
+            "text": "lift the lid occasionally to let air in",
+            "hint": "How does oxygen get in?",
+            "any": [
+              [
+                "lift*|raise*|open*",
+                "lid"
+              ]
+            ]
+          },
+          {
+            "text": "keep the lid mostly on to stop magnesium oxide escaping",
+            "hint": "What must not be lost?",
+            "any": [
+              [
+                "magnesium oxide|smoke|product|powder|fumes",
+                "escap*|lost|loss|leav*"
+              ]
+            ]
+          },
+          {
+            "text": "allow to cool and reweigh",
+            "hint": "What do you do at the end?",
+            "any": [
+              [
+                "cool*|after heating|after it has reacted|at the end|when it has finished|afterwards|when it stops",
+                "weigh*|reweigh*|mass"
+              ]
+            ]
+          },
+          {
+            "text": "reheat and reweigh until the mass is constant",
+            "hint": "How do you know the reaction is complete?",
+            "any": [
+              [
+                "constant mass|mass is constant|mass stops changing|no further change|same mass|stops glowing|no more change|mass does not change|mass doesnt change"
+              ]
+            ]
+          },
+          {
+            "text": "compare mass of product with mass of magnesium",
+            "hint": "How do you show the mass has increased?",
+            "any": [
+              [
+                "compar*|subtract*|difference|increase*|heavier|more than|greater",
+                "mass|weigh*|magnesium"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "requires": [
+              2,
+              4,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "method": true,
+        "modelAnswer": "Weigh an empty crucible and lid. Add a coiled piece of magnesium ribbon and reweigh. Heat strongly on a pipe-clay triangle using a Bunsen burner, lifting the lid occasionally to let air in but keeping it mostly on so that magnesium oxide does not escape. When the magnesium stops glowing, allow it to cool and reweigh. Reheat and reweigh until the mass is constant. Compare the mass of the product with the mass of magnesium to show the mass has increased.",
+        "tests": [
+          {
+            "answer": "Weigh the crucible and lid, add magnesium and weigh again. Heat strongly with a Bunsen burner, lifting the lid sometimes. Let it cool and then weigh it. The mass will have increased compared with the magnesium.",
+            "expect": 4
+          },
+          {
+            "answer": "Heat the magnesium in the crucible with a Bunsen burner and weigh it.",
+            "expect": 2
+          },
+          {
+            "answer": "Burn the magnesium.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-metal-oxides-q26",
@@ -721,7 +1253,174 @@
         "Level 2 (3 to 4 marks): both stages described with some correct use of oxidation and reduction, or one stage fully explained with an equation.",
         "Level 1 (1 to 2 marks): simple statements such as copper reacts with oxygen or copper oxide forms, with little use of oxidation and reduction."
       ],
-      "explanation": "Follow the oxygen: in stage 1 oxygen goes onto copper (oxidation); in stage 2 the oxygen is removed from copper oxide by carbon (reduction of copper oxide, oxidation of carbon)."
+      "explanation": "Follow the oxygen: in stage 1 oxygen goes onto copper (oxidation); in stage 2 the oxygen is removed from copper oxide by carbon (reduction of copper oxide, oxidation of carbon).",
+      "rubric": {
+        "points": [
+          {
+            "text": "stage 1: copper reacts with oxygen from the air; the black solid is copper oxide",
+            "hint": "What is the black solid?",
+            "any": [
+              {
+                "terms": [
+                  "copper",
+                  "react*|combin*|join*",
+                  "oxygen"
+                ],
+                "ordered": true
+              },
+              [
+                "black",
+                "copper oxide|copper ii oxide|cuo"
+              ]
+            ]
+          },
+          {
+            "text": "2Cu(s) + O₂(g) → 2CuO(s)",
+            "hint": "Write the equation for stage 1.",
+            "any": [
+              {
+                "terms": [
+                  "2cu|2 cu",
+                  "o2|o₂",
+                  "2cuo|2 cuo"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "copper gains oxygen so copper is oxidised",
+            "hint": "What happens to the copper in stage 1?",
+            "any": [
+              [
+                "copper is oxidi*|copper has been oxidi*|copper was oxidi*|copper gets oxidi*|copper gain* oxygen|copper has gained oxygen|copper atoms gain oxygen|oxidation of copper|copper oxidi*|copper becomes oxidi*|copper is being oxidi*|cu is oxidi*"
+              ]
+            ],
+            "reject": [
+              [
+                "copper is reduced|copper loses oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "2CuO(s) + C(s) → 2Cu(s) + CO₂(g)",
+            "hint": "Write the equation for stage 2.",
+            "any": [
+              {
+                "terms": [
+                  "2cuo|2 cuo",
+                  "c",
+                  "2cu|2 cu",
+                  "co2|co₂"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "copper oxide loses oxygen so it is reduced",
+            "hint": "What happens to the copper oxide in stage 2?",
+            "any": [
+              [
+                "copper oxide|copper ii oxide|cuo",
+                "reduc*|lose*|lost"
+              ]
+            ],
+            "reject": [
+              [
+                "copper oxide is oxidised|copper oxide gains oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "carbon gains oxygen so it is oxidised to carbon dioxide",
+            "hint": "What happens to the carbon in stage 2?",
+            "any": [
+              [
+                "carbon is oxidi*|carbon has been oxidi*|carbon was oxidi*|carbon gets oxidi*|carbon gain* oxygen|carbon has gained oxygen|oxidation of carbon|carbon oxidi*|carbon becomes oxidi*|carbon is being oxidi*"
+              ]
+            ],
+            "reject": [
+              [
+                "carbon is reduced|carbon loses oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "stage 2 is a redox reaction because oxidation and reduction happen together",
+            "hint": "Link oxidation and reduction in stage 2.",
+            "any": [
+              [
+                "redox"
+              ],
+              [
+                "oxidation and reduction|reduction and oxidation",
+                "same time|together|both|same reaction"
+              ]
+            ]
+          },
+          {
+            "text": "the mass of solid falls in stage 2 because carbon dioxide gas escapes",
+            "hint": "What happens to the carbon dioxide?",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂|gas",
+                "escap*|leaves|lost|given off|into the air"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "In stage 1 copper reacts with oxygen from the air to form black copper oxide: 2Cu(s) + O₂(g) → 2CuO(s). Copper gains oxygen, so copper is oxidised. In stage 2 copper oxide reacts with carbon: 2CuO(s) + C(s) → 2Cu(s) + CO₂(g). Copper oxide loses oxygen, so it is reduced, and carbon gains oxygen, so carbon is oxidised to carbon dioxide. Stage 2 is a redox reaction because oxidation and reduction happen together. The mass of solid falls in stage 2 because carbon dioxide gas escapes.",
+        "tests": [
+          {
+            "answer": "Stage 1: 2Cu + O₂ → 2CuO, so copper is oxidised because it gains oxygen. Stage 2: 2CuO + C → 2Cu + CO₂, so copper oxide is reduced because it loses oxygen and carbon is oxidised.",
+            "expect": 6
+          },
+          {
+            "answer": "Copper reacts with oxygen to make copper oxide, so copper is oxidised. Then copper oxide is reduced by carbon.",
+            "expect": 3
+          },
+          {
+            "answer": "The copper goes black and then goes pink again.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-metal-oxides-q27",
@@ -754,7 +1453,143 @@
         "Level 2 (3 to 4 marks): uses the data for both substances, explains the gain in mass for magnesium in terms of oxygen being added, and explains the apparent loss for wood in terms of gases escaping, reaching a conclusion.",
         "Level 1 (1 to 2 marks): states that magnesium gains mass and/or wood loses mass, with limited explanation."
       ],
-      "explanation": "Burning is oxidation. Whether the solid gets heavier or lighter depends on whether the products stay as solids (metal oxides) or escape as gases (carbon dioxide and water from wood)."
+      "explanation": "Burning is oxidation. Whether the solid gets heavier or lighter depends on whether the products stay as solids (metal oxides) or escape as gases (carbon dioxide and water from wood).",
+      "rubric": {
+        "points": [
+          {
+            "text": "the statement is not correct for magnesium: the solid gains mass",
+            "hint": "What happened to the mass of magnesium?",
+            "any": [
+              [
+                "magnesium",
+                "gain*|increas*|heavier|more mass|went up|goes up|got heavier"
+              ]
+            ],
+            "reject": [
+              [
+                "magnesium lost mass|magnesium got lighter|magnesium decreased"
+              ]
+            ]
+          },
+          {
+            "text": "the magnesium solid gained 0.40 g",
+            "hint": "Use the magnesium data.",
+            "any": [
+              [
+                "0.4|0.40|0.4g|0.40g"
+              ]
+            ]
+          },
+          {
+            "text": "wood loses mass (0.95 g lost)",
+            "hint": "Use the wood data.",
+            "any": [
+              [
+                "0.95|0.95g"
+              ],
+              [
+                "wood",
+                "lose*|lost|decreas*|lighter|less|went down|goes down"
+              ]
+            ]
+          },
+          {
+            "text": "magnesium is oxidised: oxygen atoms from the air combine with it",
+            "hint": "Where does the extra mass come from?",
+            "any": [
+              [
+                "oxygen",
+                "combin*|add*|gain*|join*|bond*|react*|oxidi*"
+              ]
+            ]
+          },
+          {
+            "text": "the product is a solid metal oxide so the added oxygen stays in the crucible",
+            "hint": "What state is the magnesium product?",
+            "any": [
+              [
+                "magnesium oxide|oxide|product",
+                "solid|stays|remains|crucible|left"
+              ]
+            ]
+          },
+          {
+            "text": "wood's main products are carbon dioxide and water vapour, which are gases that escape",
+            "hint": "What happens to the products of burning wood?",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂|water|gas*|smoke|steam",
+                "escap*|leave*|lost|given off|into the air"
+              ]
+            ]
+          },
+          {
+            "text": "mass is conserved in both reactions when all products and oxygen are included",
+            "hint": "Is mass really lost?",
+            "any": [
+              [
+                "mass",
+                "conserv*"
+              ],
+              [
+                "conservation of mass"
+              ]
+            ]
+          },
+          {
+            "text": "conclusion: the statement is only true for the solid left when gaseous products escape",
+            "hint": "Give a judgement on the statement.",
+            "any": [
+              [
+                "not always|incorrect|wrong|partly|partially|only true|not true|false|untrue|doesnt always|isnt always|not correct|disagree"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The statement is not always true. The magnesium gained 0.40 g because it is oxidised: oxygen atoms from the air combine with it, and the product, magnesium oxide, is a solid that stays in the crucible. The wood lost 0.95 g because its main products, carbon dioxide and water vapour, are gases that escape into the air. Mass is conserved in both reactions when all the products and the oxygen are included, so the statement is only true for the solid left behind when gases escape.",
+        "tests": [
+          {
+            "answer": "Her statement is wrong. Magnesium gained 0.40 g because oxygen combines with it to form solid magnesium oxide. The wood lost mass because carbon dioxide and water escape as gases.",
+            "expect": 4
+          },
+          {
+            "answer": "Magnesium gets heavier and wood gets lighter.",
+            "expect": 2
+          },
+          {
+            "answer": "Things get lighter when they burn.",
+            "expect": 0
+          },
+          {
+            "answer": "The statement is not always true because magnesium got heavier.",
+            "expect": 2
+          }
+        ]
+      }
     }
   ]
 }

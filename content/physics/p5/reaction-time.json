@@ -679,7 +679,43 @@
       "markScheme": [
         "1 mark: 0.2 s to 0.9 s"
       ],
-      "explanation": "This range is given in the AQA specification and should be learned."
+      "explanation": "This range is given in the AQA specification and should be learned.",
+      "rubric": {
+        "points": [
+          {
+            "text": "0.2 s to 0.9 s",
+            "hint": "Give the lower and upper values, with units.",
+            "any": [
+              {
+                "terms": [
+                  "0.2",
+                  "0.9"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "0.2 s to 0.9 s",
+        "tests": [
+          {
+            "answer": "0.2 s to 0.9 s",
+            "expect": 1
+          },
+          {
+            "answer": "between 0.2 and 0.9 seconds",
+            "expect": 1
+          },
+          {
+            "answer": "0.5 s to 2 s",
+            "expect": 0
+          },
+          {
+            "answer": "about 1 second",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-reaction-time-q20",
@@ -699,7 +735,67 @@
       "markScheme": [
         "1 mark each, any two: tiredness; alcohol; drugs (including some medicines); distractions (such as using a phone)"
       ],
-      "explanation": "These factors slow the brain's processing or reduce attention, so the driver responds later."
+      "explanation": "These factors slow the brain's processing or reduce attention, so the driver responds later.",
+      "rubric": {
+        "points": [
+          {
+            "text": "tiredness",
+            "hint": "Think about how the driver feels.",
+            "any": [
+              [
+                "tired*|fatigue*|sleep*|exhaust*|drowsy"
+              ]
+            ]
+          },
+          {
+            "text": "alcohol",
+            "hint": "Think about drinks.",
+            "any": [
+              [
+                "alcohol*|drink*|drunk|beer|wine"
+              ]
+            ]
+          },
+          {
+            "text": "drugs (including some medicines)",
+            "hint": "Think about substances taken.",
+            "any": [
+              [
+                "drug*|medicine*|medication*|cannabis"
+              ]
+            ]
+          },
+          {
+            "text": "distractions (such as using a phone)",
+            "hint": "Think about things that take attention away.",
+            "any": [
+              [
+                "distract*|phone*|texting|music|radio|talking|passenger*|sat nav"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Tiredness and drinking alcohol.",
+        "tests": [
+          {
+            "answer": "Tiredness and drinking alcohol.",
+            "expect": 2
+          },
+          {
+            "answer": "Being tired, using a mobile phone",
+            "expect": 2
+          },
+          {
+            "answer": "Wet roads, alcohol",
+            "expect": 1
+          },
+          {
+            "answer": "Speed, worn tyres, drugs",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-reaction-time-q21",
@@ -725,6 +821,66 @@
       "explanation": "A longer distance fallen means a longer reaction time. Repeating improves the reliability of the result.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 460 310\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"180\" y=\"20\" width=\"40\" height=\"260\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"196\" y=\"274\" font-size=\"12\" fill=\"currentColor\">0</text><text x=\"196\" y=\"234\" font-size=\"12\" fill=\"currentColor\">5</text><text x=\"196\" y=\"194\" font-size=\"12\" fill=\"currentColor\">10</text><text x=\"196\" y=\"154\" font-size=\"12\" fill=\"currentColor\">15</text><text x=\"196\" y=\"114\" font-size=\"12\" fill=\"currentColor\">20</text><text x=\"196\" y=\"74\" font-size=\"12\" fill=\"currentColor\">25</text><text x=\"196\" y=\"34\" font-size=\"12\" fill=\"currentColor\">30</text><path d=\"M180 270h12M180 262h6M180 254h6M180 246h6M180 238h6M180 230h12M180 222h6M180 214h6M180 206h6M180 198h6M180 190h12M180 182h6M180 174h6M180 166h6M180 158h6M180 150h12M180 142h6M180 134h6M180 126h6M180 118h6M180 110h12M180 102h6M180 94h6M180 86h6M180 78h6M180 70h12M180 62h6M180 54h6M180 46h6M180 38h6M180 30h12\" stroke=\"currentColor\" stroke-width=\"1\" fill=\"none\"/><ellipse cx=\"200\" cy=\"18\" rx=\"30\" ry=\"10\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\"/><text x=\"240\" y=\"22\" font-size=\"12\" fill=\"currentColor\">partner holds the top of the ruler</text><ellipse cx=\"165\" cy=\"275\" rx=\"12\" ry=\"7\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\"/><ellipse cx=\"235\" cy=\"275\" rx=\"12\" ry=\"7\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\"/><text x=\"250\" y=\"280\" font-size=\"12\" fill=\"currentColor\">catcher's thumb and finger</text><text x=\"250\" y=\"296\" font-size=\"12\" fill=\"currentColor\">level with the zero mark</text><text x=\"150\" y=\"150\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">scale in cm</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Partner holds ruler vertically with the zero mark level with the catcher's open thumb and finger",
+            "hint": "Describe the starting position of the ruler.",
+            "any": [
+              [
+                "zero|0|bottom|end",
+                "level|between|line* up|at|in line|lined up",
+                "finger*|thumb*|hand"
+              ]
+            ]
+          },
+          {
+            "text": "Partner releases the ruler without warning and the catcher catches it; read the distance fallen at the fingers",
+            "hint": "Describe the drop and what is measured.",
+            "any": [
+              [
+                "read|record|measure*|note",
+                "distance|cm|mark|where|value|reading|length"
+              ],
+              [
+                "without warning|no warning|unexpected*|randomly|random time|not told"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat several times, calculate a mean and convert distance to time using a table or graph",
+            "hint": "Say how the reading is turned into a reliable reaction time.",
+            "any": [
+              [
+                "convert*|table|chart|graph|equation|formula|calculate the time|work out the time"
+              ],
+              [
+                "repeat*",
+                "mean|average"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A partner holds the ruler vertically with the zero mark level with the catcher's open thumb and finger. The partner releases the ruler without warning and the catcher catches it as quickly as possible, then you read the distance fallen at the top of the fingers. Repeat several times, calculate a mean distance and convert it to a time using a conversion table.",
+        "tests": [
+          {
+            "answer": "A partner holds the ruler vertically with the zero mark level with the catcher's open thumb and finger. The partner releases the ruler without warning and the catcher catches it as quickly as possible, then you read the distance fallen at the top of the fingers. Repeat several times, calculate a mean distance and convert it to a time using a conversion table.",
+            "expect": 3
+          },
+          {
+            "answer": "Drop the ruler and catch it. Read off the distance.",
+            "expect": 1
+          },
+          {
+            "answer": "Catch the ruler as fast as you can.",
+            "expect": 0
+          },
+          {
+            "answer": "Use a stopwatch to time how long it takes to catch the ruler.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -743,7 +899,69 @@
         "1 mark: the driver is distracted, so reaction time increases",
         "1 mark: so the thinking distance increases (stopping distance = thinking + braking distance)"
       ],
-      "explanation": "The car travels further at full speed before the brakes are applied. The braking distance is unchanged."
+      "explanation": "The car travels further at full speed before the brakes are applied. The braking distance is unchanged.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The driver is distracted, so reaction time increases",
+            "hint": "Say what the phone does to the driver and their reaction time.",
+            "any": [
+              [
+                "reaction time*|reaction|react*|respond*|response time",
+                "increas*|longer|slower|greater|bigger|more|higher"
+              ],
+              [
+                "react*",
+                "slower|more slowly|later"
+              ]
+            ],
+            "reject": [
+              [
+                "reaction time",
+                "decreas*|shorter|less"
+              ]
+            ]
+          },
+          {
+            "text": "So the thinking distance increases",
+            "hint": "Which part of the stopping distance changes?",
+            "any": [
+              [
+                "thinking distance|thinking",
+                "increas*|longer|slower|greater|bigger|more|higher"
+              ]
+            ],
+            "reject": [
+              [
+                "braking distance increas*|braking distance is longer|braking distance gets longer|braking distance will increase|braking distance is greater|braking distance is bigger|increas* the braking distance|longer braking distance|braking distance would increase"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The driver is distracted, so their reaction time increases. So the thinking distance increases, and stopping distance = thinking distance + braking distance, so the stopping distance increases.",
+        "tests": [
+          {
+            "answer": "The driver is distracted, so their reaction time increases. So the thinking distance increases, and stopping distance = thinking distance + braking distance, so the stopping distance increases.",
+            "expect": 2
+          },
+          {
+            "answer": "They are distracted so their reaction time is longer.",
+            "expect": 1
+          },
+          {
+            "answer": "The driver is distracted so the braking distance increases.",
+            "expect": 0
+          },
+          {
+            "answer": "Their reaction time increases so the braking distance increases.",
+            "expect": 1
+          },
+          {
+            "answer": "They are not looking at the road.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-reaction-time-q23",
@@ -763,7 +981,54 @@
         "1 mark: in the test the person is concentrating and expecting the stimulus",
         "1 mark: a driver must notice an unexpected hazard, decide what to do and move a foot to the brake pedal"
       ],
-      "explanation": "The ruler test measures a simple, expected response using the fingers. Driving involves more steps."
+      "explanation": "The ruler test measures a simple, expected response using the fingers. Driving involves more steps.",
+      "rubric": {
+        "points": [
+          {
+            "text": "In the test the person is concentrating and expecting the stimulus",
+            "hint": "Think about the state of mind of the person doing the test.",
+            "any": [
+              [
+                "expect*|ready|prepar*|concentrat*|focus*|waiting|anticipat*|know* it is coming|know* it will"
+              ]
+            ]
+          },
+          {
+            "text": "A driver must notice an unexpected hazard, decide what to do and move a foot to the brake pedal",
+            "hint": "Think about the extra steps a driver has to do.",
+            "any": [
+              [
+                "unexpected|surprise|not expect*|doesnt expect|do not expect|dont expect|not ready|without warning"
+              ],
+              [
+                "decide|decision|think|choose|process"
+              ],
+              [
+                "foot|feet|pedal|brake|leg"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In the test the person is concentrating and expecting the ruler to drop. A driver must first notice an unexpected hazard, decide what to do and then move their foot to the brake pedal.",
+        "tests": [
+          {
+            "answer": "In the test the person is concentrating and expecting the ruler to drop. A driver must first notice an unexpected hazard, decide what to do and then move their foot to the brake pedal.",
+            "expect": 2
+          },
+          {
+            "answer": "In the test you are ready for it.",
+            "expect": 1
+          },
+          {
+            "answer": "The ruler is lighter than a car.",
+            "expect": 0
+          },
+          {
+            "answer": "Cars are faster.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-reaction-time-q24",
@@ -782,7 +1047,65 @@
         "1 mark: alcohol increases reaction time, so it increases thinking distance",
         "1 mark: braking distance depends on speed, road and vehicle conditions, so it is not affected; the statement is incorrect (although stopping distance does increase)"
       ],
-      "explanation": "Alcohol does make stopping distance longer, but through thinking distance, not braking distance."
+      "explanation": "Alcohol does make stopping distance longer, but through thinking distance, not braking distance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Alcohol increases reaction time, so it increases thinking distance",
+            "hint": "What does alcohol actually change?",
+            "any": [
+              [
+                "reaction time|thinking distance",
+                "increas*|longer|slower|greater|bigger|more|higher"
+              ]
+            ],
+            "reject": [
+              [
+                "reaction time",
+                "decreas*|shorter|less"
+              ]
+            ]
+          },
+          {
+            "text": "Braking distance depends on speed, road and vehicle conditions, so it is not affected; the statement is incorrect",
+            "hint": "Is the braking distance affected? Give your judgement.",
+            "any": [
+              [
+                "braking distance",
+                "not affect*|not change|unchanged|unaffected|stays the same|same|does not|doesnt|isnt|is not"
+              ],
+              [
+                "statement|student|they|it",
+                "wrong|incorrect|not correct|not right|not true|false"
+              ]
+            ],
+            "reject": [
+              [
+                "student is right|student is correct|statement is correct|statement is right|statement is true"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Alcohol increases the driver's reaction time, so it increases the thinking distance. Braking distance depends on speed and the condition of the road and vehicle, so it is not affected by alcohol. So the statement is incorrect, although the stopping distance does increase.",
+        "tests": [
+          {
+            "answer": "Alcohol increases the driver's reaction time, so it increases the thinking distance. Braking distance depends on speed and the condition of the road and vehicle, so it is not affected by alcohol. So the statement is incorrect, although the stopping distance does increase.",
+            "expect": 2
+          },
+          {
+            "answer": "Alcohol increases reaction time.",
+            "expect": 1
+          },
+          {
+            "answer": "The student is wrong.",
+            "expect": 1
+          },
+          {
+            "answer": "The student is correct because drunk drivers brake badly.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-reaction-time-q25",
@@ -806,7 +1129,77 @@
         "1 mark: weakness: catcher may anticipate the release from the partner's movement; or hard to read the scale exactly at the fingers; or results improve with practice",
         "1 mark: improvement: repeat and take a mean; same person drops each time with random delays; or use a computer-based test"
       ],
-      "explanation": "A good evaluation links each weakness to how it affects the result and suggests a specific improvement."
+      "explanation": "A good evaluation links each weakness to how it affects the result and suggests a specific improvement.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Strength: simple, quick and cheap, using everyday equipment",
+            "hint": "Give an advantage of the method.",
+            "any": [
+              [
+                "simple|quick|cheap|easy|inexpensive|everyday|no special|portable|anywhere|little equipment"
+              ]
+            ],
+            "reject": [
+              [
+                "not simple|not cheap|not easy"
+              ]
+            ]
+          },
+          {
+            "text": "Weakness: catcher may anticipate the release; or hard to read the scale exactly; or results improve with practice",
+            "hint": "Give a problem with the method that affects the result.",
+            "any": [
+              [
+                "anticipat*|predict*|guess*|see* the hand|watch* the hand|movement"
+              ],
+              [
+                "hard|difficult|tricky|inaccura*|error",
+                "read*|scale|exact*"
+              ],
+              [
+                "practi*|learn*|get* better|improve* with|used to"
+              ]
+            ]
+          },
+          {
+            "text": "Improvement: repeat and take a mean; same person drops each time with random delays; or use a computer-based test",
+            "hint": "Suggest a specific way to make the results better.",
+            "any": [
+              [
+                "repeat*",
+                "mean|average"
+              ],
+              [
+                "random|vary|varied|different",
+                "delay|time|interval|wait"
+              ],
+              [
+                "computer|app|electronic|light gate*|software|online test"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A strength is that it is simple, quick and cheap, using everyday equipment. A weakness is that the catcher may anticipate the release by watching the partner's hand, which makes the reaction time seem shorter. An improvement is to repeat the test several times and take a mean, with the same person dropping the ruler after random delays.",
+        "tests": [
+          {
+            "answer": "A strength is that it is simple, quick and cheap, using everyday equipment. A weakness is that the catcher may anticipate the release by watching the partner's hand, which makes the reaction time seem shorter. An improvement is to repeat the test several times and take a mean, with the same person dropping the ruler after random delays.",
+            "expect": 3
+          },
+          {
+            "answer": "It is cheap. It is hard to read the scale.",
+            "expect": 2
+          },
+          {
+            "answer": "It is good and bad. Do it better.",
+            "expect": 0
+          },
+          {
+            "answer": "It is accurate. Repeat it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-reaction-time-q26",
@@ -874,6 +1267,58 @@
             "13"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "She is learning or getting used to the test (practice effect), or learning to anticipate the release",
+            "hint": "Why might her results change as she does more tests?",
+            "any": [
+              [
+                "practi*|learn*|used to|get* better|improv*|anticipat*|predict*|familiar*|experience"
+              ]
+            ],
+            "reject": [
+              [
+                "tired*",
+                "better|faster|shorter|decreas*|improv*"
+              ]
+            ]
+          },
+          {
+            "text": "Allow some practice attempts before recording, or vary the delay before release randomly",
+            "hint": "Suggest a change to the method that removes this effect.",
+            "any": [
+              [
+                "practi*|trial|warm up|warm-up|first few|before recording|before starting|before taking",
+                "attempt*|run*|go|goes|test*|drop*|first|before|ignore|discard|not record*|dont record|do not record"
+              ],
+              [
+                "random*|vary|varied|different|unpredictab*",
+                "delay|time*|interval|wait*|moment"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "She is learning or getting used to the test (a practice effect), so she gets faster. Improve the method by allowing some practice attempts before recording results, and by varying the delay before the release randomly.",
+        "tests": [
+          {
+            "answer": "She is learning or getting used to the test (a practice effect), so she gets faster. Improve the method by allowing some practice attempts before recording results, and by varying the delay before the release randomly.",
+            "expect": 2
+          },
+          {
+            "answer": "She was getting used to it.",
+            "expect": 1
+          },
+          {
+            "answer": "She was tired.",
+            "expect": 0
+          },
+          {
+            "answer": "Repeat it more.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -889,7 +1334,162 @@
         "Level 2 (3 to 4 marks): a method with some detail and some correct variables; repeats may be missing.",
         "Level 1 (1 to 2 marks): simple statements about catching a ruler with and without music."
       ],
-      "explanation": "Include clear variables, a fair test (only the music changes), repeats and a way of processing the data."
+      "explanation": "Include clear variables, a fair test (only the music changes), repeats and a way of processing the data.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Independent variable is music on or off (or volume)",
+            "hint": "Identify the variable you change.",
+            "any": [
+              [
+                "independent",
+                "music|volume|loud*"
+              ],
+              [
+                "with|without|on|off",
+                "music"
+              ]
+            ]
+          },
+          {
+            "text": "Dependent variable is reaction time (distance fallen converted to time)",
+            "hint": "Identify what you measure.",
+            "any": [
+              [
+                "dependent",
+                "reaction time|distance|time"
+              ],
+              [
+                "measure*|record*|read*",
+                "distance|reaction time"
+              ]
+            ]
+          },
+          {
+            "text": "Control variables: same person catching, same hand, same ruler, same person dropping, same starting position",
+            "hint": "Name the variables to keep the same.",
+            "any": [
+              [
+                "same|control*|constant|keep",
+                "person|hand|ruler|dropper|catcher|gap|position|height|chair|seat*|fingers"
+              ]
+            ]
+          },
+          {
+            "text": "Partner holds ruler with zero at catcher's fingers, releases without warning, record distance where caught",
+            "hint": "Describe how one ruler drop is carried out.",
+            "any": [
+              [
+                "zero|0|bottom",
+                "finger*|thumb*|hand"
+              ],
+              [
+                "without warning|no warning|random*|unexpected*"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat at least 5 times without music and 5 times with music",
+            "hint": "How many times will you test each condition?",
+            "any": [
+              [
+                "repeat*|several times|times each|5 times|five times|10 times|ten times|three times|3 times"
+              ]
+            ]
+          },
+          {
+            "text": "Remove anomalies, calculate means, convert to time using a conversion table",
+            "hint": "Say how you will process the results.",
+            "any": [
+              [
+                "mean|average"
+              ],
+              [
+                "convert*|conversion|table|graph|equation"
+              ]
+            ]
+          },
+          {
+            "text": "Allow practice attempts first",
+            "hint": "Think about the practice effect.",
+            "any": [
+              [
+                "practi*|trial run*|warm up|warm-up"
+              ]
+            ]
+          },
+          {
+            "text": "Compare means: a longer mean time with music shows that distraction increases reaction time",
+            "hint": "Say how you will reach a conclusion.",
+            "any": [
+              [
+                "compar*",
+                "mean|average|result*|time*"
+              ],
+              [
+                "longer|larger|greater|bigger|slower|increase*",
+                "with music|music"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "requires": [
+              1,
+              2,
+              3,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "requires": [
+              3,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "method": true,
+        "modelAnswer": "The independent variable is whether the music is on or off, and the dependent variable is the reaction time, found from the distance the ruler falls. Control variables: the same person catches with the same hand, the same person drops the same ruler, and the catcher sits in the same position. The partner holds the ruler with the zero mark level with the catcher's fingers and releases it without warning, and the distance where it is caught is recorded. Allow some practice attempts first. Repeat at least 5 times without music and 5 times with loud music. Remove any anomalies, calculate the mean distance for each and convert to time using a conversion table. Compare the means: a longer mean time with music shows that the music increases reaction time.",
+        "tests": [
+          {
+            "answer": "The independent variable is whether the music is on or off, and the dependent variable is the reaction time, found from the distance the ruler falls. Control variables: the same person catches with the same hand, the same person drops the same ruler, and the catcher sits in the same position. The partner holds the ruler with the zero mark level with the catcher's fingers and releases it without warning, and the distance where it is caught is recorded. Allow some practice attempts first. Repeat at least 5 times without music and 5 times with loud music. Remove any anomalies, calculate the mean distance for each and convert to time using a conversion table. Compare the means: a longer mean time with music shows that the music increases reaction time.",
+            "expect": 6
+          },
+          {
+            "answer": "Do the ruler drop test with music and without music. Measure the distance it falls. Repeat it 5 times.",
+            "expect": 3
+          },
+          {
+            "answer": "Catch a ruler with music on and with music off.",
+            "expect": 1
+          },
+          {
+            "answer": "See if music makes you faster.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-reaction-time-q28",
@@ -903,7 +1503,140 @@
         "Level 2 (3 to 4 marks): links the factors to increased reaction time and thinking distance, and so increased stopping distance, noting that braking distance is unchanged.",
         "Level 1 (1 to 2 marks): states that the factors make it take longer to stop, with limited explanation."
       ],
-      "explanation": "The chain is: factor → longer reaction time → longer thinking distance → longer stopping distance."
+      "explanation": "The chain is: factor → longer reaction time → longer thinking distance → longer stopping distance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Each factor increases the driver's reaction time",
+            "hint": "What do these factors do to the driver's response?",
+            "any": [
+              [
+                "reaction time*|reaction|react*|respond*|response time",
+                "increas*|longer|slower|greater|bigger|more|higher"
+              ],
+              [
+                "react*|respond*",
+                "slower|more slowly|later"
+              ]
+            ],
+            "reject": [
+              [
+                "reaction time",
+                "decreas*|shorter"
+              ]
+            ]
+          },
+          {
+            "text": "Tiredness slows responses; alcohol slows the brain's processing; distractions mean the hazard is noticed later",
+            "hint": "Explain how at least one factor works.",
+            "any": [
+              [
+                "alcohol|drug*",
+                "brain|process*|nerv*|slow*"
+              ],
+              [
+                "distract*",
+                "notice*|later|attention|look*|see*|focus*"
+              ],
+              [
+                "tired*",
+                "slow*|concentrat*|attention|alert"
+              ]
+            ]
+          },
+          {
+            "text": "Thinking distance = speed × reaction time, so thinking distance increases",
+            "hint": "Which part of the stopping distance changes?",
+            "any": [
+              [
+                "thinking distance",
+                "increas*|longer|slower|greater|bigger|more|higher"
+              ]
+            ]
+          },
+          {
+            "text": "Braking distance is not affected by these factors",
+            "hint": "Is the braking distance changed?",
+            "any": [
+              [
+                "braking distance",
+                "not affect*|not change|unchanged|unaffected|stays the same|same|does not|doesnt|isnt|is not"
+              ]
+            ],
+            "reject": [
+              [
+                "braking distance increas*|braking distance is longer|braking distance gets longer|braking distance will increase|braking distance is greater|braking distance is bigger|increas* the braking distance|longer braking distance|braking distance would increase"
+              ]
+            ]
+          },
+          {
+            "text": "Stopping distance = thinking + braking distance, so stopping distance increases",
+            "hint": "What happens to the overall stopping distance?",
+            "any": [
+              [
+                "stopping distance",
+                "increas*|longer|slower|greater|bigger|more|higher"
+              ]
+            ]
+          },
+          {
+            "text": "The effect is greater at higher speeds",
+            "hint": "Think about speed.",
+            "any": [
+              [
+                "speed*|faster",
+                "greater|bigger|larger|more|higher"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Each factor increases the driver's reaction time: tiredness slows responses, alcohol slows the brain's processing and distractions mean the hazard is noticed later. Thinking distance = speed × reaction time, so the thinking distance increases. The braking distance is not affected by these factors. Stopping distance = thinking distance + braking distance, so the stopping distance increases. The effect is greater at higher speeds.",
+        "tests": [
+          {
+            "answer": "Each factor increases the driver's reaction time: tiredness slows responses, alcohol slows the brain's processing and distractions mean the hazard is noticed later. Thinking distance = speed × reaction time, so the thinking distance increases. The braking distance is not affected by these factors. Stopping distance = thinking distance + braking distance, so the stopping distance increases. The effect is greater at higher speeds.",
+            "expect": 4
+          },
+          {
+            "answer": "They all increase reaction time so the thinking distance is longer, so the stopping distance increases.",
+            "expect": 3
+          },
+          {
+            "answer": "They make it take longer to stop.",
+            "expect": 0
+          },
+          {
+            "answer": "They increase the reaction time.",
+            "expect": 1
+          },
+          {
+            "answer": "They increase the braking distance.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-reaction-time-q29",
@@ -938,6 +1671,112 @@
             "0.31",
             "0.20"
           ]
+        ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Mean for A = 0.22 s",
+            "hint": "Calculate Student A's mean.",
+            "any": [
+              [
+                "0.22"
+              ]
+            ]
+          },
+          {
+            "text": "Mean for B including all results = 0.23 s, which would support the claim",
+            "hint": "Calculate Student B's mean using all the results.",
+            "any": [
+              [
+                "0.23"
+              ]
+            ]
+          },
+          {
+            "text": "B's results have a large spread and 0.31 s looks anomalous",
+            "hint": "Look closely at Student B's individual results.",
+            "any": [
+              [
+                "anomal*|outlier|odd one|doesnt fit|does not fit",
+                "0.31|b|result|value"
+              ],
+              [
+                "0.31",
+                "anomal*|outlier|high|unusual|mistake|error|ignore|remove*|exclud*"
+              ]
+            ]
+          },
+          {
+            "text": "Mean for B without the anomaly = 0.19 s, which is faster than A",
+            "hint": "Recalculate B's mean without the odd result.",
+            "any": [
+              [
+                "0.19"
+              ]
+            ]
+          },
+          {
+            "text": "A's results are more repeatable; B's results have a large spread",
+            "hint": "Compare the spread of the two sets of results.",
+            "any": [
+              [
+                "repeatab*|consistent|spread|range|varia*|close together|precise"
+              ]
+            ]
+          },
+          {
+            "text": "The difference between the means is small compared with the spread, so the conclusion is not secure; more repeats are needed",
+            "hint": "Make a judgement about how secure the conclusion is.",
+            "any": [
+              [
+                "not secure|not valid|not reliable|cannot conclude|can't conclude|cant conclude|cannot be sure|not enough|not supported|not justified|not correct|wrong|incorrect|uncertain|unreliable|inconclusive"
+              ],
+              [
+                "more|further",
+                "repeat*|tests|results|data|trials|readings"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Student A's mean is 0.22 s. Student B's mean using all the results is 0.23 s, which would support the claim. But B's results have a large spread and 0.31 s looks anomalous. Without the anomaly, B's mean is 0.19 s, which is faster than A. A's results are more repeatable. The difference between the means is small compared with the spread, so the conclusion is not secure and more repeats are needed for both students.",
+        "tests": [
+          {
+            "answer": "Student A's mean is 0.22 s. Student B's mean using all the results is 0.23 s, which would support the claim. But B's results have a large spread and 0.31 s looks anomalous. Without the anomaly, B's mean is 0.19 s, which is faster than A. A's results are more repeatable. The difference between the means is small compared with the spread, so the conclusion is not secure and more repeats are needed for both students.",
+            "expect": 4
+          },
+          {
+            "answer": "A's mean is 0.22 s and B's mean is 0.23 s so A is right.",
+            "expect": 2
+          },
+          {
+            "answer": "Student A is right because their numbers are smaller.",
+            "expect": 0
+          }
         ]
       }
     }

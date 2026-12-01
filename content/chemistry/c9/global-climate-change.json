@@ -518,7 +518,106 @@
       "markScheme": [
         "1 mark each for any two: sea level rise / flooding / coastal erosion; more frequent and severe storms; changes in amount, timing or distribution of rainfall; temperature and water stress; changes in food producing capacity; changes to distribution of wildlife species"
       ],
-      "explanation": "Be specific: 'more severe storms' scores, 'bad weather' does not."
+      "explanation": "Be specific: 'more severe storms' scores, 'bad weather' does not.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "sea level rise / flooding / coastal erosion",
+            "hint": "Think about coasts.",
+            "any": [
+              [
+                "sea level*|sea-level*|sea",
+                "rise*|rising|rose|higher|increas*"
+              ],
+              [
+                "flood*"
+              ],
+              [
+                "coastal erosion|erosion"
+              ]
+            ]
+          },
+          {
+            "text": "more frequent and severe storms",
+            "hint": "Think about extreme weather events, and be specific.",
+            "any": [
+              [
+                "storm*|hurricane*|cyclone*|typhoon*",
+                "more|frequent|severe|stronger|intense|worse|increas*|powerful"
+              ]
+            ]
+          },
+          {
+            "text": "changes in amount, timing or distribution of rainfall",
+            "hint": "Think about rain.",
+            "any": [
+              [
+                "rain*|precipitation|monsoon*",
+                "chang*|less|more|timing|distribution|amount|pattern*|wetter|drier|heavier"
+              ],
+              [
+                "drought*"
+              ]
+            ]
+          },
+          {
+            "text": "temperature and water stress",
+            "hint": "Think about heat and water supply.",
+            "any": [
+              [
+                "water stress|temperature stress|heat stress|water shortage*|shortage* of water|lack of water|heatwave*|heat wave*|not enough water"
+              ]
+            ]
+          },
+          {
+            "text": "changes in food producing capacity",
+            "hint": "Think about farming.",
+            "any": [
+              [
+                "food|crop*|harvest*|agricultur*|farm*",
+                "chang*|less|reduc*|fail*|lower|capacity|yield*|more|increas*"
+              ]
+            ]
+          },
+          {
+            "text": "changes to distribution of wildlife species",
+            "hint": "Think about where animals and plants live.",
+            "any": [
+              [
+                "species|wildlife|animal*|habitat*|organism*",
+                "distribution|move*|migrat*|chang*|extinct*|shift*|range*|spread|loss|lose|lost|destroy*"
+              ],
+              [
+                "extinct*|biodiversity"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Sea levels rise. Storms become more frequent and severe.",
+        "tests": [
+          {
+            "answer": "Sea levels rise. Storms become more frequent and severe.",
+            "expect": 2
+          },
+          {
+            "answer": "Changes in the distribution of wildlife species; less food is produced in some regions",
+            "expect": 2
+          },
+          {
+            "answer": "Changes in rainfall, droughts",
+            "expect": 1
+          },
+          {
+            "answer": "Global warming, flooding, droughts",
+            "expect": 1
+          },
+          {
+            "answer": "Bad weather. It gets hotter.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-global-climate-change-q17",
@@ -535,7 +634,45 @@
       "markScheme": [
         "1 mark: not enough (fresh) water for the needs of people, crops or wildlife"
       ],
-      "explanation": "Changes in rainfall and higher temperatures can lead to water shortages."
+      "explanation": "Changes in rainfall and higher temperatures can lead to water shortages.",
+      "rubric": {
+        "points": [
+          {
+            "text": "not enough (fresh) water for the needs of people, crops or wildlife",
+            "hint": "Think about the supply of water compared with what is needed.",
+            "any": [
+              [
+                "not enough|lack*|shortage*|insufficient|too little|scarc*|limited|less",
+                "water"
+              ]
+            ],
+            "reject": [
+              [
+                "too much water"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Water stress is when there is not enough fresh water for the needs of people, crops or wildlife.",
+        "tests": [
+          {
+            "answer": "Water stress is when there is not enough fresh water for the needs of people, crops or wildlife.",
+            "expect": 1
+          },
+          {
+            "answer": "A shortage of water",
+            "expect": 1
+          },
+          {
+            "answer": "When water is polluted",
+            "expect": 0
+          },
+          {
+            "answer": "Too much water causing floods",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-global-climate-change-q18",
@@ -556,7 +693,55 @@
         "1 mark: flooding (of homes, farmland or cities)",
         "1 mark: increased coastal erosion / loss of land / people forced to move / farmland damaged by salt water"
       ],
-      "explanation": "Link the effect (higher sea) to consequences for people."
+      "explanation": "Link the effect (higher sea) to consequences for people.",
+      "rubric": {
+        "points": [
+          {
+            "text": "flooding (of homes, farmland or cities)",
+            "hint": "Say what happens to the land when the sea rises.",
+            "any": [
+              [
+                "flood*"
+              ]
+            ]
+          },
+          {
+            "text": "increased coastal erosion / loss of land / people forced to move / farmland damaged by salt water",
+            "hint": "Say what longer-term effect this has on the people or their land.",
+            "any": [
+              [
+                "erosion|erod*"
+              ],
+              [
+                "lose|lost|loss",
+                "land|home*|house*|farmland"
+              ],
+              [
+                "move|moving|relocat*|migrat*|leave|forced|homeless|refugee*"
+              ],
+              [
+                "salt*",
+                "farmland|crop*|soil|land|water suppl*|fresh water"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Their homes and farmland could flood. There would be more coastal erosion, so people could lose land and be forced to move.",
+        "tests": [
+          {
+            "answer": "Their homes and farmland could flood. There would be more coastal erosion, so people could lose land and be forced to move.",
+            "expect": 2
+          },
+          {
+            "answer": "Their homes would flood.",
+            "expect": 1
+          },
+          {
+            "answer": "It would get wetter.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-global-climate-change-q19",
@@ -577,7 +762,53 @@
         "1 mark: less rain/drought or too much rain/flooding, or rain at the wrong time",
         "1 mark: crops cannot grow well or are destroyed, so less food is produced"
       ],
-      "explanation": "Crops need the right amount of water at the right time of year."
+      "explanation": "Crops need the right amount of water at the right time of year.",
+      "rubric": {
+        "points": [
+          {
+            "text": "less rain/drought or too much rain/flooding, or rain at the wrong time",
+            "hint": "Say how the rainfall could change.",
+            "any": [
+              [
+                "drought*|flood*|less rain*|more rain*|too much rain*|too little rain*|not enough rain*|wrong time|timing|heavy rain*|drier|wetter"
+              ]
+            ]
+          },
+          {
+            "text": "crops cannot grow well or are destroyed, so less food is produced",
+            "hint": "Say what happens to the crops.",
+            "any": [
+              [
+                "crop*|plant*|harvest*",
+                "fail*|die|dies|destroy*|damag*|not grow|cannot grow|cant grow|grow less|grow poorly|poor*|wash* away|ruin*|wilt*|rot*"
+              ],
+              [
+                "less|reduc*|lower",
+                "food|yield*|harvest*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "There could be droughts, too much rain causing flooding, or rain at the wrong time of year. So crops cannot grow well or are destroyed, and less food is produced.",
+        "tests": [
+          {
+            "answer": "There could be droughts, too much rain causing flooding, or rain at the wrong time of year. So crops cannot grow well or are destroyed, and less food is produced.",
+            "expect": 2
+          },
+          {
+            "answer": "There may be droughts.",
+            "expect": 1
+          },
+          {
+            "answer": "Rain is needed for food.",
+            "expect": 0
+          },
+          {
+            "answer": "Plants need water.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-global-climate-change-q20",
@@ -597,7 +828,53 @@
         "1 mark: temperature/rainfall changes make the original habitat unsuitable (or a new area suitable)",
         "1 mark: so the species moves to new areas (for example further north or to higher ground) or dies out in some places"
       ],
-      "explanation": "Species live where conditions suit them; if conditions change, where they live changes."
+      "explanation": "Species live where conditions suit them; if conditions change, where they live changes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "temperature/rainfall changes make the original habitat unsuitable (or a new area suitable)",
+            "hint": "Say what happens to the conditions where the species lives.",
+            "any": [
+              [
+                "habitat*|area*|conditions|environment|where they live",
+                "unsuitable|not suitable|too hot|too warm|too dry|too wet|no longer suit*|unable to survive|cannot survive|cant survive|more suitable|suitable"
+              ],
+              [
+                "temperature*|rainfall",
+                "chang*|increas*|rise*|rising"
+              ]
+            ]
+          },
+          {
+            "text": "so the species moves to new areas (for example further north or to higher ground) or dies out in some places",
+            "hint": "Say what the species does as a result.",
+            "any": [
+              [
+                "move*|migrat*|spread*|shift*|relocat*",
+                "north*|south*|higher|cooler|new area*|new place*|elsewhere|pole*|uphill|mountain*|other area*|different area*|new habitat*"
+              ],
+              [
+                "die out|dies out|died out|extinct*|disappear*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Changes in temperature or rainfall make the original habitat unsuitable for the species. So the species moves to new areas, for example further north or to higher ground, or dies out in some places.",
+        "tests": [
+          {
+            "answer": "Changes in temperature or rainfall make the original habitat unsuitable for the species. So the species moves to new areas, for example further north or to higher ground, or dies out in some places.",
+            "expect": 2
+          },
+          {
+            "answer": "The species moves north to cooler areas.",
+            "expect": 1
+          },
+          {
+            "answer": "Animals get hot.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-global-climate-change-q21",
@@ -619,7 +896,65 @@
         "1 mark: average global temperature rises, but effects (rainfall, storms, sea level) vary between regions",
         "1 mark: so all countries are affected in some way and international action is needed"
       ],
-      "explanation": "Scale: the cause is global even when the effects are local."
+      "explanation": "Scale: the cause is global even when the effects are local.",
+      "rubric": {
+        "points": [
+          {
+            "text": "greenhouse gases mix through the whole atmosphere, so emissions anywhere affect the whole Earth",
+            "hint": "Think about what happens to greenhouse gases once they are released.",
+            "any": [
+              [
+                "mix*|spread*|circulat*",
+                "atmosphere|globally|around the world|whole|world|earth|everywhere"
+              ],
+              [
+                "emission*|gas*",
+                "anywhere|any country|one country|whole world|whole earth|whole planet|all countr*"
+              ]
+            ]
+          },
+          {
+            "text": "average global temperature rises, but effects (rainfall, storms, sea level) vary between regions",
+            "hint": "Think about what happens to the temperature of the Earth as a whole.",
+            "any": [
+              [
+                "average|global|mean|overall",
+                "temperature*",
+                "ris*|increas*|higher|warm*"
+              ]
+            ]
+          },
+          {
+            "text": "so all countries are affected in some way and international action is needed",
+            "hint": "Think about who needs to act.",
+            "any": [
+              [
+                "international*|all countries|every country|countries",
+                "action|cooperat*|co-operat*|work* together|agree*|need*"
+              ],
+              [
+                "all countries|every country|everyone|everywhere",
+                "affect*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Greenhouse gases mix through the whole atmosphere, so emissions anywhere affect the whole Earth. The average global temperature rises, but the effects, such as changes in rainfall, storms and sea level, vary between regions. So all countries are affected in some way and international action is needed.",
+        "tests": [
+          {
+            "answer": "Greenhouse gases mix through the whole atmosphere, so emissions anywhere affect the whole Earth. The average global temperature rises, but the effects, such as changes in rainfall, storms and sea level, vary between regions. So all countries are affected in some way and international action is needed.",
+            "expect": 3
+          },
+          {
+            "answer": "Greenhouse gases mix through the whole atmosphere. All countries need to work together.",
+            "expect": 2
+          },
+          {
+            "answer": "Because it is very big.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-global-climate-change-q22",
@@ -640,7 +975,57 @@
         "1 mark: named implication, for example loss of habitats or biodiversity",
         "1 mark: explanation, for example species unable to move or adapt to new temperatures may become extinct"
       ],
-      "explanation": "Environmental implications are about ecosystems and wildlife as well as people."
+      "explanation": "Environmental implications are about ecosystems and wildlife as well as people.",
+      "rubric": {
+        "points": [
+          {
+            "text": "named implication, for example loss of habitats or biodiversity",
+            "hint": "Name an effect on ecosystems or wildlife.",
+            "any": [
+              [
+                "habitat*",
+                "loss|lose|lost|destroy*|destruction|chang*"
+              ],
+              [
+                "biodiversity|extinct*|coral bleach*|bleach*|ecosystem*|food chain*|food web*"
+              ],
+              [
+                "species|wildlife|animal*",
+                "move*|migrat*|distribution"
+              ]
+            ]
+          },
+          {
+            "text": "explanation, for example species unable to move or adapt to new temperatures may become extinct",
+            "hint": "Explain why this happens to the organisms.",
+            "any": [
+              [
+                "cannot|cant|unable|not able|not|too slow",
+                "adapt*|move*|migrat*|survive*|cope"
+              ],
+              [
+                "temperature*|warm*|hotter|climate|food|habitat*",
+                "extinct*|die out|die|dies|cannot survive|cant survive|kill*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Loss of biodiversity. Species that cannot move or adapt to the new temperatures may become extinct.",
+        "tests": [
+          {
+            "answer": "Loss of biodiversity. Species that cannot move or adapt to the new temperatures may become extinct.",
+            "expect": 2
+          },
+          {
+            "answer": "Habitats are lost.",
+            "expect": 1
+          },
+          {
+            "answer": "People lose their homes.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-global-climate-change-q23",
@@ -676,7 +1061,46 @@
       "markScheme": [
         "1 mark: temperature (heat) stress / heat-related illness / greater demand for water leading to water stress"
       ],
-      "explanation": "More very hot days increases temperature and water stress for humans."
+      "explanation": "More very hot days increases temperature and water stress for humans.",
+      "rubric": {
+        "points": [
+          {
+            "text": "temperature (heat) stress / heat-related illness / greater demand for water leading to water stress",
+            "hint": "Think about the effect of heat on people's health or water supply.",
+            "any": [
+              [
+                "heat stress|temperature stress|heatstroke|heat stroke|heat exhaustion|dehydrat*|water stress|water shortage*|heat-related|heat related|overheat*"
+              ],
+              [
+                "illness|ill|sick|death*|die",
+                "heat|hot|temperature*"
+              ],
+              [
+                "more water|demand for water|need* more water|water demand|use more water"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "People could suffer from heat stress and heat-related illness.",
+        "tests": [
+          {
+            "answer": "People could suffer from heat stress and heat-related illness.",
+            "expect": 1
+          },
+          {
+            "answer": "More people get heatstroke",
+            "expect": 1
+          },
+          {
+            "answer": "It gets hotter",
+            "expect": 0
+          },
+          {
+            "answer": "They are happier",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-global-climate-change-q24",
@@ -718,7 +1142,60 @@
         "1 mark: but changes in rainfall, droughts, storms or water stress could damage crops even in the same region",
         "1 mark: and other regions may lose food producing capacity, so overall global effects are likely to be harmful / conclusion"
       ],
-      "explanation": "Evaluation needs both sides and a conclusion: local benefits may be outweighed by losses elsewhere and by more extreme weather."
+      "explanation": "Evaluation needs both sides and a conclusion: local benefits may be outweighed by losses elsewhere and by more extreme weather.",
+      "rubric": {
+        "points": [
+          {
+            "text": "agree that warmer conditions may increase the food producing capacity of some regions or allow new crops",
+            "hint": "Give the side of the argument that supports the farmer.",
+            "any": [
+              [
+                "warm*|hotter|higher temperature*|longer growing season",
+                "crop*|grow*|food|yield*|harvest*|produc*"
+              ],
+              [
+                "some region*|some area*|some places|southern england|england|uk|this region",
+                "benefit*|increas*|more food|better|gain*|improv*"
+              ]
+            ]
+          },
+          {
+            "text": "but changes in rainfall, droughts, storms or water stress could damage crops even in the same region",
+            "hint": "Think about other changes in the weather.",
+            "any": [
+              [
+                "drought*|storm*|flood*|water stress|less rain*|rainfall|heat wave*|heatwave*|extreme weather|pests",
+                "crop*|damag*|destroy*|harm*|fail*|food|yield*|ruin*|kill*"
+              ]
+            ]
+          },
+          {
+            "text": "and other regions may lose food producing capacity, so overall global effects are likely to be harmful / conclusion",
+            "hint": "Think beyond this one farm, and finish with a judgement.",
+            "any": [
+              [
+                "other region*|other countr*|other area*|other part*|elsewhere|other places|globally|worldwide|overall|whole world",
+                "less|lose|loss|reduc*|harm*|worse|decreas*|fall*|suffer*|damag*|not good|bad"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Warmer conditions may increase the food producing capacity of southern England and allow new crops to be grown. But changes in rainfall, droughts and storms could damage crops even in the same region. Other regions of the world may lose food producing capacity, so overall the global effect on food production is likely to be harmful.",
+        "tests": [
+          {
+            "answer": "Warmer conditions may increase the food producing capacity of southern England and allow new crops to be grown. But changes in rainfall, droughts and storms could damage crops even in the same region. Other regions of the world may lose food producing capacity, so overall the global effect on food production is likely to be harmful.",
+            "expect": 3
+          },
+          {
+            "answer": "Warmer temperatures mean new crops can be grown. But droughts could destroy crops.",
+            "expect": 2
+          },
+          {
+            "answer": "Climate change is bad.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-global-climate-change-q26",
@@ -732,7 +1209,121 @@
         "Level 2 (3 to 4 marks): four effects described clearly, each with a brief consequence.",
         "Level 1 (1 to 2 marks): one or two effects named, or vague descriptions."
       ],
-      "explanation": "This is a direct recall of AQA's list; give each effect with its consequence."
+      "explanation": "This is a direct recall of AQA's list; give each effect with its consequence.",
+      "rubric": {
+        "points": [
+          {
+            "text": "sea level rise, causing flooding and increased coastal erosion",
+            "hint": "Think about coasts.",
+            "any": [
+              [
+                "sea level*|sea-level*|sea",
+                "rise*|rising|rose|higher|increas*"
+              ],
+              [
+                "flood*"
+              ],
+              [
+                "coastal erosion|erosion"
+              ]
+            ]
+          },
+          {
+            "text": "more frequent and severe storms",
+            "hint": "Think about extreme weather events.",
+            "any": [
+              [
+                "storm*|hurricane*|cyclone*|typhoon*",
+                "more|frequent|severe|stronger|intense|worse|increas*|powerful"
+              ]
+            ]
+          },
+          {
+            "text": "changes in the amount, timing and distribution of rainfall (floods and droughts)",
+            "hint": "Think about rain.",
+            "any": [
+              [
+                "rain*|precipitation|monsoon*",
+                "chang*|less|more|timing|distribution|amount|pattern*|wetter|drier|heavier"
+              ],
+              [
+                "drought*"
+              ]
+            ]
+          },
+          {
+            "text": "temperature and water stress for humans and wildlife",
+            "hint": "Think about heat and water supply.",
+            "any": [
+              [
+                "water stress|temperature stress|heat stress|water shortage*|shortage* of water|lack of water|heatwave*|heat wave*|not enough water"
+              ]
+            ]
+          },
+          {
+            "text": "changes in food producing capacity of some regions",
+            "hint": "Think about farming.",
+            "any": [
+              [
+                "food|crop*|harvest*|agricultur*|farm*",
+                "chang*|less|reduc*|fail*|lower|capacity|yield*|more|increas*"
+              ]
+            ]
+          },
+          {
+            "text": "changes to the distribution of wildlife species",
+            "hint": "Think about where animals and plants live.",
+            "any": [
+              [
+                "species|wildlife|animal*|habitat*|organism*",
+                "distribution|move*|migrat*|chang*|extinct*|shift*|range*|spread|loss|lose|lost|destroy*"
+              ],
+              [
+                "extinct*|biodiversity"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Sea levels will rise, so low-lying coastal areas will flood and coastal erosion will increase. Storms will become more frequent and severe, which damages homes. The amount and timing of rainfall will change, causing floods in some places and droughts in others. The food producing capacity of some regions will fall because crops fail. The distribution of wildlife species will change as species move to cooler areas.",
+        "tests": [
+          {
+            "answer": "Sea levels will rise, so low-lying coastal areas will flood and coastal erosion will increase. Storms will become more frequent and severe, which damages homes. The amount and timing of rainfall will change, causing floods in some places and droughts in others. The food producing capacity of some regions will fall because crops fail. The distribution of wildlife species will change as species move to cooler areas.",
+            "expect": 4
+          },
+          {
+            "answer": "Sea levels rise. More severe storms. Droughts. Animals become extinct.",
+            "expect": 2
+          },
+          {
+            "answer": "Sea levels rise, so there is flooding. More severe storms happen.",
+            "expect": 2
+          },
+          {
+            "answer": "It gets hotter and the weather is bad.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-global-climate-change-q27",
@@ -747,7 +1338,167 @@
         "Level 2 (3 to 4 marks): at least two aspects discussed with some relevant effects.",
         "Level 1 (1 to 2 marks): a list of effects with little discussion."
       ],
-      "explanation": "'Discuss' needs more than a list: consider how widespread, how likely and how serious the effects are, and what they mean for ecosystems."
+      "explanation": "'Discuss' needs more than a list: consider how widespread, how likely and how serious the effects are, and what they mean for ecosystems.",
+      "rubric": {
+        "points": [
+          {
+            "text": "scale: affects the whole planet; greenhouse gases mix globally",
+            "hint": "Discuss how widespread climate change is.",
+            "any": [
+              [
+                "affect*|problem|scale|mix*|spread*",
+                "whole planet|whole world|whole earth|everywhere|all countries|every country|worldwide|entire planet|entire world|globally|whole atmosphere"
+              ]
+            ]
+          },
+          {
+            "text": "effects differ by region (some wetter, some drier, low-lying coasts most at risk)",
+            "hint": "Discuss how the effects vary from place to place.",
+            "any": [
+              [
+                "region*|place*|area*|countr*|coast*",
+                "differ*|vary|varies|different|wetter|drier|most at risk|more at risk|low-lying|low lying|others"
+              ]
+            ]
+          },
+          {
+            "text": "risk: depends on future emissions; predictions uncertain because climate is complex",
+            "hint": "Discuss how certain the predictions are.",
+            "any": [
+              [
+                "uncertain*|not certain|complex|difficult to predict|hard to predict|unpredictable"
+              ],
+              [
+                "risk|effect*|how much|severity|how bad",
+                "depend*",
+                "emission*|future"
+              ]
+            ]
+          },
+          {
+            "text": "some changes such as sea level rise or extinction may be hard to reverse",
+            "hint": "Discuss whether the changes could be undone.",
+            "any": [
+              [
+                "irreversible|reverse*|permanent|cannot be undone|cant be undone"
+              ]
+            ]
+          },
+          {
+            "text": "more frequent and severe storms; flooding and coastal erosion from sea level rise",
+            "hint": "Give examples of effects on people and places.",
+            "any": [
+              [
+                "storm*|hurricane*|cyclone*|typhoon*",
+                "more|frequent|severe|stronger|intense|worse|increas*|powerful"
+              ],
+              [
+                "sea level*",
+                "rise*|rising|higher|increas*"
+              ],
+              [
+                "flood*|coastal erosion"
+              ]
+            ]
+          },
+          {
+            "text": "environmental implications: changes to distribution of wildlife species, loss of habitats and biodiversity",
+            "hint": "Discuss what climate change means for ecosystems and wildlife.",
+            "any": [
+              [
+                "species|wildlife|animal*|habitat*|organism*",
+                "distribution|move*|migrat*|chang*|extinct*|shift*|range*|spread|loss|lose|lost|destroy*"
+              ],
+              [
+                "extinct*|biodiversity"
+              ]
+            ]
+          },
+          {
+            "text": "temperature and water stress; changes in food producing capacity",
+            "hint": "Discuss effects on water supply and food.",
+            "any": [
+              [
+                "water stress|temperature stress|heat stress|water shortage*|shortage* of water|lack of water|heatwave*|heat wave*|not enough water"
+              ],
+              [
+                "food|crop*|harvest*|agricultur*|farm*",
+                "chang*|less|reduc*|fail*|lower|capacity|yield*|more|increas*"
+              ]
+            ]
+          },
+          {
+            "text": "need for international action",
+            "hint": "Discuss who needs to act.",
+            "any": [
+              [
+                "international*|all countries|every country|work* together|cooperat*|co-operat*|global agreement*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              3,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The scale of climate change is global, because greenhouse gases mix through the whole atmosphere and so emissions anywhere affect the whole planet. However, the effects differ by region: some areas become wetter and others drier, and low-lying coasts are most at risk. The risk depends on future emissions, and predictions are uncertain because the climate is complex. Some changes, such as sea level rise and extinction, may be irreversible. Storms will become more frequent and severe, and rising sea levels cause flooding. The environmental implications include changes to the distribution of wildlife species and loss of habitats and biodiversity. Water stress and changes in food producing capacity will affect people too. This means international action is needed.",
+        "tests": [
+          {
+            "answer": "The scale of climate change is global, because greenhouse gases mix through the whole atmosphere and so emissions anywhere affect the whole planet. However, the effects differ by region: some areas become wetter and others drier, and low-lying coasts are most at risk. The risk depends on future emissions, and predictions are uncertain because the climate is complex. Some changes, such as sea level rise and extinction, may be irreversible. Storms will become more frequent and severe, and rising sea levels cause flooding. The environmental implications include changes to the distribution of wildlife species and loss of habitats and biodiversity. Water stress and changes in food producing capacity will affect people too. This means international action is needed.",
+            "expect": 6
+          },
+          {
+            "answer": "It affects the whole world. Sea levels rise, causing flooding. Species become extinct because their habitats change. There will be water stress.",
+            "expect": 4
+          },
+          {
+            "answer": "Flooding. Storms getting more severe. Droughts.",
+            "expect": 1
+          },
+          {
+            "answer": "It affects the whole world. Sea levels rise. Species become extinct.",
+            "expect": 3
+          },
+          {
+            "answer": "It is very bad for everyone.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

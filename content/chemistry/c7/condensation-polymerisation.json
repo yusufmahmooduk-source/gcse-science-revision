@@ -535,7 +535,36 @@
       "markScheme": [
         "1 mark: a small molecule (such as water) is lost when the monomers join"
       ],
-      "explanation": "A condensation reaction joins two molecules with the loss of a small molecule."
+      "explanation": "A condensation reaction joins two molecules with the loss of a small molecule.",
+      "rubric": {
+        "points": [
+          {
+            "text": "a small molecule (such as water) is lost when the monomers join",
+            "hint": "What else is made when the monomers join?",
+            "any": [
+              [
+                "water|h₂o|h2o|small molecule*",
+                "lost|released|produced|given off|formed|removed|eliminated|made|make*|split off|leaves|lose*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It is called condensation polymerisation because a small molecule, such as water, is lost each time two monomers join.",
+        "tests": [
+          {
+            "answer": "A small molecule such as water is lost when the monomers join.",
+            "expect": 1
+          },
+          {
+            "answer": "Because the monomers join together.",
+            "expect": 0
+          },
+          {
+            "answer": "Because it involves steam condensing.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-condensation-polymerisation-q16",
@@ -552,7 +581,49 @@
         "1 mark: a polyester",
         "1 mark: water"
       ],
-      "explanation": "Ester links form between the monomers and water is released."
+      "explanation": "Ester links form between the monomers and water is released.",
+      "rubric": {
+        "points": [
+          {
+            "text": "a polyester",
+            "hint": "Name the type of polymer formed.",
+            "any": [
+              [
+                "polyester"
+              ]
+            ]
+          },
+          {
+            "text": "water",
+            "hint": "Name the small molecule formed.",
+            "any": [
+              [
+                "water|h₂o|h2o"
+              ]
+            ],
+            "reject": [
+              [
+                "hydrogen gas|hydrogen chloride"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A polyester and water.",
+        "tests": [
+          {
+            "answer": "A polyester and water.",
+            "expect": 2
+          },
+          {
+            "answer": "A polymer and water.",
+            "expect": 1
+          },
+          {
+            "answer": "Poly(ethene) and hydrogen.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-condensation-polymerisation-q17",
@@ -570,7 +641,46 @@
         "1 mark: ethanol and ethanoic acid each have only one functional group, so the reaction stops after one link",
         "1 mark: ethane diol and hexanedioic acid each have two functional groups, so links form at both ends and the chain keeps growing"
       ],
-      "explanation": "Two reactive ends on every monomer allow a chain to build up."
+      "explanation": "Two reactive ends on every monomer allow a chain to build up.",
+      "rubric": {
+        "points": [
+          {
+            "text": "ethanol and ethanoic acid each have only one functional group, so the reaction stops after one link",
+            "hint": "How many reactive groups do ethanol and ethanoic acid have?",
+            "any": [
+              [
+                "one|single|1",
+                "functional group*|reactive group*|reactive end*|-oh|oh|cooh|-cooh|group"
+              ]
+            ]
+          },
+          {
+            "text": "ethane diol and hexanedioic acid each have two functional groups, so links form at both ends and the chain keeps growing",
+            "hint": "How many reactive groups do the diol and the diacid have?",
+            "any": [
+              [
+                "two|2|both ends|each end",
+                "functional group*|reactive group*|reactive end*|groups|ends|-oh|oh|cooh|-cooh"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Ethanol and ethanoic acid each have only one functional group, so once one ester link forms the reaction stops. Ethane diol and hexanedioic acid each have two functional groups, so links can form at both ends of each monomer and the chain keeps growing into a polymer.",
+        "tests": [
+          {
+            "answer": "Ethanol and ethanoic acid only have one functional group each, but ethane diol and hexanedioic acid have two functional groups, so the chain can keep growing.",
+            "expect": 2
+          },
+          {
+            "answer": "Ethane diol has two functional groups.",
+            "expect": 1
+          },
+          {
+            "answer": "Ethane diol is bigger.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-condensation-polymerisation-q18",
@@ -587,7 +697,52 @@
         "1 mark: HO–□–OH",
         "1 mark: HOOC–○–COOH"
       ],
-      "explanation": "Only the functional groups react, so the rest of the molecule can be shown as a block."
+      "explanation": "Only the functional groups react, so the rest of the molecule can be shown as a block.",
+      "rubric": {
+        "points": [
+          {
+            "text": "HO–□–OH",
+            "hint": "Show a block with a functional group at each end of the diol.",
+            "any": [
+              {
+                "terms": [
+                  "ho|nho",
+                  "oh"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "HOOC–○–COOH",
+            "hint": "Show a block with a functional group at each end of the acid.",
+            "any": [
+              {
+                "terms": [
+                  "hooc|nhooc",
+                  "cooh"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Diol: HO–□–OH. Dicarboxylic acid: HOOC–○–COOH.",
+        "tests": [
+          {
+            "answer": "HO–□–OH and HOOC–○–COOH",
+            "expect": 2
+          },
+          {
+            "answer": "Diol: HO-[]-OH. Acid: HO-[]-COOH",
+            "expect": 1
+          },
+          {
+            "answer": "C=C",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-condensation-polymerisation-q19",
@@ -605,7 +760,58 @@
         "1 mark: water (small molecules) is lost when the links form",
         "1 mark: so H and OH atoms (2 H₂O per unit) are missing from the repeating unit"
       ],
-      "explanation": "Unlike addition polymerisation, some atoms leave as water."
+      "explanation": "Unlike addition polymerisation, some atoms leave as water.",
+      "rubric": {
+        "points": [
+          {
+            "text": "water (small molecules) is lost when the links form",
+            "hint": "What is lost when each link forms?",
+            "any": [
+              [
+                "water|h₂o|h2o|small molecule*",
+                "lost|released|produced|given off|formed|removed|eliminated|made|make*|split off|leaves|lose*"
+              ]
+            ]
+          },
+          {
+            "text": "so H and OH atoms (2 H₂O per unit) are missing from the repeating unit",
+            "hint": "Say which atoms are missing from the repeating unit.",
+            "any": [
+              {
+                "terms": [
+                  "2|two",
+                  "h₂o|h2o|water molecule*|molecules of water"
+                ],
+                "ordered": true
+              },
+              [
+                "h|hydrogen",
+                "oh|hydroxyl|-oh",
+                "missing|lost|removed|leave*|taken"
+              ],
+              [
+                "atom*",
+                "missing|lost|removed|fewer|leave*|taken"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Water is lost each time an ester link forms. So the H and OH atoms that make up two water molecules per repeating unit are missing from the repeating unit.",
+        "tests": [
+          {
+            "answer": "Water is lost when the links form, so an H and an OH are removed from the monomers each time.",
+            "expect": 2
+          },
+          {
+            "answer": "Water is lost.",
+            "expect": 1
+          },
+          {
+            "answer": "The polymer is a different shape.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-condensation-polymerisation-q20",
@@ -622,7 +828,73 @@
         "1 mark: correct repeating unit with brackets and n",
         "1 mark: 2n H₂O"
       ],
-      "explanation": "Each repeating unit contains two ester links, so 2n water molecules are formed."
+      "explanation": "Each repeating unit contains two ester links, so 2n water molecules are formed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "correct reactants with n",
+            "hint": "Show n of each monomer on the left.",
+            "any": [
+              {
+                "terms": [
+                  "n ho|nho",
+                  "oh",
+                  "n hooc|nhooc",
+                  "cooh"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "n hooc|nhooc",
+                  "cooh",
+                  "n ho|nho",
+                  "oh"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "correct repeating unit with brackets and n",
+            "hint": "Show the repeating unit with both ester links.",
+            "any": [
+              {
+                "terms": [
+                  "cooh",
+                  "o-oc|o oc|ooc|o-c o|o c o",
+                  "co|c o"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "2n H₂O",
+            "hint": "How many water molecules form?",
+            "any": [
+              [
+                "2n h₂o|2nh₂o|2n h2o|2nh2o|2n water|2n molecules of water"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "n HO–□–OH + n HOOC–○–COOH → –[O–□–O–OC–○–CO]ₙ– + 2n H₂O",
+        "tests": [
+          {
+            "answer": "n HO–□–OH + n HOOC–○–COOH → –[O–□–O–OC–○–CO]ₙ– + 2n H₂O",
+            "expect": 3
+          },
+          {
+            "answer": "n HO–□–OH + n HOOC–○–COOH → –[O–□–O–OC–○–CO]ₙ– + n H₂O",
+            "expect": 2
+          },
+          {
+            "answer": "HO–□–OH + HOOC–○–COOH → polyester",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-condensation-polymerisation-q21",
@@ -639,7 +911,60 @@
         "1 mark: HOCH₂CH₂CH₂OH (diol)",
         "1 mark: HOOC–C₆H₄–COOH (dicarboxylic acid)"
       ],
-      "explanation": "Add H to each oxygen end and OH to each C=O end to rebuild the monomers."
+      "explanation": "Add H to each oxygen end and OH to each C=O end to rebuild the monomers.",
+      "rubric": {
+        "points": [
+          {
+            "text": "HOCH₂CH₂CH₂OH (diol)",
+            "hint": "Add H to the oxygen end to rebuild the diol.",
+            "any": [
+              [
+                "hoch₂ch₂ch₂oh|hoch2ch2ch2oh|propanediol|propane diol"
+              ],
+              {
+                "terms": [
+                  "ho",
+                  "ch₂ch₂ch₂|ch2ch2ch2",
+                  "oh"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "HOOC–C₆H₄–COOH (dicarboxylic acid)",
+            "hint": "Add OH to each C=O end to rebuild the acid.",
+            "any": [
+              [
+                "hoocc₆h₄cooh|hoocc6h4cooh|benzenedicarboxylic acid|terephthalic acid"
+              ],
+              {
+                "terms": [
+                  "hooc",
+                  "c₆h₄|c6h4",
+                  "cooh"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "HO–CH₂CH₂CH₂–OH and HOOC–C₆H₄–COOH",
+        "tests": [
+          {
+            "answer": "HOCH₂CH₂CH₂OH and HOOC–C₆H₄–COOH",
+            "expect": 2
+          },
+          {
+            "answer": "HO-CH2CH2CH2-OH and OC-C6H4-CO",
+            "expect": 1
+          },
+          {
+            "answer": "A diol and a dicarboxylic acid.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-condensation-polymerisation-q22",
@@ -656,7 +981,50 @@
         "1 mark: addition polymerisation needs a C=C double bond",
         "1 mark: a dicarboxylic acid (e.g. hexanedioic acid) has no C=C, only –COOH groups"
       ],
-      "explanation": "Its functional groups can only react by condensation with another functional group such as –OH."
+      "explanation": "Its functional groups can only react by condensation with another functional group such as –OH.",
+      "rubric": {
+        "points": [
+          {
+            "text": "addition polymerisation needs a C=C double bond",
+            "hint": "What must a monomer have for addition polymerisation?",
+            "any": [
+              [
+                "need*|require*|must|only|addition",
+                "double bond*|double covalent bond*|c=c|c c|carbon-carbon double|carbon carbon double|carbon to carbon double|double"
+              ]
+            ]
+          },
+          {
+            "text": "a dicarboxylic acid has no C=C, only –COOH groups",
+            "hint": "What does a dicarboxylic acid lack?",
+            "any": [
+              [
+                "no|not|nt|doesnt|without",
+                "double bond*|double covalent bond*|c=c|c c|carbon-carbon double|carbon carbon double|carbon to carbon double|double"
+              ],
+              [
+                "only",
+                "cooh|-cooh|carboxyl*|acid group*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Addition polymerisation needs monomers with a C=C double bond. A dicarboxylic acid has no C=C double bond, only –COOH groups, so it cannot form an addition polymer.",
+        "tests": [
+          {
+            "answer": "Addition polymerisation needs a C=C double bond, but a dicarboxylic acid does not have one.",
+            "expect": 2
+          },
+          {
+            "answer": "It has no C=C double bond.",
+            "expect": 1
+          },
+          {
+            "answer": "It is an acid.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-condensation-polymerisation-q23",
@@ -670,7 +1038,135 @@
         "Level 2 (3 to 4 marks): clear description of the functional groups reacting, ester links and water lost, building a chain.",
         "Level 1 (1 to 2 marks): simple statements, e.g. the two monomers join and make water."
       ],
-      "explanation": "Name the functional groups, the link formed and the small molecule released."
+      "explanation": "Name the functional groups, the link formed and the small molecule released.",
+      "rubric": {
+        "points": [
+          {
+            "text": "ethane diol has two –OH groups",
+            "hint": "Describe the functional groups of ethane diol.",
+            "any": [
+              [
+                "two|2|both",
+                "-oh|oh|hydroxyl|alcohol group*"
+              ]
+            ]
+          },
+          {
+            "text": "hexanedioic acid has two –COOH groups",
+            "hint": "Describe the functional groups of hexanedioic acid.",
+            "any": [
+              [
+                "two|2|both",
+                "cooh|-cooh|carboxyl*|acid group*"
+              ]
+            ]
+          },
+          {
+            "text": "–OH reacts with –COOH",
+            "hint": "Which groups react together?",
+            "any": [
+              [
+                "oh|-oh|hydroxyl|alcohol",
+                "react*|join*|bond*|link*",
+                "cooh|-cooh|carboxyl*|acid"
+              ]
+            ]
+          },
+          {
+            "text": "ester link –COO– forms",
+            "hint": "Name the link that forms.",
+            "any": [
+              [
+                "ester link*|ester bond*|ester group*|ester linkage*|-coo-"
+              ]
+            ]
+          },
+          {
+            "text": "water is released each time (condensation)",
+            "hint": "What small molecule is released?",
+            "any": [
+              [
+                "water|h₂o|h2o|small molecule*",
+                "lost|released|produced|given off|formed|removed|eliminated|made|make*|split off|leaves|lose*"
+              ]
+            ]
+          },
+          {
+            "text": "condensation polymerisation",
+            "hint": "Name the type of polymerisation.",
+            "any": [
+              [
+                "condensation"
+              ]
+            ]
+          },
+          {
+            "text": "monomers join alternately in a long chain that grows at both ends",
+            "hint": "Describe how the chain builds up.",
+            "any": [
+              [
+                "chain*|alternat*|both ends|each end"
+              ]
+            ]
+          },
+          {
+            "text": "n HO–□–OH + n HOOC–○–COOH → polyester + 2n H₂O",
+            "hint": "Give the equation with n.",
+            "any": [
+              [
+                "2n h₂o|2nh₂o|2n h2o|2nh2o|2n water|2n molecules of water"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              4,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              4,
+              5
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Ethane diol has two –OH groups and hexanedioic acid has two –COOH groups. An –OH group reacts with a –COOH group to form an ester link, –COO–, and a molecule of water is released each time, so this is condensation polymerisation. Because each monomer has two functional groups, the monomers join alternately in a long chain that grows at both ends: n HO–□–OH + n HOOC–○–COOH → polyester + 2n H₂O.",
+        "tests": [
+          {
+            "answer": "Ethane diol has two OH groups and hexanedioic acid has two COOH groups. The OH reacts with the COOH to make an ester link and water is lost, so the monomers join in a long chain.",
+            "expect": 4
+          },
+          {
+            "answer": "The two monomers join and make water.",
+            "expect": 1
+          },
+          {
+            "answer": "Ester links form and water is released.",
+            "expect": 2
+          },
+          {
+            "answer": "The double bonds open and the monomers join.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-condensation-polymerisation-q24",
@@ -686,7 +1182,160 @@
         "Level 1 (1 to 2 marks): one or two simple differences.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A good comparison pairs each feature: 'addition gives one product, whereas condensation also gives water'."
+      "explanation": "A good comparison pairs each feature: 'addition gives one product, whereas condensation also gives water'.",
+      "rubric": {
+        "points": [
+          {
+            "text": "addition: monomer is an alkene (ethene) with a C=C double bond",
+            "hint": "Describe the monomer for addition polymerisation.",
+            "any": [
+              [
+                "ethene|alkene*|monomer*",
+                "double bond*|double covalent bond*|c=c|c c|carbon-carbon double|carbon carbon double|carbon to carbon double|double"
+              ]
+            ]
+          },
+          {
+            "text": "addition: usually one type of monomer",
+            "hint": "How many types of monomer does addition use?",
+            "any": [
+              [
+                "one type|one kind|single type|same monomer|one monomer|only one type|one sort"
+              ]
+            ]
+          },
+          {
+            "text": "addition: only one product",
+            "hint": "How many products does addition make?",
+            "any": [
+              [
+                "only one product|one product|single product|only product|no other product*|no by-product*|nothing else|only the polymer|only makes the polymer"
+              ]
+            ]
+          },
+          {
+            "text": "addition: repeating unit has the same atoms as the monomer",
+            "hint": "Compare the addition repeating unit with its monomer.",
+            "any": [
+              [
+                "same atom*|same formula|same as the monomer|same atoms as the monomer|all the atoms"
+              ],
+              [
+                "ch₂-ch₂|ch2-ch2"
+              ]
+            ]
+          },
+          {
+            "text": "condensation: monomers have two functional groups (e.g. diol with two –OH, dicarboxylic acid with two –COOH)",
+            "hint": "Describe the functional groups of condensation monomers.",
+            "any": [
+              [
+                "two|2",
+                "functional group*|-oh|oh|cooh|-cooh|groups"
+              ],
+              [
+                "diol",
+                "dicarboxylic acid"
+              ]
+            ]
+          },
+          {
+            "text": "condensation: usually two different monomers",
+            "hint": "How many types of monomer does condensation use?",
+            "any": [
+              [
+                "two different|2 different|two types|two kinds|different monomers|two monomers"
+              ]
+            ]
+          },
+          {
+            "text": "condensation: a small molecule (water) is lost each time; two products, polyester and water",
+            "hint": "What else does condensation make?",
+            "any": [
+              [
+                "water|h₂o|h2o|small molecule*",
+                "lost|released|produced|given off|formed|removed|eliminated|made|make*|split off|leaves|lose*"
+              ]
+            ]
+          },
+          {
+            "text": "condensation: ester links form",
+            "hint": "Name the link in a polyester.",
+            "any": [
+              [
+                "ester link*|ester bond*|ester group*|ester linkage*|-coo-"
+              ]
+            ]
+          },
+          {
+            "text": "condensation: repeating unit has fewer atoms than the monomers combined",
+            "hint": "Compare the condensation repeating unit with its monomers.",
+            "any": [
+              [
+                "fewer|less|not the same|different|missing",
+                "atom*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              3,
+              4,
+              5,
+              7,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              1,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "In addition polymerisation the monomer is an alkene, such as ethene, with a C=C double bond, and usually only one type of monomer is used. The C=C opens and the monomers join, so there is only one product, and the repeating unit, –[CH₂–CH₂]ₙ–, has the same atoms as the monomer. In condensation polymerisation the monomers have two functional groups each, such as a diol with two –OH groups and a dicarboxylic acid with two –COOH groups, so usually two different monomers are used. Ester links form, and a small molecule (water) is lost each time, so there are two products: the polyester and 2n H₂O. This means the repeating unit, –[O–□–O–OC–○–CO]ₙ–, has fewer atoms than the two monomers combined.",
+        "tests": [
+          {
+            "answer": "Addition uses ethene, which has a C=C double bond, and makes only one product. The repeating unit has the same atoms as the monomer. Condensation uses two different monomers with two functional groups each, a diol and a dicarboxylic acid. Water is lost so there are two products, and the repeating unit has fewer atoms.",
+            "expect": 6
+          },
+          {
+            "answer": "Addition uses monomers with a double bond and makes one product, whereas condensation makes a polymer and water.",
+            "expect": 3
+          },
+          {
+            "answer": "Both make polymers.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-condensation-polymerisation-q25",
@@ -722,7 +1371,40 @@
       "markScheme": [
         "1 mark: ester link (–COO–)"
       ],
-      "explanation": "A polyester has many ester links, formed when –COOH reacts with –OH."
+      "explanation": "A polyester has many ester links, formed when –COOH reacts with –OH.",
+      "rubric": {
+        "points": [
+          {
+            "text": "ester link (–COO–)",
+            "hint": "Name the link from the name of the polymer.",
+            "any": [
+              [
+                "ester|-coo-"
+              ]
+            ],
+            "reject": [
+              [
+                "amide|peptide"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "An ester link (–COO–).",
+        "tests": [
+          {
+            "answer": "Ester link",
+            "expect": 1
+          },
+          {
+            "answer": "Amide link",
+            "expect": 0
+          },
+          {
+            "answer": "Double bond",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

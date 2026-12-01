@@ -545,7 +545,58 @@
         "1 mark: colourless",
         "1 mark: odourless"
       ],
-      "explanation": "Toxic makes it harmful; colourless and odourless mean it is not easily detected."
+      "explanation": "Toxic makes it harmful; colourless and odourless mean it is not easily detected.",
+      "rubric": {
+        "firstN": 3,
+        "points": [
+          {
+            "text": "toxic (poisonous)",
+            "hint": "Think about its effect on the body.",
+            "any": [
+              [
+                "toxic|poison*"
+              ]
+            ]
+          },
+          {
+            "text": "colourless",
+            "hint": "Think about whether you can see it.",
+            "any": [
+              [
+                "colourless|colorless|no colour|no color|invisible|cannot see|cant see"
+              ]
+            ]
+          },
+          {
+            "text": "odourless",
+            "hint": "Think about whether you can smell it.",
+            "any": [
+              [
+                "odourless|odorless|no smell|no odour|no odor|cannot smell|cant smell|smellless"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It is toxic, colourless and odourless.",
+        "tests": [
+          {
+            "answer": "It is toxic, colourless and odourless.",
+            "expect": 3
+          },
+          {
+            "answer": "Toxic, flammable, colourless",
+            "expect": 2
+          },
+          {
+            "answer": "Poisonous",
+            "expect": 1
+          },
+          {
+            "answer": "It smells bad, it is a greenhouse gas",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-effects-of-pollutants-q18",
@@ -564,7 +615,49 @@
         "1 mark: global dimming",
         "1 mark: health problems for humans (for example lung damage)"
       ],
-      "explanation": "These are the two effects named in the specification."
+      "explanation": "These are the two effects named in the specification.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "global dimming",
+            "hint": "Think about the effect on sunlight reaching the Earth.",
+            "any": [
+              [
+                "global dimming|dimming"
+              ],
+              [
+                "block*|reflect*",
+                "sunlight|sun|light"
+              ]
+            ]
+          },
+          {
+            "text": "health problems for humans (for example lung damage)",
+            "hint": "Think about the effect on people.",
+            "any": [
+              [
+                "health|lung*|breath*|respirat*|asthma|cancer|heart"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Global dimming. Health problems for humans, such as lung damage.",
+        "tests": [
+          {
+            "answer": "Global dimming. Health problems for humans, such as lung damage.",
+            "expect": 2
+          },
+          {
+            "answer": "global dimming",
+            "expect": 1
+          },
+          {
+            "answer": "acid rain, global warming",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-effects-of-pollutants-q19",
@@ -585,7 +678,52 @@
         "1 mark: a faulty boiler or poor air supply can cause incomplete combustion producing carbon monoxide",
         "1 mark: carbon monoxide is toxic but colourless and odourless, so people would not notice it without a detector"
       ],
-      "explanation": "Link source (incomplete combustion) to danger (toxic and undetectable)."
+      "explanation": "Link source (incomplete combustion) to danger (toxic and undetectable).",
+      "rubric": {
+        "points": [
+          {
+            "text": "a faulty boiler or poor air supply can cause incomplete combustion producing carbon monoxide",
+            "hint": "Say how carbon monoxide could be produced in the home.",
+            "any": [
+              [
+                "incomplete combustion|incomplete* burn*|incomplete*|not enough oxygen|insufficient oxygen|limited oxygen|lack of oxygen|poor air supply|not enough air"
+              ],
+              [
+                "faulty|broken|badly maintained|blocked|leak*",
+                "carbon monoxide|=CO|incomplete*"
+              ]
+            ]
+          },
+          {
+            "text": "carbon monoxide is toxic but colourless and odourless, so people would not notice it without a detector",
+            "hint": "Say why people could not tell the gas was there.",
+            "any": [
+              [
+                "colourless|colorless|odourless|odorless|no smell|no colour|no color|cannot see|cant see|cannot smell|cant smell|invisible|cannot be detected|cant be detected|undetectable|not detect*|not notice*|wouldnt notice|would not notice|without a detector"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A faulty boiler or a poor air supply can cause incomplete combustion of the gas, producing carbon monoxide. Carbon monoxide is toxic but colourless and odourless, so people would not notice it without a detector.",
+        "tests": [
+          {
+            "answer": "A faulty boiler or a poor air supply can cause incomplete combustion of the gas, producing carbon monoxide. Carbon monoxide is toxic but colourless and odourless, so people would not notice it without a detector.",
+            "expect": 2
+          },
+          {
+            "answer": "Carbon monoxide is colourless and odourless.",
+            "expect": 1
+          },
+          {
+            "answer": "To detect gas leaks.",
+            "expect": 0
+          },
+          {
+            "answer": "Boilers produce carbon dioxide which is toxic.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-effects-of-pollutants-q20",
@@ -607,7 +745,60 @@
         "1 mark: sulfur dioxide dissolves in water droplets in clouds to form acid rain",
         "1 mark: acid rain makes the lake more acidic, which harms or kills fish"
       ],
-      "explanation": "Follow the chain: gas, dissolves, acid rain, acidic lake, fish harmed."
+      "explanation": "Follow the chain: gas, dissolves, acid rain, acidic lake, fish harmed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "sulfur dioxide dissolves in water droplets in clouds to form acid rain",
+            "hint": "Say what happens to the gas in the air.",
+            "any": [
+              [
+                "dissolv*|react* with water|mix* with water|combin* with water",
+                "acid*"
+              ],
+              [
+                "acid rain|acidic rain",
+                "form*|produc*|caus*|make*|creat*|lead*|becom*|turn*"
+              ]
+            ]
+          },
+          {
+            "text": "acid rain makes the lake more acidic, which harms or kills fish",
+            "hint": "Say what happens to the lake and how this affects the fish.",
+            "any": [
+              [
+                "lake*|water|river*",
+                "acid*",
+                "fish"
+              ],
+              [
+                "acid*|low ph|ph",
+                "fish",
+                "kill*|harm*|die|dies|death|cannot survive|cant survive|poison*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Sulfur dioxide dissolves in water droplets in clouds to form acid rain. The acid rain falls into the lake and makes it more acidic, which harms or kills the fish.",
+        "tests": [
+          {
+            "answer": "Sulfur dioxide dissolves in water droplets in clouds to form acid rain. The acid rain falls into the lake and makes it more acidic, which harms or kills the fish.",
+            "expect": 2
+          },
+          {
+            "answer": "It forms acid rain.",
+            "expect": 1
+          },
+          {
+            "answer": "The smoke poisons the fish.",
+            "expect": 0
+          },
+          {
+            "answer": "Sulfur dioxide causes global warming which heats the lake and kills the fish.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-effects-of-pollutants-q21",
@@ -629,7 +820,71 @@
       "markScheme": [
         "1 mark each for any two: damages trees/plants; acidifies lakes and rivers, harming fish; damages limestone or marble buildings and statues; corrodes metal structures"
       ],
-      "explanation": "Acid rain affects living things and buildings."
+      "explanation": "Acid rain affects living things and buildings.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "damages trees/plants",
+            "hint": "Think about living things on land.",
+            "any": [
+              [
+                "tree*|plant*|forest*|crop*|leaves|vegetation",
+                "damag*|kill*|harm*|die|dies|died|destroy*|affect*|dead|weaken*|strip*|stunt*|death"
+              ]
+            ]
+          },
+          {
+            "text": "acidifies lakes and rivers, harming fish",
+            "hint": "Think about water and what lives in it.",
+            "any": [
+              [
+                "lake*|river*|fish|aquatic|stream*|pond*",
+                "acid*|damag*|kill*|harm*|die|dies|died|destroy*|affect*|dead|weaken*|strip*|stunt*|death"
+              ]
+            ]
+          },
+          {
+            "text": "damages limestone or marble buildings and statues",
+            "hint": "Think about stone buildings.",
+            "any": [
+              [
+                "building*|statue*|limestone|marble|stone*|monument*",
+                "damag*|erod*|wear*|dissolv*|corrod*|weather*|react*|destroy*|harm*"
+              ]
+            ]
+          },
+          {
+            "text": "corrodes metal structures",
+            "hint": "Think about metal structures.",
+            "any": [
+              [
+                "metal*|iron|steel|bridge*|railing*",
+                "corrod*|rust*|damag*|react*|weaken*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It damages trees. It corrodes metal structures.",
+        "tests": [
+          {
+            "answer": "It damages trees. It corrodes metal structures.",
+            "expect": 2
+          },
+          {
+            "answer": "Kills trees and damages limestone statues",
+            "expect": 2
+          },
+          {
+            "answer": "Global warming, kills fish, damages buildings",
+            "expect": 1
+          },
+          {
+            "answer": "It makes things wet. It causes global warming.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-effects-of-pollutants-q22",
@@ -649,7 +904,66 @@
         "1 mark: carbon monoxide combines with haemoglobin so the blood carries less oxygen",
         "1 mark: so cells (especially in the brain) get less oxygen for respiration"
       ],
-      "explanation": "Less oxygen delivered means less aerobic respiration in cells, affecting the brain first."
+      "explanation": "Less oxygen delivered means less aerobic respiration in cells, affecting the brain first.",
+      "rubric": {
+        "points": [
+          {
+            "text": "carbon monoxide combines with haemoglobin so the blood carries less oxygen",
+            "hint": "Say what carbon monoxide does in the blood.",
+            "any": [
+              [
+                "haemoglobin|hemoglobin|red blood cell*",
+                "combin*|bind*|bond*|attach*|join*|react*|stick*"
+              ],
+              [
+                "less|reduc*|cannot|cant|not|lower",
+                "oxygen|o2|o₂",
+                "carr*|transport*"
+              ]
+            ],
+            "reject": [
+              [
+                "carbon dioxide|co2|co₂",
+                "haemoglobin|hemoglobin"
+              ]
+            ]
+          },
+          {
+            "text": "so cells (especially in the brain) get less oxygen for respiration",
+            "hint": "Say what this means for the cells.",
+            "any": [
+              [
+                "less|reduc*|not enough|lack*|lower|starv*|deprived",
+                "respir*"
+              ],
+              [
+                "brain|cells|tissue*|organ*",
+                "less|not enough|lack*|reduc*|lower|starv*|deprived|without",
+                "oxygen|o2|o₂"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Carbon monoxide combines with haemoglobin, so the blood carries less oxygen. This means the cells, especially in the brain, get less oxygen for respiration.",
+        "tests": [
+          {
+            "answer": "Carbon monoxide combines with haemoglobin, so the blood carries less oxygen. This means the cells, especially in the brain, get less oxygen for respiration.",
+            "expect": 2
+          },
+          {
+            "answer": "Carbon monoxide binds to haemoglobin.",
+            "expect": 1
+          },
+          {
+            "answer": "Carbon dioxide combines with haemoglobin. The brain gets less oxygen.",
+            "expect": 1
+          },
+          {
+            "answer": "It makes you tired.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-effects-of-pollutants-q23",
@@ -668,7 +982,58 @@
         "1 mark: particulates reflect sunlight so less reaches the surface",
         "1 mark: this has a cooling effect that partly cancels the warming caused by greenhouse gases"
       ],
-      "explanation": "The two effects act in opposite directions; reducing particulates may reveal more of the warming."
+      "explanation": "The two effects act in opposite directions; reducing particulates may reveal more of the warming.",
+      "rubric": {
+        "points": [
+          {
+            "text": "particulates reflect sunlight so less reaches the surface",
+            "hint": "Say what the particles do to sunlight.",
+            "any": [
+              [
+                "reflect*|block*|scatter*",
+                "sunlight|sun|light|radiation"
+              ],
+              [
+                "less|reduc*",
+                "sunlight|light|radiation",
+                "reach*|ground|surface|earth"
+              ]
+            ]
+          },
+          {
+            "text": "this has a cooling effect that partly cancels the warming caused by greenhouse gases",
+            "hint": "Say how this affects temperature compared with the greenhouse effect.",
+            "any": [
+              [
+                "cool*"
+              ],
+              [
+                "oppos*|cancel*|counteract*|offset*|balanc*",
+                "warm*|greenhouse"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Particulates reflect sunlight, so less sunlight reaches the surface. This has a cooling effect that partly cancels the warming caused by greenhouse gases.",
+        "tests": [
+          {
+            "answer": "Particulates reflect sunlight, so less sunlight reaches the surface. This has a cooling effect that partly cancels the warming caused by greenhouse gases.",
+            "expect": 2
+          },
+          {
+            "answer": "Particulates reflect sunlight.",
+            "expect": 1
+          },
+          {
+            "answer": "Global dimming adds to global warming.",
+            "expect": 0
+          },
+          {
+            "answer": "It makes it darker.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-effects-of-pollutants-q24",
@@ -685,7 +1050,41 @@
       "markScheme": [
         "1 mark: the acid reacts with the calcium carbonate in the limestone (so the stone wears away)"
       ],
-      "explanation": "Carbonates react with acids to form a salt, water and carbon dioxide, so the stone is slowly dissolved."
+      "explanation": "Carbonates react with acids to form a salt, water and carbon dioxide, so the stone is slowly dissolved.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the acid reacts with the calcium carbonate in the limestone (so the stone wears away)",
+            "hint": "Name what happens chemically between the acid and the stone.",
+            "any": [
+              [
+                "acid*",
+                "react*|neutralis*|neutraliz*",
+                "calcium carbonate|carbonate*|limestone"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The acid reacts with the calcium carbonate in the limestone, so the stone slowly wears away.",
+        "tests": [
+          {
+            "answer": "The acid reacts with the calcium carbonate in the limestone, so the stone slowly wears away.",
+            "expect": 1
+          },
+          {
+            "answer": "Limestone reacts with acids.",
+            "expect": 1
+          },
+          {
+            "answer": "Acid rain damages it.",
+            "expect": 0
+          },
+          {
+            "answer": "The acid melts the statue.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-effects-of-pollutants-q25",
@@ -701,7 +1100,46 @@
       "markScheme": [
         "1 mark: carbon monoxide"
       ],
-      "explanation": "Carbon monoxide, not carbon dioxide, binds to haemoglobin."
+      "explanation": "Carbon monoxide, not carbon dioxide, binds to haemoglobin.",
+      "rubric": {
+        "points": [
+          {
+            "text": "carbon monoxide",
+            "hint": "Name the gas made by incomplete combustion.",
+            "any": [
+              [
+                "carbon monoxide"
+              ],
+              [
+                "=CO"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Carbon monoxide.",
+        "tests": [
+          {
+            "answer": "Carbon monoxide.",
+            "expect": 1
+          },
+          {
+            "answer": "CO",
+            "expect": 1
+          },
+          {
+            "answer": "Carbon dioxide",
+            "expect": 0
+          },
+          {
+            "answer": "CO2",
+            "expect": 0
+          },
+          {
+            "answer": "Oxygen",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-effects-of-pollutants-q26",
@@ -715,7 +1153,124 @@
         "Level 2 (3 to 4 marks): respiratory problems and acid rain described, with at least two effects of acid rain.",
         "Level 1 (1 to 2 marks): one effect named, for example 'acid rain'."
       ],
-      "explanation": "Cover both human health and environmental effects for full marks."
+      "explanation": "Cover both human health and environmental effects for full marks.",
+      "rubric": {
+        "points": [
+          {
+            "text": "respiratory problems (irritate lungs, worsen asthma)",
+            "hint": "Describe an effect on human health.",
+            "any": [
+              [
+                "respirat*|breath*|asthma|lung*|airway*|bronchitis"
+              ]
+            ]
+          },
+          {
+            "text": "dissolve in water droplets in clouds to form acid rain",
+            "hint": "Say how these gases affect rain.",
+            "any": [
+              [
+                "acid rain|acidic rain",
+                "form*|caus*|produc*|make*|lead*|creat*|dissolv*"
+              ],
+              [
+                "dissolv*",
+                "acid*"
+              ]
+            ]
+          },
+          {
+            "text": "acid rain damages trees and plants",
+            "hint": "Describe an effect on plants.",
+            "any": [
+              [
+                "tree*|plant*|forest*|crop*|leaves|vegetation",
+                "damag*|kill*|harm*|die|dies|died|destroy*|affect*|dead|weaken*|strip*|stunt*|death"
+              ]
+            ]
+          },
+          {
+            "text": "acidifies lakes, harming fish",
+            "hint": "Describe an effect on water and what lives in it.",
+            "any": [
+              [
+                "lake*|river*|fish|aquatic|stream*|pond*",
+                "acid*|damag*|kill*|harm*|die|dies|died|destroy*|affect*|dead|weaken*|strip*|stunt*|death"
+              ]
+            ]
+          },
+          {
+            "text": "damages limestone or marble buildings and statues",
+            "hint": "Describe an effect on stone buildings.",
+            "any": [
+              [
+                "building*|statue*|limestone|marble|stone*|monument*",
+                "damag*|erod*|wear*|dissolv*|corrod*|weather*|react*|destroy*|harm*"
+              ]
+            ]
+          },
+          {
+            "text": "corrodes metal",
+            "hint": "Describe an effect on metal structures.",
+            "any": [
+              [
+                "metal*|iron|steel|bridge*|railing*",
+                "corrod*|rust*|damag*|react*|weaken*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              2
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              2
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Sulfur dioxide and oxides of nitrogen cause respiratory problems because they irritate the lungs and can make asthma worse. They also dissolve in water droplets in clouds to form acid rain. Acid rain damages trees and plants. It makes lakes more acidic, which harms fish. It also damages limestone and marble buildings and statues, and corrodes metal.",
+        "tests": [
+          {
+            "answer": "Sulfur dioxide and oxides of nitrogen cause respiratory problems because they irritate the lungs and can make asthma worse. They also dissolve in water droplets in clouds to form acid rain. Acid rain damages trees and plants. It makes lakes more acidic, which harms fish. It also damages limestone and marble buildings and statues, and corrodes metal.",
+            "expect": 4
+          },
+          {
+            "answer": "They form acid rain. This kills trees and damages limestone buildings because the acid reacts with them.",
+            "expect": 3
+          },
+          {
+            "answer": "They form acid rain, which kills trees and damages limestone buildings.",
+            "expect": 2
+          },
+          {
+            "answer": "They cause acid rain.",
+            "expect": 1
+          },
+          {
+            "answer": "They cause global warming.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-effects-of-pollutants-q27",
@@ -754,7 +1309,183 @@
         "Level 2 (3 to 4 marks): problems caused by at least three pollutants described with some evaluation.",
         "Level 1 (1 to 2 marks): some pollutants linked to simple effects with little evaluation."
       ],
-      "explanation": "Explain each pollutant's effect first, then weigh up the benefits and limitations of the ban."
+      "explanation": "Explain each pollutant's effect first, then weigh up the benefits and limitations of the ban.",
+      "rubric": {
+        "points": [
+          {
+            "text": "carbon monoxide: toxic, colourless and odourless so not easily detected",
+            "hint": "Describe the properties of carbon monoxide.",
+            "any": [
+              [
+                "toxic|poison*|colourless|odourless|colorless|odorless"
+              ]
+            ]
+          },
+          {
+            "text": "carbon monoxide combines with haemoglobin, reducing oxygen carried",
+            "hint": "Say what carbon monoxide does in the blood.",
+            "any": [
+              [
+                "haemoglobin|hemoglobin"
+              ],
+              [
+                "less|reduc*",
+                "oxygen|o2|o₂",
+                "carr*|blood|transport*"
+              ]
+            ],
+            "reject": [
+              [
+                "carbon dioxide|co2|co₂",
+                "haemoglobin|hemoglobin"
+              ]
+            ]
+          },
+          {
+            "text": "oxides of nitrogen and sulfur dioxide: respiratory problems such as asthma",
+            "hint": "Describe an effect of the acidic gases on health.",
+            "any": [
+              [
+                "respirat*|breath*|asthma|airway*|lung*"
+              ]
+            ]
+          },
+          {
+            "text": "they dissolve in water in clouds to form acid rain, damaging trees, lakes (fish) and limestone buildings",
+            "hint": "Describe an environmental effect of the acidic gases.",
+            "any": [
+              [
+                "acid*",
+                "tree*|plant*|lake*|fish|building*|limestone|statue*|forest*|metal*"
+              ],
+              [
+                "acid rain",
+                "form*|caus*|produc*|dissolv*|lead*"
+              ]
+            ]
+          },
+          {
+            "text": "particulates: health problems (lung damage, breathed deep into lungs)",
+            "hint": "Describe an effect of particulates on people.",
+            "any": [
+              [
+                "particulate*|soot|particle*",
+                "lung*|health|breath*|respirat*|asthma|heart|cancer"
+              ]
+            ]
+          },
+          {
+            "text": "particulates: global dimming",
+            "hint": "Describe an effect of particulates on sunlight.",
+            "any": [
+              [
+                "global dimming|dimming"
+              ],
+              [
+                "particulate*|soot|particle*",
+                "reflect*|block*",
+                "sunlight|light|sun"
+              ]
+            ]
+          },
+          {
+            "text": "evaluation: fewer older vehicles means lower concentrations of pollutants, fewer respiratory problems, less damage to buildings (newer cars release less)",
+            "hint": "Use Table 1 to say how the ban would help.",
+            "any": [
+              [
+                "ban|fewer|older|newer|city",
+                "less|lower|reduc*|fewer|improv*|cleaner",
+                "pollut*|concentrat*|air quality|emission*|asthma|respirat*|health|exhaust*|particulate*|oxides|carbon monoxide"
+              ]
+            ]
+          },
+          {
+            "text": "limitation: benefits mainly local, traffic may move elsewhere, other sources (power stations, heating) continue",
+            "hint": "Give a reason why the ban might not solve the problem.",
+            "any": [
+              [
+                "elsewhere|other area*|outside the city|around the city|other road*|divert*|move* to"
+              ],
+              [
+                "power station*|heating|factor*|industr*|other source*|lorr*|bus*",
+                "still|continu*|also|remain"
+              ],
+              [
+                "only|mainly",
+                "local|city centre"
+              ],
+              [
+                "cost*|expensive|afford*",
+                "replac*|new car*|newer car*|buy*|driver*|people|owner*"
+              ]
+            ]
+          },
+          {
+            "text": "conclusion: likely to improve air quality and health, especially for particulates and NOₓ",
+            "hint": "Finish with an overall judgement.",
+            "any": [
+              [
+                "overall|conclusion|conclude|on balance|worthwhile|good idea|beneficial|worth it|should go ahead"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              7,
+              8
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Carbon monoxide is toxic, and it is colourless and odourless so it is not easily detected. It combines with haemoglobin, so the blood carries less oxygen. Oxides of nitrogen and sulfur dioxide cause respiratory problems such as asthma. They also dissolve in water in clouds to form acid rain, which damages trees, harms fish in lakes and damages limestone buildings. Particulates are breathed deep into the lungs and cause lung damage. Particulates also cause global dimming because they reflect sunlight. Table 1 shows the older car releases much more of each pollutant, so the ban would mean lower concentrations of pollutants in the city centre and fewer respiratory problems. However, the benefits are mainly local, because traffic may move to other roads and other sources such as power stations and heating still continue. Overall, the ban is likely to improve air quality and health in the city centre, especially for particulates and oxides of nitrogen.",
+        "tests": [
+          {
+            "answer": "Carbon monoxide is toxic, and it is colourless and odourless so it is not easily detected. It combines with haemoglobin, so the blood carries less oxygen. Oxides of nitrogen and sulfur dioxide cause respiratory problems such as asthma. They also dissolve in water in clouds to form acid rain, which damages trees, harms fish in lakes and damages limestone buildings. Particulates are breathed deep into the lungs and cause lung damage. Particulates also cause global dimming because they reflect sunlight. Table 1 shows the older car releases much more of each pollutant, so the ban would mean lower concentrations of pollutants in the city centre and fewer respiratory problems. However, the benefits are mainly local, because traffic may move to other roads and other sources such as power stations and heating still continue. Overall, the ban is likely to improve air quality and health in the city centre, especially for particulates and oxides of nitrogen.",
+            "expect": 6
+          },
+          {
+            "answer": "Carbon monoxide is toxic. Sulfur dioxide causes acid rain which kills trees. Particulates cause global dimming. The ban would reduce pollution in the city so people are healthier.",
+            "expect": 4
+          },
+          {
+            "answer": "Carbon monoxide is poisonous. Particulates cause global dimming.",
+            "expect": 2
+          },
+          {
+            "answer": "Diesel cars are bad and cause global warming.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

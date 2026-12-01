@@ -531,7 +531,73 @@
       "acceptedAnswers": [
         "takes in energy from the surroundings",
         "temperature of surroundings decreases"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "a reaction that takes in energy from the surroundings",
+            "hint": "Where does the energy go, or come from?",
+            "any": [
+              {
+                "terms": [
+                  "tak*|taken|took|absorb*|transfer*|gain*|draw*|comes|came",
+                  "from the surround*|from surround*|from its surround*|from the environment|from environment|from its environment|from the water|from its water|from the solution|from its solution|from the mixture|from its mixture|from the air|from its air"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "surround*|environment|the water|the solution|the mixture|the air",
+                  "los*|lost|transfer*|giv*|cool*",
+                  "to the reaction|to the reactants|to the reacting|into the reaction|energy"
+                ],
+                "ordered": true
+              },
+              [
+                "temperature",
+                "surround*",
+                "decreas*|falls|drops|lower|goes down"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "transfer*|releas*|give* out|given out|giv* off|gave out|los*|lost|escap*|pass*|move*|go*|flows",
+                  "to|into",
+                  "surround*|environment|the water|the solution|the mixture|the air"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "surround*|environment|the water|the solution|the mixture|the air",
+                  "gain*|receiv*|absorb*|take* in|warm*|heat* up"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "A reaction that takes in energy from the surroundings, so the temperature of the surroundings decreases.",
+        "tests": [
+          {
+            "answer": "A reaction that takes in energy from the surroundings.",
+            "expect": 1
+          },
+          {
+            "answer": "A reaction that absorbs heat from its surroundings.",
+            "expect": 1
+          },
+          {
+            "answer": "A reaction that gets cold.",
+            "expect": 0
+          },
+          {
+            "answer": "A reaction that gives out energy to the surroundings.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-energy-and-reversible-reactions-q18",
@@ -549,7 +615,53 @@
         "blue",
         "white",
         "water"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "hydrated blue and anhydrous white",
+            "hint": "Give the colour of each form of copper sulfate.",
+            "any": [
+              {
+                "terms": [
+                  "blue",
+                  "white"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "hydrated copper sulfate white|hydrated copper sulphate white|hydrated is white|anhydrous copper sulfate blue|anhydrous copper sulphate blue|anhydrous is blue|hydrated white|anhydrous blue"
+              ]
+            ]
+          },
+          {
+            "text": "water",
+            "hint": "What else is produced?",
+            "any": [
+              [
+                "water|h2o|h₂o|steam"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "hydrated copper sulfate (blue) ⇌ anhydrous copper sulfate (white) + water",
+        "tests": [
+          {
+            "answer": "blue, white, water",
+            "expect": 2
+          },
+          {
+            "answer": "hydrated copper sulfate (blue) ⇌ anhydrous copper sulfate (white) + oxygen",
+            "expect": 1
+          },
+          {
+            "answer": "white, blue, hydrogen",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-energy-and-reversible-reactions-q19",
@@ -566,7 +678,62 @@
       "acceptedAnswers": [
         "add the liquid to anhydrous copper sulfate",
         "white to blue"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "add (a few drops of) the liquid to (white) anhydrous copper sulfate",
+            "hint": "What do you do with the liquid?",
+            "any": [
+              [
+                "add*|drop*|put|pour*|mix*|place",
+                "anhydrous|copper sulfate|copper sulphate|cuso4|cuso₄|white powder|white solid"
+              ]
+            ]
+          },
+          {
+            "text": "turns from white to blue if water is present",
+            "hint": "What is the result of a positive test?",
+            "any": [
+              {
+                "terms": [
+                  "white",
+                  "blue"
+                ],
+                "ordered": true
+              },
+              [
+                "turns|goes|becomes|changes|turn",
+                "blue"
+              ]
+            ],
+            "reject": [
+              [
+                "blue to white|turns white|goes white|becomes white"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Add a few drops of the liquid to white anhydrous copper sulfate. If water is present it turns from white to blue.",
+        "tests": [
+          {
+            "answer": "Add the liquid to anhydrous copper sulfate. It turns from white to blue.",
+            "expect": 2
+          },
+          {
+            "answer": "It turns blue.",
+            "expect": 1
+          },
+          {
+            "answer": "Use universal indicator.",
+            "expect": 0
+          },
+          {
+            "answer": "Add it to anhydrous copper sulfate and it turns from blue to white.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c6-energy-and-reversible-reactions-q20",
@@ -581,7 +748,44 @@
       "explanation": "This is the reverse reaction, so it has the opposite energy change: exothermic.",
       "acceptedAnswers": [
         "exothermic"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "exothermic",
+            "hint": "The reverse reaction has the opposite energy change.",
+            "any": [
+              [
+                "exothermic"
+              ]
+            ],
+            "reject": [
+              [
+                "endothermic"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Exothermic.",
+        "tests": [
+          {
+            "answer": "exothermic",
+            "expect": 1
+          },
+          {
+            "answer": "It is exothermic because it is the reverse reaction.",
+            "expect": 1
+          },
+          {
+            "answer": "endothermic",
+            "expect": 0
+          },
+          {
+            "answer": "neutral",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-energy-and-reversible-reactions-q21",
@@ -601,7 +805,50 @@
         "temperature rises",
         "steam",
         "fizzing or hissing"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "turns (from white to) blue",
+            "hint": "What colour change do you see?",
+            "any": [
+              [
+                "blue"
+              ]
+            ],
+            "reject": [
+              [
+                "turns white|goes white|becomes white"
+              ]
+            ]
+          },
+          {
+            "text": "gets hot / temperature increases (allow steam or hissing)",
+            "hint": "What else would you notice?",
+            "any": [
+              [
+                "hot|warm*|heats up|heat is given out|heat is released|temperature increas*|temperature rise*|temperature goes up|temperature went up|steam|hiss*|sizzl*|thermometer"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "It turns from white to blue. It gets hot.",
+        "tests": [
+          {
+            "answer": "It turns blue, it gets hot",
+            "expect": 2
+          },
+          {
+            "answer": "It turns blue, it gets cold",
+            "expect": 1
+          },
+          {
+            "answer": "It dissolves, it fizzes",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-energy-and-reversible-reactions-q22",
@@ -621,7 +868,54 @@
       "acceptedAnswers": [
         "heat",
         "water"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "heat it (for example in an evaporating basin or boiling tube)",
+            "hint": "What do you need to do to the blue crystals?",
+            "any": [
+              [
+                "heat*|bunsen|warm"
+              ]
+            ],
+            "reject": [
+              [
+                "add* water|cool*"
+              ]
+            ]
+          },
+          {
+            "text": "water (steam / water vapour) is the other product",
+            "hint": "Name the other product.",
+            "any": [
+              [
+                "water|steam|h2o|h₂o"
+              ]
+            ],
+            "reject": [
+              [
+                "add* water|adding water|add some water"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Heat the blue hydrated copper sulfate in an evaporating basin. The other product is water, given off as steam.",
+        "tests": [
+          {
+            "answer": "Heat it in an evaporating basin. Water is the other product.",
+            "expect": 2
+          },
+          {
+            "answer": "Heat it with a Bunsen burner.",
+            "expect": 1
+          },
+          {
+            "answer": "Add water to it. Oxygen.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-energy-and-reversible-reactions-q23",
@@ -640,7 +934,58 @@
         "exothermic",
         "same amount of energy",
         "energy conserved"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "−40 kJ (40 kJ given out / exothermic)",
+            "hint": "Give the value with its sign.",
+            "any": [
+              [
+                "-40"
+              ],
+              [
+                "minus 40"
+              ],
+              [
+                "40",
+                "given out|releas*|exothermic|negative"
+              ],
+              [
+                "exothermic"
+              ]
+            ]
+          },
+          {
+            "text": "the same amount of energy is transferred in each direction (energy is conserved)",
+            "hint": "Why is the size the same?",
+            "any": [
+              [
+                "same|equal",
+                "energy|amount"
+              ],
+              [
+                "conserv*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The energy change of the reverse reaction is −40 kJ. The same amount of energy is transferred in each direction, so 40 kJ is given out.",
+        "tests": [
+          {
+            "answer": "−40 kJ because the same amount of energy is transferred in each direction.",
+            "expect": 2
+          },
+          {
+            "answer": "-40 kJ",
+            "expect": 1
+          },
+          {
+            "answer": "+40 kJ because it is the same reaction.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-energy-and-reversible-reactions-q24",
@@ -661,7 +1006,54 @@
         "the heat comes from the Bunsen burner",
         "energy is taken in from the flame",
         "endothermic"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "the solid is hot because energy is being supplied by heating",
+            "hint": "Where does the heat come from?",
+            "any": [
+              [
+                "flame|bunsen|heating|burner|heat source|being heated|supplied|heated",
+                "hot|heat*|energy|temperature"
+              ]
+            ]
+          },
+          {
+            "text": "the reaction takes in energy (from the flame), so it is endothermic",
+            "hint": "What does the reaction do with energy?",
+            "any": [
+              [
+                "endothermic"
+              ],
+              [
+                "take* in|taken in|absorb*|takes in",
+                "energy|heat"
+              ]
+            ],
+            "reject": [
+              [
+                "reaction is exothermic|it is exothermic|its exothermic"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The solid is hot because energy is being supplied by the Bunsen burner. The reaction takes in energy from the flame, so it is endothermic.",
+        "tests": [
+          {
+            "answer": "It is hot because the Bunsen burner is heating it. The reaction takes in energy so it is endothermic.",
+            "expect": 2
+          },
+          {
+            "answer": "The reaction is endothermic.",
+            "expect": 1
+          },
+          {
+            "answer": "The student is right.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-energy-and-reversible-reactions-q25",
@@ -681,7 +1073,104 @@
         "forward arrow down",
         "reverse arrow up",
         "arrows same length"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "products drawn at a lower energy than reactants",
+            "hint": "Where are the products?",
+            "any": [
+              {
+                "terms": [
+                  "product*",
+                  "lower|less energy|below|smaller energy|beneath",
+                  "reactant*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "reactant*",
+                  "higher|more energy|above|greater energy",
+                  "product*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "product*",
+                  "higher|more energy|above|greater energy",
+                  "reactant*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "reactant*",
+                  "lower|less energy|below|beneath",
+                  "product*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "forward arrow points down (energy given out) and reverse arrow points up (energy taken in)",
+            "hint": "Which way does each arrow point?",
+            "any": [
+              {
+                "terms": [
+                  "forward",
+                  "down*",
+                  "reverse|backward*|back reaction|backwards reaction",
+                  "up|upward*|upwards"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "reverse|backward*|back reaction|backwards reaction",
+                  "up|upward*|upwards",
+                  "forward",
+                  "down*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "both arrows are the same length / same size of energy change",
+            "hint": "Compare the size of the arrows.",
+            "any": [
+              [
+                "same|equal",
+                "length|size|long|amount of energy|magnitude|energy change|value"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The products are drawn at a lower energy than the reactants. The forward arrow points down, because energy is given out, and the reverse arrow points up, because energy is taken in. Both arrows are the same length, because the same amount of energy is transferred.",
+        "tests": [
+          {
+            "answer": "Products are lower than the reactants. The forward arrow points down and the reverse arrow points up. The arrows are the same length.",
+            "expect": 3
+          },
+          {
+            "answer": "The products are lower than the reactants.",
+            "expect": 1
+          },
+          {
+            "answer": "It is a curve.",
+            "expect": 0
+          },
+          {
+            "answer": "The products are lower than the reactants. The forward arrow points up and the reverse arrow points down.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c6-energy-and-reversible-reactions-q26",
@@ -695,7 +1184,150 @@
         "Level 2 (3 to 4 marks): a clear method covering both directions with colour changes and correct energy changes linked to observations.",
         "Level 1 (1 to 2 marks): describes one direction or gives colour changes without energy changes."
       ],
-      "explanation": "Make sure you describe both directions, with the colour change and the energy change for each."
+      "explanation": "Make sure you describe both directions, with the colour change and the energy change for each.",
+      "rubric": {
+        "points": [
+          {
+            "text": "place blue hydrated copper sulfate in a boiling tube or evaporating basin and heat it",
+            "hint": "How do you start?",
+            "any": [
+              [
+                "heat*",
+                "blue|hydrated|copper sulfate|copper sulphate|cuso4|cuso₄"
+              ]
+            ]
+          },
+          {
+            "text": "it turns white as water is driven off",
+            "hint": "What do you see when it is heated?",
+            "any": [
+              {
+                "terms": [
+                  "blue",
+                  "white"
+                ],
+                "ordered": true
+              },
+              [
+                "white",
+                "turn*|goes|becomes|change*"
+              ]
+            ]
+          },
+          {
+            "text": "this direction needs heating, so it is endothermic",
+            "hint": "What type of energy change is the heating direction?",
+            "any": [
+              [
+                "endothermic"
+              ]
+            ],
+            "reject": [
+              [
+                "heating is exothermic|forward reaction is exothermic|dehydration is exothermic|removing water is exothermic|heating it is exothermic|forward is exothermic"
+              ]
+            ]
+          },
+          {
+            "text": "allow to cool, then add a few drops of water",
+            "hint": "What do you do next?",
+            "any": [
+              [
+                "add*|drop*|pour*",
+                "water"
+              ]
+            ]
+          },
+          {
+            "text": "it turns blue again",
+            "hint": "What colour change do you see?",
+            "any": [
+              [
+                "blue",
+                "turn*|goes|becomes|change*|again|back"
+              ]
+            ]
+          },
+          {
+            "text": "it gets hot (measure with a thermometer); this direction is exothermic",
+            "hint": "What energy change do you detect?",
+            "any": [
+              [
+                "exothermic"
+              ],
+              [
+                "hot|warm*|heats up|heat is given out|heat is released|temperature increas*|temperature rise*|temperature goes up|temperature went up|steam|hiss*|sizzl*|thermometer"
+              ]
+            ],
+            "reject": [
+              [
+                "adding water is endothermic|reverse reaction is endothermic|reverse is endothermic|hydration is endothermic|adding the water is endothermic"
+              ]
+            ]
+          },
+          {
+            "text": "the same reaction goes in both directions, so it is reversible",
+            "hint": "What does this show?",
+            "any": [
+              [
+                "reversible|both directions|both ways"
+              ]
+            ]
+          },
+          {
+            "text": "wear eye protection, as hot solid may spit",
+            "hint": "What safety precaution is needed?",
+            "any": [
+              [
+                "goggles|eye protection|safety glasses|safety spectacles|spit*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Put blue hydrated copper sulfate in a boiling tube and heat it with a Bunsen burner. It turns white as water is driven off. This direction needs heating, so it is endothermic. Let the white anhydrous copper sulfate cool, then add a few drops of water. It turns blue again and the tube gets hot, which can be measured with a thermometer, so this direction is exothermic. The same reaction goes in both directions, so it is reversible. Wear eye protection because the hot solid may spit.",
+        "tests": [
+          {
+            "answer": "Heat blue copper sulfate and it turns white. This is endothermic. Then add water and it turns blue again and gets hot, so this is exothermic.",
+            "expect": 4
+          },
+          {
+            "answer": "Heat the blue copper sulfate and it turns white.",
+            "expect": 2
+          },
+          {
+            "answer": "Heat it and add water.",
+            "expect": 1
+          },
+          {
+            "answer": "Mix the chemicals and watch what happens.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-energy-and-reversible-reactions-q27",
@@ -725,7 +1357,120 @@
         "Level 2 (3 to 4 marks): states the expected value of 78 kJ with reason, and explains at least two sensible sources of the lower value.",
         "Level 1 (1 to 2 marks): gives one reason, such as heat loss, with limited explanation."
       ],
-      "explanation": "The theory says the energy given out should equal the energy taken in. Practical values are usually lower because energy escapes to the surroundings."
+      "explanation": "The theory says the energy given out should equal the energy taken in. Practical values are usually lower because energy escapes to the surroundings.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the true value should be 78 kJ per mole because the same amount of energy is transferred in each direction",
+            "hint": "What value should the student have got, and why?",
+            "any": [
+              [
+                "78",
+                "same|equal|should|expected|both|reverse|direction"
+              ]
+            ]
+          },
+          {
+            "text": "energy is lost to the surroundings (air, beaker), so the measured temperature rise is too small",
+            "hint": "Where did some of the energy go?",
+            "any": [
+              [
+                "energy|heat",
+                "lost|los*|transfer*|escap*|wasted",
+                "surround*|air|beaker|environment|room"
+              ]
+            ]
+          },
+          {
+            "text": "a glass beaker conducts heat",
+            "hint": "What is wrong with the container?",
+            "any": [
+              [
+                "glass|beaker",
+                "conduct*|not insulat*|poor insulator|good conductor|bad insulator"
+              ]
+            ]
+          },
+          {
+            "text": "use a polystyrene cup with a lid to reduce losses",
+            "hint": "How could the method be improved?",
+            "any": [
+              [
+                "polystyrene|insulat*|lid|cotton wool"
+              ]
+            ]
+          },
+          {
+            "text": "the anhydrous copper sulfate may already have absorbed some water from the air",
+            "hint": "Was the anhydrous copper sulfate fully anhydrous?",
+            "any": [
+              [
+                "absorb*|already|partly|partially|some water|moisture|humid*|not fully|not completely",
+                "water|hydrated|air|moisture|anhydrous"
+              ]
+            ]
+          },
+          {
+            "text": "not all of the anhydrous copper sulfate may have reacted with the water",
+            "hint": "Did all of it react?",
+            "any": [
+              [
+                "not all|incomplete|did not fully|didnt fully|not fully|not completely|unreacted|some of it did not|not react",
+                "react*|anhydrous|copper sulfate|copper sulphate"
+              ]
+            ]
+          },
+          {
+            "text": "the thermometer may not have been read at the maximum temperature",
+            "hint": "Think about reading the thermometer.",
+            "any": [
+              [
+                "maximum|highest|peak",
+                "temperature|read*|thermometer"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              2
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The expected value is 78 kJ per mole, because the same amount of energy is transferred in each direction. The student's value is lower because energy is lost to the surroundings through the glass beaker, which conducts heat, so the measured temperature rise is too small. Using a polystyrene cup with a lid would reduce this. Also, the anhydrous copper sulfate may already have absorbed some water from the air, so less reaction took place.",
+        "tests": [
+          {
+            "answer": "It should be 78 kJ because the same energy is transferred both ways. Heat is lost to the surroundings through the glass beaker, which conducts heat. Some of the copper sulfate may have absorbed water from the air already.",
+            "expect": 4
+          },
+          {
+            "answer": "Heat was lost to the surroundings.",
+            "expect": 1
+          },
+          {
+            "answer": "The student did it wrong.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-energy-and-reversible-reactions-q28",
@@ -740,7 +1485,179 @@
         "Level 2 (3 to 4 marks): describes both colour changes and at least one correct energy change, with some reference to the test for water.",
         "Level 1 (1 to 2 marks): simple statements about colours or energy, with little linking."
       ],
-      "explanation": "A full answer links each direction to its colour change and energy change, states that the energy amounts are equal, and explains the water test."
+      "explanation": "A full answer links each direction to its colour change and energy change, states that the energy amounts are equal, and explains the water test.",
+      "rubric": {
+        "points": [
+          {
+            "text": "hydrated copper sulfate (blue) ⇌ anhydrous copper sulfate (white) + water",
+            "hint": "Include the word equation.",
+            "any": [
+              {
+                "terms": [
+                  "hydrated copper sulfate|hydrated copper sulphate",
+                  "anhydrous copper sulfate|anhydrous copper sulphate",
+                  "water"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "heating blue hydrated copper sulfate drives off water; it turns white",
+            "hint": "What does heating do to the colour?",
+            "any": [
+              [
+                "heat*",
+                "white"
+              ],
+              {
+                "terms": [
+                  "blue",
+                  "white"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "the forward reaction is endothermic because energy has to be supplied",
+            "hint": "What is the energy change in the heating direction?",
+            "any": [
+              [
+                "endothermic"
+              ]
+            ],
+            "reject": [
+              [
+                "heating is exothermic|forward reaction is exothermic|dehydration is exothermic|removing water is exothermic|heating it is exothermic|forward is exothermic"
+              ]
+            ]
+          },
+          {
+            "text": "adding water to white anhydrous copper sulfate turns it blue",
+            "hint": "What does adding water do to the colour?",
+            "any": [
+              [
+                "water",
+                "blue"
+              ]
+            ]
+          },
+          {
+            "text": "this reverse reaction is exothermic; the mixture gets hot",
+            "hint": "What is the energy change when water is added?",
+            "any": [
+              [
+                "exothermic"
+              ],
+              [
+                "hot|warm*|heats up|heat is given out|heat is released|temperature increas*|temperature rise*|temperature goes up|temperature went up|steam|hiss*|sizzl*|thermometer"
+              ]
+            ],
+            "reject": [
+              [
+                "adding water is endothermic|reverse reaction is endothermic|reverse is endothermic|hydration is endothermic|adding the water is endothermic"
+              ]
+            ]
+          },
+          {
+            "text": "if a reversible reaction is endothermic in one direction it is exothermic in the other",
+            "hint": "State the general rule.",
+            "any": [
+              [
+                "endothermic",
+                "exothermic",
+                "one direction|other direction|reverse|other way|opposite|both"
+              ],
+              [
+                "opposite",
+                "energy|direction"
+              ]
+            ]
+          },
+          {
+            "text": "the same amount of energy is transferred in each direction (e.g. 78 kJ per mole each way)",
+            "hint": "Compare the amounts of energy.",
+            "any": [
+              [
+                "same|equal",
+                "energy|amount|78"
+              ]
+            ]
+          },
+          {
+            "text": "anhydrous copper sulfate is used to test for water: white to blue shows water is present",
+            "hint": "How is this used as a test?",
+            "any": [
+              [
+                "test|detect*|show*|presence|identify|indicate*",
+                "water"
+              ]
+            ]
+          },
+          {
+            "text": "the test does not show whether water is pure",
+            "hint": "What can't the test tell you?",
+            "any": [
+              [
+                "pure|purity"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              7,
+              8
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              8
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Hydrated copper sulfate (blue) ⇌ anhydrous copper sulfate (white) + water. Heating blue hydrated copper sulfate drives off water, so it turns white. This forward reaction is endothermic because energy has to be supplied. Adding water to white anhydrous copper sulfate turns it blue again. This reverse reaction is exothermic, so the mixture gets hot. If a reversible reaction is endothermic in one direction, it is exothermic in the other, and the same amount of energy is transferred in each direction. White anhydrous copper sulfate is used to test for water: if it turns blue, water is present, but this does not show whether the water is pure.",
+        "tests": [
+          {
+            "answer": "Hydrated copper sulfate ⇌ anhydrous copper sulfate + water. Heating turns the blue crystals white, which is endothermic. Adding water turns it blue again and it gets hot, so this is exothermic. The same amount of energy is transferred each way. Anhydrous copper sulfate is used to test for water because it turns blue.",
+            "expect": 6
+          },
+          {
+            "answer": "Heating makes it turn white. Adding water makes it blue.",
+            "expect": 2
+          },
+          {
+            "answer": "It changes colour.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

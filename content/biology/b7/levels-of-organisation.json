@@ -484,7 +484,84 @@
         "1 mark: (a) algae",
         "1 mark: (b) stickleback"
       ],
-      "explanation": "Algae are the producer, water fleas the primary consumer, sticklebacks the secondary consumer and pike the tertiary consumer."
+      "explanation": "Algae are the producer, water fleas the primary consumer, sticklebacks the secondary consumer and pike the tertiary consumer.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(a) algae",
+            "hint": "The producer is the organism at the start of the food chain.",
+            "any": [
+              [
+                "alga*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "producer",
+                  "stickleback|water flea*|pike"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "stickleback*",
+                  "alga*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "(b) stickleback",
+            "hint": "The secondary consumer eats the primary consumer.",
+            "any": [
+              [
+                "stickleback*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "secondary consumer",
+                  "alga*|water flea*|pike"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "stickleback*",
+                  "alga*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "(a) Algae (b) Stickleback",
+        "tests": [
+          {
+            "answer": "(a) Algae (b) Stickleback",
+            "expect": 2
+          },
+          {
+            "answer": "(a) algae (b) water flea",
+            "expect": 1
+          },
+          {
+            "answer": "(a) pike (b) water flea",
+            "expect": 0
+          },
+          {
+            "answer": "(a) stickleback (b) algae",
+            "expect": 0
+          },
+          {
+            "answer": "The producer is algae. The secondary consumer is the stickleback.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-levels-of-organisation-q12",
@@ -504,7 +581,53 @@
         "1 mark: an organism that makes (synthesises) its own food molecules",
         "1 mark: by photosynthesis (for example a green plant or alga making glucose)"
       ],
-      "explanation": "Producers capture light energy and make glucose, which provides biomass for the rest of the food chain."
+      "explanation": "Producers capture light energy and make glucose, which provides biomass for the rest of the food chain.",
+      "rubric": {
+        "points": [
+          {
+            "text": "An organism that makes (synthesises) its own food molecules",
+            "hint": "Say what a producer does that consumers cannot.",
+            "any": [
+              [
+                "make*|produc*|synthesi*|creat*",
+                "own food|own glucose|glucose|food|sugar*|organic|biomass|molecule*"
+              ]
+            ]
+          },
+          {
+            "text": "By photosynthesis (for example a green plant or alga making glucose)",
+            "hint": "Name the process.",
+            "any": [
+              [
+                "photosynthes*"
+              ],
+              [
+                "green plant*|alga*",
+                "light|glucose|sun*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A producer is an organism that makes its own food molecules, such as glucose, by photosynthesis. Green plants and algae are producers.",
+        "tests": [
+          {
+            "answer": "A producer is an organism that makes its own food molecules, such as glucose, by photosynthesis. Green plants and algae are producers.",
+            "expect": 2
+          },
+          {
+            "answer": "It makes its own food.",
+            "expect": 1
+          },
+          {
+            "answer": "Something that produces energy.",
+            "expect": 0
+          },
+          {
+            "answer": "A plant that does photosynthesis.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-levels-of-organisation-q13",
@@ -526,7 +649,66 @@
         "1 mark: use a random number generator (or table) to generate coordinates",
         "1 mark: place the quadrat at each coordinate and repeat for a large number of quadrats (for example 10 or more)"
       ],
-      "explanation": "Coordinates generated randomly remove the investigator's choice, avoiding bias. Using many quadrats makes the sample more representative."
+      "explanation": "Coordinates generated randomly remove the investigator's choice, avoiding bias. Using many quadrats makes the sample more representative.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Lay out two tape measures at right angles along two edges of the field to form axes",
+            "hint": "Say how to set up a grid on the field.",
+            "any": [
+              [
+                "tape*|measure*|ruler*",
+                "right angle*|perpendicular|90|axes|axis|grid|edge*"
+              ],
+              [
+                "grid"
+              ]
+            ]
+          },
+          {
+            "text": "Use a random number generator (or table) to generate coordinates",
+            "hint": "Say how the positions are chosen without bias.",
+            "any": [
+              [
+                "random*",
+                "number*|coordinate*|generat*|calculator|table|dice"
+              ]
+            ]
+          },
+          {
+            "text": "Place the quadrat at each coordinate and repeat for a large number of quadrats",
+            "hint": "Say where the quadrat goes and how many to use.",
+            "any": [
+              [
+                "quadrat*|it",
+                "coordinate*|position*|point*"
+              ],
+              [
+                "repeat*|many|lots|large number|10|ten|20|twenty|several|more quadrat*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Lay out two tape measures at right angles along two edges of the field to form axes. Use a random number generator to give a pair of coordinates. Place the quadrat at those coordinates, and repeat for a large number of quadrats, such as 10 or more.",
+        "tests": [
+          {
+            "answer": "Lay out two tape measures at right angles along two edges of the field to form axes. Use a random number generator to give a pair of coordinates. Place the quadrat at those coordinates, and repeat for a large number of quadrats, such as 10 or more.",
+            "expect": 3
+          },
+          {
+            "answer": "Throw the quadrat over your shoulder.",
+            "expect": 0
+          },
+          {
+            "answer": "Use a random number generator to get coordinates and place the quadrat there.",
+            "expect": 2
+          },
+          {
+            "answer": "Place the quadrats randomly around the field.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-levels-of-organisation-q14",
@@ -546,7 +728,52 @@
         "1 mark: a sensible rule, for example count a plant only if more than half of it is inside, or count those touching the top and left edges but not the other two",
         "1 mark: so counting is consistent between quadrats / results are comparable"
       ],
-      "explanation": "Without a clear rule, borderline plants may be counted differently each time, reducing the reliability and comparability of the data."
+      "explanation": "Without a clear rule, borderline plants may be counted differently each time, reducing the reliability and comparability of the data.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A sensible rule, e.g. count a plant only if more than half is inside, or count those touching two sides only",
+            "hint": "Give a clear rule for plants on the edge.",
+            "any": [
+              [
+                "more than half|over half|half|50%|majority|most of"
+              ],
+              [
+                "touch*|edge*|side*|overlap*",
+                "top|left|bottom|right|two|2|only|half"
+              ]
+            ]
+          },
+          {
+            "text": "So counting is consistent between quadrats / results are comparable",
+            "hint": "Say why the same rule matters.",
+            "any": [
+              [
+                "consistent*|comparab*|compar*|same way|same rule|fair|reliab*|repeatab*|reproducib*|accura*|precise|every time|each time"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Only count a plant if more than half of it is inside the quadrat. This means counting is consistent between quadrats, so the results can be compared fairly.",
+        "tests": [
+          {
+            "answer": "Only count a plant if more than half of it is inside the quadrat. This means counting is consistent between quadrats, so the results can be compared fairly.",
+            "expect": 2
+          },
+          {
+            "answer": "Count plants touching the top and left sides only.",
+            "expect": 1
+          },
+          {
+            "answer": "Count all of them.",
+            "expect": 0
+          },
+          {
+            "answer": "Use the same rule so it is consistent.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-levels-of-organisation-q15",
@@ -565,7 +792,64 @@
         "1 mark: an abiotic factor (light intensity, temperature, soil moisture, soil pH)",
         "1 mark: matching equipment (light meter, thermometer or temperature probe, moisture meter, pH probe or soil test kit)"
       ],
-      "explanation": "Measuring an abiotic factor at each point lets you look for a correlation between the factor and the distribution of the species."
+      "explanation": "Measuring an abiotic factor at each point lets you look for a correlation between the factor and the distribution of the species.",
+      "rubric": {
+        "points": [
+          {
+            "text": "An abiotic factor (light intensity, temperature, soil moisture, soil pH)",
+            "hint": "Name a non-living factor.",
+            "any": [
+              [
+                "light|temperature|moisture|ph|water content|wetness|humidity"
+              ]
+            ]
+          },
+          {
+            "text": "Matching equipment (light meter, thermometer or temperature probe, moisture meter, pH probe or soil test kit)",
+            "hint": "Name the equipment that measures that factor.",
+            "any": [
+              [
+                "light",
+                "meter|sensor|probe"
+              ],
+              [
+                "temperature|heat",
+                "thermometer|probe|sensor|data logger"
+              ],
+              [
+                "thermometer"
+              ],
+              [
+                "moisture|water|wet*",
+                "meter|probe|sensor"
+              ],
+              [
+                "ph",
+                "probe|meter|indicator|test kit|kit|paper"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Light intensity, measured with a light meter.",
+        "tests": [
+          {
+            "answer": "Light intensity, measured with a light meter.",
+            "expect": 2
+          },
+          {
+            "answer": "Soil pH using a pH probe.",
+            "expect": 2
+          },
+          {
+            "answer": "Light intensity",
+            "expect": 1
+          },
+          {
+            "answer": "Number of rabbits using binoculars",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-levels-of-organisation-q16",
@@ -621,7 +905,74 @@
         "1 mark: only one transect / few quadrats so data may not be representative / correlation does not prove causation",
         "1 mark: improvement: repeat with several transects, or measure other abiotic factors at each quadrat"
       ],
-      "explanation": "Field data show correlation. Shade from trees also changes moisture and temperature, so the cause cannot be identified from one transect alone."
+      "explanation": "Field data show correlation. Shade from trees also changes moisture and temperature, so the cause cannot be identified from one transect alone.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Other factors (e.g. soil moisture, temperature, soil pH) may also change along the transect",
+            "hint": "Think about what else changes from the trees to the field.",
+            "any": [
+              [
+                "other|also|another|different",
+                "factor*|variable*|moisture|temperature|ph|water|change*"
+              ],
+              [
+                "moisture|temperature|soil ph|ph|water|nutrient*|mineral*"
+              ]
+            ]
+          },
+          {
+            "text": "Only one transect / few quadrats so data may not be representative / correlation does not prove causation",
+            "hint": "Think about how much data there is, or what a pattern can prove.",
+            "any": [
+              [
+                "one|single|only|few|small",
+                "transect|quadrat*|sample*|data|result*"
+              ],
+              [
+                "correlat*"
+              ],
+              [
+                "not|cannot|doesnt|doesn't",
+                "prove*|causation|cause|representative"
+              ]
+            ]
+          },
+          {
+            "text": "Improvement: repeat with several transects, or measure other abiotic factors at each quadrat",
+            "hint": "Suggest how to make the study better.",
+            "any": [
+              [
+                "repeat*|more|several|many|other|another|different|extra",
+                "transect*|quadrat*|site*|location*|place*|direction*"
+              ],
+              [
+                "measure*|record*|control*",
+                "moisture|temperature|ph|other factor*|other abiotic|other variable*|water"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Other factors such as soil moisture and temperature may also change along the transect, so light might not be the cause. Only one transect was used, so the data may not be representative, and correlation does not prove causation. To improve it, repeat with several transects and measure soil moisture and temperature at each quadrat too.",
+        "tests": [
+          {
+            "answer": "Other factors such as soil moisture and temperature may also change along the transect, so light might not be the cause. Only one transect was used, so the data may not be representative, and correlation does not prove causation. To improve it, repeat with several transects and measure soil moisture and temperature at each quadrat too.",
+            "expect": 3
+          },
+          {
+            "answer": "Only one transect was used. Repeat with more transects.",
+            "expect": 2
+          },
+          {
+            "answer": "The student might have counted wrong.",
+            "expect": 0
+          },
+          {
+            "answer": "Soil moisture could also change.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-levels-of-organisation-q17",
@@ -645,7 +996,68 @@
         "1 mark: so more predators survive and reproduce",
         "1 mark: reproduction (and growth of young) takes time, so the predator increase lags behind / the predator peak is reached when prey are already falling"
       ],
-      "explanation": "The key word is 'lag': predator numbers respond to food supply only after a breeding delay."
+      "explanation": "The key word is 'lag': predator numbers respond to food supply only after a breeding delay.",
+      "rubric": {
+        "points": [
+          {
+            "text": "When prey increase there is more food for predators",
+            "hint": "Think about what more prey means for predators.",
+            "any": [
+              [
+                "more|increas*|plenty|lots",
+                "food"
+              ],
+              [
+                "more|increas*",
+                "prey",
+                "eat*"
+              ]
+            ]
+          },
+          {
+            "text": "So more predators survive and reproduce",
+            "hint": "Say what extra food allows predators to do.",
+            "any": [
+              [
+                "predator*|they",
+                "surviv*|reproduc*|breed*|offspring|young|have babies"
+              ]
+            ]
+          },
+          {
+            "text": "Reproduction takes time, so the predator increase lags behind",
+            "hint": "Explain why there is a delay.",
+            "any": [
+              [
+                "time|delay*|lag*|while|later|longer"
+              ],
+              [
+                "already",
+                "fall*|decreas*|declin*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "When the prey population increases there is more food for the predators. So more predators survive and reproduce. Reproduction and the growth of young take time, so the increase in predators lags behind and the predator peak comes when prey numbers are already falling.",
+        "tests": [
+          {
+            "answer": "When the prey population increases there is more food for the predators. So more predators survive and reproduce. Reproduction and the growth of young take time, so the increase in predators lags behind and the predator peak comes when prey numbers are already falling.",
+            "expect": 3
+          },
+          {
+            "answer": "There is more food so more predators survive and reproduce.",
+            "expect": 2
+          },
+          {
+            "answer": "The predators eat the prey.",
+            "expect": 0
+          },
+          {
+            "answer": "Predators reproduce and it takes time.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-levels-of-organisation-q18",
@@ -660,7 +1072,44 @@
       "markScheme": [
         "1 mark: secondary consumer"
       ],
-      "explanation": "Secondary consumers eat primary consumers; tertiary consumers eat secondary consumers."
+      "explanation": "Secondary consumers eat primary consumers; tertiary consumers eat secondary consumers.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Secondary consumer",
+            "hint": "Count the steps up the food chain.",
+            "any": [
+              [
+                "secondary|second"
+              ]
+            ],
+            "reject": [
+              [
+                "primary consumer",
+                "eat*"
+              ],
+              [
+                "tertiary"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Secondary consumer",
+        "tests": [
+          {
+            "answer": "Secondary consumer",
+            "expect": 1
+          },
+          {
+            "answer": "Tertiary consumer",
+            "expect": 0
+          },
+          {
+            "answer": "Predator",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-levels-of-organisation-q19",
@@ -869,7 +1318,159 @@
         "Level 2 (3 to 4 marks): a method including quadrats and counting with either random placement or the calculation described.",
         "Level 1 (1 to 2 marks): basic statements such as 'use a quadrat and count the daisies'."
       ],
-      "explanation": "Top answers cover: how to place quadrats randomly, what to count, how many repeats, and the scaling-up calculation with matching area units."
+      "explanation": "Top answers cover: how to place quadrats randomly, what to count, how many repeats, and the scaling-up calculation with matching area units.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Measure the length and width of the field to find its area",
+            "hint": "You need the size of the whole field.",
+            "any": [
+              [
+                "field|area",
+                "length|width|measur*|size|area"
+              ]
+            ]
+          },
+          {
+            "text": "Lay two tape measures at right angles to form axes",
+            "hint": "Set up a grid.",
+            "any": [
+              [
+                "tape*",
+                "right angle*|perpendicular|90|axes|axis|grid"
+              ],
+              [
+                "grid"
+              ]
+            ]
+          },
+          {
+            "text": "Use a random number generator to give coordinates",
+            "hint": "Say how positions are chosen without bias.",
+            "any": [
+              [
+                "random*",
+                "number*|coordinate*|generat*|table"
+              ]
+            ]
+          },
+          {
+            "text": "Place a quadrat at the coordinates and count the number of daisies inside",
+            "hint": "Say what you count and where.",
+            "any": [
+              [
+                "count*|number of|record*",
+                "dais*|plant*"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat for a large number of quadrats (e.g. 10 to 20)",
+            "hint": "Say how many samples to take.",
+            "any": [
+              [
+                "repeat*|many|large number|lots|10|ten|20|twenty|several|at least"
+              ]
+            ]
+          },
+          {
+            "text": "Calculate the mean number per quadrat",
+            "hint": "Process the counts.",
+            "any": [
+              [
+                "mean|average"
+              ]
+            ]
+          },
+          {
+            "text": "Estimated population = mean per quadrat × (field area ÷ quadrat area)",
+            "hint": "Scale your sample up to the whole field.",
+            "any": [
+              {
+                "terms": [
+                  "mean|average",
+                  "times",
+                  "area"
+                ],
+                "ordered": false
+              },
+              [
+                "field area|area of the field|total area",
+                "divided by|times|quadrat area|area of the quadrat|area of quadrat|scale*|multipl*"
+              ],
+              [
+                "scale* up|multiply up|multiplied up"
+              ]
+            ]
+          },
+          {
+            "text": "Use a rule for daisies on the edge",
+            "hint": "Be consistent with daisies on the border.",
+            "any": [
+              [
+                "edge*|border*|half|touching|partly"
+              ]
+            ]
+          }
+        ],
+        "method": true,
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "requires": [
+              3,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "requires": [
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Measure the length and width of the field to find its area. Lay two tape measures at right angles along two edges to form axes. Use a random number generator to give coordinates and place a 1 m² quadrat at each pair of coordinates. Count the number of daisies inside the quadrat, only counting daisies on the edge if more than half is inside. Repeat for at least 20 quadrats. Calculate the mean number of daisies per quadrat. Estimated population = mean number per quadrat × (field area ÷ quadrat area).",
+        "tests": [
+          {
+            "answer": "Measure the length and width of the field to find its area. Lay two tape measures at right angles along two edges to form axes. Use a random number generator to give coordinates and place a 1 m² quadrat at each pair of coordinates. Count the number of daisies inside the quadrat, only counting daisies on the edge if more than half is inside. Repeat for at least 20 quadrats. Calculate the mean number of daisies per quadrat. Estimated population = mean number per quadrat × (field area ÷ quadrat area).",
+            "expect": 6
+          },
+          {
+            "answer": "Use a quadrat and count the daisies.",
+            "expect": 1
+          },
+          {
+            "answer": "Use a random number generator to give coordinates. Place a quadrat and count the daisies. Repeat 10 times and calculate the mean.",
+            "expect": 4
+          },
+          {
+            "answer": "Pick the daisies and count them.",
+            "expect": 1
+          },
+          {
+            "answer": "Look at the field and guess.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-levels-of-organisation-q27",
@@ -884,7 +1485,159 @@
         "Level 2 (3 to 4 marks): a transect method with sampling and light measurement, with some reference to repeats or control.",
         "Level 1 (1 to 2 marks): simple reference to quadrats or a tape measure without a clear method."
       ],
-      "explanation": "Distribution with a changing factor needs a transect, not random quadrats. Validity comes from controlling what you can (time of day, quadrat size, counting rule) and repeating the transect."
+      "explanation": "Distribution with a changing factor needs a transect, not random quadrats. Validity comes from controlling what you can (time of day, quadrat size, counting rule) and repeating the transect.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Lay a tape measure (transect) from the base of the tree into the open field",
+            "hint": "Say how to sample along a line.",
+            "any": [
+              [
+                "transect"
+              ],
+              [
+                "tape measure*"
+              ],
+              [
+                "tape|line|rope",
+                "tree|field|base|from"
+              ]
+            ]
+          },
+          {
+            "text": "Place a quadrat at regular intervals along the line (e.g. every 1 m or 2 m)",
+            "hint": "Say where quadrats go.",
+            "any": [
+              [
+                "regular*|every|interval*|each metre|each meter|1 m|2 m|equal"
+              ]
+            ]
+          },
+          {
+            "text": "Count the number of plants or estimate percentage cover in each quadrat",
+            "hint": "Say what you record in each quadrat.",
+            "any": [
+              [
+                "count*|number|record*|estimat*|percentage cover|% cover",
+                "plant*|species|cover"
+              ]
+            ]
+          },
+          {
+            "text": "Measure light intensity at each quadrat with a light meter",
+            "hint": "Say how to measure the factor.",
+            "any": [
+              [
+                "light",
+                "meter|sensor|probe"
+              ]
+            ]
+          },
+          {
+            "text": "Light meter held at the same height and readings at the same time of day",
+            "hint": "Control how the light is measured.",
+            "any": [
+              [
+                "same",
+                "height|time*|day|weather|quadrat size|size|rule"
+              ],
+              [
+                "similar weather|same weather"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat the transect several times (different directions or days) and calculate means",
+            "hint": "Make the results repeatable.",
+            "any": [
+              [
+                "repeat*|several|more|different|other",
+                "transect*|direction*|day*|time*|line*"
+              ],
+              [
+                "mean|average"
+              ]
+            ]
+          },
+          {
+            "text": "Measure other abiotic factors such as soil moisture to check whether they also change",
+            "hint": "Think about other variables that change under a tree.",
+            "any": [
+              [
+                "moisture|temperature|ph|water|other factor*|other abiotic|other variable*"
+              ]
+            ]
+          },
+          {
+            "text": "Plot number of plants against light intensity and look for a correlation",
+            "hint": "Say how to analyse the results.",
+            "any": [
+              [
+                "plot*|graph*|correlat*|pattern|relationship|trend"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Lay a tape measure as a transect from the base of the tree out into the open field. Place a quadrat at regular intervals along the line, for example every 2 m. Count the number of plants of the species in each quadrat. Measure the light intensity at each quadrat with a light meter, held at the same height and at the same time of day, so the readings are comparable. Repeat the transect several times in different directions and calculate means. Use the same quadrat size and counting rule each time. Measure soil moisture as well, because it may also change under the tree. Plot the mean number of plants against light intensity and look for a correlation.",
+        "tests": [
+          {
+            "answer": "Lay a tape measure as a transect from the base of the tree out into the open field. Place a quadrat at regular intervals along the line, for example every 2 m. Count the number of plants of the species in each quadrat. Measure the light intensity at each quadrat with a light meter, held at the same height and at the same time of day, so the readings are comparable. Repeat the transect several times in different directions and calculate means. Use the same quadrat size and counting rule each time. Measure soil moisture as well, because it may also change under the tree. Plot the mean number of plants against light intensity and look for a correlation.",
+            "expect": 6
+          },
+          {
+            "answer": "Use a quadrat and a tape measure.",
+            "expect": 1
+          },
+          {
+            "answer": "Lay a transect from the tree into the field. Put quadrats every 2 m and count the plants. Measure light with a light meter so you can compare.",
+            "expect": 4
+          },
+          {
+            "answer": "Count the plants in the shade.",
+            "expect": 1
+          },
+          {
+            "answer": "Look at the tree.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-levels-of-organisation-q28",
@@ -898,7 +1651,140 @@
         "Level 2 (3 to 4 marks): describes the cyclical pattern including the lag and explains the link between food supply and predation.",
         "Level 1 (1 to 2 marks): states that populations go up and down or that owls eat mice, with limited explanation."
       ],
-      "explanation": "Describe (cycles, lag) and explain (food supply drives predator numbers; predation drives prey numbers)."
+      "explanation": "Describe (cycles, lag) and explain (food supply drives predator numbers; predation drives prey numbers).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both populations rise and fall in cycles",
+            "hint": "Describe the overall pattern.",
+            "any": [
+              [
+                "cycl*|rise and fall|go up and down|goes up and down|fluctuat*|up and down|rise and drop|increase and decrease"
+              ]
+            ]
+          },
+          {
+            "text": "More mice means more food, so more owls survive and breed",
+            "hint": "Explain why owl numbers rise.",
+            "any": [
+              [
+                "more|increas*",
+                "food"
+              ],
+              [
+                "owl*",
+                "surviv*|reproduc*|breed*|offspring|young"
+              ]
+            ]
+          },
+          {
+            "text": "Owl numbers rise after a delay (owl peaks lag behind mouse peaks)",
+            "hint": "Describe the timing of the two populations.",
+            "any": [
+              [
+                "lag*|delay*|after|later|behind"
+              ]
+            ]
+          },
+          {
+            "text": "More owls eat more mice so mouse numbers fall",
+            "hint": "Explain why mouse numbers fall.",
+            "any": [
+              [
+                "owl*|predator*",
+                "eat*|kill*|hunt*|prey on",
+                "mice|mouse|prey",
+                "fall*|fell|decreas*|drop*|reduc*|fewer|declin*"
+              ],
+              [
+                "more owl*|more predator*",
+                "fewer mice|mice fall|mouse numbers fall|mice decrease|mouse population fall*|mouse population decrease*"
+              ]
+            ]
+          },
+          {
+            "text": "With less food, owl numbers then fall",
+            "hint": "Explain why owl numbers fall.",
+            "any": [
+              [
+                "less|fewer|lack|shortage|not enough|reduc*",
+                "food|mice|mouse|prey",
+                "owl*|predator*|they",
+                "fall*|decreas*|drop*|die|starv*|declin*"
+              ],
+              [
+                "owl*",
+                "starv*"
+              ]
+            ]
+          },
+          {
+            "text": "Fewer owls allow mice to increase again",
+            "hint": "Complete the cycle.",
+            "any": [
+              [
+                "fewer|less|decreas*|fall*",
+                "owl*|predator*",
+                "mice|mouse|prey",
+                "increase*|rise*|grow*|recover*|go up"
+              ]
+            ]
+          },
+          {
+            "text": "Owl numbers are lower than mouse numbers",
+            "hint": "Compare the sizes of the two populations.",
+            "any": [
+              [
+                "fewer|lower|smaller|less",
+                "owl*|predator*",
+                "than"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Both populations rise and fall in cycles. When mice increase, there is more food for owls, so more owls survive and breed. The owl population rises after a delay, so owl peaks lag behind mouse peaks. More owls eat more mice, so mouse numbers fall. With less food, owl numbers then fall, and fewer owls allows the mice to increase again. There are always fewer owls than mice.",
+        "tests": [
+          {
+            "answer": "Both populations rise and fall in cycles. When mice increase, there is more food for owls, so more owls survive and breed. The owl population rises after a delay, so owl peaks lag behind mouse peaks. More owls eat more mice, so mouse numbers fall. With less food, owl numbers then fall, and fewer owls allows the mice to increase again. There are always fewer owls than mice.",
+            "expect": 4
+          },
+          {
+            "answer": "The populations go up and down. Owls eat mice.",
+            "expect": 1
+          },
+          {
+            "answer": "The populations go up and down in cycles. More mice means more food so more owls survive and breed, but the owl peak comes later.",
+            "expect": 3
+          },
+          {
+            "answer": "The owls eat all the mice and then die.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

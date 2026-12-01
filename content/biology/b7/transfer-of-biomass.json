@@ -595,7 +595,39 @@
       "markScheme": [
         "1 mark: about 10%"
       ],
-      "explanation": "Approximately 10% of the biomass from each trophic level is transferred to the level above."
+      "explanation": "Approximately 10% of the biomass from each trophic level is transferred to the level above.",
+      "rubric": {
+        "points": [
+          {
+            "text": "About 10%",
+            "hint": "Give a percentage.",
+            "any": [
+              [
+                "10%|10 %|10 percent|ten percent|10|tenth"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "About 10%",
+        "tests": [
+          {
+            "answer": "About 10%",
+            "expect": 1
+          },
+          {
+            "answer": "90%",
+            "expect": 0
+          },
+          {
+            "answer": "1%",
+            "expect": 0
+          },
+          {
+            "answer": "about 10 percent",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-transfer-of-biomass-q19",
@@ -614,7 +646,85 @@
       "markScheme": [
         "1 mark each for any two: not all material is absorbed / egested as faeces; used in respiration / lost as carbon dioxide and water; lost as water and urea in urine; not all parts of the organism are eaten"
       ],
-      "explanation": "Each named loss is a reason why only about 10% of biomass reaches the next level."
+      "explanation": "Each named loss is a reason why only about 10% of biomass reaches the next level.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Not all material is absorbed / egested as faeces",
+            "hint": "Think about what passes straight through the gut.",
+            "any": [
+              [
+                "egest*|faeces|feces|poo|droppings|undigest*"
+              ],
+              [
+                "not|never|wasnt|isnt|werent|arent|hasnt|hadnt|didnt|doesnt|cannot|cant",
+                "absorb*|digest*"
+              ]
+            ]
+          },
+          {
+            "text": "Used in respiration / lost as carbon dioxide and water",
+            "hint": "Name the process that uses glucose.",
+            "any": [
+              [
+                "respir*"
+              ],
+              [
+                "carbon dioxide|co2"
+              ]
+            ],
+            "reject": [
+              [
+                "energy",
+                "make*|made|produc*|creat*"
+              ]
+            ]
+          },
+          {
+            "text": "Lost as water and urea in urine",
+            "hint": "Think about a waste made in the body.",
+            "any": [
+              [
+                "urea|urine|excret*|wee"
+              ]
+            ]
+          },
+          {
+            "text": "Not all parts of the organism are eaten",
+            "hint": "Think about parts that are left behind.",
+            "any": [
+              [
+                "not|never|wasnt|isnt|werent|arent|hasnt|hadnt|didnt|doesnt|cannot|cant",
+                "eat*|eaten|consum*"
+              ],
+              [
+                "root*|bone*|shell*|feather*|fur|wood|bark",
+                "eat*|eaten|left|uneaten|inedible"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Egested as faeces; used in respiration",
+        "tests": [
+          {
+            "answer": "Egested as faeces; used in respiration",
+            "expect": 2
+          },
+          {
+            "answer": "Urea in urine; not all of the organism is eaten",
+            "expect": 2
+          },
+          {
+            "answer": "Heat, faeces",
+            "expect": 1
+          },
+          {
+            "answer": "Energy is used up; it gets lost",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-transfer-of-biomass-q20",
@@ -633,7 +743,53 @@
         "1 mark: the material in faeces was not digested / absorbed into the blood",
         "1 mark: it is egested / passed out of the gut, so it cannot become rabbit tissue"
       ],
-      "explanation": "Faeces contain food that passed through the gut without being absorbed, so it never became part of the rabbit."
+      "explanation": "Faeces contain food that passed through the gut without being absorbed, so it never became part of the rabbit.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The material in faeces was not digested / absorbed into the blood",
+            "hint": "Think about what happened to it in the gut.",
+            "any": [
+              [
+                "not|never|wasnt|isnt|werent|arent|hasnt|hadnt|didnt|doesnt|cannot|cant|undigest*|unabsorb*",
+                "absorb*|digest*|undigest*|unabsorb*|blood"
+              ]
+            ]
+          },
+          {
+            "text": "It is egested / passed out of the gut, so it cannot become rabbit tissue",
+            "hint": "Say what happens to the faeces.",
+            "any": [
+              [
+                "egest*"
+              ],
+              [
+                "pass*|leave*|removed|out|expel*|released",
+                "gut|body|anus|intestine*|out"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The material in faeces was not digested or absorbed into the blood. It is egested, passed out of the gut, so it cannot become rabbit tissue.",
+        "tests": [
+          {
+            "answer": "The material in faeces was not digested or absorbed into the blood. It is egested, passed out of the gut, so it cannot become rabbit tissue.",
+            "expect": 2
+          },
+          {
+            "answer": "It is not absorbed.",
+            "expect": 1
+          },
+          {
+            "answer": "It is excreted as waste.",
+            "expect": 0
+          },
+          {
+            "answer": "It wasn't digested so it is egested.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-transfer-of-biomass-q21",
@@ -651,7 +807,56 @@
         "1 mark: large amounts of glucose are used in respiration (instead of making new tissue)",
         "1 mark: the products, carbon dioxide and water, are lost to the environment"
       ],
-      "explanation": "Glucose that is respired is broken down to carbon dioxide and water, which leave the body, so that mass never becomes herbivore biomass for the carnivore to eat."
+      "explanation": "Glucose that is respired is broken down to carbon dioxide and water, which leave the body, so that mass never becomes herbivore biomass for the carnivore to eat.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Large amounts of glucose are used in respiration (instead of making new tissue)",
+            "hint": "Say what respiration uses up.",
+            "any": [
+              [
+                "glucose|sugar|food|biomass|mass|material",
+                "respir*|used|broken down|break* down"
+              ]
+            ],
+            "reject": [
+              [
+                "energy",
+                "make*|made|produc*|creat*"
+              ]
+            ]
+          },
+          {
+            "text": "The products, carbon dioxide and water, are lost to the environment",
+            "hint": "Name the products and say where they go.",
+            "any": [
+              [
+                "carbon dioxide|co2",
+                "lost|released|given off|leave*|breath* out|exhal*|removed|environment|air|atmosphere"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Large amounts of glucose are used in respiration instead of making new tissue. The products, carbon dioxide and water, are lost to the environment, so that mass never becomes biomass for the carnivore.",
+        "tests": [
+          {
+            "answer": "Large amounts of glucose are used in respiration instead of making new tissue. The products, carbon dioxide and water, are lost to the environment, so that mass never becomes biomass for the carnivore.",
+            "expect": 2
+          },
+          {
+            "answer": "Glucose is used in respiration.",
+            "expect": 1
+          },
+          {
+            "answer": "Respiration uses up energy.",
+            "expect": 0
+          },
+          {
+            "answer": "Respiration makes energy and carbon dioxide is breathed out.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-transfer-of-biomass-q22",
@@ -684,7 +889,39 @@
       "markScheme": [
         "1 mark: 1/25 (from 80/2000)"
       ],
-      "explanation": "80/2000: divide top and bottom by 80 to get 1/25. As a percentage this is 4%."
+      "explanation": "80/2000: divide top and bottom by 80 to get 1/25. As a percentage this is 4%.",
+      "rubric": {
+        "points": [
+          {
+            "text": "1/25 (from 80/2000)",
+            "hint": "Divide the herbivore biomass by the producer biomass, then simplify.",
+            "any": [
+              [
+                "1/25|1 out of 25|1 in 25|one twenty-fifth|one twenty fifth"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "1/25",
+        "tests": [
+          {
+            "answer": "1/25",
+            "expect": 1
+          },
+          {
+            "answer": "80/2000",
+            "expect": 0
+          },
+          {
+            "answer": "25/1",
+            "expect": 0
+          },
+          {
+            "answer": "4%",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-transfer-of-biomass-q23",
@@ -704,7 +941,67 @@
         "1 mark: so there is less biomass available at each higher trophic level",
         "1 mark: so fewer organisms / a smaller total mass of organisms can be supported at higher levels (or the chain cannot support many levels)"
       ],
-      "explanation": "The chain of reasoning is: losses, so less biomass, so fewer organisms. Missing the middle link loses a mark."
+      "explanation": "The chain of reasoning is: losses, so less biomass, so fewer organisms. Missing the middle link loses a mark.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Only about 10% of biomass is transferred to each level",
+            "hint": "Give the approximate figure for transfer.",
+            "any": [
+              [
+                "10%|10 %|10 percent|ten percent|tenth"
+              ],
+              [
+                "biomass|it",
+                "lost|loss|respir*|egest*|faeces|waste"
+              ]
+            ]
+          },
+          {
+            "text": "So there is less biomass available at each higher trophic level",
+            "hint": "Say what this means for the biomass at the next level.",
+            "any": [
+              [
+                "less|decreas*|smaller|reduc*|lower|not much|little",
+                "biomass|mass|food|energy"
+              ]
+            ]
+          },
+          {
+            "text": "So fewer organisms / a smaller total mass can be supported at higher levels (or the chain cannot support many levels)",
+            "hint": "Link the biomass to the number of organisms.",
+            "any": [
+              [
+                "fewer|less|smaller|lower|decreas*|reduc*",
+                "organism*|animal*|individual*|population*|number*|predator*|consumer*"
+              ],
+              [
+                "cannot|can't|cant|not|unable|limit*",
+                "support|sustain|level*|many"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Only about 10% of the biomass is transferred to each level, because biomass is lost in respiration and egestion. So there is less biomass available at each higher trophic level. So fewer organisms can be supported at higher levels, and the food chain cannot support many levels.",
+        "tests": [
+          {
+            "answer": "Only about 10% of the biomass is transferred to each level, because biomass is lost in respiration and egestion. So there is less biomass available at each higher trophic level. So fewer organisms can be supported at higher levels, and the food chain cannot support many levels.",
+            "expect": 3
+          },
+          {
+            "answer": "There are fewer organisms at the top.",
+            "expect": 1
+          },
+          {
+            "answer": "Only 10% is passed on so there is less biomass at each level.",
+            "expect": 2
+          },
+          {
+            "answer": "Organisms at the top are bigger.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-transfer-of-biomass-q24",
@@ -743,7 +1040,79 @@
         "1 mark: rabbits to foxes = 18 ÷ 150 × 100 = 12%",
         "1 mark: rabbits to foxes is more efficient"
       ],
-      "explanation": "Always divide by the biomass of the lower level for each step. Herbivores often transfer less efficiently because plant material is harder to digest, so more is egested."
+      "explanation": "Always divide by the biomass of the lower level for each step. Herbivores often transfer less efficiently because plant material is harder to digest, so more is egested.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Grass to rabbits = 150 ÷ 2000 × 100 = 7.5%",
+            "hint": "Divide rabbit biomass by grass biomass and multiply by 100.",
+            "any": [
+              [
+                "7.5"
+              ]
+            ]
+          },
+          {
+            "text": "Rabbits to foxes = 18 ÷ 150 × 100 = 12%",
+            "hint": "Divide fox biomass by rabbit biomass and multiply by 100.",
+            "any": [
+              [
+                "12%|12 %|12 percent|0.12|= 12|is 12"
+              ]
+            ]
+          },
+          {
+            "text": "Rabbits to foxes is more efficient",
+            "hint": "State which transfer is more efficient.",
+            "any": [
+              {
+                "terms": [
+                  "rabbit*",
+                  "fox*",
+                  "more efficient|most efficient|higher|greater|bigger|larger|better"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "fox*",
+                  "more efficient|most efficient|higher|greater|bigger|larger|better"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "grass",
+                  "rabbit*",
+                  "more efficient|most efficient|higher|greater|better"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Grass to rabbits = 150 ÷ 2000 × 100 = 7.5%. Rabbits to foxes = 18 ÷ 150 × 100 = 12%. So rabbits to foxes is more efficient.",
+        "tests": [
+          {
+            "answer": "Grass to rabbits = 150 ÷ 2000 × 100 = 7.5%. Rabbits to foxes = 18 ÷ 150 × 100 = 12%. So rabbits to foxes is more efficient.",
+            "expect": 3
+          },
+          {
+            "answer": "Rabbits to foxes is more efficient.",
+            "expect": 1
+          },
+          {
+            "answer": "Grass to rabbits is 7.5% and rabbits to foxes is 12%.",
+            "expect": 2
+          },
+          {
+            "answer": "Grass to rabbits is more efficient because there is more grass.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-transfer-of-biomass-q25",
@@ -758,7 +1127,35 @@
       "markScheme": [
         "1 mark: photosynthesis"
       ],
-      "explanation": "Producers use about 1% of the incident light energy for photosynthesis, making glucose that becomes biomass."
+      "explanation": "Producers use about 1% of the incident light energy for photosynthesis, making glucose that becomes biomass.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Photosynthesis",
+            "hint": "Name the process that uses light energy.",
+            "any": [
+              [
+                "photosynthes*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Photosynthesis",
+        "tests": [
+          {
+            "answer": "Photosynthesis",
+            "expect": 1
+          },
+          {
+            "answer": "Respiration",
+            "expect": 0
+          },
+          {
+            "answer": "Transpiration",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-transfer-of-biomass-q26",
@@ -775,7 +1172,53 @@
       "markScheme": [
         "1 mark: passing out undigested / unabsorbed food (from the gut) as faeces"
       ],
-      "explanation": "Egestion removes food that was never absorbed. It is different from excretion, which removes waste made inside the body."
+      "explanation": "Egestion removes food that was never absorbed. It is different from excretion, which removes waste made inside the body.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Passing out undigested / unabsorbed food (from the gut) as faeces",
+            "hint": "Say what is removed and in what form.",
+            "any": [
+              [
+                "faeces|feces|poo|droppings|stool*"
+              ],
+              [
+                "undigest*|unabsorb*",
+                "food|material|out|remov*"
+              ],
+              [
+                "not|never|wasnt|isnt|werent|arent|hasnt|hadnt|didnt|doesnt|cannot|cant",
+                "digest*|absorb*",
+                "food|material|out|remov*|pass*"
+              ]
+            ],
+            "reject": [
+              [
+                "urea|urine|sweat|made in the body|metabolic"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Passing out undigested food from the gut as faeces.",
+        "tests": [
+          {
+            "answer": "Passing out undigested food from the gut as faeces.",
+            "expect": 1
+          },
+          {
+            "answer": "Removing waste such as urea from the body.",
+            "expect": 0
+          },
+          {
+            "answer": "Getting rid of waste.",
+            "expect": 0
+          },
+          {
+            "answer": "Removal of food that wasn't absorbed.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-transfer-of-biomass-q27",
@@ -801,7 +1244,164 @@
         "Level 1 (1 to 2 marks): one or two losses or a simple statement that biomass decreases.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The best answers use precise terms (egested, urea, respiration) and complete the logical chain from losses to fewer organisms to limited food chain length."
+      "explanation": "The best answers use precise terms (egested, urea, respiration) and complete the logical chain from losses to fewer organisms to limited food chain length.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Not all of each organism is eaten (e.g. roots, bones, shells)",
+            "hint": "Think about parts that are left behind.",
+            "any": [
+              [
+                "not|never|wasnt|isnt|werent|arent|hasnt|hadnt|didnt|doesnt|cannot|cant",
+                "eat*|eaten|consum*"
+              ],
+              [
+                "root*|bone*|shell*|feather*|fur|wood|bark",
+                "eat*|eaten|left|uneaten|inedible"
+              ]
+            ]
+          },
+          {
+            "text": "Not all ingested material is absorbed; some is egested as faeces",
+            "hint": "Think about what passes straight through the gut.",
+            "any": [
+              [
+                "egest*|faeces|feces|undigest*"
+              ],
+              [
+                "not|never|wasnt|isnt|werent|arent|hasnt|hadnt|didnt|doesnt|cannot|cant",
+                "absorb*|digest*"
+              ]
+            ]
+          },
+          {
+            "text": "Carbon dioxide and water lost from respiration; glucose used to release energy for movement and keeping warm, so not used for growth",
+            "hint": "Name the process that uses most of the glucose.",
+            "any": [
+              [
+                "respir*"
+              ]
+            ],
+            "reject": [
+              [
+                "energy",
+                "make*|made|produc*|creat*"
+              ]
+            ]
+          },
+          {
+            "text": "Water and urea lost in urine",
+            "hint": "Think about a waste made in the body.",
+            "any": [
+              [
+                "urea|urine|excret*"
+              ]
+            ]
+          },
+          {
+            "text": "So less biomass is available at each higher trophic level",
+            "hint": "Link the losses to the biomass at the next level.",
+            "any": [
+              [
+                "less|decreas*|smaller|reduc*|lower|little",
+                "biomass|mass|food"
+              ]
+            ]
+          },
+          {
+            "text": "So fewer organisms / smaller total mass can be supported at higher levels",
+            "hint": "Link the biomass to the number of organisms.",
+            "any": [
+              [
+                "fewer|less|smaller|lower|decreas*|reduc*",
+                "organism*|animal*|individual*|population*|number*|predator*|consumer*"
+              ]
+            ]
+          },
+          {
+            "text": "Pyramids of biomass get narrower towards the top",
+            "hint": "Think about the shape of a pyramid of biomass.",
+            "any": [
+              [
+                "pyramid*|narrow*"
+              ]
+            ]
+          },
+          {
+            "text": "After four or five levels too little biomass remains to support another population, so food chains are short",
+            "hint": "Link the losses to the length of food chains.",
+            "any": [
+              [
+                "four|five|4|5|short|few|limit*",
+                "level*|food chain*|chain*|trophic"
+              ],
+              [
+                "not enough|too little|cannot|can't|cant|unable",
+                "support|another level|more level*|sustain"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              6,
+              8
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Not all of each organism is eaten, for example roots and bones are left. Not all of the ingested material is absorbed, and some is egested as faeces. Large amounts of glucose are used in respiration to release energy for movement and keeping warm, and the carbon dioxide and water produced are lost, so this glucose is not used for growth. Water and urea are lost in urine. So less biomass is available at each higher trophic level. This means fewer organisms can be supported at higher levels, and pyramids of biomass get narrower towards the top. After four or five levels there is too little biomass to support another population, so food chains are short.",
+        "tests": [
+          {
+            "answer": "Not all of each organism is eaten, for example roots and bones are left. Not all of the ingested material is absorbed, and some is egested as faeces. Large amounts of glucose are used in respiration to release energy for movement and keeping warm, and the carbon dioxide and water produced are lost, so this glucose is not used for growth. Water and urea are lost in urine. So less biomass is available at each higher trophic level. This means fewer organisms can be supported at higher levels, and pyramids of biomass get narrower towards the top. After four or five levels there is too little biomass to support another population, so food chains are short.",
+            "expect": 6
+          },
+          {
+            "answer": "Biomass is lost as faeces and in respiration.",
+            "expect": 2
+          },
+          {
+            "answer": "Some biomass is egested as faeces and some is used in respiration and lost as carbon dioxide. So there is less biomass at each level, so fewer organisms can be supported.",
+            "expect": 4
+          },
+          {
+            "answer": "Energy is made in respiration so there is less energy.",
+            "expect": 0
+          },
+          {
+            "answer": "The animals use it all up.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-transfer-of-biomass-q28",
@@ -822,7 +1422,114 @@
         "Level 1 (1 to 2 marks): one or two fates of the biomass described.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Follow the biomass in order: ingested, then either egested or absorbed; absorbed material is respired, excreted or becomes new tissue."
+      "explanation": "Follow the biomass in order: ingested, then either egested or absorbed; absorbed material is respired, excreted or becomes new tissue.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Some is not absorbed and is egested as faeces",
+            "hint": "Think about what passes straight through.",
+            "any": [
+              [
+                "egest*|faeces|feces|droppings|poo"
+              ]
+            ]
+          },
+          {
+            "text": "The rest is absorbed into the rabbit's body",
+            "hint": "Say what happens to the digested food.",
+            "any": [
+              [
+                "absorb*|digest*"
+              ]
+            ]
+          },
+          {
+            "text": "Large amounts of glucose are used in respiration",
+            "hint": "Name the process that uses glucose.",
+            "any": [
+              [
+                "respir*"
+              ]
+            ],
+            "reject": [
+              [
+                "energy",
+                "make*|made|produc*|creat*"
+              ]
+            ]
+          },
+          {
+            "text": "Producing carbon dioxide and water, which are lost",
+            "hint": "Name the products of that process.",
+            "any": [
+              [
+                "carbon dioxide|co2"
+              ]
+            ]
+          },
+          {
+            "text": "Some is lost as water and urea in urine",
+            "hint": "Think about a waste made in the body.",
+            "any": [
+              [
+                "urea|urine|excret*"
+              ]
+            ]
+          },
+          {
+            "text": "A small amount (about 10%) becomes new rabbit biomass / growth",
+            "hint": "Say what happens to the part that is kept.",
+            "any": [
+              [
+                "grow*|new tissue*|new cell*|biomass|body tissue*|muscle*|10%|10 %|stored"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              3
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Some of the grass is not absorbed and is egested as faeces. The rest is digested and absorbed into the rabbit's body. Large amounts of glucose are used in respiration, so carbon dioxide and water are produced and lost to the air. Some is lost as water and urea in urine. Only a small amount, about 10%, becomes new rabbit biomass for growth.",
+        "tests": [
+          {
+            "answer": "Some of the grass is not absorbed and is egested as faeces. The rest is digested and absorbed into the rabbit's body. Large amounts of glucose are used in respiration, so carbon dioxide and water are produced and lost to the air. Some is lost as water and urea in urine. Only a small amount, about 10%, becomes new rabbit biomass for growth.",
+            "expect": 4
+          },
+          {
+            "answer": "Some is egested as faeces.",
+            "expect": 1
+          },
+          {
+            "answer": "Some is egested as faeces, and some is used in respiration so carbon dioxide is released. Some is lost as urea. About 10% is used for growth.",
+            "expect": 4
+          },
+          {
+            "answer": "The rabbit eats it and it goes into its stomach.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

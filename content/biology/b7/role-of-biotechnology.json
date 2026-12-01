@@ -540,7 +540,35 @@
       "markScheme": [
         "1 mark: Fusarium"
       ],
-      "explanation": "Fusarium is the fungus named in the specification."
+      "explanation": "Fusarium is the fungus named in the specification.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Fusarium",
+            "hint": "Give the genus name of the fungus.",
+            "any": [
+              [
+                "fusarium"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Fusarium",
+        "tests": [
+          {
+            "answer": "Fusarium",
+            "expect": 1
+          },
+          {
+            "answer": "Yeast",
+            "expect": 0
+          },
+          {
+            "answer": "Penicillium",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-role-of-biotechnology-q17",
@@ -557,7 +585,53 @@
       "markScheme": [
         "1 mark: it is made from a fungus, not from animals"
       ],
-      "explanation": "Vegetarians do not eat meat. Mycoprotein comes from fungal biomass grown on glucose syrup."
+      "explanation": "Vegetarians do not eat meat. Mycoprotein comes from fungal biomass grown on glucose syrup.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It is made from a fungus, not from animals",
+            "hint": "Think about what kind of organism mycoprotein comes from.",
+            "any": [
+              [
+                "fung*|fusarium"
+              ],
+              [
+                "not|no|isnt|isn't|doesnt|doesn't|without",
+                "animal*|meat"
+              ]
+            ],
+            "reject": [
+              [
+                "made from|comes from|from",
+                "animal*|meat|cow*|cattle"
+              ],
+              [
+                "fung*",
+                "animal"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It is made from a fungus, not from animals.",
+        "tests": [
+          {
+            "answer": "It is made from a fungus, not from animals.",
+            "expect": 1
+          },
+          {
+            "answer": "It is healthy and high in protein.",
+            "expect": 0
+          },
+          {
+            "answer": "It contains no meat.",
+            "expect": 1
+          },
+          {
+            "answer": "Fungi are animals.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-role-of-biotechnology-q18",
@@ -574,7 +648,43 @@
       "markScheme": [
         "1 mark: beta-carotene (allow: substance used to make vitamin A)"
       ],
-      "explanation": "Golden rice contains beta-carotene, which gives it its golden colour and is converted to vitamin A in the body."
+      "explanation": "Golden rice contains beta-carotene, which gives it its golden colour and is converted to vitamin A in the body.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Beta-carotene (allow: substance used to make vitamin A)",
+            "hint": "Name the substance that gives it a golden colour.",
+            "any": [
+              [
+                "beta-carotene|beta carotene|betacarotene|β-carotene|carotene"
+              ],
+              [
+                "vitamin a",
+                "make|making|made|converted|precursor|used|produce*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Beta-carotene",
+        "tests": [
+          {
+            "answer": "Beta-carotene",
+            "expect": 1
+          },
+          {
+            "answer": "Vitamin C",
+            "expect": 0
+          },
+          {
+            "answer": "Gold",
+            "expect": 0
+          },
+          {
+            "answer": "A substance the body uses to make vitamin A",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-role-of-biotechnology-q19",
@@ -597,7 +707,68 @@
         "1 mark: to supply oxygen / provide aerobic conditions",
         "1 mark: for aerobic respiration, releasing energy for the fungus to grow (allow: mixes the contents)"
       ],
-      "explanation": "Fusarium is grown in aerobic conditions. Aerobic respiration releases more energy than anaerobic, allowing rapid growth. Sterile air avoids contamination."
+      "explanation": "Fusarium is grown in aerobic conditions. Aerobic respiration releases more energy than anaerobic, allowing rapid growth. Sterile air avoids contamination.",
+      "rubric": {
+        "points": [
+          {
+            "text": "To supply oxygen / provide aerobic conditions",
+            "hint": "Say which gas in the air the fungus needs.",
+            "any": [
+              [
+                "oxygen|o2"
+              ],
+              [
+                "aerobic"
+              ]
+            ],
+            "reject": [
+              [
+                "anaerobic"
+              ]
+            ]
+          },
+          {
+            "text": "For aerobic respiration, releasing energy for the fungus to grow (allow: mixes the contents)",
+            "hint": "Name the process the gas is used for.",
+            "any": [
+              [
+                "respir*"
+              ],
+              [
+                "mix*|stir*|circulat*"
+              ]
+            ],
+            "reject": [
+              [
+                "energy",
+                "make*|made|produc*|creat*"
+              ],
+              [
+                "anaerobic"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "To supply oxygen so there are aerobic conditions. The fungus uses the oxygen for aerobic respiration, which releases energy for growth.",
+        "tests": [
+          {
+            "answer": "To supply oxygen so there are aerobic conditions. The fungus uses the oxygen for aerobic respiration, which releases energy for growth.",
+            "expect": 2
+          },
+          {
+            "answer": "To give it oxygen.",
+            "expect": 1
+          },
+          {
+            "answer": "To keep it clean.",
+            "expect": 0
+          },
+          {
+            "answer": "Oxygen is needed for respiration, which makes energy.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-role-of-biotechnology-q20",
@@ -618,7 +789,52 @@
         "1 mark: GM crops could provide more food, e.g. higher yields from pest or herbicide resistance",
         "1 mark: or food with improved nutritional value, e.g. golden rice with beta-carotene"
       ],
-      "explanation": "The specification gives two benefits: more food, and more nutritious food."
+      "explanation": "The specification gives two benefits: more food, and more nutritious food.",
+      "rubric": {
+        "points": [
+          {
+            "text": "GM crops could provide more food, e.g. higher yields from pest or herbicide resistance",
+            "hint": "Think about how much food a GM crop produces.",
+            "any": [
+              [
+                "yield*|more food|more crop*|bigger crop*|larger crop*|produce more|grow more|bigger harvest*"
+              ],
+              [
+                "pest*|insect*|herbicide*|disease*|drought",
+                "resist*|tolerant|kill*"
+              ]
+            ]
+          },
+          {
+            "text": "Or food with improved nutritional value, e.g. golden rice with beta-carotene",
+            "hint": "Think about how nutritious the food is.",
+            "any": [
+              [
+                "nutri*|vitamin*|beta-carotene|beta carotene|golden rice|healthier|more nutritious"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "GM crops can be made resistant to pests or herbicides, which gives higher yields so there is more food. They can also have improved nutritional value, for example golden rice contains beta-carotene.",
+        "tests": [
+          {
+            "answer": "GM crops can be made resistant to pests or herbicides, which gives higher yields so there is more food. They can also have improved nutritional value, for example golden rice contains beta-carotene.",
+            "expect": 2
+          },
+          {
+            "answer": "They give higher yields.",
+            "expect": 1
+          },
+          {
+            "answer": "They are better crops.",
+            "expect": 0
+          },
+          {
+            "answer": "Pest resistant crops; golden rice has more vitamin A",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-role-of-biotechnology-q21",
@@ -639,7 +855,54 @@
         "1 mark: the bacteria are cultured / grown in large numbers (in a fermenter)",
         "1 mark: the insulin is harvested and purified (then used to treat diabetes)"
       ],
-      "explanation": "This is an example of culturing large quantities of microorganisms to make a useful product."
+      "explanation": "This is an example of culturing large quantities of microorganisms to make a useful product.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The human insulin gene is inserted into a bacterium",
+            "hint": "Say what is put into the bacterium.",
+            "any": [
+              [
+                "gene|dna",
+                "insert*|put|transfer*|added|cut out|plasmid*|into"
+              ]
+            ]
+          },
+          {
+            "text": "The bacteria are cultured / grown in large numbers (in a fermenter)",
+            "hint": "Say how the bacteria are grown.",
+            "any": [
+              [
+                "cultur*|grow*|grown|ferment*|multipl*|reproduc*|divid*"
+              ]
+            ]
+          },
+          {
+            "text": "The insulin is harvested and purified",
+            "hint": "Say what happens to the insulin they make.",
+            "any": [
+              [
+                "harvest*|purif*|extract*|collect*|separat*|isolat*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The human insulin gene is inserted into a bacterium. The bacteria are cultured in large numbers in a fermenter. The insulin they make is harvested and purified, and then used to treat diabetes.",
+        "tests": [
+          {
+            "answer": "The human insulin gene is inserted into a bacterium. The bacteria are cultured in large numbers in a fermenter. The insulin they make is harvested and purified, and then used to treat diabetes.",
+            "expect": 3
+          },
+          {
+            "answer": "The insulin gene is put into bacteria, which are grown in a fermenter.",
+            "expect": 2
+          },
+          {
+            "answer": "Bacteria make insulin.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-role-of-biotechnology-q22",
@@ -660,7 +923,94 @@
       "markScheme": [
         "1 mark each for any three: fungus grows / reproduces quickly; needs little land / space; can be produced all year in controlled conditions; fungus is fed glucose directly, avoiding biomass losses of an extra trophic level (no energy lost to movement or keeping warm); suitable for vegetarians; no animal welfare concerns"
       ],
-      "explanation": "Rearing cattle loses most of the biomass in their food through respiration and egestion. Fusarium converts glucose into protein-rich biomass quickly in a small space."
+      "explanation": "Rearing cattle loses most of the biomass in their food through respiration and egestion. Fusarium converts glucose into protein-rich biomass quickly in a small space.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Fungus grows / reproduces quickly",
+            "hint": "Think about how fast it grows.",
+            "any": [
+              [
+                "quick*|fast*|rapid*|short time"
+              ]
+            ]
+          },
+          {
+            "text": "Needs little land / space",
+            "hint": "Think about the area needed.",
+            "any": [
+              [
+                "land|space|room|area"
+              ]
+            ]
+          },
+          {
+            "text": "Can be produced all year in controlled conditions",
+            "hint": "Think about seasons and weather.",
+            "any": [
+              [
+                "all year|year round|year-round|controlled|any time|weather|season*"
+              ]
+            ]
+          },
+          {
+            "text": "Fungus fed glucose directly, avoiding biomass losses of an extra trophic level",
+            "hint": "Think about energy or biomass lost by cattle.",
+            "any": [
+              [
+                "trophic|biomass|energy|efficien*",
+                "less|lost|loss|wast*|more|movement|warm|respir*|efficien*"
+              ],
+              [
+                "no|not|without",
+                "energy|biomass",
+                "lost|wast*"
+              ]
+            ]
+          },
+          {
+            "text": "Suitable for vegetarians",
+            "hint": "Think about who can eat it.",
+            "any": [
+              [
+                "vegetarian*|vegan*"
+              ]
+            ]
+          },
+          {
+            "text": "No animal welfare concerns",
+            "hint": "Think about the animals.",
+            "any": [
+              [
+                "welfare|cruel*|ethic*|kill*|slaughter*|suffer*"
+              ],
+              [
+                "no|not|without",
+                "welfare|cruel*|ethic*|kill*|slaughter*|suffer*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The fungus grows quickly. It needs little land. It can be produced all year round in controlled conditions.",
+        "tests": [
+          {
+            "answer": "The fungus grows quickly. It needs little land. It can be produced all year round in controlled conditions.",
+            "expect": 3
+          },
+          {
+            "answer": "It is cheaper. It tastes nicer. It is healthier.",
+            "expect": 0
+          },
+          {
+            "answer": "It grows fast and is suitable for vegetarians.",
+            "expect": 2
+          },
+          {
+            "answer": "Less land is needed. No energy is lost to movement or keeping warm. There are no animal welfare issues.",
+            "expect": 3
+          }
+        ]
+      }
     },
     {
       "id": "b7-role-of-biotechnology-q23",
@@ -679,7 +1029,53 @@
         "1 mark: golden rice contains beta-carotene",
         "1 mark: which the body converts to vitamin A, reducing vitamin A deficiency (and related blindness)"
       ],
-      "explanation": "Golden rice improves the nutritional value of a staple food, so people get vitamin A from the food they already eat."
+      "explanation": "Golden rice improves the nutritional value of a staple food, so people get vitamin A from the food they already eat.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Golden rice contains beta-carotene",
+            "hint": "Name the substance golden rice contains.",
+            "any": [
+              [
+                "beta-carotene|beta carotene|betacarotene|β-carotene|carotene"
+              ]
+            ]
+          },
+          {
+            "text": "Which the body converts to vitamin A, reducing vitamin A deficiency (and related blindness)",
+            "hint": "Link the substance to vitamin A in the body.",
+            "any": [
+              [
+                "vitamin a",
+                "convert*|make*|made|produce*|turn*|more|get|provid*|gives|source"
+              ],
+              [
+                "blind*|deficien*",
+                "reduc*|prevent*|less|fewer|cure*|stop*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Golden rice contains beta-carotene. The body converts beta-carotene to vitamin A, so the children would get vitamin A from their normal rice diet, reducing deficiency and blindness.",
+        "tests": [
+          {
+            "answer": "Golden rice contains beta-carotene. The body converts beta-carotene to vitamin A, so the children would get vitamin A from their normal rice diet, reducing deficiency and blindness.",
+            "expect": 2
+          },
+          {
+            "answer": "It contains beta-carotene.",
+            "expect": 1
+          },
+          {
+            "answer": "It is more filling.",
+            "expect": 0
+          },
+          {
+            "answer": "It gives them vitamin A.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-role-of-biotechnology-q24",
@@ -698,7 +1094,68 @@
       "markScheme": [
         "1 mark each for any two: genes may spread to wild plants; effects on wild insect populations / wildlife; possible effects on human health / long-term effects not fully known; cost of GM seed for poorer farmers"
       ],
-      "explanation": "Evaluation questions on GM crops expect concerns as well as benefits."
+      "explanation": "Evaluation questions on GM crops expect concerns as well as benefits.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Genes may spread to wild plants",
+            "hint": "Think about the plants around the crop.",
+            "any": [
+              [
+                "gene*|pollen",
+                "spread*|wild|weed*|other plant*|transfer*|escape*"
+              ]
+            ]
+          },
+          {
+            "text": "Effects on wild insect populations / wildlife",
+            "hint": "Think about the animals around the crop.",
+            "any": [
+              [
+                "insect*|wildlife|bee*|butterfl*|animal*|biodiversity|food chain*"
+              ]
+            ]
+          },
+          {
+            "text": "Possible effects on human health / long-term effects not fully known",
+            "hint": "Think about the people who eat it.",
+            "any": [
+              [
+                "health|allerg*|long-term|long term|unknown|safe|safety|harm* to human*|harm* people"
+              ]
+            ]
+          },
+          {
+            "text": "Cost of GM seed for poorer farmers",
+            "hint": "Think about money.",
+            "any": [
+              [
+                "cost*|expens*|price*|afford*|money"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Genes may spread to wild plants; there could be effects on wild insect populations.",
+        "tests": [
+          {
+            "answer": "Genes may spread to wild plants; there could be effects on wild insect populations.",
+            "expect": 2
+          },
+          {
+            "answer": "Long-term effects on human health are unknown; GM seed is expensive",
+            "expect": 2
+          },
+          {
+            "answer": "They taste bad; they might harm insects",
+            "expect": 1
+          },
+          {
+            "answer": "They are unnatural and they look strange",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-role-of-biotechnology-q25",
@@ -714,7 +1171,35 @@
       "markScheme": [
         "1 mark: (human) insulin"
       ],
-      "explanation": "GM bacteria carry the human insulin gene and make human insulin."
+      "explanation": "GM bacteria carry the human insulin gene and make human insulin.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(Human) insulin",
+            "hint": "Name the hormone that lowers blood glucose.",
+            "any": [
+              [
+                "insulin"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Human insulin",
+        "tests": [
+          {
+            "answer": "Human insulin",
+            "expect": 1
+          },
+          {
+            "answer": "Glucagon",
+            "expect": 0
+          },
+          {
+            "answer": "Adrenaline",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-role-of-biotechnology-q26",
@@ -741,7 +1226,172 @@
         "Level 1 (1 to 2 marks): one solution described simply.",
         "0 marks: no relevant content."
       ],
-      "explanation": "'Evaluate' needs both sides and a conclusion. Accurate detail (Fusarium, glucose syrup, aerobic, harvested and purified, golden rice) is what earns the higher levels."
+      "explanation": "'Evaluate' needs both sides and a conclusion. Accurate detail (Fusarium, glucose syrup, aerobic, harvested and purified, golden rice) is what earns the higher levels.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Large quantities of microorganisms can be cultured for food: Fusarium grown on glucose syrup in aerobic conditions in fermenters",
+            "hint": "Describe how a fungus is grown for food.",
+            "any": [
+              [
+                "fusarium"
+              ],
+              [
+                "glucose syrup|glucose"
+              ],
+              [
+                "ferment*"
+              ]
+            ]
+          },
+          {
+            "text": "Biomass harvested and purified to make mycoprotein: protein-rich, suitable for vegetarians",
+            "hint": "Say what the fungus is turned into.",
+            "any": [
+              [
+                "mycoprotein"
+              ],
+              [
+                "harvest*|purif*"
+              ]
+            ]
+          },
+          {
+            "text": "GM crops could provide more food, e.g. pest or herbicide resistance increases yield",
+            "hint": "Describe how GM crops can give more food.",
+            "any": [
+              [
+                "gm|genetic*|modif*",
+                "yield*|more food|more crop*"
+              ],
+              [
+                "pest*|insect*|herbicide*|disease*|drought",
+                "resist*|tolerant"
+              ]
+            ]
+          },
+          {
+            "text": "GM crops could give improved nutritional value, e.g. golden rice contains beta-carotene for vitamin A",
+            "hint": "Describe how GM crops can be more nutritious.",
+            "any": [
+              [
+                "golden rice|beta-carotene|beta carotene|vitamin a|nutri*"
+              ]
+            ]
+          },
+          {
+            "text": "Microorganisms grow quickly, all year round, using little land; mycoprotein avoids biomass losses of rearing animals",
+            "hint": "Give an advantage of mycoprotein.",
+            "any": [
+              [
+                "quick*|fast*|rapid*|all year|year round|little land|less land|small space|space"
+              ],
+              [
+                "trophic|biomass|energy",
+                "lost|loss|less|wast*|efficien*"
+              ]
+            ]
+          },
+          {
+            "text": "Fermenters need energy, sterile conditions and glucose, which must be grown",
+            "hint": "Give a drawback of mycoprotein.",
+            "any": [
+              [
+                "sterile|contaminat*|expens*|cost*|energy",
+                "ferment*|need*|must|require*|equipment"
+              ],
+              [
+                "glucose",
+                "grown|crop*|need*|must|from"
+              ]
+            ]
+          },
+          {
+            "text": "Concerns about GM crops: genes spreading to wild plants, effects on insects, long-term health effects, cost of seed",
+            "hint": "Give a concern about GM crops.",
+            "any": [
+              [
+                "gene*|pollen",
+                "spread*|wild|weed*"
+              ],
+              [
+                "insect*|wildlife|bee*"
+              ],
+              [
+                "health|allerg*|long-term|long term|unknown|safe"
+              ],
+              [
+                "seed*",
+                "cost*|expens*|afford*"
+              ]
+            ]
+          },
+          {
+            "text": "Conclusion: a justified judgement",
+            "hint": "Finish with a judgement weighing both sides.",
+            "any": [
+              [
+                "overall|conclu*|on balance|in my opinion|i think|outweigh*|best|biggest|most|together|combination|both could|both can"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              8
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Large quantities of microorganisms can be cultured for food. The fungus Fusarium is grown on glucose syrup in aerobic conditions in fermenters. The biomass is harvested and purified to make mycoprotein, which is protein-rich and suitable for vegetarians. GM crops could provide more food, because pest or herbicide resistance increases yield. GM crops can also give improved nutritional value, for example golden rice contains beta-carotene, which the body converts to vitamin A. Fusarium grows quickly, all year round, and needs little land, and mycoprotein avoids the biomass lost when animals are reared. However, fermenters need energy and sterile conditions, and the glucose must be grown as a crop. There are concerns that genes from GM crops may spread to wild plants, and that there may be long-term health effects. Overall, I think both could help, because mycoprotein uses little land and GM crops increase yields, but GM crops should be tested carefully.",
+        "tests": [
+          {
+            "answer": "Large quantities of microorganisms can be cultured for food. The fungus Fusarium is grown on glucose syrup in aerobic conditions in fermenters. The biomass is harvested and purified to make mycoprotein, which is protein-rich and suitable for vegetarians. GM crops could provide more food, because pest or herbicide resistance increases yield. GM crops can also give improved nutritional value, for example golden rice contains beta-carotene, which the body converts to vitamin A. Fusarium grows quickly, all year round, and needs little land, and mycoprotein avoids the biomass lost when animals are reared. However, fermenters need energy and sterile conditions, and the glucose must be grown as a crop. There are concerns that genes from GM crops may spread to wild plants, and that there may be long-term health effects. Overall, I think both could help, because mycoprotein uses little land and GM crops increase yields, but GM crops should be tested carefully.",
+            "expect": 6
+          },
+          {
+            "answer": "Mycoprotein is made from a fungus. GM crops give more food.",
+            "expect": 2
+          },
+          {
+            "answer": "Fusarium is grown in fermenters on glucose syrup and harvested to make mycoprotein. GM crops are pest resistant so yield is higher. Golden rice has beta-carotene. But genes could spread to wild plants.",
+            "expect": 5
+          },
+          {
+            "answer": "Scientists can make more food.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-role-of-biotechnology-q27",
@@ -763,7 +1413,121 @@
         "Level 1 (1 to 2 marks): one or two relevant points, e.g. made from a fungus.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The four specification points (Fusarium, glucose syrup, aerobic, harvested and purified) are the core of a full-mark answer."
+      "explanation": "The four specification points (Fusarium, glucose syrup, aerobic, harvested and purified) are the core of a full-mark answer.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The fungus Fusarium is used",
+            "hint": "Name the organism.",
+            "any": [
+              [
+                "fusarium"
+              ]
+            ]
+          },
+          {
+            "text": "Grown in large quantities in a fermenter",
+            "hint": "Name the vessel it is grown in.",
+            "any": [
+              [
+                "ferment*|vessel|tank"
+              ]
+            ]
+          },
+          {
+            "text": "On glucose syrup (energy source)",
+            "hint": "Say what the fungus is fed.",
+            "any": [
+              [
+                "glucose|sugar"
+              ]
+            ]
+          },
+          {
+            "text": "In aerobic conditions: sterile air / oxygen supplied",
+            "hint": "Say what gas conditions are needed.",
+            "any": [
+              [
+                "aerobic|oxygen|air"
+              ]
+            ],
+            "reject": [
+              [
+                "anaerobic"
+              ]
+            ]
+          },
+          {
+            "text": "Temperature and pH kept at optimum; fermenter kept sterile",
+            "hint": "Think about the conditions controlled.",
+            "any": [
+              [
+                "temperature|ph|sterile|optimum|contaminat*"
+              ]
+            ]
+          },
+          {
+            "text": "The fungal biomass is harvested",
+            "hint": "Say what happens when it has grown.",
+            "any": [
+              [
+                "harvest*|collect*|remov*|filter*|extract*"
+              ]
+            ]
+          },
+          {
+            "text": "And purified to produce mycoprotein, a protein-rich food",
+            "hint": "Say how the final product is made.",
+            "any": [
+              [
+                "purif*"
+              ]
+            ]
+          }
+        ],
+        "method": true,
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "requires": [
+              3,
+              4
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The fungus Fusarium is grown in large quantities in a fermenter. It is fed on glucose syrup as its energy source. Sterile air is bubbled in to keep the conditions aerobic, and the temperature and pH are kept at the optimum. The fungal biomass is then harvested and purified to produce mycoprotein, a protein-rich food.",
+        "tests": [
+          {
+            "answer": "The fungus Fusarium is grown in large quantities in a fermenter. It is fed on glucose syrup as its energy source. Sterile air is bubbled in to keep the conditions aerobic, and the temperature and pH are kept at the optimum. The fungal biomass is then harvested and purified to produce mycoprotein, a protein-rich food.",
+            "expect": 4
+          },
+          {
+            "answer": "It is made from a fungus called Fusarium.",
+            "expect": 1
+          },
+          {
+            "answer": "Fusarium is grown in a fermenter on glucose syrup. It is harvested and purified.",
+            "expect": 3
+          },
+          {
+            "answer": "It is made from soya beans.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

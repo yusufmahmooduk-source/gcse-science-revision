@@ -627,7 +627,77 @@
       "markScheme": [
         "1 mark each, any two: worn or poorly maintained brakes; worn tyres (shallow tread); under-inflated tyres; heavy load (greater mass)"
       ],
-      "explanation": "These reduce the braking force or grip, or increase the mass, so the deceleration is smaller."
+      "explanation": "These reduce the braking force or grip, or increase the mass, so the deceleration is smaller.",
+      "rubric": {
+        "points": [
+          {
+            "text": "worn or poorly maintained brakes",
+            "hint": "Think about the part of the car that slows the wheels.",
+            "any": [
+              [
+                "worn|old|poor*|faulty|bad|damaged|badly maintained|not maintained|unmaintained|broken|weak",
+                "brake*"
+              ]
+            ]
+          },
+          {
+            "text": "worn tyres (shallow tread)",
+            "hint": "Think about the condition of the tyres' surface.",
+            "any": [
+              [
+                "worn|bald|smooth|shallow tread|little tread|low tread|old|damaged|poor tread",
+                "tyre*|tire*|tread"
+              ]
+            ]
+          },
+          {
+            "text": "under-inflated tyres",
+            "hint": "Think about the air in the tyres.",
+            "any": [
+              [
+                "under-inflated|underinflated|under inflated|flat|low pressure|low tyre pressure|soft|incorrect* inflated|incorrect pressure|wrong pressure|poorly inflated|deflated|not pumped up"
+              ]
+            ]
+          },
+          {
+            "text": "heavy load (greater mass)",
+            "hint": "Think about what the car is carrying.",
+            "any": [
+              [
+                "heavy|heavier|large|greater|more|extra|big|lots of|increased",
+                "load|mass|passengers|luggage|weight|cargo"
+              ],
+              [
+                "overload*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Worn brakes; worn tyres with a shallow tread.",
+        "tests": [
+          {
+            "answer": "Worn brakes; worn tyres with a shallow tread.",
+            "expect": 2
+          },
+          {
+            "answer": "worn brakes and bald tyres",
+            "expect": 2
+          },
+          {
+            "answer": "icy road, worn brakes",
+            "expect": 1
+          },
+          {
+            "answer": "The driver is tired. The road is wet.",
+            "expect": 0
+          },
+          {
+            "answer": "Under-inflated tyres and a heavy load.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p5-braking-distance-q20",
@@ -644,7 +714,43 @@
       "markScheme": [
         "1 mark: thermal energy store (of the brakes)"
       ],
-      "explanation": "The brakes get hot because work done by friction transfers energy to their thermal store."
+      "explanation": "The brakes get hot because work done by friction transfers energy to their thermal store.",
+      "rubric": {
+        "points": [
+          {
+            "text": "thermal energy store (of the brakes)",
+            "hint": "Think about what happens to the temperature of the brakes.",
+            "any": [
+              [
+                "thermal|internal"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The thermal energy store of the brakes.",
+        "tests": [
+          {
+            "answer": "The thermal energy store of the brakes.",
+            "expect": 1
+          },
+          {
+            "answer": "thermal",
+            "expect": 1
+          },
+          {
+            "answer": "kinetic",
+            "expect": 0
+          },
+          {
+            "answer": "heat",
+            "expect": 0
+          },
+          {
+            "answer": "internal energy of the brakes",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p5-braking-distance-q21",
@@ -663,7 +769,66 @@
         "1 mark: there is less friction (grip) between the tyres and the road",
         "1 mark: so the braking force (before skidding) is smaller, the deceleration is smaller and the car travels further"
       ],
-      "explanation": "If the driver brakes too hard on ice, the wheels lock and the car skids, so the braking force is limited by the friction between tyres and road."
+      "explanation": "If the driver brakes too hard on ice, the wheels lock and the car skids, so the braking force is limited by the friction between tyres and road.",
+      "rubric": {
+        "points": [
+          {
+            "text": "there is less friction (grip) between the tyres and the road",
+            "hint": "Think about the contact between the tyres and the road surface.",
+            "any": [
+              [
+                "less|reduc*|lower|smaller|decreas*|little|low|poor|not much",
+                "friction|grip|traction"
+              ]
+            ],
+            "reject": [
+              [
+                "more friction|greater friction|increases friction|increased friction|more grip"
+              ]
+            ]
+          },
+          {
+            "text": "so the braking force (before skidding) is smaller, the deceleration is smaller and the car travels further",
+            "hint": "Say what this means for the braking force or the deceleration.",
+            "any": [
+              [
+                "deceleration|braking force|force",
+                "smaller|less|lower|reduc*|decreas*"
+              ],
+              [
+                "decelerat*",
+                "slowly|less"
+              ],
+              [
+                "skid*|slide*|sliding|wheels lock|lose control"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "There is less friction between the tyres and the road, so the braking force is smaller. So the deceleration is smaller and the car travels further before it stops.",
+        "tests": [
+          {
+            "answer": "There is less friction between the tyres and the road, so the braking force is smaller. So the deceleration is smaller and the car travels further before it stops.",
+            "expect": 2
+          },
+          {
+            "answer": "There is less friction between the tyres and the road.",
+            "expect": 1
+          },
+          {
+            "answer": "Ice is slippery so it takes longer.",
+            "expect": 0
+          },
+          {
+            "answer": "There is less grip so the car may skid.",
+            "expect": 2
+          },
+          {
+            "answer": "The car is going faster on ice.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-braking-distance-q22",
@@ -684,7 +849,73 @@
         "1 mark: the kinetic energy (store) of the car decreases",
         "1 mark: energy is transferred to the thermal energy store of the brakes, so their temperature increases (then it is dissipated to the surroundings)"
       ],
-      "explanation": "This is the energy description of braking required by the AQA specification."
+      "explanation": "This is the energy description of braking required by the AQA specification.",
+      "rubric": {
+        "points": [
+          {
+            "text": "friction between the brakes and the wheel does work",
+            "hint": "Name the force that acts in the brakes and what it does.",
+            "any": [
+              [
+                "friction",
+                "work"
+              ]
+            ]
+          },
+          {
+            "text": "the kinetic energy (store) of the car decreases",
+            "hint": "Say what happens to the car's energy of movement.",
+            "any": [
+              [
+                "kinetic",
+                "decreas*|reduc*|falls|drops|less|lower|smaller|transferred|goes down|lost from|lose*"
+              ]
+            ],
+            "reject": [
+              [
+                "kinetic energy increases|kinetic store increases|kinetic energy is destroyed|destroy*|used up|disappear*"
+              ]
+            ]
+          },
+          {
+            "text": "energy is transferred to the thermal energy store of the brakes, so their temperature increases (then it is dissipated to the surroundings)",
+            "hint": "Say where the energy goes, and what this does to the brakes.",
+            "any": [
+              [
+                "thermal|internal",
+                "brake*"
+              ],
+              [
+                "brake*",
+                "temperature|hotter|heat up|heats up|get hot|gets hot|warm*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Friction between the brakes and the wheel does work. The kinetic energy store of the car decreases. Energy is transferred to the thermal energy store of the brakes, so the temperature of the brakes increases, and the energy is then dissipated to the surroundings.",
+        "tests": [
+          {
+            "answer": "Friction between the brakes and the wheel does work. The kinetic energy store of the car decreases. Energy is transferred to the thermal energy store of the brakes, so the temperature of the brakes increases, and the energy is then dissipated to the surroundings.",
+            "expect": 3
+          },
+          {
+            "answer": "The kinetic energy of the car decreases and the brakes get hot.",
+            "expect": 2
+          },
+          {
+            "answer": "The car stops so the energy is destroyed.",
+            "expect": 0
+          },
+          {
+            "answer": "The brakes stop the car.",
+            "expect": 0
+          },
+          {
+            "answer": "Friction does work and the kinetic store decreases.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p5-braking-distance-q23",
@@ -704,7 +935,62 @@
         "1 mark: the brakes may overheat (and become less effective)",
         "1 mark: the tyres may skid so the driver loses control, or large forces act on the occupants causing injury"
       ],
-      "explanation": "Large decelerations need large forces; F = ma applies to the passengers as well as the car."
+      "explanation": "Large decelerations need large forces; F = ma applies to the passengers as well as the car.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the brakes may overheat (and become less effective)",
+            "hint": "Think about what happens to the brakes.",
+            "any": [
+              [
+                "brake*",
+                "overheat*|very hot|too hot|hot|heat up|temperature|fade|less effective|fail*"
+              ]
+            ]
+          },
+          {
+            "text": "the tyres may skid so the driver loses control, or large forces act on the occupants causing injury",
+            "hint": "Think about the grip of the tyres, or the people inside.",
+            "any": [
+              [
+                "skid*|lose control|loss of control|lose* grip|slide*|wheels lock"
+              ],
+              [
+                "large|big|huge|great|very",
+                "force*",
+                "passenger*|occupant*|driver|people|body|injur*|person"
+              ],
+              [
+                "injur*|hurt|whiplash",
+                "force"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The brakes may overheat and become less effective. The tyres may skid so the driver loses control, and large forces act on the occupants, which can cause injury.",
+        "tests": [
+          {
+            "answer": "The brakes may overheat and become less effective. The tyres may skid so the driver loses control, and large forces act on the occupants, which can cause injury.",
+            "expect": 2
+          },
+          {
+            "answer": "The brakes could overheat.",
+            "expect": 1
+          },
+          {
+            "answer": "The car could crash.",
+            "expect": 0
+          },
+          {
+            "answer": "Very large forces act on the passengers and can injure them.",
+            "expect": 1
+          },
+          {
+            "answer": "It is dangerous.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-braking-distance-q24",
@@ -723,7 +1009,59 @@
         "1 mark: a faster car has more kinetic energy (Ek = ½mv²)",
         "1 mark: the brakes must do more work over the same distance; W = F s, so the force must be greater"
       ],
-      "explanation": "Because Ek depends on v², the required force rises steeply with speed: twice the speed needs four times the force for the same distance."
+      "explanation": "Because Ek depends on v², the required force rises steeply with speed: twice the speed needs four times the force for the same distance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "a faster car has more kinetic energy (Ek = ½mv²)",
+            "hint": "Compare the energy of movement at the two speeds.",
+            "any": [
+              [
+                "kinetic|ek",
+                "more|greater|larger|bigger|increas*|higher"
+              ]
+            ]
+          },
+          {
+            "text": "the brakes must do more work over the same distance; W = F s, so the force must be greater",
+            "hint": "Link the work the brakes must do to the force and the distance.",
+            "any": [
+              [
+                "work",
+                "force",
+                "distance"
+              ],
+              [
+                "work",
+                "w f s|w fs|w f times s|w f x s|wfs|f times s|f x s"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A faster car has more kinetic energy, because Ek = ½mv². So the brakes must do more work over the same distance, and since W = F s, the braking force must be greater.",
+        "tests": [
+          {
+            "answer": "A faster car has more kinetic energy, because Ek = ½mv². So the brakes must do more work over the same distance, and since W = F s, the braking force must be greater.",
+            "expect": 2
+          },
+          {
+            "answer": "A faster car has more kinetic energy.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is going faster.",
+            "expect": 0
+          },
+          {
+            "answer": "More work must be done in the same distance so a bigger force is needed.",
+            "expect": 1
+          },
+          {
+            "answer": "The car has more momentum and is heavier.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-braking-distance-q25",
@@ -743,7 +1081,72 @@
         "1 mark: F = Ek ÷ s = 84 500 ÷ 14",
         "1 mark: about 6000 N (6036 N)"
       ],
-      "explanation": "This is a typical braking force for a car on a public road: a few thousand newtons, giving a deceleration of about 6 m/s²."
+      "explanation": "This is a typical braking force for a car on a public road: a few thousand newtons, giving a deceleration of about 6 m/s².",
+      "rubric": {
+        "points": [
+          {
+            "text": "Ek = 0.5 × 1000 × 13² = 84 500 J",
+            "hint": "Calculate the kinetic energy of the car first.",
+            "any": [
+              [
+                "84 500|84500|84,500|84.5 kj|84.5kj"
+              ],
+              [
+                "6036|6040|6000 n|6000n|6 kn|6.0 kn|6.04 kn|6000 newtons"
+              ]
+            ]
+          },
+          {
+            "text": "F = Ek ÷ s = 84 500 ÷ 14",
+            "hint": "Use work done = force × distance to find the force.",
+            "any": [
+              {
+                "terms": [
+                  "84 500|84500|84,500",
+                  "divided by|over",
+                  "14"
+                ],
+                "ordered": true
+              },
+              [
+                "6036|6040|6000 n|6000n|6 kn|6.0 kn|6.04 kn|6000 newtons"
+              ]
+            ]
+          },
+          {
+            "text": "about 6000 N (6036 N)",
+            "hint": "Give your final answer with a unit.",
+            "any": [
+              [
+                "6036|6040|6000 n|6000n|6 kn|6.0 kn|6.04 kn|6000 newtons|6000"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Ek = 0.5 × 1000 × 13² = 84 500 J. F = Ek ÷ s = 84 500 ÷ 14 = 6036 N, so the braking force is about 6000 N.",
+        "tests": [
+          {
+            "answer": "Ek = 0.5 × 1000 × 13² = 84 500 J. F = Ek ÷ s = 84 500 ÷ 14 = 6036 N, so the braking force is about 6000 N.",
+            "expect": 3
+          },
+          {
+            "answer": "Ek = 84 500 J",
+            "expect": 1
+          },
+          {
+            "answer": "84500 / 14",
+            "expect": 2
+          },
+          {
+            "answer": "F = 1000 × 13 ÷ 14 = 929 N",
+            "expect": 0
+          },
+          {
+            "answer": "6036 N",
+            "expect": 3
+          }
+        ]
+      }
     },
     {
       "id": "p5-braking-distance-q26",
@@ -762,7 +1165,67 @@
         "1 mark: a wet road reduces friction between the tyres and the road, so braking distance (and stopping distance) increases",
         "1 mark: with a small gap the driver may not be able to stop before hitting the car in front"
       ],
-      "explanation": "The Highway Code advises at least doubling the gap on wet roads."
+      "explanation": "The Highway Code advises at least doubling the gap on wet roads.",
+      "rubric": {
+        "points": [
+          {
+            "text": "a wet road reduces friction between the tyres and the road, so braking distance (and stopping distance) increases",
+            "hint": "Say what water on the road does to the grip and the braking distance.",
+            "any": [
+              [
+                "less|reduc*|lower|smaller|decreas*|little|low|poor|not much",
+                "friction|grip|traction"
+              ],
+              [
+                "braking distance|stopping distance",
+                "increas*|longer|greater|larger|bigger|further"
+              ]
+            ]
+          },
+          {
+            "text": "with a small gap the driver may not be able to stop before hitting the car in front",
+            "hint": "Say what could happen if the gap is too small.",
+            "any": [
+              [
+                "not|cannot|unable|wont|couldnt",
+                "stop|brake in time|slow down in time"
+              ],
+              [
+                "crash*|hit*|collid*|run into|go into|smash*|go* into",
+                "front|car ahead|vehicle ahead"
+              ],
+              [
+                "more|extra|enough",
+                "space|room|distance|time",
+                "stop"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A wet road reduces the friction between the tyres and the road, so the braking distance increases. With a small gap the driver may not be able to stop before hitting the car in front.",
+        "tests": [
+          {
+            "answer": "A wet road reduces the friction between the tyres and the road, so the braking distance increases. With a small gap the driver may not be able to stop before hitting the car in front.",
+            "expect": 2
+          },
+          {
+            "answer": "There is less grip on a wet road.",
+            "expect": 1
+          },
+          {
+            "answer": "So they can see better.",
+            "expect": 0
+          },
+          {
+            "answer": "Because the stopping distance is longer, they might crash into the car in front.",
+            "expect": 2
+          },
+          {
+            "answer": "It is safer.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-braking-distance-q27",
@@ -801,7 +1264,171 @@
         "Level 2 (3 to 4 marks): some factors explained, with at least one safety implication.",
         "Level 1 (1 to 2 marks): factors listed with little explanation."
       ],
-      "explanation": "Strong answers explain how each factor works (friction, force, energy) and connect it to a safety measure."
+      "explanation": "Strong answers explain how each factor works (friction, force, energy) and connect it to a safety measure.",
+      "rubric": {
+        "points": [
+          {
+            "text": "speed: greater speed means more kinetic energy, so a longer braking distance",
+            "hint": "Explain how speed affects the braking distance.",
+            "any": [
+              [
+                "faster|speed|velocity",
+                "kinetic"
+              ],
+              [
+                "faster|greater speed|higher speed|speed increases|more speed|increase in speed|speed is greater|speed is higher",
+                "braking distance|longer|further"
+              ]
+            ]
+          },
+          {
+            "text": "road conditions: wet or icy roads reduce friction between tyres and road, so the deceleration is smaller and the car may skid",
+            "hint": "Explain how the road surface affects braking.",
+            "any": [
+              [
+                "wet|icy|ice|rain|leaves|gravel|oil|snow",
+                "friction|grip|skid*"
+              ]
+            ]
+          },
+          {
+            "text": "vehicle condition: worn brakes give a smaller braking force; worn or under-inflated tyres give less grip",
+            "hint": "Explain how the condition of the vehicle matters.",
+            "any": [
+              [
+                "worn|old|poor*|faulty|bad|damaged|badly maintained|not maintained|unmaintained|broken|weak",
+                "brake*"
+              ],
+              [
+                "worn|bald|smooth|shallow tread|little tread|low tread|old|damaged|poor tread",
+                "tyre*|tire*|tread"
+              ],
+              [
+                "under-inflated|underinflated|under inflated|flat|low pressure|low tyre pressure|soft|incorrect* inflated|incorrect pressure|wrong pressure|poorly inflated|deflated|not pumped up"
+              ]
+            ]
+          },
+          {
+            "text": "mass: a heavier load gives a smaller deceleration for the same force",
+            "hint": "Explain how the mass of the car matters.",
+            "any": [
+              [
+                "mass|load|heavy|heavier|passengers|weight",
+                "decelerat*|longer|further|braking distance|kinetic"
+              ]
+            ]
+          },
+          {
+            "text": "braking: friction between brakes and wheel does work that reduces kinetic energy, heating the brakes",
+            "hint": "Explain how the brakes stop the car in terms of energy.",
+            "any": [
+              [
+                "work|friction",
+                "kinetic|thermal"
+              ]
+            ]
+          },
+          {
+            "text": "safety implications: drive more slowly, leave bigger gaps, maintain brakes and tyres, do not overload",
+            "hint": "Say what drivers or authorities should do as a result.",
+            "any": [
+              [
+                "slow* down|drive slow*|drive more slowly|lower speed|reduce speed|reduced speed|speed limit*|bigger gap|larger gap|leave more|leave a gap|greater gap|distance between|maintain*|check*|tread depth|do not overload|dont overload|not overload|more space|more room|keep back|further back"
+              ]
+            ]
+          },
+          {
+            "text": "use of data: braking distance increases more than in proportion to speed; wet road distance is about double the dry road distance",
+            "hint": "Use numbers from the table to support a point.",
+            "any": [
+              [
+                "double*|twice|2 times|two times|times 2|x2",
+                "wet|dry"
+              ],
+              [
+                "not proportional|more than double*|more than twice|more than in proportion|not directly proportional"
+              ],
+              [
+                "14",
+                "75"
+              ],
+              [
+                "28",
+                "14"
+              ],
+              [
+                "150",
+                "75"
+              ],
+              [
+                "38",
+                "76"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Speed affects braking distance: a faster car has more kinetic energy, so with the same braking force it travels further before stopping. Table 1 shows that braking distance increases more than in proportion to speed, because at 13 m/s it is 14 m but at 31 m/s it is 75 m on a dry road. Wet or icy roads reduce the friction between the tyres and the road, so the deceleration is smaller and the car may skid, which is why the braking distance on a wet road is about double that on a dry road. Worn brakes give a smaller braking force, and worn or under-inflated tyres give less grip, so the braking distance increases. A heavier load means more mass, so there is a smaller deceleration for the same braking force. When the brakes are applied, friction does work that reduces the kinetic energy of the car and heats the brakes. So drivers should slow down in bad conditions, leave bigger gaps, maintain their brakes and tyres and not overload the vehicle.",
+        "tests": [
+          {
+            "answer": "Speed affects braking distance: a faster car has more kinetic energy, so with the same braking force it travels further before stopping. Table 1 shows that braking distance increases more than in proportion to speed, because at 13 m/s it is 14 m but at 31 m/s it is 75 m on a dry road. Wet or icy roads reduce the friction between the tyres and the road, so the deceleration is smaller and the car may skid, which is why the braking distance on a wet road is about double that on a dry road. Worn brakes give a smaller braking force, and worn or under-inflated tyres give less grip, so the braking distance increases. A heavier load means more mass, so there is a smaller deceleration for the same braking force. When the brakes are applied, friction does work that reduces the kinetic energy of the car and heats the brakes. So drivers should slow down in bad conditions, leave bigger gaps, maintain their brakes and tyres and not overload the vehicle.",
+            "expect": 6
+          },
+          {
+            "answer": "Speed, wet roads, worn brakes and worn tyres all affect braking distance.",
+            "expect": 1
+          },
+          {
+            "answer": "If the car is faster it has more kinetic energy so the braking distance is longer. On wet roads there is less friction, so the braking distance doubles, for example 14 m to 28 m. Drivers should slow down.",
+            "expect": 4
+          },
+          {
+            "answer": "The driver might be tired or drunk.",
+            "expect": 0
+          },
+          {
+            "answer": "It depends on how good the driver is.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-braking-distance-q28",
@@ -815,7 +1442,116 @@
         "Level 2 (3 to 4 marks): correct braking force calculated and a correct explanation that the distance increases four times to 160 m because Ek depends on v².",
         "Level 1 (1 to 2 marks): kinetic energy calculated correctly, or a statement that braking distance increases with speed."
       ],
-      "explanation": "Work done by brakes equals kinetic energy lost. Since Ek ∝ v², doubling speed quadruples braking distance."
+      "explanation": "Work done by brakes equals kinetic energy lost. Since Ek ∝ v², doubling speed quadruples braking distance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Ek = 0.5 × 1200 × 25² = 375 000 J",
+            "hint": "Calculate the kinetic energy first.",
+            "any": [
+              [
+                "375 000|375000|375,000|375 kj|375kj"
+              ]
+            ]
+          },
+          {
+            "text": "F = Ek ÷ s = 375 000 ÷ 40 = 9375 N (about 9400 N)",
+            "hint": "Use work done = force × distance.",
+            "any": [
+              [
+                "9375|9400|9 375|9,375|9.4 kn|9.375 kn|9.38 kn"
+              ]
+            ]
+          },
+          {
+            "text": "at 50 m/s the speed doubles, so kinetic energy increases by 2² = 4 times (1 500 000 J)",
+            "hint": "Say how the kinetic energy changes when the speed doubles.",
+            "any": [
+              [
+                "kinetic|energy|ek",
+                "4 times|four times|quadruple*|x4|times 4|2²|2 squared|factor of 4|1 500 000|1500000|1,500,000|1.5 million|1.5 mj|by 4"
+              ]
+            ]
+          },
+          {
+            "text": "with the same force the braking distance would be 4 × 40 = 160 m",
+            "hint": "Calculate the new braking distance.",
+            "any": [
+              [
+                "160"
+              ]
+            ]
+          },
+          {
+            "text": "because Ek depends on v²",
+            "hint": "Explain why the distance does not just double.",
+            "any": [
+              [
+                "v²|v2|v squared|speed squared|square of the speed|square of speed|velocity squared|squared|square"
+              ]
+            ]
+          },
+          {
+            "text": "this is much longer than the driver might expect, so it is dangerous",
+            "hint": "Comment on the safety implication.",
+            "any": [
+              [
+                "danger*|unsafe|crash*|collision|collide|expect*|accident|safety"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              2
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Ek = 0.5 × 1200 × 25² = 375 000 J. The work done by the brakes equals the kinetic energy lost, so F = Ek ÷ s = 375 000 ÷ 40 = 9375 N. At 50 m/s the speed doubles, so the kinetic energy increases by 2² = 4 times to 1 500 000 J, because Ek depends on v squared. With the same braking force the braking distance would be 4 × 40 = 160 m. This is much longer than the driver might expect, so it is dangerous.",
+        "tests": [
+          {
+            "answer": "Ek = 0.5 × 1200 × 25² = 375 000 J. The work done by the brakes equals the kinetic energy lost, so F = Ek ÷ s = 375 000 ÷ 40 = 9375 N. At 50 m/s the speed doubles, so the kinetic energy increases by 2² = 4 times to 1 500 000 J, because Ek depends on v squared. With the same braking force the braking distance would be 4 × 40 = 160 m. This is much longer than the driver might expect, so it is dangerous.",
+            "expect": 4
+          },
+          {
+            "answer": "Ek = 375 000 J",
+            "expect": 1
+          },
+          {
+            "answer": "Ek = 375 000 J and F = 9375 N. At 50 m/s the braking distance doubles to 80 m.",
+            "expect": 2
+          },
+          {
+            "answer": "F = 375 000 ÷ 40 = 9375 N. The speed doubles so the kinetic energy is 4 times bigger, so the braking distance is 160 m.",
+            "expect": 4
+          },
+          {
+            "answer": "The braking distance would be longer.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-braking-distance-q29",
@@ -829,7 +1565,130 @@
         "Level 2 (3 to 4 marks): explains energy transfer to the thermal store of the brakes and links overheating to reduced braking force and danger.",
         "Level 1 (1 to 2 marks): states that brakes get hot due to friction, with little explanation of the danger."
       ],
-      "explanation": "Heavy vehicles use lower gears on hills to reduce how much energy the brakes must transfer."
+      "explanation": "Heavy vehicles use lower gears on hills to reduce how much energy the brakes must transfer.",
+      "rubric": {
+        "points": [
+          {
+            "text": "braking uses friction between the brakes and the wheels",
+            "hint": "Name the force that acts in the brakes.",
+            "any": [
+              [
+                "friction",
+                "brake*|wheel*|disc*|pad*|drum*"
+              ]
+            ]
+          },
+          {
+            "text": "work done by friction transfers energy to the thermal energy store of the brakes",
+            "hint": "Say where the energy is transferred to.",
+            "any": [
+              [
+                "thermal|internal",
+                "store|energy|brake*"
+              ],
+              [
+                "work",
+                "heat*|hot"
+              ]
+            ]
+          },
+          {
+            "text": "on a long hill the brakes are used continuously, so energy is transferred faster than it can be dissipated to the surroundings",
+            "hint": "Compare how fast energy goes into the brakes with how fast it can leave.",
+            "any": [
+              [
+                "faster than|more quickly than|quicker than|cannot|cant|not enough time|not able|unable|no time|doesnt have time|dont have time",
+                "dissipat*|cool*|lost|transferred to the surroundings|escape*|surroundings"
+              ]
+            ]
+          },
+          {
+            "text": "the temperature of the brakes rises a lot",
+            "hint": "Say what happens to the temperature of the brakes.",
+            "any": [
+              [
+                "temperature",
+                "rise*|increas*|goes up|high|very"
+              ],
+              [
+                "overheat*|very hot|too hot|gets hot|get hot|hotter|heat up|heats up"
+              ]
+            ]
+          },
+          {
+            "text": "overheated brakes become less effective, so the braking force decreases",
+            "hint": "Say how overheating affects how well the brakes work.",
+            "any": [
+              [
+                "less effective|less efficient|braking force decreas*|smaller braking force|braking force is reduced|reduced braking force|lower braking force|less braking force|fail*|fade|stop working|less friction|less grip|not work as well|dont work as well|do not work as well|work less well|less able"
+              ]
+            ]
+          },
+          {
+            "text": "the braking distance increases and the driver may not be able to stop or may lose control",
+            "hint": "Say why this is dangerous for the driver.",
+            "any": [
+              [
+                "braking distance|stopping distance",
+                "increas*|longer|greater"
+              ],
+              [
+                "not|cannot|unable|cant|wont",
+                "stop|slow"
+              ],
+              [
+                "lose control|loss of control|crash*|collision|accident|runaway"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Braking uses friction between the brakes and the wheels. The work done by friction transfers energy to the thermal energy store of the brakes. On a long hill the brakes are used continuously, so energy is transferred to them faster than it can be dissipated to the surroundings, and the temperature of the brakes rises a lot. Overheated brakes become less effective, so the braking force decreases. This means the braking distance increases and the driver may not be able to stop, so the lorry could crash.",
+        "tests": [
+          {
+            "answer": "Braking uses friction between the brakes and the wheels. The work done by friction transfers energy to the thermal energy store of the brakes. On a long hill the brakes are used continuously, so energy is transferred to them faster than it can be dissipated to the surroundings, and the temperature of the brakes rises a lot. Overheated brakes become less effective, so the braking force decreases. This means the braking distance increases and the driver may not be able to stop, so the lorry could crash.",
+            "expect": 4
+          },
+          {
+            "answer": "The brakes get hot because of friction.",
+            "expect": 2
+          },
+          {
+            "answer": "Friction transfers energy to the thermal store of the brakes, so they overheat. Hot brakes are less effective, so the lorry cannot stop.",
+            "expect": 4
+          },
+          {
+            "answer": "The lorry is heavy and goes fast down the hill.",
+            "expect": 0
+          },
+          {
+            "answer": "The brakes wear out.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

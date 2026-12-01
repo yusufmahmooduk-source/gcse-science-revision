@@ -557,7 +557,44 @@
       "markScheme": [
         "1 mark: they are declining / decreasing"
       ],
-      "explanation": "Fish stocks are declining, mainly because of overfishing."
+      "explanation": "Fish stocks are declining, mainly because of overfishing.",
+      "rubric": {
+        "points": [
+          {
+            "text": "They are declining / decreasing",
+            "hint": "Are there more or fewer fish than before?",
+            "any": [
+              [
+                "declin*|decreas*|fall*|falling|reduc*|less|fewer|going down|drop*|run* out|depleted|lower"
+              ]
+            ],
+            "reject": [
+              [
+                "increas*|rising|growing|going up"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Fish stocks are declining.",
+        "tests": [
+          {
+            "answer": "Fish stocks are declining.",
+            "expect": 1
+          },
+          {
+            "answer": "They are increasing.",
+            "expect": 0
+          },
+          {
+            "answer": "They are moving.",
+            "expect": 0
+          },
+          {
+            "answer": "Falling",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-sustainable-fisheries-q18",
@@ -576,7 +613,57 @@
         "1 mark: control of net (mesh) size",
         "1 mark: fishing quotas"
       ],
-      "explanation": "These are the two methods in the specification."
+      "explanation": "These are the two methods in the specification.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Control of net (mesh) size",
+            "hint": "Think about the fishing equipment.",
+            "any": [
+              [
+                "net*|mesh",
+                "size*|bigger|larger|hole*|gap*|wider"
+              ],
+              [
+                "mesh"
+              ]
+            ]
+          },
+          {
+            "text": "Fishing quotas",
+            "hint": "Think about limits on the catch.",
+            "any": [
+              [
+                "quota*"
+              ],
+              [
+                "limit*|restrict*|maximum",
+                "catch*|caught|number|amount|fish"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Controlling the mesh size of nets, and fishing quotas.",
+        "tests": [
+          {
+            "answer": "Controlling the mesh size of nets, and fishing quotas.",
+            "expect": 2
+          },
+          {
+            "answer": "Quotas",
+            "expect": 1
+          },
+          {
+            "answer": "Fish farming and banning fishing",
+            "expect": 0
+          },
+          {
+            "answer": "Bigger holes in nets; limits on the number of fish caught",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-sustainable-fisheries-q19",
@@ -593,7 +680,36 @@
       "markScheme": [
         "1 mark: a limit on the amount / number of a species of fish that can be caught"
       ],
-      "explanation": "Quotas set a maximum catch for each species, usually as a mass per year."
+      "explanation": "Quotas set a maximum catch for each species, usually as a mass per year.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A limit on the amount / number of a species of fish that can be caught",
+            "hint": "Say what a quota restricts.",
+            "any": [
+              [
+                "limit*|maximum|restrict*|set amount|set number|allowed|allowance|cap",
+                "catch*|caught|fish*|amount|number|mass"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A limit on the amount of a species of fish that can be caught.",
+        "tests": [
+          {
+            "answer": "A limit on the amount of a species of fish that can be caught.",
+            "expect": 1
+          },
+          {
+            "answer": "A rule about fishing.",
+            "expect": 0
+          },
+          {
+            "answer": "The maximum number of fish that can be caught.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b7-sustainable-fisheries-q20",
@@ -613,7 +729,49 @@
         "1 mark: young / small fish can escape through the net",
         "1 mark: so they survive to breed / reproduce and replace the fish caught"
       ],
-      "explanation": "The important link is that the escaped fish go on to breed, so the stock is maintained."
+      "explanation": "The important link is that the escaped fish go on to breed, so the stock is maintained.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Young / small fish can escape through the net",
+            "hint": "Say which fish are not caught.",
+            "any": [
+              [
+                "young|small|smaller|juvenile|baby|babies|immature",
+                "escape*|through|swim out|get out|not caught|aren't caught|arent caught|slip*|pass*"
+              ]
+            ]
+          },
+          {
+            "text": "So they survive to breed / reproduce and replace the fish caught",
+            "hint": "Say what those fish go on to do.",
+            "any": [
+              [
+                "breed*|reproduc*|spawn*|mate|offspring|mature|maturity"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Young, small fish can escape through the larger holes in the net. So they survive to breed and replace the fish that are caught.",
+        "tests": [
+          {
+            "answer": "Young, small fish can escape through the larger holes in the net. So they survive to breed and replace the fish that are caught.",
+            "expect": 2
+          },
+          {
+            "answer": "Small fish can escape.",
+            "expect": 1
+          },
+          {
+            "answer": "Fewer fish get caught.",
+            "expect": 0
+          },
+          {
+            "answer": "Young fish swim out through the holes so they can reproduce.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-sustainable-fisheries-q21",
@@ -632,7 +790,45 @@
         "1 mark: quotas limit the amount of fish that can be caught",
         "1 mark: so enough fish are left to breed / the stock can be maintained or recover"
       ],
-      "explanation": "Quotas prevent overfishing by keeping the catch below the rate at which the stock can replace itself."
+      "explanation": "Quotas prevent overfishing by keeping the catch below the rate at which the stock can replace itself.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Quotas limit the amount of fish that can be caught",
+            "hint": "Say what a quota does.",
+            "any": [
+              [
+                "limit*|restrict*|maximum|fewer|less|reduc*|cap",
+                "catch*|caught|fish*|amount|number"
+              ]
+            ]
+          },
+          {
+            "text": "So enough fish are left to breed / the stock can be maintained or recover",
+            "hint": "Link this to what the remaining fish can do.",
+            "any": [
+              [
+                "breed*|reproduc*|spawn*|mate|recover*|replac*|maintain*|replenish*|sustain*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Quotas limit the amount of fish that can be caught. So enough fish are left in the sea to breed, and the stock can be maintained or recover.",
+        "tests": [
+          {
+            "answer": "Quotas limit the amount of fish that can be caught. So enough fish are left in the sea to breed, and the stock can be maintained or recover.",
+            "expect": 2
+          },
+          {
+            "answer": "They limit how many fish are caught.",
+            "expect": 1
+          },
+          {
+            "answer": "They protect fish.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-sustainable-fisheries-q22",
@@ -651,7 +847,61 @@
         "1 mark: if too few fish remain, there are not enough adults to breed / the population cannot replace itself",
         "1 mark: so the species may disappear altogether in some areas (and fish will not be available as food in future)"
       ],
-      "explanation": "Breeding replaces the fish that are caught. Below a certain level, the stock cannot recover."
+      "explanation": "Breeding replaces the fish that are caught. Below a certain level, the stock cannot recover.",
+      "rubric": {
+        "points": [
+          {
+            "text": "If too few fish remain, there are not enough adults to breed / the population cannot replace itself",
+            "hint": "Think about what happens when very few fish are left.",
+            "any": [
+              [
+                "not enough|too few|fewer|very few|not many",
+                "breed*|reproduc*|adult*|mate|replac*|fish"
+              ],
+              [
+                "cannot|can't|cant|unable|not",
+                "replac*|recover*|breed*|reproduc*"
+              ],
+              [
+                "breed*|reproduc*",
+                "replac*|recover*"
+              ]
+            ]
+          },
+          {
+            "text": "So the species may disappear altogether in some areas (and fish will not be available as food in future)",
+            "hint": "Think about the long-term result.",
+            "any": [
+              [
+                "disappear*|extinct*|die out|dying out|wiped out|collapse*|vanish*|lost"
+              ],
+              [
+                "food",
+                "future|run out|no more|not available|less|security"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "If too few fish remain, there are not enough adults to breed, so the population cannot replace the fish that are caught. The species may then disappear altogether in some areas, and fish would not be available as food in the future.",
+        "tests": [
+          {
+            "answer": "If too few fish remain, there are not enough adults to breed, so the population cannot replace the fish that are caught. The species may then disappear altogether in some areas, and fish would not be available as food in the future.",
+            "expect": 2
+          },
+          {
+            "answer": "So the fish do not become extinct.",
+            "expect": 0
+          },
+          {
+            "answer": "The species could disappear from some areas.",
+            "expect": 1
+          },
+          {
+            "answer": "So we can keep eating fish.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-sustainable-fisheries-q23",
@@ -672,7 +922,53 @@
         "1 mark: jobs may be lost / boats may go out of business",
         "1 mark: in favour: without quotas the stock could collapse, so there would be no fish (or jobs) in the future"
       ],
-      "explanation": "Quotas have short-term costs for fishing communities but protect the long-term future of the fishery."
+      "explanation": "Quotas have short-term costs for fishing communities but protect the long-term future of the fishery.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Fewer fish can be caught, so fishers earn less money",
+            "hint": "Think about the fishers' income.",
+            "any": [
+              [
+                "money|income|earn*|profit*|wage*|pay|paid|afford*|sell"
+              ]
+            ]
+          },
+          {
+            "text": "Jobs may be lost / boats may go out of business",
+            "hint": "Think about employment.",
+            "any": [
+              [
+                "job*|employ*|unemploy*|business*|work|livelihood*|bankrupt*"
+              ]
+            ]
+          },
+          {
+            "text": "In favour: without quotas the stock could collapse, so there would be no fish (or jobs) in the future",
+            "hint": "Give a long-term reason for quotas.",
+            "any": [
+              [
+                "future|long term|long-term|later|years to come|collapse*|run out|extinct*|disappear*|recover*|breed*|sustain*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Fewer fish can be caught, so fishers earn less money. Jobs may be lost and some boats may go out of business. However, without quotas the fish stock could collapse, so there would be no fish, and no jobs, in the future.",
+        "tests": [
+          {
+            "answer": "Fewer fish can be caught, so fishers earn less money. Jobs may be lost and some boats may go out of business. However, without quotas the fish stock could collapse, so there would be no fish, and no jobs, in the future.",
+            "expect": 3
+          },
+          {
+            "answer": "They will earn less money and lose their jobs.",
+            "expect": 2
+          },
+          {
+            "answer": "They don't like rules.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-sustainable-fisheries-q24",
@@ -691,7 +987,54 @@
         "1 mark: young fish have not yet bred / reproduced",
         "1 mark: so there will be fewer adults in future to replace the fish caught / the stock declines"
       ],
-      "explanation": "Removing fish before they breed cuts off the next generation, so the stock cannot be maintained."
+      "explanation": "Removing fish before they breed cuts off the next generation, so the stock cannot be maintained.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Young fish have not yet bred / reproduced",
+            "hint": "Think about what young fish have not done yet.",
+            "any": [
+              [
+                "not|havent|haven't|hasnt|before|never|yet|unable|too young|cannot|cant|can't",
+                "bred|breed*|reproduc*|spawn*|mat*|offspring"
+              ]
+            ]
+          },
+          {
+            "text": "So there will be fewer adults in future to replace the fish caught / the stock declines",
+            "hint": "Link this to the future population.",
+            "any": [
+              [
+                "fewer|less|not enough|no|reduc*",
+                "adult*|fish|offspring|replac*|young|next generation|future"
+              ],
+              [
+                "stock|population|number*",
+                "declin*|decreas*|fall*|reduc*|collapse*|drop*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Young fish have not yet bred. So there will be fewer adults in the future to breed and replace the fish that are caught, and the stock declines.",
+        "tests": [
+          {
+            "answer": "Young fish have not yet bred. So there will be fewer adults in the future to breed and replace the fish that are caught, and the stock declines.",
+            "expect": 2
+          },
+          {
+            "answer": "They haven't had a chance to reproduce yet.",
+            "expect": 1
+          },
+          {
+            "answer": "Young fish are small.",
+            "expect": 0
+          },
+          {
+            "answer": "They have not bred yet, so the population will decline.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-sustainable-fisheries-q25",
@@ -710,7 +1053,48 @@
         "1 mark: fish are an important food (protein) source for many people",
         "1 mark: keeping stocks at a breeding level means fish can still be caught in the future, so enough food is available"
       ],
-      "explanation": "Food security means having enough food to feed a population. If stocks collapse, an important food source is lost."
+      "explanation": "Food security means having enough food to feed a population. If stocks collapse, an important food source is lost.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Fish are an important food (protein) source for many people",
+            "hint": "Say why fish matter to people.",
+            "any": [
+              [
+                "protein"
+              ],
+              [
+                "fish",
+                "food|eat*|diet"
+              ]
+            ]
+          },
+          {
+            "text": "Keeping stocks at a breeding level means fish can still be caught in the future, so enough food is available",
+            "hint": "Link sustainability to future food supplies.",
+            "any": [
+              [
+                "future|long term|long-term|continue*|always|years to come|run out|collapse*|keep|still"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Fish are an important source of protein for many people. Keeping stocks at a level where breeding continues means fish can still be caught in the future, so there is enough food available.",
+        "tests": [
+          {
+            "answer": "Fish are an important source of protein for many people. Keeping stocks at a level where breeding continues means fish can still be caught in the future, so there is enough food available.",
+            "expect": 2
+          },
+          {
+            "answer": "Fish are a good source of protein.",
+            "expect": 1
+          },
+          {
+            "answer": "Because fish are nice.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-sustainable-fisheries-q26",
@@ -736,7 +1120,157 @@
         "Level 1 (1 to 2 marks): a method named or a simple reason for conservation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Link every method to breeding. Examiners reward the full chain: method → more fish survive to breed → stock maintained → species and food source not lost."
+      "explanation": "Link every method to breeding. Examiners reward the full chain: method → more fish survive to breed → stock maintained → species and food source not lost.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Overfishing: fish caught faster than they can breed to replace themselves",
+            "hint": "Explain why stocks are falling.",
+            "any": [
+              [
+                "overfish*"
+              ],
+              [
+                "caught|catch*|fish*",
+                "faster|quicker|more",
+                "breed*|reproduc*|replac*"
+              ]
+            ]
+          },
+          {
+            "text": "Stocks must be maintained at a level where breeding continues, otherwise species may disappear in some areas",
+            "hint": "Explain what happens if stocks get too low.",
+            "any": [
+              [
+                "disappear*|extinct*|die out|dying out|wiped out|collapse*|vanish*"
+              ]
+            ]
+          },
+          {
+            "text": "Fish are an important food source; loss threatens food security and fishing jobs (and affects other species in food webs)",
+            "hint": "Explain why conserving fish matters.",
+            "any": [
+              [
+                "food|protein|job*|income|food web*|food chain*|predator*|other species|livelihood*"
+              ]
+            ]
+          },
+          {
+            "text": "Control of net size: larger mesh lets young / small fish escape",
+            "hint": "Describe one method.",
+            "any": [
+              [
+                "young|small|smaller|juvenile|immature",
+                "escape*|through|swim out|get out|not caught|slip*"
+              ],
+              [
+                "mesh|net",
+                "size|bigger|larger|wider"
+              ]
+            ]
+          },
+          {
+            "text": "Young fish then grow to maturity and breed, replacing those caught",
+            "hint": "Link the net method to breeding.",
+            "any": [
+              [
+                "young|small|escape*|they",
+                "breed*|reproduc*|mature|maturity|spawn*"
+              ]
+            ]
+          },
+          {
+            "text": "Fishing quotas limit the amount of each species that can be caught",
+            "hint": "Describe a second method.",
+            "any": [
+              [
+                "quota*"
+              ]
+            ]
+          },
+          {
+            "text": "So enough adults remain to breed and the stock can recover",
+            "hint": "Link quotas to breeding.",
+            "any": [
+              [
+                "enough|more",
+                "adult*|fish",
+                "breed*|reproduc*"
+              ],
+              [
+                "stock|population",
+                "recover*|increase*|maintain*|replenish*"
+              ]
+            ]
+          },
+          {
+            "text": "Quotas can be adjusted as stocks change",
+            "hint": "Think about how quotas can respond to the data.",
+            "any": [
+              [
+                "adjust*|change*|review*|alter*|updat*",
+                "quota*|limit*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Stocks are declining because of overfishing: fish are caught faster than they can breed to replace themselves. Stocks must be kept at a level where breeding continues, otherwise some species may disappear altogether in some areas. Fish are an important food source, so losing them threatens food security and fishing jobs, and other species in the food web are affected. Nets can have a larger mesh size, so young, small fish escape. These young fish then grow to maturity and breed, replacing the fish that are caught. Fishing quotas limit the amount of each species that can be caught, so enough adults remain to breed and the stock can recover. Quotas can be adjusted as stocks change.",
+        "tests": [
+          {
+            "answer": "Stocks are declining because of overfishing: fish are caught faster than they can breed to replace themselves. Stocks must be kept at a level where breeding continues, otherwise some species may disappear altogether in some areas. Fish are an important food source, so losing them threatens food security and fishing jobs, and other species in the food web are affected. Nets can have a larger mesh size, so young, small fish escape. These young fish then grow to maturity and breed, replacing the fish that are caught. Fishing quotas limit the amount of each species that can be caught, so enough adults remain to breed and the stock can recover. Quotas can be adjusted as stocks change.",
+            "expect": 6
+          },
+          {
+            "answer": "Use quotas and bigger nets.",
+            "expect": 2
+          },
+          {
+            "answer": "Bigger mesh sizes let young fish escape so they can breed. Quotas limit how many fish are caught, so enough adults are left to breed. This is important because fish are a food source.",
+            "expect": 5
+          },
+          {
+            "answer": "Stop people from fishing so much.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-sustainable-fisheries-q27",
@@ -760,7 +1294,136 @@
         "Level 1 (1 to 2 marks): trend described simply, or one change explained.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Quote figures from the data when describing a trend, then explain each part using biology: overfishing for the fall and the conservation methods for the rise."
+      "explanation": "Quote figures from the data when describing a trend, then explain each part using biology: overfishing for the fall and the conservation methods for the rise.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Stock decreased from 1980 to 2000 (from 300 000 to 60 000 tonnes, an 80% fall)",
+            "hint": "Describe the first part of the graph using data.",
+            "any": [
+              [
+                "300 000|300000|300,000|60 000|60000|60,000|80%|80 %|80 percent"
+              ]
+            ]
+          },
+          {
+            "text": "Caused by overfishing: fish caught faster than they could breed",
+            "hint": "Explain the fall.",
+            "any": [
+              [
+                "overfish*"
+              ],
+              [
+                "caught|catch*|fish*",
+                "faster|quicker|more",
+                "breed*|reproduc*|replac*"
+              ]
+            ]
+          },
+          {
+            "text": "Stock increased from 2000 to 2010 (to 90 000 tonnes)",
+            "hint": "Describe the second part of the graph.",
+            "any": [
+              [
+                "90 000|90000|90,000"
+              ],
+              [
+                "2000",
+                "increas*|rose|rise*|recover*|went up|go* up"
+              ]
+            ]
+          },
+          {
+            "text": "Quotas limited the amount caught, so more adults remained to breed",
+            "hint": "Explain the rise using one method.",
+            "any": [
+              [
+                "quota*",
+                "limit*|fewer|less|reduc*|breed*|restrict*|adult*"
+              ]
+            ]
+          },
+          {
+            "text": "Larger mesh let young fish escape, grow and breed",
+            "hint": "Explain the rise using the other method.",
+            "any": [
+              [
+                "young|small|smaller|juvenile|immature",
+                "escape*|through|swim out|get out|not caught|slip*"
+              ]
+            ]
+          },
+          {
+            "text": "Stock still well below 1980 level: recovery is slow",
+            "hint": "Compare the 2010 value with 1980.",
+            "any": [
+              [
+                "still|below|lower|less|not|slow*|hasnt|hasn't",
+                "1980|recover*|original|start|before"
+              ]
+            ]
+          },
+          {
+            "text": "Trend described: the stock fell and then rose",
+            "hint": "Describe the overall shape of the graph.",
+            "any": [
+              {
+                "terms": [
+                  "decreas*|fell|fall*|went down|go* down|declin*|drop*",
+                  "increas*|rose|rise*|went up|go* up|then up|back up|up again|recover*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The stock decreased from 300 000 tonnes in 1980 to 60 000 tonnes in 2000, an 80% fall. This was caused by overfishing, because fish were caught faster than they could breed. After 2000 the stock increased to 90 000 tonnes in 2010. Quotas limited the amount caught, so more adults remained to breed. The larger mesh let young fish escape, grow and breed. The stock is still well below the 1980 level, so recovery is slow.",
+        "tests": [
+          {
+            "answer": "The stock decreased from 300 000 tonnes in 1980 to 60 000 tonnes in 2000, an 80% fall. This was caused by overfishing, because fish were caught faster than they could breed. After 2000 the stock increased to 90 000 tonnes in 2010. Quotas limited the amount caught, so more adults remained to breed. The larger mesh let young fish escape, grow and breed. The stock is still well below the 1980 level, so recovery is slow.",
+            "expect": 4
+          },
+          {
+            "answer": "The stock went down then up.",
+            "expect": 1
+          },
+          {
+            "answer": "Cod are important fish.",
+            "expect": 0
+          },
+          {
+            "answer": "It fell from 300 000 to 60 000 tonnes due to overfishing.",
+            "expect": 2
+          },
+          {
+            "answer": "The stock fell from 300 000 to 60 000 tonnes because of overfishing. After quotas the stock increased to 90 000 tonnes because quotas limited the catch.",
+            "expect": 4
+          }
+        ]
+      }
     }
   ]
 }

@@ -565,7 +565,78 @@
       "markScheme": [
         "1 mark each for any two: insulation (loft, walls, double glazing); energy-efficient appliances or bulbs; solar panels or renewable electricity supplier; turning heating down or switching off appliances"
       ],
-      "explanation": "These either reduce energy use (conservation) or use alternative energy."
+      "explanation": "These either reduce energy use (conservation) or use alternative energy.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "insulation (loft, walls, double glazing)",
+            "hint": "Think about keeping heat in the home.",
+            "any": [
+              [
+                "insulat*|double glaz*|triple glaz*|draught*|draft excluder*"
+              ]
+            ]
+          },
+          {
+            "text": "energy-efficient appliances or bulbs",
+            "hint": "Think about the devices used in the home.",
+            "any": [
+              [
+                "efficient|led bulb*|led light*|low energy bulb*|energy saving bulb*|energy saving light*"
+              ]
+            ]
+          },
+          {
+            "text": "solar panels or renewable electricity supplier",
+            "hint": "Think about where the home's energy comes from.",
+            "any": [
+              [
+                "solar|renewable*|green electricity|green energy|green energy supplier|wind turbine*"
+              ]
+            ]
+          },
+          {
+            "text": "turning heating down or switching off appliances",
+            "hint": "Think about how the family uses energy day to day.",
+            "any": [
+              [
+                "turn*|switch*|lower*|reduc*",
+                "heating|thermostat|appliance*|light*|device*|tv|television*"
+              ]
+            ],
+            "reject": [
+              [
+                "turn* up|switch* on",
+                "heating|thermostat"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Fit loft insulation. Install solar panels.",
+        "tests": [
+          {
+            "answer": "Fit loft insulation. Install solar panels.",
+            "expect": 2
+          },
+          {
+            "answer": "Switch off lights when not in use, and buy energy-efficient appliances",
+            "expect": 2
+          },
+          {
+            "answer": "Insulation and double glazing",
+            "expect": 1
+          },
+          {
+            "answer": "Plant a tree, fit loft insulation, install solar panels",
+            "expect": 1
+          },
+          {
+            "answer": "Be more eco-friendly. Recycle more.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-carbon-footprint-q17",
@@ -586,7 +657,40 @@
       "markScheme": [
         "1 mark: any one: wind, solar, hydroelectric, nuclear, tidal, wave, geothermal"
       ],
-      "explanation": "These do not burn fossil fuels so produce little carbon dioxide while generating electricity."
+      "explanation": "These do not burn fossil fuels so produce little carbon dioxide while generating electricity.",
+      "rubric": {
+        "firstN": 1,
+        "points": [
+          {
+            "text": "any one: wind, solar, hydroelectric, nuclear, tidal, wave, geothermal",
+            "hint": "Name a way of generating electricity that does not burn fossil fuels.",
+            "any": [
+              [
+                "wind|solar|hydroelectric*|hydro|hydropower|nuclear|tidal|wave|geothermal"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Wind power.",
+        "tests": [
+          {
+            "answer": "Wind power.",
+            "expect": 1
+          },
+          {
+            "answer": "Nuclear",
+            "expect": 1
+          },
+          {
+            "answer": "Natural gas",
+            "expect": 0
+          },
+          {
+            "answer": "Electricity",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-carbon-footprint-q18",
@@ -605,7 +709,56 @@
         "1 mark: carbon dioxide produced by burning the gas is captured",
         "1 mark: it is stored (for example underground in old oil or gas fields) so it is not released into the atmosphere"
       ],
-      "explanation": "The fuel is still burned, but most of the carbon dioxide does not reach the atmosphere."
+      "explanation": "The fuel is still burned, but most of the carbon dioxide does not reach the atmosphere.",
+      "rubric": {
+        "points": [
+          {
+            "text": "carbon dioxide produced by burning the gas is captured",
+            "hint": "Say what happens to the waste gas at the power station.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "captur*|collect*|trap*|remov*|absorb*"
+              ]
+            ]
+          },
+          {
+            "text": "it is stored (for example underground in old oil or gas fields) so it is not released into the atmosphere",
+            "hint": "Say where it goes and why that matters.",
+            "any": [
+              [
+                "stor*|pump*|inject*|lock*",
+                "underground|under ground|rock*|oil field*|gas field*|oilfield*|old oil|old gas|under the sea|seabed|sea bed|geological"
+              ]
+            ],
+            "reject": [
+              [
+                "stor*",
+                "in the atmosphere|in the air"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The carbon dioxide produced when the gas is burned is captured. It is then stored underground, for example in old oil or gas fields, so it is not released into the atmosphere.",
+        "tests": [
+          {
+            "answer": "The carbon dioxide produced when the gas is burned is captured. It is then stored underground, for example in old oil or gas fields, so it is not released into the atmosphere.",
+            "expect": 2
+          },
+          {
+            "answer": "The CO2 is captured from the power station.",
+            "expect": 1
+          },
+          {
+            "answer": "It stops pollution from the power station.",
+            "expect": 0
+          },
+          {
+            "answer": "Less gas is burned.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-carbon-footprint-q19",
@@ -627,7 +780,56 @@
         "1 mark: reduce waste going to landfill (recycle, compost) or capture methane from landfill and burn it as a fuel",
         "1 mark: reduce livestock (cattle) farming, for example by eating less meat"
       ],
-      "explanation": "Methane comes mainly from landfill and livestock, so reducing these reduces methane."
+      "explanation": "Methane comes mainly from landfill and livestock, so reducing these reduces methane.",
+      "rubric": {
+        "points": [
+          {
+            "text": "reduce waste going to landfill (recycle, compost) or capture methane from landfill and burn it as a fuel",
+            "hint": "Think about where rubbish goes and what it gives off.",
+            "any": [
+              [
+                "recycl*|compost*"
+              ],
+              [
+                "landfill|rubbish|waste",
+                "reduc*|less|fewer|decreas*|smaller|cut*"
+              ],
+              [
+                "captur*|collect*|trap*",
+                "landfill"
+              ]
+            ]
+          },
+          {
+            "text": "reduce livestock (cattle) farming, for example by eating less meat",
+            "hint": "Think about farm animals.",
+            "any": [
+              [
+                "cattle|cow*|livestock|beef|meat|sheep|dairy",
+                "reduc*|less|fewer|decreas*|cut*|smaller"
+              ],
+              [
+                "vegetarian|vegan|plant based|plant-based"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Send less waste to landfill by recycling and composting more. Reduce the number of cattle farmed, for example by eating less meat.",
+        "tests": [
+          {
+            "answer": "Send less waste to landfill by recycling and composting more. Reduce the number of cattle farmed, for example by eating less meat.",
+            "expect": 2
+          },
+          {
+            "answer": "Have fewer cows.",
+            "expect": 1
+          },
+          {
+            "answer": "Burn less fossil fuel and plant more trees.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-carbon-footprint-q20",
@@ -648,7 +850,89 @@
       "markScheme": [
         "1 mark each for any two: scientific disagreement; economic considerations (cost); lack of public information and education; reluctance to make lifestyle changes; need for international cooperation"
       ],
-      "explanation": "These are the five reasons named in the AQA specification."
+      "explanation": "These are the five reasons named in the AQA specification.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "scientific disagreement",
+            "hint": "Think about what scientists say.",
+            "any": [
+              [
+                "scien*",
+                "disagree*|uncertain*|debate*|not agree|dont agree|do not agree|not all agree|not certain|not sure|unsure|argue*"
+              ]
+            ]
+          },
+          {
+            "text": "economic considerations (cost)",
+            "hint": "Think about money.",
+            "any": [
+              [
+                "econom*|cost*|expensive|money|afford*|financ*"
+              ]
+            ]
+          },
+          {
+            "text": "lack of public information and education",
+            "hint": "Think about what people know.",
+            "any": [
+              [
+                "lack*|poor|limited|little|not enough",
+                "information|educat*|knowledge|awareness|understanding"
+              ],
+              [
+                "not|dont|unaware",
+                "know|understand*|aware|educated|informed"
+              ],
+              [
+                "unaware|ignoran*|uneducated"
+              ]
+            ]
+          },
+          {
+            "text": "reluctance to make lifestyle changes",
+            "hint": "Think about how willing people are to change.",
+            "any": [
+              [
+                "lifestyle*|life style*|habit*"
+              ],
+              [
+                "unwilling|reluctan*|not|dont|wont|refuse*|resist*",
+                "change*|give up"
+              ]
+            ]
+          },
+          {
+            "text": "need for international cooperation",
+            "hint": "Think about other countries.",
+            "any": [
+              [
+                "international*|other countr*|all countr*|every country|other nations|cooperat*|co-operat*|globally"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It costs a lot of money; people are reluctant to make lifestyle changes.",
+        "tests": [
+          {
+            "answer": "It costs a lot of money; people are reluctant to make lifestyle changes.",
+            "expect": 2
+          },
+          {
+            "answer": "Scientific disagreement and the need for international cooperation",
+            "expect": 2
+          },
+          {
+            "answer": "The weather, the cost, scientific disagreement",
+            "expect": 1
+          },
+          {
+            "answer": "People are lazy. It is bad.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-carbon-footprint-q21",
@@ -668,7 +952,51 @@
         "1 mark: people may not know how their actions cause emissions, or what they could do",
         "1 mark: so they do not change behaviour or support policies such as carbon taxes"
       ],
-      "explanation": "People can only make informed choices if they understand the problem and the solutions."
+      "explanation": "People can only make informed choices if they understand the problem and the solutions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "people may not know how their actions cause emissions, or what they could do",
+            "hint": "Say what people might not understand.",
+            "any": [
+              [
+                "not|dont|unaware|lack*|never|ignoran*",
+                "know|understand*|aware|realis*|realiz*|inform*|educat*|unaware",
+                "action*|emission*|footprint|carbon dioxide|co2|co₂|carbon|lifestyle*|behaviour*|behavior*|what they could do|what they can do|what to do|how to|cause*|climate|global warming|energy|greenhouse"
+              ]
+            ]
+          },
+          {
+            "text": "so they do not change behaviour or support policies such as carbon taxes",
+            "hint": "Say what effect this has on what people do.",
+            "any": [
+              [
+                "not|dont|doesnt|wont|never|unlikely|less likely|unwilling|reluctan*|cannot|arent",
+                "change* their behaviour|change* behaviour|change* their behavior|change* behavior|change* habit*|change* their habit*|change* lifestyle*|change* their lifestyle*|support* polic*|support*|vote*|change* what they do|change* how they live|change* their way*|make change*|take action|act|reduce their|cut their"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "People may not know how their actions cause carbon dioxide emissions, or what they could do to reduce them. So they do not change their behaviour or support policies such as carbon taxes.",
+        "tests": [
+          {
+            "answer": "People may not know how their actions cause carbon dioxide emissions, or what they could do to reduce them. So they do not change their behaviour or support policies such as carbon taxes.",
+            "expect": 2
+          },
+          {
+            "answer": "People do not understand how their actions cause emissions.",
+            "expect": 1
+          },
+          {
+            "answer": "People are not educated.",
+            "expect": 0
+          },
+          {
+            "answer": "Because they don't care about it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-carbon-footprint-q22",
@@ -689,7 +1017,76 @@
         "1 mark: but trees take many years to absorb the carbon dioxide while the flight emits it immediately / trees may be cut down or burned",
         "1 mark: it is hard to check that enough trees are planted and survive, so the claim may not be fully justified (conclusion)"
       ],
-      "explanation": "Offsetting can work but has limitations; a balanced evaluation with a conclusion is needed."
+      "explanation": "Offsetting can work but has limitations; a balanced evaluation with a conclusion is needed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "planting trees can remove carbon dioxide by photosynthesis, so it can offset emissions",
+            "hint": "Say how trees could make up for the flight's emissions.",
+            "any": [
+              [
+                "tree*|plant*|forest*",
+                "absorb*|take* in|remov*|take* up|use*|photosynth*",
+                "carbon dioxide|co2|co₂"
+              ],
+              [
+                "tree*|plant*|forest*",
+                "photosynth*"
+              ]
+            ]
+          },
+          {
+            "text": "but trees take many years to absorb the carbon dioxide while the flight emits it immediately / trees may be cut down or burned",
+            "hint": "Think about timescales, or what could happen to the trees.",
+            "any": [
+              [
+                "tree*|they|it|forest*",
+                "year*|decade*|long time|slowly|time to grow|takes time"
+              ],
+              [
+                "tree*|forest*|they",
+                "cut down|chopped down|burn*|burnt|fire*|die|dies|died|felled|destroyed"
+              ],
+              [
+                "immediate*|straight away|instantly|right away"
+              ]
+            ]
+          },
+          {
+            "text": "it is hard to check that enough trees are planted and survive, so the claim may not be fully justified (conclusion)",
+            "hint": "Finish with a judgement about the claim, and say what makes it hard to trust.",
+            "any": [
+              [
+                "hard|difficult|impossible|cannot|cant|not easy",
+                "check*|verif*|prove*|monitor*|guarantee*|measure*|know"
+              ],
+              [
+                "claim|carbon neutral|it",
+                "not fully|not completely|not entirely|not totally|partly|partially|misleading|exaggerat*|questionable|not valid|not justified|not true|not really|not accurate|may not be|might not be|overstat*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Planting trees can remove carbon dioxide from the air by photosynthesis, so it can offset the flight's emissions. However, the trees take many years to absorb the carbon dioxide, while the flight releases it immediately, and the trees might be cut down or burned. It is also hard to check that enough trees are planted and survive, so the claim may not be fully justified.",
+        "tests": [
+          {
+            "answer": "Planting trees can remove carbon dioxide from the air by photosynthesis, so it can offset the flight's emissions. However, the trees take many years to absorb the carbon dioxide, while the flight releases it immediately, and the trees might be cut down or burned. It is also hard to check that enough trees are planted and survive, so the claim may not be fully justified.",
+            "expect": 3
+          },
+          {
+            "answer": "Trees absorb carbon dioxide for photosynthesis. But trees take years to grow.",
+            "expect": 2
+          },
+          {
+            "answer": "Trees absorb carbon dioxide so the claim is correct.",
+            "expect": 1
+          },
+          {
+            "answer": "Planes are bad for the environment.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-carbon-footprint-q23",
@@ -706,7 +1103,47 @@
       "markScheme": [
         "1 mark: the fuel burned (and carbon dioxide released) is shared between many passengers, so less carbon dioxide per person"
       ],
-      "explanation": "This is an example of energy conservation."
+      "explanation": "This is an example of energy conservation.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the fuel burned (and carbon dioxide released) is shared between many passengers, so less carbon dioxide per person",
+            "hint": "Think about how many people one bus or train carries.",
+            "any": [
+              [
+                "per person|per passenger|each person|each passenger|per head|per individual"
+              ],
+              [
+                "shar*|split*|divid*|spread",
+                "passenger*|people|person"
+              ],
+              [
+                "fewer|less",
+                "car*|vehicle*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The fuel burned, and the carbon dioxide released, is shared between many passengers, so there is less carbon dioxide per person.",
+        "tests": [
+          {
+            "answer": "The fuel burned, and the carbon dioxide released, is shared between many passengers, so there is less carbon dioxide per person.",
+            "expect": 1
+          },
+          {
+            "answer": "Fewer cars on the road so less fuel is burned.",
+            "expect": 1
+          },
+          {
+            "answer": "Buses are better for the environment.",
+            "expect": 0
+          },
+          {
+            "answer": "It uses less fuel.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-carbon-footprint-q24",
@@ -748,7 +1185,70 @@
         "1 mark: the electric car has higher emissions during manufacture (12 tonnes compared with 7 tonnes), so comparing only one stage would give a misleading result",
         "1 mark: the totals over all stages (petrol 38 tonnes, electric 23 tonnes) decide which has the lower carbon footprint; emissions during use depend on how the electricity is generated"
       ],
-      "explanation": "The carbon footprint is defined over the full life cycle. In Figure 1 the electric car has higher manufacturing emissions, but these are outweighed by much lower emissions during use, so its total is lower."
+      "explanation": "The carbon footprint is defined over the full life cycle. In Figure 1 the electric car has higher manufacturing emissions, but these are outweighed by much lower emissions during use, so its total is lower.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the electric car has higher emissions during manufacture (12 tonnes compared with 7 tonnes), so comparing only one stage would give a misleading result",
+            "hint": "Use Figure 1: which car emits more at one particular stage?",
+            "any": [
+              [
+                "electric",
+                "manufactur*|making|made|production|built|building",
+                "more|higher|greater|larger|bigger|12"
+              ],
+              [
+                "manufactur*|making|made|production|built",
+                "12"
+              ]
+            ]
+          },
+          {
+            "text": "the totals over all stages (petrol 38 tonnes, electric 23 tonnes) decide which has the lower carbon footprint; emissions during use depend on how the electricity is generated",
+            "hint": "Say what decides which car has the lower carbon footprint overall.",
+            "any": [
+              [
+                "23",
+                "38"
+              ],
+              [
+                "total*|overall|lifetime|whole|all stage*|all the stage*|full life",
+                "electric",
+                "lower|less|smaller"
+              ],
+              [
+                "electricity",
+                "generat*|produc*|source*|fossil|renewable*|power station*|made"
+              ]
+            ],
+            "reject": [
+              [
+                "electric",
+                "no emission*|zero emission*|no carbon|no co2|no carbon dioxide|do not produce|dont produce|dont emit|do not emit"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The electric car has higher emissions during manufacture (12 tonnes compared with 7 tonnes), so comparing only one stage would give a misleading result. Over all the stages the electric car's total is lower (23 tonnes compared with 38 tonnes for the petrol car), and its emissions during use depend on how the electricity is generated.",
+        "tests": [
+          {
+            "answer": "The electric car has higher emissions during manufacture (12 tonnes compared with 7 tonnes), so comparing only one stage would give a misleading result. Over all the stages the electric car's total is lower (23 tonnes compared with 38 tonnes for the petrol car), and its emissions during use depend on how the electricity is generated.",
+            "expect": 2
+          },
+          {
+            "answer": "The electric car produces more carbon dioxide when it is manufactured.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is fairer to compare everything.",
+            "expect": 0
+          },
+          {
+            "answer": "Electric cars have zero emissions so they are always better.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-carbon-footprint-q26",
@@ -762,7 +1262,114 @@
         "Level 2 (3 to 4 marks): at least three actions described, with how each reduces carbon dioxide emissions.",
         "Level 1 (1 to 2 marks): one or two actions named with little explanation."
       ],
-      "explanation": "Explain how each action reduces emissions, not just its name."
+      "explanation": "Explain how each action reduces emissions, not just its name.",
+      "rubric": {
+        "points": [
+          {
+            "text": "increase use of alternative energy supplies (wind, solar, hydroelectric, nuclear) instead of fossil fuels",
+            "hint": "Think about how electricity is generated.",
+            "any": [
+              [
+                "wind|solar|hydroelectric*|hydro|hydropower|nuclear|tidal|wave|geothermal|renewable*|alternative energy|alternative energy suppl*|alternative source*",
+                "instead|replac*|rather than|fossil fuel*|coal|gas|oil|not burn|dont burn|do not burn|without burning"
+              ]
+            ]
+          },
+          {
+            "text": "energy conservation (insulation, efficient appliances, public transport, walking or cycling)",
+            "hint": "Think about using less energy.",
+            "any": [
+              [
+                "insulat*|double glaz*|efficient|public transport|bus|buses|train*|cycl*|walk*|switch* off|turn* off|turn* down|led bulb*|led light*|car shar*",
+                "less|reduc*|sav*|lower|fewer|decreas*|cut*"
+              ],
+              [
+                "energy conservation|conserv* energy|conserving energy"
+              ]
+            ]
+          },
+          {
+            "text": "carbon capture and storage at power stations",
+            "hint": "Think about what could be done with carbon dioxide at power stations.",
+            "any": [
+              [
+                "captur*|trap*",
+                "stor*|underground|carbon dioxide|co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "carbon taxes and licences to discourage emissions",
+            "hint": "Think about how governments can make polluters pay.",
+            "any": [
+              [
+                "tax*|licen*|levy|levies|emissions trading|cap and trade"
+              ]
+            ]
+          },
+          {
+            "text": "carbon offsetting including tree planting",
+            "hint": "Think about ways of balancing out emissions.",
+            "any": [
+              [
+                "tree*|forest*",
+                "absorb*|photosynth*|remov*|take* in|take* up|offset*"
+              ],
+              [
+                "offset*"
+              ]
+            ]
+          },
+          {
+            "text": "aiming for carbon neutrality",
+            "hint": "Think about the overall goal for net emissions.",
+            "any": [
+              [
+                "carbon neutral*|net zero"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Use more alternative energy such as wind and solar power instead of burning fossil fuels, so less carbon dioxide is released. Save energy by insulating homes and using public transport, which means less fuel is burned. Carbon capture and storage traps carbon dioxide from power stations and stores it underground. Carbon taxes make companies pay for their emissions, so they are encouraged to reduce them. Trees can be planted to offset emissions because they absorb carbon dioxide for photosynthesis.",
+        "tests": [
+          {
+            "answer": "Use more alternative energy such as wind and solar power instead of burning fossil fuels, so less carbon dioxide is released. Save energy by insulating homes and using public transport, which means less fuel is burned. Carbon capture and storage traps carbon dioxide from power stations and stores it underground. Carbon taxes make companies pay for their emissions, so they are encouraged to reduce them. Trees can be planted to offset emissions because they absorb carbon dioxide for photosynthesis.",
+            "expect": 4
+          },
+          {
+            "answer": "Use wind turbines instead of fossil fuels. Plant trees to absorb carbon dioxide.",
+            "expect": 2
+          },
+          {
+            "answer": "Use solar instead of coal. Carbon taxes. Plant trees to offset emissions. Carbon capture and storage.",
+            "expect": 2
+          },
+          {
+            "answer": "Stop pollution and be greener.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-carbon-footprint-q27",
@@ -780,7 +1387,176 @@
         "Level 2 (3 to 4 marks): actions for at least one gas explained and at least one limitation discussed.",
         "Level 1 (1 to 2 marks): a few actions or limitations listed with little explanation."
       ],
-      "explanation": "Cover both gases and both parts (actions and limits) to reach Level 3."
+      "explanation": "Cover both gases and both parts (actions and limits) to reach Level 3.",
+      "rubric": {
+        "points": [
+          {
+            "text": "alternative energy (wind, solar, nuclear) to replace fossil fuel power stations",
+            "hint": "Think about how the country generates electricity.",
+            "any": [
+              [
+                "wind|solar|hydroelectric*|hydro|hydropower|nuclear|tidal|wave|geothermal|renewable*|alternative energy|alternative energy suppl*|alternative source*",
+                "instead|replac*|rather than|fossil fuel*|coal|gas|oil|not burn|dont burn|do not burn|without burning"
+              ]
+            ]
+          },
+          {
+            "text": "energy conservation (insulation grants, efficient appliances, public transport)",
+            "hint": "Think about using less energy.",
+            "any": [
+              [
+                "insulat*|double glaz*|efficient|public transport|bus|buses|train*|cycl*|walk*|switch* off|turn* off|turn* down|led bulb*|led light*|car shar*",
+                "less|reduc*|sav*|lower|fewer|decreas*|cut*"
+              ],
+              [
+                "energy conservation|conserv* energy|conserving energy"
+              ]
+            ]
+          },
+          {
+            "text": "carbon capture and storage, carbon taxes and licences, or carbon offsetting through tree planting",
+            "hint": "Think about other policies aimed at carbon dioxide.",
+            "any": [
+              [
+                "captur*|trap*",
+                "stor*|underground|carbon dioxide|co2|co₂"
+              ],
+              [
+                "tax*|licen*|levy|levies"
+              ],
+              [
+                "tree*|forest*",
+                "absorb*|photosynth*|offset*|remov*"
+              ],
+              [
+                "offset*"
+              ]
+            ]
+          },
+          {
+            "text": "methane: reduce landfill (recycling, composting), capture landfill methane, reduce livestock farming",
+            "hint": "Include an action aimed at methane.",
+            "any": [
+              [
+                "recycl*|compost*"
+              ],
+              [
+                "landfill|rubbish|waste",
+                "reduc*|less|fewer|decreas*|cut*|captur*"
+              ],
+              [
+                "cattle|cow*|livestock|beef|meat|sheep|dairy",
+                "reduc*|less|fewer|decreas*|cut*"
+              ],
+              [
+                "vegetarian|vegan|plant based"
+              ]
+            ]
+          },
+          {
+            "text": "limit: scientific disagreement over causes and effects",
+            "hint": "Think about what scientists say.",
+            "any": [
+              [
+                "scien*",
+                "disagree*|uncertain*|debate*|not agree|dont agree|do not agree|not all agree|not certain|unsure|argue*"
+              ]
+            ]
+          },
+          {
+            "text": "limit: economic considerations (high cost, effect on jobs and industry, competitiveness)",
+            "hint": "Think about money and jobs.",
+            "any": [
+              [
+                "econom*|cost*|expensive|afford*|money|job*|unemploy*|competitiv*"
+              ]
+            ]
+          },
+          {
+            "text": "limit: lack of public information and education, or people unwilling to make lifestyle changes (flying less, eating less meat)",
+            "hint": "Think about the public and their behaviour.",
+            "any": [
+              [
+                "lack*|poor|limited|little|not enough",
+                "information|educat*|knowledge|awareness|understanding"
+              ],
+              [
+                "unaware|ignoran*|uneducated"
+              ],
+              [
+                "lifestyle*|life style*|habit*"
+              ],
+              [
+                "unwilling|reluctan*|not|dont|wont|refuse*|resist*",
+                "change*|give up"
+              ]
+            ]
+          },
+          {
+            "text": "limit: need for international cooperation because emissions are global and other countries may not cut theirs",
+            "hint": "Think about other countries.",
+            "any": [
+              [
+                "international*|other countr*|all countr*|every country|other nations|cooperat*|co-operat*|globally"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The government could build wind farms and nuclear power stations to replace fossil fuel power stations, so less carbon dioxide is released. It could give grants for insulation and improve public transport, which means less fuel is burned. Carbon taxes would make companies pay for their emissions, so they are encouraged to cut them. To reduce methane, more waste could be recycled or composted instead of going to landfill, and people could eat less meat so fewer cattle are farmed. However, these actions may be limited. They are expensive and could cost jobs in industry. People may be unwilling to change their lifestyles, for example flying less. Some scientists disagree about the causes and effects. Emissions are global, so international cooperation is needed because other countries may not cut theirs. Overall the actions could halve the footprint, but only if the costs are accepted and the public supports them.",
+        "tests": [
+          {
+            "answer": "The government could build wind farms and nuclear power stations to replace fossil fuel power stations, so less carbon dioxide is released. It could give grants for insulation and improve public transport, which means less fuel is burned. Carbon taxes would make companies pay for their emissions, so they are encouraged to cut them. To reduce methane, more waste could be recycled or composted instead of going to landfill, and people could eat less meat so fewer cattle are farmed. However, these actions may be limited. They are expensive and could cost jobs in industry. People may be unwilling to change their lifestyles, for example flying less. Some scientists disagree about the causes and effects. Emissions are global, so international cooperation is needed because other countries may not cut theirs. Overall the actions could halve the footprint, but only if the costs are accepted and the public supports them.",
+            "expect": 6
+          },
+          {
+            "answer": "Use solar power instead of fossil fuels, so less carbon dioxide is released. Insulate homes to use less energy. Carbon taxes. Plant trees to offset emissions. But it is expensive.",
+            "expect": 4
+          },
+          {
+            "answer": "Use wind power instead of coal. It is expensive.",
+            "expect": 2
+          },
+          {
+            "answer": "They should stop polluting and be greener.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

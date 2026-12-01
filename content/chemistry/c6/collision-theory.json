@@ -566,7 +566,44 @@
         "1 mark: the particles must collide",
         "1 mark: with energy equal to or greater than the activation energy (sufficient energy)"
       ],
-      "explanation": "Both are needed: a collision, and enough energy in that collision."
+      "explanation": "Both are needed: a collision, and enough energy in that collision.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the particles must collide",
+            "hint": "What must the particles do?",
+            "any": [
+              [
+                "collid*|collision*"
+              ]
+            ]
+          },
+          {
+            "text": "with energy equal to or greater than the activation energy (sufficient energy)",
+            "hint": "How much energy is needed?",
+            "any": [
+              [
+                "activation energy|activation energies|ea|enough energy|sufficient energy|minimum energy|minimum amount of energy"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The particles must collide, and they must collide with energy equal to or greater than the activation energy.",
+        "tests": [
+          {
+            "answer": "They must collide with energy greater than or equal to the activation energy.",
+            "expect": 2
+          },
+          {
+            "answer": "They must collide.",
+            "expect": 1
+          },
+          {
+            "answer": "They must be hot and mixed.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-collision-theory-q18",
@@ -581,7 +618,37 @@
       "markScheme": [
         "1 mark: the minimum amount of energy that particles must have to react"
       ],
-      "explanation": "The word 'minimum' is essential."
+      "explanation": "The word 'minimum' is essential.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the minimum amount of energy that particles must have to react",
+            "hint": "Which word describes how much energy is needed?",
+            "any": [
+              [
+                "minimum|least|smallest|lowest",
+                "energy",
+                "react*|collid*|collision*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The minimum amount of energy that particles must have to react.",
+        "tests": [
+          {
+            "answer": "The minimum energy particles need to react.",
+            "expect": 1
+          },
+          {
+            "answer": "The energy needed to start a reaction.",
+            "expect": 0
+          },
+          {
+            "answer": "The energy released by a reaction.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-collision-theory-q19",
@@ -599,7 +666,73 @@
         "1 mark: more acid particles in the same volume",
         "1 mark: so more frequent collisions (more collisions per second)"
       ],
-      "explanation": "The answer must refer to frequency (per second), not just 'more collisions'."
+      "explanation": "The answer must refer to frequency (per second), not just 'more collisions'.",
+      "rubric": {
+        "points": [
+          {
+            "text": "more acid particles in the same volume",
+            "hint": "What changes about the particles when concentration increases?",
+            "any": [
+              [
+                "more",
+                "particle*|molecule*|ions",
+                "same volume|given volume|per unit volume|per cm³|per dm³|same space|in a volume|in the same amount of space|in a given space|in the solution"
+              ],
+              [
+                "particle*|molecule*|ions",
+                "closer together|more crowded|more tightly packed"
+              ]
+            ]
+          },
+          {
+            "text": "so more frequent collisions (more collisions per second)",
+            "hint": "Say how often collisions happen.",
+            "any": [
+              [
+                "more frequent*",
+                "collision*|collid*|collide"
+              ],
+              [
+                "collision*|collid*|collide",
+                "more often|more frequently"
+              ],
+              [
+                "more",
+                "collision*|collid*|collide",
+                "per second|per unit time|in a given time|in a certain time|each second|every second|per minute|per s|a second|in the same time|per unit of time|in a set time"
+              ],
+              [
+                "frequency",
+                "collision*|collid*|collide",
+                "increas*|higher|greater|goes up|rises|more"
+              ],
+              [
+                "higher|greater|increas*",
+                "rate of collision*|collision rate|collision frequency"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "There are more acid particles in the same volume, so there are more frequent collisions between acid particles and calcium carbonate.",
+        "tests": [
+          {
+            "answer": "There are more acid particles in the same volume so there are more frequent collisions.",
+            "expect": 2
+          },
+          {
+            "answer": "There are more particles so there are more collisions.",
+            "expect": 0
+          },
+          {
+            "answer": "There are more acid particles in the same volume so there are more collisions.",
+            "expect": 1
+          },
+          {
+            "answer": "The particles move faster.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-collision-theory-q20",
@@ -617,7 +750,77 @@
         "1 mark: powder has a larger surface area (to volume ratio) / more particles exposed",
         "1 mark: so more frequent collisions with acid particles"
       ],
-      "explanation": "More exposed particles means acid particles can collide with the solid more often."
+      "explanation": "More exposed particles means acid particles can collide with the solid more often.",
+      "rubric": {
+        "points": [
+          {
+            "text": "powder has a larger surface area (to volume ratio) / more particles exposed",
+            "hint": "What is different about the powder?",
+            "any": [
+              {
+                "terms": [
+                  "larger|bigger|greater|more|higher|increase*",
+                  "surface area"
+                ],
+                "ordered": true
+              },
+              [
+                "more",
+                "particle*",
+                "exposed|on the surface|available|surface"
+              ]
+            ],
+            "reject": [
+              [
+                "powder has a smaller surface area|powder has less surface area|powder has a lower surface area"
+              ]
+            ]
+          },
+          {
+            "text": "so more frequent collisions with acid particles",
+            "hint": "Say how often collisions happen.",
+            "any": [
+              [
+                "more frequent*",
+                "collision*|collid*|collide"
+              ],
+              [
+                "collision*|collid*|collide",
+                "more often|more frequently"
+              ],
+              [
+                "more",
+                "collision*|collid*|collide",
+                "per second|per unit time|in a given time|in a certain time|each second|every second|per minute|per s|a second|in the same time|per unit of time|in a set time"
+              ],
+              [
+                "frequency",
+                "collision*|collid*|collide",
+                "increas*|higher|greater|goes up|rises|more"
+              ],
+              [
+                "higher|greater|increas*",
+                "rate of collision*|collision rate|collision frequency"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Powder has a larger surface area to volume ratio, so more particles are exposed to the acid. So there are more frequent collisions with acid particles.",
+        "tests": [
+          {
+            "answer": "Powder has a larger surface area so there are more frequent collisions.",
+            "expect": 2
+          },
+          {
+            "answer": "The powder has a bigger surface area.",
+            "expect": 1
+          },
+          {
+            "answer": "Powder is smaller so it dissolves faster.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-collision-theory-q21",
@@ -639,7 +842,77 @@
         "1 mark: reactants are used up / the concentration of acid decreases",
         "1 mark: so there are fewer reactant particles in the same volume and less frequent collisions"
       ],
-      "explanation": "As the reaction proceeds there are fewer acid particles left, so collisions become less frequent and the rate falls."
+      "explanation": "As the reaction proceeds there are fewer acid particles left, so collisions become less frequent and the rate falls.",
+      "rubric": {
+        "points": [
+          {
+            "text": "reactants are used up / the concentration of acid decreases",
+            "hint": "What happens to the reactants?",
+            "any": [
+              [
+                "reactant*|acid|reagent*|calcium carbonate|marble|magnesium|zinc",
+                "used up|run* out|ran out|being used|get used|gets used|consumed"
+              ],
+              [
+                "concentration",
+                "decreas*|lower|less|falls|drops|goes down|reduc*"
+              ],
+              [
+                "fewer|less",
+                "reactant*|reacting particles|particles of reactant|acid particles|particles left"
+              ]
+            ]
+          },
+          {
+            "text": "so there are fewer reactant particles in the same volume and less frequent collisions",
+            "hint": "Say how often collisions happen.",
+            "any": [
+              [
+                "less frequent*",
+                "collision*|collid*|collide"
+              ],
+              [
+                "collision*|collid*|collide",
+                "less often|less frequently"
+              ],
+              [
+                "fewer|less",
+                "collision*|collid*|collide",
+                "per second|per unit time|in a given time|in a certain time|each second|every second|per minute|per s|a second|in the same time|per unit of time|in a set time"
+              ],
+              [
+                "frequency",
+                "collision*|collid*|collide",
+                "decreas*|lower|less|goes down|falls|smaller"
+              ],
+              [
+                "lower|less|decreas*|smaller",
+                "rate of collision*|collision rate|collision frequency"
+              ]
+            ],
+            "reject": [
+              [
+                "more frequent|more collisions"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The acid is used up, so the concentration of acid decreases. So there are fewer acid particles in the same volume and less frequent collisions.",
+        "tests": [
+          {
+            "answer": "The acid gets used up so there are less frequent collisions.",
+            "expect": 2
+          },
+          {
+            "answer": "The concentration of acid decreases.",
+            "expect": 1
+          },
+          {
+            "answer": "The magnesium gets tired.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-collision-theory-q22",
@@ -658,7 +931,73 @@
         "1 mark: at low temperature particles move more slowly / have less energy",
         "1 mark: so collisions are less frequent and fewer have energy equal to or greater than the activation energy, so the reactions are slower"
       ],
-      "explanation": "The reactions that spoil food (and the microorganisms that cause them) are slowed down when particles have less energy."
+      "explanation": "The reactions that spoil food (and the microorganisms that cause them) are slowed down when particles have less energy.",
+      "rubric": {
+        "points": [
+          {
+            "text": "at low temperature particles move more slowly / have less energy",
+            "hint": "What happens to particles when they are cold?",
+            "any": [
+              [
+                "particle*|molecule*",
+                "slow*|less energy|less kinetic|lower energy|lower kinetic|less movement"
+              ]
+            ],
+            "reject": [
+              [
+                "particles move faster|more energy"
+              ]
+            ]
+          },
+          {
+            "text": "so collisions are less frequent and fewer have energy equal to or greater than the activation energy",
+            "hint": "Link this to collisions.",
+            "any": [
+              [
+                "less frequent*",
+                "collision*|collid*|collide"
+              ],
+              [
+                "collision*|collid*|collide",
+                "less often|less frequently"
+              ],
+              [
+                "fewer|less",
+                "collision*|collid*|collide",
+                "per second|per unit time|in a given time|in a certain time|each second|every second|per minute|per s|a second|in the same time|per unit of time|in a set time"
+              ],
+              [
+                "frequency",
+                "collision*|collid*|collide",
+                "decreas*|lower|less|goes down|falls|smaller"
+              ],
+              [
+                "lower|less|decreas*|smaller",
+                "rate of collision*|collision rate|collision frequency"
+              ],
+              [
+                "fewer|less",
+                "activation energy|activation energies|ea|enough energy|successful"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "At low temperature particles move more slowly and have less energy. So collisions are less frequent and fewer collisions have energy equal to or greater than the activation energy, so the reactions are slower.",
+        "tests": [
+          {
+            "answer": "The particles move more slowly so collisions are less frequent.",
+            "expect": 2
+          },
+          {
+            "answer": "The particles have less energy.",
+            "expect": 1
+          },
+          {
+            "answer": "The fridge kills the bacteria.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-collision-theory-q23",
@@ -679,7 +1018,87 @@
         "1 mark: so they collide more frequently",
         "1 mark: and more collisions have energy equal to or greater than the activation energy, so there are more successful collisions per second"
       ],
-      "explanation": "A full answer gives both effects of temperature: collision frequency and collision energy."
+      "explanation": "A full answer gives both effects of temperature: collision frequency and collision energy.",
+      "rubric": {
+        "points": [
+          {
+            "text": "particles gain energy and move faster",
+            "hint": "What happens to the particles?",
+            "any": [
+              [
+                "particle*|molecule*|they|ions",
+                "move* faster|moving faster|move* more quickly|more kinetic energy|more energy|gain* energy|gain* kinetic|travel* faster|speed up|faster"
+              ]
+            ]
+          },
+          {
+            "text": "so they collide more frequently",
+            "hint": "Say how often they collide.",
+            "any": [
+              [
+                "more frequent*",
+                "collision*|collid*|collide"
+              ],
+              [
+                "collision*|collid*|collide",
+                "more often|more frequently"
+              ],
+              [
+                "more",
+                "collision*|collid*|collide",
+                "per second|per unit time|in a given time|in a certain time|each second|every second|per minute|per s|a second|in the same time|per unit of time|in a set time"
+              ],
+              [
+                "frequency",
+                "collision*|collid*|collide",
+                "increas*|higher|greater|goes up|rises|more"
+              ],
+              [
+                "higher|greater|increas*",
+                "rate of collision*|collision rate|collision frequency"
+              ]
+            ]
+          },
+          {
+            "text": "and more collisions have energy equal to or greater than the activation energy, so more successful collisions per second",
+            "hint": "What about the energy of the collisions?",
+            "any": [
+              [
+                "more|greater|higher|larger|bigger",
+                "proportion|percentage|fraction|of the collisions|of the particles|collisions|particles",
+                "activation energy|enough energy|energy greater than|energy equal to"
+              ],
+              [
+                "more energetic|higher energy collision*|harder"
+              ],
+              [
+                "more",
+                "successful collision*",
+                "per second|per unit time|in a given time|each second"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The particles gain energy and move faster, so they collide more frequently. Also more collisions have energy equal to or greater than the activation energy, so there are more successful collisions per second.",
+        "tests": [
+          {
+            "answer": "Particles move faster so they collide more often, and more collisions have energy greater than the activation energy.",
+            "expect": 3
+          },
+          {
+            "answer": "The particles move faster so they collide more frequently.",
+            "expect": 2
+          },
+          {
+            "answer": "It gets hotter so it reacts faster.",
+            "expect": 0
+          },
+          {
+            "answer": "There are more collisions.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-collision-theory-q24",
@@ -700,7 +1119,48 @@
         "1 mark: there are twice as many reactant particles in the same volume",
         "1 mark: so the frequency of collisions (and successful collisions) doubles"
       ],
-      "explanation": "This uses simple proportionality: number of particles per unit volume ∝ frequency of collisions ∝ rate."
+      "explanation": "This uses simple proportionality: number of particles per unit volume ∝ frequency of collisions ∝ rate.",
+      "rubric": {
+        "points": [
+          {
+            "text": "there are twice as many reactant particles in the same volume",
+            "hint": "What happens to the number of particles?",
+            "any": [
+              [
+                "twice|double*|2 times|two times",
+                "particle*|molecule*|ions",
+                "volume|space"
+              ]
+            ]
+          },
+          {
+            "text": "so the frequency of collisions (and successful collisions) doubles",
+            "hint": "What happens to the frequency of collisions?",
+            "any": [
+              [
+                "twice|double*|2 times|two times",
+                "collision*|collid*|collide",
+                "per second|frequency|frequent|often|per unit time|in a given time|rate|each second"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "There are twice as many reactant particles in the same volume, so the frequency of collisions doubles, and so does the number of successful collisions per second.",
+        "tests": [
+          {
+            "answer": "There are twice as many particles in the same volume so twice as many collisions per second.",
+            "expect": 2
+          },
+          {
+            "answer": "There are twice as many particles in the same volume.",
+            "expect": 1
+          },
+          {
+            "answer": "There are more particles so more collisions.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-collision-theory-q25",
@@ -720,7 +1180,80 @@
         "1 mark: partly correct: particles do move faster and collide more frequently",
         "1 mark: but the statement is incomplete: collisions are also more energetic, so a greater proportion have at least the activation energy (this is the more important effect)"
       ],
-      "explanation": "Temperature is the only factor that increases both the frequency and the energy of collisions."
+      "explanation": "Temperature is the only factor that increases both the frequency and the energy of collisions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "partly correct: particles do move faster and collide more frequently",
+            "hint": "Say what is right about the statement.",
+            "any": [
+              [
+                "more frequent*",
+                "collision*|collid*|collide"
+              ],
+              [
+                "collision*|collid*|collide",
+                "more often|more frequently"
+              ],
+              [
+                "more",
+                "collision*|collid*|collide",
+                "per second|per unit time|in a given time|in a certain time|each second|every second|per minute|per s|a second|in the same time|per unit of time|in a set time"
+              ],
+              [
+                "frequency",
+                "collision*|collid*|collide",
+                "increas*|higher|greater|goes up|rises|more"
+              ],
+              [
+                "higher|greater|increas*",
+                "rate of collision*|collision rate|collision frequency"
+              ],
+              [
+                "partly|partially|half right|some truth|to an extent|correct but|true but|right but"
+              ]
+            ]
+          },
+          {
+            "text": "but incomplete: collisions are also more energetic, so a greater proportion have at least the activation energy (the more important effect)",
+            "hint": "What else happens to the collisions?",
+            "any": [
+              [
+                "more|greater|higher|larger|bigger",
+                "proportion|percentage|fraction|of the collisions|of the particles|collisions|particles",
+                "activation energy|enough energy|energy greater than|energy equal to"
+              ],
+              [
+                "more energetic|higher energy collision*|harder"
+              ],
+              [
+                "more",
+                "successful collision*",
+                "per second|per unit time|in a given time|each second"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The statement is partly correct: the particles do move faster and collide more frequently. But it is incomplete: collisions are also more energetic, so a greater proportion of them have energy equal to or greater than the activation energy, which is the more important effect.",
+        "tests": [
+          {
+            "answer": "It is partly correct because they do collide more frequently, but more of the collisions also have energy greater than the activation energy.",
+            "expect": 2
+          },
+          {
+            "answer": "It is partly right.",
+            "expect": 1
+          },
+          {
+            "answer": "The student is right.",
+            "expect": 0
+          },
+          {
+            "answer": "It is wrong because the particles collide less often.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c6-collision-theory-q26",
@@ -735,7 +1268,218 @@
         "Level 2 (3 to 4 marks): two factors explained correctly, or all three with some imprecision (for example 'more collisions' without frequency).",
         "Level 1 (1 to 2 marks): simple statements that the factors increase the rate, with little or no explanation."
       ],
-      "explanation": "Use the language of frequency: more collisions per second. Temperature is the only one of the three that also makes collisions more energetic."
+      "explanation": "Use the language of frequency: more collisions per second. Temperature is the only one of the three that also makes collisions more energetic.",
+      "rubric": {
+        "points": [
+          {
+            "text": "reactions occur only when particles collide with energy equal to or greater than the activation energy",
+            "hint": "State collision theory.",
+            "any": [
+              [
+                "collid*|collision*",
+                "activation energy|activation energies|ea|enough energy|sufficient energy"
+              ]
+            ]
+          },
+          {
+            "text": "rate depends on the frequency of successful collisions",
+            "hint": "What does the rate depend on?",
+            "any": [
+              [
+                "rate",
+                "frequency|per second|how often|per unit time"
+              ]
+            ]
+          },
+          {
+            "text": "(a) higher concentration: more acid particles in the same volume",
+            "hint": "Explain concentration in terms of particles.",
+            "any": [
+              [
+                "more",
+                "particle*|molecule*|ions",
+                "same volume|given volume|per unit volume|per cm³|per dm³|same space|in a volume|in the same amount of space|in a given space|in the solution"
+              ],
+              [
+                "particle*|molecule*|ions",
+                "closer together|more crowded|more tightly packed"
+              ]
+            ]
+          },
+          {
+            "text": "(a) so more frequent collisions, so faster rate",
+            "hint": "Link concentration to collision frequency.",
+            "any": [
+              [
+                "more frequent*",
+                "collision*|collid*|collide",
+                "concentrat*|acid particles|particles in the same volume"
+              ],
+              [
+                "collision*|collid*|collide",
+                "more often|more frequently",
+                "concentrat*|acid particles|particles in the same volume"
+              ],
+              [
+                "more",
+                "collision*|collid*|collide",
+                "per second|per unit time|in a given time|in a certain time|each second|every second|per minute|per s|a second|in the same time|per unit of time|in a set time",
+                "concentrat*|acid particles|particles in the same volume"
+              ],
+              [
+                "frequency",
+                "collision*|collid*|collide",
+                "increas*|higher|greater|goes up|rises|more",
+                "concentrat*|acid particles|particles in the same volume"
+              ],
+              [
+                "higher|greater|increas*",
+                "rate of collision*|collision rate|collision frequency",
+                "concentrat*|acid particles|particles in the same volume"
+              ]
+            ]
+          },
+          {
+            "text": "(b) larger surface area: more calcium carbonate particles exposed to the acid",
+            "hint": "Explain surface area in terms of particles.",
+            "any": [
+              [
+                "more",
+                "particle*",
+                "exposed|on the surface|available|surface"
+              ]
+            ]
+          },
+          {
+            "text": "(b) so more frequent collisions, so faster rate",
+            "hint": "Link surface area to collision frequency.",
+            "any": [
+              [
+                "more frequent*",
+                "collision*|collid*|collide",
+                "surface area|exposed|powder|smaller pieces"
+              ],
+              [
+                "collision*|collid*|collide",
+                "more often|more frequently",
+                "surface area|exposed|powder|smaller pieces"
+              ],
+              [
+                "more",
+                "collision*|collid*|collide",
+                "per second|per unit time|in a given time|in a certain time|each second|every second|per minute|per s|a second|in the same time|per unit of time|in a set time",
+                "surface area|exposed|powder|smaller pieces"
+              ],
+              [
+                "frequency",
+                "collision*|collid*|collide",
+                "increas*|higher|greater|goes up|rises|more",
+                "surface area|exposed|powder|smaller pieces"
+              ],
+              [
+                "higher|greater|increas*",
+                "rate of collision*|collision rate|collision frequency",
+                "surface area|exposed|powder|smaller pieces"
+              ]
+            ]
+          },
+          {
+            "text": "(c) higher temperature: particles move faster so collide more frequently",
+            "hint": "Explain the first effect of temperature.",
+            "any": [
+              [
+                "particle*|molecule*|they|ions",
+                "move* faster|moving faster|move* more quickly|more kinetic energy|more energy|gain* energy|gain* kinetic|travel* faster|speed up|faster",
+                "frequent*|often|per second"
+              ]
+            ]
+          },
+          {
+            "text": "(c) collisions are more energetic, so a greater proportion have energy equal to or greater than the activation energy",
+            "hint": "Explain the second effect of temperature.",
+            "any": [
+              [
+                "more|greater|higher|larger|bigger",
+                "proportion|percentage|fraction|of the collisions|of the particles|collisions|particles",
+                "activation energy|enough energy|energy greater than|energy equal to"
+              ],
+              [
+                "more energetic|higher energy collision*|harder"
+              ],
+              [
+                "more",
+                "successful collision*",
+                "per second|per unit time|in a given time|each second"
+              ]
+            ]
+          },
+          {
+            "text": "only temperature changes the energy of collisions",
+            "hint": "Which factor is different from the others?",
+            "any": [
+              [
+                "only",
+                "temperature",
+                "energy|energetic"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              6,
+              8
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4,
+              6,
+              8
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Particles only react when they collide with energy equal to or greater than the activation energy, so the rate depends on the frequency of successful collisions. (a) At a higher concentration there are more acid particles in the same volume, so there are more frequent collisions with the calcium carbonate and the rate is faster. (b) With a larger surface area, more calcium carbonate particles are exposed to the acid, so there are more frequent collisions because of the larger surface area, and the rate is faster. (c) At a higher temperature the particles move faster, so they collide more frequently. The collisions are also more energetic, so a greater proportion of collisions have energy equal to or greater than the activation energy, so there are more successful collisions per second. Only temperature changes the energy of the collisions.",
+        "tests": [
+          {
+            "answer": "Higher concentration means more particles in the same volume so more frequent collisions. A larger surface area means more particles are exposed so more frequent collisions because of the surface area. Higher temperature means particles move faster so collide more often, and more collisions have energy greater than the activation energy.",
+            "expect": 6
+          },
+          {
+            "answer": "Higher concentration, bigger surface area and higher temperature all make more collisions so the rate increases.",
+            "expect": 0
+          },
+          {
+            "answer": "Increasing the concentration gives more particles in the same volume so there are more frequent collisions. Increasing the temperature makes more collisions have energy greater than the activation energy.",
+            "expect": 4
+          }
+        ]
+      }
     },
     {
       "id": "c6-collision-theory-q27",
@@ -749,7 +1493,160 @@
         "Level 2 (3 to 4 marks): a clear explanation linking large surface area to very frequent collisions, the spark to activation energy, and the energy released to the speed of the reaction.",
         "Level 1 (1 to 2 marks): simple points, for example dust has a larger surface area or the spark starts the reaction."
       ],
-      "explanation": "A dust cloud has an enormous surface area in contact with oxygen. Once the spark supplies the activation energy, the exothermic reaction heats the surrounding dust and the reaction accelerates very rapidly."
+      "explanation": "A dust cloud has an enormous surface area in contact with oxygen. Once the spark supplies the activation energy, the exothermic reaction heats the surrounding dust and the reaction accelerates very rapidly.",
+      "rubric": {
+        "points": [
+          {
+            "text": "flour reacts with oxygen (combustion)",
+            "hint": "What does the flour react with?",
+            "any": [
+              [
+                "react*|burn*|combust*",
+                "oxygen|air"
+              ]
+            ]
+          },
+          {
+            "text": "in a sack, small surface area exposed, so collisions with oxygen are infrequent and the rate is very slow",
+            "hint": "Why is flour in a sack safe?",
+            "any": [
+              [
+                "sack|bag",
+                "small*|less|low|little",
+                "surface area|exposed"
+              ],
+              [
+                "sack|bag",
+                "slow|infrequent|few"
+              ]
+            ]
+          },
+          {
+            "text": "fine dust has a very large surface area to volume ratio",
+            "hint": "What is special about fine dust?",
+            "any": [
+              [
+                "dust|fine|cloud|particles|powder",
+                "large*|big*|great*|huge|high|more|massive|enormous|increase*",
+                "surface area"
+              ]
+            ]
+          },
+          {
+            "text": "so there are very frequent collisions between flour and oxygen particles",
+            "hint": "Say how often collisions happen in a dust cloud.",
+            "any": [
+              [
+                "more frequent*",
+                "collision*|collid*|collide"
+              ],
+              [
+                "collision*|collid*|collide",
+                "more often|more frequently"
+              ],
+              [
+                "more",
+                "collision*|collid*|collide",
+                "per second|per unit time|in a given time|in a certain time|each second|every second|per minute|per s|a second|in the same time|per unit of time|in a set time"
+              ],
+              [
+                "frequency",
+                "collision*|collid*|collide",
+                "increas*|higher|greater|goes up|rises|more"
+              ],
+              [
+                "higher|greater|increas*",
+                "rate of collision*|collision rate|collision frequency"
+              ],
+              [
+                "very frequent|frequent*|very often|many collisions per second",
+                "collision*|collid*|collide"
+              ]
+            ]
+          },
+          {
+            "text": "the spark provides the activation energy for some particles",
+            "hint": "What does the spark do?",
+            "any": [
+              [
+                "spark",
+                "activation energy|activation energies|ea|enough energy|overcome"
+              ]
+            ]
+          },
+          {
+            "text": "the reaction is exothermic, so the energy released gives more particles energy greater than the activation energy and raises the temperature",
+            "hint": "What happens to the energy released?",
+            "any": [
+              {
+                "terms": [
+                  "energy|heat",
+                  "releas*|given out|produc*|give* out",
+                  "activation energy|activation energies|ea|enough energy|more particles|temperature|other particles"
+                ],
+                "ordered": true
+              },
+              [
+                "exothermic",
+                "energy|heat|temperature|releas*"
+              ]
+            ]
+          },
+          {
+            "text": "the reaction becomes extremely fast and spreads through the dust: an explosion",
+            "hint": "Why is it an explosion?",
+            "any": [
+              [
+                "spread*|chain|very fast|extremely fast|rapid*|very quickly|suddenly|instant*",
+                "explo*|reaction|dust|through"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              4,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Flour reacts with oxygen in combustion. In a sack only a small surface area is exposed to the air, so collisions with oxygen are infrequent and the rate is very slow. Fine dust has a very large surface area, so there are very frequent collisions between flour and oxygen particles. The spark provides the activation energy for some particles. The reaction is exothermic, so the energy released gives more particles energy greater than the activation energy. So the reaction becomes extremely fast and spreads through the dust, which is an explosion.",
+        "tests": [
+          {
+            "answer": "The dust has a very large surface area so there are very frequent collisions with oxygen. The spark gives the activation energy. The energy released gives more particles the activation energy so it spreads rapidly through the dust.",
+            "expect": 4
+          },
+          {
+            "answer": "The dust has a larger surface area.",
+            "expect": 1
+          },
+          {
+            "answer": "Flour is flammable.",
+            "expect": 0
+          },
+          {
+            "answer": "Fine dust has a large surface area so it reacts faster. The spark provides the activation energy.",
+            "expect": 2
+          }
+        ]
+      }
     }
   ]
 }

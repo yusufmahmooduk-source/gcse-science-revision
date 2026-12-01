@@ -593,7 +593,81 @@
       "markScheme": [
         "1 mark: stopping distance = thinking distance + braking distance"
       ],
-      "explanation": "Any correct rearrangement is accepted, such as braking distance = stopping distance − thinking distance."
+      "explanation": "Any correct rearrangement is accepted, such as braking distance = stopping distance − thinking distance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "stopping distance = thinking distance + braking distance",
+            "hint": "Write the equation for stopping distance in terms of the other two.",
+            "any": [
+              {
+                "terms": [
+                  "stopping",
+                  "thinking",
+                  "+|plus|add*|and",
+                  "braking"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "stopping",
+                  "braking",
+                  "+|plus|add*|and",
+                  "thinking"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "braking",
+                  "stopping",
+                  "-|minus|take away|subtract*",
+                  "thinking"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "thinking",
+                  "stopping",
+                  "-|minus|take away|subtract*",
+                  "braking"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "times|multipl*|divided by"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "stopping distance = thinking distance + braking distance",
+        "tests": [
+          {
+            "answer": "stopping distance = thinking distance + braking distance",
+            "expect": 1
+          },
+          {
+            "answer": "stopping distance = braking distance + thinking distance",
+            "expect": 1
+          },
+          {
+            "answer": "braking distance = stopping distance − thinking distance",
+            "expect": 1
+          },
+          {
+            "answer": "thinking distance = stopping distance + braking distance",
+            "expect": 0
+          },
+          {
+            "answer": "stopping distance = thinking distance × braking distance",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-stopping-distance-q20",
@@ -613,7 +687,81 @@
       "markScheme": [
         "1 mark each, any two: tiredness; alcohol; drugs (including some medicines); distractions such as using a phone; higher speed"
       ],
-      "explanation": "Driver factors increase reaction time. Speed also increases thinking distance because the car covers more distance in the same reaction time."
+      "explanation": "Driver factors increase reaction time. Speed also increases thinking distance because the car covers more distance in the same reaction time.",
+      "rubric": {
+        "points": [
+          {
+            "text": "tiredness",
+            "hint": "Think about how the driver feels.",
+            "any": [
+              [
+                "tired*|fatigue*|sleep*|drowsy|exhaust*"
+              ]
+            ]
+          },
+          {
+            "text": "alcohol",
+            "hint": "Think about drinks.",
+            "any": [
+              [
+                "alcohol*|drink*|drunk|beer|wine"
+              ]
+            ]
+          },
+          {
+            "text": "drugs (including some medicines)",
+            "hint": "Think about substances taken.",
+            "any": [
+              [
+                "drug*|medicine*|medication*"
+              ]
+            ]
+          },
+          {
+            "text": "distractions such as using a phone",
+            "hint": "Think about things that take attention.",
+            "any": [
+              [
+                "distract*|phone*|texting|music|radio|passenger*|talking|sat nav"
+              ]
+            ]
+          },
+          {
+            "text": "higher speed",
+            "hint": "Think about how fast the car goes.",
+            "any": [
+              [
+                "speed*|fast*|quick*"
+              ]
+            ],
+            "reject": [
+              [
+                "low* speed|slow*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Tiredness and drinking alcohol.",
+        "tests": [
+          {
+            "answer": "Tiredness and drinking alcohol.",
+            "expect": 2
+          },
+          {
+            "answer": "Using a phone, higher speed",
+            "expect": 2
+          },
+          {
+            "answer": "Icy roads, being tired",
+            "expect": 1
+          },
+          {
+            "answer": "Worn tyres, wet roads, drugs",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-stopping-distance-q21",
@@ -633,7 +781,68 @@
       "markScheme": [
         "1 mark each, any two: wet or icy road; worn tyres (bald tread); worn or poorly maintained brakes; heavier load or greater mass of the car"
       ],
-      "explanation": "These reduce the friction (grip) or the braking force, or increase the mass, so the car decelerates less and travels further while braking."
+      "explanation": "These reduce the friction (grip) or the braking force, or increase the mass, so the car decelerates less and travels further while braking.",
+      "rubric": {
+        "points": [
+          {
+            "text": "wet or icy road",
+            "hint": "Think about road conditions.",
+            "any": [
+              [
+                "wet|ice|icy|rain*|snow*|frost*|oil*|leaves|gravel|slippery|water"
+              ]
+            ]
+          },
+          {
+            "text": "worn tyres (bald tread)",
+            "hint": "Think about the tyres.",
+            "any": [
+              [
+                "tyre*|tire|tires|tread|bald"
+              ]
+            ]
+          },
+          {
+            "text": "worn or poorly maintained brakes",
+            "hint": "Think about the brakes.",
+            "any": [
+              [
+                "brake*",
+                "worn|poor*|bad|faulty|old|maintain*|damaged|broken"
+              ]
+            ]
+          },
+          {
+            "text": "heavier load or greater mass of the car",
+            "hint": "Think about the mass of the car.",
+            "any": [
+              [
+                "load*|mass|heav*|passengers|weight|luggage"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "An icy road, worn tyres.",
+        "tests": [
+          {
+            "answer": "An icy road, worn tyres.",
+            "expect": 2
+          },
+          {
+            "answer": "worn brakes, heavy load",
+            "expect": 2
+          },
+          {
+            "answer": "tiredness, icy road",
+            "expect": 1
+          },
+          {
+            "answer": "alcohol, using a phone",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-stopping-distance-q22",
@@ -655,6 +864,53 @@
       "explanation": "Speed affects both parts of stopping distance. Mentioning only one part scores only one mark.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 480 330\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"70\" y1=\"270\" x2=\"460\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.45\"/><text x=\"64\" y=\"274\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">0</text><line x1=\"70\" y1=\"257.5\" x2=\"460\" y2=\"257.5\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.18\"/><line x1=\"70\" y1=\"245\" x2=\"460\" y2=\"245\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.45\"/><text x=\"64\" y=\"249\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">10</text><line x1=\"70\" y1=\"232.5\" x2=\"460\" y2=\"232.5\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.18\"/><line x1=\"70\" y1=\"220\" x2=\"460\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.45\"/><text x=\"64\" y=\"224\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">20</text><line x1=\"70\" y1=\"207.5\" x2=\"460\" y2=\"207.5\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.18\"/><line x1=\"70\" y1=\"195\" x2=\"460\" y2=\"195\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.45\"/><text x=\"64\" y=\"199\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">30</text><line x1=\"70\" y1=\"182.5\" x2=\"460\" y2=\"182.5\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.18\"/><line x1=\"70\" y1=\"170\" x2=\"460\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.45\"/><text x=\"64\" y=\"174\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">40</text><line x1=\"70\" y1=\"157.5\" x2=\"460\" y2=\"157.5\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.18\"/><line x1=\"70\" y1=\"145\" x2=\"460\" y2=\"145\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.45\"/><text x=\"64\" y=\"149\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">50</text><line x1=\"70\" y1=\"132.5\" x2=\"460\" y2=\"132.5\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.18\"/><line x1=\"70\" y1=\"120\" x2=\"460\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.45\"/><text x=\"64\" y=\"124\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">60</text><line x1=\"70\" y1=\"107.5\" x2=\"460\" y2=\"107.5\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.18\"/><line x1=\"70\" y1=\"95\" x2=\"460\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.45\"/><text x=\"64\" y=\"99\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">70</text><line x1=\"70\" y1=\"82.5\" x2=\"460\" y2=\"82.5\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.18\"/><line x1=\"70\" y1=\"70\" x2=\"460\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.45\"/><text x=\"64\" y=\"74\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">80</text><line x1=\"70\" y1=\"57.5\" x2=\"460\" y2=\"57.5\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.18\"/><line x1=\"70\" y1=\"45\" x2=\"460\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.45\"/><text x=\"64\" y=\"49\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">90</text><line x1=\"70\" y1=\"32.5\" x2=\"460\" y2=\"32.5\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.18\"/><line x1=\"70\" y1=\"20\" x2=\"460\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-opacity=\"0.45\"/><text x=\"64\" y=\"24\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">100</text><line x1=\"70\" y1=\"270\" x2=\"460\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"20\" x2=\"70\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"83\" y=\"255\" width=\"39\" height=\"15\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"83\" y=\"240\" width=\"39\" height=\"15\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"102.5\" y=\"287\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">9</text><rect x=\"148\" y=\"247.5\" width=\"39\" height=\"22.5\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"148\" y=\"212.5\" width=\"39\" height=\"35\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"167.5\" y=\"287\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">13</text><rect x=\"213\" y=\"240\" width=\"39\" height=\"30\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"213\" y=\"180\" width=\"39\" height=\"60\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"232.5\" y=\"287\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">18</text><rect x=\"278\" y=\"232.5\" width=\"39\" height=\"37.5\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"278\" y=\"137.5\" width=\"39\" height=\"95\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"297.5\" y=\"287\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">22</text><rect x=\"343\" y=\"225\" width=\"39\" height=\"45\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"343\" y=\"87.5\" width=\"39\" height=\"137.5\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"362.5\" y=\"287\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">27</text><rect x=\"408\" y=\"217.5\" width=\"39\" height=\"52.5\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"408\" y=\"30\" width=\"39\" height=\"187.5\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"427.5\" y=\"287\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">31</text><text x=\"265\" y=\"320\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Speed in m/s</text><text x=\"16\" y=\"145\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" transform=\"rotate(-90 16 145)\">Distance in m</text><rect x=\"90\" y=\"30\" width=\"14\" height=\"12\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"110\" y=\"40\" font-size=\"12\" fill=\"currentColor\">thinking distance</text><rect x=\"90\" y=\"48\" width=\"14\" height=\"12\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"110\" y=\"58\" font-size=\"12\" fill=\"currentColor\">braking distance</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "The car travels further during the reaction time, so thinking distance increases",
+            "hint": "What happens to the distance travelled while the driver reacts?",
+            "any": [
+              [
+                "thinking distance|thinking",
+                "increas*|longer|greater|bigger|more|further|larger"
+              ],
+              [
+                "further|more distance|greater distance",
+                "reaction time*|react*|respon*"
+              ]
+            ]
+          },
+          {
+            "text": "Braking distance increases (more kinetic energy to transfer, or a greater speed to lose with the same braking force)",
+            "hint": "What happens to the braking distance, and why?",
+            "any": [
+              [
+                "braking distance|braking",
+                "increas*|longer|greater|bigger|more|further|larger"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The car travels further during the reaction time, so the thinking distance increases. The braking distance also increases, because the car has more kinetic energy to transfer with the same braking force.",
+        "tests": [
+          {
+            "answer": "The car travels further during the reaction time, so the thinking distance increases. The braking distance also increases, because the car has more kinetic energy to transfer with the same braking force.",
+            "expect": 2
+          },
+          {
+            "answer": "The thinking distance increases.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is going faster.",
+            "expect": 0
+          },
+          {
+            "answer": "The reaction time increases.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -674,7 +930,75 @@
         "1 mark: the lorry has a greater mass",
         "1 mark: so the same force gives a smaller deceleration (or it has more kinetic energy to transfer), so it travels further before stopping"
       ],
-      "explanation": "From Newton's Second Law, a = F ÷ m. A larger mass with the same braking force decelerates less, so the braking distance is longer."
+      "explanation": "From Newton's Second Law, a = F ÷ m. A larger mass with the same braking force decelerates less, so the braking distance is longer.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The lorry has a greater mass",
+            "hint": "Compare the lorry and the car.",
+            "any": [
+              [
+                "greater|more|bigger|larger|higher|heavier",
+                "mass|weight|heavier"
+              ],
+              [
+                "heavier"
+              ]
+            ],
+            "reject": [
+              [
+                "lorry has less mass|lorry is lighter|smaller mass"
+              ]
+            ]
+          },
+          {
+            "text": "So the same force gives a smaller deceleration (or it has more kinetic energy to transfer), so it travels further before stopping",
+            "hint": "Link the mass to the deceleration or the energy.",
+            "any": [
+              [
+                "smaller|less|lower",
+                "deceleration|acceleration"
+              ],
+              [
+                "decelerat*",
+                "less|slower|more slowly"
+              ],
+              [
+                "more|greater|bigger|larger",
+                "kinetic energy|kinetic|ke"
+              ]
+            ],
+            "reject": [
+              [
+                "greater deceleration|bigger deceleration|larger deceleration|more deceleration"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The lorry has a greater mass. So the same braking force gives it a smaller deceleration (a = F ÷ m), so it travels further before stopping.",
+        "tests": [
+          {
+            "answer": "The lorry has a greater mass. So the same braking force gives it a smaller deceleration (a = F ÷ m), so it travels further before stopping.",
+            "expect": 2
+          },
+          {
+            "answer": "The lorry is heavier.",
+            "expect": 1
+          },
+          {
+            "answer": "The lorry has more mass so it has more kinetic energy to transfer.",
+            "expect": 2
+          },
+          {
+            "answer": "The lorry is bigger.",
+            "expect": 0
+          },
+          {
+            "answer": "The lorry has worse brakes.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-stopping-distance-q24",
@@ -695,7 +1019,82 @@
         "1 mark: kinetic energy = ½mv², which increases with speed squared",
         "1 mark: braking force × braking distance = kinetic energy, so for a constant braking force braking distance is proportional to speed squared"
       ],
-      "explanation": "Doubling the speed doubles the thinking distance but quadruples the kinetic energy, so the braking distance increases four times."
+      "explanation": "Doubling the speed doubles the thinking distance but quadruples the kinetic energy, so the braking distance increases four times.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Thinking distance = speed × reaction time, so it is directly proportional to speed",
+            "hint": "How does thinking distance depend on speed?",
+            "any": [
+              [
+                "thinking",
+                "proportional|speed times|times reaction|doubles|linear*"
+              ],
+              [
+                "reaction time",
+                "constant|same"
+              ]
+            ],
+            "reject": [
+              [
+                "thinking",
+                "squared"
+              ]
+            ]
+          },
+          {
+            "text": "Kinetic energy = ½mv², which increases with speed squared",
+            "hint": "How does kinetic energy depend on speed?",
+            "any": [
+              [
+                "kinetic|ke",
+                "v²|v2|v squared|speed squared|square of the speed|squared|square"
+              ],
+              [
+                "kinetic|ke",
+                "four times|quadrupl*|4 times"
+              ]
+            ]
+          },
+          {
+            "text": "Braking force × braking distance = kinetic energy, so for a constant braking force braking distance is proportional to speed squared",
+            "hint": "Link the braking distance to the energy that must be transferred.",
+            "any": [
+              [
+                "braking distance|braking",
+                "v²|v2|v squared|speed squared|square of the speed|squared|square"
+              ],
+              [
+                "braking distance|braking",
+                "four times|quadrupl*|4 times"
+              ],
+              [
+                "work done|force times distance|f times d",
+                "kinetic|ke|energy"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Thinking distance = speed × reaction time, so it is directly proportional to speed. Kinetic energy = ½mv², so it increases with speed squared. Braking force × braking distance = kinetic energy, so for a constant braking force the braking distance is proportional to speed squared.",
+        "tests": [
+          {
+            "answer": "Thinking distance = speed × reaction time, so it is directly proportional to speed. Kinetic energy = ½mv², so it increases with speed squared. Braking force × braking distance = kinetic energy, so for a constant braking force the braking distance is proportional to speed squared.",
+            "expect": 3
+          },
+          {
+            "answer": "Thinking distance is proportional to speed. Braking distance is proportional to speed squared.",
+            "expect": 2
+          },
+          {
+            "answer": "Because the car is going faster so it needs more time to stop.",
+            "expect": 0
+          },
+          {
+            "answer": "The kinetic energy depends on v squared.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p5-stopping-distance-q25",
@@ -714,7 +1113,57 @@
         "1 mark: a lower speed gives a shorter stopping distance (both thinking and braking distances are shorter)",
         "1 mark: so a driver is more likely to stop in time if a child steps into the road (or any collision is at a lower speed, causing less injury)"
       ],
-      "explanation": "At 20 mph the typical stopping distance is about 12 m, compared with about 23 m at 30 mph."
+      "explanation": "At 20 mph the typical stopping distance is about 12 m, compared with about 23 m at 30 mph.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A lower speed gives a shorter stopping distance",
+            "hint": "What does a lower speed do to the stopping distance?",
+            "any": [
+              [
+                "stopping distance|thinking distance|braking distance|stop*",
+                "shorter|less|smaller|reduc*|decreas*|lower|sooner|quicker"
+              ]
+            ]
+          },
+          {
+            "text": "So a driver is more likely to stop in time if a child steps into the road (or any collision is at a lower speed, causing less injury)",
+            "hint": "Why does this matter outside a school?",
+            "any": [
+              [
+                "child*|pupil*|student*|kid*|people|pedestrian*",
+                "road|cross*|run*|step*|hit|injur*|safe*|stop in time"
+              ],
+              [
+                "less|fewer|reduc*|lower",
+                "injur*|harm|damage|death*|serious"
+              ],
+              [
+                "stop in time|avoid*|less likely to hit"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A lower speed gives a shorter stopping distance, because both the thinking and braking distances are shorter. So a driver is more likely to stop in time if a child steps into the road.",
+        "tests": [
+          {
+            "answer": "A lower speed gives a shorter stopping distance, because both the thinking and braking distances are shorter. So a driver is more likely to stop in time if a child steps into the road.",
+            "expect": 2
+          },
+          {
+            "answer": "There are lots of children who might run into the road.",
+            "expect": 1
+          },
+          {
+            "answer": "To be safe.",
+            "expect": 0
+          },
+          {
+            "answer": "It is the law.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-stopping-distance-q26",
@@ -737,6 +1186,61 @@
       "explanation": "Always compare the total stopping distance with the distance to the hazard and give a clear conclusion.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 480 200\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"110\" width=\"460\" height=\"50\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"135\" x2=\"470\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"10 8\"/><rect x=\"35\" y=\"105\" width=\"70\" height=\"26\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\" rx=\"6\"/><circle cx=\"51\" cy=\"131\" r=\"8\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"89\" cy=\"131\" r=\"8\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"70\" y=\"122\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">car</text><path d=\"M340 120L440 105\" stroke=\"currentColor\" stroke-width=\"8\"/><circle cx=\"445\" cy=\"100\" r=\"20\" fill=\"#86efac\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"420\" y=\"70\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">fallen tree</text><line x1=\"105\" y1=\"60\" x2=\"340\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"1.2\" marker-start=\"url(#ar)\" marker-end=\"url(#ar)\"/><text x=\"222.5\" y=\"54\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">50 m</text><text x=\"240\" y=\"185\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">road</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Thinking distance = 25 × 0.8 = 20 m",
+            "hint": "Calculate the thinking distance first.",
+            "any": [
+              [
+                "20"
+              ]
+            ]
+          },
+          {
+            "text": "Stopping distance = 20 + 40 = 60 m",
+            "hint": "Add the thinking and braking distances.",
+            "any": [
+              [
+                "60"
+              ]
+            ]
+          },
+          {
+            "text": "60 m is greater than 50 m, so the car does not stop in time (it hits the tree)",
+            "hint": "Compare with the distance to the tree and give a conclusion.",
+            "any": [
+              [
+                "hit*|crash*|collid*|reach*|doesnt stop|does not stop|not stop|wont stop|will not stop|cannot stop|cant stop|not in time"
+              ]
+            ],
+            "reject": [
+              [
+                "stops in time|stops before|does stop|will stop before|it stops|doesnt hit|does not hit|wont hit|will not hit|misses"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Thinking distance = 25 × 0.8 = 20 m. Stopping distance = 20 + 40 = 60 m. 60 m is greater than 50 m, so the car does not stop in time and it hits the tree.",
+        "tests": [
+          {
+            "answer": "Thinking distance = 25 × 0.8 = 20 m. Stopping distance = 20 + 40 = 60 m. 60 m is greater than 50 m, so the car does not stop in time and it hits the tree.",
+            "expect": 3
+          },
+          {
+            "answer": "20 m + 40 m = 60 m",
+            "expect": 2
+          },
+          {
+            "answer": "The braking distance is 40 m which is less than 50 m so it stops in time.",
+            "expect": 0
+          },
+          {
+            "answer": "It hits the tree.",
+            "expect": 1
+          }
+        ]
       }
     },
     {
@@ -752,7 +1256,158 @@
         "Level 2 (3 to 4 marks): some factors correctly linked to thinking or braking distance, with limited reasons.",
         "Level 1 (1 to 2 marks): one or two factors named with little or no correct link to thinking or braking distance."
       ],
-      "explanation": "Group the factors: driver (thinking distance), road and vehicle (braking distance) and speed (both)."
+      "explanation": "Group the factors: driver (thinking distance), road and vehicle (braking distance) and speed (both).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Stopping distance = thinking distance + braking distance",
+            "hint": "Say what makes up the stopping distance.",
+            "any": [
+              {
+                "terms": [
+                  "stopping",
+                  "thinking",
+                  "+|plus|add*|and|sum",
+                  "braking"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Speed affects both thinking and braking distance",
+            "hint": "Which parts does speed affect?",
+            "any": [
+              [
+                "speed|faster",
+                "both"
+              ],
+              [
+                "speed|faster",
+                "thinking",
+                "braking"
+              ]
+            ]
+          },
+          {
+            "text": "Tiredness, alcohol, drugs and distractions increase reaction time and so thinking distance",
+            "hint": "Link the driver factors to the correct part of stopping distance.",
+            "any": [
+              [
+                "tired*|alcohol|drug*|distract*|phone",
+                "reaction time|thinking distance"
+              ]
+            ],
+            "reject": [
+              [
+                "tired*|alcohol|drug*|distract*|phone",
+                "braking distance"
+              ]
+            ]
+          },
+          {
+            "text": "Wet or icy roads reduce friction between tyres and road, so increase braking distance",
+            "hint": "Link the road conditions to the correct part of stopping distance.",
+            "any": [
+              [
+                "wet|ic*|rain*|snow*|slippery",
+                "friction|grip|braking"
+              ]
+            ],
+            "reject": [
+              [
+                "wet|icy|rain*",
+                "thinking distance"
+              ]
+            ]
+          },
+          {
+            "text": "Worn tyres reduce grip, increasing braking distance",
+            "hint": "Link the condition of the tyres to stopping distance.",
+            "any": [
+              [
+                "tyre*|tire|tires|tread",
+                "grip|friction|braking"
+              ]
+            ]
+          },
+          {
+            "text": "Worn or faulty brakes reduce braking force, increasing braking distance",
+            "hint": "Link the condition of the brakes to stopping distance.",
+            "any": [
+              [
+                "brakes",
+                "worn|faulty|poor*|bad|old|damaged|maintain*"
+              ]
+            ]
+          },
+          {
+            "text": "Heavier load (greater mass) gives smaller deceleration, increasing braking distance",
+            "hint": "Link the mass of the car to stopping distance.",
+            "any": [
+              [
+                "load*|mass|heav*",
+                "deceleration|braking|kinetic"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              3
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Stopping distance = thinking distance + braking distance. Speed affects both: at a higher speed the car travels further in the reaction time, so the thinking distance increases, and it has more kinetic energy, so the braking distance increases. Tiredness, alcohol, drugs and distractions such as a phone increase the reaction time, so they increase the thinking distance. Wet or icy roads reduce the friction between the tyres and the road, so they increase the braking distance. Worn tyres reduce grip, which increases the braking distance. Worn brakes reduce the braking force, so the braking distance increases. A heavier load gives a smaller deceleration, so the braking distance increases.",
+        "tests": [
+          {
+            "answer": "Stopping distance = thinking distance + braking distance. Speed affects both: at a higher speed the car travels further in the reaction time, so the thinking distance increases, and it has more kinetic energy, so the braking distance increases. Tiredness, alcohol, drugs and distractions such as a phone increase the reaction time, so they increase the thinking distance. Wet or icy roads reduce the friction between the tyres and the road, so they increase the braking distance. Worn tyres reduce grip, which increases the braking distance. Worn brakes reduce the braking force, so the braking distance increases. A heavier load gives a smaller deceleration, so the braking distance increases.",
+            "expect": 6
+          },
+          {
+            "answer": "Tiredness increases reaction time so the thinking distance is longer. Icy roads mean less friction so the braking distance is longer.",
+            "expect": 2
+          },
+          {
+            "answer": "Alcohol and ice make it harder to stop.",
+            "expect": 0
+          },
+          {
+            "answer": "Alcohol increases the braking distance.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-stopping-distance-q28",
@@ -790,6 +1445,117 @@
             "72"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Thinking distance is directly proportional to speed (7 m to 14 m to 21 m)",
+            "hint": "Describe the pattern in the thinking distance, using the data.",
+            "any": [
+              [
+                "thinking",
+                "proportional|doubl*|7|14|21"
+              ]
+            ],
+            "reject": [
+              [
+                "thinking",
+                "squared|four times|quadrupl*"
+              ]
+            ]
+          },
+          {
+            "text": "Because the reaction time is constant (0.7 s) and thinking distance = speed × reaction time",
+            "hint": "Explain the thinking distance pattern.",
+            "any": [
+              [
+                "reaction time",
+                "constant|same|0.7|times"
+              ],
+              [
+                "speed times reaction time|speed times time"
+              ]
+            ]
+          },
+          {
+            "text": "Braking distance increases four times when speed doubles (8 m to 32 m) and nine times when speed triples (72 m)",
+            "hint": "Describe the pattern in the braking distance, using the data.",
+            "any": [
+              [
+                "braking",
+                "four times|4 times|quadrupl*|nine times|9 times|32|72"
+              ]
+            ]
+          },
+          {
+            "text": "Braking distance is proportional to speed squared because kinetic energy = ½mv² and braking force × distance = kinetic energy",
+            "hint": "Explain the braking distance pattern using energy.",
+            "any": [
+              [
+                "kinetic|ke",
+                "v²|v2|v squared|speed squared|square of the speed|squared|square"
+              ],
+              [
+                "braking",
+                "v²|v2|v squared|speed squared|square of the speed|squared|square"
+              ]
+            ]
+          },
+          {
+            "text": "So braking distance becomes the larger part of stopping distance at high speed",
+            "hint": "Compare the two distances at high speed.",
+            "any": [
+              [
+                "braking",
+                "larger|bigger|greater|most|more than",
+                "high*|fast*|speed"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Thinking distance is directly proportional to speed: it doubles from 7 m to 14 m when the speed doubles and triples to 21 m. This is because the reaction time is constant, 0.7 s, and thinking distance = speed × reaction time. Braking distance increases four times when the speed doubles, from 8 m to 32 m, and nine times when the speed triples, to 72 m. Braking distance is proportional to speed squared, because kinetic energy = ½mv² and braking force × braking distance = kinetic energy. So braking distance becomes the larger part of the stopping distance at high speed.",
+        "tests": [
+          {
+            "answer": "Thinking distance is directly proportional to speed: it doubles from 7 m to 14 m when the speed doubles and triples to 21 m. This is because the reaction time is constant, 0.7 s, and thinking distance = speed × reaction time. Braking distance increases four times when the speed doubles, from 8 m to 32 m, and nine times when the speed triples, to 72 m. Braking distance is proportional to speed squared, because kinetic energy = ½mv² and braking force × braking distance = kinetic energy. So braking distance becomes the larger part of the stopping distance at high speed.",
+            "expect": 4
+          },
+          {
+            "answer": "Both distances increase with speed.",
+            "expect": 0
+          },
+          {
+            "answer": "The thinking distance doubles when the speed doubles. The braking distance goes up four times.",
+            "expect": 2
+          },
+          {
+            "answer": "Thinking distance doubles from 7 m to 14 m because the reaction time is constant. Braking distance increases from 8 m to 32 m, four times, because kinetic energy depends on v squared.",
+            "expect": 4
+          }
+        ]
       }
     },
     {
@@ -804,7 +1570,130 @@
         "Level 2 (3 to 4 marks): explains effect of tiredness on thinking distance and rain on braking distance, with a sensible suggestion linked to stopping distance.",
         "Level 1 (1 to 2 marks): states that stopping distance increases, with limited explanation."
       ],
-      "explanation": "Link each condition to the correct part of stopping distance, then suggest an action that reduces stopping distance or increases the gap."
+      "explanation": "Link each condition to the correct part of stopping distance, then suggest an action that reduces stopping distance or increases the gap.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Tiredness increases the driver's reaction time, so thinking distance increases",
+            "hint": "Link the tiredness to the correct part of stopping distance.",
+            "any": [
+              [
+                "tired*|fatigue*|hours|sleepy",
+                "reaction time|thinking distance|react*"
+              ],
+              [
+                "thinking distance",
+                "increas*|longer|greater|bigger|more|further|larger"
+              ]
+            ],
+            "reject": [
+              [
+                "tired*",
+                "braking distance"
+              ]
+            ]
+          },
+          {
+            "text": "A wet road reduces friction between tyres and road, so braking distance increases",
+            "hint": "Link the rain to the correct part of stopping distance.",
+            "any": [
+              [
+                "wet|rain*|water",
+                "friction|grip|braking distance"
+              ],
+              [
+                "braking distance",
+                "increas*|longer|greater|bigger|more|further|larger"
+              ]
+            ],
+            "reject": [
+              [
+                "rain*|wet",
+                "thinking distance"
+              ]
+            ]
+          },
+          {
+            "text": "Darkness and heavy rain may make hazards harder to see, so the driver reacts later",
+            "hint": "Think about the driver's view of the road.",
+            "any": [
+              [
+                "dark*|night|rain*|visib*",
+                "see|seen|visib*|notice*|spot*"
+              ]
+            ]
+          },
+          {
+            "text": "Overall stopping distance increases",
+            "hint": "What happens to the total stopping distance?",
+            "any": [
+              [
+                "stopping distance",
+                "increas*|longer|greater|bigger|more|further|larger"
+              ]
+            ]
+          },
+          {
+            "text": "The driver should slow down, leave a larger gap to the car in front, and take a rest break",
+            "hint": "Suggest something the driver should do.",
+            "any": [
+              [
+                "slow* down|drive slower|drive more slowly|reduce* speed|lower speed|go slower|slower"
+              ],
+              [
+                "gap|distance from|further back|space"
+              ],
+              [
+                "rest|break|stop and sleep|pull over|sleep|nap"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Tiredness increases the driver's reaction time, so the thinking distance increases. The wet road reduces the friction between the tyres and the road, so the braking distance increases. The darkness and heavy rain make hazards harder to see, so the driver reacts later. Overall, the stopping distance increases. The driver should slow down, leave a larger gap to the car in front and take a rest break.",
+        "tests": [
+          {
+            "answer": "Tiredness increases the driver's reaction time, so the thinking distance increases. The wet road reduces the friction between the tyres and the road, so the braking distance increases. The darkness and heavy rain make hazards harder to see, so the driver reacts later. Overall, the stopping distance increases. The driver should slow down, leave a larger gap to the car in front and take a rest break.",
+            "expect": 4
+          },
+          {
+            "answer": "The stopping distance increases.",
+            "expect": 1
+          },
+          {
+            "answer": "Tiredness increases the reaction time so the thinking distance increases. The rain reduces friction so the braking distance increases. The driver should slow down.",
+            "expect": 4
+          },
+          {
+            "answer": "It is dangerous.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

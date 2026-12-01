@@ -628,7 +628,40 @@
       "markScheme": [
         "1 mark: a single force that has the same effect as all the original forces acting together"
       ],
-      "explanation": "The resultant replaces all the forces acting on an object with one equivalent force."
+      "explanation": "The resultant replaces all the forces acting on an object with one equivalent force.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A single force that has the same effect as all the original forces acting together",
+            "hint": "Say how many forces it is, and how it compares with the forces it replaces.",
+            "any": [
+              [
+                "single|one",
+                "same effect|equivalent|replace*|same as all|same as the"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A single force that has the same effect as all the original forces acting together.",
+        "tests": [
+          {
+            "answer": "A single force that has the same effect as all the original forces acting together.",
+            "expect": 1
+          },
+          {
+            "answer": "One force that has the same effect as all the forces acting on the object.",
+            "expect": 1
+          },
+          {
+            "answer": "The total of the forces.",
+            "expect": 0
+          },
+          {
+            "answer": "The biggest force on an object.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-resultant-forces-q22",
@@ -646,7 +679,62 @@
         "1 mark: if they act in the same direction, add them",
         "1 mark: if they act in opposite directions, subtract the smaller from the larger (resultant in the direction of the larger force)"
       ],
-      "explanation": "Force is a vector, so direction decides whether forces add or partly cancel."
+      "explanation": "Force is a vector, so direction decides whether forces add or partly cancel.",
+      "rubric": {
+        "points": [
+          {
+            "text": "If they act in the same direction, add them",
+            "hint": "What do you do when the forces point the same way?",
+            "any": [
+              [
+                "same direction|same way",
+                "add*|sum|plus|total"
+              ]
+            ],
+            "reject": [
+              [
+                "same direction|same way",
+                "subtract*|take away|minus"
+              ]
+            ]
+          },
+          {
+            "text": "If they act in opposite directions, subtract the smaller from the larger",
+            "hint": "What do you do when the forces point opposite ways?",
+            "any": [
+              [
+                "opposite|different direction*|opposing",
+                "subtract*|take away|minus|difference|take* the smaller"
+              ]
+            ],
+            "reject": [
+              [
+                "opposite",
+                "add them|add the forces|add together"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "If the forces act in the same direction, add them. If they act in opposite directions, subtract the smaller from the larger, and the resultant acts in the direction of the larger force.",
+        "tests": [
+          {
+            "answer": "If the forces act in the same direction, add them. If they act in opposite directions, subtract the smaller from the larger, and the resultant acts in the direction of the larger force.",
+            "expect": 2
+          },
+          {
+            "answer": "Add them if they act in the same direction.",
+            "expect": 1
+          },
+          {
+            "answer": "Just add them together.",
+            "expect": 0
+          },
+          {
+            "answer": "Use Pythagoras.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-resultant-forces-q23",
@@ -666,7 +754,60 @@
         "1 mark: weight acts downwards and the normal contact force acts upwards",
         "1 mark: the forces are equal in size and opposite in direction, so they cancel (balanced)"
       ],
-      "explanation": "The book's weight is matched by the push of the table. Because they are equal and opposite, the resultant is zero."
+      "explanation": "The book's weight is matched by the push of the table. Because they are equal and opposite, the resultant is zero.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Weight acts downwards and the normal contact force acts upwards",
+            "hint": "Name the two forces and their directions.",
+            "any": [
+              [
+                "weight|gravit*",
+                "down*",
+                "normal|contact|reaction|support|table",
+                "up*"
+              ]
+            ]
+          },
+          {
+            "text": "The forces are equal in size and opposite in direction, so they cancel (balanced)",
+            "hint": "Compare the two forces.",
+            "any": [
+              [
+                "equal|same size|same magnitude",
+                "opposite"
+              ],
+              [
+                "balanced|cancel*"
+              ]
+            ],
+            "reject": [
+              [
+                "weight is bigger|weight is greater|weight is larger|unbalanced"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The weight of the book acts downwards and the normal contact force from the table acts upwards. The forces are equal in size and opposite in direction, so they cancel (they are balanced).",
+        "tests": [
+          {
+            "answer": "The weight of the book acts downwards and the normal contact force from the table acts upwards. The forces are equal in size and opposite in direction, so they cancel (they are balanced).",
+            "expect": 2
+          },
+          {
+            "answer": "The forces are balanced.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is not moving.",
+            "expect": 0
+          },
+          {
+            "answer": "There are no forces on it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-resultant-forces-q24",
@@ -685,7 +826,57 @@
         "1 mark: resultant force = 0 N",
         "1 mark: tension (up) and weight (down) are equal and opposite / balanced"
       ],
-      "explanation": "The upward tension exactly cancels the downward weight, so there is no resultant force."
+      "explanation": "The upward tension exactly cancels the downward weight, so there is no resultant force.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Resultant force = 0 N",
+            "hint": "Give the value of the resultant force.",
+            "any": [
+              [
+                "zero|0|0 n|nothing"
+              ]
+            ],
+            "reject": [
+              [
+                "16 000|16000|8000 n up|8000 n down"
+              ]
+            ]
+          },
+          {
+            "text": "Tension (up) and weight (down) are equal and opposite / balanced",
+            "hint": "Compare the two forces on the lift.",
+            "any": [
+              [
+                "equal|same size|same|8000",
+                "opposite"
+              ],
+              [
+                "balanced|cancel*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The resultant force is 0 N, because the tension (upwards) and the weight (downwards) are equal and opposite, so they are balanced.",
+        "tests": [
+          {
+            "answer": "The resultant force is 0 N, because the tension (upwards) and the weight (downwards) are equal and opposite, so they are balanced.",
+            "expect": 2
+          },
+          {
+            "answer": "0 N",
+            "expect": 1
+          },
+          {
+            "answer": "16 000 N because you add them.",
+            "expect": 0
+          },
+          {
+            "answer": "8000 N",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-resultant-forces-q25",
@@ -706,7 +897,83 @@
         "1 mark: the weight arrow is longer than the air resistance arrow",
         "1 mark: so the resultant force is downwards"
       ],
-      "explanation": "A free body diagram shows only forces acting on the ball. Arrow lengths show relative sizes, so the longer weight arrow shows a resultant force downwards."
+      "explanation": "A free body diagram shows only forces acting on the ball. Arrow lengths show relative sizes, so the longer weight arrow shows a resultant force downwards.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A downward arrow labelled weight and an upward arrow labelled air resistance, both starting on the ball",
+            "hint": "Describe both arrows: which way each points and what it is labelled.",
+            "any": [
+              [
+                "weight|gravit*",
+                "down*",
+                "air resistance|drag",
+                "up*"
+              ]
+            ]
+          },
+          {
+            "text": "The weight arrow is longer than the air resistance arrow",
+            "hint": "Compare the lengths of the arrows.",
+            "any": [
+              {
+                "terms": [
+                  "weight",
+                  "longer|bigger|larger|greater"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "air resistance|drag",
+                  "shorter|smaller"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "air resistance arrow is longer|air resistance is longer|drag arrow is longer|same length"
+              ]
+            ]
+          },
+          {
+            "text": "So the resultant force is downwards",
+            "hint": "Which way is the resultant force?",
+            "any": [
+              [
+                "resultant|net|overall|unbalanced",
+                "down*"
+              ]
+            ],
+            "reject": [
+              [
+                "resultant|net",
+                "upward*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "There is a downward arrow labelled weight and an upward arrow labelled air resistance, both starting on the ball. The weight arrow is longer than the air resistance arrow, so the resultant force is downwards.",
+        "tests": [
+          {
+            "answer": "There is a downward arrow labelled weight and an upward arrow labelled air resistance, both starting on the ball. The weight arrow is longer than the air resistance arrow, so the resultant force is downwards.",
+            "expect": 3
+          },
+          {
+            "answer": "Weight acts down and air resistance acts up. The weight arrow is longer.",
+            "expect": 2
+          },
+          {
+            "answer": "There are arrows on the ball.",
+            "expect": 0
+          },
+          {
+            "answer": "Weight down and air resistance up, both the same length.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p5-resultant-forces-q26",
@@ -724,7 +991,53 @@
         "1 mark: replacing one force by two forces (components) at right angles to each other",
         "1 mark: which together have the same effect as the original force"
       ],
-      "explanation": "Resolving is the reverse of finding a resultant: one force becomes two perpendicular forces that are equivalent to it."
+      "explanation": "Resolving is the reverse of finding a resultant: one force becomes two perpendicular forces that are equivalent to it.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Replacing one force by two forces (components) at right angles to each other",
+            "hint": "How many forces do you split it into, and at what angle?",
+            "any": [
+              [
+                "two|2",
+                "right angle*|perpendicular|90"
+              ],
+              [
+                "horizontal",
+                "vertical"
+              ]
+            ]
+          },
+          {
+            "text": "Which together have the same effect as the original force",
+            "hint": "How do the components compare with the original force?",
+            "any": [
+              [
+                "same effect|equivalent|add up to|combine to|together|replace*|same as the original"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Resolving means replacing one force by two forces (components) at right angles to each other, which together have the same effect as the original force.",
+        "tests": [
+          {
+            "answer": "Resolving means replacing one force by two forces (components) at right angles to each other, which together have the same effect as the original force.",
+            "expect": 2
+          },
+          {
+            "answer": "Splitting a force into two forces at right angles.",
+            "expect": 1
+          },
+          {
+            "answer": "Finding the resultant force.",
+            "expect": 0
+          },
+          {
+            "answer": "Making the force smaller.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-resultant-forces-q27",
@@ -745,7 +1058,66 @@
         "1 mark: draw the second force from the tip of the first, at right angles (tip to tail)",
         "1 mark: draw the resultant from the start to the end, measure its length to find magnitude (using the scale) and the angle with a protractor for direction"
       ],
-      "explanation": "The resultant is the vector from the start of the first arrow to the end of the second. Its length gives the size and its angle gives the direction."
+      "explanation": "The resultant is the vector from the start of the first arrow to the end of the second. Its length gives the size and its angle gives the direction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Choose a suitable scale and draw the first force to scale",
+            "hint": "What must you decide before you draw?",
+            "any": [
+              [
+                "scale"
+              ]
+            ]
+          },
+          {
+            "text": "Draw the second force from the tip of the first, at right angles (tip to tail)",
+            "hint": "Say where the second arrow starts.",
+            "any": [
+              [
+                "tip to tail|head to tail|nose to tail|end of the first|tip of the first|from the end|from the tip|from the head"
+              ],
+              [
+                "parallelogram|rectangle"
+              ]
+            ]
+          },
+          {
+            "text": "Draw the resultant from the start to the end, measure its length (using the scale) and the angle with a protractor",
+            "hint": "Say how you get the size and direction of the resultant.",
+            "any": [
+              [
+                "measure*",
+                "length|line|resultant",
+                "angle|protractor|direction"
+              ],
+              [
+                "protractor",
+                "length|ruler|measure*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Choose a suitable scale and draw the first force to scale. Draw the second force from the tip of the first, at right angles (tip to tail). Draw the resultant from the start of the first arrow to the end of the second, then measure its length and convert using the scale to find the magnitude, and measure the angle with a protractor to find the direction.",
+        "tests": [
+          {
+            "answer": "Choose a suitable scale and draw the first force to scale. Draw the second force from the tip of the first, at right angles (tip to tail). Draw the resultant from the start of the first arrow to the end of the second, then measure its length and convert using the scale to find the magnitude, and measure the angle with a protractor to find the direction.",
+            "expect": 3
+          },
+          {
+            "answer": "Draw the forces to scale tip to tail.",
+            "expect": 2
+          },
+          {
+            "answer": "Add the two forces together.",
+            "expect": 0
+          },
+          {
+            "answer": "Draw a diagram and measure it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-resultant-forces-q28",
@@ -768,6 +1140,126 @@
       "explanation": "Equal opposite forces cancel to zero. When team B pulls harder, the forces become unbalanced with a 150 N resultant towards team B, which changes the motion of the rope.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 500 190\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"currentColor\"/></marker></defs><line x1=\"20\" y1=\"150\" x2=\"480\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"90\" y1=\"110\" x2=\"410\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"70\" cy=\"78\" r=\"8\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"70\" y1=\"86\" x2=\"70\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"54\" y1=\"95.6\" x2=\"86\" y2=\"95.6\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"70\" y1=\"118\" x2=\"58.8\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"70\" y1=\"118\" x2=\"81.2\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"78\" r=\"8\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"110\" y1=\"86\" x2=\"110\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"94\" y1=\"95.6\" x2=\"126\" y2=\"95.6\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"110\" y1=\"118\" x2=\"98.8\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"110\" y1=\"118\" x2=\"121.2\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"390\" cy=\"78\" r=\"8\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"390\" y1=\"86\" x2=\"390\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"374\" y1=\"95.6\" x2=\"406\" y2=\"95.6\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"390\" y1=\"118\" x2=\"378.8\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"390\" y1=\"118\" x2=\"401.2\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"430\" cy=\"78\" r=\"8\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"430\" y1=\"86\" x2=\"430\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"414\" y1=\"95.6\" x2=\"446\" y2=\"95.6\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"430\" y1=\"118\" x2=\"418.8\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"430\" y1=\"118\" x2=\"441.2\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"90\" y=\"175\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">team A</text><text x=\"410\" y=\"175\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">team B</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Before: forces are equal in size and opposite in direction",
+            "hint": "Compare the two forces at the start.",
+            "any": [
+              [
+                "equal|same size|same",
+                "opposite"
+              ]
+            ]
+          },
+          {
+            "text": "Before: resultant force = 1500 − 1500 = 0 N; forces are balanced",
+            "hint": "Give the resultant at the start.",
+            "any": [
+              [
+                "resultant|net|overall",
+                "zero|0|0 n"
+              ],
+              [
+                "balanced"
+              ]
+            ]
+          },
+          {
+            "text": "The rope does not start to move (its motion does not change)",
+            "hint": "What happens to the rope at the start?",
+            "any": [
+              [
+                "rope|it|nothing|neither",
+                "not mov*|doesnt move|does not move|dont move|wont move|stays still|stay* stationary|remain* stationary|stay* at rest|remain* at rest|no movement|motion does not change|does not change|doesnt change|stays where|doesnt start|does not start|doesnt accelerate|does not accelerate"
+              ]
+            ]
+          },
+          {
+            "text": "After: forces are unbalanced",
+            "hint": "Describe the forces after team B pulls harder.",
+            "any": [
+              [
+                "unbalanced|not balanced"
+              ]
+            ]
+          },
+          {
+            "text": "After: resultant = 1650 − 1500 = 150 N to the right (towards team B)",
+            "hint": "Calculate the new resultant and give its direction.",
+            "any": [
+              [
+                "150",
+                "right|team b|towards b|b"
+              ]
+            ],
+            "reject": [
+              [
+                "150",
+                "left|towards a|team a"
+              ]
+            ]
+          },
+          {
+            "text": "The resultant force makes the rope start to move towards team B / changes its motion",
+            "hint": "What effect does the new resultant have on the rope?",
+            "any": [
+              [
+                "mov*|accelerat*|speed* up|start*",
+                "right|team b|towards b|b"
+              ]
+            ],
+            "reject": [
+              [
+                "mov*|accelerat*",
+                "towards team a|towards a|left"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Before the change, the forces are equal in size and opposite in direction. The resultant force is 1500 − 1500 = 0 N, so the forces are balanced and the rope does not start to move. After the change the forces are unbalanced. The resultant force is 1650 − 1500 = 150 N to the right, towards team B. So the rope starts to move towards team B.",
+        "tests": [
+          {
+            "answer": "Before the change, the forces are equal in size and opposite in direction. The resultant force is 1500 − 1500 = 0 N, so the forces are balanced and the rope does not start to move. After the change the forces are unbalanced. The resultant force is 1650 − 1500 = 150 N to the right, towards team B. So the rope starts to move towards team B.",
+            "expect": 4
+          },
+          {
+            "answer": "At first the resultant is 0 N. Then it is 150 N.",
+            "expect": 1
+          },
+          {
+            "answer": "At first the forces are balanced. Then the resultant force is 150 N to the right so the rope moves towards team B.",
+            "expect": 3
+          },
+          {
+            "answer": "Team B wins.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -791,7 +1283,142 @@
         "Level 2 (3 to 4 marks): method mostly correct, may omit scale or angle, or gives correct magnitude only.",
         "Level 1 (1 to 2 marks): basic idea, e.g. draw the forces and measure, or states 10 N without method."
       ],
-      "explanation": "The forces form a right-angled triangle when drawn tip to tail. The resultant measures 10 N at about 53° north of east. Adding 6 + 8 = 14 N would be wrong because the forces are not in the same direction."
+      "explanation": "The forces form a right-angled triangle when drawn tip to tail. The resultant measures 10 N at about 53° north of east. Adding 6 + 8 = 14 N would be wrong because the forces are not in the same direction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Choose a suitable scale, e.g. 1 cm = 1 N, and state it",
+            "hint": "What must you decide before you draw?",
+            "any": [
+              [
+                "scale"
+              ],
+              [
+                "1 cm",
+                "1 n"
+              ]
+            ]
+          },
+          {
+            "text": "Draw a 6 cm arrow pointing east",
+            "hint": "Describe the first arrow.",
+            "any": [
+              [
+                "6",
+                "east|right|horizontal*"
+              ]
+            ]
+          },
+          {
+            "text": "From the tip of the first arrow draw an 8 cm arrow pointing north (tip to tail), at a right angle",
+            "hint": "Describe the second arrow and where it starts.",
+            "any": [
+              [
+                "8",
+                "north|up|vertical*"
+              ]
+            ]
+          },
+          {
+            "text": "Draw tip to tail (or complete a parallelogram/rectangle), and draw the resultant from the start of the first arrow to the tip of the second",
+            "hint": "Describe how the arrows are arranged and where the resultant goes.",
+            "any": [
+              [
+                "tip to tail|head to tail|nose to tail|from the end|from the tip|from the head|parallelogram|rectangle|start of the first|start to the end|start to the tip"
+              ]
+            ]
+          },
+          {
+            "text": "Measure its length (10 cm) and convert with the scale: 10 N",
+            "hint": "Give the magnitude you would find.",
+            "any": [
+              [
+                "10 n|10n|10 newton*|10 cm"
+              ]
+            ],
+            "reject": [
+              [
+                "14 n|14n"
+              ]
+            ]
+          },
+          {
+            "text": "Measure the angle with a protractor",
+            "hint": "How do you find the direction?",
+            "any": [
+              [
+                "protractor"
+              ],
+              [
+                "measure*",
+                "angle"
+              ]
+            ]
+          },
+          {
+            "text": "About 53° north of east (bearing about 037°)",
+            "hint": "Give the direction you would find.",
+            "any": [
+              [
+                "53|037|37"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Choose a suitable scale, for example 1 cm = 1 N. Use a ruler to draw a 6 cm arrow pointing east. From the tip of the first arrow draw an 8 cm arrow pointing north at a right angle, using a protractor, so the arrows are tip to tail. Draw the resultant from the start of the first arrow to the tip of the second. Measure its length, 10 cm, and convert using the scale, so the resultant is 10 N. Measure the angle between the resultant and east with a protractor: it is about 53° north of east.",
+        "tests": [
+          {
+            "answer": "Choose a suitable scale, for example 1 cm = 1 N. Use a ruler to draw a 6 cm arrow pointing east. From the tip of the first arrow draw an 8 cm arrow pointing north at a right angle, using a protractor, so the arrows are tip to tail. Draw the resultant from the start of the first arrow to the tip of the second. Measure its length, 10 cm, and convert using the scale, so the resultant is 10 N. Measure the angle between the resultant and east with a protractor: it is about 53° north of east.",
+            "expect": 6
+          },
+          {
+            "answer": "Draw the forces to scale tip to tail and measure the resultant. It is 10 N.",
+            "expect": 3
+          },
+          {
+            "answer": "Add them: 6 + 8 = 14 N.",
+            "expect": 0
+          },
+          {
+            "answer": "The resultant is 10 N.",
+            "expect": 1
+          }
+        ]
+      }
     }
   ]
 }

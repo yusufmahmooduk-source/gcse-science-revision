@@ -480,7 +480,45 @@
       "markScheme": [
         "1 mark: a vector has direction as well as magnitude, a scalar has magnitude only"
       ],
-      "explanation": "Both have a size (magnitude). Only a vector also has a direction."
+      "explanation": "Both have a size (magnitude). Only a vector also has a direction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A vector has direction as well as magnitude, a scalar has magnitude only",
+            "hint": "What does a vector have that a scalar does not?",
+            "any": [
+              [
+                "vector",
+                "direction"
+              ]
+            ],
+            "reject": [
+              [
+                "scalar has direction|scalars have direction|scalar has a direction|scalars have a direction|vector has magnitude only|vectors have magnitude only|vector has only magnitude|vectors have only magnitude|vector has no direction|vectors have no direction|vector does not have direction|vector doesnt have direction|vector does not have a direction|vector doesnt have a direction"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A vector has direction as well as magnitude, but a scalar has magnitude only.",
+        "tests": [
+          {
+            "answer": "A vector has direction as well as magnitude, but a scalar has magnitude only.",
+            "expect": 1
+          },
+          {
+            "answer": "Vectors have a direction and scalars do not.",
+            "expect": 1
+          },
+          {
+            "answer": "A scalar has direction and a vector does not.",
+            "expect": 0
+          },
+          {
+            "answer": "Vectors are bigger.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-scalars-and-vectors-q16",
@@ -500,7 +538,80 @@
       "markScheme": [
         "1 mark each for any two: force, weight, velocity, displacement, acceleration, momentum"
       ],
-      "explanation": "These all need a direction to describe them. Speed, distance and mass are scalars, so they would not score."
+      "explanation": "These all need a direction to describe them. Speed, distance and mass are scalars, so they would not score.",
+      "rubric": {
+        "points": [
+          {
+            "text": "force",
+            "hint": "Name a vector quantity.",
+            "any": [
+              [
+                "force|weight|thrust|tension|friction|drag|air resistance"
+              ]
+            ]
+          },
+          {
+            "text": "velocity",
+            "hint": "Name a vector quantity.",
+            "any": [
+              [
+                "velocity"
+              ]
+            ]
+          },
+          {
+            "text": "displacement",
+            "hint": "Name a vector quantity.",
+            "any": [
+              [
+                "displacement"
+              ]
+            ]
+          },
+          {
+            "text": "acceleration",
+            "hint": "Name a vector quantity.",
+            "any": [
+              [
+                "acceleration|deceleration"
+              ]
+            ]
+          },
+          {
+            "text": "momentum",
+            "hint": "Name a vector quantity.",
+            "any": [
+              [
+                "momentum"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Force and velocity.",
+        "tests": [
+          {
+            "answer": "Force and velocity.",
+            "expect": 2
+          },
+          {
+            "answer": "displacement, acceleration",
+            "expect": 2
+          },
+          {
+            "answer": "speed, velocity",
+            "expect": 1
+          },
+          {
+            "answer": "mass, distance, force",
+            "expect": 0
+          },
+          {
+            "answer": "speed and time",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-scalars-and-vectors-q17",
@@ -518,7 +629,50 @@
         "1 mark: length of arrow represents the magnitude (to scale)",
         "1 mark: arrow points in the direction of the vector"
       ],
-      "explanation": "An arrow carries both pieces of information: its length (to a scale) gives the size and the way it points gives the direction."
+      "explanation": "An arrow carries both pieces of information: its length (to a scale) gives the size and the way it points gives the direction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Length of arrow represents the magnitude (to scale)",
+            "hint": "What does the length of the arrow show?",
+            "any": [
+              [
+                "length|long|longer|size of the arrow",
+                "magnitude|size|how big|value|strength|amount|bigger|larger|greater"
+              ]
+            ]
+          },
+          {
+            "text": "Arrow points in the direction of the vector",
+            "hint": "What does the way the arrow points show?",
+            "any": [
+              [
+                "point*|direction of the arrow|arrowhead|head|way",
+                "direction"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The length of the arrow represents the magnitude of the vector, drawn to scale, and the arrow points in the direction of the vector.",
+        "tests": [
+          {
+            "answer": "The length of the arrow represents the magnitude of the vector, drawn to scale, and the arrow points in the direction of the vector.",
+            "expect": 2
+          },
+          {
+            "answer": "The arrow points in the direction of the vector.",
+            "expect": 1
+          },
+          {
+            "answer": "You draw an arrow.",
+            "expect": 0
+          },
+          {
+            "answer": "The thickness of the arrow shows how big it is.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-scalars-and-vectors-q18",
@@ -536,7 +690,59 @@
         "1 mark: the speedometer gives only the magnitude / no direction",
         "1 mark: velocity is a vector so needs a direction"
       ],
-      "explanation": "The speedometer reads the same whichever way the car is heading, so it measures speed, a scalar. A velocity would need a direction such as north."
+      "explanation": "The speedometer reads the same whichever way the car is heading, so it measures speed, a scalar. A velocity would need a direction such as north.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The speedometer gives only the magnitude / no direction",
+            "hint": "What information does the reading not give?",
+            "any": [
+              [
+                "no|not|doesnt|does not|without|only",
+                "direction"
+              ],
+              [
+                "only|just",
+                "magnitude|size|number|value"
+              ]
+            ]
+          },
+          {
+            "text": "Velocity is a vector so needs a direction",
+            "hint": "What kind of quantity is velocity?",
+            "any": [
+              [
+                "velocity",
+                "vector|direction"
+              ]
+            ],
+            "reject": [
+              [
+                "velocity is a scalar|velocity is scalar|speed is a vector|speed is vector"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The speedometer reading gives only the magnitude, with no direction. Velocity is a vector, so it needs a direction as well.",
+        "tests": [
+          {
+            "answer": "The speedometer reading gives only the magnitude, with no direction. Velocity is a vector, so it needs a direction as well.",
+            "expect": 2
+          },
+          {
+            "answer": "It does not give a direction.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is measured in m/s.",
+            "expect": 0
+          },
+          {
+            "answer": "Speed is a vector and velocity is a scalar.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-scalars-and-vectors-q19",
@@ -556,7 +762,60 @@
         "1 mark: weight is a force which acts in a direction (downwards / towards centre of Earth)",
         "1 mark: mass is amount of matter, magnitude only, no direction"
       ],
-      "explanation": "Weight is the force of gravity, which pulls towards the centre of the Earth. Mass is only an amount of matter, so it has no direction."
+      "explanation": "Weight is the force of gravity, which pulls towards the centre of the Earth. Mass is only an amount of matter, so it has no direction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Weight is a force which acts in a direction (downwards / towards centre of Earth)",
+            "hint": "What is weight, and which way does it act?",
+            "any": [
+              [
+                "weight",
+                "force|down*|towards the centre|direction"
+              ]
+            ],
+            "reject": [
+              [
+                "weight has no direction|weight is a scalar|weight does not have a direction|weight does not|weight doesnt|mass has a direction|mass has direction|mass is a vector"
+              ]
+            ]
+          },
+          {
+            "text": "Mass is amount of matter, magnitude only, no direction",
+            "hint": "What does mass not have?",
+            "any": [
+              [
+                "mass",
+                "no direction|not have a direction|doesnt have a direction|not have direction|doesnt have direction|magnitude only|only magnitude|only a magnitude|amount of matter|only size|without direction|without a direction|just a size|just magnitude|only has size"
+              ]
+            ],
+            "reject": [
+              [
+                "mass has direction|mass has a direction|mass is a vector|mass acts down*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Weight is a force, which acts in a direction: downwards, towards the centre of the Earth. Mass is the amount of matter in an object, so it has magnitude only and no direction.",
+        "tests": [
+          {
+            "answer": "Weight is a force, which acts in a direction: downwards, towards the centre of the Earth. Mass is the amount of matter in an object, so it has magnitude only and no direction.",
+            "expect": 2
+          },
+          {
+            "answer": "Weight acts downwards.",
+            "expect": 1
+          },
+          {
+            "answer": "Weight is heavier than mass.",
+            "expect": 0
+          },
+          {
+            "answer": "Mass has a direction and weight does not.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-scalars-and-vectors-q20",
@@ -574,7 +833,66 @@
         "1 mark: distance = 100 m",
         "1 mark: displacement = 0 (m)"
       ],
-      "explanation": "Distance adds up the whole path: 50 + 50 = 100 m. Displacement measures the change in position: the student ends where they started, so it is zero."
+      "explanation": "Distance adds up the whole path: 50 + 50 = 100 m. Displacement measures the change in position: the student ends where they started, so it is zero.",
+      "rubric": {
+        "points": [
+          {
+            "text": "distance = 100 m",
+            "hint": "Add up the whole path walked.",
+            "any": [
+              [
+                "distance",
+                "100"
+              ]
+            ],
+            "reject": [
+              [
+                "distance",
+                "0 m|zero"
+              ]
+            ]
+          },
+          {
+            "text": "displacement = 0 (m)",
+            "hint": "Where does the student end up compared with the start?",
+            "any": [
+              [
+                "displacement",
+                "0|zero|nothing|none"
+              ]
+            ],
+            "reject": [
+              [
+                "displacement",
+                "100"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Distance = 100 m. Displacement = 0 m.",
+        "tests": [
+          {
+            "answer": "Distance = 100 m. Displacement = 0 m.",
+            "expect": 2
+          },
+          {
+            "answer": "Distance is 100 m and displacement is 100 m.",
+            "expect": 1
+          },
+          {
+            "answer": "Distance 100 m.",
+            "expect": 1
+          },
+          {
+            "answer": "Displacement = 0. Distance = 100 m",
+            "expect": 2
+          },
+          {
+            "answer": "50 m",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-scalars-and-vectors-q21",
@@ -598,6 +916,66 @@
       "explanation": "Distance is a scalar, so all the motion counts: 100 + 40 = 140 m. Displacement is a vector, so the 40 m back cancels part of the 100 m forward: 100 − 40 = 60 m forward.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 460 170\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"currentColor\"/></marker></defs><line x1=\"30\" y1=\"120\" x2=\"430\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"110\" x2=\"60\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"60\" y=\"148\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">start</text><line x1=\"390\" y1=\"110\" x2=\"390\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"390\" y=\"148\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">100 m mark</text><line x1=\"60\" y1=\"70\" x2=\"390\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2.5\" marker-end=\"url(#ar)\"/><text x=\"225\" y=\"60\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">runs 100 m</text><line x1=\"390\" y1=\"95\" x2=\"258\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"2.5\" marker-end=\"url(#ar)\"/><text x=\"324\" y=\"88\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">jogs back 40 m</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "distance = 140 m",
+            "hint": "Add up the whole path.",
+            "any": [
+              [
+                "140"
+              ]
+            ]
+          },
+          {
+            "text": "displacement = 60 m in the direction of the race",
+            "hint": "Find the change in position and give its direction.",
+            "any": [
+              [
+                "60"
+              ]
+            ]
+          },
+          {
+            "text": "Displacement is a vector so the backwards 40 m is subtracted / distance is a scalar so all of the path is added",
+            "hint": "Use the ideas of scalars and vectors to explain the difference.",
+            "any": [
+              [
+                "displacement",
+                "vector|direction"
+              ],
+              [
+                "distance",
+                "scalar"
+              ]
+            ],
+            "reject": [
+              [
+                "distance is a vector|displacement is a scalar"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Distance = 100 + 40 = 140 m. Displacement = 100 − 40 = 60 m in the direction of the race. Displacement is a vector, so the 40 m backwards is subtracted, but distance is a scalar, so all of the path is added.",
+        "tests": [
+          {
+            "answer": "Distance = 100 + 40 = 140 m. Displacement = 100 − 40 = 60 m in the direction of the race. Displacement is a vector, so the 40 m backwards is subtracted, but distance is a scalar, so all of the path is added.",
+            "expect": 3
+          },
+          {
+            "answer": "Distance = 140 m, displacement = 60 m",
+            "expect": 2
+          },
+          {
+            "answer": "Distance = 140 m and displacement = 140 m because they are the same.",
+            "expect": 1
+          },
+          {
+            "answer": "They are different because displacement is shorter.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -616,7 +994,61 @@
         "1 mark: velocity is a vector / includes direction",
         "1 mark: the direction of motion is continually changing"
       ],
-      "explanation": "The speed stays the same, but in a circular path the direction changes all the time. Since velocity includes direction, the velocity changes."
+      "explanation": "The speed stays the same, but in a circular path the direction changes all the time. Since velocity includes direction, the velocity changes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Velocity is a vector / includes direction",
+            "hint": "What does velocity include that speed does not?",
+            "any": [
+              [
+                "velocity",
+                "vector|direction"
+              ]
+            ],
+            "reject": [
+              [
+                "velocity is a scalar"
+              ]
+            ]
+          },
+          {
+            "text": "The direction of motion is continually changing",
+            "hint": "What is changing as the satellite goes round?",
+            "any": [
+              [
+                "direction",
+                "chang*|turn*|different|not constant|not the same"
+              ]
+            ],
+            "reject": [
+              [
+                "direction",
+                "same|constant|does not change|doesnt change"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Velocity is a vector, so it includes direction. The direction of motion of the satellite is continually changing, so the velocity changes.",
+        "tests": [
+          {
+            "answer": "Velocity is a vector, so it includes direction. The direction of motion of the satellite is continually changing, so the velocity changes.",
+            "expect": 2
+          },
+          {
+            "answer": "Its direction is always changing.",
+            "expect": 1
+          },
+          {
+            "answer": "It is speeding up and slowing down.",
+            "expect": 0
+          },
+          {
+            "answer": "Because it is in space.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-scalars-and-vectors-q23",
@@ -635,7 +1067,61 @@
         "1 mark: the minus sign shows a value below zero on the temperature scale, not a direction",
         "1 mark: temperature has magnitude only so it is a scalar"
       ],
-      "explanation": "A negative sign only shows direction for vectors along a line. For temperature it means colder than 0 °C, and temperature never has a direction."
+      "explanation": "A negative sign only shows direction for vectors along a line. For temperature it means colder than 0 °C, and temperature never has a direction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The minus sign shows a value below zero on the temperature scale, not a direction",
+            "hint": "What does the minus sign mean for a temperature?",
+            "any": [
+              [
+                "below|less than|colder|lower",
+                "zero|0|freezing"
+              ],
+              [
+                "minus|negative",
+                "not a direction|no direction|doesnt show direction|does not show direction|not direction|doesnt mean direction|does not mean direction|doesnt give direction|does not give a direction|doesnt give a direction|does not give direction"
+              ]
+            ]
+          },
+          {
+            "text": "Temperature has magnitude only so it is a scalar",
+            "hint": "What type of quantity is temperature?",
+            "any": [
+              [
+                "scalar"
+              ],
+              [
+                "magnitude only|only magnitude|only has magnitude|only a magnitude|has no direction|does not have a direction|doesnt have a direction|no direction"
+              ]
+            ],
+            "reject": [
+              [
+                "temperature is a vector|temperature has direction|temperature has a direction"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The minus sign shows a value below zero on the temperature scale, not a direction. Temperature has magnitude only, so it is a scalar.",
+        "tests": [
+          {
+            "answer": "The minus sign shows a value below zero on the temperature scale, not a direction. Temperature has magnitude only, so it is a scalar.",
+            "expect": 2
+          },
+          {
+            "answer": "Temperature is a scalar.",
+            "expect": 1
+          },
+          {
+            "answer": "Temperature can't be negative.",
+            "expect": 0
+          },
+          {
+            "answer": "The student is wrong.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-scalars-and-vectors-q24",
@@ -650,7 +1136,39 @@
       "markScheme": [
         "1 mark: displacement"
       ],
-      "explanation": "Displacement is distance in a straight line in a given direction."
+      "explanation": "Displacement is distance in a straight line in a given direction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "displacement",
+            "hint": "Name the vector version of distance.",
+            "any": [
+              [
+                "displacement"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Displacement",
+        "tests": [
+          {
+            "answer": "Displacement",
+            "expect": 1
+          },
+          {
+            "answer": "displacement",
+            "expect": 1
+          },
+          {
+            "answer": "velocity",
+            "expect": 0
+          },
+          {
+            "answer": "speed",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-scalars-and-vectors-q25",
@@ -670,7 +1188,130 @@
         "Level 2 (3 to 4 marks): clear explanation that force is a vector needing direction AND a correct description of a scaled arrow.",
         "Level 1 (1 to 2 marks): states that a direction is needed OR describes drawing an arrow, with little detail."
       ],
-      "explanation": "Force is a vector, so a full description needs a direction. On a diagram, the arrow's length (to scale) gives 20 N and its direction shows which way the force acts."
+      "explanation": "Force is a vector, so a full description needs a direction. On a diagram, the arrow's length (to scale) gives 20 N and its direction shows which way the force acts.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Force is a vector quantity",
+            "hint": "What type of quantity is force?",
+            "any": [
+              [
+                "force|it",
+                "vector"
+              ]
+            ],
+            "reject": [
+              [
+                "force is a scalar|force is scalar"
+              ]
+            ]
+          },
+          {
+            "text": "A vector has magnitude and direction; the student has given only the magnitude (20 N)",
+            "hint": "What has the student given, and what is missing?",
+            "any": [
+              [
+                "magnitude|size|20 n",
+                "direction"
+              ],
+              [
+                "only|just",
+                "magnitude|size"
+              ]
+            ]
+          },
+          {
+            "text": "A direction is needed, e.g. 20 N to the right / horizontally / upwards",
+            "hint": "What extra information is needed?",
+            "any": [
+              [
+                "need*|must|should|missing|no|not|doesnt|does not|without|has not|hasnt",
+                "direction"
+              ]
+            ]
+          },
+          {
+            "text": "Choose a scale, e.g. 1 cm = 5 N",
+            "hint": "What do you need before you can draw to scale?",
+            "any": [
+              [
+                "scale",
+                "cm|choose|chosen|suitable|use|such as|eg|for example"
+              ],
+              [
+                "1 cm",
+                "n"
+              ]
+            ]
+          },
+          {
+            "text": "Draw an arrow 4 cm long with a ruler",
+            "hint": "How long is the arrow, for your scale?",
+            "any": [
+              [
+                "arrow|line",
+                "long|length|cm"
+              ]
+            ]
+          },
+          {
+            "text": "Arrow starts on the box and points in the direction of the force",
+            "hint": "Where does the arrow start and which way does it point?",
+            "any": [
+              [
+                "arrow",
+                "point*|direction"
+              ],
+              [
+                "arrow",
+                "start*|from the box|on the box"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Force is a vector quantity, so it has magnitude and direction. The student has only given the magnitude, 20 N, so a direction is needed, for example 20 N to the right. To draw it, choose a scale such as 1 cm = 5 N. Draw an arrow 4 cm long with a ruler, starting on the box and pointing in the direction of the force.",
+        "tests": [
+          {
+            "answer": "Force is a vector quantity, so it has magnitude and direction. The student has only given the magnitude, 20 N, so a direction is needed, for example 20 N to the right. To draw it, choose a scale such as 1 cm = 5 N. Draw an arrow 4 cm long with a ruler, starting on the box and pointing in the direction of the force.",
+            "expect": 4
+          },
+          {
+            "answer": "It needs a direction. Draw an arrow.",
+            "expect": 1
+          },
+          {
+            "answer": "Force is a vector so it needs a direction. Draw an arrow to scale with the length showing the size.",
+            "expect": 3
+          },
+          {
+            "answer": "It should say what the box is.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-scalars-and-vectors-q26",
@@ -695,6 +1336,172 @@
       "explanation": "The key idea is that direction matters only for vectors. The plane covers 600 km in total (distance, scalar), but ends where it started, so its displacement is zero. Its speed is the same each way while its velocity reverses.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 440 170\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"currentColor\"/></marker></defs><line x1=\"400\" y1=\"110\" x2=\"400\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"1.5\" marker-end=\"url(#ar)\"/><text x=\"400\" y=\"50\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">North</text><circle cx=\"70\" cy=\"100\" r=\"6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"70\" y=\"130\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">airport A</text><circle cx=\"330\" cy=\"100\" r=\"6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"330\" y=\"130\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">airport B</text><line x1=\"70\" y1=\"100\" x2=\"330\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><text x=\"200\" y=\"90\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">300 km</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Distance is a scalar; displacement is a vector",
+            "hint": "State which of distance and displacement is a vector.",
+            "any": [
+              [
+                "displacement",
+                "vector"
+              ],
+              [
+                "distance",
+                "scalar"
+              ]
+            ],
+            "reject": [
+              [
+                "distance is a vector|displacement is a scalar"
+              ]
+            ]
+          },
+          {
+            "text": "Each leg: distance 300 km; displacement 300 km east then 300 km west",
+            "hint": "Give the displacement for each part of the journey, with directions.",
+            "any": [
+              [
+                "displacement",
+                "300",
+                "east|west"
+              ]
+            ]
+          },
+          {
+            "text": "Whole journey: distance 600 km",
+            "hint": "Give the total distance.",
+            "any": [
+              [
+                "600"
+              ]
+            ]
+          },
+          {
+            "text": "Whole journey: displacement 0 (returns to start)",
+            "hint": "Give the overall displacement.",
+            "any": [
+              [
+                "displacement",
+                "zero|0|nothing"
+              ]
+            ],
+            "reject": [
+              [
+                "displacement is 600|displacement of 600|displacement = 600|600 km displacement|displacement is also 600"
+              ]
+            ]
+          },
+          {
+            "text": "Speed is a scalar: 300 km/h on each leg",
+            "hint": "Give the speed on each leg.",
+            "any": [
+              [
+                "speed",
+                "300"
+              ]
+            ]
+          },
+          {
+            "text": "Velocity is a vector: 300 km/h east on the first leg, 300 km/h west on the second leg",
+            "hint": "Give the velocity on each leg, with directions.",
+            "any": [
+              [
+                "velocit*",
+                "300",
+                "east|west"
+              ],
+              [
+                "velocit*",
+                "vector|direction"
+              ]
+            ],
+            "reject": [
+              [
+                "velocity is a scalar"
+              ]
+            ]
+          },
+          {
+            "text": "The speeds are equal but the velocities are different because the directions are opposite",
+            "hint": "Compare the speed and velocity of the two legs.",
+            "any": [
+              [
+                "velocit*",
+                "different|opposite|not the same|differ*|change*"
+              ]
+            ]
+          },
+          {
+            "text": "Average speed for whole trip 300 km/h; overall displacement zero so average velocity zero",
+            "hint": "What is the average velocity for the whole trip?",
+            "any": [
+              [
+                "velocity",
+                "zero|0"
+              ]
+            ],
+            "reject": [
+              [
+                "average velocity is 300|average velocity of 300|average velocity = 300|average velocity was 300"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              4,
+              8
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Distance is a scalar, but displacement is a vector. On each leg the distance is 300 km, and the displacement is 300 km east and then 300 km west. For the whole journey the distance is 600 km, but the displacement is zero because the plane returns to the start. Speed is a scalar: the speed is 300 km/h on each leg. Velocity is a vector: the velocity is 300 km/h east on the first leg and 300 km/h west on the second leg. So the speeds are equal but the velocities are different, because the directions are opposite. The average speed for the whole trip is 300 km/h, but the overall displacement is zero so the average velocity is zero.",
+        "tests": [
+          {
+            "answer": "Distance is a scalar, but displacement is a vector. On each leg the distance is 300 km, and the displacement is 300 km east and then 300 km west. For the whole journey the distance is 600 km, but the displacement is zero because the plane returns to the start. Speed is a scalar: the speed is 300 km/h on each leg. Velocity is a vector: the velocity is 300 km/h east on the first leg and 300 km/h west on the second leg. So the speeds are equal but the velocities are different, because the directions are opposite. The average speed for the whole trip is 300 km/h, but the overall displacement is zero so the average velocity is zero.",
+            "expect": 6
+          },
+          {
+            "answer": "The distance is 600 km. The displacement is 0.",
+            "expect": 2
+          },
+          {
+            "answer": "The distance is 600 km and the displacement is zero because it ends where it started. The speed is 300 km/h each way. The velocity is 300 km/h east and then 300 km/h west, so the velocities are different.",
+            "expect": 5
+          },
+          {
+            "answer": "The plane flies there and back.",
+            "expect": 0
+          }
+        ]
       }
     },
     {

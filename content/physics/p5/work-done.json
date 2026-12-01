@@ -607,7 +607,45 @@
       "markScheme": [
         "1 mark: work is done when a force causes an object to move through a distance (accept energy transferred by a force)"
       ],
-      "explanation": "Work done is the energy transferred when a force moves an object."
+      "explanation": "Work done is the energy transferred when a force moves an object.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Work is done when a force causes an object to move through a distance (accept energy transferred by a force)",
+            "hint": "Link a force to movement, or to energy.",
+            "any": [
+              [
+                "force",
+                "mov*|distance|displac*"
+              ],
+              [
+                "energy",
+                "transfer*",
+                "force"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Work is done when a force causes an object to move through a distance. It is the energy transferred by the force.",
+        "tests": [
+          {
+            "answer": "Work is done when a force causes an object to move through a distance. It is the energy transferred by the force.",
+            "expect": 1
+          },
+          {
+            "answer": "The energy transferred when a force moves an object.",
+            "expect": 1
+          },
+          {
+            "answer": "How hard you work.",
+            "expect": 0
+          },
+          {
+            "answer": "Energy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-work-done-q21",
@@ -626,7 +664,71 @@
         "1 mark: work done = force × distance (W = Fs)",
         "1 mark: joules (J) (accept newton-metres)"
       ],
-      "explanation": "W = F s is a recall equation; work done is measured in joules."
+      "explanation": "W = F s is a recall equation; work done is measured in joules.",
+      "rubric": {
+        "points": [
+          {
+            "text": "work done = force × distance (W = Fs)",
+            "hint": "Write the equation with work done as the subject.",
+            "any": [
+              {
+                "terms": [
+                  "work done|work|w",
+                  "force|f",
+                  "times|x",
+                  "distance|displacement|d|s"
+                ],
+                "ordered": true
+              },
+              [
+                "w fs|w = fs"
+              ]
+            ],
+            "reject": [
+              [
+                "divided by"
+              ]
+            ]
+          },
+          {
+            "text": "joules (J) (accept newton-metres)",
+            "hint": "Give the unit of energy.",
+            "any": [
+              [
+                "joule*|j|newton metre*|newton-metre*|nm|n m"
+              ]
+            ],
+            "reject": [
+              [
+                "watt*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "work done = force × distance (W = Fs). The unit is the joule (J).",
+        "tests": [
+          {
+            "answer": "work done = force × distance (W = Fs). The unit is the joule (J).",
+            "expect": 2
+          },
+          {
+            "answer": "W = F × s, joules",
+            "expect": 2
+          },
+          {
+            "answer": "work done = force × distance, unit is watts",
+            "expect": 1
+          },
+          {
+            "answer": "work done = force ÷ distance",
+            "expect": 0
+          },
+          {
+            "answer": "W = mgh, newtons",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-work-done-q22",
@@ -645,7 +747,54 @@
         "1 mark: work done when a force of 1 newton",
         "1 mark: causes a displacement of 1 metre (in the direction of the force)"
       ],
-      "explanation": "This definition is why 1 J = 1 N m."
+      "explanation": "This definition is why 1 J = 1 N m.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Work done when a force of 1 newton",
+            "hint": "What size of force is involved?",
+            "any": [
+              [
+                "1|one",
+                "newton|n"
+              ]
+            ]
+          },
+          {
+            "text": "Causes a displacement of 1 metre (in the direction of the force)",
+            "hint": "How far does the force move the object?",
+            "any": [
+              [
+                "1|one",
+                "metre|meter|m"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "One joule is the work done when a force of 1 newton causes a displacement of 1 metre in the direction of the force.",
+        "tests": [
+          {
+            "answer": "One joule is the work done when a force of 1 newton causes a displacement of 1 metre in the direction of the force.",
+            "expect": 2
+          },
+          {
+            "answer": "A force of 1 N.",
+            "expect": 1
+          },
+          {
+            "answer": "A unit of energy.",
+            "expect": 0
+          },
+          {
+            "answer": "One newton per second.",
+            "expect": 1
+          },
+          {
+            "answer": "It is energy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-work-done-q23",
@@ -666,7 +815,77 @@
         "1 mark: energy is transferred from the kinetic energy store of the bike (and cyclist)",
         "1 mark: to the thermal energy store of the brake pads, so their temperature rises"
       ],
-      "explanation": "Braking is work done against friction. The work done transfers the bike's kinetic energy to the thermal store of the brakes."
+      "explanation": "Braking is work done against friction. The work done transfers the bike's kinetic energy to the thermal store of the brakes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Friction between the brake pads and the wheel/disc does work",
+            "hint": "Which force acts between the brake pads and the wheel?",
+            "any": [
+              [
+                "friction"
+              ]
+            ]
+          },
+          {
+            "text": "Energy is transferred from the kinetic energy store of the bike (and cyclist)",
+            "hint": "Which energy store decreases?",
+            "any": [
+              [
+                "kinetic|ke|movement|motion",
+                "store|energy"
+              ]
+            ],
+            "reject": [
+              [
+                "to the kinetic|into kinetic|kinetic energy increas*|gain* kinetic"
+              ]
+            ]
+          },
+          {
+            "text": "To the thermal energy store of the brake pads, so their temperature rises",
+            "hint": "Which energy store increases?",
+            "any": [
+              [
+                "thermal|heat*|internal",
+                "store|energy|temperature"
+              ],
+              [
+                "temperature",
+                "ris*|increas*|goes up|higher"
+              ]
+            ],
+            "reject": [
+              [
+                "heat is made|heat is created|energy is made|energy is created|creates heat|creates energy|produces energy"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Friction between the brake pads and the wheel does work. Energy is transferred from the kinetic energy store of the bike and cyclist to the thermal energy store of the brake pads, so their temperature rises.",
+        "tests": [
+          {
+            "answer": "Friction between the brake pads and the wheel does work. Energy is transferred from the kinetic energy store of the bike and cyclist to the thermal energy store of the brake pads, so their temperature rises.",
+            "expect": 3
+          },
+          {
+            "answer": "Because of friction.",
+            "expect": 1
+          },
+          {
+            "answer": "Friction transfers kinetic energy to thermal energy.",
+            "expect": 3
+          },
+          {
+            "answer": "The brakes are working hard.",
+            "expect": 0
+          },
+          {
+            "answer": "Friction creates heat energy.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p5-work-done-q24",
@@ -687,7 +906,58 @@
         "1 mark: energy transferred from the chemical energy store of the person (by work done by the push)",
         "1 mark: to the thermal energy store of the trolley wheels / floor / surroundings (work done against friction)"
       ],
-      "explanation": "At steady speed the trolley's kinetic store does not change, so the work done by the person is transferred to thermal energy through friction."
+      "explanation": "At steady speed the trolley's kinetic store does not change, so the work done by the person is transferred to thermal energy through friction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Energy transferred from the chemical energy store of the person (by work done by the push)",
+            "hint": "Which energy store does the energy come from?",
+            "any": [
+              [
+                "chemical",
+                "store|energy|person|muscle*|body"
+              ]
+            ]
+          },
+          {
+            "text": "To the thermal energy store of the trolley wheels / floor / surroundings (work done against friction)",
+            "hint": "Where does the energy end up?",
+            "any": [
+              [
+                "thermal|heat*|internal",
+                "store|energy|surroundings|wheel*|floor"
+              ],
+              [
+                "friction",
+                "thermal|heat*|internal"
+              ],
+              [
+                "dissipat*",
+                "surroundings"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Energy is transferred from the chemical energy store of the person, by work done by the push. It is transferred to the thermal energy store of the trolley wheels, the floor and the surroundings, by work done against friction.",
+        "tests": [
+          {
+            "answer": "Energy is transferred from the chemical energy store of the person, by work done by the push. It is transferred to the thermal energy store of the trolley wheels, the floor and the surroundings, by work done against friction.",
+            "expect": 2
+          },
+          {
+            "answer": "From the chemical store of the person.",
+            "expect": 1
+          },
+          {
+            "answer": "Kinetic energy is transferred to the trolley.",
+            "expect": 0
+          },
+          {
+            "answer": "The person does work.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-work-done-q25",
@@ -708,7 +978,69 @@
         "1 mark: so work is done (against friction)",
         "1 mark: energy is transferred to the thermal energy store of the hands, increasing their temperature"
       ],
-      "explanation": "Moving surfaces against friction means a force acts through a distance, so work is done and the thermal store of the hands increases."
+      "explanation": "Moving surfaces against friction means a force acts through a distance, so work is done and the thermal store of the hands increases.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A force is applied and the hands move a distance against friction",
+            "hint": "Describe what happens in terms of force and movement.",
+            "any": [
+              [
+                "force|friction|push*|press*",
+                "mov*|distance|rub*|slide*"
+              ]
+            ]
+          },
+          {
+            "text": "So work is done (against friction)",
+            "hint": "Use the idea of work.",
+            "any": [
+              [
+                "work",
+                "done|do|does|doing"
+              ]
+            ]
+          },
+          {
+            "text": "Energy is transferred to the thermal energy store of the hands, increasing their temperature",
+            "hint": "Which energy store increases?",
+            "any": [
+              [
+                "thermal|heat*|internal",
+                "store|energy|temperature"
+              ]
+            ],
+            "reject": [
+              [
+                "heat is made|heat is created|energy is made|energy is created|creates heat|creates energy|produces energy"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A force is applied and the hands move a distance against friction. So work is done against friction. Energy is transferred to the thermal energy store of the hands, increasing their temperature.",
+        "tests": [
+          {
+            "answer": "A force is applied and the hands move a distance against friction. So work is done against friction. Energy is transferred to the thermal energy store of the hands, increasing their temperature.",
+            "expect": 3
+          },
+          {
+            "answer": "Work is done against friction which heats them up.",
+            "expect": 1
+          },
+          {
+            "answer": "Work is done against friction, transferring energy to the thermal store of the hands.",
+            "expect": 2
+          },
+          {
+            "answer": "Rubbing makes them warm.",
+            "expect": 0
+          },
+          {
+            "answer": "Friction creates heat.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-work-done-q26",
@@ -727,7 +1059,57 @@
         "1 mark: the bar does not move / there is no displacement",
         "1 mark: so W = F × s = F × 0 = 0"
       ],
-      "explanation": "He exerts a large force, and his muscles get tired, but the bar does not move, so the work done on the bar is zero."
+      "explanation": "He exerts a large force, and his muscles get tired, but the bar does not move, so the work done on the bar is zero.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The bar does not move / there is no displacement",
+            "hint": "Think about the movement of the bar.",
+            "any": [
+              [
+                "not|doesnt|dont|no|isnt|never|didnt",
+                "move*|moving|movement|displac*|distance"
+              ],
+              [
+                "stationary|still|zero distance|distance is zero|distance = 0|distance is 0|0 m|zero displacement|displacement is zero|displacement is 0"
+              ]
+            ]
+          },
+          {
+            "text": "So W = F × s = F × 0 = 0",
+            "hint": "Use the work done equation to show the result.",
+            "any": [
+              [
+                "times|x|multipl*",
+                "0|zero|nothing"
+              ],
+              [
+                "w fs|f s|force times distance|f times s|f times d",
+                "0|zero|no"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The bar does not move, so there is no displacement. So W = F × s = F × 0 = 0.",
+        "tests": [
+          {
+            "answer": "The bar does not move, so there is no displacement. So W = F × s = F × 0 = 0.",
+            "expect": 2
+          },
+          {
+            "answer": "The bar is not moving.",
+            "expect": 1
+          },
+          {
+            "answer": "He is not using any energy.",
+            "expect": 0
+          },
+          {
+            "answer": "The bar is too heavy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-work-done-q27",
@@ -751,6 +1133,139 @@
       "explanation": "Work done needs two measurements: the force (newtonmeter) and the distance moved along the line of the force (metre rule). Then W = F s.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 500 200\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"currentColor\"/></marker></defs><rect x=\"20\" y=\"120\" width=\"460\" height=\"20\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"250\" y=\"160\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">bench</text><rect x=\"60\" y=\"80\" width=\"80\" height=\"40\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"100\" y=\"104\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">block</text><line x1=\"140\" y1=\"100\" x2=\"220\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"220\" y=\"90\" width=\"90\" height=\"20\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\" rx=\"4\"/><line x1=\"310\" y1=\"100\" x2=\"350\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"265\" y=\"80\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">newtonmeter</text><line x1=\"360\" y1=\"100\" x2=\"420\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"2.5\" marker-end=\"url(#ar)\"/><text x=\"430\" y=\"104\" font-size=\"12\" fill=\"currentColor\">pull</text><rect x=\"60\" y=\"170\" width=\"300\" height=\"14\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"370\" y=\"182\" font-size=\"12\" fill=\"currentColor\">metre rule</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Attach a newtonmeter to the block",
+            "hint": "What measures the force?",
+            "any": [
+              [
+                "newtonmeter*|newton meter*|newton metre*|forcemeter*|force meter*|spring balance*|force sensor"
+              ]
+            ]
+          },
+          {
+            "text": "Pull the block horizontally at a steady speed so the reading is constant",
+            "hint": "How should the block be pulled?",
+            "any": [
+              [
+                "steady|constant|same",
+                "speed|reading|pace|rate"
+              ],
+              [
+                "horizontal*|level|parallel"
+              ]
+            ]
+          },
+          {
+            "text": "Read the force from the newtonmeter (in N)",
+            "hint": "What reading do you take?",
+            "any": [
+              [
+                "read*|record*|measure*|note",
+                "force"
+              ]
+            ]
+          },
+          {
+            "text": "Mark a start and finish point; measure the distance moved with a metre rule (in m)",
+            "hint": "How do you measure the distance?",
+            "any": [
+              [
+                "distance|how far|length",
+                "metre rule*|meter rule*|ruler|tape|metre stick|meter stick"
+              ]
+            ]
+          },
+          {
+            "text": "Convert distance to metres if measured in cm",
+            "hint": "Think about units.",
+            "any": [
+              [
+                "convert*",
+                "metre*|meter*|m"
+              ],
+              [
+                "cm",
+                "m|metre*|meter*"
+              ]
+            ]
+          },
+          {
+            "text": "Calculate work done using W = F × s",
+            "hint": "How do you calculate the work done?",
+            "any": [
+              {
+                "terms": [
+                  "work done|work|w",
+                  "force|f",
+                  "times|x",
+                  "distance|displacement|d|s"
+                ],
+                "ordered": true
+              },
+              [
+                "w fs|w = fs"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat and take a mean to improve accuracy",
+            "hint": "How can you make the result more reliable?",
+            "any": [
+              [
+                "repeat*",
+                "mean|average"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              6
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "method": true,
+        "modelAnswer": "Attach a newtonmeter to the block. Pull the block horizontally at a steady speed so the reading is constant, and read the force from the newtonmeter in newtons. Mark a start and finish point and measure the distance moved with a metre rule, converting to metres if it was measured in cm. Calculate the work done using W = F × s. Repeat and take a mean to improve accuracy.",
+        "tests": [
+          {
+            "answer": "Attach a newtonmeter to the block. Pull the block horizontally at a steady speed so the reading is constant, and read the force from the newtonmeter in newtons. Mark a start and finish point and measure the distance moved with a metre rule, converting to metres if it was measured in cm. Calculate the work done using W = F × s. Repeat and take a mean to improve accuracy.",
+            "expect": 4
+          },
+          {
+            "answer": "Pull the block with a newtonmeter and read the force. Measure the distance with a ruler. Work done = force × distance.",
+            "expect": 4
+          },
+          {
+            "answer": "Use a newtonmeter.",
+            "expect": 1
+          },
+          {
+            "answer": "Pull the block and see how hard it is.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -774,7 +1289,162 @@
         "Level 2 (3 to 4 marks): correct calculation or a good explanation of the energy transfer, with some links.",
         "Level 1 (1 to 2 marks): simple statements, e.g. brakes get hot, or a partly correct calculation."
       ],
-      "explanation": "Braking is work done by friction. W = F s = 210 000 J, which is the energy transferred from the car's kinetic store to the thermal store of the brakes and then the surroundings."
+      "explanation": "Braking is work done by friction. W = F s = 210 000 J, which is the energy transferred from the car's kinetic store to the thermal store of the brakes and then the surroundings.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The brakes apply a frictional force opposing the motion",
+            "hint": "What kind of force do the brakes apply?",
+            "any": [
+              [
+                "friction*"
+              ]
+            ]
+          },
+          {
+            "text": "The force acts over a distance, so work is done (by friction / against the car's motion)",
+            "hint": "Use the idea of work done.",
+            "any": [
+              [
+                "work",
+                "done|do|does"
+              ]
+            ]
+          },
+          {
+            "text": "W = F s = 6000 × 35 = 210 000 J (210 kJ)",
+            "hint": "Calculate the work done by the brakes, with a unit.",
+            "any": [
+              [
+                "210 000|210000|210,000|210 kj|210kj|2.1 times 10⁵|2.1 x 10⁵|2.1 x 10^5|2.1 times 10 5"
+              ]
+            ]
+          },
+          {
+            "text": "Energy is transferred from the kinetic energy store of the car",
+            "hint": "Which energy store decreases?",
+            "any": [
+              [
+                "kinetic|ke|movement|motion",
+                "store|energy"
+              ]
+            ],
+            "reject": [
+              [
+                "to the kinetic|into kinetic|kinetic energy increas*|gain* kinetic"
+              ]
+            ]
+          },
+          {
+            "text": "The kinetic energy store decreases to zero as the car stops",
+            "hint": "What happens to the kinetic store by the end?",
+            "any": [
+              [
+                "kinetic|ke",
+                "zero|0|decreas*|falls|reduc*|less|nothing"
+              ]
+            ]
+          },
+          {
+            "text": "Energy is transferred to the thermal energy store of the brakes (pads and discs), raising their temperature",
+            "hint": "Which energy store increases?",
+            "any": [
+              [
+                "thermal|heat*|internal",
+                "brake*|pads|disc*|temperature"
+              ]
+            ],
+            "reject": [
+              [
+                "heat is made|heat is created|energy is made|energy is created|creates heat|creates energy|produces energy"
+              ]
+            ]
+          },
+          {
+            "text": "Energy is then dissipated to the thermal store of the surroundings (air), and a little by sound",
+            "hint": "Where does the energy go in the end?",
+            "any": [
+              [
+                "surroundings|air|environment|sound"
+              ],
+              [
+                "dissipat*"
+              ]
+            ]
+          },
+          {
+            "text": "The work done equals the energy transferred, so about 210 kJ is transferred from the kinetic store",
+            "hint": "Link the work done to the energy transferred.",
+            "any": [
+              [
+                "work done|work",
+                "equal*|same|=",
+                "energy|kinetic"
+              ],
+              [
+                "210",
+                "kinetic|transferred"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The brakes apply a frictional force opposing the motion of the car. This force acts over a distance, so work is done. W = F s = 6000 × 35 = 210 000 J (210 kJ). Energy is transferred from the kinetic energy store of the car, which decreases to zero as the car stops. The energy is transferred to the thermal energy store of the brake pads and discs, raising their temperature. The energy is then dissipated to the thermal store of the surroundings, and a little by sound. The work done equals the energy transferred, so about 210 kJ is transferred from the kinetic store.",
+        "tests": [
+          {
+            "answer": "The brakes apply a frictional force opposing the motion of the car. This force acts over a distance, so work is done. W = F s = 6000 × 35 = 210 000 J (210 kJ). Energy is transferred from the kinetic energy store of the car, which decreases to zero as the car stops. The energy is transferred to the thermal energy store of the brake pads and discs, raising their temperature. The energy is then dissipated to the thermal store of the surroundings, and a little by sound. The work done equals the energy transferred, so about 210 kJ is transferred from the kinetic store.",
+            "expect": 6
+          },
+          {
+            "answer": "W = 6000 × 35 = 210 000 J. Kinetic energy is transferred to thermal energy in the brakes.",
+            "expect": 3
+          },
+          {
+            "answer": "The brakes get hot.",
+            "expect": 0
+          },
+          {
+            "answer": "W = 6000 × 35 = 210 000 J",
+            "expect": 1
+          }
+        ]
+      }
     }
   ]
 }

@@ -521,7 +521,54 @@
         "1 mark: plants are grown on land containing copper (low-grade ore) and absorb copper compounds",
         "1 mark: plants are harvested and burned; the ash contains copper compounds"
       ],
-      "explanation": "Plants concentrate the metal compounds; burning removes the organic material to leave ash."
+      "explanation": "Plants concentrate the metal compounds; burning removes the organic material to leave ash.",
+      "rubric": {
+        "points": [
+          {
+            "text": "plants are grown on land containing copper (low-grade ore) and absorb copper compounds",
+            "hint": "Say what the plants take in as they grow.",
+            "any": [
+              [
+                "absorb*|take* up|taken up|accumulat*|draw* up",
+                "copper|metal*"
+              ]
+            ]
+          },
+          {
+            "text": "plants are harvested and burned; the ash contains copper compounds",
+            "hint": "What is done to the plants afterwards, and what is left?",
+            "any": [
+              [
+                "burn*|combust*|incinerat*",
+                "ash"
+              ],
+              [
+                "ash",
+                "copper|metal compound*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Plants are grown on land that contains low-grade copper ore, and they absorb copper compounds through their roots. The plants are then harvested and burned, and the ash contains the copper compounds.",
+        "tests": [
+          {
+            "answer": "Plants are grown on land that contains low-grade copper ore, and they absorb copper compounds through their roots. The plants are then harvested and burned, and the ash contains the copper compounds.",
+            "expect": 2
+          },
+          {
+            "answer": "Plants absorb copper.",
+            "expect": 1
+          },
+          {
+            "answer": "The plants are burned.",
+            "expect": 0
+          },
+          {
+            "answer": "Bacteria produce a leachate solution.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-alternative-metal-extraction-q16",
@@ -538,7 +585,45 @@
       "markScheme": [
         "1 mark: an ore containing only a small percentage (amount) of metal"
       ],
-      "explanation": "Low-grade ores contain little metal compared with the mass of rock."
+      "explanation": "Low-grade ores contain little metal compared with the mass of rock.",
+      "rubric": {
+        "points": [
+          {
+            "text": "an ore containing only a small percentage (amount) of metal",
+            "hint": "Say how much metal the ore contains.",
+            "any": [
+              [
+                "small percentage|low percentage|small amount|low concentration|small proportion|low proportion|little|tiny amount|very little|low amount|small quantity|low quantity|small mass|low level|small fraction",
+                "metal*|copper"
+              ],
+              [
+                "metal*|copper",
+                "percentage|proportion|concentration|content",
+                "low|small|tiny"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "An ore that contains only a small percentage of metal.",
+        "tests": [
+          {
+            "answer": "An ore that contains only a small percentage of metal.",
+            "expect": 1
+          },
+          {
+            "answer": "It has a low concentration of copper",
+            "expect": 1
+          },
+          {
+            "answer": "A low quality ore.",
+            "expect": 0
+          },
+          {
+            "answer": "An ore that is cheap.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-alternative-metal-extraction-q17",
@@ -553,7 +638,35 @@
       "markScheme": [
         "1 mark: leachate"
       ],
-      "explanation": "The leachate contains metal compounds released by the bacteria."
+      "explanation": "The leachate contains metal compounds released by the bacteria.",
+      "rubric": {
+        "points": [
+          {
+            "text": "leachate",
+            "hint": "Give the specific name of the solution.",
+            "any": [
+              [
+                "leachate"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Leachate.",
+        "tests": [
+          {
+            "answer": "Leachate",
+            "expect": 1
+          },
+          {
+            "answer": "A leachate solution containing copper compounds",
+            "expect": 1
+          },
+          {
+            "answer": "Copper sulfate solution",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-alternative-metal-extraction-q18",
@@ -574,7 +687,71 @@
         "1 mark: iron is more reactive than copper",
         "1 mark: so iron displaces copper from the solution (copper metal forms)"
       ],
-      "explanation": "A more reactive metal displaces a less reactive metal from its compounds."
+      "explanation": "A more reactive metal displaces a less reactive metal from its compounds.",
+      "rubric": {
+        "points": [
+          {
+            "text": "iron is more reactive than copper",
+            "hint": "Compare the reactivity of the two metals.",
+            "any": [
+              {
+                "terms": [
+                  "iron|fe",
+                  "more reactive|higher in the reactivity series|higher up the reactivity series|above copper"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "copper|cu",
+                  "less reactive|lower in the reactivity series|below iron",
+                  "iron|fe"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "copper is more reactive|iron is less reactive|cu is more reactive"
+              ]
+            ]
+          },
+          {
+            "text": "so iron displaces copper from the solution (copper metal forms)",
+            "hint": "Name the type of reaction and what happens to the copper.",
+            "any": [
+              [
+                "displac*",
+                "copper|cu|it"
+              ]
+            ],
+            "reject": [
+              [
+                "copper displaces iron|copper displaces the iron|copper is more reactive|iron is less reactive"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Iron is more reactive than copper, so iron displaces copper from the copper sulfate solution and copper metal forms.",
+        "tests": [
+          {
+            "answer": "Iron is more reactive than copper, so iron displaces copper from the copper sulfate solution and copper metal forms.",
+            "expect": 2
+          },
+          {
+            "answer": "Iron is more reactive than copper.",
+            "expect": 1
+          },
+          {
+            "answer": "Copper is more reactive than iron so it displaces it.",
+            "expect": 0
+          },
+          {
+            "answer": "The iron goes brown.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-alternative-metal-extraction-q19",
@@ -594,7 +771,80 @@
       "markScheme": [
         "1 mark each for any two: slow (plants take time to grow) / needs large areas of land / depends on growing conditions / the ash still needs further processing"
       ],
-      "explanation": "Plants take a long time to grow and absorb metal compounds, and only a small mass of metal is produced per area."
+      "explanation": "Plants take a long time to grow and absorb metal compounds, and only a small mass of metal is produced per area.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "slow (plants take time to grow)",
+            "hint": "Think about how long the process takes.",
+            "any": [
+              [
+                "slow*|long time|years|takes time|take time|time consuming|time-consuming|ages|months"
+              ]
+            ]
+          },
+          {
+            "text": "needs large areas of land",
+            "hint": "Think about the space needed.",
+            "any": [
+              [
+                "land|space|area*|field*"
+              ]
+            ]
+          },
+          {
+            "text": "depends on growing conditions",
+            "hint": "Think about what plants need to grow.",
+            "any": [
+              [
+                "weather|climate|growing condition*|condition*|season*|drought|pest*|disease*"
+              ]
+            ]
+          },
+          {
+            "text": "the ash still needs further processing",
+            "hint": "Think about what still has to be done to the product.",
+            "any": [
+              [
+                "ash",
+                "process*|further|electrolys*|displac*|treat*|refin*|extract*"
+              ],
+              [
+                "further process*|more process*|still need* process*|extra process*|needs processing"
+              ]
+            ]
+          },
+          {
+            "text": "low yield of metal",
+            "hint": "Think about how much metal is produced.",
+            "any": [
+              [
+                "small amount*|small mass|low yield|little copper|small yield|low amount|small quantit*|little metal"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It is slow because plants take a long time to grow. It needs large areas of land.",
+        "tests": [
+          {
+            "answer": "It is slow because plants take a long time to grow. It needs large areas of land.",
+            "expect": 2
+          },
+          {
+            "answer": "slow, depends on the weather",
+            "expect": 2
+          },
+          {
+            "answer": "It is expensive, it is slow",
+            "expect": 1
+          },
+          {
+            "answer": "It is bad for the environment and expensive.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-alternative-metal-extraction-q20",
@@ -614,7 +864,62 @@
         "1 mark: correct species (Cu²⁺, e⁻, Cu)",
         "1 mark: balanced with 2e⁻"
       ],
-      "explanation": "Each copper ion gains two electrons to form a copper atom, which is reduction."
+      "explanation": "Each copper ion gains two electrons to form a copper atom, which is reduction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "correct species (Cu²⁺, e⁻, Cu)",
+            "hint": "Which ion, particles and product are involved at the negative electrode?",
+            "any": [
+              {
+                "terms": [
+                  "cu²⁺|cu2+|cu 2+|cu+2|cu⁺²",
+                  "2e⁻|2e-|2 e⁻|2 e-|e⁻|e-|electron*",
+                  "cu|copper"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "balanced with 2e⁻",
+            "hint": "Check how many electrons each copper ion needs.",
+            "any": [
+              {
+                "terms": [
+                  "cu²⁺|cu2+|cu 2+|cu+2|cu⁺²",
+                  "2e⁻|2e-|2 e⁻|2 e-|2 electron*|two electron*",
+                  "cu|copper"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Cu²⁺ + 2e⁻ → Cu",
+        "tests": [
+          {
+            "answer": "Cu²⁺ + 2e⁻ → Cu",
+            "expect": 2
+          },
+          {
+            "answer": "Cu2+ + 2e- -> Cu",
+            "expect": 2
+          },
+          {
+            "answer": "Cu²⁺ + e⁻ → Cu",
+            "expect": 1
+          },
+          {
+            "answer": "Cu → Cu²⁺ + 2e⁻",
+            "expect": 0
+          },
+          {
+            "answer": "Copper is formed.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-alternative-metal-extraction-q21",
@@ -636,7 +941,77 @@
         "1 mark: this would use lots of energy and be uneconomic / produce large amounts of waste",
         "1 mark: bioleaching extracts the copper in place without moving the rock (so it is cheaper and less damaging)"
       ],
-      "explanation": "Biological methods make low-grade sources economic by avoiding large-scale earth moving."
+      "explanation": "Biological methods make low-grade sources economic by avoiding large-scale earth moving.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the copper content is very low, so traditional methods would need huge masses of rock to be dug, moved and processed",
+            "hint": "Think about how much rock would have to be handled for so little copper.",
+            "any": [
+              [
+                "huge|large|lot*|massive|great|vast|tonnes|amount*|quantit*",
+                "rock|ore|waste|material|earth|soil",
+                "dug|dig*|mov*|process*|mine|mined|transport*|extract*|smelt*|heat*|crush*"
+              ]
+            ]
+          },
+          {
+            "text": "this would use lots of energy and be uneconomic / produce large amounts of waste",
+            "hint": "What would the cost, energy use or waste be like?",
+            "any": [
+              [
+                "energy|fuel|electricity",
+                "lot*|large|huge|much|more|high|too|wasted|expensive"
+              ],
+              [
+                "uneconomic*|not economic*|not worth|too expensive|not profitable|unprofitable|costly|expensive|cost* more|cost* too much|more expensive"
+              ],
+              [
+                "waste",
+                "large|lot*|huge|much|produce*|creat*|more"
+              ]
+            ]
+          },
+          {
+            "text": "bioleaching extracts the copper in place without moving the rock (so it is cheaper and less damaging)",
+            "hint": "Say what bioleaching avoids, or why it is cheaper.",
+            "any": [
+              [
+                "bioleach*|bacteri*|it",
+                "without|no need|not need*|doesnt need|does not need|dont need|avoid*|no|not have",
+                "dig*|dug|mov*|transport*|excavat*|mining|mined|crush*|smelt*|heat*"
+              ],
+              [
+                "bioleach*|bacteri*",
+                "in place|in situ|on site|where it is|directly from|from the heap*|from the waste"
+              ],
+              [
+                "bioleach*|bacteri*",
+                "less energy|cheaper|less damag*|lower cost|less expensive|less disruptive|economic*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The heaps contain only 0.1% copper, so traditional mining would need huge masses of rock to be dug up, moved and smelted to get a small amount of copper. This would use a lot of energy and would be uneconomic, and it would produce large amounts of waste. Bioleaching extracts the copper from the heaps in place without digging up or moving the rock, so it is cheaper and does less damage.",
+        "tests": [
+          {
+            "answer": "The heaps contain only 0.1% copper, so traditional mining would need huge masses of rock to be dug up, moved and smelted to get a small amount of copper. This would use a lot of energy and would be uneconomic, and it would produce large amounts of waste. Bioleaching extracts the copper from the heaps in place without digging up or moving the rock, so it is cheaper and does less damage.",
+            "expect": 3
+          },
+          {
+            "answer": "Bioleaching is cheaper.",
+            "expect": 1
+          },
+          {
+            "answer": "Traditional mining would need huge amounts of rock to be dug up and would be too expensive.",
+            "expect": 2
+          },
+          {
+            "answer": "Bioleaching is better for the environment.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-alternative-metal-extraction-q22",
@@ -658,7 +1033,58 @@
         "1 mark: risk: leachate (toxic or acidic solution) may leak into soil or rivers and pollute them",
         "1 mark: reduce: line or contain the heap / collect and treat all the solution"
       ],
-      "explanation": "The solutions contain dissolved metal compounds and acids that could harm living organisms."
+      "explanation": "The solutions contain dissolved metal compounds and acids that could harm living organisms.",
+      "rubric": {
+        "points": [
+          {
+            "text": "risk: leachate (toxic or acidic solution) may leak into soil or rivers and pollute them",
+            "hint": "What could the solution do to the surroundings?",
+            "any": [
+              [
+                "leachate|solution|acid*|toxic|chemical*|metal*|liquid|poison*",
+                "soil|river*|water*|ground|stream*|lake*|environment|habitat*|wildlife|organism*|plants|animals"
+              ],
+              [
+                "pollut*|contaminat*",
+                "water*|river*|soil|ground|land|stream*"
+              ]
+            ]
+          },
+          {
+            "text": "reduce: line or contain the heap / collect and treat all the solution",
+            "hint": "How could the solution be stopped from escaping?",
+            "any": [
+              [
+                "line|lining|liner|seal*|cover*|plastic sheet*|impermeable|membrane|clay layer",
+                "heap|ground|base|bottom|site|area|tank|pond|pit"
+              ],
+              [
+                "contain the|containment|contained|enclose*|bund*",
+                "leachate|solution|heap|liquid|it"
+              ],
+              [
+                "collect*|treat*|neutralis*|neutraliz*|recycl*|monitor*|capture*",
+                "leachate|solution|liquid|acid|it|water|runoff"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The toxic, acidic leachate could leak into the soil and rivers and pollute them. To reduce this, the heap can be lined with an impermeable plastic sheet and all the leachate collected and treated.",
+        "tests": [
+          {
+            "answer": "The toxic, acidic leachate could leak into the soil and rivers and pollute them. To reduce this, the heap can be lined with an impermeable plastic sheet and all the leachate collected and treated.",
+            "expect": 2
+          },
+          {
+            "answer": "The leachate could pollute rivers.",
+            "expect": 1
+          },
+          {
+            "answer": "It is bad. Stop doing it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-alternative-metal-extraction-q23",
@@ -673,7 +1099,202 @@
         "Level 2 (3 to 4 marks): both methods described with some advantages or disadvantages and some reference to processing.",
         "Level 1 (1 to 2 marks): simple statements about one method."
       ],
-      "explanation": "Strong answers link each advantage to low-grade ore and include the final step of processing to copper metal."
+      "explanation": "Strong answers link each advantage to low-grade ore and include the final step of processing to copper metal.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Phytomining: plants absorb copper compounds",
+            "hint": "Describe what the plants do in phytomining.",
+            "any": [
+              [
+                "plant*",
+                "absorb*|take* up|taken up|accumulat*"
+              ]
+            ]
+          },
+          {
+            "text": "Plants are harvested and burned; the ash contains copper compounds",
+            "hint": "Say what happens to the plants and what is left.",
+            "any": [
+              [
+                "burn*|combust*",
+                "ash"
+              ]
+            ]
+          },
+          {
+            "text": "Bioleaching: bacteria produce a leachate containing copper compounds",
+            "hint": "Describe what the bacteria do in bioleaching.",
+            "any": [
+              [
+                "bacteri*",
+                "leachate|solution|dissolv*|releas*|extract*"
+              ]
+            ]
+          },
+          {
+            "text": "Advantage: can use low-grade ores and waste, avoiding digging, moving and disposing of large amounts of rock",
+            "hint": "Why are these methods suited to low-grade ore?",
+            "any": [
+              [
+                "low grade|low-grade|waste heap*|mine waste|contaminated land|low concentration|small percentage"
+              ],
+              [
+                "avoid*|without|no need|less|not need*|dont need|doesnt need|no",
+                "dig*|dug|mov*|rock|excavat*"
+              ]
+            ]
+          },
+          {
+            "text": "Advantage: less energy, less damage to the landscape, conserves high-grade ores, can clean contaminated land",
+            "hint": "Give an environmental or economic advantage over traditional mining.",
+            "any": [
+              [
+                "less energy|less damag*|landscape|scar*|cheaper|conserv*|high grade ore*|high-grade ore*|less pollution|less carbon dioxide|fewer emissions|less disruption|less noise|less dust|clean* up|lower cost|less waste"
+              ]
+            ]
+          },
+          {
+            "text": "Disadvantage: both are slow; phytomining needs a large land area; leachate may be toxic; products need further processing",
+            "hint": "Give a disadvantage of these methods.",
+            "any": [
+              [
+                "slow*|long time|takes years|many years|large area*|lot of land|large amount* of land|lots of land|much land|toxic|harmful|further process*|still need* process*|more process*|extra process*"
+              ]
+            ]
+          },
+          {
+            "text": "Obtaining copper: displacement with scrap iron (iron more reactive) or electrolysis with copper deposited at the negative electrode",
+            "hint": "Describe how copper metal is obtained from the copper compounds.",
+            "any": [
+              [
+                "iron|fe",
+                "displac*|more reactive"
+              ],
+              [
+                "electrolys*",
+                "copper|cu|cathode|negative"
+              ],
+              {
+                "terms": [
+                  "cu²⁺|cu2+|cu 2+|cu+2|cu⁺²",
+                  "2e⁻|2e-|electron*",
+                  "cu"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Detail of processing: ash dissolved in acid to form a copper compound solution; Fe + CuSO₄ → FeSO₄ + Cu or Cu²⁺ + 2e⁻ → Cu",
+            "hint": "Add detail: how is the ash turned into a solution, or what is the equation?",
+            "any": [
+              [
+                "ash",
+                "acid|dissolv*"
+              ],
+              {
+                "terms": [
+                  "fe",
+                  "cuso₄|cuso4",
+                  "feso₄|feso4",
+                  "cu"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "cu²⁺|cu2+|cu 2+|cu+2|cu⁺²",
+                  "2e⁻|2e-",
+                  "cu"
+                ],
+                "ordered": true
+              },
+              [
+                "negative electrode|cathode",
+                "copper|cu"
+              ]
+            ]
+          },
+          {
+            "text": "Conclusion weighing slowness against environmental and economic benefits",
+            "hint": "Finish with a justified judgement.",
+            "any": [
+              [
+                "overall|conclu*|on balance|recommend*|outweigh*|i think|i would|worth it|worthwhile|should use",
+                "phyto*|bioleach*|benefit*|advantage*|disadvantage*|outweigh*|slow*|low grade|low-grade"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              3,
+              6,
+              7,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 4,
+            "requires": [
+              1,
+              3
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              1,
+              3
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "In phytomining, plants are grown on the low-grade ore and absorb copper compounds through their roots. The plants are harvested and burned, and the ash contains copper compounds. In bioleaching, bacteria produce a leachate solution that contains copper compounds. Both methods can use low-grade ores and waste heaps, so they avoid digging, moving and disposing of huge amounts of rock. This means they use less energy and cause less damage to the landscape than traditional mining, and they conserve high-grade ores. However, both methods are slow, phytomining needs a large area of land and the leachate from bioleaching may be toxic. To get pure copper, the ash is dissolved in acid to make a copper compound solution. Scrap iron can then be added, because iron is more reactive than copper and displaces it: Fe + CuSO₄ → FeSO₄ + Cu. Alternatively the solution can be electrolysed, and copper is deposited at the negative electrode: Cu²⁺ + 2e⁻ → Cu. Overall, I think the company should use these methods because the environmental and economic benefits outweigh the slowness for low-grade ore.",
+        "tests": [
+          {
+            "answer": "In phytomining, plants are grown on the low-grade ore and absorb copper compounds through their roots. The plants are harvested and burned, and the ash contains copper compounds. In bioleaching, bacteria produce a leachate solution that contains copper compounds. Both methods can use low-grade ores and waste heaps, so they avoid digging, moving and disposing of huge amounts of rock. This means they use less energy and cause less damage to the landscape than traditional mining, and they conserve high-grade ores. However, both methods are slow, phytomining needs a large area of land and the leachate from bioleaching may be toxic. To get pure copper, the ash is dissolved in acid to make a copper compound solution. Scrap iron can then be added, because iron is more reactive than copper and displaces it: Fe + CuSO₄ → FeSO₄ + Cu. Alternatively the solution can be electrolysed, and copper is deposited at the negative electrode: Cu²⁺ + 2e⁻ → Cu. Overall, I think the company should use these methods because the environmental and economic benefits outweigh the slowness for low-grade ore.",
+            "expect": 6
+          },
+          {
+            "answer": "Phytomining uses plants that absorb copper compounds. Bioleaching uses bacteria to make a leachate. They are slow but use less energy.",
+            "expect": 3
+          },
+          {
+            "answer": "Phytomining uses plants that absorb copper.",
+            "expect": 1
+          },
+          {
+            "answer": "Mining is bad for the environment so they should use new methods.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-alternative-metal-extraction-q24",
@@ -687,7 +1308,111 @@
         "Level 2 (3 to 4 marks): at least one similarity and at least two differences clearly stated.",
         "Level 1 (1 to 2 marks): describes one or both methods without clear comparison."
       ],
-      "explanation": "A comparison needs both similarities and differences, not two separate descriptions."
+      "explanation": "A comparison needs both similarities and differences, not two separate descriptions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Similarity: both are biological, used for low-grade ores, avoid moving large amounts of rock, are slow and produce copper compounds needing further processing",
+            "hint": "Give something the two methods have in common.",
+            "any": [
+              [
+                "both|similar*|in common|each",
+                "biolog*|living|organism*|low grade|low-grade|slow*|rock|dig*|compound*|process*|waste|energy|long time"
+              ]
+            ]
+          },
+          {
+            "text": "Difference: phytomining uses plants, bioleaching uses bacteria",
+            "hint": "Compare the living things each method uses.",
+            "any": [
+              [
+                "plant*",
+                "bacteri*"
+              ]
+            ]
+          },
+          {
+            "text": "Difference: phytomining produces ash, bioleaching produces a leachate solution",
+            "hint": "Compare the products of each method.",
+            "any": [
+              [
+                "ash",
+                "leachate|solution"
+              ]
+            ]
+          },
+          {
+            "text": "Difference: phytomining needs harvesting and burning (releases carbon dioxide)",
+            "hint": "What extra steps does one method need?",
+            "any": [
+              [
+                "burn*",
+                "carbon dioxide|co2|co₂|emission*|smoke|greenhouse"
+              ],
+              [
+                "bacteri*|bioleach*",
+                "no|not|doesnt|dont|without",
+                "burn*|harvest*"
+              ]
+            ]
+          },
+          {
+            "text": "Difference: the bioleaching solution may be toxic",
+            "hint": "Which method has a harmful product?",
+            "any": [
+              [
+                "leachate|solution|bioleach*",
+                "toxic|harmful|poison*|pollut*|acid*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Both methods are biological, both are used for low-grade ores and both are slow, and both produce copper compounds that need further processing. Phytomining uses plants, whereas bioleaching uses bacteria. Phytomining produces ash, whereas bioleaching produces a leachate solution. Phytomining needs the plants to be harvested and burned, which releases carbon dioxide, but the leachate from bioleaching may be toxic.",
+        "tests": [
+          {
+            "answer": "Both methods are biological, both are used for low-grade ores and both are slow, and both produce copper compounds that need further processing. Phytomining uses plants, whereas bioleaching uses bacteria. Phytomining produces ash, whereas bioleaching produces a leachate solution. Phytomining needs the plants to be harvested and burned, which releases carbon dioxide, but the leachate from bioleaching may be toxic.",
+            "expect": 4
+          },
+          {
+            "answer": "Phytomining uses plants whereas bioleaching uses bacteria. Phytomining makes ash but bioleaching makes a leachate.",
+            "expect": 2
+          },
+          {
+            "answer": "They both use living things. Phytomining uses plants whereas bioleaching uses bacteria. Phytomining makes ash but bioleaching makes a leachate.",
+            "expect": 3
+          },
+          {
+            "answer": "They are both ways of getting metals.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-alternative-metal-extraction-q25",
@@ -724,7 +1449,39 @@
       "markScheme": [
         "1 mark: it is cheaper / makes use of waste iron / conserves iron ore"
       ],
-      "explanation": "Scrap iron is a cheap waste material, so using it saves money and resources."
+      "explanation": "Scrap iron is a cheap waste material, so using it saves money and resources.",
+      "rubric": {
+        "firstN": 1,
+        "points": [
+          {
+            "text": "it is cheaper / makes use of waste iron / conserves iron ore",
+            "hint": "Think about cost or resources.",
+            "any": [
+              [
+                "cheap*|less expensive|lower cost|cost* less|save* money|cost-effective|cost effective|inexpensive"
+              ],
+              [
+                "waste|reuse*|re-use*|recycl*|landfill|conserv*|iron ore|less mining|resource*|sustainab*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Scrap iron is cheaper, and using it recycles waste iron and conserves iron ore.",
+        "tests": [
+          {
+            "answer": "It is cheaper.",
+            "expect": 1
+          },
+          {
+            "answer": "It recycles waste iron.",
+            "expect": 1
+          },
+          {
+            "answer": "It is more reactive.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-alternative-metal-extraction-q27",

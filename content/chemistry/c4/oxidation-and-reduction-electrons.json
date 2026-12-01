@@ -482,7 +482,66 @@
         "1 mark: Oxidation Is Loss (of electrons)",
         "1 mark: Reduction Is Gain (of electrons)"
       ],
-      "explanation": "OIL RIG refers to electrons: oxidation is loss of electrons and reduction is gain of electrons."
+      "explanation": "OIL RIG refers to electrons: oxidation is loss of electrons and reduction is gain of electrons.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Oxidation Is Loss (of electrons)",
+            "hint": "What does the O-I-L part stand for?",
+            "any": [
+              {
+                "terms": [
+                  "oxidation",
+                  "loss|lose*|lost"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "oxidation is gain|oxidation is the gain|oxidation is gaining"
+              ]
+            ]
+          },
+          {
+            "text": "Reduction Is Gain (of electrons)",
+            "hint": "What does the R-I-G part stand for?",
+            "any": [
+              {
+                "terms": [
+                  "reduction",
+                  "gain*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "reduction is loss|reduction is the loss|reduction is losing"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Oxidation Is Loss of electrons, Reduction Is Gain of electrons.",
+        "tests": [
+          {
+            "answer": "Oxidation is loss, reduction is gain (of electrons)",
+            "expect": 2
+          },
+          {
+            "answer": "Oxidation is loss of electrons",
+            "expect": 1
+          },
+          {
+            "answer": "Oxidation is gain, reduction is loss",
+            "expect": 0
+          },
+          {
+            "answer": "Oil is a fuel",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-oxidation-and-reduction-electrons-q16",
@@ -498,7 +557,52 @@
       "markScheme": [
         "1 mark: Zn → Zn²⁺ + 2e⁻"
       ],
-      "explanation": "The atom loses two electrons, which are written as a product. Charge: 0 on the left, 2+ and 2− on the right."
+      "explanation": "The atom loses two electrons, which are written as a product. Charge: 0 on the left, 2+ and 2− on the right.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Zn → Zn²⁺ + 2e⁻",
+            "hint": "Electrons are lost, so which side are they written on?",
+            "any": [
+              {
+                "terms": [
+                  "zn",
+                  "zn2+|zn²⁺|zn 2+",
+                  "2e-|2e⁻|2e|2 e-|2 e⁻|2 electrons|2e−"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "zn",
+                  "- 2e-|- 2e⁻|- 2e|minus 2e-|minus 2 electrons",
+                  "zn2+|zn²⁺|zn 2+"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Zn → Zn²⁺ + 2e⁻",
+        "tests": [
+          {
+            "answer": "Zn → Zn2+ + 2e-",
+            "expect": 1
+          },
+          {
+            "answer": "Zn - 2e⁻ → Zn²⁺",
+            "expect": 1
+          },
+          {
+            "answer": "Zn + 2e⁻ → Zn²⁺",
+            "expect": 0
+          },
+          {
+            "answer": "Zn²⁺ + 2e⁻ → Zn",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-oxidation-and-reduction-electrons-q17",
@@ -515,7 +619,56 @@
         "1 mark: Mg + Zn²⁺ → Mg²⁺ + Zn",
         "1 mark: state symbols (s), (aq), (aq), (s)"
       ],
-      "explanation": "SO₄²⁻ ions are spectators and are removed. Magnesium atoms are oxidised and zinc ions are reduced."
+      "explanation": "SO₄²⁻ ions are spectators and are removed. Magnesium atoms are oxidised and zinc ions are reduced.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Mg + Zn²⁺ → Mg²⁺ + Zn",
+            "hint": "Remove the spectator ions.",
+            "any": [
+              {
+                "terms": [
+                  "mg",
+                  "zn2+|zn²⁺|zn 2+",
+                  "mg2+|mg²⁺|mg 2+",
+                  "zn"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "state symbols (s), (aq), (aq), (s)",
+            "hint": "Add a state symbol after each species.",
+            "any": [
+              {
+                "terms": [
+                  "mg s",
+                  "zn2+ aq|zn²⁺ aq|zn 2+ aq",
+                  "mg2+ aq|mg²⁺ aq|mg 2+ aq",
+                  "zn s"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Mg(s) + Zn²⁺(aq) → Mg²⁺(aq) + Zn(s)",
+        "tests": [
+          {
+            "answer": "Mg(s) + Zn2+(aq) → Mg2+(aq) + Zn(s)",
+            "expect": 2
+          },
+          {
+            "answer": "Mg + Zn²⁺ → Mg²⁺ + Zn",
+            "expect": 1
+          },
+          {
+            "answer": "Mg + ZnSO4 → MgSO4 + Zn",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-oxidation-and-reduction-electrons-q18",
@@ -536,7 +689,51 @@
       "markScheme": [
         "1 mark: they are spectator ions / they are unchanged in the reaction (present in solution before and after)"
       ],
-      "explanation": "Ionic equations only show species that change. The sulfate ions are in solution at the start and at the end."
+      "explanation": "Ionic equations only show species that change. The sulfate ions are in solution at the start and at the end.",
+      "rubric": {
+        "points": [
+          {
+            "text": "they are spectator ions / they are unchanged in the reaction (present in solution before and after)",
+            "hint": "What happens to the sulfate ions during the reaction?",
+            "any": [
+              [
+                "spectator*"
+              ],
+              [
+                "not|dont|doesnt|never",
+                "change*|react*|take part|involved|participate*|altered"
+              ],
+              [
+                "unchanged|stay the same|remain the same|same at the start and end|same before and after|same on both sides"
+              ]
+            ],
+            "reject": [
+              [
+                "sulfate ions react|sulfate ions are oxidised|sulfate ions are reduced"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "They are spectator ions: they are in solution before and after the reaction and are unchanged.",
+        "tests": [
+          {
+            "answer": "They are spectator ions.",
+            "expect": 1
+          },
+          {
+            "answer": "They are the same on both sides.",
+            "expect": 1
+          },
+          {
+            "answer": "They are too big.",
+            "expect": 0
+          },
+          {
+            "answer": "Sulfate ions react with the iron.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-oxidation-and-reduction-electrons-q19",
@@ -555,7 +752,72 @@
         "1 mark: Fe (iron atoms) is oxidised because it loses (two) electrons",
         "1 mark: Cu²⁺ (copper ions) is reduced because it gains (two) electrons"
       ],
-      "explanation": "Fe → Fe²⁺ + 2e⁻ (oxidation) and Cu²⁺ + 2e⁻ → Cu (reduction). Naming 'copper' rather than 'copper ions' for the reduced species would not get the mark."
+      "explanation": "Fe → Fe²⁺ + 2e⁻ (oxidation) and Cu²⁺ + 2e⁻ → Cu (reduction). Naming 'copper' rather than 'copper ions' for the reduced species would not get the mark.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Fe (iron atoms) is oxidised because it loses (two) electrons",
+            "hint": "What happens to the electrons of the iron atoms?",
+            "any": [
+              [
+                "iron|fe",
+                "oxidi*",
+                "lose*|lost|loss|give* up|give* away"
+              ],
+              [
+                "iron|fe",
+                "lose*|lost|give* up|give* away|donat*",
+                "electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "iron is reduced|iron atoms are reduced|iron gains electron*|iron atoms gain electron*|fe is reduced"
+              ]
+            ]
+          },
+          {
+            "text": "Cu²⁺ (copper ions) is reduced because it gains (two) electrons",
+            "hint": "Name the reduced species precisely and say what happens to its electrons.",
+            "any": [
+              [
+                "copper ion*|copper ii ion*|cu2+|cu²⁺|cu 2+",
+                "reduc*",
+                "gain*|accept*|receive*"
+              ],
+              [
+                "copper ion*|copper ii ion*|cu2+|cu²⁺|cu 2+",
+                "gain*|accept*|receive*",
+                "electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "copper ions are oxidised|copper ions lose|cu2+ is oxidised|cu²⁺ is oxidised"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Iron atoms (Fe) are oxidised because they lose two electrons. Copper ions (Cu²⁺) are reduced because they gain two electrons.",
+        "tests": [
+          {
+            "answer": "Fe is oxidised because it loses electrons. Cu²⁺ is reduced because it gains electrons.",
+            "expect": 2
+          },
+          {
+            "answer": "Iron loses electrons. Copper is reduced because it gains electrons.",
+            "expect": 1
+          },
+          {
+            "answer": "Iron is reduced and copper ions are oxidised.",
+            "expect": 0
+          },
+          {
+            "answer": "Copper is displaced.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-oxidation-and-reduction-electrons-q20",
@@ -576,7 +838,66 @@
         "1 mark: the (more reactive) metal atoms lose electrons / are oxidised",
         "1 mark: the ions of the less reactive metal gain electrons / are reduced (so oxidation and reduction happen together)"
       ],
-      "explanation": "Electrons are transferred from the more reactive metal to the ions of the less reactive metal. One loses, one gains, so both oxidation and reduction occur."
+      "explanation": "Electrons are transferred from the more reactive metal to the ions of the less reactive metal. One loses, one gains, so both oxidation and reduction occur.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the (more reactive) metal atoms lose electrons / are oxidised",
+            "hint": "What happens to the atoms of the more reactive metal?",
+            "any": [
+              {
+                "terms": [
+                  "more reactive|metal atom*|metal|atom*",
+                  "lose* electron*|lost electron*|oxidi*|give* electron*|give* away electron*|donat*|lose 2|lose two|loses"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "metal ions lose|less reactive metal loses|less reactive metal is oxidised|ions are oxidised"
+              ]
+            ]
+          },
+          {
+            "text": "the ions of the less reactive metal gain electrons / are reduced (so oxidation and reduction happen together)",
+            "hint": "What happens to the ions of the less reactive metal?",
+            "any": [
+              {
+                "terms": [
+                  "ion*",
+                  "gain*|reduc*|accept*|receive*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "metal atoms gain|more reactive metal gains|more reactive metal is reduced|ions lose electrons|ions are oxidised"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The more reactive metal atoms lose electrons, so they are oxidised. The ions of the less reactive metal gain electrons, so they are reduced. Oxidation and reduction happen together, so it is a redox reaction.",
+        "tests": [
+          {
+            "answer": "The more reactive metal loses electrons and the metal ions gain electrons.",
+            "expect": 2
+          },
+          {
+            "answer": "The metal is oxidised.",
+            "expect": 1
+          },
+          {
+            "answer": "Because a more reactive metal displaces a less reactive one.",
+            "expect": 0
+          },
+          {
+            "answer": "The metal ions lose electrons and the metal atoms gain electrons.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-oxidation-and-reduction-electrons-q21",
@@ -593,7 +914,56 @@
         "1 mark: correct species Zn + Ag⁺ → Zn²⁺ + Ag",
         "1 mark: balanced with 2Ag⁺ and 2Ag and correct state symbols"
       ],
-      "explanation": "Nitrate ions are spectators. Zinc loses 2 electrons but each Ag⁺ gains only 1, so two silver ions are needed. Charge: 2+ on each side."
+      "explanation": "Nitrate ions are spectators. Zinc loses 2 electrons but each Ag⁺ gains only 1, so two silver ions are needed. Charge: 2+ on each side.",
+      "rubric": {
+        "points": [
+          {
+            "text": "correct species Zn + Ag⁺ → Zn²⁺ + Ag",
+            "hint": "Remove the spectator nitrate ions.",
+            "any": [
+              {
+                "terms": [
+                  "zn",
+                  "ag+|ag⁺|2ag+|2 ag+|2ag⁺|2 ag⁺",
+                  "zn2+|zn²⁺|zn 2+",
+                  "ag|2ag|2 ag"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "balanced with 2Ag⁺ and 2Ag and correct state symbols",
+            "hint": "Balance the charge, then add state symbols.",
+            "any": [
+              {
+                "terms": [
+                  "zn s",
+                  "2ag+ aq|2 ag+ aq|2ag⁺ aq|2 ag⁺ aq",
+                  "zn2+ aq|zn²⁺ aq|zn 2+ aq",
+                  "2ag s|2 ag s"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Zn(s) + 2Ag⁺(aq) → Zn²⁺(aq) + 2Ag(s)",
+        "tests": [
+          {
+            "answer": "Zn(s) + 2Ag+(aq) → Zn2+(aq) + 2Ag(s)",
+            "expect": 2
+          },
+          {
+            "answer": "Zn + Ag⁺ → Zn²⁺ + Ag",
+            "expect": 1
+          },
+          {
+            "answer": "Zn + 2AgNO3 → Zn(NO3)2 + 2Ag",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-oxidation-and-reduction-electrons-q22",
@@ -609,7 +979,44 @@
       "markScheme": [
         "1 mark: reduced (it gains electrons)"
       ],
-      "explanation": "Electrons are on the left side, so the Pb²⁺ ion gains them. Gain of electrons is reduction."
+      "explanation": "Electrons are on the left side, so the Pb²⁺ ion gains them. Gain of electrons is reduction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "reduced (it gains electrons)",
+            "hint": "Which side are the electrons on?",
+            "any": [
+              [
+                "reduc*"
+              ]
+            ],
+            "reject": [
+              [
+                "oxidis*|oxidation"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Reduced, because the lead ion gains electrons.",
+        "tests": [
+          {
+            "answer": "reduced",
+            "expect": 1
+          },
+          {
+            "answer": "Reduction because it gains electrons",
+            "expect": 1
+          },
+          {
+            "answer": "oxidised",
+            "expect": 0
+          },
+          {
+            "answer": "oxidised because it gains electrons",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-oxidation-and-reduction-electrons-q23",
@@ -627,7 +1034,216 @@
         "Level 2 (3 to 4 marks): displacement explained with a correct equation and correct identification of oxidation and reduction, with some errors or omissions in the ionic or half equations.",
         "Level 1 (1 to 2 marks): simple statements, for example magnesium is more reactive than copper, or copper is formed, with little correct use of electrons."
       ],
-      "explanation": "The colour change and brown solid are explained by Cu²⁺ ions becoming copper atoms. The electron transfer is from Mg atoms to Cu²⁺ ions; sulfate is a spectator."
+      "explanation": "The colour change and brown solid are explained by Cu²⁺ ions becoming copper atoms. The electron transfer is from Mg atoms to Cu²⁺ ions; sulfate is a spectator.",
+      "rubric": {
+        "points": [
+          {
+            "text": "magnesium is more reactive than copper, so it displaces copper",
+            "hint": "Why does a reaction happen?",
+            "any": [
+              {
+                "terms": [
+                  "magnesium|mg",
+                  "more reactive|higher in the reactivity|above copper",
+                  "copper|than"
+                ],
+                "ordered": true
+              },
+              [
+                "displac*"
+              ]
+            ],
+            "reject": [
+              [
+                "copper is more reactive|magnesium is less reactive"
+              ]
+            ]
+          },
+          {
+            "text": "the brown solid is copper",
+            "hint": "Identify the brown solid.",
+            "any": [
+              [
+                "brown solid is copper|solid is copper|copper is formed|copper forms|copper is deposited|copper metal|copper atoms form|copper is produced|brown copper|copper is made|layer of copper|coating of copper|copper is displaced|it is copper"
+              ]
+            ]
+          },
+          {
+            "text": "blue colour fades because Cu²⁺ ions are used up and replaced by colourless Mg²⁺ ions",
+            "hint": "Which ions make the solution blue, and what happens to them?",
+            "any": [
+              [
+                "blue|colour",
+                "copper ion*|copper ii ion*|cu2+|cu²⁺|cu 2+",
+                "used up|removed|decreas*|fewer|less|replac*|react*|turn* into|become|form"
+              ],
+              [
+                "magnesium ion*|mg2+|mg²⁺|mg 2+",
+                "colourless"
+              ]
+            ]
+          },
+          {
+            "text": "Mg(s) + CuSO₄(aq) → MgSO₄(aq) + Cu(s)",
+            "hint": "Write the full equation.",
+            "any": [
+              {
+                "terms": [
+                  "mg",
+                  "cuso4|cuso₄",
+                  "mgso4|mgso₄",
+                  "cu"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "sulfate ions are spectator ions",
+            "hint": "Which ions do not change?",
+            "any": [
+              [
+                "spectator*"
+              ],
+              [
+                "sulfate|sulphate",
+                "not|dont|doesnt|unchanged",
+                "change*|react*|take part|unchanged"
+              ]
+            ]
+          },
+          {
+            "text": "ionic equation Mg(s) + Cu²⁺(aq) → Mg²⁺(aq) + Cu(s)",
+            "hint": "Write the ionic equation.",
+            "any": [
+              {
+                "terms": [
+                  "mg",
+                  "cu2+|cu²⁺|cu 2+",
+                  "mg2+|mg²⁺|mg 2+",
+                  "cu"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Mg → Mg²⁺ + 2e⁻",
+            "hint": "Half equation for magnesium.",
+            "any": [
+              {
+                "terms": [
+                  "mg",
+                  "mg2+|mg²⁺|mg 2+",
+                  "2e-|2e⁻|2e|2 e-|2 e⁻|2 electrons|2e−"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Cu²⁺ + 2e⁻ → Cu",
+            "hint": "Half equation for copper ions.",
+            "any": [
+              {
+                "terms": [
+                  "cu2+|cu²⁺|cu 2+",
+                  "2e-|2e⁻|2e|2 e-|2 e⁻|2 electrons|2e−",
+                  "cu"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "magnesium atoms lose electrons so are oxidised",
+            "hint": "What happens to the magnesium atoms?",
+            "any": [
+              {
+                "terms": [
+                  "magnesium|mg",
+                  "lose*|lost|oxidi*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "magnesium is reduced|magnesium atoms are reduced|magnesium gains electron*|magnesium atoms gain"
+              ]
+            ]
+          },
+          {
+            "text": "copper ions gain electrons so are reduced",
+            "hint": "What happens to the copper ions?",
+            "any": [
+              {
+                "terms": [
+                  "copper ion*|copper ii ion*|cu2+|cu²⁺|cu 2+",
+                  "gain*|reduc*|accept*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "copper ions are oxidised|copper ions lose|cu2+ ions are oxidised"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 8,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "points": 7,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Magnesium is more reactive than copper, so it displaces copper. The brown solid is copper. The blue colour fades because the Cu²⁺ ions that make the solution blue are used up and replaced by colourless Mg²⁺ ions. Mg(s) + CuSO₄(aq) → MgSO₄(aq) + Cu(s). The sulfate ions are spectator ions, so the ionic equation is Mg(s) + Cu²⁺(aq) → Mg²⁺(aq) + Cu(s). The half equations are Mg → Mg²⁺ + 2e⁻ and Cu²⁺ + 2e⁻ → Cu. Magnesium atoms lose electrons so they are oxidised, and copper ions gain electrons so they are reduced.",
+        "tests": [
+          {
+            "answer": "Magnesium is more reactive than copper so it displaces it, and the brown solid is copper. Mg + CuSO₄ → MgSO₄ + Cu. Mg + Cu²⁺ → Mg²⁺ + Cu. Mg → Mg²⁺ + 2e⁻ so magnesium is oxidised. Cu²⁺ + 2e⁻ → Cu so copper ions are reduced.",
+            "expect": 6
+          },
+          {
+            "answer": "Magnesium is more reactive so it displaces copper. Mg + CuSO₄ → MgSO₄ + Cu. Magnesium loses electrons.",
+            "expect": 3
+          },
+          {
+            "answer": "The magnesium goes brown.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-oxidation-and-reduction-electrons-q24",
@@ -657,7 +1273,168 @@
         "Level 2 (3 to 4 marks): both definitions applied correctly with correct half equations and correct identification of species oxidised and reduced.",
         "Level 1 (1 to 2 marks): one definition applied correctly, or oxidised and reduced species identified with little explanation."
       ],
-      "explanation": "The oxide ions (O²⁻) do not change, so in electron terms they are spectators. Electrons pass from Al atoms to Fe³⁺ ions."
+      "explanation": "The oxide ions (O²⁻) do not change, so in electron terms they are spectators. Electrons pass from Al atoms to Fe³⁺ ions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "oxygen definition: aluminium gains oxygen so it is oxidised",
+            "hint": "Apply the oxygen definition to aluminium.",
+            "any": [
+              {
+                "terms": [
+                  "aluminium|al",
+                  "gain*|take*|takes|combin*",
+                  "oxygen"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "aluminium loses oxygen|aluminium is reduced"
+              ]
+            ]
+          },
+          {
+            "text": "iron oxide loses oxygen so it is reduced",
+            "hint": "Apply the oxygen definition to iron oxide.",
+            "any": [
+              [
+                "iron oxide|iron iii oxide|fe2o3|fe₂o₃",
+                "lose*|lost|reduc*"
+              ]
+            ],
+            "reject": [
+              [
+                "iron oxide is oxidised|iron oxide gains oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "Al → Al³⁺ + 3e⁻",
+            "hint": "Half equation for aluminium.",
+            "any": [
+              {
+                "terms": [
+                  "al",
+                  "al3+|al³⁺|al 3+",
+                  "3e-|3e⁻|3e|3 e-|3 e⁻|3 electrons|3e−"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Fe³⁺ + 3e⁻ → Fe",
+            "hint": "Half equation for iron(III) ions.",
+            "any": [
+              {
+                "terms": [
+                  "fe3+|fe³⁺|fe 3+",
+                  "3e-|3e⁻|3e|3 e-|3 e⁻|3 electrons|3e−",
+                  "fe"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "aluminium atoms lose 3 electrons each, so aluminium is oxidised",
+            "hint": "Apply the electron definition to aluminium.",
+            "any": [
+              {
+                "terms": [
+                  "aluminium|al",
+                  "lose*|lost|give* up|give* away",
+                  "electron*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "aluminium gains electron*|aluminium atoms gain"
+              ]
+            ]
+          },
+          {
+            "text": "Fe³⁺ ions gain 3 electrons each, so iron(III) ions are reduced",
+            "hint": "Apply the electron definition to the iron ions.",
+            "any": [
+              {
+                "terms": [
+                  "iron ion*|iron iii ion*|fe3+|fe³⁺|fe 3+",
+                  "gain*|accept*|receive*",
+                  "electron*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "iron ions lose|iron iii ions lose|fe3+ ions lose"
+              ]
+            ]
+          },
+          {
+            "text": "oxide ions are unchanged; both definitions agree; oxidation and reduction happen together, so it is redox",
+            "hint": "Link the two definitions.",
+            "any": [
+              [
+                "oxide ion*|o2-|o²⁻|o 2-",
+                "unchanged|spectator|not change|dont change|do not change|same"
+              ],
+              [
+                "both|same time|together",
+                "oxid*|reduc*|redox|definition*|agree"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              4
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Using the oxygen definition, aluminium gains oxygen so it is oxidised, and iron oxide loses oxygen so it is reduced. Using the electron definition, aluminium atoms lose 3 electrons each: Al → Al³⁺ + 3e⁻, so aluminium is oxidised. Fe³⁺ ions gain 3 electrons each: Fe³⁺ + 3e⁻ → Fe, so iron(III) ions are reduced. The oxide ions are unchanged. Both definitions agree, and oxidation and reduction happen together, so it is a redox reaction.",
+        "tests": [
+          {
+            "answer": "Aluminium gains oxygen so is oxidised and iron oxide loses oxygen so is reduced. Al → Al³⁺ + 3e⁻ and Fe³⁺ + 3e⁻ → Fe, so aluminium loses electrons and iron ions gain electrons.",
+            "expect": 4
+          },
+          {
+            "answer": "Aluminium gains oxygen and iron oxide loses oxygen.",
+            "expect": 2
+          },
+          {
+            "answer": "It gives out a lot of heat.",
+            "expect": 0
+          },
+          {
+            "answer": "Aluminium gains oxygen so it is oxidised. Al → Al³⁺ + 3e⁻ so aluminium loses electrons. Iron oxide is reduced.",
+            "expect": 3
+          }
+        ]
+      }
     },
     {
       "id": "c4-oxidation-and-reduction-electrons-q25",
@@ -683,7 +1460,180 @@
         "Level 2 (3 to 4 marks): both definitions stated and applied correctly to magnesium and oxygen, with a clear comparison.",
         "Level 1 (1 to 2 marks): definitions stated with limited application to the reaction."
       ],
-      "explanation": "The electron definition is more general: it works for reactions with no oxygen (such as displacement in solution) and shows that oxygen is reduced when a metal burns."
+      "explanation": "The electron definition is more general: it works for reactions with no oxygen (such as displacement in solution) and shows that oxygen is reduced when a metal burns.",
+      "rubric": {
+        "points": [
+          {
+            "text": "oxygen definition: oxidation is gain of oxygen, reduction is loss of oxygen",
+            "hint": "State the oxygen definition.",
+            "any": [
+              {
+                "terms": [
+                  "oxidation",
+                  "gain*",
+                  "oxygen"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "reduction",
+                  "loss|lose*",
+                  "oxygen"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "oxidation is loss of oxygen|oxidation is the loss of oxygen|reduction is gain of oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "magnesium gains oxygen so is oxidised",
+            "hint": "Apply the oxygen definition to magnesium.",
+            "any": [
+              {
+                "terms": [
+                  "magnesium|mg",
+                  "gain*|take*|combin*",
+                  "oxygen"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "magnesium loses oxygen|magnesium is reduced"
+              ]
+            ]
+          },
+          {
+            "text": "electron definition: oxidation is loss of electrons, reduction is gain of electrons",
+            "hint": "State the electron definition.",
+            "any": [
+              [
+                "oxidation is loss of electron*|oxidation is the loss of electron*|oxidation is losing electron*|oxidation means losing electron*|oxidation means loss of electron*|reduction is gain of electron*|reduction is the gain of electron*|reduction is gaining electron*|reduction means gaining electron*|reduction means gain of electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "oxidation is gain of electrons|oxidation is the gain of electrons|reduction is loss of electrons"
+              ]
+            ]
+          },
+          {
+            "text": "each Mg atom loses 2 electrons (Mg → Mg²⁺ + 2e⁻) so magnesium is oxidised",
+            "hint": "Apply the electron definition to magnesium.",
+            "any": [
+              {
+                "terms": [
+                  "mg",
+                  "mg2+|mg²⁺|mg 2+",
+                  "2e-|2e⁻|2e|2 e-|2 e⁻|2 electrons|2e−"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "magnesium|mg",
+                  "lose*|lost",
+                  "electron*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "magnesium gains electron*|magnesium atoms gain"
+              ]
+            ]
+          },
+          {
+            "text": "each oxygen atom gains 2 electrons (O₂ + 4e⁻ → 2O²⁻) so oxygen is reduced",
+            "hint": "Apply the electron definition to oxygen.",
+            "any": [
+              {
+                "terms": [
+                  "o2|o₂",
+                  "4e-|4e⁻|4e|4 e-|4 e⁻|4 electrons|4e−",
+                  "2o2-|2 o2-|2o²⁻|2 o²⁻|2o 2-|2 o 2-"
+                ],
+                "ordered": true
+              },
+              [
+                "oxygen gain* electron*|oxygen atoms gain|oxygen molecules gain|oxygen molecule gains|oxygen atom gains|oxygen is reduced|oxygen atoms are reduced|oxygen gets reduced|oxygen has been reduced|each oxygen atom gains|oxygen accepts electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "oxygen is oxidised|oxygen loses electron*"
+              ]
+            ]
+          },
+          {
+            "text": "the oxygen definition cannot describe what happens to oxygen itself, but the electron definition can; both agree magnesium is oxidised",
+            "hint": "Compare the two definitions.",
+            "any": [
+              [
+                "both",
+                "agree|same|oxidi*"
+              ],
+              [
+                "electron definition|electron def*",
+                "more|general|wider|any|all|also|can|explain*"
+              ],
+              [
+                "oxygen definition",
+                "cannot|cant|not|doesnt|only"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The oxygen definition says oxidation is gain of oxygen and reduction is loss of oxygen, so magnesium gains oxygen and is oxidised. The electron definition says oxidation is loss of electrons and reduction is gain of electrons. Each Mg atom loses 2 electrons (Mg → Mg²⁺ + 2e⁻), so magnesium is oxidised, and oxygen gains electrons (O₂ + 4e⁻ → 2O²⁻), so oxygen is reduced. Both definitions agree that magnesium is oxidised, but the oxygen definition cannot describe what happens to oxygen itself, whereas the electron definition shows that oxygen is reduced.",
+        "tests": [
+          {
+            "answer": "Oxidation is gain of oxygen, so magnesium is oxidised because it gains oxygen. Oxidation is also loss of electrons: Mg → Mg²⁺ + 2e⁻. Oxygen gains electrons so it is reduced. Both definitions agree magnesium is oxidised.",
+            "expect": 4
+          },
+          {
+            "answer": "Magnesium gains oxygen so it is oxidised. Magnesium loses electrons.",
+            "expect": 2
+          },
+          {
+            "answer": "Magnesium burns with a bright white flame.",
+            "expect": 0
+          },
+          {
+            "answer": "Oxidation is loss of oxygen and gain of electrons.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-oxidation-and-reduction-electrons-q26",
@@ -733,7 +1683,69 @@
         "1 mark: Cl₂ + 2e⁻ → 2Cl⁻",
         "1 mark: iron (Fe atoms) is oxidised"
       ],
-      "explanation": "Iron atoms lose three electrons each; each chlorine molecule gains two electrons to form two chloride ions. 2Fe lose 6 electrons and 3Cl₂ gain 6, so electrons balance."
+      "explanation": "Iron atoms lose three electrons each; each chlorine molecule gains two electrons to form two chloride ions. 2Fe lose 6 electrons and 3Cl₂ gain 6, so electrons balance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Fe → Fe³⁺ + 3e⁻",
+            "hint": "Half equation for iron. Use the charge in the table.",
+            "any": [
+              {
+                "terms": [
+                  "fe",
+                  "fe3+|fe³⁺|fe 3+",
+                  "3e-|3e⁻|3e|3 e-|3 e⁻|3 electrons|3e−"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Cl₂ + 2e⁻ → 2Cl⁻",
+            "hint": "Half equation for chlorine. Balance the atoms first.",
+            "any": [
+              {
+                "terms": [
+                  "cl2|cl₂",
+                  "2e-|2e⁻|2e|2 e-|2 e⁻|2 electrons|2e−",
+                  "2cl-|2 cl-|2cl⁻|2 cl⁻"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "iron (Fe atoms) is oxidised",
+            "hint": "Which species loses electrons?",
+            "any": [
+              [
+                "iron|fe",
+                "oxidi*"
+              ]
+            ],
+            "reject": [
+              [
+                "chlorine is oxidised|iron is reduced|chloride is oxidised|chloride ions are oxidised|fe is reduced"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Fe → Fe³⁺ + 3e⁻ and Cl₂ + 2e⁻ → 2Cl⁻. Iron (Fe atoms) is oxidised.",
+        "tests": [
+          {
+            "answer": "Fe → Fe3+ + 3e-\nCl2 + 2e- → 2Cl-\nIron is oxidised.",
+            "expect": 3
+          },
+          {
+            "answer": "Fe → Fe³⁺ + 3e⁻. Iron is oxidised.",
+            "expect": 2
+          },
+          {
+            "answer": "Fe + 3e⁻ → Fe³⁺. Cl₂ → 2Cl⁻ + 2e⁻. Chlorine is oxidised.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }
