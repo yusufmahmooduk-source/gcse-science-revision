@@ -403,7 +403,61 @@
         "1 mark: hold a burning/lighted splint at the open end of a test tube of the gas",
         "1 mark: (burns rapidly with a) pop sound"
       ],
-      "explanation": "Both the method (burning splint) and the result (pop) are needed."
+      "explanation": "Both the method (burning splint) and the result (pop) are needed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Hold a burning/lighted splint at the open end of a test tube of the gas",
+            "hint": "Say what kind of splint is used and where.",
+            "any": [
+              [
+                "burning|lit|lighted|flaming|lighting",
+                "splint"
+              ]
+            ],
+            "reject": [
+              [
+                "glowing splint"
+              ]
+            ]
+          },
+          {
+            "text": "(Burns rapidly with a) pop sound",
+            "hint": "Give the positive result.",
+            "any": [
+              [
+                "pop*"
+              ]
+            ],
+            "reject": [
+              [
+                "relight*"
+              ],
+              [
+                "milky"
+              ],
+              [
+                "bleach*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Hold a burning splint at the open end of a test tube of the gas. Hydrogen burns rapidly with a squeaky pop.",
+        "tests": [
+          {
+            "answer": "Hold a burning splint at the open end of a test tube of the gas. Hydrogen burns rapidly with a squeaky pop.",
+            "expect": 2
+          },
+          {
+            "answer": "It makes a squeaky pop.",
+            "expect": 1
+          },
+          {
+            "answer": "Use a glowing splint and it relights.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-hydrogen-q12",
@@ -419,7 +473,44 @@
       "markScheme": [
         "1 mark: hydrogen"
       ],
-      "explanation": "Zinc + sulfuric acid → zinc sulfate + hydrogen."
+      "explanation": "Zinc + sulfuric acid → zinc sulfate + hydrogen.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Hydrogen",
+            "hint": "Name the gas.",
+            "any": [
+              [
+                "hydrogen|h2|h₂"
+              ]
+            ],
+            "reject": [
+              [
+                "sulfur dioxide|oxygen|carbon dioxide"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Hydrogen (H₂).",
+        "tests": [
+          {
+            "answer": "Hydrogen",
+            "expect": 1
+          },
+          {
+            "answer": "H2",
+            "expect": 1
+          },
+          {
+            "answer": "Oxygen",
+            "expect": 0
+          },
+          {
+            "answer": "Carbon dioxide",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-hydrogen-q13",
@@ -438,7 +529,46 @@
         "1 mark: hydrogen reacts (burns) with oxygen in the air",
         "1 mark: the reaction is very rapid / a small explosion, producing water"
       ],
-      "explanation": "The pop is the sound of the rapid combustion: 2H₂ + O₂ → 2H₂O."
+      "explanation": "The pop is the sound of the rapid combustion: 2H₂ + O₂ → 2H₂O.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Hydrogen reacts (burns) with oxygen in the air",
+            "hint": "What does hydrogen react with?",
+            "any": [
+              [
+                "hydrogen|it|gas",
+                "react*|burn*|combust*|combin*|ignit*",
+                "oxygen|air"
+              ]
+            ]
+          },
+          {
+            "text": "The reaction is very rapid / a small explosion, producing water",
+            "hint": "Describe how fast the reaction is.",
+            "any": [
+              [
+                "rapid*|fast|quick*|explo*|sudden*|instant*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Hydrogen reacts with oxygen in the air when the flame ignites it. The reaction is very rapid, a small explosion, which makes the pop and produces water.",
+        "tests": [
+          {
+            "answer": "Hydrogen reacts with oxygen in the air when the flame ignites it. The reaction is very rapid, a small explosion, which makes the pop and produces water.",
+            "expect": 2
+          },
+          {
+            "answer": "It is a small explosion.",
+            "expect": 1
+          },
+          {
+            "answer": "Because hydrogen is a gas.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-hydrogen-q14",
@@ -455,7 +585,65 @@
         "1 mark: magnesium + hydrochloric acid → magnesium chloride + hydrogen",
         "1 mark: Mg + 2HCl → MgCl₂ + H₂"
       ],
-      "explanation": "Magnesium ions are 2+, so magnesium chloride is MgCl₂ and 2HCl are needed to balance."
+      "explanation": "Magnesium ions are 2+, so magnesium chloride is MgCl₂ and 2HCl are needed to balance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Magnesium + hydrochloric acid → magnesium chloride + hydrogen",
+            "hint": "Give the word equation.",
+            "any": [
+              {
+                "terms": [
+                  "magnesium",
+                  "hydrochloric acid",
+                  "magnesium chloride",
+                  "hydrogen"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "water"
+              ]
+            ]
+          },
+          {
+            "text": "Mg + 2HCl → MgCl₂ + H₂",
+            "hint": "Give the balanced symbol equation.",
+            "any": [
+              {
+                "terms": [
+                  "mg",
+                  "2hcl|2 hcl",
+                  "mgcl2|mgcl₂",
+                  "h2|h₂"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "magnesium + hydrochloric acid → magnesium chloride + hydrogen\nMg + 2HCl → MgCl₂ + H₂",
+        "tests": [
+          {
+            "answer": "magnesium + hydrochloric acid → magnesium chloride + hydrogen\nMg + 2HCl → MgCl₂ + H₂",
+            "expect": 2
+          },
+          {
+            "answer": "magnesium + hydrochloric acid → magnesium chloride + hydrogen",
+            "expect": 1
+          },
+          {
+            "answer": "Mg + HCl → MgCl + H",
+            "expect": 0
+          },
+          {
+            "answer": "magnesium + hydrochloric acid → magnesium chloride + water",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-hydrogen-q15",
@@ -485,6 +673,54 @@
             "The splint goes out with no pop"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "The gas is not hydrogen",
+            "hint": "What gas can you rule out?",
+            "any": [
+              [
+                "not|isnt|no|cannot|cant",
+                "hydrogen"
+              ]
+            ]
+          },
+          {
+            "text": "The gas does not support combustion, for example it could be carbon dioxide (test with limewater to confirm)",
+            "hint": "What does the splint going out tell you?",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂"
+              ],
+              [
+                "nitrogen"
+              ],
+              [
+                "not|doesnt|dont|cannot|cant",
+                "support*|allow*|burn|combust*"
+              ],
+              [
+                "limewater"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The gas is not hydrogen, because there is no pop. The gas does not support combustion, so it could be carbon dioxide; this could be confirmed with limewater.",
+        "tests": [
+          {
+            "answer": "The gas is not hydrogen, because there is no pop. The gas does not support combustion, so it could be carbon dioxide; this could be confirmed with limewater.",
+            "expect": 2
+          },
+          {
+            "answer": "It is not hydrogen.",
+            "expect": 1
+          },
+          {
+            "answer": "It is hydrogen.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -502,7 +738,98 @@
         "1 mark: 2K(s) + 2H₂O(l) → 2KOH(aq) + H₂(g)",
         "1 mark: hydrogen (test with burning splint, pop)"
       ],
-      "explanation": "All Group 1 metals react with water to form a hydroxide and hydrogen."
+      "explanation": "All Group 1 metals react with water to form a hydroxide and hydrogen.",
+      "rubric": {
+        "points": [
+          {
+            "text": "2K(s) + 2H₂O(l) → 2KOH(aq) + H₂(g)",
+            "hint": "Give the balanced equation with state symbols.",
+            "any": [
+              {
+                "terms": [
+                  "2k|2 k",
+                  "s",
+                  "2h2o|2 h2o|2h₂o|2 h₂o",
+                  "l",
+                  "2koh|2 koh",
+                  "aq",
+                  "h2|h₂",
+                  "g"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "2k|2 k",
+                  "s",
+                  "2h2o|2 h2o|2h₂o|2 h₂o",
+                  "l",
+                  "h2|h₂",
+                  "g",
+                  "2koh|2 koh",
+                  "aq"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "2h2o|2 h2o|2h₂o|2 h₂o",
+                  "l",
+                  "2k|2 k",
+                  "s",
+                  "2koh|2 koh",
+                  "aq",
+                  "h2|h₂",
+                  "g"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "2h2o|2 h2o|2h₂o|2 h₂o",
+                  "l",
+                  "2k|2 k",
+                  "s",
+                  "h2|h₂",
+                  "g",
+                  "2koh|2 koh",
+                  "aq"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Hydrogen (test with burning splint, pop)",
+            "hint": "Name the gas.",
+            "any": [
+              [
+                "hydrogen"
+              ]
+            ],
+            "reject": [
+              [
+                "oxygen gas|test for oxygen|gas is oxygen"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "2K(s) + 2H₂O(l) → 2KOH(aq) + H₂(g). The gas to test for is hydrogen, which gives a pop with a burning splint.",
+        "tests": [
+          {
+            "answer": "2K(s) + 2H₂O(l) → 2KOH(aq) + H₂(g). The gas to test for is hydrogen, which gives a pop with a burning splint.",
+            "expect": 2
+          },
+          {
+            "answer": "2K + 2H2O → 2KOH + H2. Hydrogen.",
+            "expect": 1
+          },
+          {
+            "answer": "K + H2O → KOH + H2",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-hydrogen-q17",
@@ -518,7 +845,44 @@
       "markScheme": [
         "1 mark: the cathode / negative electrode"
       ],
-      "explanation": "Sodium is more reactive than hydrogen, so hydrogen ions are discharged at the cathode."
+      "explanation": "Sodium is more reactive than hydrogen, so hydrogen ions are discharged at the cathode.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The cathode / negative electrode",
+            "hint": "Name the electrode.",
+            "any": [
+              [
+                "cathode|negative"
+              ]
+            ],
+            "reject": [
+              [
+                "anode|positive"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "At the cathode (the negative electrode).",
+        "tests": [
+          {
+            "answer": "Cathode",
+            "expect": 1
+          },
+          {
+            "answer": "The negative electrode",
+            "expect": 1
+          },
+          {
+            "answer": "Anode",
+            "expect": 0
+          },
+          {
+            "answer": "The positive electrode",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-hydrogen-q18",
@@ -536,7 +900,49 @@
         "1 mark: hydrogen mixed with air is explosive / flammable",
         "1 mark: a large volume could cause a dangerous explosion"
       ],
-      "explanation": "The pop is a tiny, safe explosion. A larger volume of hydrogen-air mixture would be dangerous."
+      "explanation": "The pop is a tiny, safe explosion. A larger volume of hydrogen-air mixture would be dangerous.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Hydrogen mixed with air is explosive / flammable",
+            "hint": "Think about what hydrogen does when mixed with air.",
+            "any": [
+              [
+                "explosive|flammable|inflammable"
+              ],
+              [
+                "mix*|air|oxygen",
+                "explo*"
+              ]
+            ]
+          },
+          {
+            "text": "A large volume could cause a dangerous explosion",
+            "hint": "What could happen with a large volume?",
+            "any": [
+              [
+                "large|big|more|lot*|bigger|larger",
+                "explo*|danger*|injur*|violent|blast"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Hydrogen mixed with air is explosive. A large volume could cause a dangerous explosion.",
+        "tests": [
+          {
+            "answer": "Hydrogen mixed with air is explosive. A large volume could cause a dangerous explosion.",
+            "expect": 2
+          },
+          {
+            "answer": "Hydrogen is flammable.",
+            "expect": 1
+          },
+          {
+            "answer": "To save hydrogen.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-hydrogen-q19",
@@ -554,7 +960,161 @@
         "Level 2 (3 to 4 marks): correct test and result for hydrogen plus clear explanation of how the other gases differ",
         "Level 1 (1 to 2 marks): correct test or result for hydrogen only"
       ],
-      "explanation": "The burning splint distinguishes the three gases; limewater or a glowing splint can confirm the others."
+      "explanation": "The burning splint distinguishes the three gases; limewater or a glowing splint can confirm the others.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Hold a burning splint at the mouth of each tube",
+            "hint": "Which test should be used?",
+            "any": [
+              [
+                "burning|lit|lighted|flaming|lighting",
+                "splint"
+              ]
+            ],
+            "reject": [
+              [
+                "glowing splint pops|glowing splint will pop"
+              ]
+            ]
+          },
+          {
+            "text": "Hydrogen burns rapidly with a pop",
+            "hint": "Give the result for hydrogen.",
+            "any": [
+              {
+                "terms": [
+                  "hydrogen|h2|h₂",
+                  "pop*|squeaky pop*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "pop*|squeaky pop*",
+                  "hydrogen|h2|h₂"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "hydrogen will relight*|hydrogen would relight*|hydrogen makes a relight*|hydrogen make a relight*|hydrogen makes relight*|hydrogen make relight*|hydrogen gives a relight*|hydrogen give a relight*|hydrogen gives relight*|hydrogen give relight*|hydrogen produces a relight*|hydrogen produce a relight*|hydrogen turns relight*|hydrogen turn relight*|hydrogen is relight*|hydrogen causes a relight*|hydrogen cause a relight*|hydrogen will make a relight*|hydrogen would make a relight*|hydrogen makes the splint relight*|hydrogen make the splint relight*|hydrogen makes it relight*|hydrogen make it relight*|hydrogen turns the litmus relight*|hydrogen turns litmus relight*|hydrogen turns the limewater relight*|hydrogen turns limewater relight*|hydrogen - relight*|hydrogen relight* a|hydrogen relight* the|hydrogen relight* litmus|hydrogen relight* it|hydrogen relight* with|hydrogen relight* when|relight* for hydrogen|relight* means hydrogen|relight* shows hydrogen|relight* is hydrogen|hydrogen will bleach*|hydrogen would bleach*|hydrogen makes a bleach*|hydrogen make a bleach*|hydrogen makes bleach*|hydrogen make bleach*|hydrogen gives a bleach*|hydrogen give a bleach*|hydrogen gives bleach*|hydrogen give bleach*|hydrogen produces a bleach*|hydrogen produce a bleach*|hydrogen turns bleach*|hydrogen turn bleach*|hydrogen is bleach*|hydrogen causes a bleach*|hydrogen cause a bleach*|hydrogen will make a bleach*|hydrogen would make a bleach*|hydrogen makes the splint bleach*|hydrogen make the splint bleach*|hydrogen makes it bleach*|hydrogen make it bleach*|hydrogen turns the litmus bleach*|hydrogen turns litmus bleach*|hydrogen turns the limewater bleach*|hydrogen turns limewater bleach*|hydrogen - bleach*|hydrogen bleach* a|hydrogen bleach* the|hydrogen bleach* litmus|hydrogen bleach* it|hydrogen bleach* with|hydrogen bleach* when|bleach* for hydrogen|bleach* means hydrogen|bleach* shows hydrogen|bleach* is hydrogen|hydrogen will milky|hydrogen would milky|hydrogen makes a milky|hydrogen make a milky|hydrogen makes milky|hydrogen make milky|hydrogen gives a milky|hydrogen give a milky|hydrogen gives milky|hydrogen give milky|hydrogen produces a milky|hydrogen produce a milky|hydrogen turns milky|hydrogen turn milky|hydrogen is milky|hydrogen causes a milky|hydrogen cause a milky|hydrogen will make a milky|hydrogen would make a milky|hydrogen makes the splint milky|hydrogen make the splint milky|hydrogen makes it milky|hydrogen make it milky|hydrogen turns the litmus milky|hydrogen turns litmus milky|hydrogen turns the limewater milky|hydrogen turns limewater milky|hydrogen - milky|hydrogen milky a|hydrogen milky the|hydrogen milky litmus|hydrogen milky it|hydrogen milky with|hydrogen milky when|milky for hydrogen|milky means hydrogen|milky shows hydrogen|milky is hydrogen|hydrogen will cloudy|hydrogen would cloudy|hydrogen makes a cloudy|hydrogen make a cloudy|hydrogen makes cloudy|hydrogen make cloudy|hydrogen gives a cloudy|hydrogen give a cloudy|hydrogen gives cloudy|hydrogen give cloudy|hydrogen produces a cloudy|hydrogen produce a cloudy|hydrogen turns cloudy|hydrogen turn cloudy|hydrogen is cloudy|hydrogen causes a cloudy|hydrogen cause a cloudy|hydrogen will make a cloudy|hydrogen would make a cloudy|hydrogen makes the splint cloudy|hydrogen make the splint cloudy|hydrogen makes it cloudy|hydrogen make it cloudy|hydrogen turns the litmus cloudy|hydrogen turns litmus cloudy|hydrogen turns the limewater cloudy|hydrogen turns limewater cloudy|hydrogen - cloudy|hydrogen cloudy a|hydrogen cloudy the|hydrogen cloudy litmus|hydrogen cloudy it|hydrogen cloudy with|hydrogen cloudy when|cloudy for hydrogen|cloudy means hydrogen|cloudy shows hydrogen|cloudy is hydrogen"
+              ]
+            ]
+          },
+          {
+            "text": "Oxygen: the burning splint burns more brightly (no pop); a glowing splint would relight",
+            "hint": "Give the result for oxygen.",
+            "any": [
+              {
+                "terms": [
+                  "oxygen|o2|o₂",
+                  "bright*|relight*|fierce*|more vigorous*|vigorous*|faster"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "bright*|relight*|fierce*|more vigorous*|vigorous*|faster",
+                  "oxygen|o2|o₂"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "oxygen will pop*|oxygen would pop*|oxygen makes a pop*|oxygen make a pop*|oxygen makes pop*|oxygen make pop*|oxygen gives a pop*|oxygen give a pop*|oxygen gives pop*|oxygen give pop*|oxygen produces a pop*|oxygen produce a pop*|oxygen turns pop*|oxygen turn pop*|oxygen is pop*|oxygen causes a pop*|oxygen cause a pop*|oxygen will make a pop*|oxygen would make a pop*|oxygen makes the splint pop*|oxygen make the splint pop*|oxygen makes it pop*|oxygen make it pop*|oxygen turns the litmus pop*|oxygen turns litmus pop*|oxygen turns the limewater pop*|oxygen turns limewater pop*|oxygen - pop*|oxygen pop* a|oxygen pop* the|oxygen pop* litmus|oxygen pop* it|oxygen pop* with|oxygen pop* when|pop* for oxygen|pop* means oxygen|pop* shows oxygen|pop* is oxygen|oxygen will squeaky|oxygen would squeaky|oxygen makes a squeaky|oxygen make a squeaky|oxygen makes squeaky|oxygen make squeaky|oxygen gives a squeaky|oxygen give a squeaky|oxygen gives squeaky|oxygen give squeaky|oxygen produces a squeaky|oxygen produce a squeaky|oxygen turns squeaky|oxygen turn squeaky|oxygen is squeaky|oxygen causes a squeaky|oxygen cause a squeaky|oxygen will make a squeaky|oxygen would make a squeaky|oxygen makes the splint squeaky|oxygen make the splint squeaky|oxygen makes it squeaky|oxygen make it squeaky|oxygen turns the litmus squeaky|oxygen turns litmus squeaky|oxygen turns the limewater squeaky|oxygen turns limewater squeaky|oxygen - squeaky|oxygen squeaky a|oxygen squeaky the|oxygen squeaky litmus|oxygen squeaky it|oxygen squeaky with|oxygen squeaky when|squeaky for oxygen|squeaky means oxygen|squeaky shows oxygen|squeaky is oxygen|oxygen will milky|oxygen would milky|oxygen makes a milky|oxygen make a milky|oxygen makes milky|oxygen make milky|oxygen gives a milky|oxygen give a milky|oxygen gives milky|oxygen give milky|oxygen produces a milky|oxygen produce a milky|oxygen turns milky|oxygen turn milky|oxygen is milky|oxygen causes a milky|oxygen cause a milky|oxygen will make a milky|oxygen would make a milky|oxygen makes the splint milky|oxygen make the splint milky|oxygen makes it milky|oxygen make it milky|oxygen turns the litmus milky|oxygen turns litmus milky|oxygen turns the limewater milky|oxygen turns limewater milky|oxygen - milky|oxygen milky a|oxygen milky the|oxygen milky litmus|oxygen milky it|oxygen milky with|oxygen milky when|milky for oxygen|milky means oxygen|milky shows oxygen|milky is oxygen|oxygen will cloudy|oxygen would cloudy|oxygen makes a cloudy|oxygen make a cloudy|oxygen makes cloudy|oxygen make cloudy|oxygen gives a cloudy|oxygen give a cloudy|oxygen gives cloudy|oxygen give cloudy|oxygen produces a cloudy|oxygen produce a cloudy|oxygen turns cloudy|oxygen turn cloudy|oxygen is cloudy|oxygen causes a cloudy|oxygen cause a cloudy|oxygen will make a cloudy|oxygen would make a cloudy|oxygen makes the splint cloudy|oxygen make the splint cloudy|oxygen makes it cloudy|oxygen make it cloudy|oxygen turns the litmus cloudy|oxygen turns litmus cloudy|oxygen turns the limewater cloudy|oxygen turns limewater cloudy|oxygen - cloudy|oxygen cloudy a|oxygen cloudy the|oxygen cloudy litmus|oxygen cloudy it|oxygen cloudy with|oxygen cloudy when|cloudy for oxygen|cloudy means oxygen|cloudy shows oxygen|cloudy is oxygen|oxygen will out|oxygen would out|oxygen makes a out|oxygen make a out|oxygen makes out|oxygen make out|oxygen gives a out|oxygen give a out|oxygen gives out|oxygen give out|oxygen produces a out|oxygen produce a out|oxygen turns out|oxygen turn out|oxygen is out|oxygen causes a out|oxygen cause a out|oxygen will make a out|oxygen would make a out|oxygen makes the splint out|oxygen make the splint out|oxygen makes it out|oxygen make it out|oxygen turns the litmus out|oxygen turns litmus out|oxygen turns the limewater out|oxygen turns limewater out|oxygen - out|oxygen out a|oxygen out the|oxygen out litmus|oxygen out it|oxygen out with|oxygen out when|out for oxygen|out means oxygen|out shows oxygen|out is oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "Carbon dioxide: the flame goes out; confirm with limewater turning milky",
+            "hint": "Give the result for carbon dioxide.",
+            "any": [
+              {
+                "terms": [
+                  "carbon dioxide|co2|co₂",
+                  "out|extinguish*|milky|cloudy"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "out|extinguish*|milky|cloudy",
+                  "carbon dioxide|co2|co₂"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "carbon dioxide will pop*|carbon dioxide would pop*|carbon dioxide makes a pop*|carbon dioxide make a pop*|carbon dioxide makes pop*|carbon dioxide make pop*|carbon dioxide gives a pop*|carbon dioxide give a pop*|carbon dioxide gives pop*|carbon dioxide give pop*|carbon dioxide produces a pop*|carbon dioxide produce a pop*|carbon dioxide turns pop*|carbon dioxide turn pop*|carbon dioxide is pop*|carbon dioxide causes a pop*|carbon dioxide cause a pop*|carbon dioxide will make a pop*|carbon dioxide would make a pop*|carbon dioxide makes the splint pop*|carbon dioxide make the splint pop*|carbon dioxide makes it pop*|carbon dioxide make it pop*|carbon dioxide turns the litmus pop*|carbon dioxide turns litmus pop*|carbon dioxide turns the limewater pop*|carbon dioxide turns limewater pop*|carbon dioxide - pop*|carbon dioxide pop* a|carbon dioxide pop* the|carbon dioxide pop* litmus|carbon dioxide pop* it|carbon dioxide pop* with|carbon dioxide pop* when|pop* for carbon dioxide|pop* means carbon dioxide|pop* shows carbon dioxide|pop* is carbon dioxide|carbon dioxide will squeaky|carbon dioxide would squeaky|carbon dioxide makes a squeaky|carbon dioxide make a squeaky|carbon dioxide makes squeaky|carbon dioxide make squeaky|carbon dioxide gives a squeaky|carbon dioxide give a squeaky|carbon dioxide gives squeaky|carbon dioxide give squeaky|carbon dioxide produces a squeaky|carbon dioxide produce a squeaky|carbon dioxide turns squeaky|carbon dioxide turn squeaky|carbon dioxide is squeaky|carbon dioxide causes a squeaky|carbon dioxide cause a squeaky|carbon dioxide will make a squeaky|carbon dioxide would make a squeaky|carbon dioxide makes the splint squeaky|carbon dioxide make the splint squeaky|carbon dioxide makes it squeaky|carbon dioxide make it squeaky|carbon dioxide turns the litmus squeaky|carbon dioxide turns litmus squeaky|carbon dioxide turns the limewater squeaky|carbon dioxide turns limewater squeaky|carbon dioxide - squeaky|carbon dioxide squeaky a|carbon dioxide squeaky the|carbon dioxide squeaky litmus|carbon dioxide squeaky it|carbon dioxide squeaky with|carbon dioxide squeaky when|squeaky for carbon dioxide|squeaky means carbon dioxide|squeaky shows carbon dioxide|squeaky is carbon dioxide|carbon dioxide will relight*|carbon dioxide would relight*|carbon dioxide makes a relight*|carbon dioxide make a relight*|carbon dioxide makes relight*|carbon dioxide make relight*|carbon dioxide gives a relight*|carbon dioxide give a relight*|carbon dioxide gives relight*|carbon dioxide give relight*|carbon dioxide produces a relight*|carbon dioxide produce a relight*|carbon dioxide turns relight*|carbon dioxide turn relight*|carbon dioxide is relight*|carbon dioxide causes a relight*|carbon dioxide cause a relight*|carbon dioxide will make a relight*|carbon dioxide would make a relight*|carbon dioxide makes the splint relight*|carbon dioxide make the splint relight*|carbon dioxide makes it relight*|carbon dioxide make it relight*|carbon dioxide turns the litmus relight*|carbon dioxide turns litmus relight*|carbon dioxide turns the limewater relight*|carbon dioxide turns limewater relight*|carbon dioxide - relight*|carbon dioxide relight* a|carbon dioxide relight* the|carbon dioxide relight* litmus|carbon dioxide relight* it|carbon dioxide relight* with|carbon dioxide relight* when|relight* for carbon dioxide|relight* means carbon dioxide|relight* shows carbon dioxide|relight* is carbon dioxide"
+              ]
+            ]
+          },
+          {
+            "text": "Hydrogen pops because it reacts rapidly with oxygen in air to make water",
+            "hint": "Explain the pop.",
+            "any": [
+              [
+                "hydrogen|it",
+                "react*|burn*|combin*|explo*",
+                "oxygen|air"
+              ],
+              [
+                "water",
+                "hydrogen|pop*|form*|produc*|make*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              2
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Hold a burning splint at the mouth of each tube. Hydrogen burns rapidly with a squeaky pop, because it reacts quickly with oxygen in the air to make water. With oxygen, the burning splint burns more brightly and there is no pop. With carbon dioxide, the flame goes out, and this can be confirmed because carbon dioxide turns limewater milky.",
+        "tests": [
+          {
+            "answer": "Hold a burning splint at the mouth of each tube. Hydrogen burns rapidly with a squeaky pop, because it reacts quickly with oxygen in the air to make water. With oxygen, the burning splint burns more brightly and there is no pop. With carbon dioxide, the flame goes out, and this can be confirmed because carbon dioxide turns limewater milky.",
+            "expect": 4
+          },
+          {
+            "answer": "Put a lit splint in each tube. Hydrogen makes a squeaky pop.",
+            "expect": 2
+          },
+          {
+            "answer": "Hydrogen makes a squeaky pop.",
+            "expect": 1
+          },
+          {
+            "answer": "Hydrogen relights a glowing splint.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-hydrogen-q20",
@@ -578,7 +1138,185 @@
         "Level 2 (3 to 4 marks): some method plus test and result, or one correct equation",
         "Level 1 (1 to 2 marks): test or result described"
       ],
-      "explanation": "High-scoring answers link a practical collection method with the correct test, result and two balanced equations."
+      "explanation": "High-scoring answers link a practical collection method with the correct test, result and two balanced equations.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Put acid in a conical flask/boiling tube and add magnesium ribbon",
+            "hint": "How is the reaction set up?",
+            "any": [
+              [
+                "flask|boiling tube|test tube|conical",
+                "acid|magnesium"
+              ]
+            ]
+          },
+          {
+            "text": "Fit a bung with a delivery tube",
+            "hint": "How does the gas leave the flask?",
+            "any": [
+              [
+                "delivery tube"
+              ]
+            ]
+          },
+          {
+            "text": "Collect the gas over water in an upside-down test tube (or by upward delivery, since hydrogen is less dense than air)",
+            "hint": "How is the gas collected?",
+            "any": [
+              [
+                "over water|under water|upside down|upside-down|inverted|upward delivery|displacement of water|trough|gas syringe|filled with water"
+              ]
+            ]
+          },
+          {
+            "text": "Discard the first gas (air from the apparatus)",
+            "hint": "What about the first gas that comes out?",
+            "any": [
+              [
+                "discard*|throw away|let the first|allow the first|ignore the first|first few"
+              ]
+            ]
+          },
+          {
+            "text": "Stopper the tube when full",
+            "hint": "What do you do once the tube is full?",
+            "any": [
+              [
+                "full",
+                "stopper|bung|seal*|cork|close*|thumb"
+              ]
+            ]
+          },
+          {
+            "text": "Remove stopper and hold a burning splint at the open end",
+            "hint": "How do you test the gas?",
+            "any": [
+              [
+                "burning|lit|lighted|flaming|lighting",
+                "splint"
+              ]
+            ],
+            "reject": [
+              [
+                "glowing splint"
+              ]
+            ]
+          },
+          {
+            "text": "Hydrogen burns rapidly with a pop",
+            "hint": "Give the result.",
+            "any": [
+              [
+                "pop*"
+              ]
+            ],
+            "reject": [
+              [
+                "relight*"
+              ],
+              [
+                "milky"
+              ]
+            ]
+          },
+          {
+            "text": "Mg + 2HCl → MgCl₂ + H₂",
+            "hint": "Give the equation that makes the gas.",
+            "any": [
+              {
+                "terms": [
+                  "mg",
+                  "2hcl|2 hcl",
+                  "mgcl2|mgcl₂",
+                  "h2|h₂"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "2H₂ + O₂ → 2H₂O",
+            "hint": "Give the equation for the test reaction.",
+            "any": [
+              {
+                "terms": [
+                  "2h2|2 h2|2h₂|2 h₂",
+                  "o2|o₂",
+                  "2h2o|2 h2o|2h₂o|2 h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Safety: eye protection; keep volumes small; no naked flames nearby during collection",
+            "hint": "Give a safety point.",
+            "any": [
+              [
+                "goggles|eye protection|safety glasses|naked flame*|small volume*|small amount*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Wear eye protection. Put dilute hydrochloric acid in a conical flask and add magnesium ribbon. Quickly fit a bung with a delivery tube. Collect the gas over water in an upside-down test tube filled with water, but discard the first few bubbles, because they are air from the apparatus. When the tube is full, put a stopper in it. To test the gas, remove the stopper and hold a burning splint at the open end: hydrogen burns rapidly with a squeaky pop. The reaction making the gas is Mg + 2HCl → MgCl₂ + H₂, and the reaction in the test is 2H₂ + O₂ → 2H₂O.",
+        "tests": [
+          {
+            "answer": "Wear eye protection. Put dilute hydrochloric acid in a conical flask and add magnesium ribbon. Quickly fit a bung with a delivery tube. Collect the gas over water in an upside-down test tube filled with water, but discard the first few bubbles, because they are air from the apparatus. When the tube is full, put a stopper in it. To test the gas, remove the stopper and hold a burning splint at the open end: hydrogen burns rapidly with a squeaky pop. The reaction making the gas is Mg + 2HCl → MgCl₂ + H₂, and the reaction in the test is 2H₂ + O₂ → 2H₂O.",
+            "expect": 6
+          },
+          {
+            "answer": "Collect the gas in an upside-down test tube over water. Put a lit splint at the end and it makes a squeaky pop, so it is hydrogen. Mg + 2HCl → MgCl2 + H2",
+            "expect": 4
+          },
+          {
+            "answer": "Put a lit splint in it and it pops.",
+            "expect": 2
+          },
+          {
+            "answer": "Bubble it through limewater.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-hydrogen-q21",
@@ -672,7 +1410,44 @@
       "markScheme": [
         "1 mark: a burning / lighted splint"
       ],
-      "explanation": "A glowing splint is the oxygen test; for hydrogen the splint must be alight."
+      "explanation": "A glowing splint is the oxygen test; for hydrogen the splint must be alight.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A burning / lighted splint",
+            "hint": "Say what state the splint is in.",
+            "any": [
+              [
+                "burning|lit|lighted|flaming|lighting"
+              ]
+            ],
+            "reject": [
+              [
+                "glowing"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A burning (lighted) splint.",
+        "tests": [
+          {
+            "answer": "A burning splint",
+            "expect": 1
+          },
+          {
+            "answer": "lit splint",
+            "expect": 1
+          },
+          {
+            "answer": "A glowing splint",
+            "expect": 0
+          },
+          {
+            "answer": "A wooden splint",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-hydrogen-q25",
@@ -707,6 +1482,75 @@
             "Copper",
             "No reaction"
           ]
+        ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "The gas is hydrogen",
+            "hint": "Identify the gas.",
+            "any": [
+              [
+                "gas|pop*",
+                "hydrogen"
+              ],
+              [
+                "hydrogen",
+                "produc*|made|given off|released|formed"
+              ]
+            ]
+          },
+          {
+            "text": "The unknown metal is more reactive than hydrogen, so it displaces hydrogen from the acid (forming a salt)",
+            "hint": "Compare the unknown metal with hydrogen.",
+            "any": [
+              [
+                "metal|unknown|it",
+                "more reactive|above|higher",
+                "hydrogen"
+              ]
+            ],
+            "reject": [
+              [
+                "unknown metal is less reactive than hydrogen|unknown metal is below hydrogen"
+              ]
+            ]
+          },
+          {
+            "text": "Copper is less reactive than hydrogen, so no reaction / no hydrogen",
+            "hint": "Compare copper with hydrogen.",
+            "any": [
+              [
+                "copper",
+                "less reactive|below|lower|unreactive|not reactive enough",
+                "hydrogen"
+              ]
+            ],
+            "reject": [
+              [
+                "copper is more reactive"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The gas is hydrogen, because it burns with a pop. The unknown metal is more reactive than hydrogen, so it displaces hydrogen from the acid and forms a salt. Copper is less reactive than hydrogen, so it cannot displace hydrogen and there is no reaction.",
+        "tests": [
+          {
+            "answer": "The gas is hydrogen, because it burns with a pop. The unknown metal is more reactive than hydrogen, so it displaces hydrogen from the acid and forms a salt. Copper is less reactive than hydrogen, so it cannot displace hydrogen and there is no reaction.",
+            "expect": 3
+          },
+          {
+            "answer": "The gas is hydrogen. Copper is less reactive than hydrogen.",
+            "expect": 2
+          },
+          {
+            "answer": "The gas is hydrogen.",
+            "expect": 1
+          },
+          {
+            "answer": "Copper is a metal so it doesn't react.",
+            "expect": 0
+          }
         ]
       }
     },

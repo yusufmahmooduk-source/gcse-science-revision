@@ -277,7 +277,59 @@
         "1 mark: so both solutions reach the temperature of the water bath (35 °C) before the reaction starts",
         "1 mark: because temperature affects the rate of reaction, so it must be controlled (only pH should change)"
       ],
-      "explanation": "If cold solutions were mixed, the reaction would start at a lower temperature and run more slowly, giving times that reflect temperature as well as pH."
+      "explanation": "If cold solutions were mixed, the reaction would start at a lower temperature and run more slowly, giving times that reflect temperature as well as pH.",
+      "rubric": {
+        "points": [
+          {
+            "text": "So both solutions reach the temperature of the water bath (35 °C) before the reaction starts",
+            "hint": "What happens to the solutions while they wait in the water bath?",
+            "any": [
+              [
+                "reach*|same|correct|right|equilibrat*|warm* up|heat* up|set",
+                "temperature|35"
+              ],
+              [
+                "temperature",
+                "before|start*"
+              ]
+            ]
+          },
+          {
+            "text": "Because temperature affects the rate of reaction, so it must be controlled (only pH should change)",
+            "hint": "Why does the starting temperature matter in a pH investigation?",
+            "any": [
+              [
+                "temperature",
+                "affect*|change*|alter*|influence*",
+                "rate|reaction|enzyme|activity|time"
+              ],
+              [
+                "control variable|controlled variable|fair test"
+              ],
+              [
+                "only",
+                "ph",
+                "chang*|vary|varies|affect*|independent"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "So that both solutions reach the temperature of the water bath, 35 °C, before the reaction starts. Temperature affects the rate of reaction, so it must be controlled and only the pH should change.",
+        "tests": [
+          {
+            "answer": "So that both solutions reach the temperature of the water bath, 35 °C, before the reaction starts. Temperature affects the rate of reaction, so it must be controlled and only the pH should change.",
+            "expect": 2
+          },
+          {
+            "answer": "So both solutions reach 35 °C.",
+            "expect": 1
+          },
+          {
+            "answer": "So the enzyme does not die.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp5-q06",
@@ -340,7 +392,78 @@
         "1 mark: the shape of the active site changes / enzyme is denatured",
         "1 mark: starch no longer fits the active site, so fewer enzyme-substrate complexes form"
       ],
-      "explanation": "Enzyme function depends on the shape of the active site. The acidic conditions alter that shape, so the substrate cannot bind. Avoid saying the enzyme is 'killed': enzymes are proteins, not living things."
+      "explanation": "Enzyme function depends on the shape of the active site. The acidic conditions alter that shape, so the substrate cannot bind. Avoid saying the enzyme is 'killed': enzymes are proteins, not living things.",
+      "rubric": {
+        "points": [
+          {
+            "text": "pH 4 is far from the optimum pH (so bonds holding the enzyme's shape are disrupted)",
+            "hint": "Compare pH 4 with the pH amylase works best at.",
+            "any": [
+              [
+                "optimum|optimal",
+                "far|away|not|below|lower|less|different|outside|isnt"
+              ],
+              [
+                "bond*",
+                "break*|broken|disrupt*|chang*|alter*|affect*"
+              ]
+            ]
+          },
+          {
+            "text": "The shape of the active site changes / the enzyme is denatured",
+            "hint": "What happens to the enzyme itself?",
+            "any": [
+              [
+                "active site",
+                "shape|chang*|alter*|deform*|distort*"
+              ],
+              [
+                "denatur*"
+              ]
+            ],
+            "reject": [
+              [
+                "enzyme*|amylase|it",
+                "kill*|die|dies|died|dead"
+              ]
+            ]
+          },
+          {
+            "text": "Starch no longer fits the active site, so fewer enzyme-substrate complexes form",
+            "hint": "What does this mean for the starch molecules?",
+            "any": [
+              [
+                "starch|substrate",
+                "not|no longer|cannot|cant|doesnt|wont|less well|fewer|unable",
+                "fit*|bind*|attach*|complementary|lock*"
+              ],
+              [
+                "fewer|less|no|not",
+                "enzyme-substrate|enzyme substrate|es complex*|complex*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "pH 4 is far from the optimum pH of amylase, so the bonds holding the enzyme's shape are disrupted. The shape of the active site changes and the enzyme is denatured. Starch no longer fits the active site, so fewer enzyme-substrate complexes form.",
+        "tests": [
+          {
+            "answer": "pH 4 is far from the optimum pH of amylase, so the bonds holding the enzyme's shape are disrupted. The shape of the active site changes and the enzyme is denatured. Starch no longer fits the active site, so fewer enzyme-substrate complexes form.",
+            "expect": 3
+          },
+          {
+            "answer": "The enzyme is denatured so starch cannot fit the active site.",
+            "expect": 2
+          },
+          {
+            "answer": "The enzyme is denatured and dies.",
+            "expect": 0
+          },
+          {
+            "answer": "The enzyme is killed by the acid.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp5-q08",
@@ -395,7 +518,62 @@
         "1 mark: the starch may have been broken down at any time during the 30 s interval",
         "1 mark: so the recorded time could be up to 30 s too long (less precise, harder to tell results apart)"
       ],
-      "explanation": "The sampling interval sets the resolution of the timing. With 30 s intervals, a reaction that took 35 s and one that took 55 s would both be recorded as 60 s."
+      "explanation": "The sampling interval sets the resolution of the timing. With 30 s intervals, a reaction that took 35 s and one that took 55 s would both be recorded as 60 s.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The starch may have been broken down at any time during the 30 s interval",
+            "hint": "Think about when the starch actually ran out.",
+            "any": [
+              [
+                "any time|anytime|any point|anywhere|sometime|some time|between|during",
+                "30|interval*|sampl*|gap|reading*|test*"
+              ],
+              [
+                "earlier|before|sooner",
+                "30|sampl*|test*|recorded|end point|actual"
+              ]
+            ]
+          },
+          {
+            "text": "So the recorded time could be up to 30 s too long (less precise, harder to tell results apart)",
+            "hint": "What does this do to the time that is recorded?",
+            "any": [
+              [
+                "up to|as much as|by|could be",
+                "30",
+                "too long|longer|out|wrong|error|late|over"
+              ],
+              [
+                "less precise|lower resolution|less resolution|imprecise|precision|resolution"
+              ],
+              [
+                "time|result*|reading*|recorded",
+                "overestimat*|too long|too high|longer than|later than"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The starch may have been completely broken down at any time during the 30 s interval between samples. So the recorded time could be up to 30 s too long, which makes the results less precise.",
+        "tests": [
+          {
+            "answer": "The starch may have been completely broken down at any time during the 30 s interval between samples. So the recorded time could be up to 30 s too long, which makes the results less precise.",
+            "expect": 2
+          },
+          {
+            "answer": "The starch could have gone at any time between samples.",
+            "expect": 1
+          },
+          {
+            "answer": "Because 30 seconds is too long to wait.",
+            "expect": 0
+          },
+          {
+            "answer": "Because the student would get bored.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp5-q10",
@@ -435,7 +613,80 @@
       "markScheme": [
         "1 mark each, up to 2: volume or concentration of amylase; volume or concentration of starch; volume of buffer; time interval between samples; number of drops of iodine"
       ],
-      "explanation": "Each of these affects how quickly the starch disappears or how the end point looks, so only pH should be changed."
+      "explanation": "Each of these affects how quickly the starch disappears or how the end point looks, so only pH should be changed.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Volume or concentration of amylase",
+            "hint": "Think about the enzyme.",
+            "any": [
+              [
+                "volume|concentration|amount|quantity",
+                "amylase|enzyme"
+              ]
+            ]
+          },
+          {
+            "text": "Volume or concentration of starch",
+            "hint": "Think about the substrate.",
+            "any": [
+              [
+                "volume|concentration|amount|quantity",
+                "starch|substrate"
+              ]
+            ]
+          },
+          {
+            "text": "Volume of buffer",
+            "hint": "Think about the solution that sets the pH.",
+            "any": [
+              [
+                "volume|amount",
+                "buffer"
+              ]
+            ]
+          },
+          {
+            "text": "Time interval between samples",
+            "hint": "Think about how often the mixture is tested.",
+            "any": [
+              [
+                "interval|time between|how often|frequency|every",
+                "sampl*|drop*|test*|10"
+              ],
+              [
+                "sampling"
+              ]
+            ]
+          },
+          {
+            "text": "Number of drops of iodine",
+            "hint": "Think about the iodine.",
+            "any": [
+              [
+                "drop*|amount|volume|concentration",
+                "iodine"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The volume of amylase; the concentration of starch.",
+        "tests": [
+          {
+            "answer": "The volume of amylase; the concentration of starch.",
+            "expect": 2
+          },
+          {
+            "answer": "Temperature; volume of starch; volume of amylase",
+            "expect": 1
+          },
+          {
+            "answer": "The pH; the temperature.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp5-q12",
@@ -457,7 +708,61 @@
         "1 mark: use more pH values between pH 6 and pH 8 (smaller pH intervals, for example 6.5, 7.0, 7.5)",
         "1 mark: repeat each and calculate means (or sample more frequently, for example every 5 s)"
       ],
-      "explanation": "With only whole-number pH values tested, the true optimum could be anywhere between 6 and 8. Testing closer values around the peak narrows down where the maximum rate is."
+      "explanation": "With only whole-number pH values tested, the true optimum could be anywhere between 6 and 8. Testing closer values around the peak narrows down where the maximum rate is.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Use more pH values between pH 6 and pH 8 (smaller pH intervals, for example 6.5, 7.0, 7.5)",
+            "hint": "Think about which pH values were tested near the peak.",
+            "any": [
+              [
+                "more|extra|additional|several|range",
+                "ph",
+                "between|around|near|close"
+              ],
+              [
+                "smaller|narrower|closer|0.5|0.1|0.2|decimal",
+                "interval*|gap*|step*|increment*|ph|value*"
+              ],
+              [
+                "6.5|7.5|6.8|7.2|6.2|7.4"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat each and calculate means (or sample more frequently, for example every 5 s)",
+            "hint": "How else could the timing or the results be improved?",
+            "any": [
+              [
+                "repeat*",
+                "mean|average|each|ph|times|three"
+              ],
+              [
+                "mean|average"
+              ],
+              [
+                "sampl*|test*|drop*",
+                "more often|more frequent*|every 5|5 s|5 seconds|shorter|smaller"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Test more pH values between pH 6 and pH 8, using smaller intervals such as 6.5, 7.0 and 7.5. Repeat each pH three times and calculate a mean.",
+        "tests": [
+          {
+            "answer": "Test more pH values between pH 6 and pH 8, using smaller intervals such as 6.5, 7.0 and 7.5. Repeat each pH three times and calculate a mean.",
+            "expect": 2
+          },
+          {
+            "answer": "Use smaller pH intervals.",
+            "expect": 1
+          },
+          {
+            "answer": "Do it more carefully with better equipment.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp5-q13",
@@ -492,7 +797,207 @@
         "Level 1 (1 to 2 marks): simple, relevant statements such as mixing amylase and starch at different pH and testing with iodine, with little detail.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Top answers explain how pH is changed (buffers), how other variables are controlled (water bath, measured volumes), how the dependent variable is measured (sampling into iodine every 10 s) and what the end point is."
+      "explanation": "Top answers explain how pH is changed (buffers), how other variables are controlled (water bath, measured volumes), how the dependent variable is measured (sampling into iodine every 10 s) and what the end point is.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Put drops of iodine in each well of a spotting tile",
+            "hint": "How do you prepare to test for starch?",
+            "any": [
+              [
+                "iodine",
+                "spotting tile|tile|well*"
+              ]
+            ]
+          },
+          {
+            "text": "Add a buffer of known pH to the amylase (changes the independent variable)",
+            "hint": "How do you set the pH?",
+            "any": [
+              [
+                "buffer*"
+              ]
+            ]
+          },
+          {
+            "text": "Use measured volumes of amylase and starch (for example 2 cm³)",
+            "hint": "How much of each solution do you use?",
+            "any": [
+              [
+                "measured|same|equal|cm3|volume",
+                "amylase|enzyme|starch"
+              ]
+            ]
+          },
+          {
+            "text": "Place both tubes in a water bath at a set temperature (for example 35 °C) for a few minutes",
+            "hint": "How do you control the temperature?",
+            "any": [
+              [
+                "water bath|thermostat*"
+              ],
+              [
+                "35 °c|35°c|35 degrees"
+              ]
+            ]
+          },
+          {
+            "text": "Mix and start the stopwatch",
+            "hint": "When does timing begin?",
+            "any": [
+              [
+                "start*|begin",
+                "stopwatch|timer|clock|timing"
+              ],
+              [
+                "stopwatch|timer"
+              ]
+            ]
+          },
+          {
+            "text": "Every 10 seconds add a drop of the mixture to iodine",
+            "hint": "How do you follow the reaction?",
+            "any": [
+              [
+                "every|each|interval*",
+                "10|ten|seconds|30",
+                "drop*|sampl*|add*|iodine|test*"
+              ],
+              [
+                "drop*|sampl*",
+                "iodine",
+                "every|interval*|regular*"
+              ]
+            ]
+          },
+          {
+            "text": "Record the time when the iodine stays orange-brown (end point)",
+            "hint": "How do you know all the starch has gone?",
+            "any": [
+              [
+                "orange*|brown",
+                "stay*|remain*|no longer|doesnt|not|stops|record*|time|until|when"
+              ],
+              [
+                "no longer|not|doesnt|stops|until",
+                "blue-black|blue black|black|blue"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat for a range of pH values (for example pH 4 to 9)",
+            "hint": "Which pH values do you test?",
+            "any": [
+              [
+                "range|different|several|each|other|various",
+                "ph"
+              ],
+              [
+                "repeat*",
+                "ph|buffer*"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat three times and calculate a mean",
+            "hint": "How do you make the results more reliable?",
+            "any": [
+              [
+                "mean|average"
+              ],
+              [
+                "repeat*",
+                "three|3|times|several"
+              ]
+            ]
+          },
+          {
+            "text": "Calculate rate = 1 ÷ time and plot rate against pH",
+            "hint": "How do you process the results?",
+            "any": [
+              [
+                "rate",
+                "1|divided by|time|plot*|graph"
+              ],
+              [
+                "plot*|graph",
+                "ph"
+              ]
+            ]
+          },
+          {
+            "text": "Control variables: temperature, volumes and concentrations of amylase and starch, sampling interval",
+            "hint": "What must be kept the same?",
+            "any": [
+              [
+                "same|equal|constant|control*",
+                "temperature|volume*|concentration*|interval|amount*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 8,
+            "mark": 6,
+            "requires": [
+              2,
+              4,
+              6,
+              7,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "requires": [
+              2,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Put a drop of iodine solution into each well of a spotting tile. Put 2 cm³ of amylase and 1 cm³ of a buffer of known pH into a test tube, and 2 cm³ of starch solution into another tube. Place both tubes in a water bath at 35 °C for 5 minutes so they reach that temperature. Mix the starch with the amylase and start the stopwatch. Every 10 seconds, use a pipette to add a drop of the mixture to a new well of iodine. Record the time when the iodine stays orange-brown, which shows all the starch has been broken down. Repeat the experiment using buffers with a range of different pH values, from pH 4 to pH 9. Repeat each pH three times and calculate a mean time. Calculate the rate as 1 ÷ time and plot rate against pH. Keep the temperature and the volumes and concentrations of amylase and starch the same each time.",
+        "tests": [
+          {
+            "answer": "Put a drop of iodine solution into each well of a spotting tile. Put 2 cm³ of amylase and 1 cm³ of a buffer of known pH into a test tube, and 2 cm³ of starch solution into another tube. Place both tubes in a water bath at 35 °C for 5 minutes so they reach that temperature. Mix the starch with the amylase and start the stopwatch. Every 10 seconds, use a pipette to add a drop of the mixture to a new well of iodine. Record the time when the iodine stays orange-brown, which shows all the starch has been broken down. Repeat the experiment using buffers with a range of different pH values, from pH 4 to pH 9. Repeat each pH three times and calculate a mean time. Calculate the rate as 1 ÷ time and plot rate against pH. Keep the temperature and the volumes and concentrations of amylase and starch the same each time.",
+            "expect": 6
+          },
+          {
+            "answer": "Put a drop of iodine solution into each well of a spotting tile. Put 2 cm³ of amylase and 1 cm³ of a buffer of known pH into a test tube, and 2 cm³ of starch solution into another tube. Place both tubes in a water bath at 35 °C for 5 minutes so they reach that temperature. Mix the starch with the amylase and start the stopwatch. Every 10 seconds, use a pipette to add a drop of the mixture to a new well of iodine. Record the time when the iodine stays orange-brown, which shows all the starch has been broken down. Repeat the experiment using buffers with a range of different pH values, from pH 4 to pH 9. Calculate the rate as 1 ÷ time and plot rate against pH. Keep the temperature and the volumes and concentrations of amylase and starch the same each time.",
+            "expect": 5
+          },
+          {
+            "answer": "Mix amylase and starch with a buffer. Every 10 seconds put a drop into iodine. Time how long until it stops turning blue-black. Do this at different pH values.",
+            "expect": 3
+          },
+          {
+            "answer": "Mix amylase and starch at different pH and test with iodine.",
+            "expect": 1
+          },
+          {
+            "answer": "Mix starch and amylase and see what happens.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp5-q15",
@@ -507,7 +1012,163 @@
         "Level 1 (1 to 2 marks): describes the pattern or states that pH 7 is the optimum, with little explanation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Describing the pattern is not explaining it. The explanation must link pH to the shape of the active site and to how often starch can bind."
+      "explanation": "Describing the pattern is not explaining it. The explanation must link pH to the shape of the active site and to how often starch can bind.",
+      "rubric": {
+        "points": [
+          {
+            "text": "pH 7 is the optimum pH",
+            "hint": "What is special about pH 7?",
+            "any": [
+              [
+                "7",
+                "optimum|optimal|best|peak|maximum|fastest"
+              ],
+              [
+                "optimum|optimal",
+                "ph"
+              ]
+            ]
+          },
+          {
+            "text": "At the optimum, the active site has the right shape for starch to fit",
+            "hint": "What is the active site like at pH 7?",
+            "any": [
+              [
+                "starch|substrate",
+                "fit*|bind*|complementary",
+                "active site"
+              ]
+            ]
+          },
+          {
+            "text": "Maximum number of enzyme-substrate complexes form, so rate is highest",
+            "hint": "How does this affect the number of reactions?",
+            "any": [
+              [
+                "most|more|maximum|many|highest|greatest",
+                "enzyme-substrate|enzyme substrate|complex*|collisions"
+              ]
+            ]
+          },
+          {
+            "text": "Away from the optimum, pH alters the bonds holding the protein's shape; the active site changes shape",
+            "hint": "What does pH do to the enzyme away from pH 7?",
+            "any": [
+              [
+                "active site",
+                "chang*|alter*|distort*|deform*|different shape"
+              ],
+              [
+                "bond*",
+                "break*|broken|disrupt*|chang*|alter*"
+              ]
+            ],
+            "reject": [
+              [
+                "enzyme*|amylase|it",
+                "kill*|die|dies|died|dead"
+              ]
+            ]
+          },
+          {
+            "text": "Starch fits less well or not at all, so fewer enzyme-substrate complexes form and rate decreases",
+            "hint": "What does this mean for the starch?",
+            "any": [
+              [
+                "starch|substrate",
+                "not|no longer|cannot|cant|doesnt|less well|fewer|unable|less",
+                "fit*|bind*|complementary"
+              ],
+              [
+                "fewer|less",
+                "enzyme-substrate|enzyme substrate|complex*"
+              ]
+            ]
+          },
+          {
+            "text": "At extreme pH the enzyme is denatured",
+            "hint": "What happens at very high or very low pH?",
+            "any": [
+              [
+                "denatur*"
+              ]
+            ],
+            "reject": [
+              [
+                "enzyme*|amylase|it",
+                "kill*|die|dies|died|dead"
+              ]
+            ]
+          },
+          {
+            "text": "The explanation covers pH below the optimum (rise from pH 4 to 7)",
+            "hint": "Explain the rise as well as the fall.",
+            "any": [
+              [
+                "below|lower than|less than|under|acidic|either side|above and below|away from|far from|either",
+                "optimum|7"
+              ]
+            ]
+          },
+          {
+            "text": "The explanation covers pH above the optimum (fall from pH 7 to 9)",
+            "hint": "Explain the fall as well as the rise.",
+            "any": [
+              [
+                "above|higher than|more than|over|alkaline|either side|above and below|away from|far from|either",
+                "optimum|7"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              4,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "pH 7 is the optimum pH for amylase. At pH 7 the active site has the right shape, so starch fits into the active site. So the maximum number of enzyme-substrate complexes form and the rate is highest. Below and above the optimum, the pH alters the bonds that hold the protein's shape, so the active site changes shape. Starch fits less well, so fewer enzyme-substrate complexes form and the rate decreases. At extreme pH values, such as pH 4 and pH 9, the enzyme is denatured.",
+        "tests": [
+          {
+            "answer": "pH 7 is the optimum pH for amylase. At pH 7 the active site has the right shape, so starch fits into the active site. So the maximum number of enzyme-substrate complexes form and the rate is highest. Below and above the optimum, the pH alters the bonds that hold the protein's shape, so the active site changes shape. Starch fits less well, so fewer enzyme-substrate complexes form and the rate decreases. At extreme pH values, such as pH 4 and pH 9, the enzyme is denatured.",
+            "expect": 4
+          },
+          {
+            "answer": "pH 7 is the optimum. Above and below it the active site changes shape.",
+            "expect": 2
+          },
+          {
+            "answer": "pH 7 is the optimum. At pH 9 the enzyme dies.",
+            "expect": 1
+          },
+          {
+            "answer": "The enzyme is killed by the acid at low pH.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

@@ -243,7 +243,62 @@
         "1 mark: so the water level is exactly at the spout / the can is just full",
         "1 mark: otherwise extra water (not displaced by the object) would be collected, making the measured volume too large"
       ],
-      "explanation": "Only the water pushed out by the object should go into the measuring cylinder. Extra drips would make the volume too large and the calculated density too small."
+      "explanation": "Only the water pushed out by the object should go into the measuring cylinder. Extra drips would make the volume too large and the calculated density too small.",
+      "rubric": {
+        "points": [
+          {
+            "text": "So the water level is exactly at the spout / the can is just full",
+            "hint": "Say where the water level is when the dripping stops.",
+            "any": [
+              [
+                "level|surface",
+                "spout|top"
+              ],
+              [
+                "just full|exactly full|full to the spout|full to the brim|level with the spout|at the spout"
+              ]
+            ]
+          },
+          {
+            "text": "Otherwise extra water (not displaced by the object) would be collected, making the measured volume too large",
+            "hint": "Say what would go wrong with the volume measured.",
+            "any": [
+              [
+                "extra|more|additional",
+                "water",
+                "collect*|cylinder|measur*"
+              ],
+              [
+                "volume",
+                "too large|too big|too high|larger|bigger|greater|overestimat*"
+              ],
+              [
+                "only",
+                "displac*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "So that the water level is exactly at the spout. Otherwise extra water that was not displaced by the object would be collected, making the measured volume too large.",
+        "tests": [
+          {
+            "answer": "So that the water level is exactly at the spout. Otherwise extra water that was not displaced by the object would be collected, making the measured volume too large.",
+            "expect": 2
+          },
+          {
+            "answer": "So the water level is at the spout.",
+            "expect": 1
+          },
+          {
+            "answer": "So the object does not splash.",
+            "expect": 0
+          },
+          {
+            "answer": "To wait until the water stops dripping from the spout.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "phys-rp5-q06",
@@ -339,7 +394,51 @@
         "1 mark: with eye level with the water surface (to avoid parallax)",
         "1 mark: read from the bottom of the meniscus"
       ],
-      "explanation": "Reading from above or below eye level gives a parallax error. The water surface curves, so the reading is taken from the bottom of the curve (meniscus)."
+      "explanation": "Reading from above or below eye level gives a parallax error. The water surface curves, so the reading is taken from the bottom of the curve (meniscus).",
+      "rubric": {
+        "points": [
+          {
+            "text": "With eye level with the water surface (to avoid parallax)",
+            "hint": "Say where your eye should be.",
+            "any": [
+              [
+                "eye*",
+                "level|line"
+              ]
+            ]
+          },
+          {
+            "text": "Read from the bottom of the meniscus",
+            "hint": "Say which part of the curved surface you read.",
+            "any": [
+              [
+                "bottom|lowest",
+                "meniscus"
+              ]
+            ],
+            "reject": [
+              [
+                "top of the meniscus|top of meniscus"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Put the cylinder on a flat surface, with your eye level with the water surface, and read the scale at the bottom of the meniscus.",
+        "tests": [
+          {
+            "answer": "Put the cylinder on a flat surface, with your eye level with the water surface, and read the scale at the bottom of the meniscus.",
+            "expect": 2
+          },
+          {
+            "answer": "Read the top of the meniscus at eye level.",
+            "expect": 1
+          },
+          {
+            "answer": "Look at it carefully.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "phys-rp5-q10",
@@ -423,7 +522,56 @@
         "1 mark: vernier callipers / micrometer",
         "1 mark: higher resolution (for example 0.1 mm or 0.01 mm), so a smaller percentage uncertainty in the volume"
       ],
-      "explanation": "A 1 mm uncertainty in 10 mm is 10%, and cubing the length makes the error in volume even bigger. Callipers read to 0.1 mm or better."
+      "explanation": "A 1 mm uncertainty in 10 mm is 10%, and cubing the length makes the error in volume even bigger. Callipers read to 0.1 mm or better.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Vernier callipers / micrometer",
+            "hint": "Name a better measuring instrument.",
+            "any": [
+              [
+                "vernier*|calliper*|caliper*|micrometer*"
+              ]
+            ]
+          },
+          {
+            "text": "Higher resolution (for example 0.1 mm or 0.01 mm), so a smaller percentage uncertainty in the volume",
+            "hint": "Explain exactly why the instrument gives better measurements.",
+            "any": [
+              [
+                "resolution",
+                "higher|better|greater|smaller|0.1|0.01"
+              ],
+              [
+                "0.1 mm|0.01 mm|0.1mm|0.01mm"
+              ],
+              [
+                "percentage",
+                "uncertaint*|error"
+              ],
+              [
+                "smaller|less|lower|reduc*",
+                "uncertaint*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Use vernier callipers. They have a higher resolution of 0.1 mm, so the percentage uncertainty in the volume is smaller.",
+        "tests": [
+          {
+            "answer": "Use vernier callipers. They have a higher resolution of 0.1 mm, so the percentage uncertainty in the volume is smaller.",
+            "expect": 2
+          },
+          {
+            "answer": "Vernier callipers, because they are more accurate.",
+            "expect": 1
+          },
+          {
+            "answer": "A longer ruler.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "phys-rp5-q14",
@@ -455,7 +603,52 @@
       "markScheme": [
         "1 mark: oil has a lower density than water"
       ],
-      "explanation": "A liquid with a lower density floats on top of a liquid with a higher density. Equal volumes of oil have less mass than water."
+      "explanation": "A liquid with a lower density floats on top of a liquid with a higher density. Equal volumes of oil have less mass than water.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Oil has a lower density than water",
+            "hint": "Compare the densities of the two liquids.",
+            "any": [
+              {
+                "terms": [
+                  "oil",
+                  "less dense|lower density|smaller density|less density|density is lower|density is less|density is smaller|0.92"
+                ],
+                "ordered": true
+              },
+              [
+                "water",
+                "more dense|denser|higher density|greater density|density is higher|density is greater"
+              ]
+            ],
+            "reject": [
+              [
+                "oil is more dense|oil is denser|oil has a higher density|oil has a greater density|oil is heavier"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Cooking oil has a lower density than water.",
+        "tests": [
+          {
+            "answer": "Cooking oil has a lower density than water.",
+            "expect": 1
+          },
+          {
+            "answer": "oil is less dense than water",
+            "expect": 1
+          },
+          {
+            "answer": "Oil is lighter than water.",
+            "expect": 0
+          },
+          {
+            "answer": "Oil is thicker than water.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "phys-rp5-q15",
@@ -471,7 +664,197 @@
         "Level 1 (1 to 2 marks): simple statements, such as weigh the stone and put it in water, without a clear way to find the volume.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Top answers explain why the water must be level with the spout before starting, how the object is lowered without splashing, how the volume is read accurately, and use density = mass ÷ volume."
+      "explanation": "Top answers explain why the water must be level with the spout before starting, how the object is lowered without splashing, how the volume is read accurately, and use density = mass ÷ volume.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Measure the mass of the stone with a top pan balance (zeroed first)",
+            "hint": "Say how you find the mass.",
+            "any": [
+              [
+                "mass",
+                "balance|scale*"
+              ],
+              [
+                "weigh*",
+                "balance|scale*|stone"
+              ]
+            ]
+          },
+          {
+            "text": "Fill a eureka can with water until it overflows from the spout",
+            "hint": "Name the apparatus used to find the volume.",
+            "any": [
+              [
+                "eureka|displacement can|overflow can"
+              ]
+            ]
+          },
+          {
+            "text": "Wait until dripping stops",
+            "hint": "Think about when you start.",
+            "any": [
+              [
+                "drip*|stops overflowing|stopped overflowing"
+              ]
+            ]
+          },
+          {
+            "text": "Place an empty measuring cylinder under the spout to collect the displaced water",
+            "hint": "Say how the displaced water is collected and measured.",
+            "any": [
+              [
+                "measuring cylinder",
+                "collect*|spout|under|displac*|catch*"
+              ],
+              [
+                "collect*",
+                "water|displac*"
+              ]
+            ]
+          },
+          {
+            "text": "Tie the stone to a thread and lower it gently into the water until fully submerged",
+            "hint": "Say how the stone goes into the water.",
+            "any": [
+              [
+                "lower*|place*|put*",
+                "stone|it",
+                "gently|careful*|slowly|thread|string|submerg*|fully"
+              ]
+            ]
+          },
+          {
+            "text": "Read the volume at eye level from the bottom of the meniscus",
+            "hint": "Say how the volume is read accurately.",
+            "any": [
+              [
+                "eye",
+                "level|line"
+              ],
+              [
+                "meniscus"
+              ]
+            ]
+          },
+          {
+            "text": "Volume of water collected = volume of stone",
+            "hint": "Link the water collected to the stone.",
+            "any": [
+              [
+                "volume",
+                "displac*|water",
+                "stone"
+              ]
+            ]
+          },
+          {
+            "text": "Density = mass ÷ volume",
+            "hint": "Say how density is calculated.",
+            "any": [
+              {
+                "terms": [
+                  "density|rho",
+                  "mass|m",
+                  "divided by",
+                  "volume|v"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "volume divided by mass|v divided by m"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat and find a mean",
+            "hint": "Think about how to make the result more reliable.",
+            "any": [
+              [
+                "mean|average"
+              ],
+              [
+                "repeat*",
+                "three times|3 times|twice|several times|more times|at least|again"
+              ]
+            ]
+          },
+          {
+            "text": "Give units (g/cm³ or kg/m³)",
+            "hint": "State the units of density.",
+            "any": [
+              [
+                "g divided by cm3|g per cm3|kg divided by m3|kg per m3|g cm-3|kg m-3"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "requires": [
+              1,
+              2,
+              4,
+              8
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "requires": [
+              1,
+              2
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Measure the mass of the stone with a top pan balance, zeroed first. Fill a eureka can with water until it overflows from the spout, and wait until the dripping stops. Place an empty measuring cylinder under the spout. Tie the stone to a thread and lower it gently into the water until it is fully submerged. Collect the displaced water in the measuring cylinder and read the volume at eye level from the bottom of the meniscus. The volume of water collected is the volume of the stone. Calculate density = mass ÷ volume, in g/cm³. Repeat and find a mean.",
+        "tests": [
+          {
+            "answer": "Measure the mass of the stone with a top pan balance, zeroed first. Fill a eureka can with water until it overflows from the spout, and wait until the dripping stops. Place an empty measuring cylinder under the spout. Tie the stone to a thread and lower it gently into the water until it is fully submerged. Collect the displaced water in the measuring cylinder and read the volume at eye level from the bottom of the meniscus. The volume of water collected is the volume of the stone. Calculate density = mass ÷ volume, in g/cm³. Repeat and find a mean.",
+            "expect": 6
+          },
+          {
+            "answer": "Weigh the stone on a balance. Put it in a eureka can full of water and collect the water that comes out in a measuring cylinder. Density = mass ÷ volume.",
+            "expect": 4
+          },
+          {
+            "answer": "Weigh the stone and put it in water.",
+            "expect": 1
+          },
+          {
+            "answer": "Look at the stone and guess how heavy it is.",
+            "expect": 0
+          },
+          {
+            "answer": "Weigh the stone on a balance. Put it in a eureka can and collect the water in a measuring cylinder. Density = volume ÷ mass.",
+            "expect": 3
+          }
+        ]
+      }
     }
   ]
 }

@@ -505,7 +505,40 @@
       "markScheme": [
         "1 mark: the motor effect"
       ],
-      "explanation": "Headphones are small loudspeakers."
+      "explanation": "Headphones are small loudspeakers.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The motor effect",
+            "hint": "Name the effect that makes the coil move.",
+            "any": [
+              [
+                "motor effect"
+              ]
+            ],
+            "reject": [
+              [
+                "generator effect"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The motor effect.",
+        "tests": [
+          {
+            "answer": "motor effect",
+            "expect": 1
+          },
+          {
+            "answer": "the generator effect",
+            "expect": 0
+          },
+          {
+            "answer": "the sound effect",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-loudspeakers-q16",
@@ -527,7 +560,58 @@
         "1 mark: A is the (permanent) magnet",
         "1 mark: B is the coil (of wire)"
       ],
-      "explanation": "Part A is the permanent magnet, which provides a strong magnetic field across the gap. Part B is the coil, which sits in that gap and is attached to the cone. When a changing current flows in the coil, the motor effect makes the coil and cone vibrate."
+      "explanation": "Part A is the permanent magnet, which provides a strong magnetic field across the gap. Part B is the coil, which sits in that gap and is attached to the cone. When a changing current flows in the coil, the motor effect makes the coil and cone vibrate.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A is the (permanent) magnet",
+            "hint": "Name part A.",
+            "any": [
+              [
+                "a is the permanent magnet|a is the magnet|a is a magnet|a is a permanent magnet|a permanent magnet|a magnet|a the magnet|a the permanent magnet|a - magnet|a - permanent magnet"
+              ]
+            ],
+            "reject": [
+              [
+                "=A coil|A: coil|A = coil|A is the coil|A is a coil|A - coil|a is the coil|b is the magnet|b is a magnet|b magnet|b the magnet|b permanent magnet|b is the permanent magnet|b is a permanent magnet"
+              ]
+            ]
+          },
+          {
+            "text": "B is the coil (of wire)",
+            "hint": "Name part B.",
+            "any": [
+              [
+                "b is the coil|b is a coil|b coil|b the coil|b - coil|b is the wire|b wire|b is wire"
+              ]
+            ],
+            "reject": [
+              [
+                "b is the magnet|b is a magnet|b magnet|b the magnet|b permanent magnet|b is the permanent magnet|b is a permanent magnet|b is the cone|b cone"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A is the permanent magnet. B is the coil of wire.",
+        "tests": [
+          {
+            "answer": "A: magnet, B: coil",
+            "expect": 2
+          },
+          {
+            "answer": "A is the magnet. B is the cone.",
+            "expect": 1
+          },
+          {
+            "answer": "A is the coil and B is the magnet.",
+            "expect": 0
+          },
+          {
+            "answer": "A: cone, B: amplifier",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-loudspeakers-q17",
@@ -544,7 +628,75 @@
         "1 mark: larger current gives a larger force on the coil (F = BIl)",
         "1 mark: so the cone vibrates with a larger amplitude"
       ],
-      "explanation": "Loudness depends on amplitude, which depends on the size of the force."
+      "explanation": "Loudness depends on amplitude, which depends on the size of the force.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Larger current gives a larger force on the coil (F = BIl)",
+            "hint": "Link the current to the force on the coil.",
+            "any": [
+              {
+                "terms": [
+                  "increas*|more|bigger|larger|greater|higher|raise*|stronger",
+                  "force"
+                ],
+                "ordered": true
+              },
+              [
+                "force",
+                "increas*|more|bigger|larger|greater|higher|raise*|stronger"
+              ],
+              [
+                "bil"
+              ]
+            ],
+            "reject": [
+              [
+                "smaller force|less force|weaker force"
+              ]
+            ]
+          },
+          {
+            "text": "So the cone vibrates with a larger amplitude",
+            "hint": "Say how the cone's vibration changes.",
+            "any": [
+              [
+                "amplitude",
+                "increas*|more|bigger|larger|greater|higher|raise*|stronger"
+              ],
+              [
+                "vibrat*|mov*",
+                "further|larger distance|more violently|bigger distance"
+              ]
+            ],
+            "reject": [
+              [
+                "amplitude",
+                "smaller|less|decreas*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A larger current gives a larger force on the coil (F = BIl), so the cone vibrates with a larger amplitude, making a louder sound.",
+        "tests": [
+          {
+            "answer": "A larger current gives a larger force on the coil (F = BIl), so the cone vibrates with a larger amplitude, making a louder sound.",
+            "expect": 2
+          },
+          {
+            "answer": "The force on the coil is bigger.",
+            "expect": 1
+          },
+          {
+            "answer": "There is more electricity so it is louder.",
+            "expect": 0
+          },
+          {
+            "answer": "The frequency increases.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-loudspeakers-q18",
@@ -563,7 +715,65 @@
         "1 mark: as the cone moves out it pushes air particles together, forming compressions (and as it moves in it forms rarefactions)",
         "1 mark: these pressure variations travel through the air as a longitudinal wave"
       ],
-      "explanation": "The cone transfers its vibration to the air, creating alternating high and low pressure regions."
+      "explanation": "The cone transfers its vibration to the air, creating alternating high and low pressure regions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "As the cone moves out it pushes air particles together, forming compressions (and as it moves in it forms rarefactions)",
+            "hint": "Say what the cone does to the air particles.",
+            "any": [
+              [
+                "compression*|rarefaction*"
+              ],
+              [
+                "push*|squash*|compress*",
+                "air|particles"
+              ]
+            ]
+          },
+          {
+            "text": "These pressure variations travel through the air as a longitudinal wave",
+            "hint": "Say how the disturbance gets to your ear, and what kind of wave it is.",
+            "any": [
+              [
+                "longitudinal"
+              ],
+              [
+                "pressure",
+                "vari*|wave|travel*|spread*"
+              ],
+              [
+                "compressions and rarefactions",
+                "travel*|spread*|move* through|pass*"
+              ]
+            ],
+            "reject": [
+              [
+                "transverse"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "As the cone moves out it pushes the air particles together, forming compressions, and as it moves in it forms rarefactions. These pressure variations travel through the air as a longitudinal wave.",
+        "tests": [
+          {
+            "answer": "As the cone moves out it pushes the air particles together, forming compressions, and as it moves in it forms rarefactions. These pressure variations travel through the air as a longitudinal wave.",
+            "expect": 2
+          },
+          {
+            "answer": "The cone pushes the air particles together to make compressions.",
+            "expect": 1
+          },
+          {
+            "answer": "The cone makes a noise.",
+            "expect": 0
+          },
+          {
+            "answer": "It makes a transverse wave in the air.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-loudspeakers-q19",
@@ -580,7 +790,66 @@
         "1 mark: the sound has the same frequency as the alternating current",
         "1 mark: the force (and so the cone) changes direction twice in each cycle, giving one complete vibration per cycle"
       ],
-      "explanation": "The cone follows the current: one full oscillation of current gives one full oscillation of the cone."
+      "explanation": "The cone follows the current: one full oscillation of current gives one full oscillation of the cone.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The sound has the same frequency as the alternating current",
+            "hint": "Compare the two frequencies.",
+            "any": [
+              [
+                "same",
+                "frequency"
+              ],
+              [
+                "frequency",
+                "equal*|match*|identical"
+              ]
+            ],
+            "reject": [
+              [
+                "frequency",
+                "double|twice|half"
+              ]
+            ]
+          },
+          {
+            "text": "The force (and so the cone) changes direction twice in each cycle, giving one complete vibration per cycle",
+            "hint": "Explain how the cone follows the current.",
+            "any": [
+              [
+                "vibrat*|oscillat*|moves in and out|moves back and forth",
+                "each|every|per|once|one",
+                "cycle|oscillation"
+              ],
+              [
+                "cone|force",
+                "follow*|in step|revers*|changes direction|change direction",
+                "current"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The sound has the same frequency as the alternating current. The force on the coil, and so the cone, changes direction twice in each cycle of the current, so the cone makes one complete vibration per cycle.",
+        "tests": [
+          {
+            "answer": "The sound has the same frequency as the alternating current. The force on the coil, and so the cone, changes direction twice in each cycle of the current, so the cone makes one complete vibration per cycle.",
+            "expect": 2
+          },
+          {
+            "answer": "They have the same frequency.",
+            "expect": 1
+          },
+          {
+            "answer": "A bigger current gives a higher frequency.",
+            "expect": 0
+          },
+          {
+            "answer": "The frequency is double the current.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-loudspeakers-q20",
@@ -599,7 +868,61 @@
         "1 mark: a light cone has a small mass",
         "1 mark: so the force produces a large acceleration and the cone can follow rapid (high-frequency) changes in current"
       ],
-      "explanation": "From F = ma, a small mass gives a large acceleration for the same force."
+      "explanation": "From F = ma, a small mass gives a large acceleration for the same force.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A light cone has a small mass",
+            "hint": "Use the word mass.",
+            "any": [
+              [
+                "small|low|less|little|light|tiny",
+                "mass"
+              ],
+              [
+                "mass",
+                "small|low|less"
+              ]
+            ]
+          },
+          {
+            "text": "So the force produces a large acceleration and the cone can follow rapid (high-frequency) changes in current",
+            "hint": "Link the mass to how the cone responds to the force.",
+            "any": [
+              [
+                "accelerat*",
+                "large|big|greater|more|quick*|easily|high"
+              ],
+              [
+                "respond*|follow*|vibrat*|move*",
+                "quick*|fast*|rapid*|high frequenc*|easily"
+              ],
+              [
+                "f = ma|f=ma"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A light cone has a small mass, so the force produces a large acceleration (F = ma) and the cone can follow rapid, high-frequency changes in the current.",
+        "tests": [
+          {
+            "answer": "A light cone has a small mass, so the force produces a large acceleration (F = ma) and the cone can follow rapid, high-frequency changes in the current.",
+            "expect": 2
+          },
+          {
+            "answer": "It has a small mass.",
+            "expect": 1
+          },
+          {
+            "answer": "Paper is cheap.",
+            "expect": 0
+          },
+          {
+            "answer": "So it does not break.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-loudspeakers-q21",
@@ -617,7 +940,59 @@
         "1 mark: the current still alternates with the same frequency and amplitude",
         "1 mark: so the cone still vibrates in the same way (only the phase is reversed), giving the same pitch and loudness"
       ],
-      "explanation": "Reversing the connections reverses the force at each instant, but the cone still vibrates in and out at the same frequency and amplitude."
+      "explanation": "Reversing the connections reverses the force at each instant, but the cone still vibrates in and out at the same frequency and amplitude.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The current still alternates with the same frequency and amplitude",
+            "hint": "Think about what happens to the current when the connections are swapped.",
+            "any": [
+              [
+                "same|unchanged|still",
+                "frequency|amplitude"
+              ],
+              [
+                "still",
+                "alternat*"
+              ]
+            ]
+          },
+          {
+            "text": "So the cone still vibrates in the same way (only the phase is reversed), giving the same pitch and loudness",
+            "hint": "Say how the cone's vibration and the sound compare.",
+            "any": [
+              [
+                "same|unchanged",
+                "pitch|loudness|volume|vibrat*|way"
+              ],
+              [
+                "cone",
+                "still|same",
+                "vibrat*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The current still alternates with the same frequency and amplitude, so the cone still vibrates in the same way (only the phase is reversed), giving the same pitch and loudness.",
+        "tests": [
+          {
+            "answer": "The current still alternates with the same frequency and amplitude, so the cone still vibrates in the same way (only the phase is reversed), giving the same pitch and loudness.",
+            "expect": 2
+          },
+          {
+            "answer": "The current still alternates at the same frequency.",
+            "expect": 1
+          },
+          {
+            "answer": "It does not matter which way round it goes.",
+            "expect": 0
+          },
+          {
+            "answer": "The speaker is broken.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-loudspeakers-q22",
@@ -637,7 +1012,103 @@
         "1 mark: a loudspeaker uses the motor effect: a varying current produces a force that makes the cone vibrate and produce sound",
         "1 mark: a microphone uses the generator effect: sound makes the diaphragm and coil vibrate, inducing a varying p.d. or current"
       ],
-      "explanation": "They are mirror images: the loudspeaker turns electrical signals into sound, the microphone turns sound into electrical signals."
+      "explanation": "They are mirror images: the loudspeaker turns electrical signals into sound, the microphone turns sound into electrical signals.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both contain a coil attached to a cone or diaphragm in the field of a permanent magnet",
+            "hint": "Say what parts they have in common.",
+            "any": [
+              [
+                "both",
+                "coil|magnet"
+              ],
+              [
+                "coil",
+                "magnet|field",
+                "cone|diaphragm"
+              ]
+            ]
+          },
+          {
+            "text": "A loudspeaker uses the motor effect: a varying current produces a force that makes the cone vibrate and produce sound",
+            "hint": "Say which effect a loudspeaker uses and what it does.",
+            "any": [
+              {
+                "terms": [
+                  "loudspeaker|speaker",
+                  "motor effect"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "motor effect",
+                  "loudspeaker|speaker"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "loudspeaker|speaker",
+                  "current",
+                  "force"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "loudspeaker uses the generator effect|loudspeaker generator effect|speaker uses the generator effect|generator effect is used in a loudspeaker|generator effect in a loudspeaker|generator effect in loudspeaker"
+              ]
+            ]
+          },
+          {
+            "text": "A microphone uses the generator effect: sound makes the diaphragm and coil vibrate, inducing a varying p.d. or current",
+            "hint": "Say which effect a microphone uses and what it does.",
+            "any": [
+              {
+                "terms": [
+                  "microphone|mic",
+                  "generator effect|induc*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "generator effect",
+                  "microphone|mic"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "microphone uses the motor effect|microphone motor effect|motor effect is used in a microphone|motor effect in a microphone|motor effect in microphone"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Both contain a coil attached to a cone or diaphragm in the field of a permanent magnet. A loudspeaker uses the motor effect: a varying current in the coil produces a force that makes the cone vibrate and produce sound. A microphone uses the generator effect: sound makes the diaphragm and coil vibrate in the field, inducing a varying p.d.",
+        "tests": [
+          {
+            "answer": "Both contain a coil attached to a cone or diaphragm in the field of a permanent magnet. A loudspeaker uses the motor effect: a varying current in the coil produces a force that makes the cone vibrate and produce sound. A microphone uses the generator effect: sound makes the diaphragm and coil vibrate in the field, inducing a varying p.d.",
+            "expect": 3
+          },
+          {
+            "answer": "A loudspeaker uses the motor effect and a microphone uses the generator effect.",
+            "expect": 2
+          },
+          {
+            "answer": "A loudspeaker uses the generator effect and a microphone uses the motor effect.",
+            "expect": 0
+          },
+          {
+            "answer": "One makes sound and one records sound.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-loudspeakers-q23",
@@ -652,7 +1123,136 @@
         "Level 1 (1 to 2 marks): names parts with limited explanation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Magnet gives the field; coil carries current and feels the force; cone pushes the air."
+      "explanation": "Magnet gives the field; coil carries current and feels the force; cone pushes the air.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Permanent magnet provides a strong (radial) magnetic field",
+            "hint": "Say what the magnet is for.",
+            "any": [
+              [
+                "magnet",
+                "field|provid*|produc*"
+              ]
+            ]
+          },
+          {
+            "text": "Coil of wire sits in the gap in the field and carries the varying current from the amplifier",
+            "hint": "Say what the coil carries.",
+            "any": [
+              [
+                "coil",
+                "current|amplifier"
+              ]
+            ]
+          },
+          {
+            "text": "Coil is attached to a cone (diaphragm)",
+            "hint": "Say what the coil is connected to.",
+            "any": [
+              [
+                "coil",
+                "attach*|fixed|connected|joined|glued",
+                "cone|diaphragm"
+              ]
+            ]
+          },
+          {
+            "text": "Cone is light and has a large surface area to push on the air",
+            "hint": "Say what the cone does and why its design suits this.",
+            "any": [
+              [
+                "cone|diaphragm",
+                "push*|move*|vibrat*",
+                "air"
+              ],
+              [
+                "cone",
+                "light|large surface|large area|big area|surface area"
+              ]
+            ]
+          },
+          {
+            "text": "Flexible suspension holds the cone in place and returns it to the centre",
+            "hint": "Say what holds the cone in place.",
+            "any": [
+              [
+                "suspension|spring*|flexible|surround",
+                "hold*|return*|centre|center|place|back"
+              ]
+            ]
+          },
+          {
+            "text": "Terminals connect the coil to the amplifier",
+            "hint": "Say how the coil is connected to the amplifier.",
+            "any": [
+              [
+                "terminal*|wires|leads",
+                "amplifier|connect*"
+              ]
+            ]
+          },
+          {
+            "text": "Current in the field gives a force on the coil (motor effect), moving the cone",
+            "hint": "Say why the coil moves.",
+            "any": [
+              [
+                "force|motor effect",
+                "coil|cone"
+              ]
+            ]
+          },
+          {
+            "text": "Names the main parts: magnet, coil and cone",
+            "hint": "Name the main parts.",
+            "any": [
+              [
+                "magnet",
+                "coil|cone"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              2
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "A permanent magnet provides a strong magnetic field across a gap. The coil of wire sits in this gap and carries the varying current from the amplifier, so a force acts on it (the motor effect). The coil is attached to a cone, which is light and has a large surface area so it can push on the air and make it vibrate. A flexible suspension holds the cone in place and returns it to the centre. Terminals connect the coil to the amplifier.",
+        "tests": [
+          {
+            "answer": "It has a magnet, a coil and a cone.",
+            "expect": 1
+          },
+          {
+            "answer": "The magnet provides a magnetic field. The coil carries the current from the amplifier, so there is a force on it. The cone pushes the air.",
+            "expect": 4
+          },
+          {
+            "answer": "It has a speaker and some wires.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-loudspeakers-q24",
@@ -671,7 +1271,185 @@
         "Level 1 (1 to 2 marks): simple statements, for example the magnet makes the cone move.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The full chain is: a.c., motor effect force, force reversing, cone vibrating, pressure variations, with frequency giving pitch and current size giving loudness."
+      "explanation": "The full chain is: a.c., motor effect force, force reversing, cone vibrating, pressure variations, with frequency giving pitch and current size giving loudness.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Coil attached to cone sits in the field of a permanent magnet",
+            "hint": "Describe where the coil is.",
+            "any": [
+              [
+                "coil",
+                "field|magnet"
+              ]
+            ]
+          },
+          {
+            "text": "Alternating current flows in the coil",
+            "hint": "Describe the current in the coil.",
+            "any": [
+              [
+                "alternating|ac|changing|varying",
+                "current",
+                "coil"
+              ],
+              [
+                "current",
+                "coil",
+                "alternat*|changes direction"
+              ]
+            ]
+          },
+          {
+            "text": "Current at right angles to the field, so there is a force on the coil (motor effect, Fleming's left-hand rule)",
+            "hint": "Explain why there is a force on the coil.",
+            "any": [
+              [
+                "motor effect"
+              ],
+              [
+                "force",
+                "coil|wire"
+              ]
+            ]
+          },
+          {
+            "text": "When the current reverses, the force reverses",
+            "hint": "Say what happens to the force when the current changes direction.",
+            "any": [
+              {
+                "terms": [
+                  "current",
+                  "force",
+                  "revers*|changes direction|change direction|opposite|other way"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "force",
+                  "revers*|changes direction|change direction|opposite|other way",
+                  "current"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Coil and cone are pushed out and in, so they vibrate",
+            "hint": "Describe the motion of the cone.",
+            "any": [
+              [
+                "cone|coil|diaphragm",
+                "vibrat*|in and out|back and forth|oscillat*"
+              ]
+            ]
+          },
+          {
+            "text": "Cone moving out creates compressions, moving in creates rarefactions",
+            "hint": "Describe what the cone does to the air.",
+            "any": [
+              [
+                "compression*|rarefaction*"
+              ]
+            ]
+          },
+          {
+            "text": "Pressure variations travel as a longitudinal sound wave",
+            "hint": "Describe the sound wave produced.",
+            "any": [
+              [
+                "longitudinal"
+              ],
+              [
+                "pressure",
+                "vari*|wave|travel*"
+              ]
+            ],
+            "reject": [
+              [
+                "transverse"
+              ]
+            ]
+          },
+          {
+            "text": "Frequency of sound equals frequency of current, so frequency controls pitch",
+            "hint": "Say what controls the pitch.",
+            "any": [
+              [
+                "frequency",
+                "pitch"
+              ]
+            ]
+          },
+          {
+            "text": "Larger current gives larger force (F = BIl), larger amplitude, louder sound",
+            "hint": "Say what controls the loudness.",
+            "any": [
+              [
+                "current|amplitude|force",
+                "louder|loudness|loud|volume"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              8,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The coil is attached to the cone and sits in the magnetic field of a permanent magnet. An alternating current from the amplifier flows in the coil. The current is at right angles to the field, so there is a force on the coil (the motor effect). When the current reverses, the force reverses, so the coil and cone are pushed out and in and vibrate. As the cone moves out it creates compressions, and as it moves in it creates rarefactions. These pressure variations travel through the air as a longitudinal sound wave. The frequency of the sound equals the frequency of the current, so the frequency of the current controls the pitch. A larger current gives a larger force (F = BIl), so the cone vibrates with a larger amplitude and the sound is louder.",
+        "tests": [
+          {
+            "answer": "The coil is attached to the cone and sits in the magnetic field of a permanent magnet. An alternating current from the amplifier flows in the coil. The current is at right angles to the field, so there is a force on the coil (the motor effect). When the current reverses, the force reverses, so the coil and cone are pushed out and in and vibrate. As the cone moves out it creates compressions, and as it moves in it creates rarefactions. These pressure variations travel through the air as a longitudinal sound wave. The frequency of the sound equals the frequency of the current, so the frequency of the current controls the pitch. A larger current gives a larger force (F = BIl), so the cone vibrates with a larger amplitude and the sound is louder.",
+            "expect": 6
+          },
+          {
+            "answer": "The magnet makes the cone move.",
+            "expect": 0
+          },
+          {
+            "answer": "There is a force on the coil because of the motor effect. The cone vibrates and makes compressions in the air.",
+            "expect": 3
+          },
+          {
+            "answer": "An alternating current flows in the coil, which is in the field of the magnet. There is a force on the coil (the motor effect). When the current reverses, the force reverses, so the cone vibrates.",
+            "expect": 4
+          }
+        ]
+      }
     },
     {
       "id": "p7-loudspeakers-q25",
@@ -706,7 +1484,40 @@
       "markScheme": [
         "1 mark: a compression (region of higher pressure)"
       ],
-      "explanation": "The cone pushes the air particles closer together."
+      "explanation": "The cone pushes the air particles closer together.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A compression (region of higher pressure)",
+            "hint": "Name the region formed when the air particles are pushed together.",
+            "any": [
+              [
+                "compression*|higher pressure|high pressure|increased pressure"
+              ]
+            ],
+            "reject": [
+              [
+                "rarefaction*|lower pressure|low pressure"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A compression (a region of higher pressure).",
+        "tests": [
+          {
+            "answer": "compression",
+            "expect": 1
+          },
+          {
+            "answer": "a rarefaction",
+            "expect": 0
+          },
+          {
+            "answer": "a vacuum",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

@@ -231,7 +231,46 @@
       "markScheme": [
         "1 mark: otherwise the spots / samples would dissolve into the solvent in the beaker (instead of moving up the paper)"
       ],
-      "explanation": "The samples need to be carried up the paper by the solvent. If they sit under the solvent surface, they just dissolve into the bulk liquid."
+      "explanation": "The samples need to be carried up the paper by the solvent. If they sit under the solvent surface, they just dissolve into the bulk liquid.",
+      "rubric": {
+        "points": [
+          {
+            "text": "otherwise the spots / samples would dissolve into the solvent in the beaker (instead of moving up the paper)",
+            "hint": "What would happen to the spots if the solvent covered them?",
+            "any": [
+              [
+                "spot*|sample*|dye*|ink*|colour*|color*|substance*|food colouring",
+                "dissolv*|wash*|run*|mix*|go into|diffus*|spread",
+                "solvent|beaker|water"
+              ],
+              [
+                "not|wouldnt|wont|cannot|cant",
+                "move|travel|go|rise|separate",
+                "up|paper"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Otherwise the spots would dissolve into the solvent in the beaker instead of moving up the paper.",
+        "tests": [
+          {
+            "answer": "Otherwise the spots would dissolve into the solvent in the beaker instead of moving up the paper.",
+            "expect": 1
+          },
+          {
+            "answer": "The dyes would wash off into the solvent.",
+            "expect": 1
+          },
+          {
+            "answer": "So the solvent stays lower.",
+            "expect": 0
+          },
+          {
+            "answer": "To make it a fair test.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp6-q05",
@@ -296,7 +335,60 @@
         "1 mark: X is a mixture that contains dyes A and B (not C)",
         "1 mark: because its spots have the same Rf values (and colours) as A and B"
       ],
-      "explanation": "Matching Rf values in the same solvent show the substances are probably the same. X has no spot at Rf 0.50, so it does not contain dye C."
+      "explanation": "Matching Rf values in the same solvent show the substances are probably the same. X has no spot at Rf 0.50, so it does not contain dye C.",
+      "rubric": {
+        "points": [
+          {
+            "text": "X is a mixture that contains dyes A and B (not C)",
+            "hint": "Which of the known dyes are in X?",
+            "any": [
+              [
+                "=A",
+                "=B",
+                "contain*|has|have|made of|mixture|includes|present|made up|in it"
+              ]
+            ],
+            "reject": [
+              [
+                "x is pure|pure substance|single substance|x contains c|contains dye c"
+              ]
+            ]
+          },
+          {
+            "text": "because its spots have the same Rf values (and colours) as A and B",
+            "hint": "Use the data in the table as evidence.",
+            "any": [
+              [
+                "same|match*|equal|identical",
+                "rf|r f|values"
+              ],
+              [
+                "0.30|0.3",
+                "0.70|0.7"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "X is a mixture that contains dyes A and B, but not C. This is because its two spots have the same Rf values as A and B (0.30 and 0.70).",
+        "tests": [
+          {
+            "answer": "X is a mixture that contains dyes A and B, but not C. This is because its two spots have the same Rf values as A and B (0.30 and 0.70).",
+            "expect": 2
+          },
+          {
+            "answer": "X is a mixture of A and B.",
+            "expect": 1
+          },
+          {
+            "answer": "X is a pure substance.",
+            "expect": 0
+          },
+          {
+            "answer": "X contains C.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp6-q07",
@@ -318,7 +410,65 @@
         "1 mark: the substance is insoluble in the solvent (water)",
         "1 mark: repeat the chromatography using a different solvent (for example ethanol) and compare with known substances"
       ],
-      "explanation": "A substance can only move up the paper if it dissolves in the mobile phase. A different solvent may dissolve it and let it be identified."
+      "explanation": "A substance can only move up the paper if it dissolves in the mobile phase. A different solvent may dissolve it and let it be identified.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the substance is insoluble in the solvent (water)",
+            "hint": "Think about whether the substance dissolves in the solvent.",
+            "any": [
+              [
+                "insoluble"
+              ],
+              [
+                "not|doesnt|dont|wont|cannot|cant",
+                "dissolv*|soluble"
+              ]
+            ],
+            "reject": [
+              [
+                "is soluble|very soluble|most soluble|more soluble"
+              ]
+            ]
+          },
+          {
+            "text": "repeat the chromatography using a different solvent (for example ethanol) and compare with known substances",
+            "hint": "What could be changed in the chromatography to make the substance move?",
+            "any": [
+              [
+                "different|another|other|alternative|organic",
+                "solvent"
+              ],
+              [
+                "ethanol|propanone|alcohol|acetone"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The substance is insoluble in water, so it does not move up the paper with the solvent. The student could repeat the chromatography using a different solvent, such as ethanol, and compare the result with known substances.",
+        "tests": [
+          {
+            "answer": "The substance is insoluble in water, so it does not move up the paper with the solvent. The student could repeat the chromatography using a different solvent, such as ethanol, and compare the result with known substances.",
+            "expect": 2
+          },
+          {
+            "answer": "It does not dissolve in water.",
+            "expect": 1
+          },
+          {
+            "answer": "Use a different solvent.",
+            "expect": 1
+          },
+          {
+            "answer": "It is too heavy to move.",
+            "expect": 0
+          },
+          {
+            "answer": "It is the most soluble substance.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp6-q08",
@@ -372,7 +522,67 @@
       "markScheme": [
         "1 mark each, up to 2: large spots spread and overlap with other spots; small spots separate more clearly; it is easier to find the centre of a small spot, giving more accurate Rf values"
       ],
-      "explanation": "Large spots produce long smears. Their centres are hard to locate, and neighbouring substances may not separate."
+      "explanation": "Large spots produce long smears. Their centres are hard to locate, and neighbouring substances may not separate.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "large spots spread and overlap with other spots",
+            "hint": "What could happen to big spots next to each other?",
+            "any": [
+              [
+                "overlap*|merge*|run into|blur*|smudge*"
+              ],
+              [
+                "not|dont|doesnt|wont|wouldnt|avoid*|prevent*|stop*",
+                "overlap*|merge*|run into|blur*|spread*"
+              ]
+            ]
+          },
+          {
+            "text": "small spots separate more clearly",
+            "hint": "Think about how clearly the substances separate.",
+            "any": [
+              [
+                "separat*",
+                "clear*|better|distinct|more"
+              ]
+            ]
+          },
+          {
+            "text": "it is easier to find the centre of a small spot, giving more accurate Rf values",
+            "hint": "Think about measuring the distance a spot has moved.",
+            "any": [
+              [
+                "centre|center|middle"
+              ],
+              [
+                "accurate*|precise*",
+                "rf|distance|measure*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Large spots spread out and overlap with other spots. It is easier to find the centre of a small spot, giving more accurate Rf values.",
+        "tests": [
+          {
+            "answer": "Large spots spread out and overlap with other spots. It is easier to find the centre of a small spot, giving more accurate Rf values.",
+            "expect": 2
+          },
+          {
+            "answer": "So they don't overlap.",
+            "expect": 1
+          },
+          {
+            "answer": "To save ink. So the spots separate more clearly.",
+            "expect": 1
+          },
+          {
+            "answer": "To save ink. To make it neat.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp6-q11",
@@ -410,7 +620,58 @@
         "1 mark: it suggests the dye is pure, but two substances could have the same Rf value in water (or one could be insoluble and hidden on the start line)",
         "1 mark: it should be tested in other solvents; a pure substance gives a single spot in all solvents"
       ],
-      "explanation": "One spot in one solvent is good evidence but not proof. Running the dye in a second solvent, or checking its melting point, would confirm it is pure."
+      "explanation": "One spot in one solvent is good evidence but not proof. Running the dye in a second solvent, or checking its melting point, would confirm it is pure.",
+      "rubric": {
+        "points": [
+          {
+            "text": "it suggests the dye is pure, but two substances could have the same Rf value in water (or one could be insoluble and hidden on the start line)",
+            "hint": "Could a mixture still give only one spot in water?",
+            "any": [
+              [
+                "two|2|more than one|different|several|other|multiple",
+                "substances|dyes|compounds|chemicals|components",
+                "same rf|same distance|same height|similar rf|same position|same value|together|overlap*|same spot"
+              ],
+              [
+                "insoluble|not dissolv*|doesnt dissolve|dont dissolve|wont dissolve",
+                "substance*|dye*|another|other|some|one|start line|baseline"
+              ]
+            ]
+          },
+          {
+            "text": "it should be tested in other solvents; a pure substance gives a single spot in all solvents",
+            "hint": "How could the student check more thoroughly?",
+            "any": [
+              [
+                "different|another|other|more|several|range of|alternative|all|every",
+                "solvent*"
+              ],
+              [
+                "melting point|boiling point"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "One spot suggests the dye is pure, but two substances could have the same Rf value in water, or one could be insoluble and stay hidden on the start line. The dye should be tested in other solvents, because a pure substance gives a single spot in every solvent.",
+        "tests": [
+          {
+            "answer": "One spot suggests the dye is pure, but two substances could have the same Rf value in water, or one could be insoluble and stay hidden on the start line. The dye should be tested in other solvents, because a pure substance gives a single spot in every solvent.",
+            "expect": 2
+          },
+          {
+            "answer": "Two substances could have the same Rf value in water.",
+            "expect": 1
+          },
+          {
+            "answer": "The student is right because it only has one spot.",
+            "expect": 0
+          },
+          {
+            "answer": "It is pure.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp6-q13",
@@ -462,7 +723,188 @@
         "Level 1 (1 to 2 marks): simple statements, such as put spots on paper in water and see how far they go.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The question asks how Rf values are used. Good answers explain how the measurements are taken and that matching Rf values (in the same solvent) identify substances."
+      "explanation": "The question asks how Rf values are used. Good answers explain how the measurements are taken and that matching Rf values (in the same solvent) identify substances.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "draw a pencil start line about 1.5 cm from the bottom of the paper",
+            "hint": "What is the start line drawn with, and why does it matter?",
+            "any": [
+              [
+                "pencil",
+                "line|start|baseline|origin"
+              ]
+            ]
+          },
+          {
+            "text": "put small spots of the food colouring and dyes A, B and C on the line, spaced apart",
+            "hint": "How are the samples put on the paper?",
+            "any": [
+              [
+                "spot*|dot*",
+                "colouring|coloring|dye*|sample*|line"
+              ]
+            ]
+          },
+          {
+            "text": "add solvent (water) to a beaker to a depth below the start line",
+            "hint": "Where must the solvent level be?",
+            "any": [
+              [
+                "solvent|water",
+                "below|under|beneath|lower than"
+              ],
+              [
+                "line|spot*",
+                "above",
+                "solvent|water"
+              ],
+              [
+                "not|doesnt|dont|never",
+                "cover*|touch*|reach*|submerge*",
+                "line|spot*"
+              ]
+            ]
+          },
+          {
+            "text": "hang the paper so the bottom dips into the solvent, not touching the sides; put a lid on",
+            "hint": "How is the paper set up in the beaker?",
+            "any": [
+              [
+                "lid|watch glass|cling film|clingfilm"
+              ],
+              [
+                "paper",
+                "dip*|hang*"
+              ]
+            ]
+          },
+          {
+            "text": "leave until the solvent is near the top; remove and mark the solvent front in pencil",
+            "hint": "When do you take the paper out, and what do you mark?",
+            "any": [
+              [
+                "solvent front"
+              ],
+              [
+                "near|close to|almost|nearly",
+                "top"
+              ]
+            ]
+          },
+          {
+            "text": "measure distance moved by solvent and by the centre of each spot from the start line",
+            "hint": "What measurements do you take?",
+            "any": [
+              [
+                "measur*",
+                "distance*|how far|spot*|solvent"
+              ]
+            ]
+          },
+          {
+            "text": "Rf = distance moved by substance ÷ distance moved by solvent",
+            "hint": "Give the equation for Rf.",
+            "any": [
+              {
+                "terms": [
+                  "spot|substance|dye|sample|colour|compound",
+                  "divided by",
+                  "solvent"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "solvent",
+                  "divided by",
+                  "spot|substance|dye|sample|colour|compound"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "compare Rf values and colours: spots in the food colouring with the same Rf as a known dye show that dye is present",
+            "hint": "How do the Rf values identify the dyes?",
+            "any": [
+              [
+                "same|match*|equal|identical|compare*",
+                "rf|r f"
+              ],
+              [
+                "same|match*",
+                "height|distance|position|level"
+              ]
+            ]
+          },
+          {
+            "text": "number of spots shows how many substances are present",
+            "hint": "What does the number of spots tell you?",
+            "any": [
+              [
+                "number of spots|how many spots|more than one spot|several spots|two or more spots"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "requires": [
+              3,
+              7,
+              8
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "requires": [
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Draw a pencil start line about 1.5 cm from the bottom of the chromatography paper. Put small spots of the food colouring and of dyes A, B and C on the line, spaced apart. Pour water into a beaker to a depth below the start line. Hang the paper so the bottom dips into the solvent without touching the sides, and put a lid on the beaker. Leave until the solvent is near the top, then remove the paper and mark the solvent front in pencil. Let it dry. Measure the distance moved by the solvent and by the centre of each spot from the start line. Calculate Rf = distance moved by substance ÷ distance moved by solvent. If a spot in the food colouring has the same Rf value and colour as a known dye, that dye is present. The number of spots shows how many substances are in the food colouring.",
+        "tests": [
+          {
+            "answer": "Draw a pencil start line about 1.5 cm from the bottom of the chromatography paper. Put small spots of the food colouring and of dyes A, B and C on the line, spaced apart. Pour water into a beaker to a depth below the start line. Hang the paper so the bottom dips into the solvent without touching the sides, and put a lid on the beaker. Leave until the solvent is near the top, then remove the paper and mark the solvent front in pencil. Let it dry. Measure the distance moved by the solvent and by the centre of each spot from the start line. Calculate Rf = distance moved by substance ÷ distance moved by solvent. If a spot in the food colouring has the same Rf value and colour as a known dye, that dye is present. The number of spots shows how many substances are in the food colouring.",
+            "expect": 6
+          },
+          {
+            "answer": "Put spots of the dyes on a pencil line. Put the paper in water. Compare how far the spots move.",
+            "expect": 2
+          },
+          {
+            "answer": "Draw a line in pencil and put spots of each dye on it. Put the paper in a beaker of water with the water below the line. Measure how far each spot moves. Rf = distance moved by the spot / distance moved by the solvent.",
+            "expect": 4
+          },
+          {
+            "answer": "Put the food colouring in water and look at it.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

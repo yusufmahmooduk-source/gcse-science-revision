@@ -395,7 +395,40 @@
       "markScheme": [
         "1 mark: diffuse reflection (scattering)"
       ],
-      "explanation": "Rough surfaces scatter light in many directions."
+      "explanation": "Rough surfaces scatter light in many directions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Diffuse reflection (scattering)",
+            "hint": "Name the type of reflection.",
+            "any": [
+              [
+                "diffuse|diffused|scatter*"
+              ]
+            ],
+            "reject": [
+              [
+                "specular"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Diffuse reflection (scattering).",
+        "tests": [
+          {
+            "answer": "diffuse reflection",
+            "expect": 1
+          },
+          {
+            "answer": "specular reflection",
+            "expect": 0
+          },
+          {
+            "answer": "refraction",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-visible-light-q12",
@@ -411,7 +444,46 @@
       "markScheme": [
         "1 mark: it absorbs all wavelengths / colours of light (reflects none)"
       ],
-      "explanation": "No light is reflected to your eye, so it looks black."
+      "explanation": "No light is reflected to your eye, so it looks black.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It absorbs all wavelengths / colours of light (reflects none)",
+            "hint": "Say what happens to every colour of light that hits it.",
+            "any": [
+              [
+                "absorb*",
+                "all|every"
+              ],
+              [
+                "no|none|not|doesnt|does not",
+                "reflect*",
+                "light|colour*|color*|wavelength*|any"
+              ]
+            ],
+            "reject": [
+              [
+                "reflect* all|reflects black|reflects the black"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It absorbs all wavelengths (colours) of light and reflects none.",
+        "tests": [
+          {
+            "answer": "It absorbs all colours of light.",
+            "expect": 1
+          },
+          {
+            "answer": "It reflects black light.",
+            "expect": 0
+          },
+          {
+            "answer": "Because it is dark.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-visible-light-q13",
@@ -428,7 +500,67 @@
         "1 mark: the petals reflect red light (wavelengths)",
         "1 mark: and absorb the other colours / wavelengths"
       ],
-      "explanation": "Opaque colour depends on which wavelengths are reflected most strongly."
+      "explanation": "Opaque colour depends on which wavelengths are reflected most strongly.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The petals reflect red light (wavelengths)",
+            "hint": "Say what happens to the red light.",
+            "any": [
+              {
+                "terms": [
+                  "reflect*",
+                  "red"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "red",
+                  "light|wavelength*|colour",
+                  "reflected|is reflected"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "absorb* red|absorbs the red|red is absorbed|red light is absorbed"
+              ]
+            ]
+          },
+          {
+            "text": "And absorb the other colours / wavelengths",
+            "hint": "Say what happens to all the other colours.",
+            "any": [
+              [
+                "absorb*",
+                "other|others|rest|remaining|every other|all other|all the other|all colours except|all wavelengths except|apart from"
+              ]
+            ],
+            "reject": [
+              [
+                "reflect* all|reflects every"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The petals reflect red light and absorb all the other colours (wavelengths) of light.",
+        "tests": [
+          {
+            "answer": "It reflects red light.",
+            "expect": 1
+          },
+          {
+            "answer": "It absorbs red light.",
+            "expect": 0
+          },
+          {
+            "answer": "Because it is a red flower.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-visible-light-q14",
@@ -448,7 +580,99 @@
         "1 mark: specular reflection is from a smooth surface, in a single direction",
         "1 mark: diffuse reflection is from a rough surface, scattered in many directions"
       ],
-      "explanation": "Both obey the law of reflection at each point."
+      "explanation": "Both obey the law of reflection at each point.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Specular reflection is from a smooth surface, in a single direction",
+            "hint": "Describe the surface and direction for specular reflection.",
+            "any": [
+              {
+                "terms": [
+                  "specular",
+                  "smooth|flat|shiny|polished"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "specular",
+                  "single|one|same",
+                  "direction"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "smooth|flat|shiny",
+                  "specular"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "specular rough|specular is rough|specular is from a rough|specular reflection is from a rough|specular reflection is rough|specular reflection rough|specular reflection happens at a rough|specular happens at a rough|specular is at a rough|specular scatter*|specular is scatter*|specular is from a scatter*|specular reflection is from a scatter*|specular reflection is scatter*|specular reflection scatter*|specular reflection happens at a scatter*|specular happens at a scatter*|specular is at a scatter*|specular many directions|specular is many directions|specular is from a many directions|specular reflection is from a many directions|specular reflection is many directions|specular reflection many directions|specular reflection happens at a many directions|specular happens at a many directions|specular is at a many directions"
+              ]
+            ]
+          },
+          {
+            "text": "Diffuse reflection is from a rough surface, scattered in many directions",
+            "hint": "Describe the surface and direction for diffuse reflection.",
+            "any": [
+              {
+                "terms": [
+                  "diffuse",
+                  "rough|uneven|bumpy|matt"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "diffuse",
+                  "scatter*|many|different|all",
+                  "direction*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "diffuse",
+                  "scatter*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "rough",
+                  "diffuse"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "diffuse smooth|diffuse is smooth|diffuse is from a smooth|diffuse reflection is from a smooth|diffuse reflection is smooth|diffuse reflection smooth|diffuse reflection happens at a smooth|diffuse happens at a smooth|diffuse is at a smooth|diffuse single direction|diffuse is single direction|diffuse is from a single direction|diffuse reflection is from a single direction|diffuse reflection is single direction|diffuse reflection single direction|diffuse reflection happens at a single direction|diffuse happens at a single direction|diffuse is at a single direction|diffuse one direction|diffuse is one direction|diffuse is from a one direction|diffuse reflection is from a one direction|diffuse reflection is one direction|diffuse reflection one direction|diffuse reflection happens at a one direction|diffuse happens at a one direction|diffuse is at a one direction"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Specular reflection is from a smooth surface, so the light is reflected in a single direction. Diffuse reflection is from a rough surface, so the light is scattered in many directions.",
+        "tests": [
+          {
+            "answer": "Specular reflection happens at a smooth surface.",
+            "expect": 1
+          },
+          {
+            "answer": "Specular is from a rough surface and diffuse is from a smooth surface.",
+            "expect": 0
+          },
+          {
+            "answer": "One is clearer.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-visible-light-q15",
@@ -465,7 +689,66 @@
         "1 mark: the filter transmits green wavelengths",
         "1 mark: and absorbs the other wavelengths / colours"
       ],
-      "explanation": "Filters remove colours by absorption; they do not add colour."
+      "explanation": "Filters remove colours by absorption; they do not add colour.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The filter transmits green wavelengths",
+            "hint": "Say what happens to green light at the filter.",
+            "any": [
+              {
+                "terms": [
+                  "transmit*|let*|pass*|allow*|through",
+                  "green"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "green",
+                  "transmitted|through|passes|pass"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "adds green|colours the light|absorbs green|green is absorbed|green light is absorbed"
+              ]
+            ]
+          },
+          {
+            "text": "And absorbs the other wavelengths / colours",
+            "hint": "Say what happens to the other colours.",
+            "any": [
+              [
+                "absorb*|block*",
+                "other|others|rest|remaining|every other|all other|all the other|all colours except|all wavelengths except|apart from"
+              ]
+            ],
+            "reject": [
+              [
+                "adds green|colours the light|turns the light green"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The filter transmits green wavelengths of light and absorbs all the other wavelengths (colours).",
+        "tests": [
+          {
+            "answer": "It lets green light through.",
+            "expect": 1
+          },
+          {
+            "answer": "It turns the light green.",
+            "expect": 0
+          },
+          {
+            "answer": "It absorbs green light.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-visible-light-q16",
@@ -501,7 +784,84 @@
         "1 mark: shorts look black",
         "1 mark: because blue shorts only reflect blue; the green light is absorbed"
       ],
-      "explanation": "Under coloured light, objects can only reflect colours present in the light."
+      "explanation": "Under coloured light, objects can only reflect colours present in the light.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Shirt looks green because white reflects all colours, including green",
+            "hint": "Say how the shirt looks and why.",
+            "any": [
+              [
+                "shirt looks green|shirt appears green|shirt will look green|shirt will appear green|shirt look green|shirt appear green|shirt is green|shirt are green|shirt would look green|shirt would appear green|shirt turns green|shirt turn green|shirt will be green|shirt would be green|shirt goes green|shirt will now look green|shirt now looks green|shirt now appears green|shirt will now appear green|shirt seem green|shirt seems green|shirt will seem green|shirt look like they are green|shirt look like it is green|shirt appear to be green|shirt appears to be green|shirt will appear to be green|shirt will look to be green|shirt also looks green|shirt also appears green|shirt also look green|shirt also appear green|shirt will also look green|shirt will also appear green|shirt both look green|shirt both appear green|shirt will both look green|shirt will both appear green",
+                "reflect*"
+              ]
+            ],
+            "reject": [
+              [
+                "shirt looks black|shirt appears black|shirt will look black|shirt will appear black|shirt look black|shirt appear black|shirt is black|shirt are black|shirt would look black|shirt would appear black|shirt turns black|shirt turn black|shirt will be black|shirt would be black|shirt goes black|shirt will now look black|shirt now looks black|shirt now appears black|shirt will now appear black|shirt seem black|shirt seems black|shirt will seem black|shirt look like they are black|shirt look like it is black|shirt appear to be black|shirt appears to be black|shirt will appear to be black|shirt will look to be black|shirt also looks black|shirt also appears black|shirt also look black|shirt also appear black|shirt will also look black|shirt will also appear black|shirt both look black|shirt both appear black|shirt will both look black|shirt will both appear black|shirt looks white|shirt appears white|shirt will look white|shirt will appear white|shirt look white|shirt appear white|shirt is white|shirt are white|shirt would look white|shirt would appear white|shirt turns white|shirt turn white|shirt will be white|shirt would be white|shirt goes white|shirt will now look white|shirt now looks white|shirt now appears white|shirt will now appear white|shirt seem white|shirt seems white|shirt will seem white|shirt look like they are white|shirt look like it is white|shirt appear to be white|shirt appears to be white|shirt will appear to be white|shirt will look to be white|shirt also looks white|shirt also appears white|shirt also look white|shirt also appear white|shirt will also look white|shirt will also appear white|shirt both look white|shirt both appear white|shirt will both look white|shirt will both appear white|shirt looks blue|shirt appears blue|shirt will look blue|shirt will appear blue|shirt look blue|shirt appear blue|shirt is blue|shirt are blue|shirt would look blue|shirt would appear blue|shirt turns blue|shirt turn blue|shirt will be blue|shirt would be blue|shirt goes blue|shirt will now look blue|shirt now looks blue|shirt now appears blue|shirt will now appear blue|shirt seem blue|shirt seems blue|shirt will seem blue|shirt look like they are blue|shirt look like it is blue|shirt appear to be blue|shirt appears to be blue|shirt will appear to be blue|shirt will look to be blue|shirt also looks blue|shirt also appears blue|shirt also look blue|shirt also appear blue|shirt will also look blue|shirt will also appear blue|shirt both look blue|shirt both appear blue|shirt will both look blue|shirt will both appear blue"
+              ]
+            ]
+          },
+          {
+            "text": "Shorts look black",
+            "hint": "Say how the shorts look.",
+            "any": [
+              [
+                "shorts looks black|shorts appears black|shorts will look black|shorts will appear black|shorts look black|shorts appear black|shorts is black|shorts are black|shorts would look black|shorts would appear black|shorts turns black|shorts turn black|shorts will be black|shorts would be black|shorts goes black|shorts will now look black|shorts now looks black|shorts now appears black|shorts will now appear black|shorts seem black|shorts seems black|shorts will seem black|shorts look like they are black|shorts look like it is black|shorts appear to be black|shorts appears to be black|shorts will appear to be black|shorts will look to be black|shorts also looks black|shorts also appears black|shorts also look black|shorts also appear black|shorts will also look black|shorts will also appear black|shorts both look black|shorts both appear black|shorts will both look black|shorts will both appear black|shorts looks dark|shorts appears dark|shorts will look dark|shorts will appear dark|shorts look dark|shorts appear dark|shorts is dark|shorts are dark|shorts would look dark|shorts would appear dark|shorts turns dark|shorts turn dark|shorts will be dark|shorts would be dark|shorts goes dark|shorts will now look dark|shorts now looks dark|shorts now appears dark|shorts will now appear dark|shorts seem dark|shorts seems dark|shorts will seem dark|shorts look like they are dark|shorts look like it is dark|shorts appear to be dark|shorts appears to be dark|shorts will appear to be dark|shorts will look to be dark|shorts also looks dark|shorts also appears dark|shorts also look dark|shorts also appear dark|shorts will also look dark|shorts will also appear dark|shorts both look dark|shorts both appear dark|shorts will both look dark|shorts will both appear dark"
+              ]
+            ],
+            "reject": [
+              [
+                "shorts looks green|shorts appears green|shorts will look green|shorts will appear green|shorts look green|shorts appear green|shorts is green|shorts are green|shorts would look green|shorts would appear green|shorts turns green|shorts turn green|shorts will be green|shorts would be green|shorts goes green|shorts will now look green|shorts now looks green|shorts now appears green|shorts will now appear green|shorts seem green|shorts seems green|shorts will seem green|shorts look like they are green|shorts look like it is green|shorts appear to be green|shorts appears to be green|shorts will appear to be green|shorts will look to be green|shorts also looks green|shorts also appears green|shorts also look green|shorts also appear green|shorts will also look green|shorts will also appear green|shorts both look green|shorts both appear green|shorts will both look green|shorts will both appear green|shorts looks blue|shorts appears blue|shorts will look blue|shorts will appear blue|shorts look blue|shorts appear blue|shorts is blue|shorts are blue|shorts would look blue|shorts would appear blue|shorts turns blue|shorts turn blue|shorts will be blue|shorts would be blue|shorts goes blue|shorts will now look blue|shorts now looks blue|shorts now appears blue|shorts will now appear blue|shorts seem blue|shorts seems blue|shorts will seem blue|shorts look like they are blue|shorts look like it is blue|shorts appear to be blue|shorts appears to be blue|shorts will appear to be blue|shorts will look to be blue|shorts also looks blue|shorts also appears blue|shorts also look blue|shorts also appear blue|shorts will also look blue|shorts will also appear blue|shorts both look blue|shorts both appear blue|shorts will both look blue|shorts will both appear blue|shorts looks white|shorts appears white|shorts will look white|shorts will appear white|shorts look white|shorts appear white|shorts is white|shorts are white|shorts would look white|shorts would appear white|shorts turns white|shorts turn white|shorts will be white|shorts would be white|shorts goes white|shorts will now look white|shorts now looks white|shorts now appears white|shorts will now appear white|shorts seem white|shorts seems white|shorts will seem white|shorts look like they are white|shorts look like it is white|shorts appear to be white|shorts appears to be white|shorts will appear to be white|shorts will look to be white|shorts also looks white|shorts also appears white|shorts also look white|shorts also appear white|shorts will also look white|shorts will also appear white|shorts both look white|shorts both appear white|shorts will both look white|shorts will both appear white"
+              ]
+            ]
+          },
+          {
+            "text": "Because blue shorts only reflect blue; the green light is absorbed",
+            "hint": "Explain why the shorts look like this.",
+            "any": [
+              [
+                "absorb*",
+                "green"
+              ],
+              [
+                "only",
+                "reflect*",
+                "blue"
+              ],
+              [
+                "no|not|nothing|none",
+                "reflect*|light"
+              ]
+            ],
+            "reject": [
+              [
+                "reflect* green",
+                "shorts"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The shirt looks green because white reflects all colours, including the green light. The shorts look black. This is because blue shorts only reflect blue light, so the green light is absorbed and no light is reflected.",
+        "tests": [
+          {
+            "answer": "The shirt looks green because white reflects all colours. The shorts look black.",
+            "expect": 2
+          },
+          {
+            "answer": "The shirt looks white and the shorts look blue.",
+            "expect": 0
+          },
+          {
+            "answer": "The shorts look black.",
+            "expect": 1
+          },
+          {
+            "answer": "The shirt looks green. The shorts look green.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-visible-light-q17",
@@ -520,7 +880,62 @@
         "1 mark: frosted glass is translucent: it transmits light so the room is lit",
         "1 mark: but scatters the light, so people cannot see clearly through it (privacy)"
       ],
-      "explanation": "Translucent materials let light through without giving a clear image."
+      "explanation": "Translucent materials let light through without giving a clear image.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Frosted glass is translucent: it transmits light so the room is lit",
+            "hint": "Say what frosted glass does to light, and why that is useful.",
+            "any": [
+              [
+                "transmit*|let* light|lets light|allow* light|light",
+                "through|in|lit|enter*|pass*"
+              ],
+              [
+                "translucent"
+              ]
+            ],
+            "reject": [
+              [
+                "not",
+                "let* light|transmit*"
+              ]
+            ]
+          },
+          {
+            "text": "But scatters the light, so people cannot see clearly through it (privacy)",
+            "hint": "Say why you cannot see clearly through it.",
+            "any": [
+              [
+                "scatter*|diffuse*|blur*|distort*"
+              ],
+              [
+                "cannot|cant|not|unable",
+                "see*|clear*",
+                "through|in|clear*"
+              ],
+              [
+                "privacy|private"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Frosted glass is translucent: it transmits light, so the bathroom is still lit. But it scatters the light, so people cannot see clearly through it, which gives privacy.",
+        "tests": [
+          {
+            "answer": "So people cannot see in.",
+            "expect": 1
+          },
+          {
+            "answer": "It looks nice.",
+            "expect": 0
+          },
+          {
+            "answer": "It lets light in but scatters it so people cannot see through it.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p6-visible-light-q18",
@@ -535,7 +950,45 @@
       "markScheme": [
         "1 mark: an object that does not transmit light (it reflects or absorbs it)"
       ],
-      "explanation": "Opaque objects block light; their colour comes from reflected wavelengths."
+      "explanation": "Opaque objects block light; their colour comes from reflected wavelengths.",
+      "rubric": {
+        "points": [
+          {
+            "text": "An object that does not transmit light (it reflects or absorbs it)",
+            "hint": "Say whether light can pass through it.",
+            "any": [
+              [
+                "not|no|doesnt|does not|cannot|cant|dont|never",
+                "transmit*|pass* through|let* light|go through|through"
+              ],
+              [
+                "block*|stop*",
+                "light|all light"
+              ]
+            ],
+            "reject": [
+              [
+                "lets some light through|transmits some"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "An object that does not transmit light; it reflects or absorbs it instead.",
+        "tests": [
+          {
+            "answer": "It does not let light through.",
+            "expect": 1
+          },
+          {
+            "answer": "It lets some light through.",
+            "expect": 0
+          },
+          {
+            "answer": "It is dark.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-visible-light-q19",
@@ -555,7 +1008,139 @@
         "Level 2 (3 to 4 marks): explains both using specular and diffuse reflection with surface smoothness.",
         "Level 1 (1 to 2 marks): simple statement that one is smooth and one is rough."
       ],
-      "explanation": "The difference is the smoothness of the surface, not the amount of light reflected."
+      "explanation": "The difference is the smoothness of the surface, not the amount of light reflected.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both reflect most visible light (white wall reflects all wavelengths equally)",
+            "hint": "Compare how much light each reflects.",
+            "any": [
+              [
+                "both|wall|white",
+                "reflect*",
+                "all|most|equally|every"
+              ]
+            ]
+          },
+          {
+            "text": "Mirror is smooth: specular reflection in a single direction",
+            "hint": "Describe the mirror's surface and type of reflection.",
+            "any": [
+              [
+                "mirror",
+                "smooth|flat|polished"
+              ],
+              [
+                "mirror",
+                "specular"
+              ]
+            ],
+            "reject": [
+              [
+                "mirror rough|mirror is rough|mirror is a rough|mirror has a rough|mirror surface is rough|mirror gives rough|mirror gives a rough|mirror diffuse|mirror is diffuse|mirror is a diffuse|mirror has a diffuse|mirror surface is diffuse|mirror gives diffuse|mirror gives a diffuse"
+              ]
+            ]
+          },
+          {
+            "text": "Parallel rays stay parallel so a clear image forms",
+            "hint": "Say what happens to parallel rays at the mirror.",
+            "any": [
+              [
+                "parallel",
+                "stay*|remain*|still|reflected parallel|kept"
+              ],
+              [
+                "single|one|same",
+                "direction"
+              ]
+            ]
+          },
+          {
+            "text": "Wall is rough: diffuse reflection",
+            "hint": "Describe the wall's surface and type of reflection.",
+            "any": [
+              [
+                "wall",
+                "rough|uneven|bumpy|matt"
+              ],
+              [
+                "wall",
+                "diffuse"
+              ]
+            ],
+            "reject": [
+              [
+                "wall smooth|wall is smooth|wall is a smooth|wall has a smooth|wall surface is smooth|wall gives smooth|wall gives a smooth|wall specular|wall is specular|wall is a specular|wall has a specular|wall surface is specular|wall gives specular|wall gives a specular"
+              ]
+            ]
+          },
+          {
+            "text": "Normals point in many directions, so light is scattered",
+            "hint": "Say what happens to the light at the wall.",
+            "any": [
+              [
+                "scatter*|many directions|different directions|all directions"
+              ]
+            ]
+          },
+          {
+            "text": "Law of reflection obeyed at every point on both",
+            "hint": "Say which law still applies.",
+            "any": [
+              [
+                "law of reflection"
+              ],
+              [
+                "angle of incidence",
+                "angle of reflection"
+              ],
+              [
+                "normal*",
+                "different|many|direction*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Both reflect most visible light, and the white wall reflects all wavelengths equally. The mirror is smooth, so it gives specular reflection in a single direction: parallel rays stay parallel, so a clear image forms. The wall is rough, so it gives diffuse reflection. Its normals point in many directions, so the light is scattered. The law of reflection is obeyed at every point on both surfaces.",
+        "tests": [
+          {
+            "answer": "The mirror is smooth and the wall is rough.",
+            "expect": 2
+          },
+          {
+            "answer": "The mirror is smooth so it gives specular reflection and parallel rays stay parallel. The wall is rough so it gives diffuse reflection and scatters the light.",
+            "expect": 4
+          },
+          {
+            "answer": "The wall is white.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-visible-light-q20",
@@ -578,7 +1163,185 @@
         "Level 2 (3 to 4 marks): explains some colour effects with examples, limited on one area.",
         "Level 1 (1 to 2 marks): simple statements about colour."
       ],
-      "explanation": "Every colour effect is explained by which wavelengths are reflected, absorbed or transmitted."
+      "explanation": "Every colour effect is explained by which wavelengths are reflected, absorbed or transmitted.",
+      "rubric": {
+        "points": [
+          {
+            "text": "White light is a mixture of colours; each colour has a narrow band of wavelengths",
+            "hint": "Describe what white light is made of.",
+            "any": [
+              [
+                "white light",
+                "mixture|all colours|all the colours|many colours|range|spectrum|made of|made up"
+              ],
+              [
+                "colour|color",
+                "band|range",
+                "wavelength*|frequenc*"
+              ]
+            ]
+          },
+          {
+            "text": "Opaque objects: colour depends on wavelengths most strongly reflected; others absorbed",
+            "hint": "Explain the colour of an opaque object.",
+            "any": [
+              [
+                "opaque",
+                "reflect*"
+              ],
+              [
+                "colour|color",
+                "depend*|reflected|wavelength*",
+                "reflect*"
+              ]
+            ]
+          },
+          {
+            "text": "White: all wavelengths reflected equally; black: all absorbed",
+            "hint": "Explain white and black objects.",
+            "any": [
+              [
+                "white",
+                "reflect*",
+                "all|every|equally"
+              ],
+              [
+                "black",
+                "absorb*",
+                "all|every"
+              ]
+            ]
+          },
+          {
+            "text": "Example: red object reflects red, absorbs others; in blue light it looks black",
+            "hint": "Give an example of a coloured opaque object.",
+            "any": [
+              {
+                "terms": [
+                  "red|blue|green|yellow",
+                  "reflect*",
+                  "red|blue|green|yellow"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "reflect*",
+                  "red|blue|green|yellow"
+                ],
+                "ordered": true
+              },
+              [
+                "red looks black|red appears black|red will look black|red will appear black|red look black|red appear black|red is black|red are black|red would look black|red would appear black|red turns black|red turn black|red will be black|red would be black|red goes black|red will now look black|red now looks black|red now appears black|red will now appear black|red seem black|red seems black|red will seem black|red look like they are black|red look like it is black|red appear to be black|red appears to be black|red will appear to be black|red will look to be black|red also looks black|red also appears black|red also look black|red also appear black|red will also look black|red will also appear black|red both look black|red both appear black|red will both look black|red will both appear black|blue looks black|blue appears black|blue will look black|blue will appear black|blue look black|blue appear black|blue is black|blue are black|blue would look black|blue would appear black|blue turns black|blue turn black|blue will be black|blue would be black|blue goes black|blue will now look black|blue now looks black|blue now appears black|blue will now appear black|blue seem black|blue seems black|blue will seem black|blue look like they are black|blue look like it is black|blue appear to be black|blue appears to be black|blue will appear to be black|blue will look to be black|blue also looks black|blue also appears black|blue also look black|blue also appear black|blue will also look black|blue will also appear black|blue both look black|blue both appear black|blue will both look black|blue will both appear black|green looks black|green appears black|green will look black|green will appear black|green look black|green appear black|green is black|green are black|green would look black|green would appear black|green turns black|green turn black|green will be black|green would be black|green goes black|green will now look black|green now looks black|green now appears black|green will now appear black|green seem black|green seems black|green will seem black|green look like they are black|green look like it is black|green appear to be black|green appears to be black|green will appear to be black|green will look to be black|green also looks black|green also appears black|green also look black|green also appear black|green will also look black|green will also appear black|green both look black|green both appear black|green will both look black|green will both appear black|yellow looks black|yellow appears black|yellow will look black|yellow will appear black|yellow look black|yellow appear black|yellow is black|yellow are black|yellow would look black|yellow would appear black|yellow turns black|yellow turn black|yellow will be black|yellow would be black|yellow goes black|yellow will now look black|yellow now looks black|yellow now appears black|yellow will now appear black|yellow seem black|yellow seems black|yellow will seem black|yellow look like they are black|yellow look like it is black|yellow appear to be black|yellow appears to be black|yellow will appear to be black|yellow will look to be black|yellow also looks black|yellow also appears black|yellow also look black|yellow also appear black|yellow will also look black|yellow will also appear black|yellow both look black|yellow both appear black|yellow will both look black|yellow will both appear black"
+              ]
+            ]
+          },
+          {
+            "text": "Transparent objects transmit light without scattering; translucent transmit but scatter",
+            "hint": "Compare transparent and translucent objects.",
+            "any": [
+              [
+                "transparent",
+                "transmit*|through|clear*|without scatter*"
+              ],
+              [
+                "translucent",
+                "scatter*|transmit*|blur*"
+              ]
+            ]
+          },
+          {
+            "text": "Coloured transparent objects transmit only some wavelengths",
+            "hint": "Explain the colour of a coloured transparent object.",
+            "any": [
+              [
+                "transparent|glass|translucent",
+                "only|some|certain|particular",
+                "transmit*|through"
+              ]
+            ]
+          },
+          {
+            "text": "Colour filters absorb certain wavelengths and transmit others; e.g. red filter transmits red",
+            "hint": "Explain how a filter works.",
+            "any": [
+              [
+                "filter*",
+                "transmit*|let*|pass*|absorb*"
+              ]
+            ],
+            "reject": [
+              [
+                "filter*",
+                "add* colour|adds the colour|colours the light|dyes"
+              ]
+            ]
+          },
+          {
+            "text": "Filters in series can absorb all light",
+            "hint": "Explain what happens with two different filters.",
+            "any": [
+              [
+                "two|both|series|second|another",
+                "filter*",
+                "no light|all light|black|nothing|absorb*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              2,
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "White light is a mixture of colours, and each colour has a narrow band of wavelengths. The colour of an opaque object depends on which wavelengths are most strongly reflected; the other wavelengths are absorbed. A white object reflects all wavelengths equally, while a black object absorbs all wavelengths. For example, a red object reflects red and absorbs the other colours, so in blue light it looks black because there is no red light to reflect. Transparent objects transmit light without scattering it, while translucent objects transmit light but scatter it. A coloured transparent object transmits only some wavelengths. Colour filters absorb certain wavelengths and transmit others: a red filter transmits red light and absorbs the rest. Two different filters in series can absorb all the light, so no light gets through.",
+        "tests": [
+          {
+            "answer": "A red object reflects red light. White objects reflect all colours.",
+            "expect": 2
+          },
+          {
+            "answer": "Colours are what we see.",
+            "expect": 0
+          },
+          {
+            "answer": "Opaque objects reflect some wavelengths and absorb the rest, so a red object reflects red. White objects reflect all colours. Filters transmit one colour and absorb the others. Transparent objects transmit light.",
+            "expect": 6
+          }
+        ]
+      }
     },
     {
       "id": "p6-visible-light-q21",
@@ -653,7 +1416,40 @@
       "markScheme": [
         "1 mark: violet"
       ],
-      "explanation": "Violet has the shortest wavelength and highest frequency of visible light."
+      "explanation": "Violet has the shortest wavelength and highest frequency of visible light.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Violet",
+            "hint": "Name the colour at that end of the visible spectrum.",
+            "any": [
+              [
+                "violet|purple"
+              ]
+            ],
+            "reject": [
+              [
+                "red"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Violet.",
+        "tests": [
+          {
+            "answer": "violet",
+            "expect": 1
+          },
+          {
+            "answer": "red",
+            "expect": 0
+          },
+          {
+            "answer": "blue",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-visible-light-q25",
@@ -671,7 +1467,64 @@
         "1 mark: calm water is smooth, giving specular reflection in a single direction",
         "1 mark: windy water is rough, giving diffuse reflection / scattering, so no clear image"
       ],
-      "explanation": "The smoothness of the surface decides the type of reflection."
+      "explanation": "The smoothness of the surface decides the type of reflection.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Calm water is smooth, giving specular reflection in a single direction",
+            "hint": "Describe the calm surface and the type of reflection.",
+            "any": [
+              [
+                "calm|still|smooth",
+                "specular|single direction|one direction"
+              ],
+              [
+                "calm|still",
+                "smooth|flat|mirror"
+              ]
+            ],
+            "reject": [
+              [
+                "calm diffuse|calm is diffuse|calm water is diffuse|calm water gives diffuse|calm gives diffuse|calm day diffuse|calm rough|calm is rough|calm water is rough|calm water gives rough|calm gives rough|calm day rough|still diffuse|still is diffuse|still water is diffuse|still water gives diffuse|still gives diffuse|still day diffuse|still rough|still is rough|still water is rough|still water gives rough|still gives rough|still day rough"
+              ]
+            ]
+          },
+          {
+            "text": "Windy water is rough, giving diffuse reflection / scattering, so no clear image",
+            "hint": "Describe the windy surface and the type of reflection.",
+            "any": [
+              [
+                "wind*|rough|wave*|ripple*",
+                "diffuse|scatter*|many directions|different directions"
+              ],
+              [
+                "wind*",
+                "rough|wave*|ripple*|uneven"
+              ]
+            ],
+            "reject": [
+              [
+                "wind* specular|wind* is specular|wind* water is specular|wind* water gives specular|wind* gives specular|wind* day specular|wind* smooth|wind* is smooth|wind* water is smooth|wind* water gives smooth|wind* gives smooth|wind* day smooth"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "On a calm day the water is smooth, giving specular reflection in a single direction, so a clear image forms. On a windy day the water is rough, giving diffuse reflection: the light is scattered, so there is no clear image.",
+        "tests": [
+          {
+            "answer": "The calm water is smooth.",
+            "expect": 1
+          },
+          {
+            "answer": "It is too dark.",
+            "expect": 0
+          },
+          {
+            "answer": "Calm water gives specular reflection, but windy water is rough so it gives diffuse reflection.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p6-visible-light-q26",
@@ -690,7 +1543,56 @@
         "1 mark: under blue light, objects can only reflect blue light (if they reflect it at all)",
         "1 mark: so, e.g., red and black T-shirts both look black, and white and blue both look blue"
       ],
-      "explanation": "Colour appearance depends on the wavelengths in the light falling on the object."
+      "explanation": "Colour appearance depends on the wavelengths in the light falling on the object.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Under blue light, objects can only reflect blue light (if they reflect it at all)",
+            "hint": "Say what light the T-shirts can reflect.",
+            "any": [
+              [
+                "only",
+                "blue"
+              ],
+              [
+                "no|not|cannot|cant",
+                "red|green|other colour*|other light"
+              ]
+            ]
+          },
+          {
+            "text": "So, e.g., red and black T-shirts both look black, and white and blue both look blue",
+            "hint": "Give an example of two shirts that would look the same.",
+            "any": [
+              [
+                "red looks black|red t-shirt looks black|red t-shirts looks black|red shirt looks black|red shirts looks black|red one looks black|red top looks black|red appears black|red t-shirt appears black|red t-shirts appears black|red shirt appears black|red shirts appears black|red one appears black|red top appears black|red will look black|red t-shirt will look black|red t-shirts will look black|red shirt will look black|red shirts will look black|red one will look black|red top will look black|red will appear black|red t-shirt will appear black|red t-shirts will appear black|red shirt will appear black|red shirts will appear black|red one will appear black|red top will appear black|red look black|red t-shirt look black|red t-shirts look black|red shirt look black|red shirts look black|red one look black|red top look black|red appear black|red t-shirt appear black|red t-shirts appear black|red shirt appear black|red shirts appear black|red one appear black|red top appear black|red is black|red t-shirt is black|red t-shirts is black|red shirt is black|red shirts is black|red one is black|red top is black|red are black|red t-shirt are black|red t-shirts are black|red shirt are black|red shirts are black|red one are black|red top are black|red would look black|red t-shirt would look black|red t-shirts would look black|red shirt would look black|red shirts would look black|red one would look black|red top would look black|red would appear black|red t-shirt would appear black|red t-shirts would appear black|red shirt would appear black|red shirts would appear black|red one would appear black|red top would appear black|red turns black|red t-shirt turns black|red t-shirts turns black|red shirt turns black|red shirts turns black|red one turns black|red top turns black|red turn black|red t-shirt turn black|red t-shirts turn black|red shirt turn black|red shirts turn black|red one turn black|red top turn black|red will be black|red t-shirt will be black|red t-shirts will be black|red shirt will be black|red shirts will be black|red one will be black|red top will be black|red would be black|red t-shirt would be black|red t-shirts would be black|red shirt would be black|red shirts would be black|red one would be black|red top would be black|red goes black|red t-shirt goes black|red t-shirts goes black|red shirt goes black|red shirts goes black|red one goes black|red top goes black|red will now look black|red t-shirt will now look black|red t-shirts will now look black|red shirt will now look black|red shirts will now look black|red one will now look black|red top will now look black|red now looks black|red t-shirt now looks black|red t-shirts now looks black|red shirt now looks black|red shirts now looks black|red one now looks black|red top now looks black|red now appears black|red t-shirt now appears black|red t-shirts now appears black|red shirt now appears black|red shirts now appears black|red one now appears black|red top now appears black|red will now appear black|red t-shirt will now appear black|red t-shirts will now appear black|red shirt will now appear black|red shirts will now appear black|red one will now appear black|red top will now appear black|red seem black|red t-shirt seem black|red t-shirts seem black|red shirt seem black|red shirts seem black|red one seem black|red top seem black|red seems black|red t-shirt seems black|red t-shirts seems black|red shirt seems black|red shirts seems black|red one seems black|red top seems black|red will seem black|red t-shirt will seem black|red t-shirts will seem black|red shirt will seem black|red shirts will seem black|red one will seem black|red top will seem black|red look like they are black|red t-shirt look like they are black|red t-shirts look like they are black|red shirt look like they are black|red shirts look like they are black|red one look like they are black|red top look like they are black|red look like it is black|red t-shirt look like it is black|red t-shirts look like it is black|red shirt look like it is black|red shirts look like it is black|red one look like it is black|red top look like it is black|red appear to be black|red t-shirt appear to be black|red t-shirts appear to be black|red shirt appear to be black|red shirts appear to be black|red one appear to be black|red top appear to be black|red appears to be black|red t-shirt appears to be black|red t-shirts appears to be black|red shirt appears to be black|red shirts appears to be black|red one appears to be black|red top appears to be black|red will appear to be black|red t-shirt will appear to be black|red t-shirts will appear to be black|red shirt will appear to be black|red shirts will appear to be black|red one will appear to be black|red top will appear to be black|red will look to be black|red t-shirt will look to be black|red t-shirts will look to be black|red shirt will look to be black|red shirts will look to be black|red one will look to be black|red top will look to be black|red also looks black|red t-shirt also looks black|red t-shirts also looks black|red shirt also looks black|red shirts also looks black|red one also looks black|red top also looks black|red also appears black|red t-shirt also appears black|red t-shirts also appears black|red shirt also appears black|red shirts also appears black|red one also appears black|red top also appears black|red also look black|red t-shirt also look black|red t-shirts also look black|red shirt also look black|red shirts also look black|red one also look black|red top also look black|red also appear black|red t-shirt also appear black|red t-shirts also appear black|red shirt also appear black|red shirts also appear black|red one also appear black|red top also appear black|red will also look black|red t-shirt will also look black|red t-shirts will also look black|red shirt will also look black|red shirts will also look black|red one will also look black|red top will also look black|red will also appear black|red t-shirt will also appear black|red t-shirts will also appear black|red shirt will also appear black|red shirts will also appear black|red one will also appear black|red top will also appear black|red both look black|red t-shirt both look black|red t-shirts both look black|red shirt both look black|red shirts both look black|red one both look black|red top both look black|red both appear black|red t-shirt both appear black|red t-shirts both appear black|red shirt both appear black|red shirts both appear black|red one both appear black|red top both appear black|red will both look black|red t-shirt will both look black|red t-shirts will both look black|red shirt will both look black|red shirts will both look black|red one will both look black|red top will both look black|red will both appear black|red t-shirt will both appear black|red t-shirts will both appear black|red shirt will both appear black|red shirts will both appear black|red one will both appear black|red top will both appear black|red looks dark|red t-shirt looks dark|red t-shirts looks dark|red shirt looks dark|red shirts looks dark|red one looks dark|red top looks dark|red appears dark|red t-shirt appears dark|red t-shirts appears dark|red shirt appears dark|red shirts appears dark|red one appears dark|red top appears dark|red will look dark|red t-shirt will look dark|red t-shirts will look dark|red shirt will look dark|red shirts will look dark|red one will look dark|red top will look dark|red will appear dark|red t-shirt will appear dark|red t-shirts will appear dark|red shirt will appear dark|red shirts will appear dark|red one will appear dark|red top will appear dark|red look dark|red t-shirt look dark|red t-shirts look dark|red shirt look dark|red shirts look dark|red one look dark|red top look dark|red appear dark|red t-shirt appear dark|red t-shirts appear dark|red shirt appear dark|red shirts appear dark|red one appear dark|red top appear dark|red is dark|red t-shirt is dark|red t-shirts is dark|red shirt is dark|red shirts is dark|red one is dark|red top is dark|red are dark|red t-shirt are dark|red t-shirts are dark|red shirt are dark|red shirts are dark|red one are dark|red top are dark|red would look dark|red t-shirt would look dark|red t-shirts would look dark|red shirt would look dark|red shirts would look dark|red one would look dark|red top would look dark|red would appear dark|red t-shirt would appear dark|red t-shirts would appear dark|red shirt would appear dark|red shirts would appear dark|red one would appear dark|red top would appear dark|red turns dark|red t-shirt turns dark|red t-shirts turns dark|red shirt turns dark|red shirts turns dark|red one turns dark|red top turns dark|red turn dark|red t-shirt turn dark|red t-shirts turn dark|red shirt turn dark|red shirts turn dark|red one turn dark|red top turn dark|red will be dark|red t-shirt will be dark|red t-shirts will be dark|red shirt will be dark|red shirts will be dark|red one will be dark|red top will be dark|red would be dark|red t-shirt would be dark|red t-shirts would be dark|red shirt would be dark|red shirts would be dark|red one would be dark|red top would be dark|red goes dark|red t-shirt goes dark|red t-shirts goes dark|red shirt goes dark|red shirts goes dark|red one goes dark|red top goes dark|red will now look dark|red t-shirt will now look dark|red t-shirts will now look dark|red shirt will now look dark|red shirts will now look dark|red one will now look dark|red top will now look dark|red now looks dark|red t-shirt now looks dark|red t-shirts now looks dark|red shirt now looks dark|red shirts now looks dark|red one now looks dark|red top now looks dark|red now appears dark|red t-shirt now appears dark|red t-shirts now appears dark|red shirt now appears dark|red shirts now appears dark|red one now appears dark|red top now appears dark|red will now appear dark|red t-shirt will now appear dark|red t-shirts will now appear dark|red shirt will now appear dark|red shirts will now appear dark|red one will now appear dark|red top will now appear dark|red seem dark|red t-shirt seem dark|red t-shirts seem dark|red shirt seem dark|red shirts seem dark|red one seem dark|red top seem dark|red seems dark|red t-shirt seems dark|red t-shirts seems dark|red shirt seems dark|red shirts seems dark|red one seems dark|red top seems dark|red will seem dark|red t-shirt will seem dark|red t-shirts will seem dark|red shirt will seem dark|red shirts will seem dark|red one will seem dark|red top will seem dark|red look like they are dark|red t-shirt look like they are dark|red t-shirts look like they are dark|red shirt look like they are dark|red shirts look like they are dark|red one look like they are dark|red top look like they are dark|red look like it is dark|red t-shirt look like it is dark|red t-shirts look like it is dark|red shirt look like it is dark|red shirts look like it is dark|red one look like it is dark|red top look like it is dark|red appear to be dark|red t-shirt appear to be dark|red t-shirts appear to be dark|red shirt appear to be dark|red shirts appear to be dark|red one appear to be dark|red top appear to be dark|red appears to be dark|red t-shirt appears to be dark|red t-shirts appears to be dark|red shirt appears to be dark|red shirts appears to be dark|red one appears to be dark|red top appears to be dark|red will appear to be dark|red t-shirt will appear to be dark|red t-shirts will appear to be dark|red shirt will appear to be dark|red shirts will appear to be dark|red one will appear to be dark|red top will appear to be dark|red will look to be dark|red t-shirt will look to be dark|red t-shirts will look to be dark|red shirt will look to be dark|red shirts will look to be dark|red one will look to be dark|red top will look to be dark|red also looks dark|red t-shirt also looks dark|red t-shirts also looks dark|red shirt also looks dark|red shirts also looks dark|red one also looks dark|red top also looks dark|red also appears dark|red t-shirt also appears dark|red t-shirts also appears dark|red shirt also appears dark|red shirts also appears dark|red one also appears dark|red top also appears dark|red also look dark|red t-shirt also look dark|red t-shirts also look dark|red shirt also look dark|red shirts also look dark|red one also look dark|red top also look dark|red also appear dark|red t-shirt also appear dark|red t-shirts also appear dark|red shirt also appear dark|red shirts also appear dark|red one also appear dark|red top also appear dark|red will also look dark|red t-shirt will also look dark|red t-shirts will also look dark|red shirt will also look dark|red shirts will also look dark|red one will also look dark|red top will also look dark|red will also appear dark|red t-shirt will also appear dark|red t-shirts will also appear dark|red shirt will also appear dark|red shirts will also appear dark|red one will also appear dark|red top will also appear dark|red both look dark|red t-shirt both look dark|red t-shirts both look dark|red shirt both look dark|red shirts both look dark|red one both look dark|red top both look dark|red both appear dark|red t-shirt both appear dark|red t-shirts both appear dark|red shirt both appear dark|red shirts both appear dark|red one both appear dark|red top both appear dark|red will both look dark|red t-shirt will both look dark|red t-shirts will both look dark|red shirt will both look dark|red shirts will both look dark|red one will both look dark|red top will both look dark|red will both appear dark|red t-shirt will both appear dark|red t-shirts will both appear dark|red shirt will both appear dark|red shirts will both appear dark|red one will both appear dark|red top will both appear dark|green looks black|green t-shirt looks black|green t-shirts looks black|green shirt looks black|green shirts looks black|green one looks black|green top looks black|green appears black|green t-shirt appears black|green t-shirts appears black|green shirt appears black|green shirts appears black|green one appears black|green top appears black|green will look black|green t-shirt will look black|green t-shirts will look black|green shirt will look black|green shirts will look black|green one will look black|green top will look black|green will appear black|green t-shirt will appear black|green t-shirts will appear black|green shirt will appear black|green shirts will appear black|green one will appear black|green top will appear black|green look black|green t-shirt look black|green t-shirts look black|green shirt look black|green shirts look black|green one look black|green top look black|green appear black|green t-shirt appear black|green t-shirts appear black|green shirt appear black|green shirts appear black|green one appear black|green top appear black|green is black|green t-shirt is black|green t-shirts is black|green shirt is black|green shirts is black|green one is black|green top is black|green are black|green t-shirt are black|green t-shirts are black|green shirt are black|green shirts are black|green one are black|green top are black|green would look black|green t-shirt would look black|green t-shirts would look black|green shirt would look black|green shirts would look black|green one would look black|green top would look black|green would appear black|green t-shirt would appear black|green t-shirts would appear black|green shirt would appear black|green shirts would appear black|green one would appear black|green top would appear black|green turns black|green t-shirt turns black|green t-shirts turns black|green shirt turns black|green shirts turns black|green one turns black|green top turns black|green turn black|green t-shirt turn black|green t-shirts turn black|green shirt turn black|green shirts turn black|green one turn black|green top turn black|green will be black|green t-shirt will be black|green t-shirts will be black|green shirt will be black|green shirts will be black|green one will be black|green top will be black|green would be black|green t-shirt would be black|green t-shirts would be black|green shirt would be black|green shirts would be black|green one would be black|green top would be black|green goes black|green t-shirt goes black|green t-shirts goes black|green shirt goes black|green shirts goes black|green one goes black|green top goes black|green will now look black|green t-shirt will now look black|green t-shirts will now look black|green shirt will now look black|green shirts will now look black|green one will now look black|green top will now look black|green now looks black|green t-shirt now looks black|green t-shirts now looks black|green shirt now looks black|green shirts now looks black|green one now looks black|green top now looks black|green now appears black|green t-shirt now appears black|green t-shirts now appears black|green shirt now appears black|green shirts now appears black|green one now appears black|green top now appears black|green will now appear black|green t-shirt will now appear black|green t-shirts will now appear black|green shirt will now appear black|green shirts will now appear black|green one will now appear black|green top will now appear black|green seem black|green t-shirt seem black|green t-shirts seem black|green shirt seem black|green shirts seem black|green one seem black|green top seem black|green seems black|green t-shirt seems black|green t-shirts seems black|green shirt seems black|green shirts seems black|green one seems black|green top seems black|green will seem black|green t-shirt will seem black|green t-shirts will seem black|green shirt will seem black|green shirts will seem black|green one will seem black|green top will seem black|green look like they are black|green t-shirt look like they are black|green t-shirts look like they are black|green shirt look like they are black|green shirts look like they are black|green one look like they are black|green top look like they are black|green look like it is black|green t-shirt look like it is black|green t-shirts look like it is black|green shirt look like it is black|green shirts look like it is black|green one look like it is black|green top look like it is black|green appear to be black|green t-shirt appear to be black|green t-shirts appear to be black|green shirt appear to be black|green shirts appear to be black|green one appear to be black|green top appear to be black|green appears to be black|green t-shirt appears to be black|green t-shirts appears to be black|green shirt appears to be black|green shirts appears to be black|green one appears to be black|green top appears to be black|green will appear to be black|green t-shirt will appear to be black|green t-shirts will appear to be black|green shirt will appear to be black|green shirts will appear to be black|green one will appear to be black|green top will appear to be black|green will look to be black|green t-shirt will look to be black|green t-shirts will look to be black|green shirt will look to be black|green shirts will look to be black|green one will look to be black|green top will look to be black|green also looks black|green t-shirt also looks black|green t-shirts also looks black|green shirt also looks black|green shirts also looks black|green one also looks black|green top also looks black|green also appears black|green t-shirt also appears black|green t-shirts also appears black|green shirt also appears black|green shirts also appears black|green one also appears black|green top also appears black|green also look black|green t-shirt also look black|green t-shirts also look black|green shirt also look black|green shirts also look black|green one also look black|green top also look black|green also appear black|green t-shirt also appear black|green t-shirts also appear black|green shirt also appear black|green shirts also appear black|green one also appear black|green top also appear black|green will also look black|green t-shirt will also look black|green t-shirts will also look black|green shirt will also look black|green shirts will also look black|green one will also look black|green top will also look black|green will also appear black|green t-shirt will also appear black|green t-shirts will also appear black|green shirt will also appear black|green shirts will also appear black|green one will also appear black|green top will also appear black|green both look black|green t-shirt both look black|green t-shirts both look black|green shirt both look black|green shirts both look black|green one both look black|green top both look black|green both appear black|green t-shirt both appear black|green t-shirts both appear black|green shirt both appear black|green shirts both appear black|green one both appear black|green top both appear black|green will both look black|green t-shirt will both look black|green t-shirts will both look black|green shirt will both look black|green shirts will both look black|green one will both look black|green top will both look black|green will both appear black|green t-shirt will both appear black|green t-shirts will both appear black|green shirt will both appear black|green shirts will both appear black|green one will both appear black|green top will both appear black|green looks dark|green t-shirt looks dark|green t-shirts looks dark|green shirt looks dark|green shirts looks dark|green one looks dark|green top looks dark|green appears dark|green t-shirt appears dark|green t-shirts appears dark|green shirt appears dark|green shirts appears dark|green one appears dark|green top appears dark|green will look dark|green t-shirt will look dark|green t-shirts will look dark|green shirt will look dark|green shirts will look dark|green one will look dark|green top will look dark|green will appear dark|green t-shirt will appear dark|green t-shirts will appear dark|green shirt will appear dark|green shirts will appear dark|green one will appear dark|green top will appear dark|green look dark|green t-shirt look dark|green t-shirts look dark|green shirt look dark|green shirts look dark|green one look dark|green top look dark|green appear dark|green t-shirt appear dark|green t-shirts appear dark|green shirt appear dark|green shirts appear dark|green one appear dark|green top appear dark|green is dark|green t-shirt is dark|green t-shirts is dark|green shirt is dark|green shirts is dark|green one is dark|green top is dark|green are dark|green t-shirt are dark|green t-shirts are dark|green shirt are dark|green shirts are dark|green one are dark|green top are dark|green would look dark|green t-shirt would look dark|green t-shirts would look dark|green shirt would look dark|green shirts would look dark|green one would look dark|green top would look dark|green would appear dark|green t-shirt would appear dark|green t-shirts would appear dark|green shirt would appear dark|green shirts would appear dark|green one would appear dark|green top would appear dark|green turns dark|green t-shirt turns dark|green t-shirts turns dark|green shirt turns dark|green shirts turns dark|green one turns dark|green top turns dark|green turn dark|green t-shirt turn dark|green t-shirts turn dark|green shirt turn dark|green shirts turn dark|green one turn dark|green top turn dark|green will be dark|green t-shirt will be dark|green t-shirts will be dark|green shirt will be dark|green shirts will be dark|green one will be dark|green top will be dark|green would be dark|green t-shirt would be dark|green t-shirts would be dark|green shirt would be dark|green shirts would be dark|green one would be dark|green top would be dark|green goes dark|green t-shirt goes dark|green t-shirts goes dark|green shirt goes dark|green shirts goes dark|green one goes dark|green top goes dark|green will now look dark|green t-shirt will now look dark|green t-shirts will now look dark|green shirt will now look dark|green shirts will now look dark|green one will now look dark|green top will now look dark|green now looks dark|green t-shirt now looks dark|green t-shirts now looks dark|green shirt now looks dark|green shirts now looks dark|green one now looks dark|green top now looks dark|green now appears dark|green t-shirt now appears dark|green t-shirts now appears dark|green shirt now appears dark|green shirts now appears dark|green one now appears dark|green top now appears dark|green will now appear dark|green t-shirt will now appear dark|green t-shirts will now appear dark|green shirt will now appear dark|green shirts will now appear dark|green one will now appear dark|green top will now appear dark|green seem dark|green t-shirt seem dark|green t-shirts seem dark|green shirt seem dark|green shirts seem dark|green one seem dark|green top seem dark|green seems dark|green t-shirt seems dark|green t-shirts seems dark|green shirt seems dark|green shirts seems dark|green one seems dark|green top seems dark|green will seem dark|green t-shirt will seem dark|green t-shirts will seem dark|green shirt will seem dark|green shirts will seem dark|green one will seem dark|green top will seem dark|green look like they are dark|green t-shirt look like they are dark|green t-shirts look like they are dark|green shirt look like they are dark|green shirts look like they are dark|green one look like they are dark|green top look like they are dark|green look like it is dark|green t-shirt look like it is dark|green t-shirts look like it is dark|green shirt look like it is dark|green shirts look like it is dark|green one look like it is dark|green top look like it is dark|green appear to be dark|green t-shirt appear to be dark|green t-shirts appear to be dark|green shirt appear to be dark|green shirts appear to be dark|green one appear to be dark|green top appear to be dark|green appears to be dark|green t-shirt appears to be dark|green t-shirts appears to be dark|green shirt appears to be dark|green shirts appears to be dark|green one appears to be dark|green top appears to be dark|green will appear to be dark|green t-shirt will appear to be dark|green t-shirts will appear to be dark|green shirt will appear to be dark|green shirts will appear to be dark|green one will appear to be dark|green top will appear to be dark|green will look to be dark|green t-shirt will look to be dark|green t-shirts will look to be dark|green shirt will look to be dark|green shirts will look to be dark|green one will look to be dark|green top will look to be dark|green also looks dark|green t-shirt also looks dark|green t-shirts also looks dark|green shirt also looks dark|green shirts also looks dark|green one also looks dark|green top also looks dark|green also appears dark|green t-shirt also appears dark|green t-shirts also appears dark|green shirt also appears dark|green shirts also appears dark|green one also appears dark|green top also appears dark|green also look dark|green t-shirt also look dark|green t-shirts also look dark|green shirt also look dark|green shirts also look dark|green one also look dark|green top also look dark|green also appear dark|green t-shirt also appear dark|green t-shirts also appear dark|green shirt also appear dark|green shirts also appear dark|green one also appear dark|green top also appear dark|green will also look dark|green t-shirt will also look dark|green t-shirts will also look dark|green shirt will also look dark|green shirts will also look dark|green one will also look dark|green top will also look dark|green will also appear dark|green t-shirt will also appear dark|green t-shirts will also appear dark|green shirt will also appear dark|green shirts will also appear dark|green one will also appear dark|green top will also appear dark|green both look dark|green t-shirt both look dark|green t-shirts both look dark|green shirt both look dark|green shirts both look dark|green one both look dark|green top both look dark|green both appear dark|green t-shirt both appear dark|green t-shirts both appear dark|green shirt both appear dark|green shirts both appear dark|green one both appear dark|green top both appear dark|green will both look dark|green t-shirt will both look dark|green t-shirts will both look dark|green shirt will both look dark|green shirts will both look dark|green one will both look dark|green top will both look dark|green will both appear dark|green t-shirt will both appear dark|green t-shirts will both appear dark|green shirt will both appear dark|green shirts will both appear dark|green one will both appear dark|green top will both appear dark|yellow looks black|yellow t-shirt looks black|yellow t-shirts looks black|yellow shirt looks black|yellow shirts looks black|yellow one looks black|yellow top looks black|yellow appears black|yellow t-shirt appears black|yellow t-shirts appears black|yellow shirt appears black|yellow shirts appears black|yellow one appears black|yellow top appears black|yellow will look black|yellow t-shirt will look black|yellow t-shirts will look black|yellow shirt will look black|yellow shirts will look black|yellow one will look black|yellow top will look black|yellow will appear black|yellow t-shirt will appear black|yellow t-shirts will appear black|yellow shirt will appear black|yellow shirts will appear black|yellow one will appear black|yellow top will appear black|yellow look black|yellow t-shirt look black|yellow t-shirts look black|yellow shirt look black|yellow shirts look black|yellow one look black|yellow top look black|yellow appear black|yellow t-shirt appear black|yellow t-shirts appear black|yellow shirt appear black|yellow shirts appear black|yellow one appear black|yellow top appear black|yellow is black|yellow t-shirt is black|yellow t-shirts is black|yellow shirt is black|yellow shirts is black|yellow one is black|yellow top is black|yellow are black|yellow t-shirt are black|yellow t-shirts are black|yellow shirt are black|yellow shirts are black|yellow one are black|yellow top are black|yellow would look black|yellow t-shirt would look black|yellow t-shirts would look black|yellow shirt would look black|yellow shirts would look black|yellow one would look black|yellow top would look black|yellow would appear black|yellow t-shirt would appear black|yellow t-shirts would appear black|yellow shirt would appear black|yellow shirts would appear black|yellow one would appear black|yellow top would appear black|yellow turns black|yellow t-shirt turns black|yellow t-shirts turns black|yellow shirt turns black|yellow shirts turns black|yellow one turns black|yellow top turns black|yellow turn black|yellow t-shirt turn black|yellow t-shirts turn black|yellow shirt turn black|yellow shirts turn black|yellow one turn black|yellow top turn black|yellow will be black|yellow t-shirt will be black|yellow t-shirts will be black|yellow shirt will be black|yellow shirts will be black|yellow one will be black|yellow top will be black|yellow would be black|yellow t-shirt would be black|yellow t-shirts would be black|yellow shirt would be black|yellow shirts would be black|yellow one would be black|yellow top would be black|yellow goes black|yellow t-shirt goes black|yellow t-shirts goes black|yellow shirt goes black|yellow shirts goes black|yellow one goes black|yellow top goes black|yellow will now look black|yellow t-shirt will now look black|yellow t-shirts will now look black|yellow shirt will now look black|yellow shirts will now look black|yellow one will now look black|yellow top will now look black|yellow now looks black|yellow t-shirt now looks black|yellow t-shirts now looks black|yellow shirt now looks black|yellow shirts now looks black|yellow one now looks black|yellow top now looks black|yellow now appears black|yellow t-shirt now appears black|yellow t-shirts now appears black|yellow shirt now appears black|yellow shirts now appears black|yellow one now appears black|yellow top now appears black|yellow will now appear black|yellow t-shirt will now appear black|yellow t-shirts will now appear black|yellow shirt will now appear black|yellow shirts will now appear black|yellow one will now appear black|yellow top will now appear black|yellow seem black|yellow t-shirt seem black|yellow t-shirts seem black|yellow shirt seem black|yellow shirts seem black|yellow one seem black|yellow top seem black|yellow seems black|yellow t-shirt seems black|yellow t-shirts seems black|yellow shirt seems black|yellow shirts seems black|yellow one seems black|yellow top seems black|yellow will seem black|yellow t-shirt will seem black|yellow t-shirts will seem black|yellow shirt will seem black|yellow shirts will seem black|yellow one will seem black|yellow top will seem black|yellow look like they are black|yellow t-shirt look like they are black|yellow t-shirts look like they are black|yellow shirt look like they are black|yellow shirts look like they are black|yellow one look like they are black|yellow top look like they are black|yellow look like it is black|yellow t-shirt look like it is black|yellow t-shirts look like it is black|yellow shirt look like it is black|yellow shirts look like it is black|yellow one look like it is black|yellow top look like it is black|yellow appear to be black|yellow t-shirt appear to be black|yellow t-shirts appear to be black|yellow shirt appear to be black|yellow shirts appear to be black|yellow one appear to be black|yellow top appear to be black|yellow appears to be black|yellow t-shirt appears to be black|yellow t-shirts appears to be black|yellow shirt appears to be black|yellow shirts appears to be black|yellow one appears to be black|yellow top appears to be black|yellow will appear to be black|yellow t-shirt will appear to be black|yellow t-shirts will appear to be black|yellow shirt will appear to be black|yellow shirts will appear to be black|yellow one will appear to be black|yellow top will appear to be black|yellow will look to be black|yellow t-shirt will look to be black|yellow t-shirts will look to be black|yellow shirt will look to be black|yellow shirts will look to be black|yellow one will look to be black|yellow top will look to be black|yellow also looks black|yellow t-shirt also looks black|yellow t-shirts also looks black|yellow shirt also looks black|yellow shirts also looks black|yellow one also looks black|yellow top also looks black|yellow also appears black|yellow t-shirt also appears black|yellow t-shirts also appears black|yellow shirt also appears black|yellow shirts also appears black|yellow one also appears black|yellow top also appears black|yellow also look black|yellow t-shirt also look black|yellow t-shirts also look black|yellow shirt also look black|yellow shirts also look black|yellow one also look black|yellow top also look black|yellow also appear black|yellow t-shirt also appear black|yellow t-shirts also appear black|yellow shirt also appear black|yellow shirts also appear black|yellow one also appear black|yellow top also appear black|yellow will also look black|yellow t-shirt will also look black|yellow t-shirts will also look black|yellow shirt will also look black|yellow shirts will also look black|yellow one will also look black|yellow top will also look black|yellow will also appear black|yellow t-shirt will also appear black|yellow t-shirts will also appear black|yellow shirt will also appear black|yellow shirts will also appear black|yellow one will also appear black|yellow top will also appear black|yellow both look black|yellow t-shirt both look black|yellow t-shirts both look black|yellow shirt both look black|yellow shirts both look black|yellow one both look black|yellow top both look black|yellow both appear black|yellow t-shirt both appear black|yellow t-shirts both appear black|yellow shirt both appear black|yellow shirts both appear black|yellow one both appear black|yellow top both appear black|yellow will both look black|yellow t-shirt will both look black|yellow t-shirts will both look black|yellow shirt will both look black|yellow shirts will both look black|yellow one will both look black|yellow top will both look black|yellow will both appear black|yellow t-shirt will both appear black|yellow t-shirts will both appear black|yellow shirt will both appear black|yellow shirts will both appear black|yellow one will both appear black|yellow top will both appear black|yellow looks dark|yellow t-shirt looks dark|yellow t-shirts looks dark|yellow shirt looks dark|yellow shirts looks dark|yellow one looks dark|yellow top looks dark|yellow appears dark|yellow t-shirt appears dark|yellow t-shirts appears dark|yellow shirt appears dark|yellow shirts appears dark|yellow one appears dark|yellow top appears dark|yellow will look dark|yellow t-shirt will look dark|yellow t-shirts will look dark|yellow shirt will look dark|yellow shirts will look dark|yellow one will look dark|yellow top will look dark|yellow will appear dark|yellow t-shirt will appear dark|yellow t-shirts will appear dark|yellow shirt will appear dark|yellow shirts will appear dark|yellow one will appear dark|yellow top will appear dark|yellow look dark|yellow t-shirt look dark|yellow t-shirts look dark|yellow shirt look dark|yellow shirts look dark|yellow one look dark|yellow top look dark|yellow appear dark|yellow t-shirt appear dark|yellow t-shirts appear dark|yellow shirt appear dark|yellow shirts appear dark|yellow one appear dark|yellow top appear dark|yellow is dark|yellow t-shirt is dark|yellow t-shirts is dark|yellow shirt is dark|yellow shirts is dark|yellow one is dark|yellow top is dark|yellow are dark|yellow t-shirt are dark|yellow t-shirts are dark|yellow shirt are dark|yellow shirts are dark|yellow one are dark|yellow top are dark|yellow would look dark|yellow t-shirt would look dark|yellow t-shirts would look dark|yellow shirt would look dark|yellow shirts would look dark|yellow one would look dark|yellow top would look dark|yellow would appear dark|yellow t-shirt would appear dark|yellow t-shirts would appear dark|yellow shirt would appear dark|yellow shirts would appear dark|yellow one would appear dark|yellow top would appear dark|yellow turns dark|yellow t-shirt turns dark|yellow t-shirts turns dark|yellow shirt turns dark|yellow shirts turns dark|yellow one turns dark|yellow top turns dark|yellow turn dark|yellow t-shirt turn dark|yellow t-shirts turn dark|yellow shirt turn dark|yellow shirts turn dark|yellow one turn dark|yellow top turn dark|yellow will be dark|yellow t-shirt will be dark|yellow t-shirts will be dark|yellow shirt will be dark|yellow shirts will be dark|yellow one will be dark|yellow top will be dark|yellow would be dark|yellow t-shirt would be dark|yellow t-shirts would be dark|yellow shirt would be dark|yellow shirts would be dark|yellow one would be dark|yellow top would be dark|yellow goes dark|yellow t-shirt goes dark|yellow t-shirts goes dark|yellow shirt goes dark|yellow shirts goes dark|yellow one goes dark|yellow top goes dark|yellow will now look dark|yellow t-shirt will now look dark|yellow t-shirts will now look dark|yellow shirt will now look dark|yellow shirts will now look dark|yellow one will now look dark|yellow top will now look dark|yellow now looks dark|yellow t-shirt now looks dark|yellow t-shirts now looks dark|yellow shirt now looks dark|yellow shirts now looks dark|yellow one now looks dark|yellow top now looks dark|yellow now appears dark|yellow t-shirt now appears dark|yellow t-shirts now appears dark|yellow shirt now appears dark|yellow shirts now appears dark|yellow one now appears dark|yellow top now appears dark|yellow will now appear dark|yellow t-shirt will now appear dark|yellow t-shirts will now appear dark|yellow shirt will now appear dark|yellow shirts will now appear dark|yellow one will now appear dark|yellow top will now appear dark|yellow seem dark|yellow t-shirt seem dark|yellow t-shirts seem dark|yellow shirt seem dark|yellow shirts seem dark|yellow one seem dark|yellow top seem dark|yellow seems dark|yellow t-shirt seems dark|yellow t-shirts seems dark|yellow shirt seems dark|yellow shirts seems dark|yellow one seems dark|yellow top seems dark|yellow will seem dark|yellow t-shirt will seem dark|yellow t-shirts will seem dark|yellow shirt will seem dark|yellow shirts will seem dark|yellow one will seem dark|yellow top will seem dark|yellow look like they are dark|yellow t-shirt look like they are dark|yellow t-shirts look like they are dark|yellow shirt look like they are dark|yellow shirts look like they are dark|yellow one look like they are dark|yellow top look like they are dark|yellow look like it is dark|yellow t-shirt look like it is dark|yellow t-shirts look like it is dark|yellow shirt look like it is dark|yellow shirts look like it is dark|yellow one look like it is dark|yellow top look like it is dark|yellow appear to be dark|yellow t-shirt appear to be dark|yellow t-shirts appear to be dark|yellow shirt appear to be dark|yellow shirts appear to be dark|yellow one appear to be dark|yellow top appear to be dark|yellow appears to be dark|yellow t-shirt appears to be dark|yellow t-shirts appears to be dark|yellow shirt appears to be dark|yellow shirts appears to be dark|yellow one appears to be dark|yellow top appears to be dark|yellow will appear to be dark|yellow t-shirt will appear to be dark|yellow t-shirts will appear to be dark|yellow shirt will appear to be dark|yellow shirts will appear to be dark|yellow one will appear to be dark|yellow top will appear to be dark|yellow will look to be dark|yellow t-shirt will look to be dark|yellow t-shirts will look to be dark|yellow shirt will look to be dark|yellow shirts will look to be dark|yellow one will look to be dark|yellow top will look to be dark|yellow also looks dark|yellow t-shirt also looks dark|yellow t-shirts also looks dark|yellow shirt also looks dark|yellow shirts also looks dark|yellow one also looks dark|yellow top also looks dark|yellow also appears dark|yellow t-shirt also appears dark|yellow t-shirts also appears dark|yellow shirt also appears dark|yellow shirts also appears dark|yellow one also appears dark|yellow top also appears dark|yellow also look dark|yellow t-shirt also look dark|yellow t-shirts also look dark|yellow shirt also look dark|yellow shirts also look dark|yellow one also look dark|yellow top also look dark|yellow also appear dark|yellow t-shirt also appear dark|yellow t-shirts also appear dark|yellow shirt also appear dark|yellow shirts also appear dark|yellow one also appear dark|yellow top also appear dark|yellow will also look dark|yellow t-shirt will also look dark|yellow t-shirts will also look dark|yellow shirt will also look dark|yellow shirts will also look dark|yellow one will also look dark|yellow top will also look dark|yellow will also appear dark|yellow t-shirt will also appear dark|yellow t-shirts will also appear dark|yellow shirt will also appear dark|yellow shirts will also appear dark|yellow one will also appear dark|yellow top will also appear dark|yellow both look dark|yellow t-shirt both look dark|yellow t-shirts both look dark|yellow shirt both look dark|yellow shirts both look dark|yellow one both look dark|yellow top both look dark|yellow both appear dark|yellow t-shirt both appear dark|yellow t-shirts both appear dark|yellow shirt both appear dark|yellow shirts both appear dark|yellow one both appear dark|yellow top both appear dark|yellow will both look dark|yellow t-shirt will both look dark|yellow t-shirts will both look dark|yellow shirt will both look dark|yellow shirts will both look dark|yellow one will both look dark|yellow top will both look dark|yellow will both appear dark|yellow t-shirt will both appear dark|yellow t-shirts will both appear dark|yellow shirt will both appear dark|yellow shirts will both appear dark|yellow one will both appear dark|yellow top will both appear dark"
+              ],
+              [
+                "white looks blue|white t-shirt looks blue|white t-shirts looks blue|white shirt looks blue|white shirts looks blue|white one looks blue|white top looks blue|white appears blue|white t-shirt appears blue|white t-shirts appears blue|white shirt appears blue|white shirts appears blue|white one appears blue|white top appears blue|white will look blue|white t-shirt will look blue|white t-shirts will look blue|white shirt will look blue|white shirts will look blue|white one will look blue|white top will look blue|white will appear blue|white t-shirt will appear blue|white t-shirts will appear blue|white shirt will appear blue|white shirts will appear blue|white one will appear blue|white top will appear blue|white look blue|white t-shirt look blue|white t-shirts look blue|white shirt look blue|white shirts look blue|white one look blue|white top look blue|white appear blue|white t-shirt appear blue|white t-shirts appear blue|white shirt appear blue|white shirts appear blue|white one appear blue|white top appear blue|white is blue|white t-shirt is blue|white t-shirts is blue|white shirt is blue|white shirts is blue|white one is blue|white top is blue|white are blue|white t-shirt are blue|white t-shirts are blue|white shirt are blue|white shirts are blue|white one are blue|white top are blue|white would look blue|white t-shirt would look blue|white t-shirts would look blue|white shirt would look blue|white shirts would look blue|white one would look blue|white top would look blue|white would appear blue|white t-shirt would appear blue|white t-shirts would appear blue|white shirt would appear blue|white shirts would appear blue|white one would appear blue|white top would appear blue|white turns blue|white t-shirt turns blue|white t-shirts turns blue|white shirt turns blue|white shirts turns blue|white one turns blue|white top turns blue|white turn blue|white t-shirt turn blue|white t-shirts turn blue|white shirt turn blue|white shirts turn blue|white one turn blue|white top turn blue|white will be blue|white t-shirt will be blue|white t-shirts will be blue|white shirt will be blue|white shirts will be blue|white one will be blue|white top will be blue|white would be blue|white t-shirt would be blue|white t-shirts would be blue|white shirt would be blue|white shirts would be blue|white one would be blue|white top would be blue|white goes blue|white t-shirt goes blue|white t-shirts goes blue|white shirt goes blue|white shirts goes blue|white one goes blue|white top goes blue|white will now look blue|white t-shirt will now look blue|white t-shirts will now look blue|white shirt will now look blue|white shirts will now look blue|white one will now look blue|white top will now look blue|white now looks blue|white t-shirt now looks blue|white t-shirts now looks blue|white shirt now looks blue|white shirts now looks blue|white one now looks blue|white top now looks blue|white now appears blue|white t-shirt now appears blue|white t-shirts now appears blue|white shirt now appears blue|white shirts now appears blue|white one now appears blue|white top now appears blue|white will now appear blue|white t-shirt will now appear blue|white t-shirts will now appear blue|white shirt will now appear blue|white shirts will now appear blue|white one will now appear blue|white top will now appear blue|white seem blue|white t-shirt seem blue|white t-shirts seem blue|white shirt seem blue|white shirts seem blue|white one seem blue|white top seem blue|white seems blue|white t-shirt seems blue|white t-shirts seems blue|white shirt seems blue|white shirts seems blue|white one seems blue|white top seems blue|white will seem blue|white t-shirt will seem blue|white t-shirts will seem blue|white shirt will seem blue|white shirts will seem blue|white one will seem blue|white top will seem blue|white look like they are blue|white t-shirt look like they are blue|white t-shirts look like they are blue|white shirt look like they are blue|white shirts look like they are blue|white one look like they are blue|white top look like they are blue|white look like it is blue|white t-shirt look like it is blue|white t-shirts look like it is blue|white shirt look like it is blue|white shirts look like it is blue|white one look like it is blue|white top look like it is blue|white appear to be blue|white t-shirt appear to be blue|white t-shirts appear to be blue|white shirt appear to be blue|white shirts appear to be blue|white one appear to be blue|white top appear to be blue|white appears to be blue|white t-shirt appears to be blue|white t-shirts appears to be blue|white shirt appears to be blue|white shirts appears to be blue|white one appears to be blue|white top appears to be blue|white will appear to be blue|white t-shirt will appear to be blue|white t-shirts will appear to be blue|white shirt will appear to be blue|white shirts will appear to be blue|white one will appear to be blue|white top will appear to be blue|white will look to be blue|white t-shirt will look to be blue|white t-shirts will look to be blue|white shirt will look to be blue|white shirts will look to be blue|white one will look to be blue|white top will look to be blue|white also looks blue|white t-shirt also looks blue|white t-shirts also looks blue|white shirt also looks blue|white shirts also looks blue|white one also looks blue|white top also looks blue|white also appears blue|white t-shirt also appears blue|white t-shirts also appears blue|white shirt also appears blue|white shirts also appears blue|white one also appears blue|white top also appears blue|white also look blue|white t-shirt also look blue|white t-shirts also look blue|white shirt also look blue|white shirts also look blue|white one also look blue|white top also look blue|white also appear blue|white t-shirt also appear blue|white t-shirts also appear blue|white shirt also appear blue|white shirts also appear blue|white one also appear blue|white top also appear blue|white will also look blue|white t-shirt will also look blue|white t-shirts will also look blue|white shirt will also look blue|white shirts will also look blue|white one will also look blue|white top will also look blue|white will also appear blue|white t-shirt will also appear blue|white t-shirts will also appear blue|white shirt will also appear blue|white shirts will also appear blue|white one will also appear blue|white top will also appear blue|white both look blue|white t-shirt both look blue|white t-shirts both look blue|white shirt both look blue|white shirts both look blue|white one both look blue|white top both look blue|white both appear blue|white t-shirt both appear blue|white t-shirts both appear blue|white shirt both appear blue|white shirts both appear blue|white one both appear blue|white top both appear blue|white will both look blue|white t-shirt will both look blue|white t-shirts will both look blue|white shirt will both look blue|white shirts will both look blue|white one will both look blue|white top will both look blue|white will both appear blue|white t-shirt will both appear blue|white t-shirts will both appear blue|white shirt will both appear blue|white shirts will both appear blue|white one will both appear blue|white top will both appear blue"
+              ],
+              [
+                "same|similar|identical",
+                "colour|color|look|appear"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Under blue light, objects can only reflect blue light, if they reflect it at all. So, for example, a red T-shirt and a black T-shirt would both look black, and a white T-shirt would look blue, the same as a blue one.",
+        "tests": [
+          {
+            "answer": "Objects can only reflect blue light.",
+            "expect": 1
+          },
+          {
+            "answer": "The light is too dim.",
+            "expect": 0
+          },
+          {
+            "answer": "Only blue light is present so a red T-shirt looks black.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p6-visible-light-q27",
@@ -728,7 +1630,143 @@
         "Level 2 (3 to 4 marks): correct appearance of all three items with explanation using the filter and reflection/absorption.",
         "Level 1 (1 to 2 marks): some correct appearances with little explanation."
       ],
-      "explanation": "First work out what light the filter transmits, then what each object reflects."
+      "explanation": "First work out what light the filter transmits, then what each object reflects.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Green filter transmits green light and absorbs other colours, so only green light reaches the stage",
+            "hint": "Say what light gets through the filter.",
+            "any": [
+              [
+                "filter|it",
+                "transmit*|let*|pass*|absorb*"
+              ],
+              [
+                "only",
+                "green",
+                "light|reach*|stage|through"
+              ]
+            ],
+            "reject": [
+              [
+                "filter",
+                "adds green|colours the light"
+              ]
+            ]
+          },
+          {
+            "text": "White top reflects all colours, so reflects the green: appears green",
+            "hint": "Say how the top looks and why.",
+            "any": [
+              {
+                "terms": [
+                  "top",
+                  "appear*|look*|seen as|will be|is seen|turn*",
+                  "green"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "top looks white|top appears white|top will look white|top will appear white|top look white|top appear white|top is white|top are white|top would look white|top would appear white|top turns white|top turn white|top will be white|top would be white|top goes white|top will now look white|top now looks white|top now appears white|top will now appear white|top seem white|top seems white|top will seem white|top look like they are white|top look like it is white|top appear to be white|top appears to be white|top will appear to be white|top will look to be white|top also looks white|top also appears white|top also look white|top also appear white|top will also look white|top will also appear white|top both look white|top both appear white|top will both look white|top will both appear white|top looks black|top appears black|top will look black|top will appear black|top look black|top appear black|top is black|top are black|top would look black|top would appear black|top turns black|top turn black|top will be black|top would be black|top goes black|top will now look black|top now looks black|top now appears black|top will now appear black|top seem black|top seems black|top will seem black|top look like they are black|top look like it is black|top appear to be black|top appears to be black|top will appear to be black|top will look to be black|top also looks black|top also appears black|top also look black|top also appear black|top will also look black|top will also appear black|top both look black|top both appear black|top will both look black|top will both appear black|top looks red|top appears red|top will look red|top will appear red|top look red|top appear red|top is red|top are red|top would look red|top would appear red|top turns red|top turn red|top will be red|top would be red|top goes red|top will now look red|top now looks red|top now appears red|top will now appear red|top seem red|top seems red|top will seem red|top look like they are red|top look like it is red|top appear to be red|top appears to be red|top will appear to be red|top will look to be red|top also looks red|top also appears red|top also look red|top also appear red|top will also look red|top will also appear red|top both look red|top both appear red|top will both look red|top will both appear red"
+              ]
+            ]
+          },
+          {
+            "text": "Red trousers reflect only red; green is absorbed: appear black",
+            "hint": "Say how the trousers look and why.",
+            "any": [
+              {
+                "terms": [
+                  "trousers",
+                  "appear*|look*|seen as|will be|is seen|turn*",
+                  "black|dark"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "trousers looks red|trousers appears red|trousers will look red|trousers will appear red|trousers look red|trousers appear red|trousers is red|trousers are red|trousers would look red|trousers would appear red|trousers turns red|trousers turn red|trousers will be red|trousers would be red|trousers goes red|trousers will now look red|trousers now looks red|trousers now appears red|trousers will now appear red|trousers seem red|trousers seems red|trousers will seem red|trousers look like they are red|trousers look like it is red|trousers appear to be red|trousers appears to be red|trousers will appear to be red|trousers will look to be red|trousers also looks red|trousers also appears red|trousers also look red|trousers also appear red|trousers will also look red|trousers will also appear red|trousers both look red|trousers both appear red|trousers will both look red|trousers will both appear red|trousers looks green|trousers appears green|trousers will look green|trousers will appear green|trousers look green|trousers appear green|trousers is green|trousers are green|trousers would look green|trousers would appear green|trousers turns green|trousers turn green|trousers will be green|trousers would be green|trousers goes green|trousers will now look green|trousers now looks green|trousers now appears green|trousers will now appear green|trousers seem green|trousers seems green|trousers will seem green|trousers look like they are green|trousers look like it is green|trousers appear to be green|trousers appears to be green|trousers will appear to be green|trousers will look to be green|trousers also looks green|trousers also appears green|trousers also look green|trousers also appear green|trousers will also look green|trousers will also appear green|trousers both look green|trousers both appear green|trousers will both look green|trousers will both appear green|trousers looks white|trousers appears white|trousers will look white|trousers will appear white|trousers look white|trousers appear white|trousers is white|trousers are white|trousers would look white|trousers would appear white|trousers turns white|trousers turn white|trousers will be white|trousers would be white|trousers goes white|trousers will now look white|trousers now looks white|trousers now appears white|trousers will now appear white|trousers seem white|trousers seems white|trousers will seem white|trousers look like they are white|trousers look like it is white|trousers appear to be white|trousers appears to be white|trousers will appear to be white|trousers will look to be white|trousers also looks white|trousers also appears white|trousers also look white|trousers also appear white|trousers will also look white|trousers will also appear white|trousers both look white|trousers both appear white|trousers will both look white|trousers will both appear white"
+              ]
+            ]
+          },
+          {
+            "text": "Green hat reflects green: appears green",
+            "hint": "Say how the hat looks and why.",
+            "any": [
+              {
+                "terms": [
+                  "hat",
+                  "appear*|look*|seen as|will be|is seen|stay*|remain*",
+                  "green"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "hat looks black|hat appears black|hat will look black|hat will appear black|hat look black|hat appear black|hat is black|hat are black|hat would look black|hat would appear black|hat turns black|hat turn black|hat will be black|hat would be black|hat goes black|hat will now look black|hat now looks black|hat now appears black|hat will now appear black|hat seem black|hat seems black|hat will seem black|hat look like they are black|hat look like it is black|hat appear to be black|hat appears to be black|hat will appear to be black|hat will look to be black|hat also looks black|hat also appears black|hat also look black|hat also appear black|hat will also look black|hat will also appear black|hat both look black|hat both appear black|hat will both look black|hat will both appear black|hat looks white|hat appears white|hat will look white|hat will appear white|hat look white|hat appear white|hat is white|hat are white|hat would look white|hat would appear white|hat turns white|hat turn white|hat will be white|hat would be white|hat goes white|hat will now look white|hat now looks white|hat now appears white|hat will now appear white|hat seem white|hat seems white|hat will seem white|hat look like they are white|hat look like it is white|hat appear to be white|hat appears to be white|hat will appear to be white|hat will look to be white|hat also looks white|hat also appears white|hat also look white|hat also appear white|hat will also look white|hat will also appear white|hat both look white|hat both appear white|hat will both look white|hat will both appear white|hat looks red|hat appears red|hat will look red|hat will appear red|hat look red|hat appear red|hat is red|hat are red|hat would look red|hat would appear red|hat turns red|hat turn red|hat will be red|hat would be red|hat goes red|hat will now look red|hat now looks red|hat now appears red|hat will now appear red|hat seem red|hat seems red|hat will seem red|hat look like they are red|hat look like it is red|hat appear to be red|hat appears to be red|hat will appear to be red|hat will look to be red|hat also looks red|hat also appears red|hat also look red|hat also appear red|hat will also look red|hat will also appear red|hat both look red|hat both appear red|hat will both look red|hat will both appear red"
+              ]
+            ]
+          },
+          {
+            "text": "Explanation using reflection / absorption of the green light",
+            "hint": "Explain each appearance using reflection or absorption.",
+            "any": [
+              [
+                "reflect*|absorb*",
+                "green|red|all"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The green filter transmits green light and absorbs the other colours, so only green light reaches the stage. The white top reflects all colours, so it reflects the green light and appears green. The red trousers reflect only red light, so the green light is absorbed and they appear black. The green hat reflects green light, so it appears green.",
+        "tests": [
+          {
+            "answer": "The top looks green. The trousers look black. The hat looks green.",
+            "expect": 2
+          },
+          {
+            "answer": "Everything looks green.",
+            "expect": 0
+          },
+          {
+            "answer": "The top looks white, the trousers look red and the hat looks green.",
+            "expect": 1
+          },
+          {
+            "answer": "The trousers look black because they absorb the green light.",
+            "expect": 2
+          }
+        ]
+      }
     }
   ]
 }
