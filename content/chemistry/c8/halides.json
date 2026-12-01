@@ -443,7 +443,66 @@
         "1 mark: add dilute nitric acid",
         "1 mark: then add silver nitrate solution (and look for a precipitate)"
       ],
-      "explanation": "Both reagents in the correct order are needed."
+      "explanation": "Both reagents in the correct order are needed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Add dilute nitric acid",
+            "hint": "Say which acid is added first.",
+            "any": [
+              [
+                "nitric|hno3|hno₃"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "add*",
+                  "hydrochloric|hcl|sulfuric|sulphuric"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Then add silver nitrate solution (and look for a precipitate)",
+            "hint": "Say which reagent shows the halide.",
+            "any": [
+              [
+                "silver nitrate|agno3|agno₃"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "add*",
+                  "barium chloride|sodium hydroxide"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Add dilute nitric acid to the solution, then add silver nitrate solution and look for a precipitate.",
+        "tests": [
+          {
+            "answer": "Add dilute nitric acid to the solution, then add silver nitrate solution and look for a precipitate.",
+            "expect": 2
+          },
+          {
+            "answer": "Add silver nitrate.",
+            "expect": 1
+          },
+          {
+            "answer": "Add hydrochloric acid, then silver nitrate.",
+            "expect": 1
+          },
+          {
+            "answer": "Add sodium hydroxide and look for a precipitate.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-halides-q12",
@@ -462,7 +521,105 @@
         "1 mark: bromide cream",
         "1 mark: iodide yellow"
       ],
-      "explanation": "The colours are required knowledge for this test."
+      "explanation": "The colours are required knowledge for this test.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Chloride: white",
+            "hint": "Give the colour for chloride ions.",
+            "any": [
+              {
+                "terms": [
+                  "chloride|cl⁻|cl-|silver chloride|agcl",
+                  "white"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "white",
+                  "chloride|cl⁻|cl-|silver chloride|agcl"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "chloride is cream|chloride is a cream|chloride are cream|chloride give cream|chloride give a cream|chloride give an cream|chloride produce a cream|chloride burn with a cream|chloride has a cream|chloride flame is cream|chloride - cream|chloride for cream|cream for chloride|cream is chloride|cream flame for chloride|cream flame is chloride|cream means chloride|chloride ion is cream|chloride ion are cream|chloride ion give cream|chloride ion give a cream|chloride ion produce a cream|chloride ion form a cream|chloride form a cream|chloride is yellow|chloride is a yellow|chloride are yellow|chloride give yellow|chloride give a yellow|chloride give an yellow|chloride produce a yellow|chloride burn with a yellow|chloride has a yellow|chloride flame is yellow|chloride - yellow|chloride for yellow|yellow for chloride|yellow is chloride|yellow flame for chloride|yellow flame is chloride|yellow means chloride|chloride ion is yellow|chloride ion are yellow|chloride ion give yellow|chloride ion give a yellow|chloride ion produce a yellow|chloride ion form a yellow|chloride form a yellow"
+              ]
+            ]
+          },
+          {
+            "text": "Bromide: cream",
+            "hint": "Give the colour for bromide ions.",
+            "any": [
+              {
+                "terms": [
+                  "bromide|br⁻|br-|silver bromide|agbr",
+                  "cream|creamy|off-white|off white"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "cream|creamy|off-white|off white",
+                  "bromide|br⁻|br-|silver bromide|agbr"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "bromide is white|bromide is a white|bromide are white|bromide give white|bromide give a white|bromide give an white|bromide produce a white|bromide burn with a white|bromide has a white|bromide flame is white|bromide - white|bromide for white|white for bromide|white is bromide|white flame for bromide|white flame is bromide|white means bromide|bromide ion is white|bromide ion are white|bromide ion give white|bromide ion give a white|bromide ion produce a white|bromide ion form a white|bromide form a white|bromide is yellow|bromide is a yellow|bromide are yellow|bromide give yellow|bromide give a yellow|bromide give an yellow|bromide produce a yellow|bromide burn with a yellow|bromide has a yellow|bromide flame is yellow|bromide - yellow|bromide for yellow|yellow for bromide|yellow is bromide|yellow flame for bromide|yellow flame is bromide|yellow means bromide|bromide ion is yellow|bromide ion are yellow|bromide ion give yellow|bromide ion give a yellow|bromide ion produce a yellow|bromide ion form a yellow|bromide form a yellow"
+              ]
+            ]
+          },
+          {
+            "text": "Iodide: yellow",
+            "hint": "Give the colour for iodide ions.",
+            "any": [
+              {
+                "terms": [
+                  "iodide|i⁻|i-|silver iodide|agi",
+                  "yellow"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "yellow",
+                  "iodide|i⁻|i-|silver iodide|agi"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "iodide is white|iodide is a white|iodide are white|iodide give white|iodide give a white|iodide give an white|iodide produce a white|iodide burn with a white|iodide has a white|iodide flame is white|iodide - white|iodide for white|white for iodide|white is iodide|white flame for iodide|white flame is iodide|white means iodide|iodide ion is white|iodide ion are white|iodide ion give white|iodide ion give a white|iodide ion produce a white|iodide ion form a white|iodide form a white|iodide is cream|iodide is a cream|iodide are cream|iodide give cream|iodide give a cream|iodide give an cream|iodide produce a cream|iodide burn with a cream|iodide has a cream|iodide flame is cream|iodide - cream|iodide for cream|cream for iodide|cream is iodide|cream flame for iodide|cream flame is iodide|cream means iodide|iodide ion is cream|iodide ion are cream|iodide ion give cream|iodide ion give a cream|iodide ion produce a cream|iodide ion form a cream|iodide form a cream"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "(a) Chloride ions give a white precipitate. (b) Bromide ions give a cream precipitate. (c) Iodide ions give a yellow precipitate.",
+        "tests": [
+          {
+            "answer": "(a) Chloride ions give a white precipitate. (b) Bromide ions give a cream precipitate. (c) Iodide ions give a yellow precipitate.",
+            "expect": 3
+          },
+          {
+            "answer": "chloride white, bromide cream, iodide yellow",
+            "expect": 3
+          },
+          {
+            "answer": "Chloride is white, bromide is yellow, iodide is cream.",
+            "expect": 1
+          },
+          {
+            "answer": "They are all different colours.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-halides-q13",
@@ -481,7 +638,45 @@
         "1 mark: hydrochloric acid contains chloride ions",
         "1 mark: which would form a white precipitate (silver chloride) with silver nitrate, giving a false positive"
       ],
-      "explanation": "Nitric acid removes carbonate without adding any ion that would form a precipitate."
+      "explanation": "Nitric acid removes carbonate without adding any ion that would form a precipitate.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Hydrochloric acid contains chloride ions",
+            "hint": "What ions does hydrochloric acid add?",
+            "any": [
+              [
+                "hydrochloric|hcl",
+                "chloride|cl⁻|cl-|chlorine ion*"
+              ]
+            ]
+          },
+          {
+            "text": "Which would form a white precipitate (silver chloride) with silver nitrate, giving a false positive",
+            "hint": "What would those ions do in the test?",
+            "any": [
+              [
+                "white precipitate|white ppt|silver chloride|agcl|false positive|false result|false reading|wrong result"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Hydrochloric acid contains chloride ions. These would react with the silver nitrate to form a white precipitate of silver chloride, giving a false positive result for chloride.",
+        "tests": [
+          {
+            "answer": "Hydrochloric acid contains chloride ions. These would react with the silver nitrate to form a white precipitate of silver chloride, giving a false positive result for chloride.",
+            "expect": 2
+          },
+          {
+            "answer": "HCl has chloride ions in it.",
+            "expect": 1
+          },
+          {
+            "answer": "Nitric acid is better.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-halides-q14",
@@ -497,7 +692,104 @@
         "1 mark: NaCl + AgNO₃ → AgCl + NaNO₃",
         "1 mark: correct state symbols, with (s) for AgCl"
       ],
-      "explanation": "The silver chloride is the solid precipitate; sodium nitrate stays dissolved."
+      "explanation": "The silver chloride is the solid precipitate; sodium nitrate stays dissolved.",
+      "rubric": {
+        "points": [
+          {
+            "text": "NaCl + AgNO₃ → AgCl + NaNO₃",
+            "hint": "Check the formulae of the reactants and products.",
+            "any": [
+              [
+                "nacl",
+                "agno3|agno₃",
+                "agcl",
+                "nano3|nano₃"
+              ]
+            ]
+          },
+          {
+            "text": "Correct state symbols, with (s) for AgCl",
+            "hint": "Add a state symbol to each substance.",
+            "any": [
+              {
+                "terms": [
+                  "nacl",
+                  "aq",
+                  "agno3|agno₃",
+                  "aq",
+                  "agcl",
+                  "s",
+                  "nano3|nano₃",
+                  "aq"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "nacl",
+                  "aq",
+                  "agno3|agno₃",
+                  "aq",
+                  "nano3|nano₃",
+                  "aq",
+                  "agcl",
+                  "s"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "agno3|agno₃",
+                  "aq",
+                  "nacl",
+                  "aq",
+                  "agcl",
+                  "s",
+                  "nano3|nano₃",
+                  "aq"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "agno3|agno₃",
+                  "aq",
+                  "nacl",
+                  "aq",
+                  "nano3|nano₃",
+                  "aq",
+                  "agcl",
+                  "s"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "NaCl(aq) + AgNO₃(aq) → AgCl(s) + NaNO₃(aq)",
+        "tests": [
+          {
+            "answer": "NaCl(aq) + AgNO₃(aq) → AgCl(s) + NaNO₃(aq)",
+            "expect": 2
+          },
+          {
+            "answer": "NaCl(aq) + AgNO3(aq) -> AgCl(s) + NaNO3(aq)",
+            "expect": 2
+          },
+          {
+            "answer": "NaCl + AgNO3 → AgCl + NaNO3",
+            "expect": 1
+          },
+          {
+            "answer": "NaCl(aq) + AgNO3(aq) → AgCl(aq) + NaNO3(aq)",
+            "expect": 1
+          },
+          {
+            "answer": "NaCl + AgNO3 → NaAg + ClNO3",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-halides-q15",
@@ -513,7 +805,74 @@
         "1 mark: Ag⁺ + I⁻ → AgI",
         "1 mark: correct state symbols"
       ],
-      "explanation": "Yellow is silver iodide. Only the silver and iodide ions react."
+      "explanation": "Yellow is silver iodide. Only the silver and iodide ions react.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Ag⁺ + I⁻ → AgI",
+            "hint": "Write only the ions that react to form the yellow precipitate.",
+            "any": [
+              [
+                "ag⁺|ag+|ag +",
+                "i⁻|i-|i -",
+                "agi"
+              ]
+            ],
+            "reject": [
+              [
+                "br⁻|br-|cl⁻|cl-|agbr|agcl"
+              ]
+            ]
+          },
+          {
+            "text": "Correct state symbols",
+            "hint": "Add a state symbol to each species.",
+            "any": [
+              {
+                "terms": [
+                  "ag⁺|ag+|ag +",
+                  "aq",
+                  "i⁻|i-|i -",
+                  "aq",
+                  "agi",
+                  "s"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "i⁻|i-|i -",
+                  "aq",
+                  "ag⁺|ag+|ag +",
+                  "aq",
+                  "agi",
+                  "s"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Ag⁺(aq) + I⁻(aq) → AgI(s)",
+        "tests": [
+          {
+            "answer": "Ag⁺(aq) + I⁻(aq) → AgI(s)",
+            "expect": 2
+          },
+          {
+            "answer": "Ag+(aq) + I-(aq) -> AgI(s)",
+            "expect": 2
+          },
+          {
+            "answer": "Ag+ + I- → AgI",
+            "expect": 1
+          },
+          {
+            "answer": "Ag+(aq) + Br-(aq) → AgBr(s)",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-halides-q16",
@@ -532,7 +891,59 @@
         "1 mark: compare it with precipitates from known chloride and bromide solutions",
         "1 mark: view the tubes against a dark background / side by side"
       ],
-      "explanation": "The colours are similar shades, so side-by-side comparison with references is good practice."
+      "explanation": "The colours are similar shades, so side-by-side comparison with references is good practice.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Compare it with precipitates from known chloride and bromide solutions",
+            "hint": "What could she compare her precipitate with?",
+            "any": [
+              [
+                "compar*|alongside|next to|against|side by side|beside",
+                "known|reference|standard|chloride|bromide"
+              ]
+            ]
+          },
+          {
+            "text": "View the tubes against a dark background / side by side",
+            "hint": "How could she make the colour easier to see?",
+            "any": [
+              [
+                "dark|black",
+                "background|paper|card|surface|tile"
+              ],
+              [
+                "side by side|next to each other|alongside each other"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat the test",
+            "hint": "Think about repeating.",
+            "any": [
+              [
+                "repeat*|again"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Compare it with the precipitates made from known chloride and bromide solutions. View the tubes side by side against a dark background.",
+        "tests": [
+          {
+            "answer": "Compare it with the precipitates made from known chloride and bromide solutions. View the tubes side by side against a dark background.",
+            "expect": 2
+          },
+          {
+            "answer": "Look at it against a black background.",
+            "expect": 1
+          },
+          {
+            "answer": "Look more closely. Use a different colour.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-halides-q17",
@@ -565,6 +976,57 @@
             "White precipitate"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Potassium chloride",
+            "hint": "Use both results to name the compound.",
+            "any": [
+              [
+                "potassium chloride"
+              ]
+            ],
+            "reject": [
+              [
+                "sodium|lithium|bromide|iodide"
+              ]
+            ]
+          },
+          {
+            "text": "KCl",
+            "hint": "Give the formula.",
+            "any": [
+              [
+                "kcl"
+              ]
+            ],
+            "reject": [
+              [
+                "kcl2|kcl₂|k2cl|k₂cl"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Potassium chloride, KCl.",
+        "tests": [
+          {
+            "answer": "Potassium chloride, KCl",
+            "expect": 2
+          },
+          {
+            "answer": "Potassium chloride",
+            "expect": 1
+          },
+          {
+            "answer": "Sodium chloride, NaCl",
+            "expect": 0
+          },
+          {
+            "answer": "Potassium chloride, KCl2",
+            "expect": 1
+          }
+        ]
       }
     },
     {
@@ -581,7 +1043,39 @@
       "markScheme": [
         "1 mark: silver chloride"
       ],
-      "explanation": "Silver chloride is an insoluble white solid."
+      "explanation": "Silver chloride is an insoluble white solid.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Silver chloride",
+            "hint": "Name the precipitate.",
+            "any": [
+              [
+                "silver chloride|agcl"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Silver chloride (AgCl).",
+        "tests": [
+          {
+            "answer": "Silver chloride",
+            "expect": 1
+          },
+          {
+            "answer": "AgCl",
+            "expect": 1
+          },
+          {
+            "answer": "Silver nitrate",
+            "expect": 0
+          },
+          {
+            "answer": "A white solid",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-halides-q19",
@@ -601,7 +1095,184 @@
         "Level 2 (3 to 4 marks): correct reagents in order and all three colours linked to the correct ions",
         "Level 1 (1 to 2 marks): silver nitrate mentioned with one or two correct colours"
       ],
-      "explanation": "All three are sodium salts, so only the halide test distinguishes them."
+      "explanation": "All three are sodium salts, so only the halide test distinguishes them.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Put a small sample of each into separate test tubes",
+            "hint": "How is each solution set up?",
+            "any": [
+              [
+                "separate|different|each|three",
+                "test tube*|tube*|boiling tube*"
+              ]
+            ]
+          },
+          {
+            "text": "Add a few drops of dilute nitric acid to each",
+            "hint": "Which acid is added first?",
+            "any": [
+              [
+                "nitric|hno3|hno₃"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "add*",
+                  "hydrochloric|hcl|sulfuric|sulphuric"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Add a few drops of silver nitrate solution",
+            "hint": "Which reagent is then added?",
+            "any": [
+              [
+                "silver nitrate|agno3|agno₃"
+              ]
+            ]
+          },
+          {
+            "text": "Chloride: white",
+            "hint": "Give the result for sodium chloride.",
+            "any": [
+              {
+                "terms": [
+                  "chloride|cl⁻|cl-|silver chloride|agcl",
+                  "white"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "white",
+                  "chloride|cl⁻|cl-|silver chloride|agcl"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "chloride is cream|chloride is a cream|chloride are cream|chloride give cream|chloride give a cream|chloride give an cream|chloride produce a cream|chloride burn with a cream|chloride has a cream|chloride flame is cream|chloride - cream|chloride for cream|cream for chloride|cream is chloride|cream flame for chloride|cream flame is chloride|cream means chloride|chloride ion is cream|chloride ion are cream|chloride ion give cream|chloride ion give a cream|chloride ion produce a cream|chloride ion form a cream|chloride form a cream|chloride is yellow|chloride is a yellow|chloride are yellow|chloride give yellow|chloride give a yellow|chloride give an yellow|chloride produce a yellow|chloride burn with a yellow|chloride has a yellow|chloride flame is yellow|chloride - yellow|chloride for yellow|yellow for chloride|yellow is chloride|yellow flame for chloride|yellow flame is chloride|yellow means chloride|chloride ion is yellow|chloride ion are yellow|chloride ion give yellow|chloride ion give a yellow|chloride ion produce a yellow|chloride ion form a yellow|chloride form a yellow"
+              ]
+            ]
+          },
+          {
+            "text": "Bromide: cream",
+            "hint": "Give the result for sodium bromide.",
+            "any": [
+              {
+                "terms": [
+                  "bromide|br⁻|br-|silver bromide|agbr",
+                  "cream|creamy|off-white|off white"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "cream|creamy|off-white|off white",
+                  "bromide|br⁻|br-|silver bromide|agbr"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "bromide is white|bromide is a white|bromide are white|bromide give white|bromide give a white|bromide give an white|bromide produce a white|bromide burn with a white|bromide has a white|bromide flame is white|bromide - white|bromide for white|white for bromide|white is bromide|white flame for bromide|white flame is bromide|white means bromide|bromide ion is white|bromide ion are white|bromide ion give white|bromide ion give a white|bromide ion produce a white|bromide ion form a white|bromide form a white|bromide is yellow|bromide is a yellow|bromide are yellow|bromide give yellow|bromide give a yellow|bromide give an yellow|bromide produce a yellow|bromide burn with a yellow|bromide has a yellow|bromide flame is yellow|bromide - yellow|bromide for yellow|yellow for bromide|yellow is bromide|yellow flame for bromide|yellow flame is bromide|yellow means bromide|bromide ion is yellow|bromide ion are yellow|bromide ion give yellow|bromide ion give a yellow|bromide ion produce a yellow|bromide ion form a yellow|bromide form a yellow"
+              ]
+            ]
+          },
+          {
+            "text": "Iodide: yellow",
+            "hint": "Give the result for sodium iodide.",
+            "any": [
+              {
+                "terms": [
+                  "iodide|i⁻|i-|silver iodide|agi",
+                  "yellow"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "yellow",
+                  "iodide|i⁻|i-|silver iodide|agi"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "iodide is white|iodide is a white|iodide are white|iodide give white|iodide give a white|iodide give an white|iodide produce a white|iodide burn with a white|iodide has a white|iodide flame is white|iodide - white|iodide for white|white for iodide|white is iodide|white flame for iodide|white flame is iodide|white means iodide|iodide ion is white|iodide ion are white|iodide ion give white|iodide ion give a white|iodide ion produce a white|iodide ion form a white|iodide form a white|iodide is cream|iodide is a cream|iodide are cream|iodide give cream|iodide give a cream|iodide give an cream|iodide produce a cream|iodide burn with a cream|iodide has a cream|iodide flame is cream|iodide - cream|iodide for cream|cream for iodide|cream is iodide|cream flame for iodide|cream flame is iodide|cream means iodide|iodide ion is cream|iodide ion are cream|iodide ion give cream|iodide ion give a cream|iodide ion produce a cream|iodide ion form a cream|iodide form a cream"
+              ]
+            ]
+          },
+          {
+            "text": "Compare side by side / against a dark background",
+            "hint": "How could the colours be judged more easily?",
+            "any": [
+              [
+                "dark|black",
+                "background|paper|card|tile"
+              ],
+              [
+                "side by side|next to each other|alongside"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "requires": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Put a small sample of each solution into separate test tubes. Add a few drops of dilute nitric acid to each, then a few drops of silver nitrate solution. Sodium chloride gives a white precipitate. Sodium bromide gives a cream precipitate. Sodium iodide gives a yellow precipitate. Compare the tubes side by side against a dark background.",
+        "tests": [
+          {
+            "answer": "Put a small sample of each solution into separate test tubes. Add a few drops of dilute nitric acid to each, then a few drops of silver nitrate solution. Sodium chloride gives a white precipitate. Sodium bromide gives a cream precipitate. Sodium iodide gives a yellow precipitate. Compare the tubes side by side against a dark background.",
+            "expect": 4
+          },
+          {
+            "answer": "Add silver nitrate. The chloride is white, the bromide is cream and the iodide is yellow.",
+            "expect": 3
+          },
+          {
+            "answer": "Add silver nitrate. The chloride is white.",
+            "expect": 2
+          },
+          {
+            "answer": "Do a flame test on each.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-halides-q20",
@@ -625,7 +1296,242 @@
         "Level 2 (3 to 4 marks): carbonate and halide tests described with some explanation or equations",
         "Level 1 (1 to 2 marks): one test described"
       ],
-      "explanation": "The best answers use the acid step both as the carbonate test and as the preparation for the halide test, with ionic equations."
+      "explanation": "The best answers use the acid step both as the carbonate test and as the preparation for the halide test, with ionic equations.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Add dilute nitric acid to a sample",
+            "hint": "Which acid is added first?",
+            "any": [
+              [
+                "nitric|hno3|hno₃"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "add*",
+                  "hydrochloric|hcl|sulfuric|sulphuric"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Fizzing shows carbonate; gas turns limewater milky (CO₂)",
+            "hint": "How do you detect carbonate?",
+            "any": [
+              [
+                "fizz*|bubbl*|effervesc*",
+                "carbonate*"
+              ],
+              [
+                "limewater|lime water|calcium hydroxide solution|calcium hydroxide",
+                "milky|cloudy|turbid|chalky|white precipitate|white ppt|goes white|turns white|white solid"
+              ]
+            ]
+          },
+          {
+            "text": "CO₃²⁻ + 2H⁺ → H₂O + CO₂",
+            "hint": "Give the ionic equation for the carbonate reaction.",
+            "any": [
+              [
+                "co3²⁻|co32-|co3 2-|co32−|co₃²⁻|co₃2-|co₃ 2-|co₃2−",
+                "2h⁺|2h+|2 h⁺|2 h+",
+                "h2o|h₂o",
+                "co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "Continue adding nitric acid until fizzing stops so all carbonate is removed",
+            "hint": "How much acid must be added?",
+            "any": [
+              [
+                "until|excess|stop*|no|all",
+                "fizz*|bubbl*|effervesc*|carbonate*"
+              ]
+            ]
+          },
+          {
+            "text": "Explain: carbonate would otherwise form a precipitate with silver ions",
+            "hint": "Why must the carbonate be removed?",
+            "any": [
+              [
+                "carbonate*",
+                "precipitat*|silver carbonate|false"
+              ]
+            ]
+          },
+          {
+            "text": "Then add silver nitrate solution",
+            "hint": "Which reagent tests for the halide?",
+            "any": [
+              [
+                "silver nitrate|agno3|agno₃"
+              ]
+            ]
+          },
+          {
+            "text": "White AgCl precipitate shows chloride",
+            "hint": "Give the result for chloride.",
+            "any": [
+              {
+                "terms": [
+                  "chloride|cl⁻|cl-|silver chloride|agcl",
+                  "white"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "white",
+                  "chloride|cl⁻|cl-|silver chloride|agcl"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "chloride is cream|chloride is a cream|chloride are cream|chloride give cream|chloride give a cream|chloride give an cream|chloride produce a cream|chloride burn with a cream|chloride has a cream|chloride flame is cream|chloride - cream|chloride for cream|cream for chloride|cream is chloride|cream flame for chloride|cream flame is chloride|cream means chloride|chloride ion is cream|chloride ion are cream|chloride ion give cream|chloride ion give a cream|chloride ion produce a cream|chloride ion form a cream|chloride form a cream|chloride is yellow|chloride is a yellow|chloride are yellow|chloride give yellow|chloride give a yellow|chloride give an yellow|chloride produce a yellow|chloride burn with a yellow|chloride has a yellow|chloride flame is yellow|chloride - yellow|chloride for yellow|yellow for chloride|yellow is chloride|yellow flame for chloride|yellow flame is chloride|yellow means chloride|chloride ion is yellow|chloride ion are yellow|chloride ion give yellow|chloride ion give a yellow|chloride ion produce a yellow|chloride ion form a yellow|chloride form a yellow"
+              ]
+            ]
+          },
+          {
+            "text": "Cream AgBr precipitate shows bromide",
+            "hint": "Give the result for bromide.",
+            "any": [
+              {
+                "terms": [
+                  "bromide|br⁻|br-|silver bromide|agbr",
+                  "cream|creamy|off-white|off white"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "cream|creamy|off-white|off white",
+                  "bromide|br⁻|br-|silver bromide|agbr"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "bromide is white|bromide is a white|bromide are white|bromide give white|bromide give a white|bromide give an white|bromide produce a white|bromide burn with a white|bromide has a white|bromide flame is white|bromide - white|bromide for white|white for bromide|white is bromide|white flame for bromide|white flame is bromide|white means bromide|bromide ion is white|bromide ion are white|bromide ion give white|bromide ion give a white|bromide ion produce a white|bromide ion form a white|bromide form a white|bromide is yellow|bromide is a yellow|bromide are yellow|bromide give yellow|bromide give a yellow|bromide give an yellow|bromide produce a yellow|bromide burn with a yellow|bromide has a yellow|bromide flame is yellow|bromide - yellow|bromide for yellow|yellow for bromide|yellow is bromide|yellow flame for bromide|yellow flame is bromide|yellow means bromide|bromide ion is yellow|bromide ion are yellow|bromide ion give yellow|bromide ion give a yellow|bromide ion produce a yellow|bromide ion form a yellow|bromide form a yellow"
+              ]
+            ]
+          },
+          {
+            "text": "Yellow AgI precipitate shows iodide",
+            "hint": "Give the result for iodide.",
+            "any": [
+              {
+                "terms": [
+                  "iodide|i⁻|i-|silver iodide|agi",
+                  "yellow"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "yellow",
+                  "iodide|i⁻|i-|silver iodide|agi"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "iodide is white|iodide is a white|iodide are white|iodide give white|iodide give a white|iodide give an white|iodide produce a white|iodide burn with a white|iodide has a white|iodide flame is white|iodide - white|iodide for white|white for iodide|white is iodide|white flame for iodide|white flame is iodide|white means iodide|iodide ion is white|iodide ion are white|iodide ion give white|iodide ion give a white|iodide ion produce a white|iodide ion form a white|iodide form a white|iodide is cream|iodide is a cream|iodide are cream|iodide give cream|iodide give a cream|iodide give an cream|iodide produce a cream|iodide burn with a cream|iodide has a cream|iodide flame is cream|iodide - cream|iodide for cream|cream for iodide|cream is iodide|cream flame for iodide|cream flame is iodide|cream means iodide|iodide ion is cream|iodide ion are cream|iodide ion give cream|iodide ion give a cream|iodide ion produce a cream|iodide ion form a cream|iodide form a cream"
+              ]
+            ]
+          },
+          {
+            "text": "Ionic equation for the precipitate: Ag⁺ + X⁻ → AgX",
+            "hint": "Give an ionic equation for a silver halide precipitate.",
+            "any": [
+              [
+                "ag⁺|ag+|ag +",
+                "cl⁻|cl-|cl -",
+                "agcl"
+              ],
+              [
+                "ag⁺|ag+|ag +",
+                "br⁻|br-|br -",
+                "agbr"
+              ],
+              [
+                "ag⁺|ag+|ag +",
+                "i⁻|i-|i -",
+                "agi"
+              ]
+            ]
+          },
+          {
+            "text": "Explain why HCl is not used (adds chloride ions)",
+            "hint": "Why not use hydrochloric acid?",
+            "any": [
+              [
+                "hydrochloric|hcl",
+                "chloride|cl⁻|cl-|chlorine ion*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 8,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              10
+            ]
+          },
+          {
+            "points": 7,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Add dilute nitric acid to a sample of the solution. If it fizzes and the gas turns limewater milky, the gas is carbon dioxide, so carbonate ions are present: CO₃²⁻ + 2H⁺ → H₂O + CO₂. Keep adding nitric acid until the fizzing stops, so that all the carbonate is removed, because carbonate ions would otherwise form a precipitate with the silver ions. Then add silver nitrate solution. A white precipitate shows chloride ions: Ag⁺ + Cl⁻ → AgCl. A cream precipitate shows bromide ions: Ag⁺ + Br⁻ → AgBr. A yellow precipitate shows iodide ions: Ag⁺ + I⁻ → AgI. Hydrochloric acid is not used because it adds chloride ions, which would give a white precipitate even if no chloride was in the sample.",
+        "tests": [
+          {
+            "answer": "Add dilute nitric acid to a sample of the solution. If it fizzes and the gas turns limewater milky, the gas is carbon dioxide, so carbonate ions are present: CO₃²⁻ + 2H⁺ → H₂O + CO₂. Keep adding nitric acid until the fizzing stops, so that all the carbonate is removed, because carbonate ions would otherwise form a precipitate with the silver ions. Then add silver nitrate solution. A white precipitate shows chloride ions: Ag⁺ + Cl⁻ → AgCl. A cream precipitate shows bromide ions: Ag⁺ + Br⁻ → AgBr. A yellow precipitate shows iodide ions: Ag⁺ + I⁻ → AgI. Hydrochloric acid is not used because it adds chloride ions, which would give a white precipitate even if no chloride was in the sample.",
+            "expect": 6
+          },
+          {
+            "answer": "Add nitric acid. If it fizzes it is a carbonate. Then add silver nitrate: chloride is white, bromide is cream and iodide is yellow, so you can tell which halide it is.",
+            "expect": 4
+          },
+          {
+            "answer": "Add silver nitrate. Chloride gives a white precipitate.",
+            "expect": 2
+          },
+          {
+            "answer": "Add sodium hydroxide and see what colour it goes.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-halides-q21",
@@ -681,7 +1587,52 @@
         "1 mark: silver ions combine with bromide ions",
         "1 mark: silver bromide is insoluble in water, so it forms a solid precipitate"
       ],
-      "explanation": "Precipitates form when ions from two solutions combine to make an insoluble compound."
+      "explanation": "Precipitates form when ions from two solutions combine to make an insoluble compound.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Silver ions combine with bromide ions",
+            "hint": "Which ions react together?",
+            "any": [
+              [
+                "silver|ag⁺|ag+",
+                "bromide|br⁻|br-",
+                "combin*|react*|join*|bond*|attract*|form*"
+              ]
+            ]
+          },
+          {
+            "text": "Silver bromide is insoluble in water, so it forms a solid precipitate",
+            "hint": "What property of silver bromide makes it a precipitate?",
+            "any": [
+              [
+                "silver bromide|agbr|it|product",
+                "insoluble|doesnt dissolve|does not dissolve|not soluble|cannot dissolve|cant dissolve|wont dissolve"
+              ]
+            ],
+            "reject": [
+              [
+                "silver bromide is soluble|agbr is soluble"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Silver ions combine with the bromide ions to form silver bromide. Silver bromide is insoluble in water, so it forms a solid precipitate.",
+        "tests": [
+          {
+            "answer": "Silver ions combine with the bromide ions to form silver bromide. Silver bromide is insoluble in water, so it forms a solid precipitate.",
+            "expect": 2
+          },
+          {
+            "answer": "Silver bromide is insoluble.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it changes colour.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-halides-q24",
@@ -748,6 +1699,57 @@
             "Add dilute nitric acid, then silver nitrate solution",
             "White precipitate"
           ]
+        ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Iron(II) chloride",
+            "hint": "Use both results to name the compound.",
+            "any": [
+              [
+                "iron ii chloride|iron 2 chloride|ferrous chloride|iron2 chloride"
+              ]
+            ],
+            "reject": [
+              [
+                "iron iii|iron 3|copper|bromide|iodide"
+              ]
+            ]
+          },
+          {
+            "text": "FeCl₂",
+            "hint": "Give the formula.",
+            "any": [
+              [
+                "fecl2|fecl₂"
+              ]
+            ],
+            "reject": [
+              [
+                "fecl3|fecl₃"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Iron(II) chloride, FeCl₂.",
+        "tests": [
+          {
+            "answer": "Iron(II) chloride, FeCl₂",
+            "expect": 2
+          },
+          {
+            "answer": "Iron(II) chloride",
+            "expect": 1
+          },
+          {
+            "answer": "Iron(III) chloride, FeCl3",
+            "expect": 0
+          },
+          {
+            "answer": "Iron chloride",
+            "expect": 0
+          }
         ]
       }
     },

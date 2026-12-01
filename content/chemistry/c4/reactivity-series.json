@@ -544,7 +544,54 @@
         "1 mark: sodium hydroxide",
         "1 mark: hydrogen"
       ],
-      "explanation": "Metal + water → metal hydroxide + hydrogen: 2Na + 2H₂O → 2NaOH + H₂."
+      "explanation": "Metal + water → metal hydroxide + hydrogen: 2Na + 2H₂O → 2NaOH + H₂.",
+      "rubric": {
+        "points": [
+          {
+            "text": "sodium hydroxide",
+            "hint": "Metal + water gives which type of compound?",
+            "any": [
+              [
+                "sodium hydroxide|naoh"
+              ]
+            ],
+            "reject": [
+              [
+                "sodium oxide"
+              ]
+            ]
+          },
+          {
+            "text": "hydrogen",
+            "hint": "Name the gas given off.",
+            "any": [
+              [
+                "hydrogen|h2|h₂"
+              ]
+            ],
+            "reject": [
+              [
+                "oxygen"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Sodium hydroxide and hydrogen.",
+        "tests": [
+          {
+            "answer": "sodium hydroxide and hydrogen",
+            "expect": 2
+          },
+          {
+            "answer": "sodium oxide and hydrogen",
+            "expect": 1
+          },
+          {
+            "answer": "sodium oxide and oxygen",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-reactivity-series-q16",
@@ -568,7 +615,63 @@
       "markScheme": [
         "1 mark each for any two: fizzes / bubbles; melts into a ball; floats / moves around on the surface; gets smaller and disappears"
       ],
-      "explanation": "Observations are what you see, so 'hydrogen is produced' would not score, but 'fizzing' does."
+      "explanation": "Observations are what you see, so 'hydrogen is produced' would not score, but 'fizzing' does.",
+      "rubric": {
+        "points": [
+          {
+            "text": "fizzes / bubbles",
+            "hint": "What would you see in the water?",
+            "any": [
+              [
+                "fizz*|bubbl*|effervesc*"
+              ]
+            ]
+          },
+          {
+            "text": "melts into a ball",
+            "hint": "What happens to the shape of the sodium?",
+            "any": [
+              [
+                "melt*|ball|sphere"
+              ]
+            ]
+          },
+          {
+            "text": "floats / moves around on the surface",
+            "hint": "Where is the sodium and how does it move?",
+            "any": [
+              [
+                "float*|moves around|move* around|skim*|dart*|whizz*|zoom*|moves on the surface|moves quickly|zips"
+              ]
+            ]
+          },
+          {
+            "text": "gets smaller and disappears",
+            "hint": "What happens to the size of the sodium?",
+            "any": [
+              [
+                "smaller|disappear*|dissolv*|shrink*|vanish*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "It fizzes. It melts into a ball and moves around on the surface.",
+        "tests": [
+          {
+            "answer": "It fizzes. It floats.",
+            "expect": 2
+          },
+          {
+            "answer": "It melts into a ball. Hydrogen is made.",
+            "expect": 1
+          },
+          {
+            "answer": "Hydrogen is made. Sodium hydroxide forms.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-reactivity-series-q17",
@@ -585,7 +688,60 @@
         "1 mark: correct formulae balanced: 2Na + 2H₂O → 2NaOH + H₂",
         "1 mark: correct state symbols (s), (l), (aq), (g)"
       ],
-      "explanation": "Hydrogen is diatomic (H₂), so two NaOH must form, which needs two Na and two H₂O. Sodium hydroxide dissolves, so it is (aq)."
+      "explanation": "Hydrogen is diatomic (H₂), so two NaOH must form, which needs two Na and two H₂O. Sodium hydroxide dissolves, so it is (aq).",
+      "rubric": {
+        "points": [
+          {
+            "text": "correct formulae balanced: 2Na + 2H₂O → 2NaOH + H₂",
+            "hint": "Hydrogen is diatomic. Balance from there.",
+            "any": [
+              {
+                "terms": [
+                  "2na|2 na",
+                  "2h2o|2 h2o|2h₂o|2 h₂o",
+                  "2naoh|2 naoh",
+                  "h2|h₂"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "correct state symbols (s), (l), (aq), (g)",
+            "hint": "Add a state symbol after each formula.",
+            "any": [
+              {
+                "terms": [
+                  "na s|2na s|2 na s",
+                  "h2o l|h₂o l|2h2o l|2 h2o l|2h₂o l|2 h₂o l",
+                  "naoh aq|2naoh aq|2 naoh aq",
+                  "h2 g|h₂ g"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g)",
+        "tests": [
+          {
+            "answer": "2Na(s) + 2H2O(l) → 2NaOH(aq) + H2(g)",
+            "expect": 2
+          },
+          {
+            "answer": "2Na + 2H₂O → 2NaOH + H₂",
+            "expect": 1
+          },
+          {
+            "answer": "Na(s) + H₂O(l) → NaOH(aq) + H₂(g)",
+            "expect": 1
+          },
+          {
+            "answer": "Na + H2O → NaOH + H",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-reactivity-series-q18",
@@ -610,7 +766,89 @@
         "1 mark: blue colour of the solution fades / turns pale green",
         "1 mark: iron is more reactive than copper, so it displaces copper from the solution"
       ],
-      "explanation": "Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s). The copper that forms coats the nail; the iron sulfate solution formed is pale green."
+      "explanation": "Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s). The copper that forms coats the nail; the iron sulfate solution formed is pale green.",
+      "rubric": {
+        "points": [
+          {
+            "text": "pink-brown / orange-brown coating (of copper) on the nail",
+            "hint": "What forms on the nail?",
+            "any": [
+              [
+                "pink*|brown*|orange*|red-brown|reddish|copper colour*|copper-colour*",
+                "coat*|layer|solid|deposit*|nail|forms|appears"
+              ],
+              [
+                "copper",
+                "coat*|layer|deposit*|forms on|on the nail|plated"
+              ]
+            ]
+          },
+          {
+            "text": "blue colour of the solution fades / turns pale green",
+            "hint": "What happens to the colour of the solution?",
+            "any": [
+              [
+                "blue",
+                "fade*|paler|lighter|disappear*|less|colourless|green"
+              ],
+              [
+                "pale green|turns green|goes green|becomes green"
+              ]
+            ],
+            "reject": [
+              [
+                "turns darker blue|goes darker blue|turns blue"
+              ]
+            ]
+          },
+          {
+            "text": "iron is more reactive than copper, so it displaces copper from the solution",
+            "hint": "Why does the reaction happen?",
+            "any": [
+              {
+                "terms": [
+                  "iron|fe",
+                  "more reactive|higher in the reactivity|above copper",
+                  "copper|than"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "iron|fe",
+                  "displac*",
+                  "copper"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "copper is more reactive|iron is less reactive"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A pink-brown coating of copper forms on the nail, and the blue colour of the solution fades to pale green. This happens because iron is more reactive than copper, so it displaces copper from the solution.",
+        "tests": [
+          {
+            "answer": "A brown coating forms on the nail and the blue colour fades. Iron is more reactive than copper so it displaces it.",
+            "expect": 3
+          },
+          {
+            "answer": "The nail goes brown. Iron is more reactive than copper.",
+            "expect": 2
+          },
+          {
+            "answer": "The nail rusts.",
+            "expect": 0
+          },
+          {
+            "answer": "The blue colour fades because copper is more reactive than iron.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c4-reactivity-series-q19",
@@ -627,7 +865,62 @@
       "markScheme": [
         "1 mark: copper is less reactive than zinc, so it cannot displace zinc"
       ],
-      "explanation": "A metal can only displace a less reactive metal from its compound. Copper is below zinc in the reactivity series."
+      "explanation": "A metal can only displace a less reactive metal from its compound. Copper is below zinc in the reactivity series.",
+      "rubric": {
+        "points": [
+          {
+            "text": "copper is less reactive than zinc, so it cannot displace zinc",
+            "hint": "Compare the reactivity of copper and zinc.",
+            "any": [
+              {
+                "terms": [
+                  "copper|cu",
+                  "less reactive|lower in the reactivity|below zinc",
+                  "zinc|than"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "zinc|zn",
+                  "more reactive|higher in the reactivity|above copper",
+                  "copper|than"
+                ],
+                "ordered": true
+              },
+              [
+                "copper|cu|it",
+                "cannot|cant|not|unable|doesnt|wont",
+                "displace*"
+              ]
+            ],
+            "reject": [
+              [
+                "copper is more reactive|zinc is less reactive"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Copper is less reactive than zinc, so it cannot displace zinc from zinc sulfate.",
+        "tests": [
+          {
+            "answer": "Copper is less reactive than zinc.",
+            "expect": 1
+          },
+          {
+            "answer": "Zinc is more reactive so copper cannot displace it.",
+            "expect": 1
+          },
+          {
+            "answer": "Copper is more reactive than zinc.",
+            "expect": 0
+          },
+          {
+            "answer": "Copper is a metal.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-reactivity-series-q20",
@@ -644,7 +937,45 @@
       "markScheme": [
         "1 mark: magnesium has a greater tendency to form (positive) ions / loses electrons more easily than zinc"
       ],
-      "explanation": "The reactivity of a metal is related to how readily it forms its positive ion. Magnesium forms Mg²⁺ more readily than zinc forms Zn²⁺."
+      "explanation": "The reactivity of a metal is related to how readily it forms its positive ion. Magnesium forms Mg²⁺ more readily than zinc forms Zn²⁺.",
+      "rubric": {
+        "points": [
+          {
+            "text": "magnesium has a greater tendency to form (positive) ions / loses electrons more easily than zinc",
+            "hint": "Think about how readily each metal forms its ion.",
+            "any": [
+              [
+                "more easily|more readily|greater tendency|easier|more likely|higher tendency|more tendency|readily",
+                "ion*|electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "zinc loses electrons more easily|zinc forms ions more easily|zinc forms ions more readily|magnesium gains electron*|forms negative ions"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Magnesium has a greater tendency to form positive ions: it loses electrons more easily than zinc.",
+        "tests": [
+          {
+            "answer": "Magnesium loses electrons more easily.",
+            "expect": 1
+          },
+          {
+            "answer": "It has a greater tendency to form positive ions.",
+            "expect": 1
+          },
+          {
+            "answer": "Magnesium is more reactive.",
+            "expect": 0
+          },
+          {
+            "answer": "Zinc forms ions more easily.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-reactivity-series-q21",
@@ -662,7 +993,39 @@
       "markScheme": [
         "1 mark: the reaction would be (dangerously) violent / explosive because potassium is very reactive"
       ],
-      "explanation": "Potassium already reacts very vigorously with water. With acid the reaction is even more violent and could explode."
+      "explanation": "Potassium already reacts very vigorously with water. With acid the reaction is even more violent and could explode.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the reaction would be (dangerously) violent / explosive because potassium is very reactive",
+            "hint": "Think about how reactive potassium is.",
+            "any": [
+              [
+                "violent*|explo*|dangerous*|too reactive|very reactive|vigorous*|fire|ignit*|extremely reactive|highly reactive"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The reaction would be dangerously violent, even explosive, because potassium is very reactive.",
+        "tests": [
+          {
+            "answer": "It would explode.",
+            "expect": 1
+          },
+          {
+            "answer": "It is too reactive.",
+            "expect": 1
+          },
+          {
+            "answer": "It is too expensive.",
+            "expect": 0
+          },
+          {
+            "answer": "It would not react.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-reactivity-series-q22",
@@ -683,7 +1046,81 @@
       "markScheme": [
         "1 mark each for any two: concentration of acid; volume of acid; type of acid; mass of metal; size / surface area of metal pieces (e.g. all powder or all granules); starting temperature"
       ],
-      "explanation": "Only the metal should change. Larger surface area, more concentrated acid or a higher temperature would all make the bubbling faster and could give a misleading order."
+      "explanation": "Only the metal should change. Larger surface area, more concentrated acid or a higher temperature would all make the bubbling faster and could give a misleading order.",
+      "rubric": {
+        "points": [
+          {
+            "text": "concentration of acid",
+            "hint": "Think about the acid.",
+            "any": [
+              [
+                "concentration*"
+              ]
+            ]
+          },
+          {
+            "text": "volume of acid",
+            "hint": "Think about how much acid.",
+            "any": [
+              [
+                "volume|amount of acid|quantity of acid"
+              ]
+            ]
+          },
+          {
+            "text": "type of acid",
+            "hint": "Think about which acid.",
+            "any": [
+              [
+                "type of acid|same acid|kind of acid"
+              ]
+            ]
+          },
+          {
+            "text": "mass of metal",
+            "hint": "Think about how much metal.",
+            "any": [
+              [
+                "mass|amount of metal|weight"
+              ]
+            ]
+          },
+          {
+            "text": "size / surface area of metal pieces",
+            "hint": "Think about the shape of the pieces.",
+            "any": [
+              [
+                "surface area|size|powder*|granule*|ribbon|length|shape"
+              ]
+            ]
+          },
+          {
+            "text": "starting temperature",
+            "hint": "Think about the conditions.",
+            "any": [
+              [
+                "temperature"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "The concentration of the acid and the mass of metal.",
+        "tests": [
+          {
+            "answer": "concentration of acid, mass of metal",
+            "expect": 2
+          },
+          {
+            "answer": "volume of acid, the metal used",
+            "expect": 1
+          },
+          {
+            "answer": "the metal, the time",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-reactivity-series-q23",
@@ -698,7 +1135,41 @@
       "markScheme": [
         "1 mark: zinc + copper sulfate → zinc sulfate + copper"
       ],
-      "explanation": "Zinc is more reactive than copper, so it swaps places with copper in the compound."
+      "explanation": "Zinc is more reactive than copper, so it swaps places with copper in the compound.",
+      "rubric": {
+        "points": [
+          {
+            "text": "zinc + copper sulfate → zinc sulfate + copper",
+            "hint": "Which metal ends up in the compound?",
+            "any": [
+              {
+                "terms": [
+                  "zinc",
+                  "copper sulfate|copper sulphate",
+                  "zinc sulfate|zinc sulphate",
+                  "copper"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "zinc + copper sulfate → zinc sulfate + copper",
+        "tests": [
+          {
+            "answer": "zinc + copper sulfate → zinc sulfate + copper",
+            "expect": 1
+          },
+          {
+            "answer": "zinc + copper sulfate → copper sulfate + zinc",
+            "expect": 0
+          },
+          {
+            "answer": "zinc sulfate and copper",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-reactivity-series-q24",
@@ -713,7 +1184,176 @@
         "Level 2 (3 to 4 marks): a workable method with some control of variables and some idea of how to compare reactivity.",
         "Level 1 (1 to 2 marks): simple statements such as add the metals to acid and watch, with little detail."
       ],
-      "explanation": "A good plan changes only the metal, measures something that shows how fast or how strongly each metal reacts, and links a bigger effect to higher reactivity."
+      "explanation": "A good plan changes only the metal, measures something that shows how fast or how strongly each metal reacts, and links a bigger effect to higher reactivity.",
+      "rubric": {
+        "points": [
+          {
+            "text": "same volume of the same concentration of dilute sulfuric acid",
+            "hint": "How will you keep the acid the same?",
+            "any": [
+              [
+                "same|fixed|equal|constant|control*|kept|keep",
+                "volume|concentration|amount|cm³|cm3",
+                "acid"
+              ],
+              [
+                "20 cm³|20cm³|20 cm3",
+                "acid"
+              ]
+            ]
+          },
+          {
+            "text": "same mass and similar size / surface area of each metal",
+            "hint": "How will you keep the metal samples fair?",
+            "any": [
+              [
+                "same|fixed|equal|constant|control*|kept|keep|similar",
+                "mass|surface area|size|amount|powder|granules"
+              ],
+              [
+                "all|each",
+                "powder*|granule*"
+              ]
+            ]
+          },
+          {
+            "text": "same starting temperature",
+            "hint": "Name another control variable.",
+            "any": [
+              [
+                "same|fixed|equal|constant|control*|kept|keep|room",
+                "temperature"
+              ]
+            ]
+          },
+          {
+            "text": "add one metal to each tube",
+            "hint": "How are the metals tested?",
+            "any": [
+              [
+                "each|one|separate*",
+                "metal*|tube*"
+              ]
+            ]
+          },
+          {
+            "text": "observe the rate of bubbling or measure the temperature rise, or collect gas in a gas syringe over a fixed time",
+            "hint": "What will you measure or observe?",
+            "any": [
+              [
+                "thermometer|temperature rise|temperature change|temperature increase|gas syringe|count* bubbles|count* the bubbles|rate of bubbl*|volume of gas|measuring cylinder|how fast|how quickly|how much it bubbles|how vigorous*|bubbles most|most bubbles|which bubbles"
+              ]
+            ]
+          },
+          {
+            "text": "more bubbles, faster gas collection or a larger temperature rise means a more reactive metal",
+            "hint": "How do the results show reactivity?",
+            "any": [
+              [
+                "more|faster|quicker|bigger|larger|greater|higher|most",
+                "more reactive|most reactive"
+              ]
+            ]
+          },
+          {
+            "text": "expect magnesium most vigorous, then zinc, then iron (slow)",
+            "hint": "Predict the results.",
+            "any": [
+              [
+                "magnesium|mg",
+                "most|fastest|quickest|vigorous*|highest|biggest|greatest|most reactive"
+              ]
+            ],
+            "reject": [
+              [
+                "copper is most reactive|copper fastest|iron is most reactive|iron fastest"
+              ]
+            ]
+          },
+          {
+            "text": "copper no reaction",
+            "hint": "What happens with copper?",
+            "any": [
+              [
+                "copper|cu",
+                "no|not|doesnt|wont|wouldnt|none|nothing",
+                "react*|bubbl*|fizz*|change"
+              ]
+            ]
+          },
+          {
+            "text": "repeat to check results",
+            "hint": "How can you check the results?",
+            "any": [
+              [
+                "repeat*"
+              ]
+            ]
+          },
+          {
+            "text": "wear eye protection",
+            "hint": "Give a safety precaution.",
+            "any": [
+              [
+                "goggles|eye protection|safety glasses|safety spectacles"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "requires": [
+              5,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "method": true,
+        "modelAnswer": "Put 20 cm³ of the same concentration of dilute sulfuric acid into four test tubes, all at the same starting temperature. Add the same mass of each metal, with a similar surface area (all powder), one metal to each tube. Measure the temperature rise with a thermometer, or observe the rate of bubbling. A faster rate of bubbling or a larger temperature rise means a more reactive metal, so the metals can be put in order. Magnesium should be most vigorous, then zinc, then iron, and copper will not react. Repeat to check the results, and wear eye protection.",
+        "tests": [
+          {
+            "answer": "Put the same volume of the same acid in four test tubes at the same temperature. Add the same mass of each metal powder, one to each tube, and measure the temperature rise with a thermometer. The bigger the temperature rise, the more reactive the metal. Magnesium will be most reactive and copper will not react.",
+            "expect": 6
+          },
+          {
+            "answer": "Add the metals to acid and watch which bubbles most.",
+            "expect": 1
+          },
+          {
+            "answer": "Heat the metals.",
+            "expect": 0
+          },
+          {
+            "answer": "Use the same volume of acid and the same mass of metal. Measure the temperature rise with a thermometer.",
+            "expect": 3
+          }
+        ]
+      }
     },
     {
       "id": "c4-reactivity-series-q25",
@@ -766,7 +1406,165 @@
         "Level 2 (3 to 4 marks): correct order with clear reasoning using displacement for each metal.",
         "Level 1 (1 to 2 marks): partly correct order or correct order with little explanation."
       ],
-      "explanation": "Count the ticks for each metal: 3, 2, 1, 0. More displacements means more reactive. Comparing a pair directly (zinc and X) confirms the order."
+      "explanation": "Count the ticks for each metal: 3, 2, 1, 0. More displacements means more reactive. Comparing a pair directly (zinc and X) confirms the order.",
+      "rubric": {
+        "points": [
+          {
+            "text": "order magnesium > zinc > X > copper",
+            "hint": "Count the reactions for each metal.",
+            "any": [
+              {
+                "terms": [
+                  "magnesium|mg",
+                  "zinc|zn",
+                  "x",
+                  "copper|cu"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "least|increasing|lowest|ascending",
+                  "copper|cu",
+                  "x",
+                  "zinc|zn",
+                  "magnesium|mg"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "a more reactive metal displaces a less reactive metal from its compound",
+            "hint": "State the displacement rule.",
+            "any": [
+              [
+                "more reactive",
+                "displac*",
+                "less reactive"
+              ],
+              [
+                "displac*",
+                "less reactive"
+              ]
+            ]
+          },
+          {
+            "text": "magnesium displaces all three others (3 reactions) so it is most reactive",
+            "hint": "Use the magnesium row.",
+            "any": [
+              [
+                "magnesium displace* all|magnesium react* with all|magnesium displace* three|magnesium displace* 3|magnesium react* with three|magnesium react* with 3|magnesium has three|magnesium has 3|magnesium 3 reactions|magnesium three reactions|magnesium displace* every|magnesium displace* the other*|magnesium reacted with all|magnesium reacts in all"
+              ]
+            ]
+          },
+          {
+            "text": "zinc displaces X and copper (2 reactions) but not magnesium",
+            "hint": "Use the zinc row.",
+            "any": [
+              [
+                "zinc displace* x|zinc displace* metal x|zinc displace* copper|zinc react* with x|zinc react* with metal x|zinc react* with two|zinc displace* two|zinc react* with 2|zinc displace* 2|zinc only displace*|zinc displace* both|zinc has two|zinc has 2|zinc 2 reactions|zinc two reactions|zinc reacted with x"
+              ]
+            ]
+          },
+          {
+            "text": "X displaces only copper (1 reaction)",
+            "hint": "Use the metal X row.",
+            "any": [
+              [
+                "x displace* only|x only displace*|x displace* copper|x react* with copper|x only react*|x react* with one|x displace* one|x has one|x has 1|x 1 reaction|x one reaction|x reacted with copper|x reacts only"
+              ]
+            ]
+          },
+          {
+            "text": "copper displaces none, so it is least reactive",
+            "hint": "Use the copper row.",
+            "any": [
+              [
+                "copper|cu",
+                "none|no|nothing|not|doesnt|cannot|zero|didnt|any",
+                "displac*|react*|tick*"
+              ],
+              [
+                "copper|cu",
+                "no reactions|0 reactions|zero reactions|no ticks|none"
+              ]
+            ]
+          },
+          {
+            "text": "X is less reactive than zinc because it does not displace zinc and zinc displaces it",
+            "hint": "Compare zinc and X directly.",
+            "any": [
+              {
+                "terms": [
+                  "x",
+                  "less reactive|below|lower",
+                  "zinc|zn"
+                ],
+                "ordered": true
+              },
+              [
+                "x",
+                "not|doesnt|cannot|didnt",
+                "zinc|zn"
+              ],
+              {
+                "terms": [
+                  "zinc|zn",
+                  "displac*",
+                  "x"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The order is magnesium > zinc > X > copper. A more reactive metal displaces a less reactive metal from its compound. Magnesium displaces all three other metals, so it is the most reactive. Zinc displaces X and copper but not magnesium. X displaces only copper. Copper displaces none of the others, so it is the least reactive. X is less reactive than zinc because it does not displace zinc but zinc displaces X.",
+        "tests": [
+          {
+            "answer": "Magnesium, zinc, X, copper. A more reactive metal displaces a less reactive one, so magnesium reacts with all three, zinc reacts with two, X only displaces copper and copper reacts with none.",
+            "expect": 4
+          },
+          {
+            "answer": "Magnesium, zinc, X, copper.",
+            "expect": 1
+          },
+          {
+            "answer": "Copper is most reactive.",
+            "expect": 0
+          },
+          {
+            "answer": "Magnesium, zinc, X, copper, because magnesium displaces all three and copper displaces none.",
+            "expect": 3
+          }
+        ]
+      }
     },
     {
       "id": "c4-reactivity-series-q26",
@@ -780,7 +1578,143 @@
         "Level 2 (3 to 4 marks): correct comparison of all three reactions and a clear link between vigour of reaction and the tendency to form positive ions.",
         "Level 1 (1 to 2 marks): some correct observations or a correct order, with limited explanation."
       ],
-      "explanation": "The more easily a metal atom loses its outer electron, the more vigorously it reacts. All three give the same type of products; only the vigour changes."
+      "explanation": "The more easily a metal atom loses its outer electron, the more vigorously it reacts. All three give the same type of products; only the vigour changes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "all three float, fizz and produce a metal hydroxide and hydrogen",
+            "hint": "What is the same for all three?",
+            "any": [
+              [
+                "all|they|each|three|both",
+                "hydroxide|hydrogen|fizz*|float*"
+              ]
+            ]
+          },
+          {
+            "text": "lithium fizzes steadily and does not melt",
+            "hint": "Describe the lithium reaction.",
+            "any": [
+              [
+                "lithium|li",
+                "slow*|steady|steadily|least|gentl*|not melt|doesnt melt|less vigorous*"
+              ]
+            ]
+          },
+          {
+            "text": "sodium reacts faster and melts into a ball",
+            "hint": "Describe the sodium reaction.",
+            "any": [
+              [
+                "sodium",
+                "melt*|ball|faster|quicker|more vigorous*"
+              ]
+            ]
+          },
+          {
+            "text": "potassium reacts most violently, melts and the hydrogen ignites with a lilac flame",
+            "hint": "Describe the potassium reaction.",
+            "any": [
+              [
+                "potassium",
+                "lilac|ignit*|flame|violent*|fastest|explo*|fire|most vigorous*|most violent*"
+              ]
+            ]
+          },
+          {
+            "text": "order of reactivity potassium > sodium > lithium",
+            "hint": "Give the order of reactivity.",
+            "any": [
+              {
+                "terms": [
+                  "potassium|k",
+                  "sodium|na",
+                  "lithium|li"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "least|increasing|lowest",
+                  "lithium|li",
+                  "sodium|na",
+                  "potassium|k"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "potassium has the greatest tendency to lose its outer electron and form a positive ion (K⁺)",
+            "hint": "Link reactivity to forming ions.",
+            "any": [
+              [
+                "more|most|easi*|readily|greater|greatest|higher|highest",
+                "lose*|lost|loses|form*",
+                "electron*|positive ion*|ion*"
+              ]
+            ],
+            "reject": [
+              [
+                "gain* electron*|negative ion*"
+              ]
+            ]
+          },
+          {
+            "text": "lithium has the least tendency to form a positive ion (Li⁺)",
+            "hint": "Which metal forms ions least easily?",
+            "any": [
+              [
+                "lithium|li",
+                "least|hardest|less|lowest",
+                "ion*|electron*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "All three float, fizz and produce a metal hydroxide and hydrogen. Lithium fizzes steadily and does not melt. Sodium reacts faster and melts into a ball. Potassium reacts most violently, melts and the hydrogen ignites with a lilac flame. So the order of reactivity is potassium > sodium > lithium. This is because potassium has the greatest tendency to lose its outer electron and form a positive ion, and lithium has the least tendency to form a positive ion.",
+        "tests": [
+          {
+            "answer": "All three fizz and make hydrogen. Lithium reacts slowly, sodium melts into a ball and potassium burns with a lilac flame. Potassium is most reactive because it loses its outer electron most easily to form a positive ion.",
+            "expect": 4
+          },
+          {
+            "answer": "Potassium is the most violent. Lithium is the slowest.",
+            "expect": 2
+          },
+          {
+            "answer": "They all react with water.",
+            "expect": 0
+          },
+          {
+            "answer": "Potassium is most reactive, then sodium, then lithium.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c4-reactivity-series-q27",

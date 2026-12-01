@@ -398,7 +398,71 @@
         "1 mark: absorbs all the radiation incident on it",
         "1 mark: does not reflect or transmit any radiation"
       ],
-      "explanation": "Both parts of the definition are needed."
+      "explanation": "Both parts of the definition are needed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Absorbs all the radiation incident on it",
+            "hint": "Say how much of the radiation hitting it is absorbed.",
+            "any": [
+              [
+                "all|every|100%|completely|totally|perfect",
+                "absorb*"
+              ],
+              [
+                "absorb*",
+                "all",
+                "radiation|light|wavelength*|energy"
+              ]
+            ],
+            "reject": [
+              [
+                "absorbs some|absorbs most|absorbs a lot"
+              ]
+            ]
+          },
+          {
+            "text": "Does not reflect or transmit any radiation",
+            "hint": "Say what does NOT happen to radiation that hits it.",
+            "any": [
+              [
+                "not|no|none|never|neither|nor|without",
+                "reflect*",
+                "transmit*|pass* through|through"
+              ],
+              [
+                "not|no|none|never|neither|nor|without",
+                "reflect*|transmi*"
+              ],
+              [
+                "all",
+                "absorb*",
+                "none",
+                "reflect*|transmit*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A perfect black body is an object that absorbs all of the radiation incident on it. It does not reflect or transmit any radiation.",
+        "tests": [
+          {
+            "answer": "A perfect black body absorbs all of the radiation that hits it.",
+            "expect": 1
+          },
+          {
+            "answer": "It is an object that is black in colour.",
+            "expect": 0
+          },
+          {
+            "answer": "It absorbs all radiation and reflects none and transmits none.",
+            "expect": 2
+          },
+          {
+            "answer": "It emits all radiation.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-black-body-radiation-q12",
@@ -413,7 +477,40 @@
       "markScheme": [
         "1 mark: it increases (at every wavelength)"
       ],
-      "explanation": "Hotter bodies emit more intense radiation."
+      "explanation": "Hotter bodies emit more intense radiation.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It increases (at every wavelength)",
+            "hint": "Say which way the intensity changes.",
+            "any": [
+              [
+                "increas*|goes up|rises|higher|greater|more|bigger"
+              ]
+            ],
+            "reject": [
+              [
+                "decreas*|goes down|falls|lower|less"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The intensity of the radiation emitted increases (at every wavelength).",
+        "tests": [
+          {
+            "answer": "It increases.",
+            "expect": 1
+          },
+          {
+            "answer": "It decreases.",
+            "expect": 0
+          },
+          {
+            "answer": "It stays the same.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-black-body-radiation-q13",
@@ -434,7 +531,73 @@
         "1 mark: the intensity of every wavelength increases",
         "1 mark: the intensity of shorter wavelengths increases more rapidly / the peak moves to shorter wavelengths"
       ],
-      "explanation": "This is why very hot objects start to glow visibly."
+      "explanation": "This is why very hot objects start to glow visibly.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The intensity of every wavelength increases",
+            "hint": "Describe what happens to the intensity across all wavelengths.",
+            "any": [
+              [
+                "intensit*|amount of radiation|radiation emitted|energy emitted",
+                "increas*|goes up|rises|higher|greater|more"
+              ],
+              [
+                "more radiation",
+                "every|all|each"
+              ]
+            ],
+            "reject": [
+              [
+                "intensity decreas*"
+              ]
+            ]
+          },
+          {
+            "text": "The intensity of shorter wavelengths increases more rapidly / the peak moves to shorter wavelengths",
+            "hint": "Describe how the peak, or the balance of short and long wavelengths, changes.",
+            "any": [
+              [
+                "peak|maximum",
+                "shorter|smaller|lower wavelength*|higher frequenc*|left"
+              ],
+              [
+                "shorter|smaller",
+                "wavelength*",
+                "increas*|more rapid*|faster|more quickly|more"
+              ]
+            ],
+            "reject": [
+              [
+                "peak|maximum",
+                "longer wavelength*|lower frequenc*"
+              ],
+              {
+                "terms": [
+                  "shorter wavelength*",
+                  "decreas*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The intensity of every wavelength increases. The intensity of shorter wavelengths increases more rapidly, so the peak moves to shorter wavelengths.",
+        "tests": [
+          {
+            "answer": "The intensity increases at all wavelengths.",
+            "expect": 1
+          },
+          {
+            "answer": "The peak moves to longer wavelengths.",
+            "expect": 0
+          },
+          {
+            "answer": "It gets hotter.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-black-body-radiation-q14",
@@ -451,7 +614,57 @@
         "1 mark: it is a perfect absorber (absorbs all radiation)",
         "1 mark: good absorbers are also good emitters"
       ],
-      "explanation": "The link between absorbing and emitting is the key idea."
+      "explanation": "The link between absorbing and emitting is the key idea.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It is a perfect absorber (absorbs all radiation)",
+            "hint": "Say how good a black body is at absorbing.",
+            "any": [
+              [
+                "perfect|best|all|every",
+                "absorb*"
+              ],
+              [
+                "absorb*",
+                "all"
+              ]
+            ]
+          },
+          {
+            "text": "Good absorbers are also good emitters",
+            "hint": "Link absorbing to emitting.",
+            "any": [
+              [
+                "good|best|better|perfect",
+                "absorber*|absorb*",
+                "good|best|better|also|perfect",
+                "emitter*|emit*"
+              ],
+              [
+                "absorb*",
+                "emit*",
+                "same|equal|also|well"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A perfect black body is a perfect absorber because it absorbs all the radiation that hits it. Good absorbers are also good emitters, so it is the best possible emitter.",
+        "tests": [
+          {
+            "answer": "It absorbs all the radiation incident on it.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is black.",
+            "expect": 0
+          },
+          {
+            "answer": "Because it is hot.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-black-body-radiation-q15",
@@ -472,7 +685,69 @@
         "1 mark: as the car gets hotter it emits radiation at a greater rate",
         "1 mark: eventually it emits at the same rate as it absorbs, so the temperature stays constant"
       ],
-      "explanation": "Steady temperature means balanced rates."
+      "explanation": "Steady temperature means balanced rates.",
+      "rubric": {
+        "points": [
+          {
+            "text": "As the car gets hotter it emits radiation at a greater rate",
+            "hint": "Say how its emission changes as it warms up.",
+            "any": [
+              [
+                "hotter|temperature increas*|temperature rise*|warmer|heats up|warms",
+                "emit*|radiat*|loses|transfer* energy",
+                "more|greater|faster|increas*|higher"
+              ],
+              {
+                "terms": [
+                  "emit*|emission",
+                  "increas*|more|faster|greater"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Eventually it emits at the same rate as it absorbs, so the temperature stays constant",
+            "hint": "Compare the rate of emission with the rate of absorption.",
+            "any": [
+              [
+                "emit*|emission|loses|losing|lost",
+                "absorb*|absorption|gains|gaining|takes in",
+                "same|equal*|balance*|matches"
+              ],
+              [
+                "no net|zero net",
+                "energy|transfer|gain"
+              ]
+            ],
+            "reject": [
+              [
+                "emit* more than",
+                "absorb*"
+              ],
+              [
+                "absorb* more than",
+                "emit*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "As the car gets hotter, it emits radiation at a greater rate. Eventually it emits radiation at the same rate as it absorbs it, so its temperature stays constant.",
+        "tests": [
+          {
+            "answer": "The car emits radiation at the same rate as it absorbs radiation.",
+            "expect": 1
+          },
+          {
+            "answer": "The sun stops heating it.",
+            "expect": 0
+          },
+          {
+            "answer": "It gets as hot as the sun.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-black-body-radiation-q16",
@@ -492,7 +767,104 @@
         "1 mark: and re-emits some back towards the surface, so less radiation escapes to space",
         "1 mark: the Earth absorbs radiation faster than it emits it, so its temperature rises (until a new balance)"
       ],
-      "explanation": "The balance between absorption and emission shifts, so the equilibrium temperature rises."
+      "explanation": "The balance between absorption and emission shifts, so the equilibrium temperature rises.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Carbon dioxide absorbs infrared radiation emitted by the Earth's surface",
+            "hint": "Say what carbon dioxide does to the radiation given off by the Earth.",
+            "any": [
+              [
+                "carbon dioxide|co2|greenhouse gas*|it",
+                "absorb*",
+                "infrared|ir|radiation|heat"
+              ]
+            ],
+            "reject": [
+              [
+                "co2|carbon dioxide",
+                "reflect*"
+              ]
+            ]
+          },
+          {
+            "text": "And re-emits some back towards the surface, so less radiation escapes to space",
+            "hint": "Say what happens next, and where less radiation ends up.",
+            "any": [
+              [
+                "re-emit*|reemit*|emit*|radiat*",
+                "back|towards the earth|towards the surface|to earth|to the surface|down"
+              ],
+              [
+                "less|fewer|reduc*",
+                "escape*|lost|leave*|out|emitted",
+                "space"
+              ],
+              [
+                "trap*",
+                "less|fewer",
+                "space"
+              ]
+            ]
+          },
+          {
+            "text": "The Earth absorbs radiation faster than it emits it, so its temperature rises (until a new balance)",
+            "hint": "Compare the Earth's rates of absorbing and emitting.",
+            "any": [
+              {
+                "terms": [
+                  "absorb*",
+                  "faster|more|greater|quicker",
+                  "than",
+                  "emit*|lose*|loses|emission"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "emit*|emission|lose*|loses",
+                  "slower|less|lower",
+                  "than",
+                  "absorb*"
+                ],
+                "ordered": true
+              },
+              [
+                "rate",
+                "absorb*|absorption",
+                "greater|higher|faster|more|exceeds",
+                "emi*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "emit*",
+                  "more|faster|greater",
+                  "than",
+                  "absorb*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Carbon dioxide absorbs infrared radiation emitted by the Earth's surface. It re-emits some of it back towards the surface, so less radiation escapes to space. This means the Earth absorbs radiation faster than it emits it, so its temperature rises until a new balance is reached.",
+        "tests": [
+          {
+            "answer": "Carbon dioxide absorbs infrared radiation from the Earth and re-emits it back to the Earth.",
+            "expect": 2
+          },
+          {
+            "answer": "Carbon dioxide makes a hole in the ozone layer.",
+            "expect": 0
+          },
+          {
+            "answer": "Carbon dioxide traps heat.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-black-body-radiation-q17",
@@ -510,7 +882,69 @@
         "1 mark: ice and snow reflect a lot of sunlight",
         "1 mark: when they melt, less is reflected and more radiation is absorbed, so the Earth warms"
       ],
-      "explanation": "Darker land and sea absorb more radiation than bright ice."
+      "explanation": "Darker land and sea absorb more radiation than bright ice.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Ice and snow reflect a lot of sunlight",
+            "hint": "Say what ice does to the Sun's radiation.",
+            "any": [
+              [
+                "ice|snow|white|bright|it",
+                "reflect*"
+              ]
+            ],
+            "reject": [
+              [
+                "ice",
+                "absorb* more"
+              ]
+            ]
+          },
+          {
+            "text": "When they melt, less is reflected and more radiation is absorbed, so the Earth warms",
+            "hint": "Say what changes when the ice has gone.",
+            "any": [
+              [
+                "more|greater|increas*",
+                "absorb*"
+              ],
+              [
+                "less|reduc*|fewer|decreas*",
+                "reflect*"
+              ],
+              [
+                "absorb*",
+                "more",
+                "land|sea|water|ocean|dark*"
+              ]
+            ],
+            "reject": [
+              [
+                "absorbs less|less is absorbed|less radiation is absorbed|less energy is absorbed|absorbed less"
+              ],
+              [
+                "more is reflected|reflects more|more radiation is reflected|reflected more"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Ice and snow reflect a lot of sunlight. When the ice melts, less radiation is reflected and more is absorbed by the darker land and sea, so the Earth warms up.",
+        "tests": [
+          {
+            "answer": "Ice reflects sunlight.",
+            "expect": 1
+          },
+          {
+            "answer": "Melting ice uses up heat.",
+            "expect": 0
+          },
+          {
+            "answer": "The sea level rises.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-black-body-radiation-q18",
@@ -528,7 +962,53 @@
       "markScheme": [
         "1 mark: any one of: cloud cover, amount of ice / snow, other reflective surfaces"
       ],
-      "explanation": "Clouds and ice reflect radiation that would otherwise be absorbed."
+      "explanation": "Clouds and ice reflect radiation that would otherwise be absorbed.",
+      "rubric": {
+        "firstN": 1,
+        "points": [
+          {
+            "text": "Any one of: cloud cover, amount of ice / snow, other reflective surfaces",
+            "hint": "Name something that affects how much of the Sun's radiation is reflected rather than absorbed.",
+            "any": [
+              [
+                "cloud*"
+              ],
+              [
+                "ice|snow|glacier*"
+              ],
+              [
+                "reflect*|albedo"
+              ],
+              [
+                "surface",
+                "colour|color|dark|light|shiny"
+              ],
+              [
+                "greenhouse gas*|carbon dioxide|co2|methane|water vapour|water vapor|atmosphere"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Cloud cover (or the amount of ice and snow on the surface).",
+        "tests": [
+          {
+            "answer": "Cloud cover",
+            "expect": 1
+          },
+          {
+            "answer": "The amount of snow on the ground",
+            "expect": 1
+          },
+          {
+            "answer": "Pollution",
+            "expect": 0
+          },
+          {
+            "answer": "Wind speed, cloud cover",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-black-body-radiation-q19",
@@ -549,7 +1029,85 @@
         "1 mark: the temperature will increase",
         "1 mark: because it absorbs radiation faster than it emits it (until emission rises to match)"
       ],
-      "explanation": "A net gain of 3 units per second means warming until a new balance is reached."
+      "explanation": "A net gain of 3 units per second means warming until a new balance is reached.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The temperature will increase",
+            "hint": "State what happens to the temperature.",
+            "any": [
+              [
+                "temperature|it|earth",
+                "increas*|rise*|go up|goes up|warm*|hotter"
+              ],
+              [
+                "warm* up|get* hotter|heat* up"
+              ]
+            ],
+            "reject": [
+              [
+                "temperature|it",
+                "decreas*|fall*|go down|goes down|cool*|stays the same|constant"
+              ]
+            ]
+          },
+          {
+            "text": "Because it absorbs radiation faster than it emits it (until emission rises to match)",
+            "hint": "Compare the rates of absorbing and emitting.",
+            "any": [
+              {
+                "terms": [
+                  "absorb*",
+                  "faster|more|greater|quicker",
+                  "than",
+                  "emit*|lose*|loses|emission|radiat*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "emit*|emission",
+                  "slower|less|lower",
+                  "than",
+                  "absorb*"
+                ],
+                "ordered": true
+              },
+              [
+                "absorb*",
+                "more",
+                "emit*|emission"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "emit*",
+                  "more|faster|greater",
+                  "than",
+                  "absorb*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The temperature of the Earth will increase, because it absorbs radiation faster than it emits it (until the rate of emission rises to match).",
+        "tests": [
+          {
+            "answer": "The temperature will increase.",
+            "expect": 1
+          },
+          {
+            "answer": "The temperature will decrease because it emits more than it absorbs.",
+            "expect": 0
+          },
+          {
+            "answer": "It changes.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-black-body-radiation-q20",
@@ -568,7 +1126,128 @@
         "Level 2 (3 to 4 marks): clear description of both intensity and wavelength changes with an example.",
         "Level 1 (1 to 2 marks): states that hotter objects emit more radiation."
       ],
-      "explanation": "Both the amount and the spread of wavelengths change with temperature."
+      "explanation": "Both the amount and the spread of wavelengths change with temperature.",
+      "rubric": {
+        "points": [
+          {
+            "text": "All objects emit radiation whatever their temperature",
+            "hint": "Say which objects emit radiation.",
+            "any": [
+              [
+                "all|every|any",
+                "object*|bod*|thing*",
+                "emit*|radiat*|give* out"
+              ]
+            ]
+          },
+          {
+            "text": "At room temperature mainly long-wavelength infrared",
+            "hint": "Say what radiation it gives out when it is cool.",
+            "any": [
+              [
+                "room temperature|cool|cold|low temperature|at first|start*|begin*",
+                "infrared|ir"
+              ],
+              [
+                "long wavelength*|longer wavelength*",
+                "infrared|ir"
+              ]
+            ]
+          },
+          {
+            "text": "As temperature increases intensity of every wavelength increases",
+            "hint": "Describe the change in the intensity of the radiation.",
+            "any": [
+              [
+                "intensit*|amount of radiation|more radiation|radiation emitted|energy emitted|emits more|emit more",
+                "increas*|more|greater|higher"
+              ],
+              [
+                "emits more|emit more|more radiation",
+                "hotter|temperature increas*|temperature rise*|heated"
+              ]
+            ],
+            "reject": [
+              [
+                "intensity decreas*"
+              ]
+            ]
+          },
+          {
+            "text": "Shorter wavelengths increase more rapidly; peak moves to shorter wavelengths",
+            "hint": "Describe how the wavelengths emitted change.",
+            "any": [
+              [
+                "peak|maximum",
+                "shorter|smaller|lower wavelength*|higher frequenc*"
+              ],
+              [
+                "shorter|smaller",
+                "wavelength*",
+                "increas*|more rapid*|faster|more quickly|more|emit*"
+              ]
+            ],
+            "reject": [
+              [
+                "peak|maximum",
+                "longer wavelength*|lower frequenc*"
+              ]
+            ]
+          },
+          {
+            "text": "Very hot objects emit visible light: glow red, then orange, yellow, white",
+            "hint": "Describe what you would see as it gets very hot.",
+            "any": [
+              [
+                "visible|light|glow*",
+                "red|orange|yellow|white"
+              ],
+              [
+                "red",
+                "hot"
+              ],
+              [
+                "visible light"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "All objects emit radiation whatever their temperature. At room temperature the object mainly emits long-wavelength infrared. As its temperature increases, the intensity of every wavelength increases. The intensity of shorter wavelengths increases more rapidly, so the peak moves to shorter wavelengths. When it is very hot it emits visible light, so it glows red, then orange, yellow and finally white.",
+        "tests": [
+          {
+            "answer": "As it gets hotter it emits more radiation. It glows red.",
+            "expect": 2
+          },
+          {
+            "answer": "As it gets hotter the intensity of the radiation increases, so the peak moves to shorter wavelengths and it glows red.",
+            "expect": 3
+          },
+          {
+            "answer": "It gets hot.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-black-body-radiation-q21",
@@ -592,7 +1271,204 @@
         "Level 2 (3 to 4 marks): describes absorption and emission with at least one factor explained.",
         "Level 1 (1 to 2 marks): simple statements about the Sun heating the Earth or greenhouse gases."
       ],
-      "explanation": "The central idea is the balance between absorption and emission; each factor shifts that balance."
+      "explanation": "The central idea is the balance between absorption and emission; each factor shifts that balance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The Earth absorbs radiation from the Sun (visible and infrared)",
+            "hint": "Say where the Earth gets radiation from.",
+            "any": [
+              [
+                "earth|surface|ground|planet",
+                "absorb*",
+                "sun|solar|sunlight"
+              ],
+              [
+                "sun",
+                "radiation|light",
+                "absorb*"
+              ]
+            ]
+          },
+          {
+            "text": "Some incoming radiation is reflected by clouds, ice and snow and not absorbed",
+            "hint": "Say what happens to some of the incoming radiation.",
+            "any": [
+              [
+                "cloud*|ice|snow",
+                "reflect*"
+              ]
+            ]
+          },
+          {
+            "text": "The Earth's surface emits infrared radiation",
+            "hint": "Say what the Earth gives out.",
+            "any": [
+              [
+                "earth|surface|ground|planet|it",
+                "emit*|radiat*|give* out|gives off",
+                "infrared|ir|radiation"
+              ]
+            ]
+          },
+          {
+            "text": "Some infrared is absorbed by greenhouse gases and re-emitted, some back to the surface",
+            "hint": "Describe what greenhouse gases do to the outgoing radiation.",
+            "any": [
+              [
+                "greenhouse gas*|carbon dioxide|co2|methane|water vapour|water vapor",
+                "absorb*"
+              ],
+              [
+                "re-emit*|reemit*|emit*",
+                "back|towards the surface|towards the earth"
+              ]
+            ],
+            "reject": [
+              [
+                "greenhouse gas*|carbon dioxide|co2",
+                "reflect*"
+              ]
+            ]
+          },
+          {
+            "text": "Temperature constant when rate of absorption equals rate of emission",
+            "hint": "Use the idea of balance between absorbing and emitting.",
+            "any": [
+              [
+                "absorb*|absorption",
+                "emi*",
+                "same|equal*|balance*|match*"
+              ],
+              [
+                "constant|steady|stays the same",
+                "temperature",
+                "absorb*|emi*|balance"
+              ]
+            ]
+          },
+          {
+            "text": "More greenhouse gases: less infrared escapes, Earth absorbs faster than it emits, temperature rises",
+            "hint": "Explain how extra greenhouse gas changes the balance.",
+            "any": [
+              {
+                "terms": [
+                  "absorb*",
+                  "faster|more|greater",
+                  "than",
+                  "emit*|emission|lose*"
+                ],
+                "ordered": true
+              },
+              [
+                "more|increas*",
+                "greenhouse gas*|carbon dioxide|co2|methane",
+                "less|fewer",
+                "escape*|space"
+              ],
+              {
+                "terms": [
+                  "emit*|emission|lose*",
+                  "slower|less",
+                  "than",
+                  "absorb*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Less ice: less reflection, more absorption, warming",
+            "hint": "Explain the effect of melting ice.",
+            "any": [
+              [
+                "ice|snow",
+                "less|fewer|melt*",
+                "reflect*|absorb*"
+              ],
+              [
+                "less|reduc*",
+                "reflect*",
+                "more",
+                "absorb*"
+              ]
+            ],
+            "reject": [
+              [
+                "absorbs less|less is absorbed|less radiation is absorbed|absorbed less"
+              ]
+            ]
+          },
+          {
+            "text": "Clouds reflect incoming radiation (cooling) but also absorb outgoing infrared (warming)",
+            "hint": "Explain the two effects of clouds.",
+            "any": [
+              [
+                "cloud*",
+                "absorb*|trap*"
+              ],
+              [
+                "cloud*",
+                "cool*|lower*|reduc*"
+              ],
+              [
+                "cloud*",
+                "warm*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The Earth absorbs radiation from the Sun, mainly visible light and infrared. Some of the incoming radiation is reflected by clouds, ice and snow, so it is not absorbed. The Earth's surface emits infrared radiation. Some escapes to space, but some is absorbed by greenhouse gases and re-emitted back towards the surface. The temperature stays constant when the rate of absorption equals the rate of emission. If there are more greenhouse gases, less infrared escapes, so the Earth absorbs faster than it emits and the temperature rises until a new balance is reached. If ice melts, less radiation is reflected and more is absorbed, so the Earth warms. Clouds reflect incoming radiation, which cools the Earth, but they also absorb outgoing infrared, which warms it.",
+        "tests": [
+          {
+            "answer": "The Earth absorbs radiation from the Sun. The Earth emits infrared radiation. Greenhouse gases absorb some of it and re-emit it back to the surface, so the Earth warms.",
+            "expect": 4
+          },
+          {
+            "answer": "The Sun heats the Earth.",
+            "expect": 0
+          },
+          {
+            "answer": "The Earth absorbs radiation from the Sun. Clouds and ice reflect some of it. The Earth emits infrared. Greenhouse gases absorb some infrared and re-emit it back down, so more greenhouse gases mean the Earth absorbs more than it emits and warms up. Melting ice means less is reflected and more absorbed.",
+            "expect": 4
+          }
+        ]
+      }
     },
     {
       "id": "p6-black-body-radiation-q22",
@@ -666,7 +1542,36 @@
       "markScheme": [
         "1 mark: the power (energy per second) of radiation per unit area"
       ],
-      "explanation": "Intensity tells you how much radiation energy arrives or is emitted each second over an area."
+      "explanation": "Intensity tells you how much radiation energy arrives or is emitted each second over an area.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The power (energy per second) of radiation per unit area",
+            "hint": "Give both quantities: energy per second, and the area it is spread over.",
+            "any": [
+              [
+                "power|energy per second|energy each second|rate of energy|energy transferred per second",
+                "per unit area|per square metre|per m2|per area|divided by area|each square metre|unit area|per metre squared"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Intensity is the power of the radiation per unit area (the energy per second arriving on, or emitted from, each square metre).",
+        "tests": [
+          {
+            "answer": "The power per unit area",
+            "expect": 1
+          },
+          {
+            "answer": "How much radiation there is.",
+            "expect": 0
+          },
+          {
+            "answer": "How bright it is.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-black-body-radiation-q26",
@@ -683,7 +1588,56 @@
       "markScheme": [
         "1 mark: any valid example, e.g. a cup of tea that has cooled to room temperature, the Earth (on average), a car that has reached a steady temperature in the sun"
       ],
-      "explanation": "Any object at a steady temperature is in radiation balance with its surroundings."
+      "explanation": "Any object at a steady temperature is in radiation balance with its surroundings.",
+      "rubric": {
+        "firstN": 1,
+        "points": [
+          {
+            "text": "Any valid example, e.g. a cup of tea that has cooled to room temperature, the Earth (on average), a car that has reached a steady temperature in the sun",
+            "hint": "Name an object that has reached a steady temperature.",
+            "any": [
+              [
+                "earth|planet"
+              ],
+              [
+                "room temperature"
+              ],
+              [
+                "cup|mug|tea|coffee|drink",
+                "cooled|room|steady|constant|surroundings"
+              ],
+              [
+                "car|object|plate|it|anything|block",
+                "steady|constant|equilibrium|same temperature as"
+              ]
+            ],
+            "reject": [
+              [
+                "sun|star"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The Earth (on average), or a cup of tea that has cooled down to room temperature.",
+        "tests": [
+          {
+            "answer": "The Earth",
+            "expect": 1
+          },
+          {
+            "answer": "A cup of tea that has cooled to room temperature",
+            "expect": 1
+          },
+          {
+            "answer": "A kettle boiling",
+            "expect": 0
+          },
+          {
+            "answer": "The Sun",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-black-body-radiation-q27",
@@ -706,7 +1660,149 @@
         "Level 2 (3 to 4 marks): identifies the black plate with an explanation of absorption and of the balance at steady temperature.",
         "Level 1 (1 to 2 marks): identifies black plate with a simple reason."
       ],
-      "explanation": "Absorption sets how much energy goes in; the steady temperature is where emission matches absorption."
+      "explanation": "Absorption sets how much energy goes in; the steady temperature is where emission matches absorption.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Matt black plate absorbs more of the incident radiation",
+            "hint": "Compare how well the two plates absorb radiation.",
+            "any": [
+              [
+                "black",
+                "absorb*",
+                "more|better|best|good|most|greater|all"
+              ],
+              [
+                "black",
+                "good|better|best",
+                "absorber"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "silver|shiny",
+                  "absorb* more|better absorber"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Silver plate reflects most radiation, so absorbs less",
+            "hint": "Say what the silver plate does to most of the radiation.",
+            "any": [
+              [
+                "silver|shiny|polished",
+                "reflect*"
+              ],
+              [
+                "silver|shiny|polished",
+                "absorb*",
+                "less|poor*|worse"
+              ]
+            ]
+          },
+          {
+            "text": "So the black plate absorbs energy at a greater rate and warms more",
+            "hint": "Say which plate reaches the higher temperature.",
+            "any": [
+              [
+                "black",
+                "hotter|higher temperature|warms more|heats up more|heats up|warms up|heat up faster|warms faster|heats faster|hottest|higher steady"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "silver|shiny",
+                  "hotter|higher temperature|hottest"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Both plates emit more radiation as their temperature rises",
+            "hint": "Say how their emission changes as they warm.",
+            "any": [
+              [
+                "emit*|emission",
+                "more|increas*|faster|greater",
+                "hotter|temperature|warm*|heat*"
+              ],
+              {
+                "terms": [
+                  "emit*|emission",
+                  "increas*|more|faster|greater"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Each stops warming when its rate of emission equals its rate of absorption",
+            "hint": "Compare the rates of emitting and absorbing at the steady temperature.",
+            "any": [
+              [
+                "absorb*|absorption",
+                "emi*",
+                "same|equal*|balance*|match*"
+              ]
+            ]
+          },
+          {
+            "text": "Black plate reaches a higher steady temperature",
+            "hint": "Say which steady temperature is higher.",
+            "any": [
+              [
+                "black",
+                "higher|greater",
+                "steady|final|constant|maximum|equilibrium"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The matt black plate reaches the higher temperature. The black plate absorbs more of the incident radiation, while the silver plate reflects most of the radiation, so it absorbs less. So the black plate absorbs energy at a greater rate and gets hotter. Both plates emit more radiation as their temperature rises. Each plate stops getting hotter when its rate of emission equals its rate of absorption, so the black plate reaches a higher steady temperature.",
+        "tests": [
+          {
+            "answer": "The black plate gets hotter because it absorbs more radiation.",
+            "expect": 2
+          },
+          {
+            "answer": "The silver one gets hotter because it is shiny.",
+            "expect": 0
+          },
+          {
+            "answer": "The black plate gets hotter because it absorbs more radiation and the silver plate reflects it. Both stop warming when they emit radiation at the same rate as they absorb it.",
+            "expect": 4
+          }
+        ]
+      }
     }
   ]
 }

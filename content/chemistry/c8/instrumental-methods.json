@@ -407,7 +407,58 @@
         "1 mark: sensitive",
         "1 mark: rapid"
       ],
-      "explanation": "These are the three advantages named in the specification."
+      "explanation": "These are the three advantages named in the specification.",
+      "rubric": {
+        "firstN": 3,
+        "points": [
+          {
+            "text": "Accurate",
+            "hint": "Think about how correct the result is.",
+            "any": [
+              [
+                "accura*|precise|precision|reliab*"
+              ]
+            ]
+          },
+          {
+            "text": "Sensitive",
+            "hint": "Think about very small amounts.",
+            "any": [
+              [
+                "sensitiv*|small sample*|small amount*|tiny amount*|tiny sample*|trace*|low concentration*"
+              ]
+            ]
+          },
+          {
+            "text": "Rapid",
+            "hint": "Think about speed.",
+            "any": [
+              [
+                "rapid*|quick*|fast*|speed*|less time"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "They are accurate. They are sensitive. They are rapid.",
+        "tests": [
+          {
+            "answer": "They are accurate. They are sensitive. They are rapid.",
+            "expect": 3
+          },
+          {
+            "answer": "accurate, quick and sensitive",
+            "expect": 3
+          },
+          {
+            "answer": "They are cheap, accurate and easy.",
+            "expect": 1
+          },
+          {
+            "answer": "They are cheaper and easier to use.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-instrumental-methods-q12",
@@ -425,7 +476,40 @@
       "markScheme": [
         "1 mark: expensive / need trained operators / need reference data"
       ],
-      "explanation": "Cost and training are the main drawbacks."
+      "explanation": "Cost and training are the main drawbacks.",
+      "rubric": {
+        "firstN": 1,
+        "points": [
+          {
+            "text": "Expensive / need trained operators / need reference data",
+            "hint": "Think about cost, people or data.",
+            "any": [
+              [
+                "expensive|costly|cost*|price*|train*|skilled|specialist|expert*|reference|database|data"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The equipment is expensive.",
+        "tests": [
+          {
+            "answer": "The equipment is expensive.",
+            "expect": 1
+          },
+          {
+            "answer": "You need trained operators",
+            "expect": 1
+          },
+          {
+            "answer": "They are slow.",
+            "expect": 0
+          },
+          {
+            "answer": "They are less accurate.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-instrumental-methods-q13",
@@ -443,7 +527,46 @@
         "1 mark: it can detect very small amounts of a substance",
         "1 mark: samples from crime scenes are often tiny"
       ],
-      "explanation": "Sensitivity allows analysis of traces such as a speck of paint or a fibre."
+      "explanation": "Sensitivity allows analysis of traces such as a speck of paint or a fibre.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It can detect very small amounts of a substance",
+            "hint": "Say what 'sensitive' means.",
+            "any": [
+              [
+                "small|tiny|trace*|low|minute|little",
+                "amount*|quantit*|concentration*|sample*|mass*|trace*"
+              ]
+            ]
+          },
+          {
+            "text": "Samples from crime scenes are often tiny",
+            "hint": "Think about the samples found at a crime scene.",
+            "any": [
+              [
+                "crime|forensic*|evidence|scene",
+                "small|tiny|little|trace*|limited|minute"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A sensitive method can detect very small amounts of a substance. This is useful in forensic science because samples from crime scenes are often tiny.",
+        "tests": [
+          {
+            "answer": "A sensitive method can detect very small amounts of a substance. This is useful in forensic science because samples from crime scenes are often tiny.",
+            "expect": 2
+          },
+          {
+            "answer": "It can detect tiny amounts.",
+            "expect": 1
+          },
+          {
+            "answer": "It is very accurate, which helps the police.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-instrumental-methods-q14",
@@ -463,7 +586,44 @@
         "1 mark: cheap / simple equipment / little training needed",
         "1 mark: matters for a quick, low-cost check, for example in a school lab"
       ],
-      "explanation": "For simple identification of single compounds, chemical tests are adequate and cheaper."
+      "explanation": "For simple identification of single compounds, chemical tests are adequate and cheaper.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Cheap / simple equipment / little training needed",
+            "hint": "Think about cost, equipment or training.",
+            "any": [
+              [
+                "cheap*|low cost|inexpensive|simple|easy|basic|less training|little training|no training|no specialist|portable|less expensive"
+              ]
+            ]
+          },
+          {
+            "text": "Matters for a quick, low-cost check, for example in a school lab",
+            "hint": "Give a situation where this would matter.",
+            "any": [
+              [
+                "school|classroom|quick check|in the field|on site|budget|small business|at home|limited money|rough check|simple check|quick test|not much money|developing|poor"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Chemical tests are cheap and need only simple equipment. This matters for a quick, low-cost check, for example in a school laboratory.",
+        "tests": [
+          {
+            "answer": "Chemical tests are cheap and need only simple equipment. This matters for a quick, low-cost check, for example in a school laboratory.",
+            "expect": 2
+          },
+          {
+            "answer": "They are cheaper.",
+            "expect": 1
+          },
+          {
+            "answer": "They are more accurate.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-instrumental-methods-q15",
@@ -482,7 +642,46 @@
         "1 mark: in a flame test some colours mask others (for example sodium hides potassium)",
         "1 mark: an instrument (flame emission spectroscopy) detects the light from each ion separately / gives a line spectrum for each"
       ],
-      "explanation": "Instruments analyse the light rather than relying on the overall colour seen by eye."
+      "explanation": "Instruments analyse the light rather than relying on the overall colour seen by eye.",
+      "rubric": {
+        "points": [
+          {
+            "text": "In a flame test some colours mask others (for example sodium hides potassium)",
+            "hint": "What happens to the colours in a mixture?",
+            "any": [
+              [
+                "mask*|hide*|hidden|cover*|obscur*|overpower*|drown*|dominat*|blend*|merge*|combin*",
+                "colour*|color*|flame*|sodium|potassium|yellow"
+              ]
+            ]
+          },
+          {
+            "text": "An instrument (flame emission spectroscopy) detects the light from each ion separately / gives a line spectrum for each",
+            "hint": "What can the instrument do that your eye cannot?",
+            "any": [
+              [
+                "spectr*|spectroscop*|instrument*|line*|machine*",
+                "each|separate*|own|individual|every|all the"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In a flame test some colours mask others, for example the yellow of sodium hides the lilac of potassium. Flame emission spectroscopy detects the light from each ion separately, giving a line spectrum for each ion, so every ion can be identified.",
+        "tests": [
+          {
+            "answer": "In a flame test some colours mask others, for example the yellow of sodium hides the lilac of potassium. Flame emission spectroscopy detects the light from each ion separately, giving a line spectrum for each ion, so every ion can be identified.",
+            "expect": 2
+          },
+          {
+            "answer": "One colour can hide another.",
+            "expect": 1
+          },
+          {
+            "answer": "The instrument is more accurate.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-instrumental-methods-q16",
@@ -523,6 +722,43 @@
             "6"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Rapid, so many samples can be processed quickly",
+            "hint": "Use the number of samples tested each day.",
+            "any": [
+              [
+                "rapid*|quick*|fast*|speed*|less time|automat*"
+              ]
+            ]
+          },
+          {
+            "text": "Accurate / sensitive, so small samples and low concentrations can be measured reliably",
+            "hint": "Use the volume of each sample.",
+            "any": [
+              [
+                "accura*|sensitiv*|reliab*|precise|small sample*|small volume*|0.5|tiny|small amount*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It is rapid, so the 4000 samples a day can be processed quickly. It is accurate and sensitive, so the small 0.5 cm³ samples can be measured reliably.",
+        "tests": [
+          {
+            "answer": "It is rapid, so the 4000 samples a day can be processed quickly. It is accurate and sensitive, so the small 0.5 cm³ samples can be measured reliably.",
+            "expect": 2
+          },
+          {
+            "answer": "It is faster.",
+            "expect": 1
+          },
+          {
+            "answer": "It is cheaper and easier.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -558,6 +794,48 @@
             "0.001"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Instrumental methods only need a very small sample (they are sensitive)",
+            "hint": "Use the table to compare the sample sizes.",
+            "any": [
+              [
+                "small|smaller|tiny|0.001|very little|less",
+                "sample*|amount*|mass*"
+              ],
+              [
+                "sensitiv*"
+              ]
+            ]
+          },
+          {
+            "text": "So less of the coin is damaged/used up than with chemical tests",
+            "hint": "Why does this matter for the coin?",
+            "any": [
+              [
+                "less|little|minimal|not|doesnt|without|reduc*|minimi*|hardly|barely",
+                "damag*|destroy*|used up|harm*|ruin*|remov*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The instrumental method only needs a very small sample (0.001 g) because it is sensitive. So much less of the coin is damaged than with chemical tests, which need 0.5 g.",
+        "tests": [
+          {
+            "answer": "The instrumental method only needs a very small sample (0.001 g) because it is sensitive. So much less of the coin is damaged than with chemical tests, which need 0.5 g.",
+            "expect": 2
+          },
+          {
+            "answer": "It needs a smaller sample.",
+            "expect": 1
+          },
+          {
+            "answer": "It is more modern.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -573,7 +851,40 @@
       "markScheme": [
         "1 mark: flame emission spectroscopy"
       ],
-      "explanation": "This is the instrumental method named in the AQA specification."
+      "explanation": "This is the instrumental method named in the AQA specification.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Flame emission spectroscopy",
+            "hint": "Name the instrumental method.",
+            "any": [
+              [
+                "flame emission spectroscopy|flame emission spectrometry|flame photometry|emission spectroscopy|flame spectroscopy"
+              ]
+            ],
+            "reject": [
+              [
+                "flame test"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Flame emission spectroscopy.",
+        "tests": [
+          {
+            "answer": "Flame emission spectroscopy",
+            "expect": 1
+          },
+          {
+            "answer": "Flame test",
+            "expect": 0
+          },
+          {
+            "answer": "Chromatography",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-instrumental-methods-q19",
@@ -591,7 +902,110 @@
         "Level 2 (3 to 4 marks): balanced comparison with points for and against both",
         "Level 1 (1 to 2 marks): one or two relevant points"
       ],
-      "explanation": "A comparison must refer to both methods, with similarities or differences."
+      "explanation": "A comparison must refer to both methods, with similarities or differences.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Chemical tests: cheap, simple equipment, little training",
+            "hint": "Give an advantage of chemical tests.",
+            "any": [
+              [
+                "chemical test*|chemical method*|chemical|flame test*|test tube test*",
+                "cheap*|inexpensive|low cost|simple|easy|basic|little training|less training|no training|less expensive"
+              ]
+            ]
+          },
+          {
+            "text": "Chemical tests: rely on observation (colour judgement), can be masked in mixtures, need more sample, usually do not give concentration",
+            "hint": "Give a disadvantage of chemical tests.",
+            "any": [
+              [
+                "chemical test*|chemical method*|chemical|flame test*|test tube test*",
+                "colour*|observ*|judg*|eye|mask*|subjective|more sample|larger sample|bigger sample|less accurate|less sensitive|slow*|opinion"
+              ],
+              [
+                "chemical test*|chemical method*|chemical|flame test*|test tube test*",
+                "not|cannot|cant|dont|doesnt|only",
+                "concentration*|amount|how much|mixture*|small amount*"
+              ]
+            ]
+          },
+          {
+            "text": "Instrumental: accurate, sensitive, rapid",
+            "hint": "Give an advantage of instrumental methods.",
+            "any": [
+              [
+                "instrument*|machine*|spectroscop*|spectrometer*|analyser*|analyzer*",
+                "accura*|sensitiv*|rapid*|quick*|fast*|precise|reliab*"
+              ]
+            ]
+          },
+          {
+            "text": "Instrumental: work with very small samples; can give concentration",
+            "hint": "What else can instruments do?",
+            "any": [
+              [
+                "instrument*|machine*|spectroscop*|spectrometer*|analyser*|analyzer*",
+                "small sample*|tiny sample*|small amount*|concentration*|mixture*|very little"
+              ]
+            ]
+          },
+          {
+            "text": "Instrumental: expensive; need trained operators and reference data",
+            "hint": "Give a disadvantage of instrumental methods.",
+            "any": [
+              [
+                "instrument*|machine*|spectroscop*|spectrometer*|analyser*|analyzer*",
+                "expensive|costly|cost*|train*|skilled|specialist|reference"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Chemical tests are cheap, use simple equipment and need little training. However, chemical tests rely on judging colours by eye, colours can be masked in mixtures, and they do not usually give the concentration. Instrumental methods are accurate, sensitive and rapid. Instrumental methods also work with very small samples and can measure concentration. But instrumental methods are expensive and need trained operators and reference data, whereas chemical tests can be done by anyone.",
+        "tests": [
+          {
+            "answer": "Chemical tests are cheap, use simple equipment and need little training. However, chemical tests rely on judging colours by eye, colours can be masked in mixtures, and they do not usually give the concentration. Instrumental methods are accurate, sensitive and rapid. Instrumental methods also work with very small samples and can measure concentration. But instrumental methods are expensive and need trained operators and reference data, whereas chemical tests can be done by anyone.",
+            "expect": 4
+          },
+          {
+            "answer": "Instrumental methods are accurate and fast, but instrumental methods are expensive, whereas chemical tests are cheap.",
+            "expect": 3
+          },
+          {
+            "answer": "Instrumental methods are faster.",
+            "expect": 1
+          },
+          {
+            "answer": "They both identify ions.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-instrumental-methods-q20",
@@ -646,6 +1060,162 @@
             "5",
             "0.005"
           ]
+        ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Chemical tests (flame tests, NaOH) identify some ions but rely on judging colours",
+            "hint": "What do chemical tests rely on?",
+            "any": [
+              [
+                "chemical test*|chemical method*|chemical|flame test*|test tube test*|sodium hydroxide|precipitate*",
+                "colour*|color*|judg*|observ*|eye|subjective"
+              ]
+            ]
+          },
+          {
+            "text": "Chemical tests would struggle with mixtures (masking) and low concentrations: Fe³⁺ (0.3) and Cu²⁺ (0.02) are below the 5 mg/dm³ limit",
+            "hint": "Use the table: compare the typical concentrations with what a chemical test can detect.",
+            "any": [
+              [
+                "fe³⁺|fe3+|iron|cu²⁺|cu2+|copper|0.3|0.02",
+                "below|less than|lower than|too low|not|cannot|cant|undetect*|wouldnt|smaller than"
+              ],
+              [
+                "mask*|hide*|hidden"
+              ],
+              [
+                "chemical test*|chemical method*|chemical|flame test*|test tube test*",
+                "mixture*|low concentration*|small concentration*|too low"
+              ]
+            ]
+          },
+          {
+            "text": "Chemical tests do not usually measure concentration",
+            "hint": "Can chemical tests tell you how much is present?",
+            "any": [
+              [
+                "chemical test*|chemical method*|chemical|flame test*|test tube test*|they",
+                "not|cannot|cant|dont|doesnt|only",
+                "concentration*|how much|quantit*|amount*"
+              ]
+            ]
+          },
+          {
+            "text": "Chemical tests are cheap and need little equipment",
+            "hint": "Give an advantage of chemical tests.",
+            "any": [
+              [
+                "chemical test*|chemical method*|chemical|flame test*|test tube test*",
+                "cheap*|inexpensive|low cost|simple|easy|little equipment|less equipment|less expensive"
+              ]
+            ]
+          },
+          {
+            "text": "Instrumental methods are accurate, sensitive (detect very low concentrations) and rapid (many samples daily)",
+            "hint": "Give advantages of instrumental methods.",
+            "any": [
+              [
+                "instrument*|machine*|spectroscop*|spectrometer*|analyser*|analyzer*",
+                "accura*|sensitiv*|rapid*|quick*|fast*|low concentration*|0.01|0.005"
+              ]
+            ]
+          },
+          {
+            "text": "Instrumental methods can analyse mixtures and measure concentrations (for example flame emission spectroscopy with calibration)",
+            "hint": "What can instruments measure that chemical tests cannot?",
+            "any": [
+              [
+                "instrument*|machine*|spectroscop*|spectrometer*|analyser*|analyzer*",
+                "mixture*|concentration*|calibrat*|several ions|all the ions|many ions|each ion|how much"
+              ]
+            ]
+          },
+          {
+            "text": "Instrumental methods are expensive and need trained staff",
+            "hint": "Give a disadvantage of instrumental methods.",
+            "any": [
+              [
+                "instrument*|machine*|spectroscop*|spectrometer*|analyser*|analyzer*",
+                "expensive|costly|cost*|train*|skilled|specialist"
+              ]
+            ]
+          },
+          {
+            "text": "Conclusion: instrumental methods are better because the task needs sensitivity, concentration data and speed",
+            "hint": "Give a clear conclusion.",
+            "any": [
+              [
+                "instrument*|machine*|spectroscop*|spectrometer*|analyser*|analyzer*",
+                "better|best|more suitable|most suitable|should be used|recommend*|should use|right choice|should choose"
+              ]
+            ]
+          },
+          {
+            "text": "Cost is justified by the number of samples",
+            "hint": "Weigh the cost against the task.",
+            "any": [
+              [
+                "cost*|expensive|price|money",
+                "worth|justif*|outweigh*|many samples|every day|daily|large number|lots of samples|many sites"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              8
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              8
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Chemical tests such as flame tests and sodium hydroxide tests rely on judging colours by eye. Fe³⁺ (0.3 mg/dm³) and Cu²⁺ (0.02 mg/dm³) are below the 5 mg/dm³ that chemical tests can detect, so they would be missed, and in mixtures one colour can mask another. Chemical tests do not usually measure concentration, although chemical tests are cheap and need little equipment. Instrumental methods are accurate, sensitive enough to detect 0.01 mg/dm³ and rapid, so many samples can be analysed every day. Instrumental methods can also analyse mixtures and measure concentrations using a calibration curve. However, instrumental methods are expensive and need trained staff. Overall, instrumental methods are better for this task because it needs sensitivity, concentration data and speed, and the cost is justified by the large number of samples tested daily.",
+        "tests": [
+          {
+            "answer": "Chemical tests such as flame tests and sodium hydroxide tests rely on judging colours by eye. Fe³⁺ (0.3 mg/dm³) and Cu²⁺ (0.02 mg/dm³) are below the 5 mg/dm³ that chemical tests can detect, so they would be missed, and in mixtures one colour can mask another. Chemical tests do not usually measure concentration, although chemical tests are cheap and need little equipment. Instrumental methods are accurate, sensitive enough to detect 0.01 mg/dm³ and rapid, so many samples can be analysed every day. Instrumental methods can also analyse mixtures and measure concentrations using a calibration curve. However, instrumental methods are expensive and need trained staff. Overall, instrumental methods are better for this task because it needs sensitivity, concentration data and speed, and the cost is justified by the large number of samples tested daily.",
+            "expect": 6
+          },
+          {
+            "answer": "Chemical tests are cheap but iron and copper are too low to be detected by them. Instrumental methods are more sensitive and faster, however instrumental methods are expensive.",
+            "expect": 4
+          },
+          {
+            "answer": "Instrumental methods are faster.",
+            "expect": 1
+          },
+          {
+            "answer": "Use chemical tests because they are fun.",
+            "expect": 0
+          }
         ]
       }
     },
@@ -735,6 +1305,47 @@
             "Very small amounts"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Instrumental methods are accurate, sensitive and rapid",
+            "hint": "Give the advantages of instrumental methods from the table.",
+            "any": [
+              [
+                "instrument*|machine*|spectroscop*|spectrometer*|analyser*|analyzer*|they",
+                "accura*|sensitiv*|rapid*|quick*|fast*|1 minute|small amount*|very small"
+              ]
+            ]
+          },
+          {
+            "text": "But they are expensive and need trained operators, so simple chemical tests may be better for quick cheap checks (statement not always true)",
+            "hint": "Give the other side of the argument.",
+            "any": [
+              [
+                "expensive|costly|cost*|20 000|20000|train*|specialist"
+              ],
+              [
+                "not always|depends|disagree|partly"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Instrumental methods are faster (1 minute instead of 10) and more sensitive, detecting very small amounts. However, they are expensive (about £20 000) and need specialist training, so for a quick, cheap check chemical tests may be better. The statement is not always true.",
+        "tests": [
+          {
+            "answer": "Instrumental methods are faster (1 minute instead of 10) and more sensitive, detecting very small amounts. However, they are expensive (about £20 000) and need specialist training, so for a quick, cheap check chemical tests may be better. The statement is not always true.",
+            "expect": 2
+          },
+          {
+            "answer": "Instrumental methods cost £20 000.",
+            "expect": 1
+          },
+          {
+            "answer": "The student is right because instruments are better.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -774,7 +1385,51 @@
         "1 mark: banned drugs may be present in tiny amounts, so a sensitive method is needed",
         "1 mark: results must be accurate/reliable (an athlete's career depends on it) / many samples must be tested quickly"
       ],
-      "explanation": "Sensitivity and accuracy are essential when results have serious consequences."
+      "explanation": "Sensitivity and accuracy are essential when results have serious consequences.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Banned drugs may be present in tiny amounts, so a sensitive method is needed",
+            "hint": "Think about the amount of drug in a sample.",
+            "any": [
+              [
+                "tiny|small|trace*|low|little|minute",
+                "amount*|quantit*|concentration*|dose*|trace*"
+              ],
+              [
+                "sensitiv*"
+              ]
+            ]
+          },
+          {
+            "text": "Results must be accurate/reliable (an athlete's career depends on it) / many samples must be tested quickly",
+            "hint": "Think about the consequences of the result, or the number of samples.",
+            "any": [
+              [
+                "accura*|reliab*|precise|certain|false|career|mistake*|wrong"
+              ],
+              [
+                "rapid*|quick*|fast*|many samples|lots of samples|large number"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Banned drugs may be present in tiny amounts, so a sensitive method is needed to detect them. The results must also be accurate and reliable, because an athlete's career depends on them.",
+        "tests": [
+          {
+            "answer": "Banned drugs may be present in tiny amounts, so a sensitive method is needed to detect them. The results must also be accurate and reliable, because an athlete's career depends on them.",
+            "expect": 2
+          },
+          {
+            "answer": "They are more accurate.",
+            "expect": 1
+          },
+          {
+            "answer": "Because athletes cheat.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-instrumental-methods-q26",

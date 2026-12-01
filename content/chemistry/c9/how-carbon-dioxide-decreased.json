@@ -558,7 +558,45 @@
         "1 mark: crude oil",
         "1 mark: natural gas"
       ],
-      "explanation": "Plankton buried in mud formed crude oil and natural gas. Coal formed from plants."
+      "explanation": "Plankton buried in mud formed crude oil and natural gas. Coal formed from plants.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "crude oil",
+            "hint": "Name a liquid fossil fuel.",
+            "any": [
+              [
+                "oil|petroleum"
+              ]
+            ]
+          },
+          {
+            "text": "natural gas",
+            "hint": "Name a gaseous fossil fuel.",
+            "any": [
+              [
+                "natural gas|gas|methane"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Crude oil and natural gas.",
+        "tests": [
+          {
+            "answer": "Crude oil and natural gas.",
+            "expect": 2
+          },
+          {
+            "answer": "Coal, crude oil",
+            "expect": 1
+          },
+          {
+            "answer": "Coal and peat",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-how-carbon-dioxide-decreased-q18",
@@ -573,7 +611,39 @@
       "markScheme": [
         "1 mark: CaCO₃"
       ],
-      "explanation": "Calcium carbonate contains Ca²⁺ and CO₃²⁻ ions in a 1 : 1 ratio."
+      "explanation": "Calcium carbonate contains Ca²⁺ and CO₃²⁻ ions in a 1 : 1 ratio.",
+      "rubric": {
+        "points": [
+          {
+            "text": "CaCO₃",
+            "hint": "One calcium, one carbon and three oxygen atoms.",
+            "any": [
+              [
+                "caco3|caco₃"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "CaCO₃",
+        "tests": [
+          {
+            "answer": "CaCO₃",
+            "expect": 1
+          },
+          {
+            "answer": "CaCO3",
+            "expect": 1
+          },
+          {
+            "answer": "CaCO2",
+            "expect": 0
+          },
+          {
+            "answer": "CaC",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-how-carbon-dioxide-decreased-q19",
@@ -593,7 +663,59 @@
         "1 mark: from (thick deposits of) plant material / plants in swamps that died and were buried",
         "1 mark: compressed by heat and pressure over millions of years"
       ],
-      "explanation": "Key words: plants, buried, heat and pressure, millions of years."
+      "explanation": "Key words: plants, buried, heat and pressure, millions of years.",
+      "rubric": {
+        "points": [
+          {
+            "text": "from (thick deposits of) plant material / plants in swamps that died and were buried",
+            "hint": "Say what living things coal formed from and what happened to them.",
+            "any": [
+              [
+                "plant*|tree*|vegetation|fern*|forest*",
+                "died|die|dead|buried|bury|deposit*|swamp*|remains|layer*"
+              ]
+            ],
+            "reject": [
+              [
+                "plankton|sea creature*|marine organism*"
+              ]
+            ]
+          },
+          {
+            "text": "compressed by heat and pressure over millions of years",
+            "hint": "Say what conditions changed it, and over what time scale.",
+            "any": [
+              [
+                "heat",
+                "pressure"
+              ],
+              [
+                "compress*|pressure|squash*",
+                "million*|long time|over time|years"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Thick deposits of plants in swamps died and were buried. They were compressed by heat and pressure over millions of years to form coal.",
+        "tests": [
+          {
+            "answer": "Thick deposits of plants in swamps died and were buried. They were compressed by heat and pressure over millions of years to form coal.",
+            "expect": 2
+          },
+          {
+            "answer": "Dead plants were buried.",
+            "expect": 1
+          },
+          {
+            "answer": "Plankton died and were buried, then heat and pressure turned it into coal.",
+            "expect": 1
+          },
+          {
+            "answer": "It was made in the ground from rocks.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-how-carbon-dioxide-decreased-q20",
@@ -616,7 +738,60 @@
         "1 mark: when they died the remains settled on the sea bed and were buried",
         "1 mark: compressed over millions of years to form (sedimentary) rock"
       ],
-      "explanation": "Link it to carbon dioxide: the carbon in the shells originally came from carbon dioxide dissolved in sea water."
+      "explanation": "Link it to carbon dioxide: the carbon in the shells originally came from carbon dioxide dissolved in sea water.",
+      "rubric": {
+        "points": [
+          {
+            "text": "marine organisms made shells/skeletons of calcium carbonate (using carbon dioxide)",
+            "hint": "Say what sea creatures made and what it was made of.",
+            "any": [
+              [
+                "shell*|skeleton*|coral*",
+                "calcium carbonate|carbonate|caco3|caco₃|organism*|animal*|creature*|marine|sea"
+              ]
+            ]
+          },
+          {
+            "text": "when they died the remains settled on the sea bed and were buried",
+            "hint": "Say what happened to the remains when the organisms died.",
+            "any": [
+              [
+                "died|dead|die|remains",
+                "sea bed|seabed|sea floor|ocean floor|bottom|settl*|sank|sink*|buried|bury|layer*"
+              ],
+              [
+                "settl*|sank|sink*|buried",
+                "sea bed|seabed|sea floor|ocean floor|bottom"
+              ]
+            ]
+          },
+          {
+            "text": "compressed over millions of years to form (sedimentary) rock",
+            "hint": "Say how the remains became rock.",
+            "any": [
+              [
+                "compress*|pressure|squash*|cement*",
+                "rock*|limestone|million*|years|time"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Marine organisms made shells and skeletons of calcium carbonate, using carbon dioxide from the water. When they died, their remains settled on the sea bed and were buried. Over millions of years they were compressed to form the sedimentary rock limestone.",
+        "tests": [
+          {
+            "answer": "Marine organisms made shells and skeletons of calcium carbonate, using carbon dioxide from the water. When they died, their remains settled on the sea bed and were buried. Over millions of years they were compressed to form the sedimentary rock limestone.",
+            "expect": 3
+          },
+          {
+            "answer": "Sea creatures had calcium carbonate shells. When they died they sank to the sea bed.",
+            "expect": 2
+          },
+          {
+            "answer": "It formed from rocks.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-how-carbon-dioxide-decreased-q21",
@@ -638,7 +813,50 @@
         "1 mark: plankton died and were buried in mud on the sea bed",
         "1 mark: changed by heat and pressure over millions of years"
       ],
-      "explanation": "Remember plankton for oil and gas, and plants for coal."
+      "explanation": "Remember plankton for oil and gas, and plants for coal.",
+      "rubric": {
+        "points": [
+          {
+            "text": "plankton died and were buried in mud on the sea bed",
+            "hint": "Say what organisms were involved and what happened to them.",
+            "any": [
+              [
+                "plankton|marine organism*|sea creature*|microorganism*|tiny sea",
+                "died|dead|die|buried|bury|mud|sea bed|seabed|sea floor|remains"
+              ]
+            ]
+          },
+          {
+            "text": "changed by heat and pressure over millions of years",
+            "hint": "Say what conditions changed them, and over what time scale.",
+            "any": [
+              [
+                "heat",
+                "pressure"
+              ],
+              [
+                "compress*|pressure|squash*",
+                "million*|long time|over time|years"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Plankton died and were buried in mud on the sea bed. They were changed by heat and pressure over millions of years into crude oil and natural gas.",
+        "tests": [
+          {
+            "answer": "Plankton died and were buried in mud on the sea bed. They were changed by heat and pressure over millions of years into crude oil and natural gas.",
+            "expect": 2
+          },
+          {
+            "answer": "Plankton died and were buried in mud.",
+            "expect": 1
+          },
+          {
+            "answer": "Dinosaurs died and turned into oil.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-how-carbon-dioxide-decreased-q22",
@@ -658,7 +876,54 @@
         "1 mark: the organisms contained carbon taken from atmospheric carbon dioxide (by photosynthesis or feeding)",
         "1 mark: burial locked the carbon away so it was not returned to the atmosphere by decay or respiration"
       ],
-      "explanation": "Normally decay returns carbon to the air. Burial prevented this, so the carbon stayed out of the atmosphere."
+      "explanation": "Normally decay returns carbon to the air. Burial prevented this, so the carbon stayed out of the atmosphere.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the organisms contained carbon taken from atmospheric carbon dioxide (by photosynthesis or feeding)",
+            "hint": "Say where the carbon in the organisms came from.",
+            "any": [
+              [
+                "photosynth*"
+              ],
+              [
+                "plant*|organism*|alga*|plankton|they",
+                "absorb*|took in|take* in|took up|take* up|used|use*|remov*",
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "burial locked the carbon away so it was not returned to the atmosphere by decay or respiration",
+            "hint": "Say what burial did to the carbon.",
+            "any": [
+              [
+                "lock*|trap*|stor*|kept|sealed",
+                "carbon|carbon dioxide|co2|co₂|underground|away"
+              ],
+              [
+                "not|never|couldnt|cannot|prevent*|stopp*",
+                "return*|releas*|decay*|decompos*|respir*|back"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The organisms contained carbon taken from carbon dioxide in the atmosphere by photosynthesis or feeding. When they were buried, the carbon was locked away, so it was not returned to the atmosphere by decay or respiration.",
+        "tests": [
+          {
+            "answer": "The organisms contained carbon taken from carbon dioxide in the atmosphere by photosynthesis or feeding. When they were buried, the carbon was locked away, so it was not returned to the atmosphere by decay or respiration.",
+            "expect": 2
+          },
+          {
+            "answer": "Plants took in carbon dioxide for photosynthesis.",
+            "expect": 1
+          },
+          {
+            "answer": "Fossil fuels absorb carbon dioxide.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-how-carbon-dioxide-decreased-q23",
@@ -677,7 +942,55 @@
         "1 mark: limestone contains large amounts of carbon in carbonate",
         "1 mark: this carbon came from carbon dioxide (dissolved from the atmosphere), so a lot of carbon dioxide must have been removed"
       ],
-      "explanation": "The huge amount of carbon stored in limestone had to come from somewhere: atmospheric carbon dioxide."
+      "explanation": "The huge amount of carbon stored in limestone had to come from somewhere: atmospheric carbon dioxide.",
+      "rubric": {
+        "points": [
+          {
+            "text": "limestone contains large amounts of carbon in carbonate",
+            "hint": "Think about what limestone contains, and how much limestone there is.",
+            "any": [
+              [
+                "carbonate|carbon|caco3|caco₃",
+                "lot*|large|huge|much|vast|massive|great|big|enormous"
+              ],
+              [
+                "large|huge|vast|massive|thick|enormous|big",
+                "deposit*|amount*|quantit*"
+              ]
+            ]
+          },
+          {
+            "text": "this carbon came from carbon dioxide (dissolved from the atmosphere), so a lot of carbon dioxide must have been removed",
+            "hint": "Say where the carbon in limestone came from.",
+            "any": [
+              [
+                "came from|come from|comes from|originally|from the atmosphere|from the air|dissolv*|remov*|taken out|taken from",
+                "carbon dioxide|co2|co₂"
+              ],
+              [
+                "must have|must of",
+                "more|lots|large|removed",
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Limestone contains large amounts of carbon in the form of carbonate. This carbon came from carbon dioxide dissolved from the atmosphere, so a lot of carbon dioxide must have been removed.",
+        "tests": [
+          {
+            "answer": "Limestone contains large amounts of carbon in the form of carbonate. This carbon came from carbon dioxide dissolved from the atmosphere, so a lot of carbon dioxide must have been removed.",
+            "expect": 2
+          },
+          {
+            "answer": "Limestone contains a lot of carbon in the form of carbonate.",
+            "expect": 1
+          },
+          {
+            "answer": "Limestone is a rock.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-how-carbon-dioxide-decreased-q24",
@@ -695,7 +1008,46 @@
         "1 mark: water vapour condensed to form oceans",
         "1 mark: carbon dioxide dissolved in the oceans (and carbonates were precipitated as sediments)"
       ],
-      "explanation": "The oceans acted as a store for carbon dioxide; carbonates then formed sediments."
+      "explanation": "The oceans acted as a store for carbon dioxide; carbonates then formed sediments.",
+      "rubric": {
+        "points": [
+          {
+            "text": "water vapour condensed to form oceans",
+            "hint": "Say what happened to the water vapour.",
+            "any": [
+              [
+                "condens*",
+                "ocean*|sea*|water|liquid"
+              ]
+            ]
+          },
+          {
+            "text": "carbon dioxide dissolved in the oceans (and carbonates were precipitated as sediments)",
+            "hint": "Say what happened to the carbon dioxide.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "dissolv*|soluble"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The water vapour condensed to form the oceans. Carbon dioxide dissolved in the oceans, and carbonates were precipitated as sediments.",
+        "tests": [
+          {
+            "answer": "The water vapour condensed to form the oceans. Carbon dioxide dissolved in the oceans, and carbonates were precipitated as sediments.",
+            "expect": 2
+          },
+          {
+            "answer": "Carbon dioxide dissolved in the water.",
+            "expect": 1
+          },
+          {
+            "answer": "Water vapour reacted with carbon dioxide to make oxygen.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-how-carbon-dioxide-decreased-q25",
@@ -738,7 +1090,138 @@
         "Level 2 (3 to 4 marks): changes to carbon dioxide, oxygen and nitrogen described with a correct cause for at least two.",
         "Level 1 (1 to 2 marks): one or two changes described with little explanation."
       ],
-      "explanation": "Cover all three main gases and link each change to a cause."
+      "explanation": "Cover all three main gases and link each change to a cause.",
+      "rubric": {
+        "points": [
+          {
+            "text": "early atmosphere mainly carbon dioxide, little or no oxygen",
+            "hint": "Describe the early atmosphere.",
+            "any": [
+              [
+                "mainly|mostly|lots of|large amount*|high|much|majority|rich in|more|most|plenty of|large proportion|high proportion|high percentage",
+                "carbon dioxide|co2|co₂"
+              ],
+              [
+                "little|no|hardly any|very little|without|almost no",
+                "oxygen|o2|o₂"
+              ]
+            ]
+          },
+          {
+            "text": "carbon dioxide decreased to about 0.04%",
+            "hint": "Describe the change in carbon dioxide.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "decreas*|fell|fall*|reduc*|dropp*|went down|lower|0.04"
+              ]
+            ]
+          },
+          {
+            "text": "cause of carbon dioxide decrease (photosynthesis, dissolving in oceans, sedimentary rocks, fossil fuels)",
+            "hint": "Give a reason why carbon dioxide decreased.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "photosynth*|dissolv*|ocean*|sediment*|fossil fuel*|limestone|carbonate*|locked|absorb*"
+              ]
+            ]
+          },
+          {
+            "text": "oxygen increased to about 20%",
+            "hint": "Describe the change in oxygen.",
+            "any": [
+              [
+                "oxygen|o2|o₂",
+                "increas*|rose|rise*|went up|20|21|built up"
+              ]
+            ],
+            "reject": [
+              [
+                "oxygen decreased|oxygen fell"
+              ]
+            ]
+          },
+          {
+            "text": "cause of oxygen increase: photosynthesis by algae and plants",
+            "hint": "Give a reason why oxygen increased.",
+            "any": [
+              [
+                "oxygen|o2|o₂",
+                "photosynth*|alga*|plant*"
+              ]
+            ]
+          },
+          {
+            "text": "nitrogen increased to about 80%",
+            "hint": "Describe the change in nitrogen.",
+            "any": [
+              [
+                "nitrogen|n2|n₂",
+                "increas*|rose|rise*|went up|80|78|built up|accumulat*|main*|most*"
+              ]
+            ]
+          },
+          {
+            "text": "cause of nitrogen increase: released by volcanoes, unreactive so built up",
+            "hint": "Give a reason why nitrogen increased.",
+            "any": [
+              [
+                "volcan*|unreactive|not reactive|inert|not removed|doesnt react|does not react"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              4,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              2,
+              4,
+              6
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The early atmosphere was mainly carbon dioxide with little or no oxygen. Carbon dioxide decreased to about 0.04% because it dissolved in the oceans and was used by algae and plants for photosynthesis. Oxygen increased to about 20% because algae and plants produced it by photosynthesis. Nitrogen increased to about 80% because it was released by volcanoes and is unreactive, so it built up.",
+        "tests": [
+          {
+            "answer": "The early atmosphere was mainly carbon dioxide with little or no oxygen. Carbon dioxide decreased to about 0.04% because it dissolved in the oceans and was used by algae and plants for photosynthesis. Oxygen increased to about 20% because algae and plants produced it by photosynthesis. Nitrogen increased to about 80% because it was released by volcanoes and is unreactive, so it built up.",
+            "expect": 4
+          },
+          {
+            "answer": "Carbon dioxide decreased, oxygen increased and nitrogen increased, so the atmosphere is now mostly nitrogen.",
+            "expect": 3
+          },
+          {
+            "answer": "Carbon dioxide went down. Oxygen went up.",
+            "expect": 2
+          },
+          {
+            "answer": "The atmosphere got cleaner.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-how-carbon-dioxide-decreased-q26",
@@ -753,7 +1236,178 @@
         "Level 2 (3 to 4 marks): photosynthesis and the formation of at least two deposits described, with some link to carbon dioxide removal.",
         "Level 1 (1 to 2 marks): simple statements, for example 'plants took in carbon dioxide'."
       ],
-      "explanation": "The best answers link each process back to carbon being removed from the atmosphere and stored."
+      "explanation": "The best answers link each process back to carbon being removed from the atmosphere and stored.",
+      "rubric": {
+        "points": [
+          {
+            "text": "early atmosphere mainly carbon dioxide",
+            "hint": "Describe the early atmosphere.",
+            "any": [
+              [
+                "mainly|mostly|lots of|large amount*|high|much|majority|rich in|more|most|plenty of|large proportion|high proportion|high percentage",
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "oceans formed and carbon dioxide dissolved",
+            "hint": "Say what happened when the oceans formed.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "dissolv*"
+              ]
+            ]
+          },
+          {
+            "text": "carbonates precipitated as sediments",
+            "hint": "Say what formed from the dissolved carbon dioxide.",
+            "any": [
+              [
+                "carbonate*",
+                "precipitat*|sediment*"
+              ]
+            ]
+          },
+          {
+            "text": "algae and then plants photosynthesised (6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂); carbon became part of organisms",
+            "hint": "Name the process living things used to remove carbon dioxide.",
+            "any": [
+              [
+                "photosynth*",
+                "carbon dioxide|co2|co₂|carbon"
+              ],
+              [
+                "plant*|alga*",
+                "absorb*|took in|take* in|use*|remov*",
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "marine organisms built calcium carbonate shells and skeletons, which settled, were buried and compressed to form limestone",
+            "hint": "Describe how limestone formed.",
+            "any": [
+              [
+                "shell*|skeleton*",
+                "limestone|calcium carbonate|carbonate"
+              ],
+              [
+                "limestone",
+                "shell*|skeleton*|marine|sea creature*|organism*"
+              ]
+            ]
+          },
+          {
+            "text": "plant deposits in swamps buried and compressed by heat and pressure to form coal",
+            "hint": "Describe how coal formed.",
+            "any": [
+              [
+                "coal",
+                "plant*|tree*|swamp*|vegetation|forest*"
+              ]
+            ]
+          },
+          {
+            "text": "plankton buried in mud and changed by heat and pressure over millions of years to form crude oil and natural gas",
+            "hint": "Describe how crude oil and natural gas formed.",
+            "any": [
+              [
+                "plankton|marine organism*|sea creature*",
+                "oil|gas"
+              ]
+            ]
+          },
+          {
+            "text": "heat and pressure over millions of years",
+            "hint": "Say what conditions turned the remains into rock or fuel.",
+            "any": [
+              [
+                "heat",
+                "pressure"
+              ],
+              [
+                "compress*|pressure|squash*",
+                "million*|long time|over time|years"
+              ]
+            ]
+          },
+          {
+            "text": "carbon locked away in sedimentary rocks and fossil fuels, not returned to the atmosphere",
+            "hint": "Link the deposits back to the carbon dioxide in the air.",
+            "any": [
+              [
+                "lock*|stor*|trap*|kept|sealed",
+                "carbon|carbon dioxide|co2|co₂|away|underground|rock*"
+              ],
+              [
+                "not|never",
+                "return*|releas*|back"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The early atmosphere was mainly carbon dioxide. When the oceans formed, carbon dioxide dissolved in them and carbonates were precipitated as sediments. Algae and then plants used carbon dioxide for photosynthesis (6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂), so the carbon became part of living organisms. Marine organisms used carbonate to build calcium carbonate shells and skeletons, which settled on the sea bed when they died, were buried and were compressed to form limestone. Thick deposits of plants in swamps were buried and compressed to form coal. Plankton were buried in mud and changed into crude oil and natural gas. These changes happened through heat and pressure over millions of years. The carbon was locked away in sedimentary rocks and fossil fuels, so it was not returned to the atmosphere.",
+        "tests": [
+          {
+            "answer": "The early atmosphere was mainly carbon dioxide. When the oceans formed, carbon dioxide dissolved in them and carbonates were precipitated as sediments. Algae and then plants used carbon dioxide for photosynthesis (6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂), so the carbon became part of living organisms. Marine organisms used carbonate to build calcium carbonate shells and skeletons, which settled on the sea bed when they died, were buried and were compressed to form limestone. Thick deposits of plants in swamps were buried and compressed to form coal. Plankton were buried in mud and changed into crude oil and natural gas. These changes happened through heat and pressure over millions of years. The carbon was locked away in sedimentary rocks and fossil fuels, so it was not returned to the atmosphere.",
+            "expect": 6
+          },
+          {
+            "answer": "Plants took in carbon dioxide for photosynthesis. Dead plants in swamps formed coal because of heat and pressure. Shells made of calcium carbonate formed limestone.",
+            "expect": 4
+          },
+          {
+            "answer": "Plants took in carbon dioxide. Carbon dioxide dissolved in the sea.",
+            "expect": 2
+          },
+          {
+            "answer": "Carbon dioxide turned into oxygen.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

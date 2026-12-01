@@ -546,7 +546,60 @@
         "1 mark: nitrogen from the air",
         "1 mark: hydrogen from natural gas (methane) or other sources"
       ],
-      "explanation": "Both gases are purified before entering the reactor."
+      "explanation": "Both gases are purified before entering the reactor.",
+      "rubric": {
+        "points": [
+          {
+            "text": "nitrogen from the air",
+            "hint": "Name one raw material and where it comes from.",
+            "any": [
+              [
+                "nitrogen|n2",
+                "air|atmosphere"
+              ]
+            ],
+            "reject": [
+              [
+                "nitrogen from natural gas|nitrogen from methane|nitrogen from the natural gas|hydrogen from the air|hydrogen from air|hydrogen from the atmosphere"
+              ]
+            ]
+          },
+          {
+            "text": "hydrogen from natural gas (methane) or other sources",
+            "hint": "Name the other raw material and where it comes from.",
+            "any": [
+              [
+                "hydrogen|h2",
+                "natural gas|methane|ch4|steam|water|electrolysis|crude oil|cracking"
+              ]
+            ],
+            "reject": [
+              [
+                "nitrogen from natural gas|nitrogen from methane|nitrogen from the natural gas|hydrogen from the air|hydrogen from air|hydrogen from the atmosphere"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Nitrogen, which comes from the air, and hydrogen, which comes from natural gas (methane).",
+        "tests": [
+          {
+            "answer": "Nitrogen, which comes from the air, and hydrogen, which comes from natural gas (methane).",
+            "expect": 2
+          },
+          {
+            "answer": "Nitrogen from the air and hydrogen.",
+            "expect": 1
+          },
+          {
+            "answer": "Nitrogen from natural gas and hydrogen from the air.",
+            "expect": 0
+          },
+          {
+            "answer": "Nitrogen and hydrogen.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-haber-process-q17",
@@ -564,7 +617,36 @@
       "markScheme": [
         "1 mark: making (nitrogen-based) fertilisers"
       ],
-      "explanation": "Most ammonia is used for fertilisers such as ammonium nitrate."
+      "explanation": "Most ammonia is used for fertilisers such as ammonium nitrate.",
+      "rubric": {
+        "firstN": 1,
+        "points": [
+          {
+            "text": "making (nitrogen-based) fertilisers",
+            "hint": "Think about what farmers add to soil.",
+            "any": [
+              [
+                "fertilis*|fertiliz*|ammonium nitrate|nitric acid|ammonium sulfate|ammonium sulphate|ammonium phosphate"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Making nitrogen-based fertilisers, such as ammonium nitrate.",
+        "tests": [
+          {
+            "answer": "Fertilisers",
+            "expect": 1
+          },
+          {
+            "answer": "To make ammonium nitrate",
+            "expect": 1
+          },
+          {
+            "answer": "Cleaning products",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-haber-process-q18",
@@ -581,7 +663,39 @@
       "markScheme": [
         "1 mark: the reaction is reversible"
       ],
-      "explanation": "Some ammonia breaks down into nitrogen and hydrogen."
+      "explanation": "Some ammonia breaks down into nitrogen and hydrogen.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the reaction is reversible",
+            "hint": "What does the double arrow say about the direction of the reaction?",
+            "any": [
+              [
+                "reversible|both ways|both directions|either direction|backwards|reverse|breaks down|break down|equilibrium"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The reaction is reversible: ammonia can break down into nitrogen and hydrogen as well as being made.",
+        "tests": [
+          {
+            "answer": "It is reversible",
+            "expect": 1
+          },
+          {
+            "answer": "The reaction can go both ways.",
+            "expect": 1
+          },
+          {
+            "answer": "It is not reversible.",
+            "expect": 0
+          },
+          {
+            "answer": "It makes ammonia.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-haber-process-q19",
@@ -600,7 +714,61 @@
         "1 mark: it is cooled so the ammonia liquefies and is removed",
         "1 mark: the unreacted nitrogen and hydrogen are recycled to the reactor"
       ],
-      "explanation": "Recycling makes the overall process efficient."
+      "explanation": "Recycling makes the overall process efficient.",
+      "rubric": {
+        "points": [
+          {
+            "text": "it is cooled so the ammonia liquefies and is removed",
+            "hint": "What is done to the mixture to separate the ammonia, and why does it work?",
+            "any": [
+              [
+                "cool*",
+                "ammonia|nh3",
+                "liquef*|liquid|condens*"
+              ]
+            ],
+            "reject": [
+              [
+                "nitrogen and hydrogen liquefy|hydrogen liquefies|nitrogen liquefies|ammonia evaporates|ammonia boils"
+              ]
+            ]
+          },
+          {
+            "text": "the unreacted nitrogen and hydrogen are recycled to the reactor",
+            "hint": "What happens to the gases that did not react?",
+            "any": [
+              [
+                "recycl*|return*|sent back|fed back|pumped back|reus*|re-us*|back into|back to|passed back",
+                "nitrogen|hydrogen|unreacted|gas*|reactant*|n2|h2"
+              ]
+            ],
+            "reject": [
+              [
+                "ammonia is recycled|ammonia is returned|ammonia is sent back"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The mixture is cooled so the ammonia liquefies and is removed. The unreacted nitrogen and hydrogen are recycled back into the reactor.",
+        "tests": [
+          {
+            "answer": "The mixture is cooled so the ammonia liquefies and is removed. The unreacted nitrogen and hydrogen are recycled back into the reactor.",
+            "expect": 2
+          },
+          {
+            "answer": "The unreacted gases are recycled.",
+            "expect": 1
+          },
+          {
+            "answer": "The ammonia is recycled back to the reactor.",
+            "expect": 0
+          },
+          {
+            "answer": "It is cooled down.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-haber-process-q20",
@@ -621,7 +789,52 @@
         "1 mark: very high pressures need expensive, strong equipment / more energy to compress gases",
         "1 mark: risk of explosion / dangerous, so the extra yield is not worth the cost"
       ],
-      "explanation": "200 atm is a compromise between yield and cost and safety."
+      "explanation": "200 atm is a compromise between yield and cost and safety.",
+      "rubric": {
+        "points": [
+          {
+            "text": "very high pressures need expensive, strong equipment / more energy to compress gases",
+            "hint": "What would very high pressure need in terms of equipment or energy?",
+            "any": [
+              [
+                "expensive|cost*|strong*|thick*|energy|electricity",
+                "equipment|pipe*|vessel*|reactor*|container*|compress*|pump*|plant|wall*|build*"
+              ]
+            ]
+          },
+          {
+            "text": "risk of explosion / dangerous, so the extra yield is not worth the cost",
+            "hint": "Think about safety, and whether the extra ammonia pays for itself.",
+            "any": [
+              [
+                "danger*|explo*|unsafe|safety|risk|hazard*|leak*|burst*"
+              ],
+              [
+                "not worth|outweigh*|too expensive|cost* more than|extra yield|extra ammonia"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Very high pressures need expensive, strong equipment and more energy to compress the gases. They are also dangerous because of the risk of explosion, so the extra yield is not worth the extra cost.",
+        "tests": [
+          {
+            "answer": "Very high pressures need expensive, strong equipment and more energy to compress the gases. They are also dangerous because of the risk of explosion, so the extra yield is not worth the extra cost.",
+            "expect": 2
+          },
+          {
+            "answer": "It is too expensive.",
+            "expect": 1
+          },
+          {
+            "answer": "It would be dangerous and the equipment would be expensive.",
+            "expect": 2
+          },
+          {
+            "answer": "Because it would make too much ammonia.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-haber-process-q21",
@@ -642,7 +855,114 @@
         "1 mark: but at a lower temperature the rate would be too slow",
         "1 mark: 450 °C is a compromise giving a reasonable yield at an acceptable rate"
       ],
-      "explanation": "Rate and yield pull in opposite directions for temperature."
+      "explanation": "Rate and yield pull in opposite directions for temperature.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the forward reaction is exothermic, so a lower temperature would give a higher yield",
+            "hint": "Link the energy change of the forward reaction to the effect of temperature on yield.",
+            "any": [
+              {
+                "terms": [
+                  "low*|decreas*|reduc*|cooler|colder",
+                  "temperature",
+                  "right|forward|more ammonia|higher yield|increase* the yield|increases yield|yield increase*|greater yield|higher percentage|more product*|favour* ammonia|favor* ammonia|more nh3|more of the product*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "high*|increas*|rais*|hotter",
+                  "temperature",
+                  "low* yield|decreas* the yield|reduc* the yield|less ammonia|left|backward|yield decreas*|smaller yield"
+                ],
+                "ordered": true
+              },
+              [
+                "exothermic",
+                "low*|decreas*|reduc*|cool*",
+                "yield|ammonia|right|forward"
+              ]
+            ],
+            "reject": [
+              [
+                "higher temperature increases the yield|higher temperature gives a higher yield|high temperature gives a higher yield|higher temperature shifts the equilibrium to the right|forward reaction is endothermic|haber process is endothermic|it is endothermic"
+              ]
+            ]
+          },
+          {
+            "text": "but at a lower temperature the rate would be too slow",
+            "hint": "What would happen to the rate at a low temperature?",
+            "any": [
+              {
+                "terms": [
+                  "low*|decreas*|reduc*|cooler|colder",
+                  "temperature",
+                  "slow*|rate is lower|lower rate|rate would be lower|rate decreas*|decreas* the rate|reduc* the rate|reduces rate|reduc* rate|fewer collision*|less frequent|fewer successful|rate falls|rate drops|rate is reduced|rate would be reduced"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "slow*|rate is lower|lower rate|rate would be lower|rate decreas*|decreas* the rate|reduc* the rate|reduces rate|reduc* rate|fewer collision*|less frequent|fewer successful|rate falls|rate drops|rate is reduced|rate would be reduced",
+                  "low*|decreas*|reduc*|cooler|colder",
+                  "temperature"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "lower temperature increases the rate|low temperature increases the rate|lower temperatures increase the rate|lower temperature gives a faster|lower temperature makes it faster"
+              ]
+            ]
+          },
+          {
+            "text": "450 °C is a compromise giving a reasonable yield at an acceptable rate",
+            "hint": "Explain how 450 °C balances the two effects.",
+            "any": [
+              [
+                "compromise"
+              ],
+              [
+                "balance",
+                "rate|yield"
+              ],
+              [
+                "reasonable|acceptable|good enough",
+                "yield|rate"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The forward reaction is exothermic, so a lower temperature would give a higher yield of ammonia. But at a lower temperature the rate would be too slow. 450 °C is a compromise that gives a reasonable yield at an acceptable rate.",
+        "tests": [
+          {
+            "answer": "The forward reaction is exothermic, so a lower temperature would give a higher yield of ammonia. But at a lower temperature the rate would be too slow. 450 °C is a compromise that gives a reasonable yield at an acceptable rate.",
+            "expect": 3
+          },
+          {
+            "answer": "450 °C is a compromise.",
+            "expect": 1
+          },
+          {
+            "answer": "A lower temperature gives more ammonia but the reaction is too slow.",
+            "expect": 2
+          },
+          {
+            "answer": "A higher temperature gives a higher yield.",
+            "expect": 0
+          },
+          {
+            "answer": "It is the best temperature.",
+            "expect": 0
+          },
+          {
+            "answer": "A lower temperature gives a lower yield and a faster rate.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-haber-process-q22",
@@ -661,7 +981,61 @@
         "1 mark: the catalyst increases the rate (equilibrium reached faster)",
         "1 mark: so an acceptable rate is achieved at a lower temperature, needing less energy for heating"
       ],
-      "explanation": "Without a catalyst, a much higher temperature would be needed for a useful rate, lowering yield and costing more."
+      "explanation": "Without a catalyst, a much higher temperature would be needed for a useful rate, lowering yield and costing more.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the catalyst increases the rate (equilibrium reached faster)",
+            "hint": "What does a catalyst do to the reaction?",
+            "any": [
+              [
+                "increas*|speed* up|speeds up|faster|quicker|higher",
+                "rate|reaction|equilibrium"
+              ],
+              [
+                "lower* the activation energy|lower activation energy|alternative pathway|alternative route|alternative reaction pathway"
+              ]
+            ],
+            "reject": [
+              [
+                "increases the yield|catalyst increases yield|increases the amount of ammonia|catalyst shifts|shifts the equilibrium"
+              ]
+            ]
+          },
+          {
+            "text": "so an acceptable rate is achieved at a lower temperature, needing less energy for heating",
+            "hint": "How does a faster reaction let the plant save energy?",
+            "any": [
+              {
+                "terms": [
+                  "low*|reduc*|less|decreas*|cooler|without",
+                  "temperature|heat*|heating"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The iron catalyst increases the rate, so equilibrium is reached faster. This means an acceptable rate can be achieved at a lower temperature, so less energy is needed for heating.",
+        "tests": [
+          {
+            "answer": "The iron catalyst increases the rate, so equilibrium is reached faster. This means an acceptable rate can be achieved at a lower temperature, so less energy is needed for heating.",
+            "expect": 2
+          },
+          {
+            "answer": "It speeds up the reaction.",
+            "expect": 1
+          },
+          {
+            "answer": "It increases the yield of ammonia.",
+            "expect": 0
+          },
+          {
+            "answer": "Catalysts are cheap.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-haber-process-q23",
@@ -679,7 +1053,50 @@
         "1 mark: unreacted nitrogen and hydrogen are recycled",
         "1 mark: so they pass through the reactor again and again until most is converted"
       ],
-      "explanation": "Recycling means the low conversion per pass is not wasteful."
+      "explanation": "Recycling means the low conversion per pass is not wasteful.",
+      "rubric": {
+        "points": [
+          {
+            "text": "unreacted nitrogen and hydrogen are recycled",
+            "hint": "What happens to the gases that do not react?",
+            "any": [
+              [
+                "recycl*|return*|sent back|fed back|pumped back|reus*|re-us*|back into|back to|passed back|loop*"
+              ]
+            ],
+            "reject": [
+              [
+                "ammonia is recycled|ammonia is returned|ammonia is sent back"
+              ]
+            ]
+          },
+          {
+            "text": "so they pass through the reactor again and again until most is converted",
+            "hint": "Explain how this means most of the gas is eventually converted.",
+            "any": [
+              [
+                "again|repeated*|many times|multiple times|several times|another chance|each time|over and over|eventually|until|second time|more times",
+                "pass*|react*|convert*|reactor|through|chance"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The unreacted nitrogen and hydrogen are recycled, so they pass through the reactor again and again until most of them is converted into ammonia.",
+        "tests": [
+          {
+            "answer": "The unreacted nitrogen and hydrogen are recycled, so they pass through the reactor again and again until most of them is converted into ammonia.",
+            "expect": 2
+          },
+          {
+            "answer": "The gases are recycled.",
+            "expect": 1
+          },
+          {
+            "answer": "The yield is 15% so not much is made.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-haber-process-q24",
@@ -693,7 +1110,155 @@
         "Level 2 (3 to 4 marks): raw materials and all three conditions given, with separation by cooling and recycling described.",
         "Level 1 (1 to 2 marks): some conditions or raw materials stated."
       ],
-      "explanation": "Cover sources, conditions, separation and recycling in a logical order."
+      "explanation": "Cover sources, conditions, separation and recycling in a logical order.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Nitrogen from the air",
+            "hint": "Give the source of nitrogen.",
+            "any": [
+              [
+                "nitrogen|n2",
+                "air|atmosphere"
+              ]
+            ],
+            "reject": [
+              [
+                "nitrogen from natural gas|nitrogen from methane|nitrogen from the natural gas|hydrogen from the air|hydrogen from air|hydrogen from the atmosphere"
+              ]
+            ]
+          },
+          {
+            "text": "Hydrogen from natural gas",
+            "hint": "Give the source of hydrogen.",
+            "any": [
+              [
+                "hydrogen|h2",
+                "natural gas|methane|ch4"
+              ]
+            ],
+            "reject": [
+              [
+                "nitrogen from natural gas|nitrogen from methane|nitrogen from the natural gas|hydrogen from the air|hydrogen from air|hydrogen from the atmosphere"
+              ]
+            ]
+          },
+          {
+            "text": "Gases passed over an iron catalyst",
+            "hint": "Name the catalyst.",
+            "any": [
+              [
+                "iron|fe",
+                "catalys*"
+              ]
+            ]
+          },
+          {
+            "text": "About 450 °C",
+            "hint": "Give the temperature.",
+            "any": [
+              [
+                "450"
+              ]
+            ]
+          },
+          {
+            "text": "About 200 atmospheres",
+            "hint": "Give the pressure.",
+            "any": [
+              [
+                "200",
+                "atm*|atmosphere*|pressure|bar"
+              ]
+            ]
+          },
+          {
+            "text": "Gases cooled; ammonia liquefies and is removed",
+            "hint": "How is the ammonia separated?",
+            "any": [
+              [
+                "cool*",
+                "liquef*|liquid|condens*"
+              ]
+            ]
+          },
+          {
+            "text": "Unreacted nitrogen and hydrogen recycled",
+            "hint": "What happens to the unreacted gases?",
+            "any": [
+              [
+                "recycl*|return*|sent back|fed back|pumped back|reus*|re-us*|back into|back to|passed back"
+              ]
+            ],
+            "reject": [
+              [
+                "ammonia is recycled"
+              ]
+            ]
+          },
+          {
+            "text": "N₂ + 3H₂ ⇌ 2NH₃; reversible, so only some converts",
+            "hint": "Give the equation or describe the type of reaction.",
+            "any": [
+              [
+                "reversible|equilibrium"
+              ],
+              {
+                "terms": [
+                  "n2",
+                  "3h2",
+                  "2nh3"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 4,
+            "requires": [
+              1,
+              2,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 3
+          },
+          {
+            "points": 3,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Nitrogen is obtained from the air and hydrogen from natural gas, and the gases are purified. They are passed over an iron catalyst at about 450 °C and a pressure of about 200 atmospheres. The reaction is reversible, N₂ + 3H₂ ⇌ 2NH₃, so only some of the gases react. The mixture is then cooled, so the ammonia liquefies and is removed. The unreacted nitrogen and hydrogen are recycled back into the reactor.",
+        "tests": [
+          {
+            "answer": "Nitrogen is obtained from the air and hydrogen from natural gas, and the gases are purified. They are passed over an iron catalyst at about 450 °C and a pressure of about 200 atmospheres. The reaction is reversible, N₂ + 3H₂ ⇌ 2NH₃, so only some of the gases react. The mixture is then cooled, so the ammonia liquefies and is removed. The unreacted nitrogen and hydrogen are recycled back into the reactor.",
+            "expect": 4
+          },
+          {
+            "answer": "Nitrogen and hydrogen react using an iron catalyst at 450 °C and 200 atmospheres.",
+            "expect": 2
+          },
+          {
+            "answer": "Nitrogen from the air and hydrogen from natural gas react with an iron catalyst at 450 °C and 200 atm. The ammonia is removed.",
+            "expect": 3
+          },
+          {
+            "answer": "Ammonia is made in a big factory.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-haber-process-q25",
@@ -708,7 +1273,257 @@
         "Level 2 (3 to 4 marks): explains the effect of temperature or pressure on yield with some reference to rate or cost.",
         "Level 1 (1 to 2 marks): simple statements, for example 'high pressure gives more ammonia'."
       ],
-      "explanation": "Strong answers explain both sides of the compromise for each condition, rather than just stating the conditions."
+      "explanation": "Strong answers explain both sides of the compromise for each condition, rather than just stating the conditions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "4 molecules of gas on the left, 2 on the right",
+            "hint": "Count the gas molecules on each side of the equation.",
+            "any": [
+              [
+                "4|four",
+                "2|two",
+                "molecule*|mole|moles|gas*"
+              ],
+              [
+                "fewer|less|smaller number",
+                "molecule*|mole|moles|gas*",
+                "right|product*|ammonia|side"
+              ]
+            ]
+          },
+          {
+            "text": "Increasing pressure shifts the equilibrium to the right, increasing the yield",
+            "hint": "Which way does a higher pressure shift the equilibrium?",
+            "any": [
+              {
+                "terms": [
+                  "high*|increas*|rais*",
+                  "pressure",
+                  "right|forward|more ammonia|higher yield|increase* the yield|increases yield|yield increase*|greater yield|higher percentage|more product*|favour* ammonia|favor* ammonia|more nh3|more of the product*|side with fewer|fewer molecules|fewer moles|fewer gas"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "right|forward|more ammonia|higher yield|increase* the yield|increases yield|yield increase*|greater yield|higher percentage|more product*|favour* ammonia|favor* ammonia|more nh3|more of the product*",
+                  "high*|increas*",
+                  "pressure"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "higher pressure shifts the equilibrium to the left|high pressure shifts equilibrium to the left|increasing pressure shifts the equilibrium to the left|higher pressure decreases the yield|higher pressure lowers the yield"
+              ]
+            ]
+          },
+          {
+            "text": "Higher pressure also increases the rate (particles closer, more frequent collisions)",
+            "hint": "What does pressure do to the rate?",
+            "any": [
+              {
+                "terms": [
+                  "high*|increas*",
+                  "pressure",
+                  "rate|collision*|faster|closer"
+                ],
+                "ordered": true
+              },
+              [
+                "pressure",
+                "collision*"
+              ]
+            ]
+          },
+          {
+            "text": "But higher pressures need stronger, more expensive equipment, more energy and are more dangerous; 200 atm is a compromise",
+            "hint": "Why is an even higher pressure not used?",
+            "any": [
+              [
+                "pressure|equipment|pipe*|200|it",
+                "expensive|cost*|danger*|explo*|energy|safety|unsafe|strong* equipment|thick*"
+              ]
+            ]
+          },
+          {
+            "text": "Forward reaction exothermic, so a lower temperature shifts the equilibrium right and increases the yield",
+            "hint": "Link the exothermic forward reaction to the effect of temperature on yield.",
+            "any": [
+              {
+                "terms": [
+                  "low*|decreas*|reduc*|cooler|colder",
+                  "temperature",
+                  "right|forward|more ammonia|higher yield|increase* the yield|increases yield|yield increase*|greater yield|higher percentage|more product*|favour* ammonia|favor* ammonia|more nh3|more of the product*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "high*|increas*|rais*|hotter",
+                  "temperature",
+                  "low* yield|decreas* the yield|reduc* the yield|less ammonia|left|backward|yield decreas*|smaller yield"
+                ],
+                "ordered": true
+              },
+              [
+                "exothermic",
+                "low*|decreas*|reduc*|cool*",
+                "right|forward|ammonia|higher yield|more yield"
+              ]
+            ],
+            "reject": [
+              [
+                "higher temperature increases the yield|higher temperature gives a higher yield|high temperature gives a higher yield|higher temperature shifts the equilibrium to the right|forward reaction is endothermic|haber process is endothermic|it is endothermic"
+              ]
+            ]
+          },
+          {
+            "text": "But a lower temperature reduces the rate (fewer successful collisions)",
+            "hint": "What is the downside of a low temperature?",
+            "any": [
+              {
+                "terms": [
+                  "low*|decreas*|reduc*|cooler|colder",
+                  "temperature",
+                  "slow*|rate is lower|lower rate|rate would be lower|rate decreas*|decreas* the rate|reduc* the rate|reduces rate|reduc* rate|fewer collision*|less frequent|fewer successful|rate falls|rate drops|rate is reduced|rate would be reduced"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "slow*|rate is lower|lower rate|rate would be lower|rate decreas*|decreas* the rate|reduc* the rate|reduces rate|reduc* rate|fewer collision*|less frequent|fewer successful|rate falls|rate drops|rate is reduced|rate would be reduced",
+                  "low*|decreas*|reduc*|cooler|colder",
+                  "temperature"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "high*|increas*|rais*",
+                  "temperature",
+                  "faster|increase* the rate|increases rate|rate increase*|more frequent|more successful|quicker"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "lower temperature increases the rate|low temperature increases the rate|lower temperatures increase the rate|lower temperature gives a faster|lower temperature makes it faster"
+              ]
+            ]
+          },
+          {
+            "text": "450 °C is a compromise between yield and rate",
+            "hint": "Explain the temperature choice as a balance.",
+            "any": [
+              [
+                "compromise",
+                "rate|yield|450"
+              ],
+              [
+                "balance",
+                "rate",
+                "yield"
+              ]
+            ]
+          },
+          {
+            "text": "Iron catalyst increases the rate by providing an alternative pathway with lower activation energy",
+            "hint": "What does the catalyst do, and how?",
+            "any": [
+              [
+                "catalys*|iron",
+                "rate|faster|speed* up|speeds up|activation energy|alternative pathway|alternative route|quicker"
+              ]
+            ],
+            "reject": [
+              [
+                "catalyst increases the yield|catalyst shifts the equilibrium|catalyst gives more ammonia"
+              ]
+            ]
+          },
+          {
+            "text": "The catalyst does not change the yield or the position of equilibrium",
+            "hint": "Does the catalyst affect how much ammonia is at equilibrium?",
+            "any": [
+              [
+                "catalys*|iron|it",
+                "not|doesnt|dont|wont|never|cannot|cant|isnt|without|no|no effect|unchanged|same",
+                "yield|equilibrium|position|amount of ammonia"
+              ]
+            ]
+          },
+          {
+            "text": "Unreacted gases are recycled, so a low yield per pass is acceptable",
+            "hint": "What happens to unreacted gases?",
+            "any": [
+              [
+                "recycl*|return*|sent back|fed back|pumped back|reus*|re-us*|back into|back to|passed back"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 8,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              5,
+              6,
+              8
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              2,
+              5,
+              8
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "There are 4 molecules of gas on the left and 2 on the right. So increasing the pressure shifts the equilibrium to the right, which increases the yield of ammonia. A higher pressure also increases the rate because the particles are closer together, so collisions are more frequent. However, very high pressures need expensive, strong equipment and a lot of energy, and they are dangerous, so 200 atmospheres is a compromise. The forward reaction is exothermic, so a lower temperature shifts the equilibrium to the right and gives a higher yield. But a lower temperature reduces the rate because there are fewer successful collisions. So 450 °C is a compromise between a reasonable yield and an acceptable rate. The iron catalyst increases the rate by providing an alternative pathway with a lower activation energy. It does not change the yield or the position of equilibrium, but it means a lower temperature can be used. Unreacted gases are recycled, so a low yield per pass is acceptable.",
+        "tests": [
+          {
+            "answer": "There are 4 molecules of gas on the left and 2 on the right. So increasing the pressure shifts the equilibrium to the right, which increases the yield of ammonia. A higher pressure also increases the rate because the particles are closer together, so collisions are more frequent. However, very high pressures need expensive, strong equipment and a lot of energy, and they are dangerous, so 200 atmospheres is a compromise. The forward reaction is exothermic, so a lower temperature shifts the equilibrium to the right and gives a higher yield. But a lower temperature reduces the rate because there are fewer successful collisions. So 450 °C is a compromise between a reasonable yield and an acceptable rate. The iron catalyst increases the rate by providing an alternative pathway with a lower activation energy. It does not change the yield or the position of equilibrium, but it means a lower temperature can be used. Unreacted gases are recycled, so a low yield per pass is acceptable.",
+            "expect": 6
+          },
+          {
+            "answer": "High pressure gives more ammonia.",
+            "expect": 1
+          },
+          {
+            "answer": "Increasing the pressure shifts the equilibrium to the right, giving more ammonia, but high pressure is expensive and dangerous. A lower temperature gives a higher yield because the forward reaction is exothermic, but the rate is too slow.",
+            "expect": 4
+          },
+          {
+            "answer": "A higher temperature gives a higher yield. The catalyst increases the yield.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-haber-process-q26",
@@ -731,7 +1546,69 @@
         "1 mark: the yield at 350 °C is higher (52% compared with 28%)",
         "1 mark: but the rate would be much slower, so less ammonia would be produced per hour; 450 °C is a better compromise"
       ],
-      "explanation": "Industry cares about the amount of ammonia made per unit time, not just the equilibrium yield."
+      "explanation": "Industry cares about the amount of ammonia made per unit time, not just the equilibrium yield.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the yield at 350 °C is higher (52% compared with 28%)",
+            "hint": "Use the graph to compare the yields at the two temperatures.",
+            "any": [
+              [
+                "52|higher yield|yield is higher|more ammonia|greater yield|yield would be higher|higher equilibrium yield|highest yield|yield is highest|higher percentage"
+              ]
+            ],
+            "reject": [
+              [
+                "lower yield at 350|yield is lower at 350"
+              ]
+            ]
+          },
+          {
+            "text": "but the rate would be much slower, so less ammonia would be produced per hour; 450 °C is a better compromise",
+            "hint": "What would happen to the rate at the lower temperature?",
+            "any": [
+              [
+                "rate",
+                "slow*|lower|decreas*|reduc*|less"
+              ],
+              [
+                "slow*"
+              ],
+              [
+                "less|lower|smaller",
+                "per hour|per day|per unit time|each hour|in a given time"
+              ],
+              [
+                "compromise"
+              ]
+            ],
+            "reject": [
+              [
+                "faster at 350|350 °c is faster|350 is faster|rate is higher at 350|higher rate at 350|faster rate at 350"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The student is right that the yield at 350 °C is higher, 52% compared with 28% at 450 °C. But the rate would be much slower, so less ammonia would be produced per hour. 450 °C is a better compromise between yield and rate.",
+        "tests": [
+          {
+            "answer": "The student is right that the yield at 350 °C is higher, 52% compared with 28% at 450 °C. But the rate would be much slower, so less ammonia would be produced per hour. 450 °C is a better compromise between yield and rate.",
+            "expect": 2
+          },
+          {
+            "answer": "The yield is higher at 350 °C.",
+            "expect": 1
+          },
+          {
+            "answer": "The reaction would be too slow.",
+            "expect": 1
+          },
+          {
+            "answer": "The student is right.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-haber-process-q27",
@@ -767,7 +1644,35 @@
       "markScheme": [
         "1 mark: about 450 °C"
       ],
-      "explanation": "About 450 °C is a compromise temperature."
+      "explanation": "About 450 °C is a compromise temperature.",
+      "rubric": {
+        "points": [
+          {
+            "text": "about 450 °C",
+            "hint": "Give the value in °C.",
+            "any": [
+              [
+                "450"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "About 450 °C.",
+        "tests": [
+          {
+            "answer": "450 °C",
+            "expect": 1
+          },
+          {
+            "answer": "about 450",
+            "expect": 1
+          },
+          {
+            "answer": "200 atmospheres",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

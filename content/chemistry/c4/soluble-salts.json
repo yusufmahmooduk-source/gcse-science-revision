@@ -538,7 +538,55 @@
         "1 mark: copper sulfate",
         "1 mark: copper oxide + sulfuric acid → copper sulfate + water"
       ],
-      "explanation": "Acid + base (metal oxide) → salt + water. Sulfuric acid makes sulfates."
+      "explanation": "Acid + base (metal oxide) → salt + water. Sulfuric acid makes sulfates.",
+      "rubric": {
+        "points": [
+          {
+            "text": "copper sulfate",
+            "hint": "Sulfuric acid makes which type of salt?",
+            "any": [
+              [
+                "copper sulfate|copper sulphate|copper ii sulfate|cuso4|cuso₄"
+              ]
+            ],
+            "reject": [
+              [
+                "copper sulfide|copper sulphide|copper sulfite"
+              ]
+            ]
+          },
+          {
+            "text": "copper oxide + sulfuric acid → copper sulfate + water",
+            "hint": "Acid + metal oxide gives a salt and what else?",
+            "any": [
+              {
+                "terms": [
+                  "copper oxide|copper ii oxide",
+                  "sulfuric acid|sulphuric acid",
+                  "copper sulfate|copper sulphate|copper ii sulfate",
+                  "water"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Copper sulfate. copper oxide + sulfuric acid → copper sulfate + water",
+        "tests": [
+          {
+            "answer": "copper sulfate; copper oxide + sulfuric acid → copper sulfate + water",
+            "expect": 2
+          },
+          {
+            "answer": "copper sulfate",
+            "expect": 1
+          },
+          {
+            "answer": "copper sulfide; copper oxide + sulfuric acid → copper sulfide + hydrogen",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-soluble-salts-q17",
@@ -555,7 +603,39 @@
       "markScheme": [
         "1 mark: crystallisation"
       ],
-      "explanation": "Some water is evaporated to concentrate the solution, and crystals form as it cools."
+      "explanation": "Some water is evaporated to concentrate the solution, and crystals form as it cools.",
+      "rubric": {
+        "points": [
+          {
+            "text": "crystallisation",
+            "hint": "Name the process in which crystals form from a solution.",
+            "any": [
+              [
+                "crystallis*|crystalliz*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Crystallisation.",
+        "tests": [
+          {
+            "answer": "crystallisation",
+            "expect": 1
+          },
+          {
+            "answer": "crystallization",
+            "expect": 1
+          },
+          {
+            "answer": "filtration",
+            "expect": 0
+          },
+          {
+            "answer": "evaporation",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-soluble-salts-q18",
@@ -576,7 +656,48 @@
         "1 mark: hazard, e.g. sulfuric acid is an irritant / hot solution may spit / copper sulfate or copper oxide is harmful",
         "1 mark: matching precaution, e.g. wear eye protection / heat gently and do not boil / avoid skin contact and wash hands"
       ],
-      "explanation": "The precaution must match the hazard. Eye protection is always needed when heating acids and solutions."
+      "explanation": "The precaution must match the hazard. Eye protection is always needed when heating acids and solutions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "hazard, e.g. sulfuric acid is an irritant / hot solution may spit / copper sulfate or copper oxide is harmful",
+            "hint": "Name something that could cause harm.",
+            "any": [
+              [
+                "irritant|corrosive|harmful|toxic|spit*|splash*|burn*|scald*|hot solution|hot apparatus"
+              ]
+            ]
+          },
+          {
+            "text": "matching precaution, e.g. wear eye protection / heat gently and do not boil / avoid skin contact and wash hands",
+            "hint": "How would you reduce the risk?",
+            "any": [
+              [
+                "goggles|eye protection|safety glasses|safety spectacles|gently|water bath|do not boil|dont boil|gloves|wash* hands|wash* skin|avoid skin contact|tongs|let it cool|allow to cool|stand back"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Sulfuric acid is an irritant, so wear eye protection.",
+        "tests": [
+          {
+            "answer": "Sulfuric acid is an irritant, so wear goggles.",
+            "expect": 2
+          },
+          {
+            "answer": "The hot solution may spit, so heat gently.",
+            "expect": 2
+          },
+          {
+            "answer": "Wear goggles.",
+            "expect": 1
+          },
+          {
+            "answer": "Be careful.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-soluble-salts-q19",
@@ -598,7 +719,60 @@
         "1 mark: copper oxide is insoluble so it is trapped by the filter paper",
         "1 mark: copper sulfate is dissolved / soluble so it passes through in the filtrate"
       ],
-      "explanation": "Filter paper only holds back undissolved solid particles. Dissolved salt particles are small enough to pass through with the water."
+      "explanation": "Filter paper only holds back undissolved solid particles. Dissolved salt particles are small enough to pass through with the water.",
+      "rubric": {
+        "points": [
+          {
+            "text": "copper oxide is insoluble so it is trapped by the filter paper",
+            "hint": "Is copper oxide soluble?",
+            "any": [
+              [
+                "copper oxide|cuo|excess",
+                "insoluble|not dissolv*|doesnt dissolve|undissolved|not soluble|hasnt dissolved|solid"
+              ]
+            ],
+            "reject": [
+              [
+                "copper oxide is soluble|copper oxide dissolves"
+              ]
+            ]
+          },
+          {
+            "text": "copper sulfate is dissolved / soluble so it passes through in the filtrate",
+            "hint": "Is copper sulfate dissolved?",
+            "any": [
+              [
+                "copper sulfate|copper sulphate|cuso4|cuso₄|salt",
+                "dissolv*|soluble|in solution"
+              ]
+            ],
+            "reject": [
+              [
+                "copper sulfate is insoluble|copper sulphate is insoluble"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Copper oxide is insoluble, so the solid particles are trapped by the filter paper. Copper sulfate is dissolved, so it passes through the filter paper in the filtrate.",
+        "tests": [
+          {
+            "answer": "Copper oxide is insoluble so it stays in the filter paper. Copper sulfate is dissolved so it passes through.",
+            "expect": 2
+          },
+          {
+            "answer": "Copper sulfate is soluble.",
+            "expect": 1
+          },
+          {
+            "answer": "The filter paper catches the copper sulfate.",
+            "expect": 0
+          },
+          {
+            "answer": "Copper oxide is soluble and copper sulfate is insoluble.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-soluble-salts-q20",
@@ -618,7 +792,54 @@
       "markScheme": [
         "1 mark each for any two: the hot solution may spit (hazard); the crystals may be damaged / decompose (lose water); produces a powder or small crystals rather than large crystals"
       ],
-      "explanation": "Evaporate only to the crystallisation point, then let the solution cool slowly. This is safer and gives larger, better-formed crystals."
+      "explanation": "Evaporate only to the crystallisation point, then let the solution cool slowly. This is safer and gives larger, better-formed crystals.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the hot solution may spit (hazard)",
+            "hint": "Think about safety.",
+            "any": [
+              [
+                "spit*|splutter*|dangerous|hazard*|burn*|splash*"
+              ]
+            ]
+          },
+          {
+            "text": "the crystals may be damaged / decompose (lose water)",
+            "hint": "Think about what strong heat does to the crystals.",
+            "any": [
+              [
+                "damag*|decompos*|lose water|lost water|water of crystallisation|dehydrat*|white powder|anhydrous|break down|breaks down"
+              ]
+            ]
+          },
+          {
+            "text": "produces a powder or small crystals rather than large crystals",
+            "hint": "Think about the size of the crystals.",
+            "any": [
+              [
+                "powder|small crystals|tiny crystals|no crystals|smaller crystals|small"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "The hot solution may spit. It gives a powder or small crystals rather than large crystals.",
+        "tests": [
+          {
+            "answer": "It may spit. You get small crystals.",
+            "expect": 2
+          },
+          {
+            "answer": "It may spit. It wastes time.",
+            "expect": 1
+          },
+          {
+            "answer": "It takes too long. It wastes energy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-soluble-salts-q21",
@@ -635,7 +856,56 @@
         "1 mark: CuO + H₂SO₄ → CuSO₄ + H₂O",
         "1 mark: state symbols (s), (aq), (aq), (l)"
       ],
-      "explanation": "One of each substance balances. Copper oxide is a solid; the acid and salt are in solution; water is a liquid."
+      "explanation": "One of each substance balances. Copper oxide is a solid; the acid and salt are in solution; water is a liquid.",
+      "rubric": {
+        "points": [
+          {
+            "text": "CuO + H₂SO₄ → CuSO₄ + H₂O",
+            "hint": "Write the formula of each substance in the right order.",
+            "any": [
+              {
+                "terms": [
+                  "cuo",
+                  "h2so4|h₂so₄",
+                  "cuso4|cuso₄",
+                  "h2o|h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "state symbols (s), (aq), (aq), (l)",
+            "hint": "Add a state symbol after each formula.",
+            "any": [
+              {
+                "terms": [
+                  "cuo s",
+                  "h2so4 aq|h₂so₄ aq",
+                  "cuso4 aq|cuso₄ aq",
+                  "h2o l|h₂o l"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "CuO(s) + H₂SO₄(aq) → CuSO₄(aq) + H₂O(l)",
+        "tests": [
+          {
+            "answer": "CuO(s) + H2SO4(aq) → CuSO4(aq) + H2O(l)",
+            "expect": 2
+          },
+          {
+            "answer": "CuO + H₂SO₄ → CuSO₄ + H₂O",
+            "expect": 1
+          },
+          {
+            "answer": "copper oxide + sulfuric acid → copper sulfate + water",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-soluble-salts-q22",
@@ -654,7 +924,44 @@
         "1 mark: (dilute) hydrochloric acid",
         "1 mark: magnesium oxide / magnesium carbonate / magnesium hydroxide (magnesium metal also accepted)"
       ],
-      "explanation": "Chlorides come from hydrochloric acid. Any insoluble magnesium compound that reacts with acid provides the magnesium ions."
+      "explanation": "Chlorides come from hydrochloric acid. Any insoluble magnesium compound that reacts with acid provides the magnesium ions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(dilute) hydrochloric acid",
+            "hint": "Which acid makes chlorides?",
+            "any": [
+              [
+                "hydrochloric|hcl"
+              ]
+            ]
+          },
+          {
+            "text": "magnesium oxide / magnesium carbonate / magnesium hydroxide (magnesium metal also accepted)",
+            "hint": "Name an insoluble compound of magnesium.",
+            "any": [
+              [
+                "magnesium oxide|magnesium carbonate|magnesium hydroxide|magnesium metal|magnesium ribbon|magnesium powder|mgo|mgco3|mgco₃|mg oh 2|mg oh ₂"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Hydrochloric acid. Magnesium oxide.",
+        "tests": [
+          {
+            "answer": "hydrochloric acid and magnesium carbonate",
+            "expect": 2
+          },
+          {
+            "answer": "hydrochloric acid and magnesium sulfate",
+            "expect": 1
+          },
+          {
+            "answer": "sulfuric acid and magnesium chloride",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-soluble-salts-q23",
@@ -671,7 +978,78 @@
         "1 mark: correct formulae and balancing: ZnCO₃ + 2HCl → ZnCl₂ + H₂O + CO₂",
         "1 mark: state symbols (s), (aq), (aq), (l), (g)"
       ],
-      "explanation": "ZnCl₂ needs 2 Cl, so 2HCl. The 2 H form one H₂O and the carbonate gives CO₂."
+      "explanation": "ZnCl₂ needs 2 Cl, so 2HCl. The 2 H form one H₂O and the carbonate gives CO₂.",
+      "rubric": {
+        "points": [
+          {
+            "text": "correct formulae and balancing: ZnCO₃ + 2HCl → ZnCl₂ + H₂O + CO₂",
+            "hint": "ZnCl₂ needs two chlorine atoms.",
+            "any": [
+              {
+                "terms": [
+                  "znco3|znco₃",
+                  "2hcl|2 hcl",
+                  "zncl2|zncl₂",
+                  "h2o|h₂o",
+                  "co2|co₂"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "znco3|znco₃",
+                  "2hcl|2 hcl",
+                  "zncl2|zncl₂",
+                  "co2|co₂",
+                  "h2o|h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "state symbols (s), (aq), (aq), (l), (g)",
+            "hint": "Add a state symbol after each formula.",
+            "any": [
+              {
+                "terms": [
+                  "znco3 s|znco₃ s",
+                  "hcl aq|2hcl aq|2 hcl aq",
+                  "zncl2 aq|zncl₂ aq",
+                  "h2o l|h₂o l",
+                  "co2 g|co₂ g"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "znco3 s|znco₃ s",
+                  "hcl aq|2hcl aq|2 hcl aq",
+                  "zncl2 aq|zncl₂ aq",
+                  "co2 g|co₂ g",
+                  "h2o l|h₂o l"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "ZnCO₃(s) + 2HCl(aq) → ZnCl₂(aq) + H₂O(l) + CO₂(g)",
+        "tests": [
+          {
+            "answer": "ZnCO3(s) + 2HCl(aq) → ZnCl2(aq) + H2O(l) + CO2(g)",
+            "expect": 2
+          },
+          {
+            "answer": "ZnCO₃ + 2HCl → ZnCl₂ + H₂O + CO₂",
+            "expect": 1
+          },
+          {
+            "answer": "ZnCO3 + HCl → ZnCl + H2O + CO2",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-soluble-salts-q24",
@@ -689,7 +1067,168 @@
         "Level 2 (3 to 4 marks): most of the main steps in a sensible order, with some detail missing (e.g. no reason for excess or no drying step).",
         "Level 1 (1 to 2 marks): one or two relevant steps, such as mixing copper oxide with acid or filtering, with little order."
       ],
-      "explanation": "The four key stages are: react with excess solid, filter, crystallise and dry. Reasons such as 'excess so that all the acid reacts' help reach the top level."
+      "explanation": "The four key stages are: react with excess solid, filter, crystallise and dry. Reasons such as 'excess so that all the acid reacts' help reach the top level.",
+      "rubric": {
+        "points": [
+          {
+            "text": "measure about 40 cm³ of dilute sulfuric acid into a beaker",
+            "hint": "How do you start?",
+            "any": [
+              [
+                "measur*|pour|add|put|place",
+                "acid",
+                "beaker|cm³|cm3|measuring cylinder|flask"
+              ],
+              [
+                "40 cm"
+              ]
+            ]
+          },
+          {
+            "text": "warm gently using a water bath or low Bunsen flame, do not boil",
+            "hint": "How do you speed up the reaction safely?",
+            "any": [
+              [
+                "warm*|heat*",
+                "gentl*|water bath|50|not boil|dont boil"
+              ]
+            ]
+          },
+          {
+            "text": "add copper oxide one spatula at a time, stirring",
+            "hint": "How do you add the solid?",
+            "any": [
+              [
+                "copper oxide|cuo",
+                "spatula|stir*|little at a time|bit at a time|small amount*|gradually|portion*"
+              ]
+            ]
+          },
+          {
+            "text": "continue until copper oxide is in excess (black solid remains and no more dissolves)",
+            "hint": "When do you stop adding the solid?",
+            "any": [
+              [
+                "excess|until no more|stops dissolving|no more dissolves|solid remains|remains undissolved|left over|unreacted"
+              ]
+            ]
+          },
+          {
+            "text": "excess is used so that all the acid reacts",
+            "hint": "Why use excess solid?",
+            "any": [
+              [
+                "all",
+                "acid",
+                "react*|used up|neutralis*"
+              ]
+            ]
+          },
+          {
+            "text": "filter the mixture to remove excess copper oxide",
+            "hint": "How do you remove the unreacted solid?",
+            "any": [
+              [
+                "filter*"
+              ]
+            ]
+          },
+          {
+            "text": "heat the filtrate gently in an evaporating basin to evaporate some water, to the crystallisation point",
+            "hint": "How do you concentrate the solution?",
+            "any": [
+              [
+                "evaporat*|heat*|water bath",
+                "crystallisation point|crystallization point|some of the water|some water|half|concentrat*|until crystals start|glass rod|evaporating basin|evaporating dish"
+              ]
+            ]
+          },
+          {
+            "text": "leave to cool so crystals form",
+            "hint": "How do the crystals form?",
+            "any": [
+              [
+                "cool*|leave*",
+                "crystal*"
+              ]
+            ]
+          },
+          {
+            "text": "remove crystals and pat dry with filter paper or leave in a warm place",
+            "hint": "How do you dry the crystals?",
+            "any": [
+              [
+                "pat*|dry|dried|drying|desiccator|warm place|oven"
+              ]
+            ]
+          },
+          {
+            "text": "wear eye protection",
+            "hint": "Give a safety precaution.",
+            "any": [
+              [
+                "goggles|eye protection|safety glasses|safety spectacles"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "requires": [
+              4,
+              5,
+              6,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "method": true,
+        "modelAnswer": "Measure 40 cm³ of dilute sulfuric acid into a beaker and warm it gently using a water bath, without boiling. Add copper oxide one spatula at a time, stirring, until it is in excess and black solid remains, so that all the acid has reacted. Filter the mixture to remove the excess copper oxide and collect the blue filtrate in an evaporating basin. Heat it gently on a water bath to evaporate some of the water until the crystallisation point. Leave it to cool so that crystals form. Remove the crystals and pat them dry with filter paper. Wear eye protection throughout.",
+        "tests": [
+          {
+            "answer": "Warm the sulfuric acid gently. Add copper oxide while stirring until it is in excess, so all the acid reacts. Filter to remove the excess copper oxide. Heat the filtrate to the crystallisation point and leave it to cool so crystals form. Pat the crystals dry with filter paper.",
+            "expect": 6
+          },
+          {
+            "answer": "Mix copper oxide with acid and filter it.",
+            "expect": 1
+          },
+          {
+            "answer": "Heat copper sulfate.",
+            "expect": 0
+          },
+          {
+            "answer": "Add copper oxide to sulfuric acid until in excess. Filter. Leave to cool so crystals form.",
+            "expect": 3
+          }
+        ]
+      }
     },
     {
       "id": "c4-soluble-salts-q25",
@@ -703,7 +1242,119 @@
         "Level 2 (3 to 4 marks): explains at least two of the problems with a correct cause and a suitable improvement for each.",
         "Level 1 (1 to 2 marks): identifies one problem or improvement with limited explanation."
       ],
-      "explanation": "Each fault links to a stage: impurity to filtering, crystal size to evaporation and cooling rate, dampness to drying."
+      "explanation": "Each fault links to a stage: impurity to filtering, crystal size to evaporation and cooling rate, dampness to drying.",
+      "rubric": {
+        "points": [
+          {
+            "text": "black powder is unreacted copper oxide",
+            "hint": "Identify the black powder.",
+            "any": [
+              [
+                "black|powder",
+                "copper oxide|unreacted|excess"
+              ],
+              [
+                "copper oxide",
+                "unreacted|excess|left|remain*|not removed"
+              ]
+            ]
+          },
+          {
+            "text": "filtering was not done carefully (torn paper, poured over the top, or skipped); improve by filtering carefully, possibly twice",
+            "hint": "Which step should have removed it?",
+            "any": [
+              [
+                "filter*",
+                "not|didnt|torn|ripped|over the top|careless*|properly|badly|skipped|poorly|again|twice|carefully|better|hole"
+              ]
+            ]
+          },
+          {
+            "text": "very small crystals because the solution was evaporated or cooled too quickly or too far",
+            "hint": "Why were the crystals small?",
+            "any": [
+              [
+                "small|tiny",
+                "quick*|fast|too much|too far|rapid*|too hot|strongly|boil*|dryness"
+              ],
+              [
+                "evaporat*|heat*|cool*",
+                "too quick*|too fast|too much|too far|too strongly|rapid*"
+              ]
+            ]
+          },
+          {
+            "text": "improvement: heat gently on a water bath only to the crystallisation point, then leave to cool slowly",
+            "hint": "How do you get larger crystals?",
+            "any": [
+              [
+                "slow*|gentl*|water bath|crystallisation point|crystallization point"
+              ]
+            ]
+          },
+          {
+            "text": "damp crystals because they were not dried",
+            "hint": "Why were the crystals damp?",
+            "any": [
+              [
+                "damp|wet",
+                "not|didnt|wasnt|werent|dried|dry|drying"
+              ],
+              [
+                "not dried|not dry|didnt dry|wasnt dried|werent dried"
+              ]
+            ]
+          },
+          {
+            "text": "improvement: pat dry between filter papers, or leave in a warm place or desiccator",
+            "hint": "How do you dry crystals?",
+            "any": [
+              [
+                "pat*|between filter paper*|warm place|desiccator|oven|leave to dry|left to dry|leave them to dry|leave it to dry|dry them|dry the crystals"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The black powder is unreacted copper oxide, because the mixture was not filtered properly; filter carefully, possibly twice. The crystals were small because the solution was evaporated too quickly; heat gently on a water bath only to the crystallisation point, then leave it to cool slowly. The crystals were damp because they were not dried; pat them dry between filter papers or leave them in a warm place.",
+        "tests": [
+          {
+            "answer": "The black powder is unreacted copper oxide because it was not filtered properly, so filter it again. The crystals were small because it was heated too quickly, so heat gently and cool slowly. They are damp because they were not dried, so pat them dry with filter paper.",
+            "expect": 4
+          },
+          {
+            "answer": "The black powder is copper oxide.",
+            "expect": 1
+          },
+          {
+            "answer": "They did it wrong.",
+            "expect": 0
+          },
+          {
+            "answer": "The crystals are damp because they were not dried, so leave them in a warm place to dry.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "c4-soluble-salts-q26",
@@ -737,7 +1388,186 @@
         "Level 2 (3 to 4 marks): correct reactants with most stages described; some purposes explained or equation partly correct.",
         "Level 1 (1 to 2 marks): names one correct reactant or gives a few relevant steps with little explanation."
       ],
-      "explanation": "Use the information: zinc carbonate is insoluble, so excess can be filtered off; zinc nitrate is soluble, so it stays in the filtrate. Nitrates come from nitric acid."
+      "explanation": "Use the information: zinc carbonate is insoluble, so excess can be filtered off; zinc nitrate is soluble, so it stays in the filtrate. Nitrates come from nitric acid.",
+      "rubric": {
+        "points": [
+          {
+            "text": "reactants: dilute nitric acid and zinc carbonate",
+            "hint": "Which acid gives nitrates, and which zinc compound is insoluble?",
+            "any": [
+              [
+                "nitric acid|hno3|hno₃",
+                "zinc carbonate|znco3|znco₃"
+              ]
+            ]
+          },
+          {
+            "text": "ZnCO₃(s) + 2HNO₃(aq) → Zn(NO₃)₂(aq) + H₂O(l) + CO₂(g)",
+            "hint": "Include a balanced symbol equation.",
+            "any": [
+              {
+                "terms": [
+                  "znco3|znco₃",
+                  "2hno3|2 hno3|2hno₃|2 hno₃",
+                  "zn no3 2|zn no₃ ₂|znno32|zn no3 ₂",
+                  "h2o|h₂o",
+                  "co2|co₂"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "znco3|znco₃",
+                  "2hno3|2 hno3|2hno₃|2 hno₃",
+                  "zn no3 2|zn no₃ ₂|znno32|zn no3 ₂",
+                  "co2|co₂",
+                  "h2o|h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "warm the nitric acid gently to increase the rate",
+            "hint": "Why warm the acid?",
+            "any": [
+              [
+                "warm*|heat*",
+                "gentl*|rate|faster|quicker|speed"
+              ]
+            ]
+          },
+          {
+            "text": "add zinc carbonate a spatula at a time with stirring",
+            "hint": "How do you add the solid?",
+            "any": [
+              [
+                "zinc carbonate|it",
+                "spatula|stir*|little at a time|bit at a time|small amount*|gradually|portion*"
+              ]
+            ]
+          },
+          {
+            "text": "fizzing shows carbon dioxide is produced",
+            "hint": "What does the fizzing show?",
+            "any": [
+              [
+                "fizz*|bubbl*|effervesc*",
+                "carbon dioxide|co2|co₂|gas"
+              ]
+            ]
+          },
+          {
+            "text": "keep adding until fizzing stops and white solid remains (excess)",
+            "hint": "When do you stop adding?",
+            "any": [
+              [
+                "excess|until no more|fizzing stops|stops fizzing|no more fizzing|solid remains|left over|unreacted"
+              ]
+            ]
+          },
+          {
+            "text": "excess so all the acid has reacted",
+            "hint": "Why use excess?",
+            "any": [
+              [
+                "all",
+                "acid",
+                "react*|used up|neutralis*"
+              ]
+            ]
+          },
+          {
+            "text": "filter to remove the excess insoluble zinc carbonate",
+            "hint": "How do you remove the unreacted solid?",
+            "any": [
+              [
+                "filter*"
+              ]
+            ]
+          },
+          {
+            "text": "heat gently on a water bath to the crystallisation point",
+            "hint": "How do you concentrate the solution?",
+            "any": [
+              [
+                "crystallisation point|crystallization point|evaporat*|water bath"
+              ]
+            ]
+          },
+          {
+            "text": "leave to cool to form crystals",
+            "hint": "How do crystals form?",
+            "any": [
+              [
+                "cool*|leave*",
+                "crystal*"
+              ]
+            ]
+          },
+          {
+            "text": "separate and dry with filter paper",
+            "hint": "How do you dry the crystals?",
+            "any": [
+              [
+                "pat*|dry|dried|drying|desiccator|warm place|oven"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 8,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              7
+            ]
+          },
+          {
+            "points": 7,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "React dilute nitric acid with zinc carbonate: ZnCO₃(s) + 2HNO₃(aq) → Zn(NO₃)₂(aq) + H₂O(l) + CO₂(g). Warm the nitric acid gently to increase the rate of reaction. Add zinc carbonate a spatula at a time with stirring; fizzing shows carbon dioxide is produced. Keep adding until the fizzing stops and white solid remains in excess, so that all the acid has reacted. Filter to remove the excess insoluble zinc carbonate; the filtrate is zinc nitrate solution. Heat gently on a water bath to the crystallisation point, then leave to cool so crystals form. Separate the crystals and pat them dry with filter paper.",
+        "tests": [
+          {
+            "answer": "Add zinc carbonate to nitric acid until it stops fizzing, so all the acid is used up. ZnCO₃ + 2HNO₃ → Zn(NO₃)₂ + H₂O + CO₂. Filter off the excess zinc carbonate. Evaporate the filtrate to the crystallisation point and leave to cool so crystals form. Pat dry.",
+            "expect": 6
+          },
+          {
+            "answer": "Add zinc carbonate to nitric acid. Filter.",
+            "expect": 2
+          },
+          {
+            "answer": "Mix zinc and water.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c4-soluble-salts-q27",
@@ -756,7 +1586,54 @@
         "1 mark: the salt is less soluble at lower temperature, so crystals form as the solution cools",
         "1 mark: slow cooling gives larger (better-formed) crystals"
       ],
-      "explanation": "A hot concentrated solution can hold more dissolved salt than a cold one. As it cools, the extra salt comes out of solution as crystals; slow cooling lets larger crystals grow."
+      "explanation": "A hot concentrated solution can hold more dissolved salt than a cold one. As it cools, the extra salt comes out of solution as crystals; slow cooling lets larger crystals grow.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the salt is less soluble at lower temperature, so crystals form as the solution cools",
+            "hint": "How does solubility change with temperature?",
+            "any": [
+              [
+                "less soluble|solubility decreas*|solubility is lower|solubility falls|lower solubility|cannot hold as much|cant hold as much|holds less|hold less|dissolve less|less can dissolve|less salt can dissolve|solubility goes down|less dissolves"
+              ]
+            ],
+            "reject": [
+              [
+                "more soluble when cold|more soluble at lower|solubility increases as it cools"
+              ]
+            ]
+          },
+          {
+            "text": "slow cooling gives larger (better-formed) crystals",
+            "hint": "How does the cooling rate affect crystal size?",
+            "any": [
+              [
+                "large*|big*"
+              ]
+            ],
+            "reject": [
+              [
+                "slow cooling gives small*|slowly gives small*|quick cooling gives large*|fast cooling gives large*|quickly gives large*|quickly gives big*|fast cooling gives big*|quick cooling gives big*|cooling quickly gives large*|cooling quickly gives big*|cooling fast gives large*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The salt is less soluble at lower temperatures, so as the solution cools it cannot hold as much dissolved salt and crystals form. Cooling slowly gives larger, better-formed crystals.",
+        "tests": [
+          {
+            "answer": "It is less soluble when cold. Slow cooling makes bigger crystals.",
+            "expect": 2
+          },
+          {
+            "answer": "Slow cooling gives larger crystals.",
+            "expect": 1
+          },
+          {
+            "answer": "The water evaporates. Fast cooling gives larger crystals.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }
