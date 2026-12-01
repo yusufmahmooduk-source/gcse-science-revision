@@ -510,7 +510,35 @@
       "markScheme": [
         "1 mark: ethene"
       ],
-      "explanation": "Eth = 2 carbon atoms, -ene = alkene. Do not confuse with ethane, C₂H₆."
+      "explanation": "Eth = 2 carbon atoms, -ene = alkene. Do not confuse with ethane, C₂H₆.",
+      "rubric": {
+        "points": [
+          {
+            "text": "ethene",
+            "hint": "Use the prefix for two carbons and the ending for an alkene.",
+            "any": [
+              [
+                "ethene"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The alkene is ethene.",
+        "tests": [
+          {
+            "answer": "Ethene",
+            "expect": 1
+          },
+          {
+            "answer": "Ethane",
+            "expect": 0
+          },
+          {
+            "answer": "Methene",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-structure-of-alkenes-q16",
@@ -527,7 +555,44 @@
       "markScheme": [
         "1 mark: C=C (carbon to carbon double bond)"
       ],
-      "explanation": "The C=C bond gives alkenes their characteristic reactions."
+      "explanation": "The C=C bond gives alkenes their characteristic reactions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "C=C (carbon to carbon double bond)",
+            "hint": "Describe the bond that all alkenes contain.",
+            "any": [
+              [
+                "double bond*|double covalent bond*|c=c|c c|carbon-carbon double|carbon carbon double|carbon to carbon double"
+              ]
+            ],
+            "reject": [
+              [
+                "triple"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The functional group is the C=C, a carbon to carbon double bond.",
+        "tests": [
+          {
+            "answer": "C=C",
+            "expect": 1
+          },
+          {
+            "answer": "A carbon to carbon double bond.",
+            "expect": 1
+          },
+          {
+            "answer": "A single bond",
+            "expect": 0
+          },
+          {
+            "answer": "OH",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-structure-of-alkenes-q17",
@@ -544,7 +609,72 @@
         "1 mark: two C atoms joined by a double bond (C=C)",
         "1 mark: each C atom bonded to two H atoms by single bonds"
       ],
-      "explanation": "Each carbon has four bonds: two in the double bond and one to each of two hydrogen atoms."
+      "explanation": "Each carbon has four bonds: two in the double bond and one to each of two hydrogen atoms.",
+      "rubric": {
+        "points": [
+          {
+            "text": "two C atoms joined by a double bond (C=C)",
+            "hint": "Describe the bond between the two carbon atoms.",
+            "any": [
+              [
+                "carbon*|c",
+                "double bond*|double covalent|double"
+              ],
+              [
+                "c=c|c c"
+              ]
+            ]
+          },
+          {
+            "text": "each C atom bonded to two H atoms by single bonds",
+            "hint": "Describe how the hydrogen atoms are arranged.",
+            "any": [
+              {
+                "terms": [
+                  "each|both|every|two",
+                  "carbon*|c",
+                  "two|2",
+                  "hydrogen*|h"
+                ],
+                "ordered": true
+              },
+              [
+                "h₂c|h2c|ch₂|ch2"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "each|both|every",
+                  "carbon*",
+                  "three|3",
+                  "hydrogen*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Ethene has two carbon atoms joined by a double bond (C=C). Each carbon atom is bonded to two hydrogen atoms by single bonds.",
+        "tests": [
+          {
+            "answer": "Two carbon atoms joined by a double bond, and each carbon is bonded to two hydrogen atoms.",
+            "expect": 2
+          },
+          {
+            "answer": "It has a C=C double bond.",
+            "expect": 1
+          },
+          {
+            "answer": "It has carbon and hydrogen atoms.",
+            "expect": 0
+          },
+          {
+            "answer": "Two carbons with four hydrogens.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-structure-of-alkenes-q18",
@@ -565,7 +695,69 @@
         "1 mark: ethene has a C=C double bond / two fewer H atoms",
         "1 mark: ethane has only single C–C bonds"
       ],
-      "explanation": "Saturated means only single carbon to carbon bonds; unsaturated means there is a C=C double bond."
+      "explanation": "Saturated means only single carbon to carbon bonds; unsaturated means there is a C=C double bond.",
+      "rubric": {
+        "points": [
+          {
+            "text": "ethene has a C=C double bond / two fewer H atoms",
+            "hint": "What bond does ethene have that ethane does not?",
+            "any": [
+              [
+                "ethene|it",
+                "double bond*|double covalent bond*|c=c|c c|carbon-carbon double|carbon carbon double|carbon to carbon double|double"
+              ],
+              [
+                "ethene",
+                "fewer|less",
+                "hydrogen*"
+              ]
+            ],
+            "reject": [
+              [
+                "ethane has a double|ethane has double|ethane contains a double"
+              ]
+            ]
+          },
+          {
+            "text": "ethane has only single C–C bonds",
+            "hint": "Describe the bonds in ethane.",
+            "any": [
+              [
+                "ethane",
+                "single"
+              ],
+              [
+                "only",
+                "single bond*"
+              ]
+            ],
+            "reject": [
+              [
+                "ethene has only single|ethene only has single|ethane has a double|ethane has double"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Ethene is unsaturated because it has a C=C double bond. Ethane is saturated because it has only single C–C bonds.",
+        "tests": [
+          {
+            "answer": "Ethene has a C=C double bond but ethane has only single bonds.",
+            "expect": 2
+          },
+          {
+            "answer": "Ethene has a double bond.",
+            "expect": 1
+          },
+          {
+            "answer": "Ethene is more reactive.",
+            "expect": 0
+          },
+          {
+            "answer": "Ethane has a double bond and ethene has single bonds.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-structure-of-alkenes-q19",
@@ -584,7 +776,80 @@
       "markScheme": [
         "1 mark each for any two: same general formula; same functional group; similar chemical reactions; each member differs by CH₂; gradual change in physical properties"
       ],
-      "explanation": "The alkenes are a homologous series: CₙH₂ₙ, C=C functional group, each differing by CH₂."
+      "explanation": "The alkenes are a homologous series: CₙH₂ₙ, C=C functional group, each differing by CH₂.",
+      "rubric": {
+        "points": [
+          {
+            "text": "same general formula",
+            "hint": "Think about the formulae of the members.",
+            "any": [
+              [
+                "same|similar|common|shared|share",
+                "general formula*"
+              ]
+            ]
+          },
+          {
+            "text": "same functional group",
+            "hint": "Think about the group of atoms that reacts.",
+            "any": [
+              [
+                "same|similar|common|shared|share",
+                "functional group*"
+              ]
+            ]
+          },
+          {
+            "text": "similar chemical reactions",
+            "hint": "Think about how the members react.",
+            "any": [
+              [
+                "similar|same",
+                "chemical*|reaction*|react*"
+              ]
+            ]
+          },
+          {
+            "text": "each member differs by CH₂",
+            "hint": "Think about the difference between neighbouring members.",
+            "any": [
+              [
+                "ch₂|ch2"
+              ]
+            ]
+          },
+          {
+            "text": "gradual change in physical properties",
+            "hint": "Think about how properties such as boiling point change along the series.",
+            "any": [
+              [
+                "gradual*|trend|pattern|gradation|steadily|steady",
+                "physical|boiling point*|melting point*|propert*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "They have the same general formula; they have the same functional group.",
+        "tests": [
+          {
+            "answer": "Same general formula; same functional group.",
+            "expect": 2
+          },
+          {
+            "answer": "Same general formula; they are all gases.",
+            "expect": 1
+          },
+          {
+            "answer": "They are all hydrocarbons; they all burn.",
+            "expect": 0
+          },
+          {
+            "answer": "They are all gases; same functional group; same general formula",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c7-structure-of-alkenes-q20",
@@ -601,7 +866,57 @@
         "1 mark: C₉H₁₈",
         "1 mark: unsaturated"
       ],
-      "explanation": "2 × 9 = 18 hydrogen atoms. All alkenes are unsaturated because of the C=C bond."
+      "explanation": "2 × 9 = 18 hydrogen atoms. All alkenes are unsaturated because of the C=C bond.",
+      "rubric": {
+        "points": [
+          {
+            "text": "C₉H₁₈",
+            "hint": "Use the alkene general formula with n = 9.",
+            "any": [
+              [
+                "c₉h₁₈|c9h18"
+              ]
+            ]
+          },
+          {
+            "text": "unsaturated",
+            "hint": "Alkenes contain a C=C double bond. What does that make them?",
+            "any": [
+              [
+                "unsaturated"
+              ],
+              [
+                "not|isnt",
+                "saturated"
+              ]
+            ],
+            "reject": [
+              [
+                "saturated"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The formula is C₉H₁₈. The alkene is unsaturated.",
+        "tests": [
+          {
+            "answer": "C₉H₁₈, unsaturated",
+            "expect": 2
+          },
+          {
+            "answer": "C9H20, unsaturated",
+            "expect": 1
+          },
+          {
+            "answer": "C9H20, saturated",
+            "expect": 0
+          },
+          {
+            "answer": "C9H18, saturated",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c7-structure-of-alkenes-q21",
@@ -618,7 +933,44 @@
         "1 mark: the functional group is a carbon to carbon double bond",
         "1 mark: so at least two carbon atoms are needed"
       ],
-      "explanation": "The C=C bond joins two carbon atoms, so the smallest alkene is ethene."
+      "explanation": "The C=C bond joins two carbon atoms, so the smallest alkene is ethene.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the functional group is a carbon to carbon double bond",
+            "hint": "What is the functional group of an alkene?",
+            "any": [
+              [
+                "double bond*|double covalent bond*|c=c|c c|carbon-carbon double|carbon carbon double|carbon to carbon double"
+              ]
+            ]
+          },
+          {
+            "text": "so at least two carbon atoms are needed",
+            "hint": "How many carbon atoms does that bond need?",
+            "any": [
+              [
+                "two carbon*|2 carbon*|two c atom*|2 c atom*|pair of carbon*|another carbon*|second carbon*|more than one carbon*|between carbon*|two c|2 c"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The functional group of an alkene is a carbon to carbon double bond, C=C. This bond joins two carbon atoms, so an alkene must have at least two carbon atoms.",
+        "tests": [
+          {
+            "answer": "Alkenes have a C=C double bond, which needs two carbon atoms.",
+            "expect": 2
+          },
+          {
+            "answer": "Alkenes have a double bond.",
+            "expect": 1
+          },
+          {
+            "answer": "It would be too small.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-structure-of-alkenes-q22",
@@ -640,7 +992,75 @@
         "1 mark: the double bond uses two bonds on each of the two carbon atoms",
         "1 mark: so each of these carbon atoms can bond to one fewer hydrogen atom, two fewer in total"
       ],
-      "explanation": "In ethane each carbon has 3 H; in ethene each has 2 H, because the extra C–C bond replaces one C–H bond on each carbon."
+      "explanation": "In ethane each carbon has 3 H; in ethene each has 2 H, because the extra C–C bond replaces one C–H bond on each carbon.",
+      "rubric": {
+        "points": [
+          {
+            "text": "each carbon atom forms four bonds",
+            "hint": "How many bonds does a carbon atom form?",
+            "any": [
+              [
+                "carbon|c|each",
+                "four|4",
+                "bond*"
+              ]
+            ]
+          },
+          {
+            "text": "the double bond uses two bonds on each of the two carbon atoms",
+            "hint": "How many of each carbon's bonds does the double bond use?",
+            "any": [
+              {
+                "terms": [
+                  "double bond*|double covalent bond*|c=c|c c|carbon-carbon double|carbon carbon double|carbon to carbon double|double",
+                  "uses|use|takes|take|counts|count|made of|made up of|is|accounts for|needs",
+                  "two|2"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "so each of these carbon atoms can bond to one fewer hydrogen atom, two fewer in total",
+            "hint": "Link this to the number of bonds left for hydrogen.",
+            "any": [
+              [
+                "one|1",
+                "fewer|less",
+                "hydrogen*|h|bond*"
+              ],
+              {
+                "terms": [
+                  "only",
+                  "two|2",
+                  "hydrogen*|h"
+                ],
+                "ordered": true
+              },
+              [
+                "fewer|less",
+                "bond*|space*|room",
+                "hydrogen*|h"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Each carbon atom forms four bonds. In an alkene the double bond uses two of the bonds on each of the two carbon atoms. So each of these carbon atoms can bond to one fewer hydrogen atom, which means two fewer hydrogen atoms in total.",
+        "tests": [
+          {
+            "answer": "Each carbon forms four bonds. The double bond uses two bonds on each carbon, so each carbon can bond to one fewer hydrogen.",
+            "expect": 3
+          },
+          {
+            "answer": "Carbon forms four bonds and the alkene has a double bond.",
+            "expect": 1
+          },
+          {
+            "answer": "Alkenes are smaller.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-structure-of-alkenes-q23",
@@ -658,7 +1078,60 @@
         "1 mark: it is neither",
         "1 mark: an alkane would be C₆H₁₄ and an alkene C₆H₁₂"
       ],
-      "explanation": "C₆H₁₀ fits neither general formula, so it is a different type of hydrocarbon."
+      "explanation": "C₆H₁₀ fits neither general formula, so it is a different type of hydrocarbon.",
+      "rubric": {
+        "points": [
+          {
+            "text": "it is neither",
+            "hint": "Give a clear decision.",
+            "any": [
+              [
+                "neither"
+              ],
+              [
+                "not|nor",
+                "alkane",
+                "alkene"
+              ]
+            ],
+            "reject": [
+              [
+                "it is an alkene|it is an alkane|its an alkene|its an alkane"
+              ]
+            ]
+          },
+          {
+            "text": "an alkane would be C₆H₁₄ and an alkene C₆H₁₂",
+            "hint": "Work out the formulae of the alkane and alkene with 6 carbon atoms.",
+            "any": [
+              [
+                "c₆h₁₄|c6h14",
+                "c₆h₁₂|c6h12"
+              ],
+              [
+                "not|doesnt|dont|neither|nor",
+                "fit*|match*|follow*",
+                "either|both|any"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It is neither. An alkane with 6 carbon atoms would be C₆H₁₄ and an alkene would be C₆H₁₂, so C₆H₁₀ fits neither general formula.",
+        "tests": [
+          {
+            "answer": "Neither. The alkane would be C6H14 and the alkene would be C6H12.",
+            "expect": 2
+          },
+          {
+            "answer": "Neither.",
+            "expect": 1
+          },
+          {
+            "answer": "It is an alkene because it has fewer hydrogens.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-structure-of-alkenes-q24",
@@ -675,7 +1148,165 @@
         "Level 2 (3 to 4 marks): clear comparison of bonding and formulae, correct use of saturated and unsaturated.",
         "Level 1 (1 to 2 marks): one or two correct differences."
       ],
-      "explanation": "A comparison needs points about both molecules, e.g. 'propane has only single bonds, whereas propene has a C=C double bond'."
+      "explanation": "A comparison needs points about both molecules, e.g. 'propane has only single bonds, whereas propene has a C=C double bond'.",
+      "rubric": {
+        "points": [
+          {
+            "text": "both are hydrocarbons with three carbon atoms",
+            "hint": "What do the two molecules have in common?",
+            "any": [
+              [
+                "both|each",
+                "three|3",
+                "carbon*"
+              ],
+              [
+                "both",
+                "hydrocarbon*"
+              ]
+            ]
+          },
+          {
+            "text": "propane is an alkane with only single C–C bonds",
+            "hint": "Describe the bonds in propane.",
+            "any": [
+              [
+                "propane",
+                "single"
+              ]
+            ],
+            "reject": [
+              [
+                "propane has a double|propane contains a double|propane has double"
+              ]
+            ]
+          },
+          {
+            "text": "propene is an alkene with one C=C double bond",
+            "hint": "Describe the bond that propene has.",
+            "any": [
+              [
+                "propene",
+                "double bond*|double covalent bond*|c=c|c c|carbon-carbon double|carbon carbon double|carbon to carbon double|double"
+              ]
+            ]
+          },
+          {
+            "text": "propane fits CₙH₂ₙ₊₂",
+            "hint": "Give the general formula for propane's series.",
+            "any": [
+              [
+                "propane|alkane*",
+                "c h₂ ₂|cnh2n+2|cnh2n 2|cnh 2n+2|cnh 2n 2|c nh2n+2|2n+2|2n + 2|2n 2"
+              ]
+            ]
+          },
+          {
+            "text": "propene fits CₙH₂ₙ",
+            "hint": "Give the general formula for propene's series.",
+            "any": [
+              [
+                "propene|alkene*",
+                "c h₂|cnh2n|cnh 2n|c nh2n"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "propene|alkene*",
+                  "c h₂ ₂|cnh2n+2|cnh2n 2|2n+2|2n + 2"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "propene has two fewer H atoms",
+            "hint": "Compare the numbers of hydrogen atoms.",
+            "any": [
+              [
+                "fewer|less",
+                "hydrogen*"
+              ],
+              [
+                "c₃h₆|c3h6",
+                "c₃h₈|c3h8"
+              ]
+            ]
+          },
+          {
+            "text": "propane is saturated",
+            "hint": "Use the word saturated for one molecule.",
+            "any": [
+              [
+                "propane|alkane*",
+                "saturated"
+              ]
+            ],
+            "reject": [
+              [
+                "propane is unsaturated|propene is saturated"
+              ]
+            ]
+          },
+          {
+            "text": "propene is unsaturated",
+            "hint": "Use the word unsaturated for the other molecule.",
+            "any": [
+              [
+                "propene|alkene*",
+                "unsaturated"
+              ]
+            ],
+            "reject": [
+              [
+                "propane is unsaturated|propene is saturated"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              3,
+              7,
+              8
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Both are hydrocarbons with three carbon atoms, and each carbon forms four bonds. Propane is an alkane with only single C–C bonds, whereas propene is an alkene with one C=C double bond. Propane fits the general formula CₙH₂ₙ₊₂, but propene fits CₙH₂ₙ, so propene has two fewer hydrogen atoms (C₃H₆ compared with C₃H₈). Propane is saturated because it has only single carbon to carbon bonds, whereas propene is unsaturated because it has a double bond.",
+        "tests": [
+          {
+            "answer": "Propane has only single bonds, whereas propene has a C=C double bond. Propane is saturated but propene is unsaturated.",
+            "expect": 4
+          },
+          {
+            "answer": "Propane has single bonds and propene has a double bond.",
+            "expect": 2
+          },
+          {
+            "answer": "They are both gases.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-structure-of-alkenes-q25",
@@ -715,7 +1346,251 @@
         "Level 1 (1 to 2 marks): one or two classified with little explanation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Use the general formulae to classify, then explain the structural difference (C=C) and the homologous series features."
+      "explanation": "Use the general formulae to classify, then explain the structural difference (C=C) and the homologous series features.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A, C₂H₄, fits CₙH₂ₙ: alkene, ethene",
+            "hint": "Classify and name hydrocarbon A.",
+            "any": [
+              [
+                "c₂h₄|c2h4|compound a|hydrocarbon a|a is|a and c",
+                "alkene|ethene"
+              ],
+              [
+                "ethene"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "c₂h₄|c2h4|compound a|hydrocarbon a|a is|a and c",
+                  "is an alkane"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "B, C₄H₁₀, fits CₙH₂ₙ₊₂: alkane, butane",
+            "hint": "Classify and name hydrocarbon B.",
+            "any": [
+              [
+                "c₄h₁₀|c4h10|compound b|hydrocarbon b|b is|b and d",
+                "alkane|butane"
+              ],
+              [
+                "butane"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "c₄h₁₀|c4h10|compound b|hydrocarbon b|b is|b and d",
+                  "is an alkene"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "C, C₅H₁₀: alkene, pentene",
+            "hint": "Classify and name hydrocarbon C.",
+            "any": [
+              [
+                "c₅h₁₀|c5h10|compound c|hydrocarbon c|c is|a and c|and c are",
+                "alkene|pentene"
+              ],
+              [
+                "pentene"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "c₅h₁₀|c5h10|compound c|hydrocarbon c|c is|a and c|and c are",
+                  "is an alkane"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "D, C₆H₁₄: alkane (hexane)",
+            "hint": "Classify hydrocarbon D.",
+            "any": [
+              [
+                "c₆h₁₄|c6h14|compound d|hydrocarbon d|d is|b and d|and d are",
+                "alkane|hexane"
+              ],
+              [
+                "hexane"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "c₆h₁₄|c6h14|compound d|hydrocarbon d|d is|b and d|and d are",
+                  "is an alkene"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "alkenes contain a C=C double bond, alkanes only single bonds",
+            "hint": "Describe the structural difference.",
+            "any": [
+              [
+                "alkene*",
+                "double bond*|double covalent bond*|c=c|c c|carbon-carbon double|carbon carbon double|carbon to carbon double|double"
+              ]
+            ],
+            "reject": [
+              [
+                "alkanes have a double|alkanes contain a double|alkenes have only single"
+              ]
+            ]
+          },
+          {
+            "text": "alkenes are unsaturated, alkanes saturated",
+            "hint": "Use the words saturated and unsaturated.",
+            "any": [
+              [
+                "alkene*",
+                "unsaturated"
+              ],
+              [
+                "alkane*",
+                "saturated"
+              ]
+            ],
+            "reject": [
+              [
+                "alkenes are saturated|alkanes are unsaturated"
+              ]
+            ]
+          },
+          {
+            "text": "alkenes share the general formula CₙH₂ₙ",
+            "hint": "What formula do all alkenes share?",
+            "any": [
+              [
+                "same|share*|common|all",
+                "general formula|c h₂|cnh2n|cnh 2n|c nh2n"
+              ],
+              [
+                "alkene*",
+                "c h₂|cnh2n|cnh 2n|c nh2n"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "alkene*",
+                  "c h₂ ₂|cnh2n+2|cnh2n 2|2n+2|2n + 2"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "alkenes share the functional group C=C",
+            "hint": "What group do all alkenes share?",
+            "any": [
+              [
+                "same|share*|common|all",
+                "functional group"
+              ]
+            ]
+          },
+          {
+            "text": "each member differs by CH₂ (ethene and pentene differ by three CH₂ units)",
+            "hint": "How do neighbouring members differ?",
+            "any": [
+              [
+                "ch₂|ch2"
+              ]
+            ]
+          },
+          {
+            "text": "similar chemical reactions and a gradual trend in physical properties",
+            "hint": "What is similar, and what changes gradually, along the series?",
+            "any": [
+              [
+                "similar|same",
+                "chemical*|reaction*|react*"
+              ],
+              [
+                "gradual*|trend",
+                "physical|boiling|propert*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 8,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "A, C₂H₄, fits CₙH₂ₙ, so it is an alkene: ethene. B, C₄H₁₀, fits CₙH₂ₙ₊₂, so it is an alkane: butane. C, C₅H₁₀, fits CₙH₂ₙ, so it is an alkene: pentene. D, C₆H₁₄, fits CₙH₂ₙ₊₂, so it is an alkane: hexane. Alkenes contain a C=C double bond, whereas alkanes have only single bonds. So alkenes are unsaturated and alkanes are saturated, and alkenes have two fewer hydrogen atoms. The alkenes form a homologous series because they all share the general formula CₙH₂ₙ and the same functional group, C=C. Each member differs from the next by CH₂, so ethene and pentene differ by three CH₂ units. They have similar chemical reactions and a gradual trend in physical properties such as boiling point.",
+        "tests": [
+          {
+            "answer": "A is C2H4 which is ethene, an alkene. B is butane, an alkane. C is pentene, an alkene. D is hexane, an alkane. Alkenes have a C=C double bond so they are unsaturated. Alkenes all have the general formula CnH2n and the same functional group, and each one differs by CH2.",
+            "expect": 6
+          },
+          {
+            "answer": "A is ethene and C is pentene. B and D are alkanes. Alkenes have a double bond.",
+            "expect": 3
+          },
+          {
+            "answer": "A is an alkene.",
+            "expect": 1
+          },
+          {
+            "answer": "They are all hydrocarbons from crude oil.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-structure-of-alkenes-q26",
@@ -749,7 +1624,35 @@
       "markScheme": [
         "1 mark: butene"
       ],
-      "explanation": "But = 4 carbon atoms, -ene = alkene. Its formula is C₄H₈."
+      "explanation": "But = 4 carbon atoms, -ene = alkene. Its formula is C₄H₈.",
+      "rubric": {
+        "points": [
+          {
+            "text": "butene",
+            "hint": "Use the prefix for four carbons and the ending for an alkene.",
+            "any": [
+              [
+                "butene"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The alkene with 4 carbon atoms is butene.",
+        "tests": [
+          {
+            "answer": "Butene",
+            "expect": 1
+          },
+          {
+            "answer": "Butane",
+            "expect": 0
+          },
+          {
+            "answer": "Propene",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }
