@@ -21,7 +21,7 @@
 // any "reject" pattern found anywhere in the answer cancels that point (contradiction).
 
 const NEGATIONS = ["not", "no", "never", "cannot", "cant", "dont", "doesnt", "isnt", "arent", "wont", "wasnt", "werent", "didnt", "couldnt", "wouldnt", "shouldnt", "hasnt", "havent", "hadnt", "neither", "nor", "without", "unable", "none"];
-const LINKS = /\b(because|so|therefore|thus|hence|this means|which means|meaning|as a result|due to|leads? to|causes?|so that|resulting in|this is why)\b/;
+const LINKS = /\b(because|so|therefore|thus|hence|this means|which means|meaning|as a result|due to|leads? to|causes?|so that|resulting in|this is why|whereas|however|in contrast|compared with|compared to)\b/;
 
 export function normalise(text) {
   return String(text)
