@@ -510,7 +510,44 @@
       "markScheme": [
         "1 mark: Homo"
       ],
-      "explanation": "The first word of the binomial name is the genus; the second (sapiens) is the species."
+      "explanation": "The first word of the binomial name is the genus; the second (sapiens) is the species.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Homo",
+            "hint": "Look at which word of the binomial name is the genus.",
+            "any": [
+              [
+                "homo"
+              ]
+            ],
+            "reject": [
+              [
+                "sapiens is the genus|genus is sapiens|genus sapiens"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Homo",
+        "tests": [
+          {
+            "answer": "Homo",
+            "expect": 1
+          },
+          {
+            "answer": "The genus is Homo.",
+            "expect": 1
+          },
+          {
+            "answer": "sapiens",
+            "expect": 0
+          },
+          {
+            "answer": "Humans",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-classification-q15",
@@ -528,7 +565,70 @@
         "1 mark: genus (first)",
         "1 mark: species (second)"
       ],
-      "explanation": "Binomial names are always written genus first, then species."
+      "explanation": "Binomial names are always written genus first, then species.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Genus (first)",
+            "hint": "Name the group written as the first word.",
+            "any": [
+              [
+                "genus|genera"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "species",
+                  "genus"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Species (second)",
+            "hint": "Name the group written as the second word.",
+            "any": [
+              [
+                "species"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "species",
+                  "genus"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Genus first, then species.",
+        "tests": [
+          {
+            "answer": "Genus first, then species.",
+            "expect": 2
+          },
+          {
+            "answer": "genus and species",
+            "expect": 2
+          },
+          {
+            "answer": "Species then genus",
+            "expect": 0
+          },
+          {
+            "answer": "Kingdom and family",
+            "expect": 0
+          },
+          {
+            "answer": "Genus then family",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b6-classification-q16",
@@ -545,7 +645,44 @@
       "markScheme": [
         "1 mark: Eukaryota"
       ],
-      "explanation": "Plants and animals have cells with a nucleus, so they are eukaryotes."
+      "explanation": "Plants and animals have cells with a nucleus, so they are eukaryotes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Eukaryota",
+            "hint": "Name the domain of organisms whose cells have a nucleus.",
+            "any": [
+              [
+                "eukaryota|eukaryote*|eukarya|eukaryotic"
+              ]
+            ],
+            "reject": [
+              [
+                "prokaryot*|archaea|bacteria domain"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Eukaryota",
+        "tests": [
+          {
+            "answer": "Eukaryota",
+            "expect": 1
+          },
+          {
+            "answer": "the eukaryotes",
+            "expect": 1
+          },
+          {
+            "answer": "Prokaryotes",
+            "expect": 0
+          },
+          {
+            "answer": "Animalia",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-classification-q17",
@@ -560,7 +697,45 @@
       "markScheme": [
         "1 mark: kingdom, order, family, species"
       ],
-      "explanation": "In the full list (kingdom, phylum, class, order, family, genus, species), order comes before family."
+      "explanation": "In the full list (kingdom, phylum, class, order, family, genus, species), order comes before family.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Kingdom, order, family, species",
+            "hint": "Start with the biggest group and end with the smallest.",
+            "any": [
+              {
+                "terms": [
+                  "kingdom",
+                  "order",
+                  "family",
+                  "species"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Kingdom, order, family, species",
+        "tests": [
+          {
+            "answer": "Kingdom, order, family, species",
+            "expect": 1
+          },
+          {
+            "answer": "kingdom > order > family > species",
+            "expect": 1
+          },
+          {
+            "answer": "Kingdom, family, order, species",
+            "expect": 0
+          },
+          {
+            "answer": "Species, family, order, kingdom",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-classification-q18",
@@ -580,7 +755,72 @@
         "1 mark: common names vary between countries / languages, or one common name may be used for different species",
         "1 mark: binomial names are the same worldwide, so they avoid confusion / help scientists communicate"
       ],
-      "explanation": "For example, 'robin' means different birds in Britain and North America, but each has a unique binomial name."
+      "explanation": "For example, 'robin' means different birds in Britain and North America, but each has a unique binomial name.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Common names vary between countries / languages, or one common name is used for different species",
+            "hint": "Say what the problem is with common names.",
+            "any": [
+              [
+                "common name*|local name*|everyday name*",
+                "differ*|vary|varies|different|change*|many|more than one|several|confus*"
+              ],
+              [
+                "same common name|same name",
+                "different species|different organism*|different animal*|different bird*|different plant*"
+              ],
+              [
+                "different name*",
+                "different countr*|different language*|different place*|different region*|different area*|around the world"
+              ]
+            ]
+          },
+          {
+            "text": "Binomial names are the same worldwide, so they avoid confusion / help scientists communicate",
+            "hint": "Say what is special about a binomial name for scientists everywhere.",
+            "any": [
+              [
+                "binomial|scientific|latin|it|they|this|these|universal",
+                "same|one|single|unique|universal|international*|standard",
+                "world*|everyone|everybody|every country|all countr*|all language*|every language|everywhere|all scientist*|every scientist|international*|globe|global*|universal*|confus*|communicat*"
+              ],
+              [
+                "binomial|scientific|latin|universal",
+                "avoid*|prevent*|stop*|reduce*|no",
+                "confus*"
+              ],
+              [
+                "binomial|scientific|latin|universal",
+                "communicat*|understand*|share|identify|know exactly|know which"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Common names vary between countries and languages, and the same common name can be used for different species. A binomial name is the same all over the world, so it avoids confusion and helps scientists communicate.",
+        "tests": [
+          {
+            "answer": "Common names vary between countries and languages, and the same common name can be used for different species. A binomial name is the same all over the world, so it avoids confusion and helps scientists communicate.",
+            "expect": 2
+          },
+          {
+            "answer": "Different countries have different names for the same animal.",
+            "expect": 1
+          },
+          {
+            "answer": "Binomial names are the same in every language so scientists understand each other.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is easier.",
+            "expect": 0
+          },
+          {
+            "answer": "Binomial names sound more scientific.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-classification-q19",
@@ -599,7 +839,62 @@
         "1 mark: primitive bacteria",
         "1 mark: usually living in extreme environments (e.g. hot springs, very salty water)"
       ],
-      "explanation": "Archaea look like bacteria but chemical analysis shows they are very different."
+      "explanation": "Archaea look like bacteria but chemical analysis shows they are very different.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Primitive bacteria",
+            "hint": "Say what type of organism archaea are.",
+            "any": [
+              [
+                "primitive|ancient|early|simple",
+                "bacteri*|prokaryot*|organism*|cell*|microorganism*"
+              ],
+              [
+                "prokaryot*|single celled|unicellular",
+                "no nucleus|without a nucleus|lack a nucleus|bacteri*"
+              ]
+            ],
+            "reject": [
+              [
+                "true bacteria are archaea|archaea are eukaryot*|archaea have a nucleus|they have a nucleus"
+              ]
+            ]
+          },
+          {
+            "text": "Usually living in extreme environments (e.g. hot springs, very salty water)",
+            "hint": "Say where these organisms are usually found.",
+            "any": [
+              [
+                "extreme|harsh|hostile|hot spring*|volcanic|thermal vent*|hydrothermal|very salty|salt lake*|high salt|very hot|very acidic|boiling|geyser*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Archaea are primitive bacteria that usually live in extreme environments, such as hot springs or very salty water.",
+        "tests": [
+          {
+            "answer": "Archaea are primitive bacteria that usually live in extreme environments, such as hot springs or very salty water.",
+            "expect": 2
+          },
+          {
+            "answer": "They live in hot springs.",
+            "expect": 1
+          },
+          {
+            "answer": "They are primitive bacteria.",
+            "expect": 1
+          },
+          {
+            "answer": "They are small organisms.",
+            "expect": 0
+          },
+          {
+            "answer": "They are eukaryotes like plants.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-classification-q20",
@@ -621,7 +916,49 @@
         "1 mark: they show how scientists believe organisms are related (common ancestors)",
         "1 mark: they use current classification data for living organisms and fossil data for extinct organisms"
       ],
-      "explanation": "Both types of data are needed: living organisms can be studied directly, extinct ones only from fossils."
+      "explanation": "Both types of data are needed: living organisms can be studied directly, extinct ones only from fossils.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Shows how scientists believe organisms are related (common ancestors)",
+            "hint": "Say what the branches of the tree tell you about the organisms.",
+            "any": [
+              [
+                "related|relationship*|common ancestor*|shared ancestor*|ancestry|evolved from|descended from|ancestor*"
+              ]
+            ]
+          },
+          {
+            "text": "Uses current classification data for living organisms and fossil data for extinct organisms",
+            "hint": "Name the two kinds of evidence used.",
+            "any": [
+              [
+                "classification|living organism*|living species|dna|genetic|anatomy|structur*|characteristic*",
+                "fossil*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "An evolutionary tree shows how scientists believe organisms are related to each other and which common ancestors they share. It is built using current classification data for living organisms and fossil data for extinct organisms.",
+        "tests": [
+          {
+            "answer": "An evolutionary tree shows how scientists believe organisms are related to each other and which common ancestors they share. It is built using current classification data for living organisms and fossil data for extinct organisms.",
+            "expect": 2
+          },
+          {
+            "answer": "It shows how closely related the organisms are.",
+            "expect": 1
+          },
+          {
+            "answer": "Fossil data and classification data.",
+            "expect": 1
+          },
+          {
+            "answer": "It shows the animals and when they lived.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-classification-q21",
@@ -657,7 +994,72 @@
         "1 mark: they are closely related / share many characteristics",
         "1 mark: they share a recent common ancestor / they are also in the same family, order, class, phylum and kingdom"
       ],
-      "explanation": "Both names start with Carabus, so they are in the same genus. Genus is the smallest group above species, so sharing a genus means a close relationship and a recent common ancestor."
+      "explanation": "Both names start with Carabus, so they are in the same genus. Genus is the smallest group above species, so sharing a genus means a close relationship and a recent common ancestor.",
+      "rubric": {
+        "points": [
+          {
+            "text": "They are closely related / share many characteristics",
+            "hint": "Say how closely related the beetles are.",
+            "any": [
+              [
+                "closely|close|very|highly",
+                "related|relative*"
+              ],
+              [
+                "share|have|similar",
+                "many|lots of|most|a lot of",
+                "characteristic*|feature*|trait*|similar*"
+              ],
+              [
+                "same genus|both carabus|both in carabus|genus carabus"
+              ]
+            ],
+            "reject": [
+              [
+                "not closely related|distantly related|not related"
+              ]
+            ]
+          },
+          {
+            "text": "They share a recent common ancestor / are also in the same family, order, class, phylum and kingdom",
+            "hint": "Say what sharing this group means for their ancestry or their other groups.",
+            "any": [
+              [
+                "recent|close",
+                "common ancestor*|shared ancestor*|same ancestor*|ancestor"
+              ],
+              [
+                "same",
+                "family|order|class|phylum|kingdom"
+              ],
+              [
+                "share|in",
+                "family|order|class|phylum|kingdom",
+                "too|also|as well|all the|same"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Both beetles are in the genus Carabus, so they are closely related and share many characteristics. They share a recent common ancestor and are also in the same family, order, class, phylum and kingdom.",
+        "tests": [
+          {
+            "answer": "Both beetles are in the genus Carabus, so they are closely related and share many characteristics. They share a recent common ancestor and are also in the same family, order, class, phylum and kingdom.",
+            "expect": 2
+          },
+          {
+            "answer": "They are in the same genus so they are closely related.",
+            "expect": 1
+          },
+          {
+            "answer": "They are both beetles.",
+            "expect": 0
+          },
+          {
+            "answer": "They are not closely related because they are different species.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-classification-q22",
@@ -677,7 +1079,53 @@
         "1 mark: microscopes revealed internal structures (e.g. of cells: whether they have a nucleus)",
         "1 mark: so organisms could be grouped using this new evidence and new models of classification were proposed (e.g. prokaryotes separated from eukaryotes)"
       ],
-      "explanation": "Linnaeus could only use features visible to the eye or simple lenses. Electron microscopes showed differences in cell structure that led to new groups."
+      "explanation": "Linnaeus could only use features visible to the eye or simple lenses. Electron microscopes showed differences in cell structure that led to new groups.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Microscopes revealed internal structures (e.g. of cells: whether they have a nucleus)",
+            "hint": "Say what scientists could now see inside organisms.",
+            "any": [
+              [
+                "internal|inside|cell|cellular|nucle*|organelle*|sub cellular|subcellular|ultrastructure|tiny|detail*",
+                "see|seen|saw|show*|reveal*|observ*|visible|discover*|look*|view*|study"
+              ]
+            ]
+          },
+          {
+            "text": "So organisms could be grouped using this new evidence and new models of classification were proposed (e.g. prokaryotes separated from eukaryotes)",
+            "hint": "Say what happened to the classification system as a result.",
+            "any": [
+              [
+                "new|change*|five kingdom*|reclassif*|regroup*|different|more|updated|improved",
+                "classif*|group*|kingdom*|model*|system*|categor*"
+              ],
+              [
+                "prokaryot*",
+                "eukaryot*"
+              ],
+              [
+                "reclassif*|regroup*|moved|re grouped"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Better microscopes allowed scientists to see internal structures, such as whether cells have a nucleus. Organisms could then be grouped using this new evidence, so new models of classification were proposed, for example separating prokaryotes from eukaryotes.",
+        "tests": [
+          {
+            "answer": "Better microscopes allowed scientists to see internal structures, such as whether cells have a nucleus. Organisms could then be grouped using this new evidence, so new models of classification were proposed, for example separating prokaryotes from eukaryotes.",
+            "expect": 2
+          },
+          {
+            "answer": "Scientists could see inside cells.",
+            "expect": 1
+          },
+          {
+            "answer": "Microscopes made classification better.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-classification-q23",
@@ -701,7 +1149,80 @@
         "1 mark: this showed that archaea are chemically very different from true bacteria",
         "1 mark: so they are not closely related and belong in a separate domain, despite looking similar"
       ],
-      "explanation": "Appearance can be misleading. Chemical evidence showed that archaea are a distinct group, which led to the three-domain system."
+      "explanation": "Appearance can be misleading. Chemical evidence showed that archaea are a distinct group, which led to the three-domain system.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Woese used chemical analysis",
+            "hint": "Name the type of evidence Woese used instead of appearance.",
+            "any": [
+              [
+                "chemical|chemistry|biochemi*|molecular|rna|dna|genetic|gene*",
+                "analys*|evidence|test*|stud*|data|sequenc*|investigat*|compar*|look*|show*|found|find*"
+              ],
+              [
+                "chemical analys*|biochemical analys*|biochemistry"
+              ]
+            ]
+          },
+          {
+            "text": "This showed that archaea are chemically very different from true bacteria",
+            "hint": "Say what the evidence showed about the two groups.",
+            "any": [
+              [
+                "archaea|they|these",
+                "very different|different|differ*|distinct",
+                "chemical*|biochemical*|molecul*|rna|dna|genetic*|gene*|make up|composition|made of|inside|bacteri*"
+              ]
+            ],
+            "reject": [
+              [
+                "archaea are bacteria|archaea are true bacteria|chemically the same|chemically similar"
+              ]
+            ]
+          },
+          {
+            "text": "So they are not closely related and belong in a separate domain, despite looking similar",
+            "hint": "Say what this means for how related they are.",
+            "any": [
+              [
+                "not closely related|not related|distantly related|not as closely related|less closely related|not that closely related|not very closely related|distant relative*"
+              ],
+              [
+                "separate|different|own|new|third",
+                "domain*|group*"
+              ],
+              [
+                "appear*|look*|similar|structure",
+                "mislead*|deceiv*|doesnt mean|does not mean|isnt reliable|not reliable"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Woese used chemical analysis of the organisms. This showed that archaea are chemically very different from true bacteria. So they are not closely related and belong in a separate domain, even though they look similar.",
+        "tests": [
+          {
+            "answer": "Woese used chemical analysis of the organisms. This showed that archaea are chemically very different from true bacteria. So they are not closely related and belong in a separate domain, even though they look similar.",
+            "expect": 3
+          },
+          {
+            "answer": "He did chemical analysis and found they were different, so he put them in a separate domain.",
+            "expect": 3
+          },
+          {
+            "answer": "Chemical analysis showed archaea are different.",
+            "expect": 2
+          },
+          {
+            "answer": "They live in different places.",
+            "expect": 0
+          },
+          {
+            "answer": "He used a better microscope.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-classification-q24",
@@ -743,7 +1264,58 @@
         "1 mark: grey wolf and coyote",
         "1 mark: they are in the same genus (Canis), a smaller group than the family that all three share"
       ],
-      "explanation": "All three share a family, but only the wolf and coyote share a genus. The smaller the shared group, the closer the relationship."
+      "explanation": "All three share a family, but only the wolf and coyote share a genus. The smaller the shared group, the closer the relationship.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Grey wolf and coyote",
+            "hint": "Pick the two animals that share the most groups.",
+            "any": [
+              [
+                "wolf|wolves",
+                "coyote*"
+              ]
+            ],
+            "reject": [
+              [
+                "fox|foxes"
+              ]
+            ]
+          },
+          {
+            "text": "They are in the same genus (Canis), a smaller group than the family that all three share",
+            "hint": "Name the group they share that the third animal is not in.",
+            "any": [
+              [
+                "same|share*|both|both in|both are",
+                "genus|canis"
+              ],
+              [
+                "genus canis"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The grey wolf and the coyote, because they are in the same genus, Canis, which is a smaller group than the family that all three share.",
+        "tests": [
+          {
+            "answer": "The grey wolf and the coyote, because they are in the same genus, Canis, which is a smaller group than the family that all three share.",
+            "expect": 2
+          },
+          {
+            "answer": "Grey wolf and coyote.",
+            "expect": 1
+          },
+          {
+            "answer": "Wolf and fox because they are in the same genus.",
+            "expect": 1
+          },
+          {
+            "answer": "They are all dogs.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-classification-q25",
@@ -762,7 +1334,74 @@
         "1 mark: the genus should start with a capital letter (Panthera)",
         "1 mark: the species should start with a lower-case letter (tigris)"
       ],
-      "explanation": "The correct name is Panthera tigris, written in italics or underlined when handwritten."
+      "explanation": "The correct name is Panthera tigris, written in italics or underlined when handwritten.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The genus should start with a capital letter (Panthera)",
+            "hint": "Look at how the first word should begin.",
+            "any": [
+              {
+                "terms": [
+                  "genus|panthera|first word|first name|first part|first letter",
+                  "capital|upper case|uppercase|upper-case|big letter|capitalised|capitalized|capitalise*|capitalize*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "genus should be lower|genus should be in lower|genus should have a lower|genus should start with a lower|genus is lower|genus in lower|genus lower|panthera should be lower|panthera should have a lower|panthera lower"
+              ]
+            ]
+          },
+          {
+            "text": "The species should start with a lower-case letter (tigris)",
+            "hint": "Look at how the second word should begin.",
+            "any": [
+              {
+                "terms": [
+                  "species|tigris|second word|second name|second part",
+                  "lower case|lowercase|lower-case|small letter"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "species|tigris|second word|second name|second part",
+                  "should not|shouldnt|not|no",
+                  "capital|upper case|uppercase|upper-case|big letter|capitalised|capitalized|capitalise*|capitalize*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "species should have a capital|species should be capital|species should start with a capital|species should be upper|species needs a capital|species capital|tigris should have a capital|tigris should be capital|tigris needs a capital"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The genus, Panthera, should start with a capital letter. The species, tigris, should start with a lower-case letter.",
+        "tests": [
+          {
+            "answer": "The genus, Panthera, should start with a capital letter. The species, tigris, should start with a lower-case letter.",
+            "expect": 2
+          },
+          {
+            "answer": "Panthera needs a capital P.",
+            "expect": 1
+          },
+          {
+            "answer": "The genus should be lower case and the species should have a capital.",
+            "expect": 0
+          },
+          {
+            "answer": "It is spelt wrong.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-classification-q26",
@@ -776,7 +1415,141 @@
         "Level 2 (3 to 4 marks): the hierarchy described accurately in order and the binomial system explained with an example.",
         "Level 1 (1 to 2 marks): some groups named or the binomial system mentioned, with little detail."
       ],
-      "explanation": "Cover both parts: the seven groups in order, and binomial naming with a correctly written example."
+      "explanation": "Cover both parts: the seven groups in order, and binomial naming with a correctly written example.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Developed by Carl Linnaeus, classifying organisms into groups based on their structure and characteristics",
+            "hint": "Say what the groups are based on.",
+            "any": [
+              [
+                "structure*|characteristic*|feature*|appearance|anatom*|observ*|look like|physical|body",
+                "group*|classif*|sort*|put|place*|based"
+              ]
+            ]
+          },
+          {
+            "text": "Groups in order: kingdom, phylum, class, order, family, genus, species",
+            "hint": "List all the groups from largest to smallest.",
+            "any": [
+              {
+                "terms": [
+                  "kingdom",
+                  "phylum|phyla",
+                  "class",
+                  "order",
+                  "family",
+                  "genus",
+                  "species"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Each group contains smaller groups",
+            "hint": "Say how the groups fit together.",
+            "any": [
+              [
+                "group*|kingdom*|each",
+                "contain*|divided|split|made up of|includes|within|inside|hierarch*|sub group*|subgroup*|smaller group*|smaller and smaller"
+              ]
+            ]
+          },
+          {
+            "text": "Organisms in smaller shared groups have more features in common",
+            "hint": "Say what sharing a small group tells you about organisms.",
+            "any": [
+              [
+                "smaller|lower|further down|same genus|same species|closer",
+                "more|most|many",
+                "common|similar*|shared|share|related|same feature*|same characteristic*"
+              ],
+              [
+                "more|most",
+                "closely related|similar|in common|features in common",
+                "smaller|lower|further down"
+              ]
+            ]
+          },
+          {
+            "text": "Binomial system of naming using genus and species",
+            "hint": "Say which two groups make up an organism's name.",
+            "any": [
+              [
+                "binomial|two part|two word*|two name*|name*|named",
+                "genus",
+                "species"
+              ]
+            ]
+          },
+          {
+            "text": "Genus has a capital letter, species lower case; written in italics / underlined",
+            "hint": "Say how a binomial name is written.",
+            "any": [
+              [
+                "genus|first",
+                "capital|upper case|uppercase|upper-case|big letter|capitalised|capitalized|capitalise*|capitalize*"
+              ],
+              [
+                "species|second",
+                "lower case|lowercase|lower-case|small letter"
+              ],
+              [
+                "italic*|underline*"
+              ]
+            ]
+          },
+          {
+            "text": "Example such as Homo sapiens or Panthera leo",
+            "hint": "Give a correctly written example.",
+            "any": [
+              [
+                "homo sapiens|panthera leo|panthera tigris|canis lupus|felis catus|canis familiaris|quercus robur|bellis perennis|escherichia coli|e coli|panthera pardus|ursus maritimus|carabus|vulpes vulpes"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The Linnaean system was developed by Carl Linnaeus. He classified organisms into groups based on their structure and characteristics. The groups, from largest to smallest, are kingdom, phylum, class, order, family, genus and species. Each group contains smaller groups, and organisms that share smaller groups have more features in common, so they are more closely related. Organisms are named using the binomial system, which uses the genus and the species. The genus has a capital letter and the species is lower case, and the name is written in italics or underlined, for example Homo sapiens.",
+        "tests": [
+          {
+            "answer": "The Linnaean system was developed by Carl Linnaeus. He classified organisms into groups based on their structure and characteristics. The groups, from largest to smallest, are kingdom, phylum, class, order, family, genus and species. Each group contains smaller groups, and organisms that share smaller groups have more features in common, so they are more closely related. Organisms are named using the binomial system, which uses the genus and the species. The genus has a capital letter and the species is lower case, and the name is written in italics or underlined, for example Homo sapiens.",
+            "expect": 4
+          },
+          {
+            "answer": "The groups are kingdom, phylum, class, order, family, genus and species. Organisms get a binomial name made of the genus and species.",
+            "expect": 2
+          },
+          {
+            "answer": "Linnaeus put animals into groups.",
+            "expect": 0
+          },
+          {
+            "answer": "Kingdom, phylum, class, order, family, genus, species.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b6-classification-q27",
@@ -791,7 +1564,160 @@
         "Level 2 (3 to 4 marks): describes changes with some explanation of why, or describes the three-domain system with limited explanation.",
         "Level 1 (1 to 2 marks): simple statements about Linnaeus or the three domains, with little explanation."
       ],
-      "explanation": "Link each change to the evidence that caused it: microscopes revealed internal structures, and chemical analysis led to the three domains. Give the three domains with their descriptions."
+      "explanation": "Link each change to the evidence that caused it: microscopes revealed internal structures, and chemical analysis led to the three domains. Give the three domains with their descriptions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Linnaeus classified organisms by structure and characteristics, in a hierarchy (kingdom to species) with binomial naming",
+            "hint": "Describe what Linnaeus based his groups on.",
+            "any": [
+              [
+                "linnaeus|linnaean|originally|first|at first|traditional*",
+                "structure*|characteristic*|feature*|appearance|anatom*|observ*|could see|look*|visible"
+              ],
+              [
+                "kingdom",
+                "phylum|class|order|family|genus",
+                "species"
+              ]
+            ]
+          },
+          {
+            "text": "As microscopes improved, internal structures (e.g. cell structure, presence of a nucleus) could be seen",
+            "hint": "Say what better microscopes revealed.",
+            "any": [
+              [
+                "microscope*",
+                "internal|inside|cell*|nucle*|organelle*|structure*|detail*"
+              ]
+            ]
+          },
+          {
+            "text": "Organisms were reclassified, e.g. into five kingdoms (animals, plants, fungi, protists, prokaryotes)",
+            "hint": "Say how the groups changed after this new evidence.",
+            "any": [
+              [
+                "five kingdom*|5 kingdom*"
+              ],
+              [
+                "reclassif*|regroup*|new kingdom*|new group*|new model*|new system*|changed the group*"
+              ],
+              [
+                "prokaryot*",
+                "eukaryot*",
+                "separat*|split|different|apart|group*"
+              ]
+            ]
+          },
+          {
+            "text": "Chemical analysis showed that some organisms that look alike are very different",
+            "hint": "Say what new type of evidence was used and what it showed.",
+            "any": [
+              [
+                "chemical|biochemi*|molecular|dna|rna|genetic",
+                "analys*|evidence|process*|test*|data|sequenc*|show*|found"
+              ]
+            ]
+          },
+          {
+            "text": "Carl Woese developed the three-domain system",
+            "hint": "Name the newer system and who proposed it.",
+            "any": [
+              [
+                "woese|three domain*|3 domain*"
+              ]
+            ]
+          },
+          {
+            "text": "Archaea (primitive bacteria usually in extreme environments), bacteria (true bacteria), eukaryota (protists, fungi, plants, animals)",
+            "hint": "Name the three domains and what is in each.",
+            "any": [
+              [
+                "archaea",
+                "bacteria",
+                "eukaryot*|eukarya"
+              ]
+            ]
+          },
+          {
+            "text": "Domain is a level above kingdom",
+            "hint": "Say where the new level sits in the hierarchy.",
+            "any": [
+              [
+                "domain*",
+                "above|higher|bigger|larger|before|over",
+                "kingdom*"
+              ]
+            ]
+          },
+          {
+            "text": "Evolutionary trees use classification data and fossil data; classification now reflects evolutionary relationships more accurately",
+            "hint": "Say what modern classification shows about organisms.",
+            "any": [
+              [
+                "evolution*|related|relationship*|ancestor*|ancestry"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              4,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              2,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Linnaeus classified organisms by their structure and characteristics, which he could see, into a hierarchy of kingdom, phylum, class, order, family, genus and species, and gave each a binomial name. As microscopes improved, scientists could see internal structures such as cells and whether they have a nucleus. This new evidence meant organisms were reclassified, for example into five kingdoms, with prokaryotes separated from eukaryotes. Later, understanding of biochemical processes improved, and chemical analysis showed that some organisms that look alike are very different. As a result, Carl Woese developed the three-domain system. The three domains are archaea, which are primitive bacteria usually living in extreme environments, bacteria, which are true bacteria, and eukaryota, which includes protists, fungi, plants and animals. The domain is a new level above kingdom. Evolutionary trees now combine classification data and fossil data, so classification reflects evolutionary relationships more accurately.",
+        "tests": [
+          {
+            "answer": "Linnaeus classified organisms by their structure and characteristics, which he could see, into a hierarchy of kingdom, phylum, class, order, family, genus and species, and gave each a binomial name. As microscopes improved, scientists could see internal structures such as cells and whether they have a nucleus. This new evidence meant organisms were reclassified, for example into five kingdoms, with prokaryotes separated from eukaryotes. Later, understanding of biochemical processes improved, and chemical analysis showed that some organisms that look alike are very different. As a result, Carl Woese developed the three-domain system. The three domains are archaea, which are primitive bacteria usually living in extreme environments, bacteria, which are true bacteria, and eukaryota, which includes protists, fungi, plants and animals. The domain is a new level above kingdom. Evolutionary trees now combine classification data and fossil data, so classification reflects evolutionary relationships more accurately.",
+            "expect": 6
+          },
+          {
+            "answer": "Linnaeus grouped organisms by their characteristics. Later chemical analysis was used, so Woese made the three domain system with archaea, bacteria and eukaryota.",
+            "expect": 4
+          },
+          {
+            "answer": "Linnaeus grouped organisms by their characteristics. Woese made the three domain system.",
+            "expect": 2
+          },
+          {
+            "answer": "Classification has changed a lot over time because scientists learnt more.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-classification-q28",
@@ -805,7 +1731,110 @@
         "Level 2 (3 to 4 marks): at least one similarity and two differences, clearly compared.",
         "Level 1 (1 to 2 marks): facts about one or both systems with little direct comparison."
       ],
-      "explanation": "A compare question needs points about both systems side by side. The key difference is the type of evidence: structure and characteristics against chemical analysis."
+      "explanation": "A compare question needs points about both systems side by side. The key difference is the type of evidence: structure and characteristics against chemical analysis.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Similarity: both sort organisms into groups based on shared features / both use a hierarchy",
+            "hint": "Give a way the two systems are alike.",
+            "any": [
+              [
+                "both|similar*|same|alike|also",
+                "group*|hierarch*|classif*|sort*|levels|ranks|shared feature*|binomial|species"
+              ]
+            ]
+          },
+          {
+            "text": "Similarity: species and binomial names are still used within the three-domain system",
+            "hint": "Say what part of the old system is still used.",
+            "any": [
+              [
+                "binomial|genus and species|species|kingdom*",
+                "still|both|also|same|kept|within|in both"
+              ]
+            ]
+          },
+          {
+            "text": "Linnaean system developed by Linnaeus, three-domain system by Carl Woese",
+            "hint": "Name who developed each system.",
+            "any": [
+              [
+                "linnaeus",
+                "woese"
+              ]
+            ]
+          },
+          {
+            "text": "Linnaean based on structure and characteristics; three-domain based on chemical analysis",
+            "hint": "Compare the evidence each system is based on.",
+            "any": [
+              [
+                "structure*|characteristic*|feature*|appearance|anatom*|observ*|look*|visible|see",
+                "chemical|biochemi*|molecular|dna|rna|genetic"
+              ]
+            ]
+          },
+          {
+            "text": "Three-domain system adds a level above kingdom",
+            "hint": "Say where the new level sits.",
+            "any": [
+              [
+                "domain*",
+                "above|higher|bigger|larger|before|over|extra|new|added|another",
+                "kingdom*|level|rank|group"
+              ]
+            ]
+          },
+          {
+            "text": "Three-domain system separates archaea from true bacteria (domains: archaea, bacteria, eukaryota)",
+            "hint": "Say which organisms the newer system splits apart.",
+            "any": [
+              [
+                "archaea",
+                "bacteria"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Both systems sort organisms into groups based on shared features, and both use a hierarchy. Species and binomial names are still used within the three-domain system. The Linnaean system was developed by Linnaeus, whereas the three-domain system was developed by Carl Woese. The Linnaean system is based on structure and characteristics that can be observed, whereas the three-domain system is based on evidence from chemical analysis. The three-domain system adds a new level, the domain, above kingdom. It separates archaea from true bacteria because chemical analysis showed they are very different, so the three domains are archaea, bacteria and eukaryota.",
+        "tests": [
+          {
+            "answer": "Both systems sort organisms into groups based on shared features, and both use a hierarchy. Species and binomial names are still used within the three-domain system. The Linnaean system was developed by Linnaeus, whereas the three-domain system was developed by Carl Woese. The Linnaean system is based on structure and characteristics that can be observed, whereas the three-domain system is based on evidence from chemical analysis. The three-domain system adds a new level, the domain, above kingdom. It separates archaea from true bacteria because chemical analysis showed they are very different, so the three domains are archaea, bacteria and eukaryota.",
+            "expect": 4
+          },
+          {
+            "answer": "Linnaeus made one and Woese made the other. The three domain system splits archaea and bacteria.",
+            "expect": 2
+          },
+          {
+            "answer": "They are different systems for naming animals.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

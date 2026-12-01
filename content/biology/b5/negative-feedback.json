@@ -450,7 +450,70 @@
         "1 mark: thyroxine",
         "1 mark: stimulates the basal metabolic rate / important in growth and development"
       ],
-      "explanation": "Thyroxine has two roles named in the specification: basal metabolic rate, and growth and development."
+      "explanation": "Thyroxine has two roles named in the specification: basal metabolic rate, and growth and development.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Thyroxine",
+            "hint": "Name the hormone made by the thyroid gland.",
+            "any": [
+              [
+                "thyroxine|thyroxin|t4"
+              ]
+            ],
+            "reject": [
+              [
+                "thyroid stimulating hormone|tsh"
+              ]
+            ]
+          },
+          {
+            "text": "Stimulates the basal metabolic rate / important in growth and development",
+            "hint": "Give one job this hormone does in the body.",
+            "any": [
+              [
+                "basal metabolic rate"
+              ],
+              [
+                "metabol*",
+                "stimulat*|increas*|control*|regulat*|rais*|speed*|sets|affect*|determin*|boost*"
+              ],
+              [
+                "growth|development|develop*"
+              ]
+            ],
+            "reject": [
+              [
+                "blood glucose|blood sugar|glucose level*",
+                "control*|regulat*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Thyroxine. It stimulates the basal metabolic rate (it is also important for growth and development).",
+        "tests": [
+          {
+            "answer": "Thyroxine. It stimulates the basal metabolic rate (it is also important for growth and development).",
+            "expect": 2
+          },
+          {
+            "answer": "Thyroxine, which controls growth and development.",
+            "expect": 2
+          },
+          {
+            "answer": "Thyroxine.",
+            "expect": 1
+          },
+          {
+            "answer": "Insulin. It controls blood glucose.",
+            "expect": 0
+          },
+          {
+            "answer": "TSH. It controls metabolism.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b5-negative-feedback-q14",
@@ -469,7 +532,65 @@
         "1 mark: increases heart rate",
         "1 mark: boosts delivery of oxygen and glucose to the brain and muscles"
       ],
-      "explanation": "Both effects prepare the body for fight or flight. Increased breathing rate is also accepted by many markers, but the two specification points are safest."
+      "explanation": "Both effects prepare the body for fight or flight. Increased breathing rate is also accepted by many markers, but the two specification points are safest.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Increases heart rate",
+            "hint": "Say what adrenaline does to the heart.",
+            "any": [
+              [
+                "heart rate|heartbeat|heart beat|pulse|heart rates",
+                "increas*|rais*|rise*|rises|faster|higher|more|speed up|speeds up|speedes up|speeded up|speeding up|speede up|speedd up|quicker|greater|go up|goes up|went up|gone up"
+              ]
+            ],
+            "reject": [
+              [
+                "heart rate|heartbeat|heart beat|pulse|heart rates",
+                "decreas*|lower*|slow*|reduc*"
+              ]
+            ]
+          },
+          {
+            "text": "Boosts delivery of oxygen and glucose to the brain and muscles",
+            "hint": "Say what extra is delivered, and where to.",
+            "any": [
+              [
+                "more|increas*|boost*|deliver*|supply|supplies|extra|greater|faster",
+                "oxygen|glucose|sugar",
+                "muscle*|brain"
+              ],
+              [
+                "oxygen|glucose|sugar",
+                "to the muscle*|to muscle*|to the brain|to brain"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Adrenaline increases heart rate. It also boosts the delivery of oxygen and glucose to the brain and muscles.",
+        "tests": [
+          {
+            "answer": "Adrenaline increases heart rate. It also boosts the delivery of oxygen and glucose to the brain and muscles.",
+            "expect": 2
+          },
+          {
+            "answer": "It makes your heart beat faster.",
+            "expect": 1
+          },
+          {
+            "answer": "More oxygen and glucose get to the muscles, and the heart rate increases.",
+            "expect": 2
+          },
+          {
+            "answer": "It makes you scared and gives you energy.",
+            "expect": 0
+          },
+          {
+            "answer": "It slows heart rate.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-negative-feedback-q15",
@@ -488,7 +609,77 @@
         "1 mark: increases heart rate so more oxygen and glucose are delivered to the muscles (and brain)",
         "1 mark: so more respiration releases more energy for muscle contraction / ready to run away or fight"
       ],
-      "explanation": "Fight or flight requires rapid, strong muscle action. Adrenaline increases the supply of the reactants for respiration."
+      "explanation": "Fight or flight requires rapid, strong muscle action. Adrenaline increases the supply of the reactants for respiration.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Increases heart rate so more oxygen and glucose are delivered to the muscles (and brain)",
+            "hint": "What extra does adrenaline get to the muscles?",
+            "any": [
+              [
+                "more|increas*|boost*|deliver*|supply|supplies|extra|greater|faster",
+                "oxygen|glucose|sugar",
+                "muscle*|brain"
+              ],
+              [
+                "oxygen|glucose|sugar",
+                "to the muscle*|to muscle*|to the brain|to brain"
+              ]
+            ]
+          },
+          {
+            "text": "So more respiration releases more energy for muscle contraction / ready to run away or fight",
+            "hint": "What do the muscles do with these substances, and what is it for?",
+            "any": [
+              [
+                "respir*",
+                "energy|contract*|faster|more|increas*"
+              ],
+              [
+                "energy",
+                "release*|transfer*",
+                "muscle*|contract*|run*|fight*"
+              ],
+              [
+                "energy",
+                "contract*|movement|move"
+              ]
+            ],
+            "reject": [
+              [
+                "make energy|makes energy|makees energy|makeed energy|makeing energy|makee energy|maked energy|making energy|made energy|produc energy|producs energy|produces energy|produced energy|producing energy|produce energy|producd energy|creat energy|creats energy|creates energy|created energy|creating energy|create energy|creatd energy|make more energy|makes more energy|makees more energy|makeed more energy|makeing more energy|makee more energy|maked more energy|making more energy|produc more energy|producs more energy|produces more energy|produced more energy|producing more energy|produce more energy|producd more energy|creat more energy|creats more energy|creates more energy|created more energy|creating more energy|create more energy|creatd more energy|energy is made|energy is produced|energy is created"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Adrenaline increases heart rate, so more oxygen and glucose are delivered to the muscles and brain. This means more respiration in the muscle cells, releasing more energy for muscle contraction, so the body is ready to fight or run away.",
+        "tests": [
+          {
+            "answer": "Adrenaline increases heart rate, so more oxygen and glucose are delivered to the muscles and brain. This means more respiration in the muscle cells, releasing more energy for muscle contraction, so the body is ready to fight or run away.",
+            "expect": 2
+          },
+          {
+            "answer": "More oxygen and glucose go to the muscles.",
+            "expect": 1
+          },
+          {
+            "answer": "It increases heart rate so more oxygen and glucose reach the muscles, so the muscles can respire faster and release more energy to contract.",
+            "expect": 2
+          },
+          {
+            "answer": "It gets you ready to fight or run away.",
+            "expect": 0
+          },
+          {
+            "answer": "It gives you more energy.",
+            "expect": 0
+          },
+          {
+            "answer": "More oxygen and glucose go to the muscles so respiration produces more energy.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b5-negative-feedback-q16",
@@ -512,7 +703,141 @@
         "1 mark: when thyroxine is high, TSH release is inhibited, so less thyroxine is released",
         "1 mark: when thyroxine is low, more TSH is released, so more thyroxine is released"
       ],
-      "explanation": "Describe both directions of change to show how negative feedback returns the level to normal."
+      "explanation": "Describe both directions of change to show how negative feedback returns the level to normal.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The pituitary gland releases TSH, which stimulates the thyroid to release thyroxine",
+            "hint": "Which gland releases which hormone to start the thyroid working?",
+            "any": [
+              [
+                "pituitary",
+                "tsh|thyroid stimulating hormone|thyroid-stimulating hormone",
+                "thyroid gland|thyroid to|thyroid releas*|the thyroid|stimulat*"
+              ],
+              {
+                "terms": [
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone",
+                  "stimulat*|trigger*|caus*|make*|makes|tell*|tells|act on|acts on|actes on|acted on|acting on|acte on|actd on|signal*",
+                  "thyroid gland*|the thyroid|thyroid to|thyroid releas*|thyroid produc*|thyroid mak*|thyroid secret*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "When thyroxine is high, TSH release is inhibited, so less thyroxine is released",
+            "hint": "What happens to TSH when the thyroxine level rises?",
+            "any": [
+              {
+                "terms": [
+                  "thyroxine",
+                  "high|higher|rise*|rises|risen|increas*|too much|above normal|above|goes up|too high",
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone",
+                  "inhibit*|reduc*|decreas*|lower*|less|stop*|block*|switch off|switchs off|switches off|switched off|switching off|switche off|switchd off|turn off|turns off|turnes off|turned off|turning off|turne off|turnd off|prevent*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "thyroxine",
+                  "high|higher|rise*|rises|risen|increas*|too much|above normal|above|goes up|too high",
+                  "inhibit*|reduc*|decreas*|lower*|less|stop*|block*|switch off|switchs off|switches off|switched off|switching off|switche off|switchd off|turn off|turns off|turnes off|turned off|turning off|turne off|turnd off|prevent*",
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "high|higher|rise*|rises|risen|increas*|too much|above normal|above|goes up|too high",
+                  "thyroxine",
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone",
+                  "inhibit*|reduc*|decreas*|lower*|less|stop*|block*|switch off|switchs off|switches off|switched off|switching off|switche off|switchd off|turn off|turns off|turnes off|turned off|turning off|turne off|turnd off|prevent*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "high|higher|rise*|rises|risen|increas*|too much|above normal|above|goes up|too high",
+                  "thyroxine",
+                  "inhibit*|reduc*|decreas*|lower*|less|stop*|block*|switch off|switchs off|switches off|switched off|switching off|switche off|switchd off|turn off|turns off|turnes off|turned off|turning off|turne off|turnd off|prevent*",
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "When thyroxine is low, more TSH is released, so more thyroxine is released",
+            "hint": "What happens to TSH when the thyroxine level falls?",
+            "any": [
+              {
+                "terms": [
+                  "thyroxine",
+                  "low|falls|fall|fallen|drop*|decreas*|too little|below normal|below|goes down|too low",
+                  "more|increas*|higher|greater|extra",
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "thyroxine",
+                  "low|falls|fall|fallen|drop*|decreas*|too little|below normal|below|goes down|too low",
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone",
+                  "more|increas*|higher|greater|extra"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "low|falls|fall|fallen|drop*|decreas*|too little|below normal|below|goes down|too low",
+                  "thyroxine",
+                  "more|increas*|higher|greater|extra",
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "low|falls|fall|fallen|drop*|decreas*|too little|below normal|below|goes down|too low",
+                  "thyroxine",
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone",
+                  "more|increas*|higher|greater|extra"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "thyroxine",
+                  "low|falls|fall|fallen|drop*|decreas*|too little|below normal|below|goes down|too low",
+                  "less inhibition|no longer inhibit*|stops inhibiting|not inhibit*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The pituitary gland releases TSH, which stimulates the thyroid gland to release thyroxine. When the thyroxine level is high, it inhibits the release of TSH, so less thyroxine is released. When the thyroxine level is low, more TSH is released, so the thyroid releases more thyroxine.",
+        "tests": [
+          {
+            "answer": "The pituitary gland releases TSH, which stimulates the thyroid gland to release thyroxine. When the thyroxine level is high, it inhibits the release of TSH, so less thyroxine is released. When the thyroxine level is low, more TSH is released, so the thyroid releases more thyroxine.",
+            "expect": 3
+          },
+          {
+            "answer": "The pituitary gland releases TSH which stimulates the thyroid to make thyroxine. If thyroxine gets too high, TSH is inhibited.",
+            "expect": 2
+          },
+          {
+            "answer": "The thyroid makes thyroxine and it goes back to normal.",
+            "expect": 0
+          },
+          {
+            "answer": "When thyroxine is high, more TSH is released.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-negative-feedback-q17",
@@ -530,7 +855,64 @@
         "1 mark: the pituitary releases hormones (TSH) in response to body conditions",
         "1 mark: which act on / control other glands, e.g. TSH stimulates the thyroid to release thyroxine"
       ],
-      "explanation": "The pituitary secretes several hormones that act on other glands, so it controls them."
+      "explanation": "The pituitary secretes several hormones that act on other glands, so it controls them.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The pituitary releases hormones (TSH) in response to body conditions",
+            "hint": "What does the pituitary release here?",
+            "any": [
+              [
+                "tsh|thyroid stimulating hormone|thyroid-stimulating hormone",
+                "releas*|secret*|produc*|make*|mak*"
+              ],
+              [
+                "pituitary",
+                "releas*|secret*|produc*|mak*",
+                "hormone*"
+              ]
+            ]
+          },
+          {
+            "text": "Which act on / control other glands, e.g. TSH stimulates the thyroid to release thyroxine",
+            "hint": "What do the pituitary's hormones act on?",
+            "any": [
+              [
+                "other|another",
+                "gland*",
+                "control*|stimulat*|act*|regulat*|tell*|trigger*|caus*|make*"
+              ],
+              {
+                "terms": [
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone|pituitary|hormone*",
+                  "stimulat*|trigger*|caus*|make*|makes|tell*|tells|act on|acts on|actes on|acted on|acting on|acte on|actd on|signal*",
+                  "thyroid gland*|the thyroid|thyroid to|thyroid releas*|thyroid produc*|thyroid mak*|thyroid secret*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The pituitary gland releases TSH in response to the thyroxine level in the blood. TSH acts on another gland: it stimulates the thyroid gland to release thyroxine, so the pituitary controls other glands.",
+        "tests": [
+          {
+            "answer": "The pituitary gland releases TSH in response to the thyroxine level in the blood. TSH acts on another gland: it stimulates the thyroid gland to release thyroxine, so the pituitary controls other glands.",
+            "expect": 2
+          },
+          {
+            "answer": "The pituitary releases TSH.",
+            "expect": 1
+          },
+          {
+            "answer": "It is the biggest gland in the body.",
+            "expect": 0
+          },
+          {
+            "answer": "The pituitary releases TSH, which stimulates the thyroid gland to release thyroxine.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b5-negative-feedback-q18",
@@ -550,7 +932,79 @@
         "1 mark: any two symptoms: tiredness / lack of energy; weight gain; feeling cold; slow growth (in children)",
         "1 mark: explanation linked to low basal metabolic rate, e.g. less energy released by chemical reactions so less heat produced"
       ],
-      "explanation": "Low thyroxine means a low basal metabolic rate, so less energy is used and less heat released. In children growth and development are affected."
+      "explanation": "Low thyroxine means a low basal metabolic rate, so less energy is used and less heat released. In children growth and development are affected.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Any two symptoms: tiredness / lack of energy; weight gain; feeling cold; slow growth (in children)",
+            "hint": "Give two symptoms, linked to a slow metabolism.",
+            "any": [
+              [
+                "tired*|lack of energy|no energy|little energy|low energy|lethargic|fatigue*|sleepy|exhaust*|weak*",
+                "weight gain|gain weight|gains weight|gaines weight|gained weight|gaining weight|gaine weight|gaind weight|put on weight|puts on weight|putes on weight|puted on weight|puting on weight|pute on weight|putd on weight|putting on weight|gain mass|gains mass|gaines mass|gained mass|gaining mass|gaine mass|gaind mass|heavier|overweight|obes*"
+              ],
+              [
+                "tired*|lack of energy|no energy|little energy|low energy|lethargic|fatigue*|sleepy|exhaust*|weak*",
+                "cold|chilly"
+              ],
+              [
+                "tired*|lack of energy|no energy|little energy|low energy|lethargic|fatigue*|sleepy|exhaust*|weak*",
+                "slow growth|grow slowly|grows slowly|growes slowly|growed slowly|growing slowly|growe slowly|growd slowly|stunted|grow less|grows less|growes less|growed less|growing less|growe less|growd less|not grow*|poor growth|slows growth|slowes growth|slowed growth|slowing growth|slowe growth|slowd growth"
+              ],
+              [
+                "weight gain|gain weight|gains weight|gaines weight|gained weight|gaining weight|gaine weight|gaind weight|put on weight|puts on weight|putes on weight|puted on weight|puting on weight|pute on weight|putd on weight|putting on weight|gain mass|gains mass|gaines mass|gained mass|gaining mass|gaine mass|gaind mass|heavier|overweight|obes*",
+                "cold|chilly"
+              ],
+              [
+                "weight gain|gain weight|gains weight|gaines weight|gained weight|gaining weight|gaine weight|gaind weight|put on weight|puts on weight|putes on weight|puted on weight|puting on weight|pute on weight|putd on weight|putting on weight|gain mass|gains mass|gaines mass|gained mass|gaining mass|gaine mass|gaind mass|heavier|overweight|obes*",
+                "slow growth|grow slowly|grows slowly|growes slowly|growed slowly|growing slowly|growe slowly|growd slowly|stunted|grow less|grows less|growes less|growed less|growing less|growe less|growd less|not grow*|poor growth|slows growth|slowes growth|slowed growth|slowing growth|slowe growth|slowd growth"
+              ],
+              [
+                "cold|chilly",
+                "slow growth|grow slowly|grows slowly|growes slowly|growed slowly|growing slowly|growe slowly|growd slowly|stunted|grow less|grows less|growes less|growed less|growing less|growe less|growd less|not grow*|poor growth|slows growth|slowes growth|slowed growth|slowing growth|slowe growth|slowd growth"
+              ]
+            ]
+          },
+          {
+            "text": "Explanation linked to low basal metabolic rate, e.g. less energy released by chemical reactions so less heat produced",
+            "hint": "Link one symptom to what thyroxine normally controls.",
+            "any": [
+              [
+                "metabol*",
+                "low*|slow*|less|reduc*|decreas*|fall*|drop*"
+              ],
+              [
+                "less|fewer|slower|lower",
+                "reaction*|respir*",
+                "energy|heat"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The person may feel tired and gain weight. Too little thyroxine means a low basal metabolic rate, so less energy is released by chemical reactions in cells and less heat is released, so they also feel cold.",
+        "tests": [
+          {
+            "answer": "The person may feel tired and gain weight. Too little thyroxine means a low basal metabolic rate, so less energy is released by chemical reactions in cells and less heat is released, so they also feel cold.",
+            "expect": 2
+          },
+          {
+            "answer": "Tiredness and weight gain.",
+            "expect": 1
+          },
+          {
+            "answer": "They would feel cold and tired because their metabolic rate is lower.",
+            "expect": 2
+          },
+          {
+            "answer": "They would be ill and feel bad.",
+            "expect": 0
+          },
+          {
+            "answer": "They would have a low metabolic rate.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b5-negative-feedback-q19",
@@ -571,7 +1025,60 @@
         "1 mark: no thyroxine is produced, so there is nothing to inhibit the pituitary",
         "1 mark: so the pituitary releases large amounts of TSH (it keeps responding to the low thyroxine)"
       ],
-      "explanation": "Normally thyroxine inhibits TSH release. Without thyroxine, the feedback loop is broken and TSH rises."
+      "explanation": "Normally thyroxine inhibits TSH release. Without thyroxine, the feedback loop is broken and TSH rises.",
+      "rubric": {
+        "points": [
+          {
+            "text": "No thyroxine is produced, so there is nothing to inhibit the pituitary",
+            "hint": "What normally stops the pituitary releasing too much TSH?",
+            "any": [
+              [
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable",
+                "inhibit*|negative feedback|feedback|block*|switch off|switchs off|switches off|switched off|switching off|switche off|switchd off|turn off|turns off|turnes off|turned off|turning off|turne off|turnd off"
+              ],
+              [
+                "no|without|nothing|isnt|not|lack|absence|none",
+                "thyroxine",
+                "stop*|reduc*|inhibit*|feedback|control*"
+              ]
+            ]
+          },
+          {
+            "text": "So the pituitary releases large amounts of TSH (it keeps responding to the low thyroxine)",
+            "hint": "What does the pituitary do as a result?",
+            "any": [
+              [
+                "releas*|secret*|produc*|mak*",
+                "more|lot*|large|keep*|continu*|increas*|high*|extra",
+                "tsh|thyroid stimulating hormone|thyroid-stimulating hormone"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "With no thyroid, no thyroxine is produced, so there is nothing to inhibit the pituitary gland. So the pituitary keeps releasing more and more TSH in response to the low thyroxine level.",
+        "tests": [
+          {
+            "answer": "With no thyroid, no thyroxine is produced, so there is nothing to inhibit the pituitary gland. So the pituitary keeps releasing more and more TSH in response to the low thyroxine level.",
+            "expect": 2
+          },
+          {
+            "answer": "There is no thyroxine to inhibit TSH.",
+            "expect": 1
+          },
+          {
+            "answer": "There is no thyroxine, so nothing inhibits the pituitary, so it releases lots more TSH.",
+            "expect": 2
+          },
+          {
+            "answer": "Because the thyroid has gone.",
+            "expect": 0
+          },
+          {
+            "answer": "The pituitary releases more TSH.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b5-negative-feedback-q20",
@@ -592,7 +1099,70 @@
         "1 mark: low thyroxine means less inhibition of the pituitary, so more TSH is released",
         "1 mark: TSH keeps stimulating the thyroid, which grows / swells"
       ],
-      "explanation": "This applies the thyroxine feedback loop to an unfamiliar context, which is typical of grade 7 to 9 questions. Each step must be linked."
+      "explanation": "This applies the thyroxine feedback loop to an unfamiliar context, which is typical of grade 7 to 9 questions. Each step must be linked.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Too little iodine means less thyroxine is made",
+            "hint": "What can't the thyroid make enough of?",
+            "any": [
+              [
+                "less|low*|not enough|reduc*|decreas*|cannot|cant|little|fewer|unable|lack",
+                "thyroxine"
+              ]
+            ]
+          },
+          {
+            "text": "Low thyroxine means less inhibition of the pituitary, so more TSH is released",
+            "hint": "How does the pituitary respond?",
+            "any": [
+              {
+                "terms": [
+                  "more|increas*|higher|greater|extra|lot*|large",
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone",
+                  "increas*|rise*|rises|high*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "TSH keeps stimulating the thyroid, which grows / swells",
+            "hint": "What does that hormone do to the thyroid over time?",
+            "any": [
+              [
+                "stimulat*|tsh|thyroid stimulating hormone|thyroid-stimulating hormone",
+                "grow*|swell*|swollen|enlarg*|bigger|larger|more cells"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "With too little iodine, less thyroxine is made. Low thyroxine means less inhibition of the pituitary, so more TSH is released. TSH keeps stimulating the thyroid gland, so the gland grows and swells.",
+        "tests": [
+          {
+            "answer": "With too little iodine, less thyroxine is made. Low thyroxine means less inhibition of the pituitary, so more TSH is released. TSH keeps stimulating the thyroid gland, so the gland grows and swells.",
+            "expect": 3
+          },
+          {
+            "answer": "Less thyroxine is made, so more TSH is released.",
+            "expect": 2
+          },
+          {
+            "answer": "The iodine builds up in the thyroid and makes it swell.",
+            "expect": 0
+          },
+          {
+            "answer": "Not enough thyroxine is made.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b5-negative-feedback-q21",
@@ -748,7 +1318,148 @@
         "Level 1 (1 to 2 marks): basic effects of one or both hormones.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Name the gland, the trigger and the effect for each hormone, and say why the effect is useful."
+      "explanation": "Name the gland, the trigger and the effect for each hormone, and say why the effect is useful.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Thyroxine is produced by the thyroid gland",
+            "hint": "Which gland makes thyroxine?",
+            "any": [
+              [
+                "thyroxine",
+                "thyroid"
+              ]
+            ]
+          },
+          {
+            "text": "Thyroxine stimulates the basal metabolic rate",
+            "hint": "What rate does thyroxine control?",
+            "any": [
+              [
+                "basal metabolic rate"
+              ],
+              [
+                "metabol*",
+                "stimulat*|increas*|control*|regulat*|rais*|speed*|sets|affect*|determin*|boost*"
+              ]
+            ]
+          },
+          {
+            "text": "Thyroxine is important for growth and development",
+            "hint": "What else does thyroxine affect, especially in children?",
+            "any": [
+              [
+                "growth|development|develop*"
+              ]
+            ]
+          },
+          {
+            "text": "Its level is controlled by negative feedback",
+            "hint": "How is the thyroxine level kept steady?",
+            "any": [
+              [
+                "negative feedback"
+              ],
+              [
+                "tsh|thyroid stimulating hormone|thyroid-stimulating hormone"
+              ]
+            ]
+          },
+          {
+            "text": "Adrenaline is produced by the adrenal glands",
+            "hint": "Which glands make adrenaline?",
+            "any": [
+              [
+                "adrenaline",
+                "adrenal|adrenal gland*"
+              ]
+            ]
+          },
+          {
+            "text": "Adrenaline is released in times of fear or stress",
+            "hint": "When is adrenaline released?",
+            "any": [
+              [
+                "fear*|stress*|scared|danger*|frighten*|threat*|shock*|panic*|afraid"
+              ]
+            ]
+          },
+          {
+            "text": "Adrenaline increases heart rate",
+            "hint": "What does adrenaline do to the heart?",
+            "any": [
+              [
+                "heart rate|heartbeat|heart beat|pulse|heart rates",
+                "increas*|rais*|rise*|rises|faster|higher|more|speed up|speeds up|speedes up|speeded up|speeding up|speede up|speedd up|quicker|greater|go up|goes up|went up|gone up"
+              ]
+            ],
+            "reject": [
+              [
+                "heart rate|heartbeat|heart beat|pulse|heart rates",
+                "decreas*|lower*|slow*|reduc*"
+              ]
+            ]
+          },
+          {
+            "text": "Boosts delivery of oxygen and glucose to the brain and muscles (more respiration), preparing for fight or flight",
+            "hint": "What does adrenaline get to the muscles, and why?",
+            "any": [
+              [
+                "more|increas*|boost*|deliver*|supply|supplies|extra|greater|faster",
+                "oxygen|glucose|sugar",
+                "muscle*|brain"
+              ],
+              [
+                "oxygen|glucose|sugar",
+                "to the muscle*|to muscle*|to the brain|to brain"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Thyroxine is produced by the thyroid gland. It stimulates the basal metabolic rate and is important for growth and development, and its level is controlled by negative feedback. Adrenaline is produced by the adrenal glands in times of fear or stress. It increases heart rate, so it boosts the delivery of oxygen and glucose to the brain and muscles. This means more respiration releases energy for muscle contraction, preparing the body for fight or flight.",
+        "tests": [
+          {
+            "answer": "Thyroxine is produced by the thyroid gland. It stimulates the basal metabolic rate and is important for growth and development, and its level is controlled by negative feedback. Adrenaline is produced by the adrenal glands in times of fear or stress. It increases heart rate, so it boosts the delivery of oxygen and glucose to the brain and muscles. This means more respiration releases energy for muscle contraction, preparing the body for fight or flight.",
+            "expect": 4
+          },
+          {
+            "answer": "Thyroxine is made by the thyroid gland and controls metabolism. Adrenaline is made by the adrenal glands and makes your heart beat faster so more blood is pumped.",
+            "expect": 3
+          },
+          {
+            "answer": "Adrenaline makes your heart rate go up.",
+            "expect": 1
+          },
+          {
+            "answer": "They are both hormones that travel in the blood.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-negative-feedback-q27",
@@ -764,7 +1475,251 @@
         "Level 1 (1 to 2 marks): simple statements, e.g. thyroid makes thyroxine, pituitary makes TSH.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Showing both directions (too high and too low) demonstrates understanding of negative feedback and is needed for Level 3."
+      "explanation": "Showing both directions (too high and too low) demonstrates understanding of negative feedback and is needed for Level 3.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Thyroxine is released by the thyroid gland",
+            "hint": "Which gland releases thyroxine?",
+            "any": [
+              [
+                "thyroxine",
+                "thyroid"
+              ]
+            ]
+          },
+          {
+            "text": "Thyroxine stimulates the basal metabolic rate",
+            "hint": "What does thyroxine do in the body?",
+            "any": [
+              [
+                "basal metabolic rate"
+              ],
+              [
+                "metabol*",
+                "stimulat*|increas*|control*|regulat*|rais*|speed*|sets|affect*|determin*|boost*"
+              ]
+            ]
+          },
+          {
+            "text": "The pituitary gland releases TSH",
+            "hint": "Which gland releases which hormone to control the thyroid?",
+            "any": [
+              [
+                "pituitary",
+                "tsh|thyroid stimulating hormone|thyroid-stimulating hormone"
+              ]
+            ]
+          },
+          {
+            "text": "TSH travels in the blood and stimulates the thyroid to release thyroxine",
+            "hint": "What does TSH do?",
+            "any": [
+              {
+                "terms": [
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone",
+                  "stimulat*|trigger*|caus*|make*|makes|tell*|tells|act on|acts on|actes on|acted on|acting on|acte on|actd on|signal*",
+                  "thyroid gland*|the thyroid|thyroid to|thyroid releas*|thyroid produc*|thyroid mak*|thyroid secret*"
+                ],
+                "ordered": true
+              },
+              [
+                "tsh|thyroid stimulating hormone|thyroid-stimulating hormone",
+                "blood",
+                "thyroid"
+              ]
+            ]
+          },
+          {
+            "text": "If thyroxine rises above normal, it inhibits TSH release from the pituitary",
+            "hint": "What happens to TSH when thyroxine is too high?",
+            "any": [
+              {
+                "terms": [
+                  "thyroxine",
+                  "high|higher|rise*|rises|risen|increas*|too much|above normal|above|goes up|too high",
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone",
+                  "inhibit*|reduc*|decreas*|lower*|less|stop*|block*|switch off|switchs off|switches off|switched off|switching off|switche off|switchd off|turn off|turns off|turnes off|turned off|turning off|turne off|turnd off|prevent*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "thyroxine",
+                  "high|higher|rise*|rises|risen|increas*|too much|above normal|above|goes up|too high",
+                  "inhibit*|reduc*|decreas*|lower*|less|stop*|block*|switch off|switchs off|switches off|switched off|switching off|switche off|switchd off|turn off|turns off|turnes off|turned off|turning off|turne off|turnd off|prevent*",
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "high|higher|rise*|rises|risen|increas*|too much|above normal|above|goes up|too high",
+                  "thyroxine",
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone",
+                  "inhibit*|reduc*|decreas*|lower*|less|stop*|block*|switch off|switchs off|switches off|switched off|switching off|switche off|switchd off|turn off|turns off|turnes off|turned off|turning off|turne off|turnd off|prevent*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "high|higher|rise*|rises|risen|increas*|too much|above normal|above|goes up|too high",
+                  "thyroxine",
+                  "inhibit*|reduc*|decreas*|lower*|less|stop*|block*|switch off|switchs off|switches off|switched off|switching off|switche off|switchd off|turn off|turns off|turnes off|turned off|turning off|turne off|turnd off|prevent*",
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "If thyroxine falls below normal, there is less inhibition and more TSH is released",
+            "hint": "What happens to TSH when thyroxine is too low?",
+            "any": [
+              {
+                "terms": [
+                  "thyroxine",
+                  "low|falls|fall|fallen|drop*|decreas*|too little|below normal|below|goes down|too low",
+                  "more|increas*|higher|greater|extra",
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "thyroxine",
+                  "low|falls|fall|fallen|drop*|decreas*|too little|below normal|below|goes down|too low",
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone",
+                  "more|increas*|higher|greater|extra"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "low|falls|fall|fallen|drop*|decreas*|too little|below normal|below|goes down|too low",
+                  "thyroxine",
+                  "more|increas*|higher|greater|extra",
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "low|falls|fall|fallen|drop*|decreas*|too little|below normal|below|goes down|too low",
+                  "thyroxine",
+                  "tsh|thyroid stimulating hormone|thyroid-stimulating hormone",
+                  "more|increas*|higher|greater|extra"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "thyroxine",
+                  "low|falls|fall|fallen|drop*|decreas*|too little|below normal|below|goes down|too low",
+                  "less inhibition|no longer inhibit*|stops inhibiting|not inhibit*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Less TSH means the thyroid releases less thyroxine",
+            "hint": "Say what then happens to thyroxine release after a rise.",
+            "any": [
+              [
+                "less thyroxine|less of it|thyroid releases less|thyroid produces less|thyroid makes less|thyroid secretes less|reduces thyroxine|reducing thyroxine|decrease in thyroxine release|thyroxine release decreases|thyroxine release falls"
+              ]
+            ]
+          },
+          {
+            "text": "More TSH means the thyroid releases more thyroxine",
+            "hint": "Say what then happens to thyroxine release after a fall.",
+            "any": [
+              [
+                "more thyroxine|more of it|thyroid releases more|thyroid produces more|thyroid makes more|thyroid secretes more|increases thyroxine|increasing thyroxine|increase in thyroxine release|thyroxine release increases|thyroxine release rises"
+              ]
+            ]
+          },
+          {
+            "text": "The change is reversed and the level returns to (fluctuates around) normal",
+            "hint": "What is the overall result of negative feedback?",
+            "any": [
+              [
+                "back|return*|restor*|towards|brought|brings",
+                "normal|set point|optimum|stable|constant"
+              ],
+              [
+                "revers*|counteract*|opposite|cancel*|undo*",
+                "change"
+              ],
+              [
+                "fluctuat*",
+                "normal|around"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5,
+              6
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              5,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Thyroxine is released by the thyroid gland and stimulates the basal metabolic rate. The pituitary gland releases TSH, which travels in the blood and stimulates the thyroid gland to release thyroxine. If the thyroxine level rises above normal, it inhibits the release of TSH from the pituitary. Less TSH means the thyroid releases less thyroxine, so the level falls back to normal. If the thyroxine level falls below normal, there is less inhibition, so more TSH is released. More TSH means the thyroid releases more thyroxine, so the level rises back to normal. This is negative feedback because the response reverses the change.",
+        "tests": [
+          {
+            "answer": "Thyroxine is released by the thyroid gland and stimulates the basal metabolic rate. The pituitary gland releases TSH, which travels in the blood and stimulates the thyroid gland to release thyroxine. If the thyroxine level rises above normal, it inhibits the release of TSH from the pituitary. Less TSH means the thyroid releases less thyroxine, so the level falls back to normal. If the thyroxine level falls below normal, there is less inhibition, so more TSH is released. More TSH means the thyroid releases more thyroxine, so the level rises back to normal. This is negative feedback because the response reverses the change.",
+            "expect": 6
+          },
+          {
+            "answer": "The pituitary releases TSH. TSH stimulates the thyroid gland to release thyroxine. When thyroxine is too high it inhibits TSH, so less thyroxine is made and the level goes back to normal.",
+            "expect": 4
+          },
+          {
+            "answer": "The thyroid makes thyroxine and the pituitary makes TSH.",
+            "expect": 2
+          },
+          {
+            "answer": "The pituitary releases TSH, which stimulates the thyroid gland to release thyroxine. If thyroxine is high, TSH is inhibited, so less thyroxine is released. If thyroxine is low, more TSH is released, so more thyroxine is released, bringing the level back to normal.",
+            "expect": 6
+          },
+          {
+            "answer": "Hormones keep the body balanced.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-negative-feedback-q28",
@@ -781,7 +1736,171 @@
         "Level 1 (1 to 2 marks): basic facts about one or both hormones.",
         "0 marks: no relevant content."
       ],
-      "explanation": "'Compare' needs linked statements such as 'whereas' or 'but'. Two separate descriptions without comparison will not reach Level 3."
+      "explanation": "'Compare' needs linked statements such as 'whereas' or 'but'. Two separate descriptions without comparison will not reach Level 3.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both are hormones released by endocrine glands into the blood",
+            "hint": "What do the two hormones have in common?",
+            "any": [
+              [
+                "both",
+                "hormone*|gland*|blood|endocrine"
+              ]
+            ]
+          },
+          {
+            "text": "Adrenaline is made by the adrenal glands",
+            "hint": "Where is adrenaline made?",
+            "any": [
+              [
+                "adrenaline",
+                "adrenal|adrenal gland*"
+              ]
+            ]
+          },
+          {
+            "text": "Thyroxine is made by the thyroid gland",
+            "hint": "Where is thyroxine made?",
+            "any": [
+              [
+                "thyroxine",
+                "thyroid"
+              ]
+            ]
+          },
+          {
+            "text": "Adrenaline is released in times of fear or stress",
+            "hint": "When is adrenaline released?",
+            "any": [
+              [
+                "fear*|stress*|scared|danger*|frighten*|threat*|shock*|panic*|afraid"
+              ]
+            ]
+          },
+          {
+            "text": "Thyroxine is released continuously, with its level kept steady by negative feedback (via TSH)",
+            "hint": "When is thyroxine released, and how is its level kept steady?",
+            "any": [
+              [
+                "thyroxine|thyroid|it",
+                "continu*|all the time|constant*|steady|negative feedback|stable|regular*|always"
+              ],
+              [
+                "tsh|thyroid stimulating hormone|thyroid-stimulating hormone"
+              ]
+            ]
+          },
+          {
+            "text": "Adrenaline increases heart rate and boosts oxygen and glucose delivery to brain and muscles",
+            "hint": "What does adrenaline do to the body?",
+            "any": [
+              [
+                "heart rate|heartbeat|heart beat|pulse|heart rates",
+                "increas*|rais*|rise*|rises|faster|higher|more|speed up|speeds up|speedes up|speeded up|speeding up|speede up|speedd up|quicker|greater|go up|goes up|went up|gone up"
+              ],
+              [
+                "more|increas*|boost*|deliver*|supply|supplies|extra|greater|faster",
+                "oxygen|glucose|sugar",
+                "muscle*|brain"
+              ]
+            ],
+            "reject": [
+              [
+                "heart rate|heartbeat|heart beat|pulse|heart rates",
+                "decreas*|lower*|slow*|reduc*"
+              ]
+            ]
+          },
+          {
+            "text": "Thyroxine stimulates the basal metabolic rate and growth and development",
+            "hint": "What does thyroxine do to the body?",
+            "any": [
+              [
+                "basal metabolic rate"
+              ],
+              [
+                "metabol*",
+                "stimulat*|increas*|control*|regulat*|rais*|speed*|sets|affect*|determin*|boost*"
+              ],
+              [
+                "growth|development|develop*"
+              ]
+            ]
+          },
+          {
+            "text": "Adrenaline gives a rapid, short-term response (fight or flight), whereas thyroxine has longer-term effects",
+            "hint": "Compare how quickly and for how long each one acts.",
+            "any": [
+              [
+                "long term|long-term|longer term|longer-term|long lasting|longer lasting|lasts longer|slower|slowly|short term|short-term|short lived|short-lived|rapid|immediate*"
+              ]
+            ]
+          },
+          {
+            "text": "Both affect energy use / respiration in cells, on many target organs",
+            "hint": "What other similarity is there in what they affect?",
+            "any": [
+              [
+                "both",
+                "respir*|energy|metabol*|target organ*|many organs|many tissues"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              3
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Both adrenaline and thyroxine are hormones released by endocrine glands into the blood, and both affect respiration and energy use in cells. Adrenaline is made by the adrenal glands, whereas thyroxine is made by the thyroid gland. Adrenaline is released in times of fear or stress, but thyroxine is released all the time, with its level kept steady by negative feedback via TSH. Adrenaline increases heart rate, so more oxygen and glucose are delivered to the brain and muscles for respiration, preparing the body for fight or flight. Thyroxine stimulates the basal metabolic rate and is important for growth and development. Adrenaline gives a rapid, short-term response, whereas thyroxine has long-term effects.",
+        "tests": [
+          {
+            "answer": "Both adrenaline and thyroxine are hormones released by endocrine glands into the blood, and both affect respiration and energy use in cells. Adrenaline is made by the adrenal glands, whereas thyroxine is made by the thyroid gland. Adrenaline is released in times of fear or stress, but thyroxine is released all the time, with its level kept steady by negative feedback via TSH. Adrenaline increases heart rate, so more oxygen and glucose are delivered to the brain and muscles for respiration, preparing the body for fight or flight. Thyroxine stimulates the basal metabolic rate and is important for growth and development. Adrenaline gives a rapid, short-term response, whereas thyroxine has long-term effects.",
+            "expect": 6
+          },
+          {
+            "answer": "Adrenaline is made in the adrenal glands and thyroxine is made in the thyroid. Adrenaline is released when you are scared and makes your heart rate increase.",
+            "expect": 3
+          },
+          {
+            "answer": "Adrenaline makes your heart beat faster.",
+            "expect": 1
+          },
+          {
+            "answer": "They are different chemicals that do different things.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

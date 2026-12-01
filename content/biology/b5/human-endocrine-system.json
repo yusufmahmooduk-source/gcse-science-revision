@@ -506,7 +506,85 @@
       "markScheme": [
         "1 mark each, max 2: pituitary; thyroid; adrenal gland; pancreas; ovaries; testes"
       ],
-      "explanation": "AQA requires you to know these six glands and their positions."
+      "explanation": "AQA requires you to know these six glands and their positions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Pituitary",
+            "hint": "A gland at the base of the brain.",
+            "any": [
+              [
+                "pituitary"
+              ]
+            ]
+          },
+          {
+            "text": "Thyroid",
+            "hint": "A gland in the neck.",
+            "any": [
+              [
+                "thyroid"
+              ]
+            ]
+          },
+          {
+            "text": "Adrenal gland",
+            "hint": "Glands on the kidneys.",
+            "any": [
+              [
+                "adrenal*"
+              ]
+            ]
+          },
+          {
+            "text": "Pancreas",
+            "hint": "A gland near the stomach.",
+            "any": [
+              [
+                "pancreas"
+              ]
+            ]
+          },
+          {
+            "text": "Ovaries",
+            "hint": "Female reproductive glands.",
+            "any": [
+              [
+                "ovary|ovaries"
+              ]
+            ]
+          },
+          {
+            "text": "Testes",
+            "hint": "Male reproductive glands.",
+            "any": [
+              [
+                "testes|testis|testicle*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Pituitary gland and thyroid gland.",
+        "tests": [
+          {
+            "answer": "Pituitary gland and thyroid gland.",
+            "expect": 2
+          },
+          {
+            "answer": "liver and pancreas",
+            "expect": 1
+          },
+          {
+            "answer": "brain and heart",
+            "expect": 0
+          },
+          {
+            "answer": "kidney and stomach",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-human-endocrine-system-q16",
@@ -522,7 +600,44 @@
       "markScheme": [
         "1 mark: glands (which secrete hormones into the blood)"
       ],
-      "explanation": "The endocrine system is composed of glands that secrete hormones directly into the bloodstream."
+      "explanation": "The endocrine system is composed of glands that secrete hormones directly into the bloodstream.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Glands (which secrete hormones into the blood)",
+            "hint": "Name the structures that make up the system.",
+            "any": [
+              [
+                "gland*"
+              ]
+            ],
+            "reject": [
+              [
+                "nerve*|neurone*|neuron*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Glands that secrete hormones directly into the blood.",
+        "tests": [
+          {
+            "answer": "Glands that secrete hormones directly into the blood.",
+            "expect": 1
+          },
+          {
+            "answer": "Hormones.",
+            "expect": 0
+          },
+          {
+            "answer": "Nerves and the brain.",
+            "expect": 0
+          },
+          {
+            "answer": "glands",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b5-human-endocrine-system-q17",
@@ -541,7 +656,64 @@
         "1 mark: the hormone is secreted by a gland directly into the bloodstream",
         "1 mark: the blood carries the hormone (around the body) to the target organ"
       ],
-      "explanation": "Hormones are carried by the blood. They reach all organs but only affect their target organs."
+      "explanation": "Hormones are carried by the blood. They reach all organs but only affect their target organs.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The hormone is secreted by a gland directly into the bloodstream",
+            "hint": "Where does the gland release the hormone?",
+            "any": [
+              [
+                "gland*|secret*|released|release*",
+                "blood*"
+              ]
+            ],
+            "reject": [
+              [
+                "nerve*|neurone*|neuron*|impulse*"
+              ]
+            ]
+          },
+          {
+            "text": "The blood carries the hormone (around the body) to the target organ",
+            "hint": "How does the hormone travel to its target?",
+            "any": [
+              [
+                "blood*",
+                "carr*|transport*|travel*|circulat*|flow*"
+              ],
+              [
+                "carr*|transport*|travel*",
+                "target|organ*"
+              ]
+            ],
+            "reject": [
+              [
+                "nerve*|neurone*|neuron*|impulse*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The hormone is secreted by a gland directly into the bloodstream. The blood carries it around the body to the target organ.",
+        "tests": [
+          {
+            "answer": "The hormone is secreted by a gland directly into the bloodstream. The blood carries it around the body to the target organ.",
+            "expect": 2
+          },
+          {
+            "answer": "It travels in the blood.",
+            "expect": 1
+          },
+          {
+            "answer": "It travels along nerves.",
+            "expect": 0
+          },
+          {
+            "answer": "It is sent by the brain.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-human-endocrine-system-q18",
@@ -564,7 +736,79 @@
         "1 mark: nervous system uses electrical impulses (along neurones); endocrine system uses hormones / chemicals (in the blood)",
         "1 mark: nervous effects are faster / short-lived; hormonal effects are slower but act for longer"
       ],
-      "explanation": "Both systems coordinate the body but use different signals and work at different speeds."
+      "explanation": "Both systems coordinate the body but use different signals and work at different speeds.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Nervous system uses electrical impulses (along neurones); endocrine system uses hormones / chemicals (in the blood)",
+            "hint": "Compare what carries the message in each system.",
+            "any": [
+              [
+                "impulse*|electrical|neuron*|neurone*",
+                "hormone*|chemical*|blood"
+              ]
+            ]
+          },
+          {
+            "text": "Nervous effects are faster / short-lived; hormonal effects are slower but act for longer",
+            "hint": "Compare the speed or duration of the effects.",
+            "any": [
+              {
+                "terms": [
+                  "nervous|nerve*|impulse*",
+                  "fast*|quick*|rapid*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "endocrine|hormon*|chemical",
+                  "slow*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "nervous|nerve*",
+                  "short*|brief"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "endocrine|hormon*|chemical",
+                  "longer|long-lasting|long lasting"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "hormones are faster|hormonal responses are faster|hormonal response is faster|endocrine system is faster|chemical responses are faster|chemical response is faster|hormones are quicker|hormones travel faster|hormones act faster|endocrine is faster|hormonal is faster|chemical is faster|hormones are shorter|hormones are short-lived|hormonal effects are short"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The nervous system uses electrical impulses along neurones, whereas the endocrine system uses hormones carried in the blood. Nervous effects are faster but short-lived, whereas hormonal effects are slower but act for longer.",
+        "tests": [
+          {
+            "answer": "The nervous system uses electrical impulses along neurones, whereas the endocrine system uses hormones carried in the blood. Nervous effects are faster but short-lived, whereas hormonal effects are slower but act for longer.",
+            "expect": 2
+          },
+          {
+            "answer": "The nervous system is faster.",
+            "expect": 1
+          },
+          {
+            "answer": "One uses nerves and one does not.",
+            "expect": 0
+          },
+          {
+            "answer": "Hormones are faster than nerves.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-human-endocrine-system-q19",
@@ -582,7 +826,50 @@
         "1 mark: it secretes (several) hormones into the blood (in response to body conditions)",
         "1 mark: these hormones act on other glands, stimulating them to release other hormones"
       ],
-      "explanation": "The pituitary controls other glands through the hormones it releases."
+      "explanation": "The pituitary controls other glands through the hormones it releases.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It secretes (several) hormones into the blood",
+            "hint": "What does the pituitary release?",
+            "any": [
+              [
+                "secret*|releas*|produc*|make*",
+                "hormone*"
+              ]
+            ]
+          },
+          {
+            "text": "These hormones act on other glands, stimulating them to release other hormones",
+            "hint": "What do its hormones act on?",
+            "any": [
+              [
+                "other|another",
+                "gland*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The pituitary gland secretes several hormones into the blood. These hormones act on other glands, stimulating them to release other hormones, so it controls other glands.",
+        "tests": [
+          {
+            "answer": "The pituitary gland secretes several hormones into the blood. These hormones act on other glands, stimulating them to release other hormones, so it controls other glands.",
+            "expect": 2
+          },
+          {
+            "answer": "It releases hormones.",
+            "expect": 1
+          },
+          {
+            "answer": "It is the biggest gland.",
+            "expect": 0
+          },
+          {
+            "answer": "It is in the brain.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-human-endocrine-system-q20",
@@ -598,7 +885,44 @@
       "markScheme": [
         "1 mark: ovaries"
       ],
-      "explanation": "Oestrogen is the main female reproductive hormone, produced by the ovaries."
+      "explanation": "Oestrogen is the main female reproductive hormone, produced by the ovaries.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Ovaries",
+            "hint": "Name the female reproductive glands.",
+            "any": [
+              [
+                "ovary|ovaries"
+              ]
+            ],
+            "reject": [
+              [
+                "testes|pituitary"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The ovaries",
+        "tests": [
+          {
+            "answer": "The ovaries",
+            "expect": 1
+          },
+          {
+            "answer": "testes",
+            "expect": 0
+          },
+          {
+            "answer": "uterus",
+            "expect": 0
+          },
+          {
+            "answer": "ovaries",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b5-human-endocrine-system-q21",
@@ -618,7 +942,70 @@
         "1 mark: these processes happen over a long time / need long-lasting effects",
         "1 mark: hormonal effects act for longer / hormones in the blood can reach many organs; speed is not needed"
       ],
-      "explanation": "Hormonal effects are slower but long-lasting, which suits processes that take days, months or years."
+      "explanation": "Hormonal effects are slower but long-lasting, which suits processes that take days, months or years.",
+      "rubric": {
+        "points": [
+          {
+            "text": "These processes happen over a long time / need long-lasting effects",
+            "hint": "How long do growth and the menstrual cycle take?",
+            "any": [
+              [
+                "long time|long-term|long term|slow*|months|years|over time|gradual*|days|weeks"
+              ],
+              [
+                "long-lasting|long lasting|longer"
+              ]
+            ],
+            "reject": [
+              [
+                "hormones are faster|hormonal responses are faster|hormonal response is faster|endocrine system is faster|chemical responses are faster|chemical response is faster|hormones are quicker|hormones travel faster|hormones act faster|endocrine is faster|hormonal is faster|chemical is faster|hormones are shorter|hormones are short-lived|hormonal effects are short"
+              ]
+            ]
+          },
+          {
+            "text": "Hormonal effects act for longer / hormones in the blood can reach many organs; speed is not needed",
+            "hint": "What advantage do hormones have here?",
+            "any": [
+              [
+                "hormone*|effect*",
+                "longer|long-lasting|long lasting"
+              ],
+              [
+                "many|several|whole|all|around|round",
+                "organ*|body|tissue*|cells"
+              ],
+              [
+                "speed|fast|quick",
+                "not|no|dont|doesnt|unnecessary"
+              ]
+            ],
+            "reject": [
+              [
+                "hormones are faster|hormonal responses are faster|hormonal response is faster|endocrine system is faster|chemical responses are faster|chemical response is faster|hormones are quicker|hormones travel faster|hormones act faster|endocrine is faster|hormonal is faster|chemical is faster|hormones are shorter|hormones are short-lived|hormonal effects are short"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Growth and the menstrual cycle happen over a long time, so they need long-lasting effects. Hormonal effects act for longer than nervous effects, and hormones carried in the blood can reach many organs, so speed is not needed.",
+        "tests": [
+          {
+            "answer": "Growth and the menstrual cycle happen over a long time, so they need long-lasting effects. Hormonal effects act for longer than nervous effects, and hormones carried in the blood can reach many organs, so speed is not needed.",
+            "expect": 2
+          },
+          {
+            "answer": "Growth takes a long time.",
+            "expect": 1
+          },
+          {
+            "answer": "Hormones are faster.",
+            "expect": 0
+          },
+          {
+            "answer": "Nerves are tired.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-human-endocrine-system-q22",
@@ -636,7 +1023,55 @@
         "1 mark: the pituitary secretes hormones that stimulate other glands",
         "1 mark: so if it is damaged, other glands may not release their hormones / their target organs would not be affected"
       ],
-      "explanation": "Because the pituitary is the master gland, a problem there can disrupt hormones from glands such as the ovaries, testes or thyroid."
+      "explanation": "Because the pituitary is the master gland, a problem there can disrupt hormones from glands such as the ovaries, testes or thyroid.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The pituitary secretes hormones that stimulate other glands",
+            "hint": "What do pituitary hormones do to other glands?",
+            "any": [
+              [
+                "hormone*",
+                "other|another|several",
+                "gland*"
+              ],
+              [
+                "master gland"
+              ]
+            ]
+          },
+          {
+            "text": "So if it is damaged, other glands may not release their hormones / their target organs would not be affected",
+            "hint": "What would happen to the other glands?",
+            "any": [
+              [
+                "other|those|these|they",
+                "gland*|hormone*",
+                "not|wouldnt|no|stop*|less|fewer|cannot|cant"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The pituitary secretes hormones that stimulate other glands. So if it is damaged, the other glands would not be stimulated and would not release their hormones.",
+        "tests": [
+          {
+            "answer": "The pituitary secretes hormones that stimulate other glands. So if it is damaged, the other glands would not be stimulated and would not release their hormones.",
+            "expect": 2
+          },
+          {
+            "answer": "The pituitary is the master gland.",
+            "expect": 1
+          },
+          {
+            "answer": "The pituitary would hurt.",
+            "expect": 0
+          },
+          {
+            "answer": "It is near the brain.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-human-endocrine-system-q23",
@@ -655,7 +1090,61 @@
         "1 mark: the hormone enters the bloodstream",
         "1 mark: the blood carries it around the body to the target organ in the abdomen, where it produces an effect"
       ],
-      "explanation": "Hormones travel in the blood, so they can reach target organs far from where they enter the body."
+      "explanation": "Hormones travel in the blood, so they can reach target organs far from where they enter the body.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The hormone enters the bloodstream",
+            "hint": "How does the hormone leave the muscle?",
+            "any": [
+              [
+                "blood*",
+                "enter*|absorb*|diffus*|into|goes|get*"
+              ]
+            ],
+            "reject": [
+              [
+                "nerve*|neurone*|neuron*|impulse*"
+              ]
+            ]
+          },
+          {
+            "text": "The blood carries it around the body to the target organ in the abdomen, where it produces an effect",
+            "hint": "How does it reach the abdomen?",
+            "any": [
+              [
+                "blood*|circulat*",
+                "carr*|transport*|travel*|around|round|pump*",
+                "organ*|target|abdomen|body"
+              ]
+            ],
+            "reject": [
+              [
+                "nerve*|neurone*|neuron*|impulse*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The hormone diffuses into the bloodstream. The blood carries it around the body to the target organ in the abdomen, where it produces an effect.",
+        "tests": [
+          {
+            "answer": "The hormone diffuses into the bloodstream. The blood carries it around the body to the target organ in the abdomen, where it produces an effect.",
+            "expect": 2
+          },
+          {
+            "answer": "It goes into the blood.",
+            "expect": 1
+          },
+          {
+            "answer": "It travels along nerves to the organ.",
+            "expect": 0
+          },
+          {
+            "answer": "The muscle sends it there.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-human-endocrine-system-q24",
@@ -674,7 +1163,60 @@
         "1 mark: hormones are carried in the blood (which takes time to reach the target organ)",
         "1 mark: nervous responses use electrical impulses that travel very quickly along neurones"
       ],
-      "explanation": "The blood carries hormones much more slowly than electrical impulses travel along neurones."
+      "explanation": "The blood carries hormones much more slowly than electrical impulses travel along neurones.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Hormones are carried in the blood (which takes time to reach the target organ)",
+            "hint": "How do hormones travel?",
+            "any": [
+              [
+                "hormone*|endocrine",
+                "blood*"
+              ]
+            ],
+            "reject": [
+              [
+                "hormones are faster|hormonal responses are faster|hormonal response is faster|endocrine system is faster|chemical responses are faster|chemical response is faster|hormones are quicker|hormones travel faster|hormones act faster|endocrine is faster|hormonal is faster|chemical is faster|hormones are shorter|hormones are short-lived|hormonal effects are short"
+              ]
+            ]
+          },
+          {
+            "text": "Nervous responses use electrical impulses that travel very quickly along neurones",
+            "hint": "How do nervous signals travel?",
+            "any": [
+              [
+                "impulse*|electrical|neuron*|neurone*|nerve*|nervous",
+                "fast*|quick*|rapid*|instant*"
+              ]
+            ],
+            "reject": [
+              [
+                "hormones are faster|hormonal responses are faster|hormonal response is faster|endocrine system is faster|chemical responses are faster|chemical response is faster|hormones are quicker|hormones travel faster|hormones act faster|endocrine is faster|hormonal is faster|chemical is faster|hormones are shorter|hormones are short-lived|hormonal effects are short"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Hormones are carried in the blood, which takes time to reach the target organ. Nervous responses use electrical impulses that travel very quickly along neurones.",
+        "tests": [
+          {
+            "answer": "Hormones are carried in the blood, which takes time to reach the target organ. Nervous responses use electrical impulses that travel very quickly along neurones.",
+            "expect": 2
+          },
+          {
+            "answer": "Hormones are carried in the blood.",
+            "expect": 1
+          },
+          {
+            "answer": "Hormones are lazy.",
+            "expect": 0
+          },
+          {
+            "answer": "Hormones are faster than nerves.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-human-endocrine-system-q25",
@@ -696,7 +1238,57 @@
         "1 mark: the pituitary secretes FSH into the blood, which acts on another gland (the ovaries)",
         "1 mark: this stimulates the ovaries to release a different hormone (oestrogen), so the pituitary controls other glands / is the master gland"
       ],
-      "explanation": "This example shows the pituitary working as the master gland: its hormone causes a second gland to release its own hormone."
+      "explanation": "This example shows the pituitary working as the master gland: its hormone causes a second gland to release its own hormone.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The pituitary secretes FSH into the blood, which acts on another gland (the ovaries)",
+            "hint": "What does the pituitary's hormone act on?",
+            "any": [
+              [
+                "fsh|hormone*",
+                "ovar*"
+              ]
+            ]
+          },
+          {
+            "text": "This stimulates the ovaries to release a different hormone (oestrogen), so the pituitary controls other glands / is the master gland",
+            "hint": "What does the second gland then do?",
+            "any": [
+              [
+                "ovar*",
+                "oestrogen|estrogen|another hormone|different hormone|other hormone"
+              ],
+              [
+                "master gland"
+              ],
+              [
+                "control*",
+                "other gland*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The pituitary secretes FSH into the blood, which acts on another gland, the ovaries. This stimulates the ovaries to release a different hormone, oestrogen, so the pituitary controls other glands and is the master gland.",
+        "tests": [
+          {
+            "answer": "The pituitary secretes FSH into the blood, which acts on another gland, the ovaries. This stimulates the ovaries to release a different hormone, oestrogen, so the pituitary controls other glands and is the master gland.",
+            "expect": 2
+          },
+          {
+            "answer": "The pituitary releases FSH which acts on the ovaries.",
+            "expect": 1
+          },
+          {
+            "answer": "It makes eggs.",
+            "expect": 0
+          },
+          {
+            "answer": "It is a gland in the brain.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-human-endocrine-system-q26",
@@ -711,7 +1303,132 @@
         "Level 1 (1 to 2 marks): simple statements such as \"glands make hormones\" with little detail.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A strong answer gives the full sequence (gland, hormone, blood, target organ, effect) and adds detail about the pituitary or named glands."
+      "explanation": "A strong answer gives the full sequence (gland, hormone, blood, target organ, effect) and adds detail about the pituitary or named glands.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Composed of glands",
+            "hint": "What makes up the system?",
+            "any": [
+              [
+                "gland*"
+              ]
+            ]
+          },
+          {
+            "text": "Glands secrete hormones",
+            "hint": "What do the glands release?",
+            "any": [
+              [
+                "secret*|releas*|produc*|make*|making|made",
+                "hormone*"
+              ]
+            ]
+          },
+          {
+            "text": "Hormones are chemicals",
+            "hint": "What are hormones?",
+            "any": [
+              [
+                "chemical*"
+              ]
+            ]
+          },
+          {
+            "text": "Released directly into the bloodstream",
+            "hint": "Where are the hormones released?",
+            "any": [
+              [
+                "blood*"
+              ]
+            ]
+          },
+          {
+            "text": "Blood carries hormones to target organs, where they produce an effect",
+            "hint": "Where do the hormones act?",
+            "any": [
+              [
+                "target"
+              ]
+            ]
+          },
+          {
+            "text": "Effects slower than the nervous system but act for longer",
+            "hint": "Compare with the nervous system.",
+            "any": [
+              [
+                "slow*|longer|long-lasting|long lasting"
+              ]
+            ]
+          },
+          {
+            "text": "Pituitary gland is the master gland, stimulating other glands",
+            "hint": "Which gland controls others?",
+            "any": [
+              [
+                "master gland"
+              ],
+              [
+                "pituitary",
+                "other gland*|stimulat*"
+              ]
+            ]
+          },
+          {
+            "text": "Examples of glands and positions",
+            "hint": "Name some glands.",
+            "any": [
+              [
+                "thyroid|adrenal|pancreas|ovar*|testes|testis"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              4,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The endocrine system is composed of glands, which secrete chemicals called hormones directly into the bloodstream. The blood carries the hormones to target organs, where they produce an effect. The effects are slower than the nervous system but act for longer. The pituitary gland is the master gland because its hormones stimulate other glands, such as the thyroid in the neck and the adrenal glands on the kidneys.",
+        "tests": [
+          {
+            "answer": "The endocrine system is composed of glands, which secrete chemicals called hormones directly into the bloodstream. The blood carries the hormones to target organs, where they produce an effect. The effects are slower than the nervous system but act for longer. The pituitary gland is the master gland because its hormones stimulate other glands, such as the thyroid in the neck and the adrenal glands on the kidneys.",
+            "expect": 4
+          },
+          {
+            "answer": "Glands make hormones.",
+            "expect": 2
+          },
+          {
+            "answer": "Glands secrete hormones into the blood, so the blood carries them to target organs. The pituitary is the master gland.",
+            "expect": 4
+          },
+          {
+            "answer": "It controls the body.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-human-endocrine-system-q27",
@@ -727,7 +1444,190 @@
         "Level 1 (1 to 2 marks): simple statements about one system or one difference.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Compare means giving similarities and differences side by side, for example \"nervous responses are faster, whereas hormonal responses are slower but last longer\"."
+      "explanation": "Compare means giving similarities and differences side by side, for example \"nervous responses are faster, whereas hormonal responses are slower but last longer\".",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both coordinate responses to changes / help maintain homeostasis",
+            "hint": "Give a similarity.",
+            "any": [
+              [
+                "both",
+                "coordinat*|respon*|homeosta*|control*|detect*|effector*|target*"
+              ]
+            ]
+          },
+          {
+            "text": "Nervous system uses electrical impulses along neurones",
+            "hint": "How does the nervous system send information?",
+            "any": [
+              [
+                "impulse*|electrical",
+                "neuron*|neurone*|nerve*|nervous"
+              ]
+            ]
+          },
+          {
+            "text": "Endocrine system uses hormones (chemicals) secreted by glands",
+            "hint": "How does the endocrine system send information?",
+            "any": [
+              [
+                "hormone*",
+                "gland*|chemical*|endocrine"
+              ]
+            ]
+          },
+          {
+            "text": "Hormones are carried in the blood",
+            "hint": "How are hormones transported?",
+            "any": [
+              [
+                "hormone*|endocrine",
+                "blood*"
+              ]
+            ]
+          },
+          {
+            "text": "Nervous responses are very fast; hormonal responses are slower to start",
+            "hint": "Compare the speed.",
+            "any": [
+              {
+                "terms": [
+                  "nervous|nerve*|impulse*",
+                  "fast*|quick*|rapid*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "endocrine|hormon*|chemical",
+                  "slow*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "hormones are faster|hormonal responses are faster|hormonal response is faster|endocrine system is faster|chemical responses are faster|chemical response is faster|hormones are quicker|hormones travel faster|hormones act faster|endocrine is faster|hormonal is faster|chemical is faster|hormones are shorter|hormones are short-lived|hormonal effects are short"
+              ]
+            ]
+          },
+          {
+            "text": "Nervous effects are short-lived; hormonal effects act for longer",
+            "hint": "Compare how long the effects last.",
+            "any": [
+              {
+                "terms": [
+                  "nervous|nerve*",
+                  "short*|brief"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "hormon*|endocrine|chemical",
+                  "longer|long-lasting|long lasting|long time"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Nervous responses act on a precise area; hormones travel all round the body but only affect target organs",
+            "hint": "Compare the area affected.",
+            "any": [
+              [
+                "precise|specific|localised|localized|particular",
+                "area|muscle*|gland*|place|target"
+              ],
+              [
+                "hormone*|blood",
+                "all round|around the body|whole body|many organs|several organs|target organ*"
+              ]
+            ]
+          },
+          {
+            "text": "Examples: reflexes (nervous); blood glucose, growth, menstrual cycle (hormonal)",
+            "hint": "Give an example of each.",
+            "any": [
+              [
+                "reflex*"
+              ],
+              [
+                "glucose|insulin|growth|menstrual|adrenaline"
+              ]
+            ]
+          },
+          {
+            "text": "Pituitary is the master gland; the systems can work together",
+            "hint": "How do the systems link?",
+            "any": [
+              [
+                "master gland"
+              ],
+              [
+                "together"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              5,
+              8
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Both systems coordinate responses to changes and help maintain homeostasis. The nervous system uses electrical impulses along neurones, whereas the endocrine system uses hormones secreted by glands. Hormones are carried in the blood, so nervous responses are very fast, whereas hormonal responses are slower to start. Nervous effects are short-lived, but hormonal effects act for longer. Nervous responses act on a precise area, whereas hormones travel all round the body but only affect target organs. For example, reflexes are nervous responses, while blood glucose is controlled by insulin. The pituitary is the master gland, and the two systems can work together.",
+        "tests": [
+          {
+            "answer": "Both systems coordinate responses to changes and help maintain homeostasis. The nervous system uses electrical impulses along neurones, whereas the endocrine system uses hormones secreted by glands. Hormones are carried in the blood, so nervous responses are very fast, whereas hormonal responses are slower to start. Nervous effects are short-lived, but hormonal effects act for longer. Nervous responses act on a precise area, whereas hormones travel all round the body but only affect target organs. For example, reflexes are nervous responses, while blood glucose is controlled by insulin. The pituitary is the master gland, and the two systems can work together.",
+            "expect": 6
+          },
+          {
+            "answer": "The nervous system uses impulses. The endocrine system uses hormones.",
+            "expect": 2
+          },
+          {
+            "answer": "Both coordinate responses. The nervous system uses electrical impulses along neurones, whereas hormones are carried in the blood, so nervous responses are faster but hormones last longer, for example insulin controls blood glucose.",
+            "expect": 5
+          },
+          {
+            "answer": "They are both in the body.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }
