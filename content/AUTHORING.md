@@ -281,3 +281,9 @@ file if any test fails or the model answer is not full marks.
   `{ "terms": ["mass", "÷", "volume"], "ordered": true }` matches "mass ÷ volume",
   "mass / volume" and "mass divided by volume", but not "mass × volume".
 - A `*` can end ANY word in a multi-word term: `"liv* longer"` matches "lives longer" and "living longer".
+- Possessives are stripped before matching ("substrate's" reads as "substrate"), and
+  abbreviations such as d.c., a.c., e.g. are read as "dc", "ac", "eg" and do not end a
+  sentence. One- and two-letter words (I, V, A, pH) match exactly, with no plural.
+- `firstN` splits a list item at "and"/"or" only when both sides are short (two words
+  or fewer, ignoring a/an/the): "vomiting and diarrhoea" is two answers, "keep raw and
+  cooked food separate" is one.

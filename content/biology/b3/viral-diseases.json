@@ -527,7 +527,49 @@
         "1 mark: fever (high temperature)",
         "1 mark: red skin rash"
       ],
-      "explanation": "The specification lists fever and a red skin rash as the symptoms of measles."
+      "explanation": "The specification lists fever and a red skin rash as the symptoms of measles.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Fever (high temperature)",
+            "hint": "Think about body temperature.",
+            "any": [
+              [
+                "fever|high temperature|raised temperature|hot"
+              ]
+            ]
+          },
+          {
+            "text": "Red skin rash",
+            "hint": "Think about the skin.",
+            "any": [
+              [
+                "rash|spots|red skin|blotch*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A fever and a red skin rash.",
+        "tests": [
+          {
+            "answer": "A fever and a red skin rash.",
+            "expect": 2
+          },
+          {
+            "answer": "Rash",
+            "expect": 1
+          },
+          {
+            "answer": "Vomiting, fever",
+            "expect": 1
+          },
+          {
+            "answer": "Diarrhoea and vomiting",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-viral-diseases-q16",
@@ -545,7 +587,35 @@
       "markScheme": [
         "1 mark: measles is serious and can be fatal if complications arise"
       ],
-      "explanation": "Measles is not a trivial illness; complications can kill, so children are vaccinated to prevent it."
+      "explanation": "Measles is not a trivial illness; complications can kill, so children are vaccinated to prevent it.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Measles is serious and can be fatal if complications arise",
+            "hint": "Think about how serious measles can be.",
+            "any": [
+              [
+                "fatal|deadly|lethal|death|die|dies|kill*|serious|dangerous|complication*|brain damage|blind*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Measles is a serious illness and can be fatal if complications arise.",
+        "tests": [
+          {
+            "answer": "Measles is a serious illness and can be fatal if complications arise.",
+            "expect": 1
+          },
+          {
+            "answer": "It can kill.",
+            "expect": 1
+          },
+          {
+            "answer": "It is itchy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-viral-diseases-q17",
@@ -565,7 +635,53 @@
         "1 mark: sexual contact",
         "1 mark: exchange of body fluids such as blood, e.g. drug users sharing needles"
       ],
-      "explanation": "HIV is spread by sexual contact and by the exchange of body fluids such as blood, for example when drug users share needles."
+      "explanation": "HIV is spread by sexual contact and by the exchange of body fluids such as blood, for example when drug users share needles.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Sexual contact",
+            "hint": "Think about intimate contact.",
+            "any": [
+              [
+                "sex*|intercourse"
+              ]
+            ]
+          },
+          {
+            "text": "Exchange of body fluids such as blood, e.g. drug users sharing needles",
+            "hint": "Think about body fluids.",
+            "any": [
+              [
+                "blood|bodily fluid*|body fluid*|needle*|syringe*|breast milk|breastfeed*|semen|transfusion*|birth|mother to baby|pregnan*"
+              ],
+              [
+                "blood|bodily fluid*|body fluid*|needle*|syringe*|breast milk|breastfeed*|semen|transfusion*|birth|mother to baby|pregnan*",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "By sexual contact, or by drug users sharing needles.",
+        "tests": [
+          {
+            "answer": "By sexual contact, or by drug users sharing needles.",
+            "expect": 2
+          },
+          {
+            "answer": "Unprotected sex",
+            "expect": 1
+          },
+          {
+            "answer": "Coughing, blood",
+            "expect": 1
+          },
+          {
+            "answer": "Coughing and sneezing",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-viral-diseases-q18",
@@ -584,7 +700,49 @@
         "1 mark: mosaic pattern of discolouration on the leaves",
         "1 mark: affects growth because there is less photosynthesis"
       ],
-      "explanation": "TMV shows as a mosaic of discoloured patches on leaves. These parts photosynthesise less, so growth is reduced."
+      "explanation": "TMV shows as a mosaic of discoloured patches on leaves. These parts photosynthesise less, so growth is reduced.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Mosaic pattern of discolouration on the leaves",
+            "hint": "Describe what the leaves look like.",
+            "any": [
+              [
+                "mosaic|discolo*|mottl*|patch*|yellow*|pale"
+              ]
+            ]
+          },
+          {
+            "text": "Affects growth because there is less photosynthesis",
+            "hint": "Link the leaf symptoms to a process the plant needs for growth.",
+            "any": [
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|smaller|slow*",
+                "photosynthes*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "TMV causes a mosaic pattern of discolouration on the leaves. This affects growth because there is less photosynthesis.",
+        "tests": [
+          {
+            "answer": "TMV causes a mosaic pattern of discolouration on the leaves. This affects growth because there is less photosynthesis.",
+            "expect": 2
+          },
+          {
+            "answer": "A mosaic pattern on the leaves.",
+            "expect": 1
+          },
+          {
+            "answer": "It reduces photosynthesis.",
+            "expect": 1
+          },
+          {
+            "answer": "It makes the roots rot.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-viral-diseases-q19",
@@ -606,7 +764,64 @@
         "1 mark: they control the virus (stop it reproducing)",
         "1 mark: so it does not attack/destroy the immune cells (and AIDS does not develop)"
       ],
-      "explanation": "The drugs keep HIV under control, which protects the immune cells and so prevents the person developing late stage HIV (AIDS)."
+      "explanation": "The drugs keep HIV under control, which protects the immune cells and so prevents the person developing late stage HIV (AIDS).",
+      "rubric": {
+        "points": [
+          {
+            "text": "They control the virus (stop it reproducing)",
+            "hint": "What do the drugs do to the virus?",
+            "any": [
+              [
+                "control*|stop*|prevent*|slow*|reduc*|block*|inhibit*",
+                "virus*|viral|hiv|it|reproduc*|replicat*|multipl*"
+              ]
+            ],
+            "reject": [
+              [
+                "cure*|kill* the virus|kills hiv|kill hiv|get rid of the virus|destroy* the virus"
+              ]
+            ]
+          },
+          {
+            "text": "So it does not attack / destroy the immune cells (and AIDS does not develop)",
+            "hint": "What does this protect, and what does it prevent?",
+            "any": [
+              [
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none|stop*|prevent*|protect*|less|fewer",
+                "attack*|destroy*|damag*|kill*|immune|cells",
+                "immune cell*|white blood cell*|lymphocyte*|t cell*|t-cell*|cd4*|immune system|cells"
+              ],
+              [
+                "aids",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none|prevent*|stop*|delay*"
+              ],
+              [
+                "immune cell*|white blood cell*|lymphocyte*|t cell*|t-cell*|cd4*|immune system",
+                "stay*|remain*|rise|rose|increas*|high|protect*|recover*|steady|stable"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The antiretroviral drugs control the virus and stop it reproducing. So it does not destroy the immune cells, and AIDS does not develop.",
+        "tests": [
+          {
+            "answer": "The antiretroviral drugs control the virus and stop it reproducing. So it does not destroy the immune cells, and AIDS does not develop.",
+            "expect": 2
+          },
+          {
+            "answer": "They stop the virus from reproducing.",
+            "expect": 1
+          },
+          {
+            "answer": "They prevent AIDS developing.",
+            "expect": 1
+          },
+          {
+            "answer": "They cure HIV by killing the virus.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-viral-diseases-q20",
@@ -627,7 +842,71 @@
       "markScheme": [
         "1 mark each for any two: using condoms; not sharing needles (needle exchange schemes); treating infected people with antiretroviral drugs; screening donated blood"
       ],
-      "explanation": "Each method stops body fluids being exchanged between an infected and an uninfected person."
+      "explanation": "Each method stops body fluids being exchanged between an infected and an uninfected person.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Using condoms",
+            "hint": "Think about protection during sex.",
+            "any": [
+              [
+                "condom*|barrier|femidom*|safe sex|protected sex|protection"
+              ]
+            ]
+          },
+          {
+            "text": "Not sharing needles (needle exchange schemes)",
+            "hint": "Think about drug users.",
+            "any": [
+              [
+                "needle*|syringe*"
+              ],
+              [
+                "needle*|syringe*",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none"
+              ]
+            ]
+          },
+          {
+            "text": "Treating infected people with antiretroviral drugs",
+            "hint": "Think about treatment of people who have HIV.",
+            "any": [
+              [
+                "antiretroviral*|anti-retroviral*|drug*|medic*|treat*|prep|pep"
+              ]
+            ]
+          },
+          {
+            "text": "Screening donated blood / testing",
+            "hint": "Think about checking blood or people.",
+            "any": [
+              [
+                "screen*|test*|check*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Using condoms; not sharing needles.",
+        "tests": [
+          {
+            "answer": "Using condoms; not sharing needles.",
+            "expect": 2
+          },
+          {
+            "answer": "Screening donated blood, antiretroviral drugs",
+            "expect": 2
+          },
+          {
+            "answer": "Vaccination, using condoms",
+            "expect": 1
+          },
+          {
+            "answer": "Washing hands, wearing a mask",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-viral-diseases-q21",
@@ -649,7 +928,64 @@
         "1 mark: so less light is absorbed and less photosynthesis happens",
         "1 mark: so less glucose is made for growth/making fruit"
       ],
-      "explanation": "The marks come from the full chain of reasoning: discolouration, less chlorophyll, less photosynthesis, less glucose for growth and fruit."
+      "explanation": "The marks come from the full chain of reasoning: discolouration, less chlorophyll, less photosynthesis, less glucose for growth and fruit.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Leaves become discoloured, so they have less chlorophyll",
+            "hint": "Link the leaf symptoms to a pigment.",
+            "any": [
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|smaller|slow*|without|no",
+                "chlorophyll"
+              ],
+              [
+                "chlorophyll",
+                "destroy*|damag*|lost|loss"
+              ]
+            ]
+          },
+          {
+            "text": "So less light is absorbed and less photosynthesis happens",
+            "hint": "Which process is affected?",
+            "any": [
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|smaller|slow*",
+                "photosynthes*|light"
+              ]
+            ]
+          },
+          {
+            "text": "So less glucose is made for growth / making fruit",
+            "hint": "What product does the plant then have less of?",
+            "any": [
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|smaller|slow*",
+                "glucose|sugar*|food|starch|energy"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The leaves become discoloured, so they have less chlorophyll. So less light is absorbed and less photosynthesis happens. So less glucose is made for growth and for making fruit.",
+        "tests": [
+          {
+            "answer": "The leaves become discoloured, so they have less chlorophyll. So less light is absorbed and less photosynthesis happens. So less glucose is made for growth and for making fruit.",
+            "expect": 3
+          },
+          {
+            "answer": "There is less photosynthesis so less glucose is made.",
+            "expect": 2
+          },
+          {
+            "answer": "The leaves have less chlorophyll.",
+            "expect": 1
+          },
+          {
+            "answer": "The virus eats the fruit.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-viral-diseases-q22",
@@ -672,7 +1008,61 @@
         "1 mark: so the immune system is badly damaged",
         "1 mark: so it cannot destroy the pathogens causing other infections"
       ],
-      "explanation": "HIV does not usually kill directly. By destroying immune cells it leaves the body unable to fight other infections or cancers."
+      "explanation": "HIV does not usually kill directly. By destroying immune cells it leaves the body unable to fight other infections or cancers.",
+      "rubric": {
+        "points": [
+          {
+            "text": "HIV has attacked / destroyed immune cells (white blood cells)",
+            "hint": "What does HIV attack?",
+            "any": [
+              [
+                "attack*|destroy*|kill*|damag*|infect*|reduc*|fewer|lower|less",
+                "immune cell*|white blood cell*|lymphocyte*|t cell*|t-cell*|cd4*|immune system"
+              ]
+            ]
+          },
+          {
+            "text": "So the immune system is badly damaged",
+            "hint": "What is the effect on the immune system as a whole?",
+            "any": [
+              [
+                "immune system|immunity",
+                "damag*|weak*|destroy*|fail*|work*|compromis*|broken|low"
+              ]
+            ]
+          },
+          {
+            "text": "So it cannot destroy the pathogens causing other infections",
+            "hint": "What can the body then not do?",
+            "any": [
+              [
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none|unable|cannot",
+                "destroy*|kill*|fight*|deal*|defend*|get rid|attack*|protect*",
+                "pathogen*|bacteri*|virus*|viral|microorganism*|microbe*|germ*|fung*|protist*|infection*|pneumonia|disease*|it|them"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "HIV has attacked and destroyed the immune cells. So the immune system is badly damaged, and it cannot destroy the pathogens that cause other infections such as pneumonia.",
+        "tests": [
+          {
+            "answer": "HIV has attacked and destroyed the immune cells. So the immune system is badly damaged, and it cannot destroy the pathogens that cause other infections such as pneumonia.",
+            "expect": 3
+          },
+          {
+            "answer": "HIV kills white blood cells so they can't fight the pneumonia.",
+            "expect": 2
+          },
+          {
+            "answer": "Their immune system is weak.",
+            "expect": 1
+          },
+          {
+            "answer": "AIDS causes pneumonia.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-viral-diseases-q23",
@@ -692,7 +1082,51 @@
         "1 mark: measles is spread through the air by droplets, so anyone nearby can be infected",
         "1 mark: HIV needs exchange of body fluids (sexual contact or blood), which happens much less often"
       ],
-      "explanation": "Breathing in droplets is an everyday event, whereas HIV transmission requires specific contact with body fluids."
+      "explanation": "Breathing in droplets is an everyday event, whereas HIV transmission requires specific contact with body fluids.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Measles is spread through the air by droplets, so anyone nearby can be infected",
+            "hint": "How is measles spread?",
+            "any": [
+              [
+                "droplet*|cough*|sneez*|inhal*|breath*|airborne|through the air|in the air|by air"
+              ]
+            ]
+          },
+          {
+            "text": "HIV needs exchange of body fluids (sexual contact or blood), which happens much less often",
+            "hint": "How is HIV spread?",
+            "any": [
+              [
+                "sex*|intercourse"
+              ],
+              [
+                "infected blood|through blood|by blood|in blood|via blood|blood transfusion*|blood products|shar* blood|contaminated blood|blood to blood|exchange of blood|exchanging blood|blood contact|blood or|blood and|such as blood|bodily fluid*|body fluid*|needle*|syringe*|breast milk|breastfeed*|semen|transfusion*|birth|mother to baby|pregnan*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Measles is spread through the air in droplets, so anyone nearby can be infected. HIV needs an exchange of body fluids, by sexual contact or blood, which happens much less often.",
+        "tests": [
+          {
+            "answer": "Measles is spread through the air in droplets, so anyone nearby can be infected. HIV needs an exchange of body fluids, by sexual contact or blood, which happens much less often.",
+            "expect": 2
+          },
+          {
+            "answer": "Measles is spread by coughs and sneezes.",
+            "expect": 1
+          },
+          {
+            "answer": "HIV is only spread by sex.",
+            "expect": 1
+          },
+          {
+            "answer": "Measles is more infectious.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-viral-diseases-q24",
@@ -707,7 +1141,117 @@
         "Level 1 (1 to 2 marks): some correct points from one or two areas.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A complete answer covers all three parts of the question: symptoms (fever, rash), spread (droplets) and control (mainly vaccination)."
+      "explanation": "A complete answer covers all three parts of the question: symptoms (fever, rash), spread (droplets) and control (mainly vaccination).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Viral disease",
+            "hint": "What type of pathogen causes measles?",
+            "any": [
+              [
+                "virus*|viral"
+              ]
+            ]
+          },
+          {
+            "text": "Symptoms: fever and red skin rash",
+            "hint": "Give the symptoms.",
+            "any": [
+              [
+                "fever|high temperature|rash"
+              ]
+            ]
+          },
+          {
+            "text": "Can be fatal if complications arise",
+            "hint": "How serious is measles?",
+            "any": [
+              [
+                "fatal|deadly|lethal|death|die|dies|kill*|serious|dangerous|complication*|brain damage|blind*"
+              ]
+            ]
+          },
+          {
+            "text": "Spread by inhalation of droplets from sneezes and coughs",
+            "hint": "How is measles spread?",
+            "any": [
+              [
+                "droplet*|cough*|sneez*|inhal*|breath*|airborne|through the air|in the air|by air"
+              ]
+            ]
+          },
+          {
+            "text": "Controlled by vaccination of young children",
+            "hint": "What is the main control method?",
+            "any": [
+              [
+                "vaccin*|immunis*|immuniz*|mmr"
+              ]
+            ]
+          },
+          {
+            "text": "Isolating infected people; covering coughs and sneezes",
+            "hint": "What else reduces spread?",
+            "any": [
+              [
+                "isolat*|quarantin*|stay* at home|keep* away|kept away"
+              ],
+              [
+                "cover*|tissue*|mask*",
+                "cough*|sneez*|mouth|nose"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              4,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              4,
+              5
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Measles is a viral disease. The symptoms are a fever and a red skin rash, and it can be fatal if complications arise. It is spread by inhaling droplets from coughs and sneezes. It is controlled by vaccinating young children, so they are immune. Infected people can also be isolated, and coughs and sneezes covered.",
+        "tests": [
+          {
+            "answer": "Measles is a viral disease. The symptoms are a fever and a red skin rash, and it can be fatal if complications arise. It is spread by inhaling droplets from coughs and sneezes. It is controlled by vaccinating young children, so they are immune. Infected people can also be isolated, and coughs and sneezes covered.",
+            "expect": 4
+          },
+          {
+            "answer": "It gives you a rash. It is spread by droplets. Children are vaccinated.",
+            "expect": 2
+          },
+          {
+            "answer": "It gives you a rash and a fever. It is spread by droplets, so children are vaccinated.",
+            "expect": 3
+          },
+          {
+            "answer": "It is spread by mosquitoes and treated with antibiotics.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-viral-diseases-q25",
@@ -723,7 +1267,169 @@
         "Level 1 (1 to 2 marks): simple, unlinked statements.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Higher-level answers describe the stages in order (flu-like illness, attack on immune cells, AIDS, other infections) and explain how each control method reduces spread or protects the immune system."
+      "explanation": "Higher-level answers describe the stages in order (flu-like illness, attack on immune cells, AIDS, other infections) and explain how each control method reduces spread or protects the immune system.",
+      "rubric": {
+        "points": [
+          {
+            "text": "HIV is a virus spread by sexual contact or exchange of body fluids such as blood (shared needles)",
+            "hint": "How is HIV spread?",
+            "any": [
+              [
+                "sex*|intercourse"
+              ],
+              [
+                "infected blood|through blood|by blood|in blood|via blood|blood transfusion*|blood products|shar* blood|contaminated blood|blood to blood|exchange of blood|exchanging blood|blood contact|blood or|blood and|such as blood|bodily fluid*|body fluid*|needle*|syringe*|breast milk|breastfeed*|semen|transfusion*|birth|mother to baby|pregnan*"
+              ]
+            ]
+          },
+          {
+            "text": "First causes a flu-like illness",
+            "hint": "What happens soon after infection?",
+            "any": [
+              [
+                "flu"
+              ]
+            ]
+          },
+          {
+            "text": "Virus reproduces inside cells and attacks the body's immune cells (white blood cells)",
+            "hint": "Which cells does HIV attack?",
+            "any": [
+              [
+                "attack*|destroy*|kill*|damag*|infect*|invade*",
+                "immune cell*|white blood cell*|lymphocyte*|t cell*|t-cell*|cd4*|immune system"
+              ]
+            ]
+          },
+          {
+            "text": "Immune system becomes badly damaged",
+            "hint": "What is the effect on the immune system?",
+            "any": [
+              [
+                "immune system|immunity",
+                "damag*|weak*|destroy*|fail*|compromis*|broken|low"
+              ]
+            ]
+          },
+          {
+            "text": "Late stage HIV infection (AIDS)",
+            "hint": "Name the late stage.",
+            "any": [
+              [
+                "aids|late stage|late-stage"
+              ]
+            ]
+          },
+          {
+            "text": "Body can no longer deal with other infections or cancers",
+            "hint": "What can the body then not do?",
+            "any": [
+              [
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none|unable|cannot|no longer",
+                "destroy*|kill*|fight*|deal*|defend*|get rid|protect*",
+                "pathogen*|bacteri*|virus*|viral|microorganism*|microbe*|germ*|fung*|protist*|infection*|cancer*|disease*|it|them"
+              ],
+              [
+                "infection*|cancer*|pneumonia",
+                "die|kill|fatal|death"
+              ]
+            ]
+          },
+          {
+            "text": "Antiretroviral drugs stop the virus reproducing so immune cells are protected and AIDS does not develop",
+            "hint": "How is HIV treated?",
+            "any": [
+              [
+                "antiretroviral*|anti-retroviral*"
+              ]
+            ]
+          },
+          {
+            "text": "Condoms prevent exchange of body fluids during sex",
+            "hint": "How can sexual transmission be reduced?",
+            "any": [
+              [
+                "condom*|barrier"
+              ]
+            ]
+          },
+          {
+            "text": "Not sharing needles / needle exchange; testing and screening blood",
+            "hint": "How can spread by blood be reduced?",
+            "any": [
+              [
+                "needle*|syringe*",
+                "shar*|exchange|clean|new|steril*"
+              ],
+              [
+                "needle*|syringe*",
+                "shar*",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none"
+              ],
+              [
+                "screen*|test*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "HIV is a virus spread by sexual contact or by exchange of body fluids such as blood, for example when drug users share needles. At first it causes a flu-like illness. The virus reproduces inside cells and attacks the body's immune cells. Over time the immune system becomes badly damaged and the person reaches late stage HIV infection, called AIDS. The body can then no longer deal with other infections or cancers. Antiretroviral drugs stop the virus reproducing, so the immune cells are protected and AIDS does not develop. Condoms prevent the exchange of body fluids during sex, and not sharing needles and screening blood also reduce spread.",
+        "tests": [
+          {
+            "answer": "HIV is a virus spread by sexual contact or by exchange of body fluids such as blood, for example when drug users share needles. At first it causes a flu-like illness. The virus reproduces inside cells and attacks the body's immune cells. Over time the immune system becomes badly damaged and the person reaches late stage HIV infection, called AIDS. The body can then no longer deal with other infections or cancers. Antiretroviral drugs stop the virus reproducing, so the immune cells are protected and AIDS does not develop. Condoms prevent the exchange of body fluids during sex, and not sharing needles and screening blood also reduce spread.",
+            "expect": 6
+          },
+          {
+            "answer": "HIV attacks the white blood cells, so the person gets AIDS. Antiretroviral drugs help. Use condoms.",
+            "expect": 4
+          },
+          {
+            "answer": "HIV is spread by sex. Use condoms.",
+            "expect": 2
+          },
+          {
+            "answer": "HIV is cured with antibiotics.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-viral-diseases-q26",
@@ -741,7 +1447,119 @@
         "Level 1 (1 to 2 marks): identifies the virus or gives an effect without linking it to photosynthesis.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Name the pathogen (TMV, a virus) and explain the chain from discolouration to reduced photosynthesis and growth."
+      "explanation": "Name the pathogen (TMV, a virus) and explain the chain from discolouration to reduced photosynthesis and growth.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Caused by tobacco mosaic virus (TMV)",
+            "hint": "Name the pathogen.",
+            "any": [
+              [
+                "tmv|tobacco mosaic"
+              ]
+            ]
+          },
+          {
+            "text": "A plant pathogen (virus) affecting many species",
+            "hint": "What type of pathogen is it?",
+            "any": [
+              [
+                "virus*|viral"
+              ]
+            ],
+            "reject": [
+              [
+                "it is a fung*|caused by a fung*|is a bacteri*|caused by bacteri*"
+              ]
+            ]
+          },
+          {
+            "text": "Causes discolouration of leaves in a mosaic pattern",
+            "hint": "Describe the symptom.",
+            "any": [
+              [
+                "mosaic|discolo*|mottl*|patch*|pale"
+              ]
+            ]
+          },
+          {
+            "text": "Discoloured areas lack chlorophyll",
+            "hint": "What is missing from the pale areas?",
+            "any": [
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|smaller|slow*|without|no",
+                "chlorophyll"
+              ]
+            ]
+          },
+          {
+            "text": "Less light absorbed, so less photosynthesis",
+            "hint": "Which process is affected?",
+            "any": [
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|smaller|slow*",
+                "photosynthes*|light"
+              ]
+            ]
+          },
+          {
+            "text": "Less glucose produced, so slower growth and lower yield of tomatoes",
+            "hint": "How does this affect growth and the crop?",
+            "any": [
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|smaller|slow*",
+                "glucose|sugar*|growth|grow*|yield|fruit|tomato*|crop"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The symptoms are caused by tobacco mosaic virus (TMV), a plant pathogen that affects many species. It causes discolouration of the leaves in a mosaic pattern. The discoloured areas lack chlorophyll, so less light is absorbed and there is less photosynthesis. This means less glucose is produced, so the plants grow more slowly and produce fewer tomatoes.",
+        "tests": [
+          {
+            "answer": "The symptoms are caused by tobacco mosaic virus (TMV), a plant pathogen that affects many species. It causes discolouration of the leaves in a mosaic pattern. The discoloured areas lack chlorophyll, so less light is absorbed and there is less photosynthesis. This means less glucose is produced, so the plants grow more slowly and produce fewer tomatoes.",
+            "expect": 4
+          },
+          {
+            "answer": "It is TMV, a virus. The leaves have less chlorophyll so there is less photosynthesis.",
+            "expect": 4
+          },
+          {
+            "answer": "It is tobacco mosaic virus.",
+            "expect": 2
+          },
+          {
+            "answer": "The plant needs more water.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-viral-diseases-q27",

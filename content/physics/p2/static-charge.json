@@ -417,6 +417,102 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 380 165\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><rect x=\"30\" y=\"70\" width=\"300\" height=\"20\" rx=\"4\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><path d=\"M150 58Q160 50 175 58T205 58T225 60L230 102Q215 110 200 102T170 102T145 104Z\" fill=\"#fde68a\" fill-opacity=\"0.5\"/><line x1=\"160\" y1=\"130\" x2=\"110\" y2=\"130\"/><path d=\"M110 130L117.2 126.5L117.2 133.5Z\" fill=\"currentColor\"/><line x1=\"200\" y1=\"130\" x2=\"250\" y2=\"130\"/><path d=\"M250 130L242.8 133.5L242.8 126.5Z\" fill=\"currentColor\"/><text x=\"180\" y=\"150\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">rubbing</text><line x1=\"80\" y1=\"70\" x2=\"80\" y2=\"40\" stroke-width=\"1\"/><text x=\"80\" y=\"34\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">polythene rod</text><line x1=\"220\" y1=\"56\" x2=\"280\" y2=\"30\" stroke-width=\"1\"/><text x=\"284\" y=\"30\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">cloth</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Electrons are transferred (by friction)",
+            "hint": "Which particles move when the rod is rubbed?",
+            "any": [
+              [
+                "electron*",
+                "transfer*|mov*|move|moved|rubbed off|go*|goes|went|pass*|taken|travel*|gain*"
+              ]
+            ],
+            "reject": [
+              [
+                "proton transfer*|protons transfer*|protone transfer*|protones transfer*|protoned transfer*|protond transfer*|protoning transfer*|protoner transfer*|protonest transfer*|protonion transfer*|protonions transfer*|protons move|protons moved|protons are transferred|protons were transferred|positive charges move|positive charge moves|gain protons|gains protons|gaine protons|gaines protons|gained protons|gaind protons|gaining protons|gainer protons|gainest protons|gainion protons|gainions protons|lose protons|loses protons|losee protons|losees protons|loseed protons|losed protons|loseing protons|loseer protons|loseest protons|loseion protons|loseions protons|lost protons|positive electrons"
+              ]
+            ]
+          },
+          {
+            "text": "From the cloth to the rod",
+            "hint": "Which way do they go?",
+            "any": [
+              {
+                "terms": [
+                  "from the cloth|off the cloth|from cloth",
+                  "rod|polythene"
+                ],
+                "ordered": true
+              },
+              [
+                "cloth",
+                "lose*|lost|gives|give*|gave",
+                "electron*"
+              ],
+              [
+                "gain*|receiv*|take*|took",
+                "electron*",
+                "from the cloth|from cloth|off the cloth"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "from the rod|from the polythene|off the rod",
+                  "cloth"
+                ],
+                "ordered": true
+              },
+              [
+                "cloth gain*|rod lose*|rod lost|rod gives|rod gave"
+              ]
+            ]
+          },
+          {
+            "text": "So the rod has more electrons than protons / gains electrons",
+            "hint": "What does the rod end up with?",
+            "any": [
+              [
+                "rod|polythene|it",
+                "gain*|receiv*|takes|took|gets",
+                "electron*"
+              ],
+              [
+                "more electrons|extra electrons"
+              ]
+            ],
+            "reject": [
+              [
+                "rod lose*|rod lost|rod gives|rod gave|gain protons|gains protons|gaine protons|gaines protons|gained protons|gaind protons|gaining protons|gainer protons|gainest protons|gainion protons|gainions protons"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Rubbing transfers electrons by friction. The electrons move from the cloth to the rod. So the rod gains electrons and has more electrons than protons, making it negatively charged.",
+        "tests": [
+          {
+            "answer": "Rubbing transfers electrons by friction. The electrons move from the cloth to the rod. So the rod gains electrons and has more electrons than protons, making it negatively charged.",
+            "expect": 3
+          },
+          {
+            "answer": "Friction makes electrons move from the cloth onto the rod, so the rod has more electrons than protons.",
+            "expect": 3
+          },
+          {
+            "answer": "Electrons are transferred by friction.",
+            "expect": 1
+          },
+          {
+            "answer": "The rod gains negative charge.",
+            "expect": 0
+          },
+          {
+            "answer": "Protons move from the rod to the cloth.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -434,7 +530,60 @@
       "acceptedAnswers": [
         "like charges repel",
         "unlike charges attract"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Like charges repel",
+            "hint": "What happens between two charges of the same type?",
+            "any": [
+              [
+                "like|same|similar",
+                "repel*"
+              ]
+            ],
+            "reject": [
+              [
+                "like charges attract|same charges attract|similar charges attract"
+              ]
+            ]
+          },
+          {
+            "text": "Unlike (opposite) charges attract",
+            "hint": "What happens between two different charges?",
+            "any": [
+              [
+                "unlike|opposite|different",
+                "attract*"
+              ]
+            ],
+            "reject": [
+              [
+                "unlike charges repel|opposite charges repel|different charges repel"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Like charges repel and unlike (opposite) charges attract.",
+        "tests": [
+          {
+            "answer": "Like charges repel and unlike (opposite) charges attract.",
+            "expect": 2
+          },
+          {
+            "answer": "Opposite charges attract and the same charges repel.",
+            "expect": 2
+          },
+          {
+            "answer": "Opposites attract.",
+            "expect": 1
+          },
+          {
+            "answer": "Like charges attract and unlike charges repel.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-static-charge-q13",
@@ -450,7 +599,50 @@
       "acceptedAnswers": [
         "electrons lost equal electrons gained",
         "charge transferred not created"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The number of electrons lost by one equals the number gained by the other / charge is transferred, not created",
+            "hint": "Where does the charge on each object come from?",
+            "any": [
+              [
+                "electron*",
+                "lost|lose*|gain*|transferred",
+                "equal*|same|number"
+              ],
+              [
+                "charge",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without",
+                "created|made|destroyed|produced"
+              ],
+              [
+                "charge",
+                "conserved|only transferred|just transferred|is transferred"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The number of electrons lost by one object equals the number gained by the other, because charge is only transferred, not created.",
+        "tests": [
+          {
+            "answer": "The number of electrons lost by one object equals the number gained by the other, because charge is only transferred, not created.",
+            "expect": 1
+          },
+          {
+            "answer": "The electrons the cloth loses are the same number as the rod gains.",
+            "expect": 1
+          },
+          {
+            "answer": "Because they were rubbed together.",
+            "expect": 0
+          },
+          {
+            "answer": "They are made of the same material.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-static-charge-q14",
@@ -469,7 +661,62 @@
         "suspend charged rod",
         "bring another charged rod near",
         "rod moves"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Hang a charged rod from a thread (so it can turn freely)",
+            "hint": "How can one rod be set up so it can move freely?",
+            "any": [
+              [
+                "hang*|hung|suspend*|thread|string|pivot*|balanc*|cradle"
+              ]
+            ]
+          },
+          {
+            "text": "Bring a second charged rod near without touching",
+            "hint": "What do you do with a second charged rod?",
+            "any": [
+              [
+                "rod|second|another|charged|object|balloon",
+                "near|close|toward*|next to|without touching|not touching"
+              ]
+            ]
+          },
+          {
+            "text": "The hanging rod moves away (like charges) or towards (unlike charges)",
+            "hint": "What do you observe?",
+            "any": [
+              [
+                "mov*|turn*|rotat*|swing*|spin*",
+                "away|toward*"
+              ],
+              [
+                "repel*|attract*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Rub a rod and hang it from a thread so it can turn freely. Bring a second charged rod near it without touching. The hanging rod moves away if the charges are like, or towards it if they are unlike.",
+        "tests": [
+          {
+            "answer": "Rub a rod and hang it from a thread so it can turn freely. Bring a second charged rod near it without touching. The hanging rod moves away if the charges are like, or towards it if they are unlike.",
+            "expect": 3
+          },
+          {
+            "answer": "Hang a charged rod on a string and hold another charged rod close to it. The hanging rod turns away.",
+            "expect": 3
+          },
+          {
+            "answer": "Bring two charged rods close together and they repel.",
+            "expect": 2
+          },
+          {
+            "answer": "Rub a balloon on your hair.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-static-charge-q15",
@@ -486,7 +733,56 @@
       "acceptedAnswers": [
         "metal is a conductor",
         "electrons flow through hand to earth"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Metal is a conductor",
+            "hint": "What kind of material is metal, electrically?",
+            "any": [
+              [
+                "metal|it",
+                "conduct*"
+              ]
+            ],
+            "reject": [
+              [
+                "metal is an insulator|metal insulates"
+              ]
+            ]
+          },
+          {
+            "text": "Electrons flow through it and the person to / from earth, so no charge builds up",
+            "hint": "Where does any charge go?",
+            "any": [
+              [
+                "electron*|charge*",
+                "flow*|mov*|pass*|go*|goes|travel*|conducted|lost",
+                "hand|person|body|earth|ground|you|away"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Metal is a conductor, so any electrons transferred flow through it and through the person to or from earth, which means no charge builds up.",
+        "tests": [
+          {
+            "answer": "Metal is a conductor, so any electrons transferred flow through it and through the person to or from earth, which means no charge builds up.",
+            "expect": 2
+          },
+          {
+            "answer": "Metal conducts, so the charge flows through your hand to the earth.",
+            "expect": 2
+          },
+          {
+            "answer": "Metal is a conductor.",
+            "expect": 1
+          },
+          {
+            "answer": "Because metal is hard.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-static-charge-q16",
@@ -506,6 +802,50 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 380 270\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><circle cx=\"110\" cy=\"80\" r=\"55\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><rect x=\"95\" y=\"135\" width=\"30\" height=\"110\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><rect x=\"60\" y=\"245\" width=\"100\" height=\"14\"/><circle cx=\"290\" cy=\"90\" r=\"25\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><line x1=\"290\" y1=\"115\" x2=\"290\" y2=\"200\"/><line x1=\"290\" y1=\"200\" x2=\"290\" y2=\"210\"/><line x1=\"276\" y1=\"210\" x2=\"304\" y2=\"210\"/><line x1=\"281\" y1=\"216\" x2=\"299\" y2=\"216\"/><line x1=\"286\" y1=\"222\" x2=\"294\" y2=\"222\"/><text x=\"110\" y=\"85\" font-size=\"16\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" font-weight=\"bold\">− − −</text><text x=\"110\" y=\"16\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">charged dome</text><text x=\"290\" y=\"52\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">earthed metal sphere</text><text x=\"212\" y=\"150\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">air gap</text><line x1=\"170\" y1=\"135\" x2=\"262\" y2=\"135\" stroke-width=\"1\"/><path d=\"M170 135L176.3 132L176.3 138Z\" fill=\"currentColor\"/><path d=\"M262 135L255.7 138L255.7 132Z\" fill=\"currentColor\"/></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Charge builds up so the potential difference between the object and earth becomes large",
+            "hint": "What becomes very large as charge builds up?",
+            "any": [
+              [
+                "potential difference|pd|p.d|voltage",
+                "large|high|big|increas*|huge|enough"
+              ]
+            ]
+          },
+          {
+            "text": "Electrons jump across the air gap (to earth), producing a spark",
+            "hint": "What crosses the gap?",
+            "any": [
+              [
+                "electron*|charge*",
+                "jump*|flow*|cross*|mov*|travel*|pass*",
+                "gap|air|earth|sphere"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Charge builds up on the dome, so the potential difference between the dome and earth becomes large. When it is large enough, electrons jump across the air gap to the earthed sphere, producing a spark.",
+        "tests": [
+          {
+            "answer": "Charge builds up on the dome, so the potential difference between the dome and earth becomes large. When it is large enough, electrons jump across the air gap to the earthed sphere, producing a spark.",
+            "expect": 2
+          },
+          {
+            "answer": "The potential difference gets very high so electrons jump across the gap.",
+            "expect": 2
+          },
+          {
+            "answer": "Electrons jump across the gap.",
+            "expect": 1
+          },
+          {
+            "answer": "The dome is charged.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -523,7 +863,68 @@
       "acceptedAnswers": [
         "negative",
         "gained electrons"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Negative",
+            "hint": "Give the charge on the cloth.",
+            "any": [
+              [
+                "negative"
+              ]
+            ],
+            "reject": [
+              [
+                "cloth is positive|positive charge on the cloth|cloth has a positive|cloth becomes positive|cloth is positively"
+              ]
+            ]
+          },
+          {
+            "text": "Electrons moved from the rod to the cloth, so the cloth gained electrons",
+            "hint": "Explain using electrons where the charge came from.",
+            "any": [
+              {
+                "terms": [
+                  "electron*",
+                  "rod|acetate",
+                  "cloth"
+                ],
+                "ordered": true
+              },
+              [
+                "cloth|it",
+                "gain*|receiv*|took|take*",
+                "electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "cloth lost electrons|cloth loses electrons|cloth lose electrons|gained protons|gains protons|lost protons|protons moved|protons move|protons are transferred"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The cloth is negative. Electrons moved from the rod to the cloth, so the cloth gained electrons.",
+        "tests": [
+          {
+            "answer": "The cloth is negative. Electrons moved from the rod to the cloth, so the cloth gained electrons.",
+            "expect": 2
+          },
+          {
+            "answer": "Negative, because it gained electrons from the rod.",
+            "expect": 2
+          },
+          {
+            "answer": "Negative.",
+            "expect": 1
+          },
+          {
+            "answer": "Positive, because it gained protons.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-static-charge-q18",
@@ -542,7 +943,68 @@
         "each hair has same charge",
         "like charges repel",
         "electrons transferred"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Electrons are transferred between the hair and the balloon",
+            "hint": "Which particles move during rubbing?",
+            "any": [
+              [
+                "electron*",
+                "transfer*|mov*|move|moved|rubbed off|go*|goes|went|pass*|taken|travel*|gain*|lose*|lost"
+              ]
+            ],
+            "reject": [
+              [
+                "proton transfer*|protons transfer*|protone transfer*|protones transfer*|protoned transfer*|protond transfer*|protoning transfer*|protoner transfer*|protonest transfer*|protonion transfer*|protonions transfer*|protons move|protons moved|protons are transferred|protons were transferred|positive charges move|positive charge moves|gain protons|gains protons|gaine protons|gaines protons|gained protons|gaind protons|gaining protons|gainer protons|gainest protons|gainion protons|gainions protons|lose protons|loses protons|losee protons|losees protons|loseed protons|losed protons|loseing protons|loseer protons|loseest protons|loseion protons|loseions protons|lost protons|positive electrons"
+              ]
+            ]
+          },
+          {
+            "text": "Each strand of hair gets the same type of charge",
+            "hint": "What charge does each strand have?",
+            "any": [
+              [
+                "same|similar",
+                "charge*|type"
+              ],
+              [
+                "all|each|every",
+                "positive|negative"
+              ]
+            ]
+          },
+          {
+            "text": "Like charges repel, so the strands push apart",
+            "hint": "What happens between strands with the same charge?",
+            "any": [
+              [
+                "repel*|push apart|pushs apart|pushe apart|pushes apart|pushed apart|pushd apart|pushing apart|pusher apart|pushest apart|pushion apart|pushions apart|push away|pushs away|pushe away|pushes away|pushed away|pushd away|pushing away|pusher away|pushest away|pushion away|pushions away|repulsion|pushes each other"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Electrons are transferred from the hair to the balloon. Each strand of hair loses electrons, so they all get the same type of charge (positive). Like charges repel, so the strands push each other apart.",
+        "tests": [
+          {
+            "answer": "Electrons are transferred from the hair to the balloon. Each strand of hair loses electrons, so they all get the same type of charge (positive). Like charges repel, so the strands push each other apart.",
+            "expect": 3
+          },
+          {
+            "answer": "Electrons move from the hair to the balloon. All the hairs are positive so they repel each other.",
+            "expect": 3
+          },
+          {
+            "answer": "The hairs all have the same charge so they repel.",
+            "expect": 2
+          },
+          {
+            "answer": "The hair is attracted to the balloon.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-static-charge-q19",
@@ -557,7 +1019,187 @@
         "Level 2 (3 to 4 marks): correct idea of electron transfer and at least one correct force rule.",
         "Level 1 (1 to 2 marks): simple statements such as 'rubbing makes things charged' or 'opposites attract'."
       ],
-      "explanation": "Top answers stay precise: electrons move, the gainer is negative, the loser is equally positive, and like repel while unlike attract without contact."
+      "explanation": "Top answers stay precise: electrons move, the gainer is negative, the loser is equally positive, and like repel while unlike attract without contact.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Atoms contain protons (positive) and electrons (negative); uncharged objects have equal numbers",
+            "hint": "Describe the charged particles in atoms.",
+            "any": [
+              [
+                "electron*",
+                "negative"
+              ],
+              [
+                "proton*",
+                "positive"
+              ],
+              [
+                "equal",
+                "number*"
+              ]
+            ]
+          },
+          {
+            "text": "Rubbing (friction) transfers electrons from one material to the other",
+            "hint": "What does rubbing do?",
+            "any": [
+              [
+                "electron*",
+                "transfer*|mov*|move|moved|rubbed off|go*|goes|went|pass*|taken|travel*"
+              ],
+              [
+                "friction|rub*",
+                "electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "proton transfer*|protons transfer*|protone transfer*|protones transfer*|protoned transfer*|protond transfer*|protoning transfer*|protoner transfer*|protonest transfer*|protonion transfer*|protonions transfer*|protons move|protons moved|protons are transferred|protons were transferred|positive charges move|positive charge moves|gain protons|gains protons|gaine protons|gaines protons|gained protons|gaind protons|gaining protons|gainer protons|gainest protons|gainion protons|gainions protons|lose protons|loses protons|losee protons|losees protons|loseed protons|losed protons|loseing protons|loseer protons|loseest protons|loseion protons|loseions protons|lost protons|positive electrons"
+              ]
+            ]
+          },
+          {
+            "text": "Only electrons move; protons stay in the nuclei",
+            "hint": "Which particles can move?",
+            "any": [
+              [
+                "only",
+                "electron*"
+              ],
+              [
+                "proton*",
+                "stay*|fixed|nucleus|nuclei|cant move|cannot move|dont move|do not move"
+              ]
+            ]
+          },
+          {
+            "text": "The material gaining electrons becomes negative",
+            "hint": "What happens to the material that gains electrons?",
+            "any": [
+              [
+                "gain*|receiv*|more electrons",
+                "negative"
+              ]
+            ]
+          },
+          {
+            "text": "The material losing electrons becomes (equally) positive",
+            "hint": "What happens to the material that loses electrons?",
+            "any": [
+              [
+                "lose*|lost|loses|fewer electrons",
+                "positive"
+              ]
+            ]
+          },
+          {
+            "text": "Insulators hold the charge because electrons cannot flow",
+            "hint": "Why does the charge stay on the insulators?",
+            "any": [
+              [
+                "insulat*",
+                "hold*|keep*|stay*|cannot|cant|not|remain*|flow*|conduct*"
+              ]
+            ]
+          },
+          {
+            "text": "Like charges repel, unlike charges attract",
+            "hint": "Give the force rules.",
+            "any": [
+              [
+                "like|same",
+                "repel*"
+              ],
+              [
+                "unlike|opposite",
+                "attract*"
+              ]
+            ],
+            "reject": [
+              [
+                "like charges attract|same charges attract|unlike charges repel|opposite charges repel"
+              ]
+            ]
+          },
+          {
+            "text": "The forces are non-contact (e.g. a suspended charged rod turns); build-up of charge can lead to sparking",
+            "hint": "Do the objects need to touch? What evidence shows this?",
+            "any": [
+              [
+                "non contact|non-contact|noncontact|without touching|not touching|no contact"
+              ],
+              [
+                "hang*|suspend*"
+              ],
+              [
+                "spark*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              4,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              2
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Atoms contain positive protons in the nucleus and negative electrons; an uncharged object has equal numbers of each. When two insulating materials are rubbed together, friction transfers electrons from one material to the other. Only the electrons move; the protons stay in the nuclei. The material that gains electrons becomes negative, and the material that loses electrons becomes equally positive. The charge stays because insulators do not let electrons flow away. Like charges repel and unlike charges attract, and these are non-contact forces, so a hanging charged rod turns when another charged rod is brought near it.",
+        "tests": [
+          {
+            "answer": "Atoms contain positive protons in the nucleus and negative electrons; an uncharged object has equal numbers of each. When two insulating materials are rubbed together, friction transfers electrons from one material to the other. Only the electrons move; the protons stay in the nuclei. The material that gains electrons becomes negative, and the material that loses electrons becomes equally positive. The charge stays because insulators do not let electrons flow away. Like charges repel and unlike charges attract, and these are non-contact forces, so a hanging charged rod turns when another charged rod is brought near it.",
+            "expect": 6
+          },
+          {
+            "answer": "When you rub two insulators, friction transfers electrons from one to the other. The one that gains electrons becomes negative and the one that loses electrons becomes positive. Like charges repel and unlike charges attract, so they are non-contact forces.",
+            "expect": 6
+          },
+          {
+            "answer": "Rubbing transfers electrons. Opposite charges attract.",
+            "expect": 2
+          },
+          {
+            "answer": "Rubbing makes things charged.",
+            "expect": 0
+          },
+          {
+            "answer": "Rubbing moves protons onto the cloth, so it becomes positive.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p2-static-charge-q20",
@@ -571,7 +1213,131 @@
         "Level 2 (3 to 4 marks): explains charge build-up by friction, the spark risk with flammable vapour, and a sensible earthing method.",
         "Level 1 (1 to 2 marks): identifies a spark or fire risk, or earthing, with little explanation."
       ],
-      "explanation": "The danger is sparking near flammable vapour. Earthing lets charge flow away steadily so the pd never gets large enough for a spark."
+      "explanation": "The danger is sparking near flammable vapour. Earthing lets charge flow away steadily so the pd never gets large enough for a spark.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Friction between the fuel and the pipe transfers electrons",
+            "hint": "What causes the charge to build up?",
+            "any": [
+              [
+                "friction|rub*"
+              ],
+              [
+                "electron*",
+                "transfer*|mov*|move|moved|rubbed off|go*|goes|went|pass*|taken|travel*"
+              ]
+            ]
+          },
+          {
+            "text": "Charge builds up on the pipe / nozzle / car",
+            "hint": "What happens to the charge?",
+            "any": [
+              [
+                "charge*|electron*",
+                "build*|builds up|accumulat*|collect*|increas*"
+              ]
+            ]
+          },
+          {
+            "text": "The potential difference between the charged object and earth increases",
+            "hint": "What happens to the potential difference?",
+            "any": [
+              [
+                "potential difference|pd|p.d|voltage",
+                "increas*|large|high|big|huge"
+              ]
+            ]
+          },
+          {
+            "text": "If large enough, a spark can jump across the gap",
+            "hint": "What can happen when the pd is large?",
+            "any": [
+              [
+                "spark*"
+              ]
+            ]
+          },
+          {
+            "text": "Petrol vapour is flammable, so a spark could cause a fire or explosion",
+            "hint": "Why is a spark especially dangerous here?",
+            "any": [
+              [
+                "fire|explo*|ignit*|flammable|burn*"
+              ]
+            ]
+          },
+          {
+            "text": "Earth the nozzle / tanker with a conducting wire",
+            "hint": "How can the charge be stopped from building up?",
+            "any": [
+              [
+                "earth*|ground*",
+                "connect*|wire*|cable*|strap*|lead|conduct*|nozzle|tanker|pipe|car"
+              ],
+              [
+                "metal|conducting",
+                "nozzle|pipe|hose"
+              ]
+            ]
+          },
+          {
+            "text": "So electrons flow away safely before charge builds up",
+            "hint": "Explain how that method reduces the danger.",
+            "any": [
+              [
+                "electron*|charge*",
+                "flow*|conducted|go*|goes|travel*|pass*|mov*|escape*",
+                "away|earth|ground|safely"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Friction between the fuel and the plastic pipe transfers electrons, so charge builds up on the pipe, nozzle or car. This increases the potential difference between the charged object and earth. If it becomes large enough, a spark can jump across the gap, and because petrol vapour is flammable the spark could cause a fire or explosion. To reduce the danger, the nozzle and car should be earthed with a conducting wire, so electrons flow away to earth safely before the charge can build up.",
+        "tests": [
+          {
+            "answer": "Friction between the fuel and the plastic pipe transfers electrons, so charge builds up on the pipe, nozzle or car. This increases the potential difference between the charged object and earth. If it becomes large enough, a spark can jump across the gap, and because petrol vapour is flammable the spark could cause a fire or explosion. To reduce the danger, the nozzle and car should be earthed with a conducting wire, so electrons flow away to earth safely before the charge can build up.",
+            "expect": 4
+          },
+          {
+            "answer": "Friction makes charge build up on the pipe, so a spark could jump and set fire to the petrol vapour. Earthing the nozzle with a wire lets the charge flow away to earth.",
+            "expect": 4
+          },
+          {
+            "answer": "A spark could set fire to the petrol.",
+            "expect": 2
+          },
+          {
+            "answer": "It could be dangerous.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-static-charge-q21",
@@ -681,7 +1447,44 @@
       "explanation": "Electrons are negatively charged; protons are positively charged.",
       "acceptedAnswers": [
         "negative"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Negative",
+            "hint": "Is an electron positive or negative?",
+            "any": [
+              [
+                "negative"
+              ]
+            ],
+            "reject": [
+              [
+                "positive|neutral|no charge"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Negative.",
+        "tests": [
+          {
+            "answer": "Negative.",
+            "expect": 1
+          },
+          {
+            "answer": "A negative charge.",
+            "expect": 1
+          },
+          {
+            "answer": "Positive.",
+            "expect": 0
+          },
+          {
+            "answer": "It has no charge.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-static-charge-q26",
@@ -698,7 +1501,59 @@
       "acceptedAnswers": [
         "positive",
         "lost electrons"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Positive (unlike charges attract)",
+            "hint": "What charge is attracted to a negative rod?",
+            "any": [
+              [
+                "positive"
+              ]
+            ],
+            "reject": [
+              [
+                "rubbed rod is negative|it is negative|it is negatively charged|it has a negative charge"
+              ]
+            ]
+          },
+          {
+            "text": "It lost electrons (to the cloth) during rubbing",
+            "hint": "What happened to the rod's electrons?",
+            "any": [
+              [
+                "lost|lose*|loses|gave|give*|removed|taken|transferred|moved|rubbed off",
+                "electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "rod gained electrons|it gained electrons|it gains electrons|rod gains electrons|it gained protons|rod gained protons|gains protons|gained protons"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The rubbed rod is positive, because unlike charges attract. It lost electrons to the cloth during rubbing.",
+        "tests": [
+          {
+            "answer": "The rubbed rod is positive, because unlike charges attract. It lost electrons to the cloth during rubbing.",
+            "expect": 2
+          },
+          {
+            "answer": "Positive. Electrons were rubbed off it onto the cloth.",
+            "expect": 2
+          },
+          {
+            "answer": "Positive.",
+            "expect": 1
+          },
+          {
+            "answer": "Negative, because it gained electrons.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-static-charge-q27",
@@ -721,6 +1576,60 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 400 285\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><path d=\"M70 110Q50 80 85 70Q95 35 145 45Q175 15 220 40Q265 30 280 65Q320 75 300 110Z\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><text x=\"185\" y=\"103\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" font-weight=\"bold\">− − − − − − −</text><text x=\"185\" y=\"66\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">thundercloud</text><line x1=\"20\" y1=\"250\" x2=\"380\" y2=\"250\"/><text x=\"190\" y=\"240\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" font-weight=\"bold\">+ + + + + + + + +</text><text x=\"190\" y=\"272\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">ground</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Charge builds up in the cloud (e.g. by friction between particles)",
+            "hint": "What happens to charge in the cloud?",
+            "any": [
+              [
+                "charge*|electron*",
+                "build*|builds up|accumulat*|collect*|separat*"
+              ]
+            ]
+          },
+          {
+            "text": "The potential difference between the cloud and the ground becomes very large",
+            "hint": "What becomes very large?",
+            "any": [
+              [
+                "potential difference|pd|p.d|voltage",
+                "large|high|big|huge|increas*|very"
+              ]
+            ]
+          },
+          {
+            "text": "Charge (electrons) flows through the air as a giant spark",
+            "hint": "What then crosses the gap between cloud and ground?",
+            "any": [
+              [
+                "charge*|electron*|current",
+                "flow*|jump*|travel*|mov*|pass*|discharg*",
+                "air|ground|earth"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Charge builds up in the cloud by friction between ice particles. The potential difference between the cloud and the ground becomes very large. Charge, as electrons, then flows through the air to the ground as a giant spark, which is lightning.",
+        "tests": [
+          {
+            "answer": "Charge builds up in the cloud by friction between ice particles. The potential difference between the cloud and the ground becomes very large. Charge, as electrons, then flows through the air to the ground as a giant spark, which is lightning.",
+            "expect": 3
+          },
+          {
+            "answer": "Charge builds up in the cloud by friction, so there is a huge potential difference between the cloud and the ground, and electrons jump through the air as a spark.",
+            "expect": 3
+          },
+          {
+            "answer": "Charge builds up in the cloud.",
+            "expect": 1
+          },
+          {
+            "answer": "The cloud gets angry and makes electricity.",
+            "expect": 0
+          }
+        ]
       }
     }
   ]

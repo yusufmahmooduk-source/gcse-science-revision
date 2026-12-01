@@ -27,18 +27,22 @@ export function normalise(text) {
   return String(text)
     .toLowerCase()
     .replace(/[’‘`]/g, "'")
+    .replace(/'s\b/g, "")
     .replace(/n't\b/g, "nt")
+    .replace(/\b([a-z])\.([a-z])\.?(?![a-z])/g, "$1$2")
     .replace(/÷|\bdivided by\b|(?<=[a-z0-9)\]]\s*)\/(?=\s*[a-z0-9(])/g, " divided by ")
     .replace(/×|\bmultiplied by\b/g, " times ")
     .replace(/'/g, "")
     .replace(/[“”"]/g, " ")
-    .replace(/[^a-z0-9.%°\s→⁺⁻₀-₉²³+-]/g, " ")
+    .replace(/[^a-z0-9.,%°\s→⁺⁻₀-₉²³+-]/g, " ")
+    .replace(/,(?!\d)/g, " , ")
     .replace(/\s+/g, " ")
     .trim();
 }
 
 function sentences(text) {
   return String(text)
+    .replace(/\b([a-zA-Z])\.([a-zA-Z])\.?(?![a-zA-Z])/g, "$1$2")
     .split(/(?<=[.!?;\n])\s+|\n+/)
     .map((s) => normalise(s).replace(/[.!?;]+$/g, "").trim())
     .filter(Boolean);
@@ -48,6 +52,7 @@ const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 function wordRegex(word) {
   if (word.endsWith("*")) return `${esc(word.slice(0, -1))}[a-z0-9]*`;
+  if (word.length <= 2) return esc(word); // single letters/symbols: exact only
   return `${esc(word)}(?:s|es)?`; // plain word: allow simple plurals / verb -s
 }
 
@@ -63,10 +68,10 @@ function termRegex(term) {
         .map((w) => {
           const star = w.endsWith("*");
           const n = normalise(w.replace(/\*+$/, ""));
-          return n ? n.split(" ").map((x, i, arr) => wordRegex(i === arr.length - 1 && star ? x + "*" : x)).join("\\s+") : "";
+          return n ? n.split(" ").map((x, i, arr) => wordRegex(i === arr.length - 1 && star ? x + "*" : x)).join("\\s+(?:,\\s+)?") : "";
         })
         .filter(Boolean)
-        .join("\\s+"),
+        .join("\\s+(?:,\\s+)?"),
     )
     .filter(Boolean);
   const re = new RegExp(`(?:^|[^a-z0-9])(${alts.join("|")})(?![a-z0-9])`, "g");
@@ -85,7 +90,9 @@ function termHits(term, s, allowNegated) {
   let m;
   while ((m = re.exec(s))) {
     const start = m.index + m[0].length - m[1].length;
-    if (allowNegated || !NEG_BEFORE.test(s.slice(0, start))) hits.push(start);
+    // only look back within the same clause (stop at a comma or a joining word)
+    const before = s.slice(0, start).split(/ , | which | that | but | so | because | whereas | while | and /).pop();
+    if (allowNegated || !NEG_BEFORE.test(" " + before)) hits.push(start);
     re.lastIndex = m.index + 1;
   }
   return hits;
@@ -115,10 +122,13 @@ function findPattern(patterns, sents) {
 
 /** For "Give two..." questions: keep only the first N answers the student listed. */
 function firstAnswers(answer, n) {
-  const items = String(answer)
-    .split(/\n+|;|,|\.\s|\s+and\s+|\s+also\s+|\b\d+[.)]\s+/)
-    .map((x) => x.trim())
-    .filter((x) => x.length > 1);
+  const clean = (arr) => arr.map((x) => x.trim()).filter((x) => x.length > 1);
+  const items = clean(String(answer).split(/\n+|;|,|\.\s|\b\d+[.)]\s+/)).flatMap((item) => {
+    // "vomiting and diarrhoea" is two answers; "keep raw and cooked food separate" is one
+    const parts = item.split(/\s+(?:and|also|or)\s+/);
+    const words = (p) => p.trim().split(/\s+/).filter((w) => !/^(a|an|the|some)$/i.test(w)).length;
+    return parts.length > 1 && parts.every((p) => words(p) <= 2) ? clean(parts) : [item];
+  });
   return items.slice(0, n).join(". ");
 }
 
