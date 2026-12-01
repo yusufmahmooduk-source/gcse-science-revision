@@ -510,7 +510,41 @@
       "markScheme": [
         "1 mark: whenever two objects interact, the forces they exert on each other are equal and opposite"
       ],
-      "explanation": "The law must mention two objects interacting and the forces being equal (in size) and opposite (in direction)."
+      "explanation": "The law must mention two objects interacting and the forces being equal (in size) and opposite (in direction).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Whenever two objects interact, the forces they exert on each other are equal and opposite",
+            "hint": "Mention two objects interacting, and compare the sizes and directions of the forces.",
+            "any": [
+              [
+                "two objects|2 objects|two bodies|one object|object a|each other|another object|other object",
+                "equal|same size|same magnitude",
+                "opposite"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Whenever two objects interact, the forces they exert on each other are equal and opposite.",
+        "tests": [
+          {
+            "answer": "Whenever two objects interact, the forces they exert on each other are equal and opposite.",
+            "expect": 1
+          },
+          {
+            "answer": "When object A exerts a force on object B, B exerts an equal and opposite force on A.",
+            "expect": 1
+          },
+          {
+            "answer": "Every action has an equal and opposite reaction.",
+            "expect": 0
+          },
+          {
+            "answer": "Force equals mass times acceleration.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-third-law-q17",
@@ -532,6 +566,70 @@
       "explanation": "Newton's Third Law: the wall exerts a force of the same size (200 N) on the man, in the opposite direction.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"currentColor\"/></marker></defs><line x1=\"20\" y1=\"220\" x2=\"380\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"300\" y=\"30\" width=\"30\" height=\"190\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"300\" y1=\"38\" x2=\"330\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"300\" y1=\"52\" x2=\"330\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"300\" y1=\"66\" x2=\"330\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"300\" y1=\"80\" x2=\"330\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"300\" y1=\"94\" x2=\"330\" y2=\"86\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"300\" y1=\"108\" x2=\"330\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"300\" y1=\"122\" x2=\"330\" y2=\"114\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"300\" y1=\"136\" x2=\"330\" y2=\"128\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"300\" y1=\"150\" x2=\"330\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"300\" y1=\"164\" x2=\"330\" y2=\"156\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"300\" y1=\"178\" x2=\"330\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"300\" y1=\"192\" x2=\"330\" y2=\"184\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"300\" y1=\"206\" x2=\"330\" y2=\"198\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><text x=\"315\" y=\"22\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">wall</text><circle cx=\"220\" cy=\"112\" r=\"12\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"220\" y1=\"124\" x2=\"220\" y2=\"172\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"196\" y1=\"138.4\" x2=\"244\" y2=\"138.4\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"220\" y1=\"172\" x2=\"203.2\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"220\" y1=\"172\" x2=\"236.8\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"244\" y1=\"138\" x2=\"300\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"260\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"2.5\" marker-end=\"url(#ar)\"/><text x=\"280\" y=\"100\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">200 N</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "200 N",
+            "hint": "Give the size of the force.",
+            "any": [
+              [
+                "200"
+              ],
+              [
+                "same size|equal|same magnitude|same force"
+              ]
+            ],
+            "reject": [
+              [
+                "100 n|400 n|less than 200|more than 200|bigger than 200|smaller than 200"
+              ]
+            ]
+          },
+          {
+            "text": "In the opposite direction (away from the wall / towards the man)",
+            "hint": "Give the direction of the force.",
+            "any": [
+              [
+                "opposite"
+              ],
+              [
+                "away from the wall|towards the man|towards him|on the man|pushes the man|pushes him|outward*"
+              ]
+            ],
+            "reject": [
+              [
+                "same direction"
+              ],
+              [
+                "towards the wall"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The wall exerts a force of 200 N on the man, in the opposite direction (away from the wall).",
+        "tests": [
+          {
+            "answer": "The wall exerts a force of 200 N on the man, in the opposite direction (away from the wall).",
+            "expect": 2
+          },
+          {
+            "answer": "200 N",
+            "expect": 1
+          },
+          {
+            "answer": "It pushes back on the man with 200 N.",
+            "expect": 2
+          },
+          {
+            "answer": "A force of 100 N in the same direction.",
+            "expect": 0
+          },
+          {
+            "answer": "Friction.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -551,7 +649,107 @@
         "1 mark: the foot pushes backwards on the ground (friction)",
         "1 mark: the ground pushes forwards on the foot with an equal force"
       ],
-      "explanation": "The forward force on the walker comes from the ground. This is why walking on very slippery ice is hard: with little friction the foot cannot push backwards on the ground."
+      "explanation": "The forward force on the walker comes from the ground. This is why walking on very slippery ice is hard: with little friction the foot cannot push backwards on the ground.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The foot pushes backwards on the ground (friction)",
+            "hint": "Which way does the foot push on the ground?",
+            "any": [
+              {
+                "terms": [
+                  "foot|feet|person|you|they|he|she|walker|shoe*",
+                  "push*|exert*|force",
+                  "back*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "foot|feet|shoe*",
+                  "push*",
+                  "ground|floor",
+                  "back*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "ground|floor",
+                  "push*",
+                  "foot|feet|you|person",
+                  "back*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "foot|feet",
+                  "push*",
+                  "ground|floor",
+                  "forward*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "The ground pushes forwards on the foot with an equal force",
+            "hint": "Describe the force from the ground on the foot.",
+            "any": [
+              {
+                "terms": [
+                  "ground|floor|earth",
+                  "push*|exert*|force",
+                  "forward*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "foot|feet",
+                  "push*",
+                  "ground|floor",
+                  "forward*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "ground|floor",
+                  "push*",
+                  "foot|feet|you|person",
+                  "back*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The foot pushes backwards on the ground, because of friction. The ground pushes forwards on the foot with an equal and opposite force, which moves the person forwards.",
+        "tests": [
+          {
+            "answer": "The foot pushes backwards on the ground, because of friction. The ground pushes forwards on the foot with an equal and opposite force, which moves the person forwards.",
+            "expect": 2
+          },
+          {
+            "answer": "The ground pushes you forwards.",
+            "expect": 1
+          },
+          {
+            "answer": "Your legs push you forward.",
+            "expect": 0
+          },
+          {
+            "answer": "The foot pushes the ground forwards and the ground pushes the foot backwards.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-third-law-q19",
@@ -569,7 +767,71 @@
         "1 mark: the gun exerts a forward force on the bullet",
         "1 mark: the bullet exerts an equal force on the gun in the opposite (backward) direction"
       ],
-      "explanation": "The gun and the bullet interact, so they exert equal and opposite forces on each other. The backward force acts on the gun, making it recoil."
+      "explanation": "The gun and the bullet interact, so they exert equal and opposite forces on each other. The backward force acts on the gun, making it recoil.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The gun exerts a forward force on the bullet",
+            "hint": "Describe the force the gun exerts.",
+            "any": [
+              {
+                "terms": [
+                  "gun|explosion|gas*",
+                  "push*|exert*|force",
+                  "bullet"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "The bullet exerts an equal force on the gun in the opposite (backward) direction",
+            "hint": "Describe the force on the gun, including its size and direction.",
+            "any": [
+              {
+                "terms": [
+                  "bullet",
+                  "push*|exert*|force",
+                  "gun",
+                  "back*|opposite"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "bullet",
+                  "equal|same",
+                  "opposite|back*"
+                ],
+                "ordered": true
+              },
+              [
+                "equal and opposite",
+                "gun"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The gun exerts a forward force on the bullet. The bullet exerts an equal force on the gun in the opposite direction, backwards, so the gun recoils.",
+        "tests": [
+          {
+            "answer": "The gun exerts a forward force on the bullet. The bullet exerts an equal force on the gun in the opposite direction, backwards, so the gun recoils.",
+            "expect": 2
+          },
+          {
+            "answer": "The gun pushes the bullet forwards.",
+            "expect": 1
+          },
+          {
+            "answer": "Because of the explosion.",
+            "expect": 0
+          },
+          {
+            "answer": "The gun is heavy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-third-law-q20",
@@ -592,6 +854,67 @@
       "explanation": "The forces balance, so the book is in equilibrium, but a third-law pair must act on two different objects and be the same type of force.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 400 280\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"currentColor\"/></marker></defs><rect x=\"80\" y=\"150\" width=\"240\" height=\"14\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"100\" y1=\"164\" x2=\"100\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"300\" y1=\"164\" x2=\"300\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"20\" y1=\"250\" x2=\"380\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"165\" y=\"120\" width=\"70\" height=\"30\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"200\" y=\"140\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">book</text><line x1=\"200\" y1=\"120\" x2=\"200\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2.5\" marker-end=\"url(#ar)\"/><text x=\"212\" y=\"70\" font-size=\"12\" fill=\"currentColor\">force A</text><line x1=\"200\" y1=\"150\" x2=\"200\" y2=\"215\" stroke=\"currentColor\" stroke-width=\"2.5\" marker-end=\"url(#ar)\"/><text x=\"212\" y=\"205\" font-size=\"12\" fill=\"currentColor\">force B</text><text x=\"330\" y=\"160\" font-size=\"12\" fill=\"currentColor\">table</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "A is the normal contact force / reaction force (upwards) and B is the weight (downwards)",
+            "hint": "Name both forces.",
+            "any": [
+              [
+                "normal|reaction|contact|support",
+                "weight|gravit*"
+              ]
+            ]
+          },
+          {
+            "text": "Both forces act on the same object (the book)",
+            "hint": "Think about which objects the forces act on.",
+            "any": [
+              [
+                "same object|same body|both act on the book|both on the book|both acting on the book|act on the book|one object|same thing"
+              ]
+            ],
+            "reject": [
+              [
+                "different objects"
+              ]
+            ]
+          },
+          {
+            "text": "They are different types of force (gravitational and contact)",
+            "hint": "Compare the types of the two forces.",
+            "any": [
+              [
+                "different|not the same",
+                "type*|kind*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A is the normal contact force from the table, acting upwards, and B is the weight, acting downwards. They are not a third-law pair because both forces act on the same object, the book. They are also different types of force, one gravitational and one contact.",
+        "tests": [
+          {
+            "answer": "A is the normal contact force from the table, acting upwards, and B is the weight, acting downwards. They are not a third-law pair because both forces act on the same object, the book. They are also different types of force, one gravitational and one contact.",
+            "expect": 3
+          },
+          {
+            "answer": "Weight and normal contact force.",
+            "expect": 1
+          },
+          {
+            "answer": "Weight and reaction force. They both act on the book.",
+            "expect": 2
+          },
+          {
+            "answer": "They are not equal.",
+            "expect": 0
+          },
+          {
+            "answer": "Gravity and friction.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -611,7 +934,68 @@
         "1 mark: the two forces act on different objects (one on the horse, one on the cart)",
         "1 mark: so they do not cancel; the cart accelerates if the horse's pull is bigger than the friction on the cart"
       ],
-      "explanation": "Whether the cart moves depends only on the forces acting on the cart: the pull of the horse forwards and friction backwards. The cart's pull on the horse acts on the horse."
+      "explanation": "Whether the cart moves depends only on the forces acting on the cart: the pull of the horse forwards and friction backwards. The cart's pull on the horse acts on the horse.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The two forces act on different objects (one on the horse, one on the cart)",
+            "hint": "Think about which objects the two forces act on.",
+            "any": [
+              [
+                "different|separate|two",
+                "objects|bodies|things"
+              ],
+              [
+                "one|other",
+                "horse",
+                "cart"
+              ]
+            ],
+            "reject": [
+              [
+                "same object"
+              ]
+            ]
+          },
+          {
+            "text": "So they do not cancel; the cart accelerates if the horse's pull is bigger than the friction on the cart",
+            "hint": "Say what decides whether the cart moves.",
+            "any": [
+              [
+                "cannot|can't|cant|dont|do not|not|never",
+                "cancel*"
+              ],
+              {
+                "terms": [
+                  "pull|force|horse",
+                  "greater|bigger|larger|more",
+                  "friction|resist*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The two forces act on different objects: one on the horse and one on the cart. So they do not cancel; the cart accelerates if the horse's pull on it is bigger than the friction on the cart.",
+        "tests": [
+          {
+            "answer": "The two forces act on different objects: one on the horse and one on the cart. So they do not cancel; the cart accelerates if the horse's pull on it is bigger than the friction on the cart.",
+            "expect": 2
+          },
+          {
+            "answer": "The forces act on different objects.",
+            "expect": 1
+          },
+          {
+            "answer": "The horse is stronger than the cart.",
+            "expect": 0
+          },
+          {
+            "answer": "The forces are not equal.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-third-law-q22",
@@ -628,7 +1012,52 @@
       "markScheme": [
         "1 mark: the Moon pulls the Earth with an equal gravitational force (in the opposite direction)"
       ],
-      "explanation": "The partner force is the same type (gravitational), the same size and acts on the other object, the Earth."
+      "explanation": "The partner force is the same type (gravitational), the same size and acts on the other object, the Earth.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The Moon pulls the Earth with an equal gravitational force (in the opposite direction)",
+            "hint": "Which object exerts the partner force, on which object, and how big is it?",
+            "any": [
+              {
+                "terms": [
+                  "moon",
+                  "pull*|attract*|exert*|force",
+                  "earth"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "earth pulls the moon"
+              ],
+              [
+                "weaker|smaller force|less force"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The Moon pulls the Earth with an equal gravitational force, in the opposite direction.",
+        "tests": [
+          {
+            "answer": "The Moon pulls the Earth with an equal gravitational force, in the opposite direction.",
+            "expect": 1
+          },
+          {
+            "answer": "The Moon's gravity pulls on the Earth with the same size force.",
+            "expect": 1
+          },
+          {
+            "answer": "The Moon pulls on the Earth with a smaller force because it is smaller.",
+            "expect": 0
+          },
+          {
+            "answer": "The Moon orbits the Earth.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-third-law-q23",
@@ -646,7 +1075,67 @@
       "markScheme": [
         "1 mark each, any three: same size (magnitude); same type of force; act along the same line; act at the same time (start and stop together)"
       ],
-      "explanation": "They differ in direction (opposite) and in which object they act on. Everything else about them matches."
+      "explanation": "They differ in direction (opposite) and in which object they act on. Everything else about them matches.",
+      "rubric": {
+        "points": [
+          {
+            "text": "same size (magnitude)",
+            "hint": "Compare how big the forces are.",
+            "any": [
+              [
+                "same size|same magnitude|equal|same strength|same value"
+              ]
+            ]
+          },
+          {
+            "text": "same type of force",
+            "hint": "Compare what kind of force each is.",
+            "any": [
+              [
+                "same type|same kind|same sort|same nature|both gravitational|both contact|same force type"
+              ]
+            ]
+          },
+          {
+            "text": "act along the same line",
+            "hint": "Think about where the forces act.",
+            "any": [
+              [
+                "same line|line of action|same axis"
+              ]
+            ]
+          },
+          {
+            "text": "act at the same time (start and stop together)",
+            "hint": "Think about when the forces act.",
+            "any": [
+              [
+                "same time|simultaneous*|together|at once"
+              ]
+            ]
+          }
+        ],
+        "firstN": 3,
+        "modelAnswer": "They have the same size, they are the same type of force, and they act along the same line.",
+        "tests": [
+          {
+            "answer": "They have the same size, they are the same type of force, and they act along the same line.",
+            "expect": 3
+          },
+          {
+            "answer": "Same size, same type of force, act at the same time.",
+            "expect": 3
+          },
+          {
+            "answer": "Same direction, same size, same type of force.",
+            "expect": 2
+          },
+          {
+            "answer": "They act on the same object, they are in the same direction and they cancel out.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-third-law-q24",
@@ -667,6 +1156,57 @@
       "explanation": "The cable pulls up on the lamp with 30 N (equal to the weight, since the lamp is in equilibrium). Its partner is the lamp pulling down on the cable with 30 N. The lamp's weight is not the partner, because it is a gravitational force exerted by the Earth.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 360 250\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"60\" y=\"20\" width=\"240\" height=\"20\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"60\" y1=\"28\" x2=\"300\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><text x=\"180\" y=\"14\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">ceiling</text><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"190\" y=\"100\" font-size=\"12\" fill=\"currentColor\">cable</text><path d=\"M150 190L165 150H195L210 190Z\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"220\" y=\"180\" font-size=\"12\" fill=\"currentColor\">lamp</text><text x=\"180\" y=\"220\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">weight of lamp = 30 N</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "The lamp pulls (downwards) on the cable",
+            "hint": "Which object exerts the partner force, and on what?",
+            "any": [
+              {
+                "terms": [
+                  "lamp",
+                  "pull*|exert*|force|act*",
+                  "cable|wire"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "weight of the lamp is the partner|the weight is the partner|partner is the weight|it is the weight|earth pulls"
+              ]
+            ]
+          },
+          {
+            "text": "With a force of 30 N",
+            "hint": "Give the size of the force.",
+            "any": [
+              [
+                "30"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The lamp pulls downwards on the cable with a force of 30 N.",
+        "tests": [
+          {
+            "answer": "The lamp pulls downwards on the cable with a force of 30 N.",
+            "expect": 2
+          },
+          {
+            "answer": "The lamp pulls down on the cable.",
+            "expect": 1
+          },
+          {
+            "answer": "The weight of the lamp, 30 N. The Earth pulls the lamp down.",
+            "expect": 1
+          },
+          {
+            "answer": "Gravity.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -685,6 +1225,165 @@
       "explanation": "The key distinction is between balanced forces (on one object) and a third-law pair (on two interacting objects, same type of force).",
       "figure": {
         "svg": "<svg viewBox=\"0 0 400 220\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"80\" y=\"120\" width=\"240\" height=\"14\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"100\" y1=\"134\" x2=\"100\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"300\" y1=\"134\" x2=\"300\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"20\" y1=\"200\" x2=\"380\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"165\" y=\"90\" width=\"70\" height=\"30\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"200\" y=\"110\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">book</text><text x=\"330\" y=\"130\" font-size=\"12\" fill=\"currentColor\">table</text><text x=\"200\" y=\"215\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">floor (Earth)</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Forces on the book are weight (Earth pulls book down) and normal contact force (table pushes book up)",
+            "hint": "Identify the two forces acting on the book.",
+            "any": [
+              [
+                "weight|gravit*",
+                "normal|contact|reaction|support"
+              ]
+            ]
+          },
+          {
+            "text": "They are equal and opposite, so the resultant force is zero and the book is in equilibrium",
+            "hint": "Explain why the book stays at rest.",
+            "any": [
+              [
+                "resultant|net|overall",
+                "zero|0"
+              ],
+              [
+                "balanced|equilibrium"
+              ]
+            ]
+          },
+          {
+            "text": "Both act on the same object, so they are not a third-law pair",
+            "hint": "Which object do these two forces act on?",
+            "any": [
+              [
+                "same object|same body|both act on the book|both on the book|act on the book|one object"
+              ]
+            ]
+          },
+          {
+            "text": "They are different types of force",
+            "hint": "Compare the types of the two forces.",
+            "any": [
+              [
+                "different|not the same",
+                "type*|kind*"
+              ]
+            ]
+          },
+          {
+            "text": "The student is wrong",
+            "hint": "Give a clear judgement on the statement.",
+            "any": [
+              [
+                "wrong|incorrect|not correct|not right|not true|false|disagree|not a third law pair|not a newton third law pair|not a pair"
+              ]
+            ],
+            "reject": [
+              [
+                "student is right|student is correct|they are a third law pair|it is a third law pair"
+              ]
+            ]
+          },
+          {
+            "text": "Third-law pairs act on different objects and are the same type",
+            "hint": "State what a real third-law pair must have.",
+            "any": [
+              [
+                "third law pair*|pairs|pair",
+                "different objects|two objects|two different|other object|different bodies"
+              ]
+            ]
+          },
+          {
+            "text": "Partner of weight is the book pulling the Earth up (gravitational)",
+            "hint": "Give the partner of the weight.",
+            "any": [
+              {
+                "terms": [
+                  "book",
+                  "pull*|attract*",
+                  "earth"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Partner of normal contact force is the book pushing down on the table (contact)",
+            "hint": "Give the partner of the normal contact force.",
+            "any": [
+              {
+                "terms": [
+                  "book",
+                  "push*|press*|exert*|force",
+                  "table"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "book pushes up on the table|book pushes upwards on the table"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The forces on the book are its weight, as the Earth pulls the book down, and the normal contact force, as the table pushes the book up. They are equal and opposite, so the resultant force is zero and the book is in equilibrium, so it stays at rest. But they both act on the same object, the book, and they are different types of force, so the student is wrong. Third-law pairs act on two different objects and are the same type of force. The partner of the weight is the book pulling the Earth upwards with a gravitational force. The partner of the normal contact force is the book pushing down on the table.",
+        "tests": [
+          {
+            "answer": "The forces on the book are its weight, as the Earth pulls the book down, and the normal contact force, as the table pushes the book up. They are equal and opposite, so the resultant force is zero and the book is in equilibrium, so it stays at rest. But they both act on the same object, the book, and they are different types of force, so the student is wrong. Third-law pairs act on two different objects and are the same type of force. The partner of the weight is the book pulling the Earth upwards with a gravitational force. The partner of the normal contact force is the book pushing down on the table.",
+            "expect": 6
+          },
+          {
+            "answer": "The forces are weight and normal contact force. They are balanced so the book stays still. The student is wrong because both forces act on the same object.",
+            "expect": 4
+          },
+          {
+            "answer": "Weight and the normal force. They are balanced.",
+            "expect": 2
+          },
+          {
+            "answer": "The student is right because they are equal and opposite.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -699,7 +1398,124 @@
         "Level 2 (3 to 4 marks): clear third-law pair identified (rocket on gases, gases on rocket) and explains why air is not needed.",
         "Level 1 (1 to 2 marks): states that gases are pushed out and the rocket moves the other way, with limited explanation."
       ],
-      "explanation": "A common misconception is that rockets push on the air. The interaction is between the rocket and its exhaust gases."
+      "explanation": "A common misconception is that rockets push on the air. The interaction is between the rocket and its exhaust gases.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The engine pushes hot exhaust gases downwards/backwards",
+            "hint": "Describe the force the rocket exerts on the gases.",
+            "any": [
+              {
+                "terms": [
+                  "rocket|engine",
+                  "push*|force*|exert*|expel*|eject*",
+                  "gas*|exhaust|fuel"
+                ],
+                "ordered": true
+              },
+              [
+                "gas*|exhaust",
+                "pushed|forced|expelled|ejected",
+                "down*|back*|out"
+              ]
+            ]
+          },
+          {
+            "text": "By Newton's Third Law the gases push the rocket upwards/forwards with an equal and opposite force",
+            "hint": "Describe the force the gases exert on the rocket.",
+            "any": [
+              {
+                "terms": [
+                  "gas*|exhaust",
+                  "push*|force|exert*",
+                  "rocket"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "At launch this thrust is greater than the rocket's weight, so there is an upward resultant force",
+            "hint": "Compare the thrust with the weight at launch.",
+            "any": [
+              {
+                "terms": [
+                  "thrust|upward force|force from the gas*|force",
+                  "greater|bigger|larger|more",
+                  "weight"
+                ],
+                "ordered": true
+              },
+              [
+                "resultant|net|unbalanced",
+                "up*"
+              ]
+            ]
+          },
+          {
+            "text": "In space the same interaction happens between rocket and gases",
+            "hint": "What happens in space?",
+            "any": [
+              [
+                "space|vacuum",
+                "gas*|exhaust|same|still"
+              ]
+            ]
+          },
+          {
+            "text": "No air is needed because the rocket pushes on its own exhaust gases, not on the air",
+            "hint": "Explain why air is not needed.",
+            "any": [
+              [
+                "no air|not air|not on the air|doesnt need air|does not need air|dont need air|do not need air|without air|not push* on the air|not push* against the air|air is not needed|air isnt needed|no need for air"
+              ]
+            ],
+            "reject": [
+              [
+                "push* on the air|push* against the air|push* off the air"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The rocket engine pushes hot exhaust gases downwards. By Newton's Third Law the gases push the rocket upwards with an equal and opposite force. At launch this thrust is greater than the rocket's weight, so there is an upward resultant force and the rocket accelerates. In space the same interaction happens between the rocket and its exhaust gases. So no air is needed, because the rocket pushes on its own exhaust gases, not on the air.",
+        "tests": [
+          {
+            "answer": "The rocket engine pushes hot exhaust gases downwards. By Newton's Third Law the gases push the rocket upwards with an equal and opposite force. At launch this thrust is greater than the rocket's weight, so there is an upward resultant force and the rocket accelerates. In space the same interaction happens between the rocket and its exhaust gases. So no air is needed, because the rocket pushes on its own exhaust gases, not on the air.",
+            "expect": 4
+          },
+          {
+            "answer": "The rocket pushes gas out of the bottom and the gas pushes the rocket up.",
+            "expect": 2
+          },
+          {
+            "answer": "The rocket pushes against the air to go up.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-newtons-third-law-q27",
@@ -716,6 +1532,128 @@
       "explanation": "Equal forces do not mean equal motion. The Second Law links the same force to a different acceleration for each mass.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 440 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"currentColor\"/></marker></defs><line x1=\"20\" y1=\"200\" x2=\"420\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"220\" y=\"220\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">smooth ice</text><circle cx=\"150\" cy=\"96\" r=\"11\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"150\" y1=\"107\" x2=\"150\" y2=\"151\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"128\" y1=\"120.2\" x2=\"172\" y2=\"120.2\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"150\" y1=\"151\" x2=\"134.6\" y2=\"195\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"150\" y1=\"151\" x2=\"165.4\" y2=\"195\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"290\" cy=\"92\" r=\"12\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"290\" y1=\"104\" x2=\"290\" y2=\"152\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"266\" y1=\"118.4\" x2=\"314\" y2=\"118.4\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"290\" y1=\"152\" x2=\"273.2\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"290\" y1=\"152\" x2=\"306.8\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"162\" y1=\"121\" x2=\"278\" y2=\"121\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"110\" y=\"90\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">skater A</text><text x=\"110\" y=\"106\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">50 kg</text><text x=\"330\" y=\"90\" font-size=\"12\" fill=\"currentColor\">skater B</text><text x=\"330\" y=\"106\" font-size=\"12\" fill=\"currentColor\">75 kg</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Each skater exerts a force on the other",
+            "hint": "Describe the interaction between the skaters.",
+            "any": [
+              [
+                "each other|other skater|on the other|both push*|push* each other"
+              ]
+            ]
+          },
+          {
+            "text": "By Newton's Third Law the forces are equal in size and opposite in direction",
+            "hint": "Compare the forces using Newton's Third Law.",
+            "any": [
+              [
+                "equal|same size|same magnitude|same force",
+                "opposite"
+              ],
+              [
+                "third law",
+                "equal|same"
+              ]
+            ]
+          },
+          {
+            "text": "By Newton's Second Law a = F ÷ m",
+            "hint": "Quote the law that links force, mass and acceleration.",
+            "any": [
+              [
+                "a = f divided by m|f divided by m|f = ma|f = m a|f = m times a|force = mass times acceleration|acceleration = force divided by mass|inversely proportional"
+              ]
+            ]
+          },
+          {
+            "text": "The same force on a smaller mass gives a larger acceleration",
+            "hint": "Link the mass to the acceleration.",
+            "any": [
+              [
+                "smaller|less|lower|lighter",
+                "mass|skater",
+                "larger|greater|bigger|more|higher",
+                "acceleration|accelerat*"
+              ],
+              [
+                "larger|greater|bigger|more|heavier",
+                "mass",
+                "smaller|less|lower",
+                "acceleration"
+              ]
+            ],
+            "reject": [
+              [
+                "heavier skater accelerates more|larger mass gives a larger acceleration|bigger mass has a bigger acceleration"
+              ]
+            ]
+          },
+          {
+            "text": "So the lighter skater accelerates more (and moves away faster)",
+            "hint": "Say which skater has the bigger acceleration.",
+            "any": [
+              [
+                "lighter|smaller|less massive",
+                "skater|one|person",
+                "accelerat*|faster|further|quicker"
+              ]
+            ],
+            "reject": [
+              [
+                "heavier skater accelerates more|heavier skater moves faster|heavier one accelerates more"
+              ]
+            ]
+          },
+          {
+            "text": "They move in opposite directions",
+            "hint": "Which directions do they move in?",
+            "any": [
+              [
+                "opposite direction*|apart|away from each other"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Each skater pushes on the other. By Newton's Third Law these forces are equal in size and opposite in direction. By Newton's Second Law, a = F ÷ m, so the same force on a smaller mass gives a larger acceleration. Therefore the lighter skater accelerates more and moves away faster, and they move in opposite directions.",
+        "tests": [
+          {
+            "answer": "Each skater pushes on the other. By Newton's Third Law these forces are equal in size and opposite in direction. By Newton's Second Law, a = F ÷ m, so the same force on a smaller mass gives a larger acceleration. Therefore the lighter skater accelerates more and moves away faster, and they move in opposite directions.",
+            "expect": 4
+          },
+          {
+            "answer": "The forces are equal and opposite. The lighter skater moves faster.",
+            "expect": 2
+          },
+          {
+            "answer": "The heavier skater accelerates more because they push harder.",
+            "expect": 0
+          }
+        ]
       }
     }
   ]
