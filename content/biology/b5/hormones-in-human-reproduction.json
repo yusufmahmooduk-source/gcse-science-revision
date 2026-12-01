@@ -458,7 +458,57 @@
         "1 mark: testes",
         "1 mark: stimulates sperm production (or causes male secondary sex characteristics)"
       ],
-      "explanation": "Testosterone is produced by the testes. The specification states it stimulates sperm production."
+      "explanation": "Testosterone is produced by the testes. The specification states it stimulates sperm production.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Testes",
+            "hint": "Name the male organ that makes the hormone.",
+            "any": [
+              [
+                "testes|testis|testicle*"
+              ]
+            ],
+            "reject": [
+              [
+                "pituitary"
+              ]
+            ]
+          },
+          {
+            "text": "Stimulates sperm production (or causes male secondary sex characteristics)",
+            "hint": "What does the hormone stimulate?",
+            "any": [
+              [
+                "sperm",
+                "produc*|make*|making|stimulat*|start*"
+              ],
+              [
+                "secondary sex*|facial hair|body hair|voice|muscle*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The testes. Testosterone stimulates sperm production.",
+        "tests": [
+          {
+            "answer": "The testes. Testosterone stimulates sperm production.",
+            "expect": 2
+          },
+          {
+            "answer": "The testes.",
+            "expect": 1
+          },
+          {
+            "answer": "The pituitary gland. It makes eggs.",
+            "expect": 0
+          },
+          {
+            "answer": "The brain.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-hormones-in-human-reproduction-q14",
@@ -474,7 +524,40 @@
       "markScheme": [
         "1 mark: the release of an egg from an ovary"
       ],
-      "explanation": "Ovulation is the release, not the maturation, of an egg. It happens around day 14 of a 28-day cycle."
+      "explanation": "Ovulation is the release, not the maturation, of an egg. It happens around day 14 of a 28-day cycle.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The release of an egg from an ovary",
+            "hint": "Is ovulation maturing an egg or releasing it?",
+            "any": [
+              [
+                "release*|releasing",
+                "egg*|ovum|ova"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Ovulation is the release of an egg from an ovary.",
+        "tests": [
+          {
+            "answer": "Ovulation is the release of an egg from an ovary.",
+            "expect": 1
+          },
+          {
+            "answer": "When an egg matures.",
+            "expect": 0
+          },
+          {
+            "answer": "When the egg is fertilised.",
+            "expect": 0
+          },
+          {
+            "answer": "An egg is released from the ovary.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b5-hormones-in-human-reproduction-q15",
@@ -492,7 +575,66 @@
         "1 mark: FSH causes an egg to mature (in the ovary)",
         "1 mark: LH stimulates the release of the egg / ovulation"
       ],
-      "explanation": "These two pituitary hormones act in order: first maturation (FSH), then release (LH). Mixing them up is the most common error."
+      "explanation": "These two pituitary hormones act in order: first maturation (FSH), then release (LH). Mixing them up is the most common error.",
+      "rubric": {
+        "points": [
+          {
+            "text": "FSH causes an egg to mature (in the ovary)",
+            "hint": "What does FSH do to an egg?",
+            "any": [
+              {
+                "terms": [
+                  "fsh|follicle stimulating hormone|follicle-stimulating hormone",
+                  "matur*|develop*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "fsh releases|fsh causes ovulation|fsh triggers ovulation|fsh stimulates ovulation|fsh causes the release|fsh stimulates the release|fsh causes release|fsh stimulates release|fsh releases the egg"
+              ]
+            ]
+          },
+          {
+            "text": "LH stimulates the release of the egg / ovulation",
+            "hint": "What does LH trigger?",
+            "any": [
+              {
+                "terms": [
+                  "lh|luteinising hormone|luteinizing hormone",
+                  "release*|ovulat*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "lh matures|lh causes an egg to mature|lh causes the egg to mature|lh makes the egg mature|lh makes an egg mature|lh causes eggs to mature|lh stimulates maturation|lh causes maturation"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "FSH causes an egg to mature in the ovary. LH stimulates the release of the egg (ovulation).",
+        "tests": [
+          {
+            "answer": "FSH causes an egg to mature in the ovary. LH stimulates the release of the egg (ovulation).",
+            "expect": 2
+          },
+          {
+            "answer": "FSH causes an egg to mature.",
+            "expect": 1
+          },
+          {
+            "answer": "LH causes an egg to mature and FSH causes ovulation.",
+            "expect": 0
+          },
+          {
+            "answer": "They control periods.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-hormones-in-human-reproduction-q16",
@@ -511,7 +653,48 @@
         "1 mark: in case the egg is fertilised",
         "1 mark: so a fertilised egg / embryo can implant (and develop) in the thick lining"
       ],
-      "explanation": "The thick lining, rich in blood vessels, is ready to receive an embryo. Progesterone maintains it. If fertilisation does not happen, it breaks down."
+      "explanation": "The thick lining, rich in blood vessels, is ready to receive an embryo. Progesterone maintains it. If fertilisation does not happen, it breaks down.",
+      "rubric": {
+        "points": [
+          {
+            "text": "In case the egg is fertilised",
+            "hint": "What might happen to the egg after ovulation?",
+            "any": [
+              [
+                "fertilis*|fertiliz*|pregnan*|conceiv*"
+              ]
+            ]
+          },
+          {
+            "text": "So a fertilised egg / embryo can implant (and develop) in the thick lining",
+            "hint": "What does an embryo need to do in the lining?",
+            "any": [
+              [
+                "implant*|embed*|attach*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The lining is maintained in case the egg is fertilised, so that the embryo can implant and develop in the thick lining.",
+        "tests": [
+          {
+            "answer": "The lining is maintained in case the egg is fertilised, so that the embryo can implant and develop in the thick lining.",
+            "expect": 2
+          },
+          {
+            "answer": "In case the egg is fertilised.",
+            "expect": 1
+          },
+          {
+            "answer": "So the woman has a period.",
+            "expect": 0
+          },
+          {
+            "answer": "To protect the uterus.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-hormones-in-human-reproduction-q17",
@@ -529,7 +712,66 @@
         "1 mark: pituitary gland",
         "1 mark: ovary / ovaries"
       ],
-      "explanation": "FSH is released into the blood from the pituitary gland and carried to the ovaries, where it causes an egg to mature."
+      "explanation": "FSH is released into the blood from the pituitary gland and carried to the ovaries, where it causes an egg to mature.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Pituitary gland",
+            "hint": "Which gland in the brain secretes FSH?",
+            "any": [
+              [
+                "pituitary"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "ovar*",
+                  "pituitary"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Ovary / ovaries",
+            "hint": "Which organ does FSH act on?",
+            "any": [
+              [
+                "ovary|ovaries"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "ovar*",
+                  "pituitary"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Gland: the pituitary gland. Target organ: the ovaries.",
+        "tests": [
+          {
+            "answer": "Gland: the pituitary gland. Target organ: the ovaries.",
+            "expect": 2
+          },
+          {
+            "answer": "the pituitary gland and the uterus",
+            "expect": 1
+          },
+          {
+            "answer": "ovary and pituitary",
+            "expect": 0
+          },
+          {
+            "answer": "the brain and the womb",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-hormones-in-human-reproduction-q18",
@@ -549,7 +791,76 @@
       "markScheme": [
         "1 mark each, any two: sperm production starts; growth of facial or body hair; voice deepens; muscles develop; penis and testes enlarge"
       ],
-      "explanation": "Testosterone causes male secondary sex characteristics and stimulates sperm production."
+      "explanation": "Testosterone causes male secondary sex characteristics and stimulates sperm production.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Sperm production starts",
+            "hint": "Think about the male gametes.",
+            "any": [
+              [
+                "sperm"
+              ]
+            ]
+          },
+          {
+            "text": "Growth of facial or body hair",
+            "hint": "Think about hair.",
+            "any": [
+              [
+                "hair*"
+              ]
+            ]
+          },
+          {
+            "text": "Voice deepens",
+            "hint": "Think about how boys sound.",
+            "any": [
+              [
+                "voice"
+              ]
+            ]
+          },
+          {
+            "text": "Muscles develop",
+            "hint": "Think about muscles.",
+            "any": [
+              [
+                "muscle*"
+              ]
+            ]
+          },
+          {
+            "text": "Penis and testes enlarge",
+            "hint": "Think about the sex organs.",
+            "any": [
+              [
+                "penis|testes|testicle*|genital*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Voice deepens and facial hair grows.",
+        "tests": [
+          {
+            "answer": "Voice deepens and facial hair grows.",
+            "expect": 2
+          },
+          {
+            "answer": "breasts grow and voice deepens",
+            "expect": 1
+          },
+          {
+            "answer": "they get taller and get spots",
+            "expect": 0
+          },
+          {
+            "answer": "periods start and hips widen",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-hormones-in-human-reproduction-q19",
@@ -573,7 +884,76 @@
         "1 mark: to release LH (an LH surge)",
         "1 mark: LH stimulates release of the egg / ovulation"
       ],
-      "explanation": "This is a positive link from ovary to pituitary to ovary. Oestrogen also inhibits FSH, which stops further eggs maturing, but that is not what triggers ovulation."
+      "explanation": "This is a positive link from ovary to pituitary to ovary. Oestrogen also inhibits FSH, which stops further eggs maturing, but that is not what triggers ovulation.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Oestrogen (high level) stimulates the pituitary gland",
+            "hint": "Which gland does oestrogen act on here?",
+            "any": [
+              [
+                "oestrogen|estrogen",
+                "stimulat*|trigger*|causes|cause|signal*|acts on",
+                "pituitary"
+              ],
+              {
+                "terms": [
+                  "oestrogen|estrogen",
+                  "pituitary"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "To release LH (an LH surge)",
+            "hint": "Which hormone does the gland release?",
+            "any": [
+              [
+                "lh|luteinising hormone|luteinizing hormone",
+                "release*|surge|secret*|produc*|rise*|increase*"
+              ]
+            ]
+          },
+          {
+            "text": "LH stimulates release of the egg / ovulation",
+            "hint": "What does that hormone trigger?",
+            "any": [
+              {
+                "terms": [
+                  "lh|luteinising hormone|luteinizing hormone",
+                  "ovulat*|release* of the egg|release* of an egg|release* an egg|release* the egg|egg"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "lh matures|lh causes an egg to mature|lh causes the egg to mature|lh makes the egg mature|lh makes an egg mature|lh causes eggs to mature|lh stimulates maturation|lh causes maturation"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The high level of oestrogen stimulates the pituitary gland to release LH, causing an LH surge. LH stimulates the release of the egg from the ovary, which is ovulation.",
+        "tests": [
+          {
+            "answer": "The high level of oestrogen stimulates the pituitary gland to release LH, causing an LH surge. LH stimulates the release of the egg from the ovary, which is ovulation.",
+            "expect": 3
+          },
+          {
+            "answer": "LH causes ovulation.",
+            "expect": 1
+          },
+          {
+            "answer": "Oestrogen makes the lining thick.",
+            "expect": 0
+          },
+          {
+            "answer": "Oestrogen releases the egg.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-hormones-in-human-reproduction-q20",
@@ -594,7 +974,50 @@
         "1 mark: progesterone (and oestrogen) is high in the second half of the cycle",
         "1 mark: it inhibits release of FSH from the pituitary gland"
       ],
-      "explanation": "Progesterone is produced by the ovary after ovulation. Its inhibition of FSH prevents another egg maturing while the lining is maintained."
+      "explanation": "Progesterone is produced by the ovary after ovulation. Its inhibition of FSH prevents another egg maturing while the lining is maintained.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Progesterone (and oestrogen) is high in the second half of the cycle",
+            "hint": "Which hormone is high after ovulation?",
+            "any": [
+              [
+                "progesterone|oestrogen|estrogen",
+                "high|rise*|increase*|produced|level"
+              ]
+            ]
+          },
+          {
+            "text": "It inhibits release of FSH from the pituitary gland",
+            "hint": "What effect does it have on FSH?",
+            "any": [
+              [
+                "inhibit*|stop*|prevent*|reduc*|block*|suppress*|lower*",
+                "fsh"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Progesterone is at a high level in the second half of the cycle. It inhibits the release of FSH from the pituitary gland.",
+        "tests": [
+          {
+            "answer": "Progesterone is at a high level in the second half of the cycle. It inhibits the release of FSH from the pituitary gland.",
+            "expect": 2
+          },
+          {
+            "answer": "Progesterone inhibits FSH.",
+            "expect": 1
+          },
+          {
+            "answer": "FSH is not needed.",
+            "expect": 0
+          },
+          {
+            "answer": "Because the egg has been released.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-hormones-in-human-reproduction-q21",
@@ -616,7 +1039,49 @@
         "1 mark: day 14 (or just after day 14)",
         "1 mark: LH is at its peak / surge (65 arbitrary units) and LH stimulates release of the egg"
       ],
-      "explanation": "Ovulation follows the LH surge. Figure 1 shows LH peaks at 65 arbitrary units on day 14. Quoting the value from the graph is good practice in data questions."
+      "explanation": "Ovulation follows the LH surge. Figure 1 shows LH peaks at 65 arbitrary units on day 14. Quoting the value from the graph is good practice in data questions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Day 14 (or just after day 14)",
+            "hint": "Read the day from the graph.",
+            "any": [
+              [
+                "14|fourteen"
+              ]
+            ]
+          },
+          {
+            "text": "LH is at its peak / surge (65 arbitrary units) and LH stimulates release of the egg",
+            "hint": "What does the graph show about LH on that day?",
+            "any": [
+              [
+                "lh|luteinising hormone|luteinizing hormone",
+                "peak*|highest|surge|maximum|max|65|high"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Day 14, because LH is at its peak (65 arbitrary units) and LH stimulates the release of the egg.",
+        "tests": [
+          {
+            "answer": "Day 14, because LH is at its peak (65 arbitrary units) and LH stimulates the release of the egg.",
+            "expect": 2
+          },
+          {
+            "answer": "Day 14.",
+            "expect": 1
+          },
+          {
+            "answer": "Day 28 because that is when the period starts.",
+            "expect": 0
+          },
+          {
+            "answer": "Day 1.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-hormones-in-human-reproduction-q22",
@@ -743,7 +1208,157 @@
         "Level 1 (1 to 2 marks): one or two roles correctly described.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Full marks need all four hormones matched to the correct role. Naming the gland that makes each one strengthens the answer."
+      "explanation": "Full marks need all four hormones matched to the correct role. Naming the gland that makes each one strengthens the answer.",
+      "rubric": {
+        "points": [
+          {
+            "text": "FSH from the pituitary gland causes an egg to mature in the ovary",
+            "hint": "What does FSH do?",
+            "any": [
+              {
+                "terms": [
+                  "fsh|follicle stimulating hormone|follicle-stimulating hormone",
+                  "matur*|develop*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "fsh releases|fsh causes ovulation|fsh triggers ovulation|fsh stimulates ovulation|fsh causes the release|fsh stimulates the release|fsh causes release|fsh stimulates release|fsh releases the egg"
+              ]
+            ]
+          },
+          {
+            "text": "LH from the pituitary gland stimulates release of the egg (ovulation)",
+            "hint": "What does LH do?",
+            "any": [
+              {
+                "terms": [
+                  "lh|luteinising hormone|luteinizing hormone",
+                  "release*|ovulat*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "lh matures|lh causes an egg to mature|lh causes the egg to mature|lh makes the egg mature|lh makes an egg mature|lh causes eggs to mature|lh stimulates maturation|lh causes maturation"
+              ]
+            ]
+          },
+          {
+            "text": "Oestrogen from the ovaries builds up the uterus lining",
+            "hint": "What does oestrogen do?",
+            "any": [
+              [
+                "oestrogen|estrogen",
+                "lining|thick*|build*|repair*"
+              ]
+            ]
+          },
+          {
+            "text": "Progesterone from the ovaries maintains the uterus lining",
+            "hint": "What does progesterone do?",
+            "any": [
+              [
+                "progesterone",
+                "maintain*|keep*|lining"
+              ]
+            ]
+          },
+          {
+            "text": "Sources: FSH and LH from the pituitary, oestrogen and progesterone from the ovaries",
+            "hint": "Where is each hormone made?",
+            "any": [
+              [
+                "pituitary"
+              ],
+              [
+                "ovar*",
+                "oestrogen|estrogen|progesterone|produc*|made"
+              ]
+            ]
+          },
+          {
+            "text": "The lining breaks down (menstruation)",
+            "hint": "What happens to the lining at the start of the cycle?",
+            "any": [
+              [
+                "menstruat*"
+              ],
+              [
+                "lining",
+                "break*|shed*|broken"
+              ]
+            ]
+          },
+          {
+            "text": "Timing: cycle about 28 days, ovulation around day 14",
+            "hint": "Give the timing.",
+            "any": [
+              [
+                "28|14"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "requires": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "FSH from the pituitary gland causes an egg to mature in the ovary. LH from the pituitary gland stimulates the release of the egg (ovulation) around day 14. Oestrogen from the ovaries builds up the uterus lining, and progesterone from the ovaries maintains the lining so an embryo could implant. If there is no pregnancy the lining breaks down (menstruation), and the cycle lasts about 28 days.",
+        "tests": [
+          {
+            "answer": "FSH from the pituitary gland causes an egg to mature in the ovary. LH from the pituitary gland stimulates the release of the egg (ovulation) around day 14. Oestrogen from the ovaries builds up the uterus lining, and progesterone from the ovaries maintains the lining so an embryo could implant. If there is no pregnancy the lining breaks down (menstruation), and the cycle lasts about 28 days.",
+            "expect": 4
+          },
+          {
+            "answer": "FSH makes an egg mature. LH causes ovulation.",
+            "expect": 2
+          },
+          {
+            "answer": "FSH causes an egg to mature, LH causes ovulation, oestrogen builds up the lining and progesterone maintains it.",
+            "expect": 3
+          },
+          {
+            "answer": "Hormones control periods.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-hormones-in-human-reproduction-q27",
@@ -758,7 +1373,139 @@
         "Level 1 (1 to 2 marks): some correct effects or hormones for one sex.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Name the hormone, where it is made and what it does for each sex. Egg release and sperm production are the key specification points."
+      "explanation": "Name the hormone, where it is made and what it does for each sex. Egg release and sperm production are the key specification points.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Reproductive hormones cause secondary sex characteristics to develop",
+            "hint": "What general type of change do the hormones cause?",
+            "any": [
+              [
+                "secondary sex*"
+              ]
+            ]
+          },
+          {
+            "text": "In girls, oestrogen is the main reproductive hormone and is produced in the ovaries",
+            "hint": "Name the girls' hormone and where it is made.",
+            "any": [
+              [
+                "oestrogen|estrogen",
+                "ovar*"
+              ]
+            ]
+          },
+          {
+            "text": "Eggs begin to mature and one is released approximately every 28 days",
+            "hint": "What starts happening to eggs?",
+            "any": [
+              [
+                "egg*",
+                "matur*|release*|ovulat*"
+              ],
+              [
+                "ovulat*"
+              ]
+            ]
+          },
+          {
+            "text": "The menstrual cycle begins",
+            "hint": "What cycle starts?",
+            "any": [
+              [
+                "menstrua*|period*"
+              ]
+            ]
+          },
+          {
+            "text": "Breasts develop",
+            "hint": "Give a body change in girls.",
+            "any": [
+              [
+                "breast*|hips"
+              ]
+            ]
+          },
+          {
+            "text": "In boys, testosterone is the main reproductive hormone and is produced by the testes",
+            "hint": "Name the boys' hormone and where it is made.",
+            "any": [
+              [
+                "testosterone",
+                "testes|testis|testicle*"
+              ]
+            ]
+          },
+          {
+            "text": "Testosterone stimulates sperm production",
+            "hint": "What does testosterone stimulate?",
+            "any": [
+              [
+                "sperm",
+                "produc*|make*|making|stimulat*|start*"
+              ]
+            ]
+          },
+          {
+            "text": "Voice deepens, facial and body hair grow",
+            "hint": "Give a body change in boys.",
+            "any": [
+              [
+                "voice|hair*|muscle*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              3,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              2,
+              6
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Reproductive hormones cause secondary sex characteristics to develop. In girls, oestrogen is the main reproductive hormone and it is produced in the ovaries. Eggs begin to mature and one is released about every 28 days, so the menstrual cycle begins, and breasts develop. In boys, testosterone is the main reproductive hormone and it is produced by the testes. Testosterone stimulates sperm production, the voice deepens and facial hair grows.",
+        "tests": [
+          {
+            "answer": "Reproductive hormones cause secondary sex characteristics to develop. In girls, oestrogen is the main reproductive hormone and it is produced in the ovaries. Eggs begin to mature and one is released about every 28 days, so the menstrual cycle begins, and breasts develop. In boys, testosterone is the main reproductive hormone and it is produced by the testes. Testosterone stimulates sperm production, the voice deepens and facial hair grows.",
+            "expect": 4
+          },
+          {
+            "answer": "Girls grow breasts. Boys' voices deepen.",
+            "expect": 2
+          },
+          {
+            "answer": "Oestrogen is made in the ovaries, so eggs are released. Testosterone is made in the testes and stimulates sperm production.",
+            "expect": 4
+          },
+          {
+            "answer": "Children grow up.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-hormones-in-human-reproduction-q28",
@@ -774,7 +1521,216 @@
         "Level 1 (1 to 2 marks): basic roles of hormones with no interactions.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The command word 'explain' with 'interact' means you must say how each hormone affects the release of another, not just list roles. Follow the cycle in time order."
+      "explanation": "The command word 'explain' with 'interact' means you must say how each hormone affects the release of another, not just list roles. Follow the cycle in time order.",
+      "rubric": {
+        "points": [
+          {
+            "text": "FSH is released by the pituitary gland and causes an egg to mature in the ovary",
+            "hint": "What does FSH do?",
+            "any": [
+              {
+                "terms": [
+                  "fsh|follicle stimulating hormone|follicle-stimulating hormone",
+                  "matur*|develop*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "fsh releases|fsh causes ovulation|fsh triggers ovulation|fsh stimulates ovulation|fsh causes the release|fsh stimulates the release|fsh causes release|fsh stimulates release|fsh releases the egg"
+              ]
+            ]
+          },
+          {
+            "text": "FSH stimulates the ovary to produce oestrogen",
+            "hint": "Which hormone does FSH stimulate?",
+            "any": [
+              {
+                "terms": [
+                  "fsh|follicle stimulating hormone|follicle-stimulating hormone",
+                  "stimulat*|caus*|trigger*|make*|produc*",
+                  "oestrogen|estrogen"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Oestrogen causes the uterus lining to build up",
+            "hint": "What does oestrogen do to the uterus?",
+            "any": [
+              [
+                "oestrogen|estrogen",
+                "lining|thick*|build*|repair*"
+              ]
+            ]
+          },
+          {
+            "text": "Oestrogen inhibits further release of FSH",
+            "hint": "How does oestrogen affect FSH?",
+            "any": [
+              {
+                "terms": [
+                  "oestrogen|estrogen",
+                  "inhibit*|stop*|prevent*|reduc*|block*|suppress*|lower*",
+                  "fsh"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Oestrogen stimulates the pituitary to release LH",
+            "hint": "How does oestrogen affect LH?",
+            "any": [
+              {
+                "terms": [
+                  "oestrogen|estrogen",
+                  "stimulat*|trigger*|caus*|increase*|release*",
+                  "lh"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "The LH surge stimulates ovulation around day 14",
+            "hint": "What does LH trigger?",
+            "any": [
+              {
+                "terms": [
+                  "lh|luteinising hormone|luteinizing hormone",
+                  "ovulat*|release* of the egg|release* of an egg|release* an egg|release* the egg|egg"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "lh matures|lh causes an egg to mature|lh causes the egg to mature|lh makes the egg mature|lh makes an egg mature|lh causes eggs to mature|lh stimulates maturation|lh causes maturation"
+              ]
+            ]
+          },
+          {
+            "text": "After ovulation the ovary produces progesterone, which maintains the uterus lining",
+            "hint": "What does progesterone do?",
+            "any": [
+              [
+                "progesterone",
+                "maintain*|keep*"
+              ]
+            ]
+          },
+          {
+            "text": "Progesterone inhibits FSH and LH",
+            "hint": "How does progesterone affect the pituitary hormones?",
+            "any": [
+              {
+                "terms": [
+                  "progesterone",
+                  "inhibit*|stop*|prevent*|reduc*|block*|suppress*|lower*",
+                  "fsh|lh"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "If the egg is not fertilised, progesterone falls and the lining breaks down (menstruation)",
+            "hint": "What happens if there is no fertilisation?",
+            "any": [
+              [
+                "progesterone",
+                "fall*|drop*|decreas*|low*"
+              ],
+              [
+                "lining",
+                "break*|shed*|broken"
+              ],
+              [
+                "menstruat*"
+              ]
+            ]
+          },
+          {
+            "text": "FSH is no longer inhibited, so it rises and the cycle restarts",
+            "hint": "Why does the cycle repeat?",
+            "any": [
+              [
+                "fsh",
+                "rise*|increase*|no longer|again|restart*|repeat*"
+              ],
+              [
+                "cycle",
+                "restart*|repeat*|again|start* again|begin* again"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              5,
+              8,
+              10
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "FSH is released by the pituitary gland and causes an egg to mature in the ovary. FSH also stimulates the ovary to produce oestrogen. Oestrogen causes the uterus lining to build up, and oestrogen inhibits further release of FSH. Oestrogen also stimulates the pituitary to release LH, and the LH surge stimulates ovulation around day 14. After ovulation the ovary produces progesterone, which maintains the uterus lining. Progesterone inhibits FSH and LH. If the egg is not fertilised, progesterone falls, so the lining breaks down (menstruation). FSH is no longer inhibited, so FSH rises and the cycle restarts.",
+        "tests": [
+          {
+            "answer": "FSH is released by the pituitary gland and causes an egg to mature in the ovary. FSH also stimulates the ovary to produce oestrogen. Oestrogen causes the uterus lining to build up, and oestrogen inhibits further release of FSH. Oestrogen also stimulates the pituitary to release LH, and the LH surge stimulates ovulation around day 14. After ovulation the ovary produces progesterone, which maintains the uterus lining. Progesterone inhibits FSH and LH. If the egg is not fertilised, progesterone falls, so the lining breaks down (menstruation). FSH is no longer inhibited, so FSH rises and the cycle restarts.",
+            "expect": 6
+          },
+          {
+            "answer": "FSH makes an egg mature. LH causes ovulation. Oestrogen builds the lining. Progesterone maintains the lining.",
+            "expect": 4
+          },
+          {
+            "answer": "FSH makes an egg mature. Oestrogen builds the lining. Progesterone maintains the lining.",
+            "expect": 3
+          },
+          {
+            "answer": "FSH makes an egg mature and stimulates oestrogen. Oestrogen builds up the lining and oestrogen inhibits FSH. Oestrogen stimulates LH, so LH causes ovulation.",
+            "expect": 5
+          },
+          {
+            "answer": "The hormones control the period.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

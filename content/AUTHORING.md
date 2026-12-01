@@ -280,3 +280,4 @@ file if any test fails or the model answer is not full marks.
   "divided by", and `×` / "multiplied by" as "times". So a pattern
   `{ "terms": ["mass", "÷", "volume"], "ordered": true }` matches "mass ÷ volume",
   "mass / volume" and "mass divided by volume", but not "mass × volume".
+- A `*` can end ANY word in a multi-word term: `"liv* longer"` matches "lives longer" and "living longer".

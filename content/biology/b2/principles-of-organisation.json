@@ -515,7 +515,46 @@
       "markScheme": [
         "1 mark: a group of organs that work together to perform a particular function"
       ],
-      "explanation": "An organ system is the level above organ: several organs cooperating, for example the digestive system."
+      "explanation": "An organ system is the level above organ: several organs cooperating, for example the digestive system.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A group of organs that work together to perform a particular function",
+            "hint": "Say what an organ system is made of and what its parts do together.",
+            "any": [
+              [
+                "group|collection|number|several|many|different|made of|made up|set",
+                "organ|organs",
+                "together|function|job|role|task|purpose|perform*|carry out"
+              ]
+            ],
+            "reject": [
+              [
+                "group of tissues|group of cells|organs are made of systems"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A group of organs that work together to perform a particular function.",
+        "tests": [
+          {
+            "answer": "A group of organs that work together to perform a particular function.",
+            "expect": 1
+          },
+          {
+            "answer": "A group of organs.",
+            "expect": 0
+          },
+          {
+            "answer": "A group of tissues working together.",
+            "expect": 0
+          },
+          {
+            "answer": "The digestive system.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-principles-of-organisation-q17",
@@ -533,7 +572,75 @@
         "1 mark: one tissue with correct function (for example muscular tissue churns contents)",
         "1 mark: a second tissue with correct function (for example glandular tissue produces digestive juices / enzymes / acid; epithelial tissue covers or lines the stomach)"
       ],
-      "explanation": "The stomach contains muscular, glandular and epithelial tissue. Each must be paired with its own function."
+      "explanation": "The stomach contains muscular, glandular and epithelial tissue. Each must be paired with its own function.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Muscular tissue churns the contents",
+            "hint": "Pair a tissue that contracts with what it does.",
+            "any": [
+              [
+                "muscle|muscular",
+                "churn*|contract*|mix*|squeez*|mash*|move*"
+              ]
+            ],
+            "reject": [
+              [
+                "muscular tissue produces|muscular tissue releases|muscular tissue secretes|muscle tissue produces|muscle tissue releases|muscle tissue secretes|glandular tissue churns|glandular tissue contracts|epithelial tissue churns|epithelial tissue produces|epithelial tissue secretes"
+              ]
+            ]
+          },
+          {
+            "text": "Glandular tissue produces digestive juices / enzymes / acid",
+            "hint": "Pair a tissue that secretes substances with what it makes.",
+            "any": [
+              [
+                "gland*",
+                "juice*|enzyme*|acid|protease|pepsin|secret*|produc*|releas*|mucus|make*|makes"
+              ]
+            ],
+            "reject": [
+              [
+                "muscular tissue produces|muscular tissue releases|muscular tissue secretes|muscle tissue produces|muscle tissue releases|muscle tissue secretes|glandular tissue churns|glandular tissue contracts|epithelial tissue churns|epithelial tissue produces|epithelial tissue secretes"
+              ]
+            ]
+          },
+          {
+            "text": "Epithelial tissue covers or lines the stomach",
+            "hint": "Pair the tissue that forms the lining with its job.",
+            "any": [
+              [
+                "epitheli*",
+                "cover*|line*|lines|lining|protect*"
+              ]
+            ],
+            "reject": [
+              [
+                "muscular tissue produces|muscular tissue releases|muscular tissue secretes|muscle tissue produces|muscle tissue releases|muscle tissue secretes|glandular tissue churns|glandular tissue contracts|epithelial tissue churns|epithelial tissue produces|epithelial tissue secretes"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Muscular tissue contracts to churn the stomach contents. Glandular tissue produces digestive juices containing enzymes and acid.",
+        "tests": [
+          {
+            "answer": "Muscular tissue contracts to churn the stomach contents. Glandular tissue produces digestive juices containing enzymes and acid.",
+            "expect": 2
+          },
+          {
+            "answer": "Muscular tissue churns the food.",
+            "expect": 1
+          },
+          {
+            "answer": "Muscular tissue and glandular tissue.",
+            "expect": 0
+          },
+          {
+            "answer": "Muscular tissue produces enzymes and glandular tissue churns the food.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-principles-of-organisation-q18",
@@ -551,7 +658,57 @@
         "1 mark: the heart is made of several different tissues (for example muscle, nervous, connective)",
         "1 mark: which work together to perform a specific function (pumping blood)"
       ],
-      "explanation": "A tissue is one type of cell grouping. The heart is an organ because it combines different tissues to perform the job of pumping blood."
+      "explanation": "A tissue is one type of cell grouping. The heart is an organ because it combines different tissues to perform the job of pumping blood.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The heart is made of several different tissues (for example muscle, nervous, connective)",
+            "hint": "Say what the heart is made of.",
+            "any": [
+              [
+                "different|several|many|more than one|range of|variety|types of|number of",
+                "tissue*"
+              ],
+              {
+                "terms": [
+                  "muscle|muscular|nervous|nerve|connective|epitheli*|cardiac",
+                  "muscle|muscular|nervous|nerve|connective|epitheli*|cardiac"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Which work together to perform a specific function (pumping blood)",
+            "hint": "Say what the parts of the heart do together.",
+            "any": [
+              [
+                "together|specific|particular|same|common",
+                "function|job|role|purpose|task|pump*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The heart is made of several different tissues, such as muscle, nervous and connective tissue. These tissues work together to perform a specific function, pumping blood.",
+        "tests": [
+          {
+            "answer": "The heart is made of several different tissues, such as muscle, nervous and connective tissue. These tissues work together to perform a specific function, pumping blood.",
+            "expect": 2
+          },
+          {
+            "answer": "It contains different tissues.",
+            "expect": 1
+          },
+          {
+            "answer": "It pumps blood.",
+            "expect": 0
+          },
+          {
+            "answer": "It is made of muscle cells.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-principles-of-organisation-q19",
@@ -569,7 +726,44 @@
       "markScheme": [
         "1 mark: leaf / root / stem / flower"
       ],
-      "explanation": "Roots, stems and leaves are plant organs; together they form a transport organ system."
+      "explanation": "Roots, stems and leaves are plant organs; together they form a transport organ system.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Leaf / root / stem / flower",
+            "hint": "Name a whole part of a plant made of several tissues.",
+            "any": [
+              [
+                "leaf|leaves|root|roots|stem|stems|flower|flowers"
+              ]
+            ],
+            "reject": [
+              [
+                "root hair|xylem|phloem|chloroplast*|palisade|mesophyll|epidermis"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Leaf",
+        "tests": [
+          {
+            "answer": "Leaf",
+            "expect": 1
+          },
+          {
+            "answer": "The root",
+            "expect": 1
+          },
+          {
+            "answer": "Root hair cell",
+            "expect": 0
+          },
+          {
+            "answer": "Xylem",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-principles-of-organisation-q20",
@@ -587,7 +781,61 @@
         "1 mark: a cell is a single basic unit of life",
         "1 mark: a tissue is a group of (many) cells with a similar structure and function"
       ],
-      "explanation": "Cells are the building blocks; many similar cells together make a tissue."
+      "explanation": "Cells are the building blocks; many similar cells together make a tissue.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A cell is a single basic unit of life",
+            "hint": "Describe what a cell is.",
+            "any": [
+              [
+                "cell",
+                "single|one|basic|unit|smallest|building block*"
+              ]
+            ],
+            "reject": [
+              [
+                "cell is a group|cell is made of tissue*|cells are made of tissue*|cell is made up of tissue*"
+              ]
+            ]
+          },
+          {
+            "text": "A tissue is a group of (many) cells with a similar structure and function",
+            "hint": "Describe what a tissue is made of.",
+            "any": [
+              [
+                "tissue",
+                "group|collection|many|lots|several|made of|made up|number",
+                "cell*"
+              ]
+            ],
+            "reject": [
+              [
+                "tissue is a group of organs|tissue is a single cell|tissues are made of organs|tissue is one cell|cell is made of tissue*|cells are made of tissue*|cell is made up of tissue*|cell is a group"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A cell is a single basic unit of life. A tissue is a group of many cells with a similar structure and function.",
+        "tests": [
+          {
+            "answer": "A cell is a single basic unit of life. A tissue is a group of many cells with a similar structure and function.",
+            "expect": 2
+          },
+          {
+            "answer": "A tissue is a group of cells.",
+            "expect": 1
+          },
+          {
+            "answer": "A cell is bigger than a tissue.",
+            "expect": 0
+          },
+          {
+            "answer": "A cell is made of tissues.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-principles-of-organisation-q21",
@@ -607,7 +855,65 @@
         "1 mark: the circulatory system transports these molecules around the body",
         "1 mark: to cells where they are used, for example glucose for respiration or amino acids to build proteins"
       ],
-      "explanation": "Organ systems depend on each other. Absorbed molecules are useless unless the blood delivers them to the cells that need them."
+      "explanation": "Organ systems depend on each other. Absorbed molecules are useless unless the blood delivers them to the cells that need them.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The digestive system breaks down food into small soluble molecules (such as glucose) and absorbs them into the blood",
+            "hint": "Say what the digestive system does to food.",
+            "any": [
+              [
+                "digest*|break*|broken|small intestine",
+                "absorb*"
+              ],
+              [
+                "break*|broken|digest*",
+                "small|soluble|glucose|amino acid*|fatty acid*|sugar*"
+              ]
+            ]
+          },
+          {
+            "text": "The circulatory system transports these molecules around the body",
+            "hint": "Say what the circulatory system does with these molecules.",
+            "any": [
+              [
+                "circulat*|blood|heart|bloodstream",
+                "transport*|carr*|move*|pump*|deliver*|take*",
+                "body|cell*|around|round|organs|tissues"
+              ]
+            ]
+          },
+          {
+            "text": "To cells where they are used, for example glucose for respiration or amino acids to build proteins",
+            "hint": "Say what the cells use the molecules for.",
+            "any": [
+              [
+                "respir*|build*|protein*|grow*|growth|repair*|energy"
+              ]
+            ],
+            "reject": [
+              [
+                "energy is made|energy is produced|energy produced|energy made|energy is created|energy created|produce energy|produces energy|producees energy|producee energy|produceed energy|produced energy|produceing energy|producey energy|produceies energy|producing energy|make energy|makes energy|makees energy|makee energy|makeed energy|maked energy|makeing energy|makey energy|makeies energy|making energy|creat energy|creats energy|creates energy|create energy|created energy|creatd energy|creating energy|creaty energy|creaties energy|energy being made|energy being produced"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The digestive system breaks food down into small soluble molecules such as glucose and absorbs them into the blood. The circulatory system then transports these molecules around the body to the cells. The cells use them, for example glucose for respiration and amino acids to build proteins.",
+        "tests": [
+          {
+            "answer": "The digestive system breaks food down into small soluble molecules such as glucose and absorbs them into the blood. The circulatory system then transports these molecules around the body to the cells. The cells use them, for example glucose for respiration and amino acids to build proteins.",
+            "expect": 3
+          },
+          {
+            "answer": "The digestive system absorbs food and the circulatory system transports it.",
+            "expect": 1
+          },
+          {
+            "answer": "They both help the body.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-principles-of-organisation-q22",
@@ -627,7 +933,68 @@
         "1 mark: so diffusion alone is too slow to supply all cells, so exchange surfaces and transport systems (organ systems) are needed",
         "1 mark: specialised cells are adapted to particular functions so they carry them out more efficiently (division of labour)"
       ],
-      "explanation": "Large organisms cannot rely on diffusion across the body surface; organs such as lungs and systems such as the circulatory system solve this, and specialisation improves efficiency."
+      "explanation": "Large organisms cannot rely on diffusion across the body surface; organs such as lungs and systems such as the circulatory system solve this, and specialisation improves efficiency.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Humans have a small surface area to volume ratio / cells are far from the surface",
+            "hint": "Compare the body's surface with its size.",
+            "any": [
+              [
+                "small*|low*|less|decreas*",
+                "surface area"
+              ],
+              [
+                "far|long way|distance|deep|away",
+                "surface|outside"
+              ]
+            ]
+          },
+          {
+            "text": "So diffusion alone is too slow to supply all cells, so exchange surfaces and transport systems are needed",
+            "hint": "Say why diffusion is not enough and what is needed instead.",
+            "any": [
+              [
+                "diffus*",
+                "slow*|not enough|cannot|cant|not fast|insufficient|too long|not quick*"
+              ],
+              [
+                "transport system*|circulatory|exchange surface*|organ system*",
+                "need*|required|deliver*|supply*|carr*"
+              ]
+            ]
+          },
+          {
+            "text": "Specialised cells are adapted to particular functions so they carry them out more efficiently (division of labour)",
+            "hint": "Say why it helps to have different types of cell.",
+            "any": [
+              [
+                "specialis*|specializ*|adapted|division of labour|division of labor",
+                "function*|job*|efficien*|particular|specific|task*|role*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Humans have a small surface area to volume ratio, so many cells are far from the surface. Diffusion alone is too slow to supply all the cells, so exchange surfaces such as the lungs and transport systems such as the circulatory system are needed. Specialised cells are adapted to particular functions, so they carry them out more efficiently.",
+        "tests": [
+          {
+            "answer": "Humans have a small surface area to volume ratio, so many cells are far from the surface. Diffusion alone is too slow to supply all the cells, so exchange surfaces such as the lungs and transport systems such as the circulatory system are needed. Specialised cells are adapted to particular functions, so they carry them out more efficiently.",
+            "expect": 3
+          },
+          {
+            "answer": "Humans have a small surface area to volume ratio.",
+            "expect": 1
+          },
+          {
+            "answer": "Specialised cells carry out particular jobs more efficiently.",
+            "expect": 1
+          },
+          {
+            "answer": "Because they are bigger.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-principles-of-organisation-q23",
@@ -665,7 +1032,64 @@
         "1 mark: part of an organ",
         "1 mark: because it contains several different types of tissue (cells of different structure and function), not just one group of similar cells"
       ],
-      "explanation": "One tissue contains cells with a similar structure and function. A sample containing several different tissues comes from an organ."
+      "explanation": "One tissue contains cells with a similar structure and function. A sample containing several different tissues comes from an organ.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Part of an organ",
+            "hint": "Decide which level of organisation the sample belongs to.",
+            "any": [
+              [
+                "organ|organs"
+              ]
+            ],
+            "reject": [
+              [
+                "is a tissue|it is tissue|described as a tissue|should be a tissue|would be a tissue|be called a tissue"
+              ]
+            ]
+          },
+          {
+            "text": "Because it contains several different types of tissue, not just one group of similar cells",
+            "hint": "Use the cell types in the table to justify your answer.",
+            "any": [
+              [
+                "different|several|many|more than one|range of|variety|types|number of",
+                "tissue*|type of cell*|types of cell*|typees of cell*|typee of cell*|typeed of cell*|typed of cell*|typeing of cell*|typey of cell*|typeies of cell*|typing of cell*|cell type*|kinds of cell*"
+              ],
+              [
+                "not",
+                "similar|same|one",
+                "cell*|tissue*"
+              ]
+            ],
+            "reject": [
+              [
+                "is a tissue|it is tissue|described as a tissue|should be a tissue|would be a tissue|be called a tissue"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It is part of an organ, because it contains several different types of tissue, not just one group of similar cells.",
+        "tests": [
+          {
+            "answer": "It is part of an organ, because it contains several different types of tissue, not just one group of similar cells.",
+            "expect": 2
+          },
+          {
+            "answer": "Part of an organ.",
+            "expect": 1
+          },
+          {
+            "answer": "It is a tissue because it is made of cells.",
+            "expect": 0
+          },
+          {
+            "answer": "It is a tissue because it has different types of cell.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-principles-of-organisation-q24",
@@ -737,7 +1161,132 @@
         "Level 1 (1 to 2 marks): some levels named or correctly ordered, with limited or partly incorrect examples.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Good answers move through every level in order and give a specific digestive example at each level rather than just listing terms."
+      "explanation": "Good answers move through every level in order and give a specific digestive example at each level rather than just listing terms.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Cells are the basic building blocks",
+            "hint": "Start at the smallest level.",
+            "any": [
+              [
+                "cell*",
+                "basic|building block*|unit|smallest"
+              ]
+            ]
+          },
+          {
+            "text": "Cells differentiate to become specialised",
+            "hint": "Say how cells become different from each other.",
+            "any": [
+              [
+                "differentiat*|specialis*|specializ*"
+              ]
+            ]
+          },
+          {
+            "text": "Similar cells form tissues",
+            "hint": "Say what groups of similar cells form.",
+            "any": [
+              [
+                "cell*",
+                "tissue*",
+                "group|similar|form*|make up|makes up|made of|made up|together|collection"
+              ]
+            ]
+          },
+          {
+            "text": "Tissue example: muscle cells form muscular tissue; glandular tissue makes enzymes; epithelial tissue lines organs",
+            "hint": "Give a digestive example of a tissue.",
+            "any": [
+              [
+                "muscular|muscle tissue|glandular|epitheli*"
+              ]
+            ]
+          },
+          {
+            "text": "Different tissues form an organ",
+            "hint": "Say what groups of tissues form.",
+            "any": [
+              [
+                "tissue*",
+                "organ|organs"
+              ]
+            ]
+          },
+          {
+            "text": "Organ example: the stomach",
+            "hint": "Give a digestive example of an organ.",
+            "any": [
+              [
+                "stomach|small intestine|large intestine|liver|pancreas",
+                "organ|organs"
+              ]
+            ]
+          },
+          {
+            "text": "Organs work together as an organ system, e.g. the digestive system",
+            "hint": "Say what groups of organs form.",
+            "any": [
+              [
+                "organ|organs",
+                "system*"
+              ],
+              [
+                "digestive system"
+              ]
+            ]
+          },
+          {
+            "text": "Organ systems work together to form the organism",
+            "hint": "Say what the organ systems form.",
+            "any": [
+              [
+                "system*",
+                "organism|body|human"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Cells are the basic building blocks of the body. Cells differentiate so they become specialised. Similar cells group together to form tissues; for example, muscle cells form muscular tissue, and glandular tissue makes enzymes. Different tissues work together to form an organ, so the stomach is an organ containing muscular, glandular and epithelial tissue. Organs such as the stomach, pancreas, liver and small intestine work together as an organ system, the digestive system. Organ systems work together to form the whole organism.",
+        "tests": [
+          {
+            "answer": "Cells are the basic building blocks of the body. Cells differentiate so they become specialised. Similar cells group together to form tissues; for example, muscle cells form muscular tissue, and glandular tissue makes enzymes. Different tissues work together to form an organ, so the stomach is an organ containing muscular, glandular and epithelial tissue. Organs such as the stomach, pancreas, liver and small intestine work together as an organ system, the digestive system. Organ systems work together to form the whole organism.",
+            "expect": 4
+          },
+          {
+            "answer": "Cells form tissues, tissues form organs and organs form organ systems.",
+            "expect": 2
+          },
+          {
+            "answer": "The body is made of food.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-principles-of-organisation-q28",
@@ -753,7 +1302,177 @@
         "Level 1 (1 to 2 marks): tissues named or simple statements about the stomach with little explanation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Top answers link structure to function at tissue level, then step up to organ system and organism level, showing the full hierarchy."
+      "explanation": "Top answers link structure to function at tissue level, then step up to organ system and organism level, showing the full hierarchy.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Muscular tissue contracts to churn food and mix it with digestive juices",
+            "hint": "Explain what the muscular tissue does.",
+            "any": [
+              [
+                "muscle|muscular",
+                "churn*|contract*|mix*|squeez*|mash*"
+              ]
+            ],
+            "reject": [
+              [
+                "muscular tissue produces|muscular tissue releases|muscular tissue secretes|muscle tissue produces|muscle tissue releases|muscle tissue secretes|glandular tissue churns|glandular tissue contracts|epithelial tissue churns|epithelial tissue produces|epithelial tissue secretes"
+              ]
+            ]
+          },
+          {
+            "text": "Glandular tissue secretes protease (pepsin) and hydrochloric acid",
+            "hint": "Explain what the glandular tissue does.",
+            "any": [
+              [
+                "gland*",
+                "juice*|enzyme*|acid|protease|pepsin|secret*|produc*|releas*|make*|makes"
+              ]
+            ],
+            "reject": [
+              [
+                "muscular tissue produces|muscular tissue releases|muscular tissue secretes|muscle tissue produces|muscle tissue releases|muscle tissue secretes|glandular tissue churns|glandular tissue contracts|epithelial tissue churns|epithelial tissue produces|epithelial tissue secretes"
+              ]
+            ]
+          },
+          {
+            "text": "Acid kills microorganisms and gives the optimum pH for the protease",
+            "hint": "Explain why the acid is useful.",
+            "any": [
+              [
+                "acid*",
+                "kill*|bacteri*|microorganism*|pathogen*|microbe*|optimum|ph"
+              ]
+            ]
+          },
+          {
+            "text": "Epithelial tissue lines and covers the stomach, protecting it",
+            "hint": "Explain what the epithelial tissue does.",
+            "any": [
+              [
+                "epitheli*",
+                "cover*|line*|lines|lining|protect*"
+              ]
+            ],
+            "reject": [
+              [
+                "muscular tissue produces|muscular tissue releases|muscular tissue secretes|muscle tissue produces|muscle tissue releases|muscle tissue secretes|glandular tissue churns|glandular tissue contracts|epithelial tissue churns|epithelial tissue produces|epithelial tissue secretes"
+              ]
+            ]
+          },
+          {
+            "text": "The tissues together carry out the function of beginning protein digestion",
+            "hint": "Say what the organ's function is.",
+            "any": [
+              [
+                "together",
+                "tissue*|function|digest*"
+              ],
+              [
+                "protein*",
+                "digest*|break*|amino acid*|protease"
+              ]
+            ]
+          },
+          {
+            "text": "The stomach cannot complete digestion; the pancreas and small intestine complete it",
+            "hint": "Name the other organs that finish digestion.",
+            "any": [
+              [
+                "pancreas|pancreatic|small intestine|liver|bile"
+              ]
+            ]
+          },
+          {
+            "text": "The small intestine absorbs small soluble molecules",
+            "hint": "Say where the products are absorbed.",
+            "any": [
+              [
+                "absorb*",
+                "small intestine|blood|villi"
+              ]
+            ]
+          },
+          {
+            "text": "The circulatory system transports them to cells",
+            "hint": "Say how the products reach the cells.",
+            "any": [
+              [
+                "circulat*|blood|heart|bloodstream",
+                "transport*|carr*|deliver*|pump*|take*",
+                "cell*|body|around|round|organs|tissues"
+              ]
+            ]
+          },
+          {
+            "text": "The breathing system supplies oxygen for respiration of glucose",
+            "hint": "Say which other system the cells depend on.",
+            "any": [
+              [
+                "breathing|respiratory system|lung*|ventilat*",
+                "oxygen"
+              ],
+              [
+                "oxygen",
+                "respir*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              8
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              1,
+              2
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Muscular tissue contracts to churn the food and mix it with digestive juices, so more food is in contact with the enzymes. Glandular tissue secretes protease and hydrochloric acid. The acid kills microorganisms and gives the optimum pH for the protease. Epithelial tissue lines the stomach and protects it. These tissues work together so the stomach can begin protein digestion. However, the stomach cannot complete digestion, so the pancreas and small intestine finish it. The small intestine absorbs the small soluble molecules into the blood. The circulatory system transports them to the body cells. The breathing system supplies oxygen, which cells need for respiration of glucose.",
+        "tests": [
+          {
+            "answer": "Muscular tissue contracts to churn the food and mix it with digestive juices, so more food is in contact with the enzymes. Glandular tissue secretes protease and hydrochloric acid. The acid kills microorganisms and gives the optimum pH for the protease. Epithelial tissue lines the stomach and protects it. These tissues work together so the stomach can begin protein digestion. However, the stomach cannot complete digestion, so the pancreas and small intestine finish it. The small intestine absorbs the small soluble molecules into the blood. The circulatory system transports them to the body cells. The breathing system supplies oxygen, which cells need for respiration of glucose.",
+            "expect": 6
+          },
+          {
+            "answer": "Muscular tissue churns the food. Glandular tissue produces enzymes. The small intestine absorbs the food and the blood carries it to cells.",
+            "expect": 3
+          },
+          {
+            "answer": "The stomach is a bag that holds food.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

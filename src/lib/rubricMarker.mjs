@@ -56,11 +56,18 @@ function termRegex(term) {
   if (cache.has(term)) return cache.get(term);
   const alts = term
     .split("|")
-    .map((a) => {
-      const star = a.trim().endsWith("*");
-      const n = normalise(a.trim().replace(/\*$/, ""));
-      return n ? n.split(" ").map((w, i, arr) => wordRegex(i === arr.length - 1 && star ? w + "*" : w)).join("\\s+") : "";
-    })
+    .map((a) =>
+      a
+        .trim()
+        .split(/\s+/)
+        .map((w) => {
+          const star = w.endsWith("*");
+          const n = normalise(w.replace(/\*+$/, ""));
+          return n ? n.split(" ").map((x, i, arr) => wordRegex(i === arr.length - 1 && star ? x + "*" : x)).join("\\s+") : "";
+        })
+        .filter(Boolean)
+        .join("\\s+"),
+    )
     .filter(Boolean);
   const re = new RegExp(`(?:^|[^a-z0-9])(${alts.join("|")})(?![a-z0-9])`, "g");
   cache.set(term, re);
