@@ -404,7 +404,42 @@
       "markScheme": [
         "1 mark: an observed increase in the wavelength of light from (most) distant galaxies"
       ],
-      "explanation": "The definition must mention wavelength increasing."
+      "explanation": "The definition must mention wavelength increasing.",
+      "rubric": {
+        "points": [
+          {
+            "text": "An observed increase in the wavelength of light from (most) distant galaxies",
+            "hint": "Say what happens to the wavelength, and of light from where.",
+            "any": [
+              [
+                "increas*|longer|stretch*",
+                "wavelength",
+                "galax*|light|star*|object*|source*"
+              ]
+            ],
+            "reject": [
+              [
+                "towards the blue|to the blue|blue end|shorter wavelength*|wavelength decreas*|decrease in wavelength|blue-shift|blueshift|blue shift"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Red-shift is an observed increase in the wavelength of light from most distant galaxies.",
+        "tests": [
+          {
+            "answer": "An increase in the wavelength of light from distant galaxies.",
+            "expect": 1
+          },
+          {
+            "answer": "A decrease in the wavelength of light from galaxies.",
+            "expect": 0
+          },
+          {
+            "answer": "When light turns red.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-red-shift-q12",
@@ -423,7 +458,59 @@
         "1 mark: the universe began from a very small region",
         "1 mark: that was extremely hot and dense (and has been expanding since)"
       ],
-      "explanation": "These are the key phrases from the specification."
+      "explanation": "These are the key phrases from the specification.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The universe began from a very small region",
+            "hint": "Describe the size of the universe at the start.",
+            "any": [
+              [
+                "small|tiny|single point|point|singularity"
+              ]
+            ],
+            "reject": [
+              [
+                "large|big region"
+              ]
+            ]
+          },
+          {
+            "text": "That was extremely hot and dense (and has been expanding since)",
+            "hint": "Describe the conditions at the start.",
+            "any": [
+              [
+                "hot",
+                "dense"
+              ]
+            ],
+            "reject": [
+              [
+                "cold"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The universe began from a very small region that was extremely hot and dense, and it has been expanding ever since.",
+        "tests": [
+          {
+            "answer": "The universe began from a very small region that was extremely hot and dense, and it has been expanding ever since.",
+            "expect": 2
+          },
+          {
+            "answer": "It started from a very small point.",
+            "expect": 1
+          },
+          {
+            "answer": "It started with a big explosion in space.",
+            "expect": 0
+          },
+          {
+            "answer": "God made it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-red-shift-q13",
@@ -465,7 +552,80 @@
         "1 mark: the further away the galaxy, the bigger the red-shift",
         "1 mark: because more distant galaxies are moving away faster"
       ],
-      "explanation": "This link between distance and speed is the key evidence for expansion."
+      "explanation": "This link between distance and speed is the key evidence for expansion.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The further away the galaxy, the bigger the red-shift",
+            "hint": "Describe the pattern in the table.",
+            "any": [
+              {
+                "terms": [
+                  "further|more distant|farther|further away|greater distance",
+                  "bigger|larger|greater|more|increas*",
+                  "red-shift*|redshift*|red shift*|red shifted|red-shifted|redshifted|increase in wavelength|wavelength"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "bigger|larger|greater|more",
+                  "red-shift*|redshift*|red shift*|red shifted|red-shifted|redshifted",
+                  "further|more distant|farther|further away|greater distance|distance"
+                ],
+                "ordered": true
+              },
+              [
+                "proportional"
+              ]
+            ],
+            "reject": [
+              [
+                "further away the smaller|further the galaxy the smaller|further away less red|smaller red-shift for further|smaller redshift for further"
+              ]
+            ]
+          },
+          {
+            "text": "Because more distant galaxies are moving away faster",
+            "hint": "Explain the pattern in terms of the galaxies' motion.",
+            "any": [
+              {
+                "terms": [
+                  "further|more distant|farther|further away|greater distance",
+                  "faster|quicker|more quickly|greater speed|higher speed|greater velocity|higher velocity"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "faster|quicker|more quickly|greater speed|higher speed|greater velocity|higher velocity",
+                  "further|more distant|farther|further away|greater distance"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The further away the galaxy, the bigger the red-shift (red-shift is proportional to distance). This is because more distant galaxies are moving away faster.",
+        "tests": [
+          {
+            "answer": "The further away the galaxy, the bigger the red-shift (red-shift is proportional to distance). This is because more distant galaxies are moving away faster.",
+            "expect": 2
+          },
+          {
+            "answer": "The further away the galaxy, the bigger the red-shift.",
+            "expect": 1
+          },
+          {
+            "answer": "The closer the galaxy, the bigger the red-shift.",
+            "expect": 0
+          },
+          {
+            "answer": "They are all different.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-red-shift-q14",
@@ -487,7 +647,63 @@
         "1 mark: the pattern of lines for elements is known from the Sun or laboratory sources",
         "1 mark: the galaxy shows the same pattern but at longer wavelengths (shifted towards red)"
       ],
-      "explanation": "Scientists compare the pattern, not individual lines, to identify the shift."
+      "explanation": "Scientists compare the pattern, not individual lines, to identify the shift.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The pattern of lines for elements is known from the Sun or laboratory sources",
+            "hint": "Say what the galaxy's lines are compared with.",
+            "any": [
+              [
+                "pattern",
+                "same|known|sun|lab*|match*|compare*"
+              ],
+              [
+                "compar*",
+                "sun|lab*"
+              ]
+            ]
+          },
+          {
+            "text": "The galaxy shows the same pattern but at longer wavelengths (shifted towards red)",
+            "hint": "Say where the galaxy's lines are compared with the Sun's.",
+            "any": [
+              [
+                "longer|towards the red|to the red|red end|increase*",
+                "wavelength*|red|shift*|moved"
+              ],
+              [
+                "shift*|moved",
+                "red|longer"
+              ]
+            ],
+            "reject": [
+              [
+                "towards the blue|to the blue|blue end|shorter wavelength*|wavelength decreas*|decrease in wavelength|blue-shift|blueshift|blue shift"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The pattern of lines for each element is known from the Sun or from laboratory sources. The galaxy shows the same pattern of lines, but at longer wavelengths, shifted towards the red end.",
+        "tests": [
+          {
+            "answer": "The pattern of lines for each element is known from the Sun or from laboratory sources. The galaxy shows the same pattern of lines, but at longer wavelengths, shifted towards the red end.",
+            "expect": 2
+          },
+          {
+            "answer": "The lines are shifted towards the red end.",
+            "expect": 1
+          },
+          {
+            "answer": "The lines are shifted towards the blue end.",
+            "expect": 0
+          },
+          {
+            "answer": "The galaxy is red.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-red-shift-q15",
@@ -505,7 +721,65 @@
         "1 mark: red-shift shows that (almost) all distant galaxies are moving away from us",
         "1 mark: more distant galaxies are moving away faster, which is what happens if space is expanding"
       ],
-      "explanation": "Speed increasing with distance fits an expanding universe."
+      "explanation": "Speed increasing with distance fits an expanding universe.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Red-shift shows that (almost) all distant galaxies are moving away from us",
+            "hint": "Say what red-shift tells us about the motion of galaxies.",
+            "any": [
+              [
+                "galax*|they",
+                "moving away|receding|move away|moving apart|move apart|recede|moves away|travelling away|traveling away|going away"
+              ]
+            ],
+            "reject": [
+              [
+                "moving towards|move towards|coming towards"
+              ]
+            ]
+          },
+          {
+            "text": "More distant galaxies are moving away faster, which is what happens if space is expanding",
+            "hint": "Link distance to speed.",
+            "any": [
+              {
+                "terms": [
+                  "further|more distant|farther|further away|greater distance",
+                  "faster|quicker|more quickly|greater speed|higher speed|greater velocity|higher velocity"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "faster|quicker|more quickly|greater speed|higher speed|greater velocity|higher velocity",
+                  "further|more distant|farther|further away|greater distance"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Red-shift shows that almost all distant galaxies are moving away from us. More distant galaxies are moving away faster, which is what happens if space is expanding.",
+        "tests": [
+          {
+            "answer": "Red-shift shows that almost all distant galaxies are moving away from us. More distant galaxies are moving away faster, which is what happens if space is expanding.",
+            "expect": 2
+          },
+          {
+            "answer": "Galaxies are moving away from us.",
+            "expect": 1
+          },
+          {
+            "answer": "Galaxies are getting redder.",
+            "expect": 0
+          },
+          {
+            "answer": "Galaxies are moving towards us.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-red-shift-q16",
@@ -524,7 +798,45 @@
         "1 mark: dark mass (dark matter)",
         "1 mark: dark energy (or why the expansion is accelerating)"
       ],
-      "explanation": "These are examples of unexplained observations."
+      "explanation": "These are examples of unexplained observations.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Dark mass (dark matter)",
+            "hint": "Think about unseen mass.",
+            "any": [
+              [
+                "dark mass|dark matter"
+              ]
+            ]
+          },
+          {
+            "text": "Dark energy (or why the expansion is accelerating)",
+            "hint": "Think about the accelerating expansion.",
+            "any": [
+              [
+                "dark energy|accelerat*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Dark mass (dark matter), dark energy.",
+        "tests": [
+          {
+            "answer": "Dark mass (dark matter), dark energy.",
+            "expect": 2
+          },
+          {
+            "answer": "dark matter, black holes",
+            "expect": 1
+          },
+          {
+            "answer": "gravity, the Sun",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-red-shift-q17",
@@ -545,7 +857,79 @@
         "1 mark: more distant galaxies move away faster, so the universe is expanding",
         "1 mark: if it is expanding now, it must have been smaller in the past, so it began from a very small, extremely hot and dense region"
       ],
-      "explanation": "Observation, pattern, then a model that explains it: this is how scientific theories develop."
+      "explanation": "Observation, pattern, then a model that explains it: this is how scientific theories develop.",
+      "rubric": {
+        "points": [
+          {
+            "text": "They observed that light from distant galaxies is red-shifted, so galaxies are moving away",
+            "hint": "Start with the observation and what it means.",
+            "any": [
+              [
+                "red-shift*|redshift*|red shift*|red shifted|red-shifted|redshifted",
+                "moving away|receding|move away|moving apart|move apart|recede|moves away|travelling away|traveling away|going away"
+              ],
+              [
+                "increas*|longer|stretch*",
+                "wavelength",
+                "moving away|receding|move away|moving apart|move apart|recede|moves away|travelling away|traveling away|going away"
+              ]
+            ]
+          },
+          {
+            "text": "More distant galaxies move away faster, so the universe is expanding",
+            "hint": "Say what pattern was found and what it suggests.",
+            "any": [
+              {
+                "terms": [
+                  "further|more distant|farther|further away|greater distance",
+                  "faster|quicker|more quickly|greater speed|higher speed|greater velocity|higher velocity"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "faster|quicker|more quickly|greater speed|higher speed|greater velocity|higher velocity",
+                  "further|more distant|farther|further away|greater distance"
+                ],
+                "ordered": true
+              },
+              [
+                "expand*",
+                "universe|space"
+              ]
+            ]
+          },
+          {
+            "text": "If it is expanding now, it must have been smaller in the past, so it began from a very small, extremely hot and dense region",
+            "hint": "Think about running the expansion backwards in time.",
+            "any": [
+              [
+                "past|earlier|backwards|back in time|used to be|once|started|began|beginning|start",
+                "small*|single point|point|hot|dense"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "They observed that light from distant galaxies is red-shifted, so the galaxies are moving away. More distant galaxies move away faster, so the universe is expanding. If it is expanding now, it must have been smaller in the past, so it began from a very small, extremely hot and dense region.",
+        "tests": [
+          {
+            "answer": "They observed that light from distant galaxies is red-shifted, so the galaxies are moving away. More distant galaxies move away faster, so the universe is expanding. If it is expanding now, it must have been smaller in the past, so it began from a very small, extremely hot and dense region.",
+            "expect": 3
+          },
+          {
+            "answer": "Light from galaxies is red-shifted, so they are moving away. The universe is expanding.",
+            "expect": 2
+          },
+          {
+            "answer": "They saw the Big Bang happen.",
+            "expect": 0
+          },
+          {
+            "answer": "Red light is hot.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-red-shift-q18",
@@ -563,7 +947,57 @@
         "1 mark: scientists expected gravity to slow down the expansion",
         "1 mark: an accelerating expansion needs something not yet understood (dark energy)"
       ],
-      "explanation": "Gravity between galaxies should make them slow down; the opposite was observed."
+      "explanation": "Gravity between galaxies should make them slow down; the opposite was observed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Scientists expected gravity to slow down the expansion",
+            "hint": "Think about what gravity between galaxies should do.",
+            "any": [
+              [
+                "gravit*",
+                "slow*|decelerat*|pull back|pull* together|attract*"
+              ],
+              [
+                "expect*|thought|predict*",
+                "slow*|decelerat*"
+              ]
+            ]
+          },
+          {
+            "text": "An accelerating expansion needs something not yet understood (dark energy)",
+            "hint": "Think about what is needed to explain it.",
+            "any": [
+              [
+                "dark energy"
+              ],
+              [
+                "unknown|not understood|unexplained|dont understand|do not understand|mystery|cannot explain|cant explain|no explanation|not yet",
+                "accelerat*|force|energy|cause|push*|explain*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Scientists expected gravity to slow down the expansion. An accelerating expansion needs something that is not yet understood, called dark energy.",
+        "tests": [
+          {
+            "answer": "Scientists expected gravity to slow down the expansion. An accelerating expansion needs something that is not yet understood, called dark energy.",
+            "expect": 2
+          },
+          {
+            "answer": "They expected gravity to slow it down.",
+            "expect": 1
+          },
+          {
+            "answer": "Because galaxies are far away.",
+            "expect": 0
+          },
+          {
+            "answer": "Because they thought the universe was not expanding.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-red-shift-q19",
@@ -597,7 +1031,40 @@
       "markScheme": [
         "1 mark: the red end"
       ],
-      "explanation": "Red light has the longest wavelength in the visible spectrum; violet has the shortest."
+      "explanation": "Red light has the longest wavelength in the visible spectrum; violet has the shortest.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The red end",
+            "hint": "Name the colour.",
+            "any": [
+              [
+                "red"
+              ]
+            ],
+            "reject": [
+              [
+                "violet|blue|purple"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The red end.",
+        "tests": [
+          {
+            "answer": "red",
+            "expect": 1
+          },
+          {
+            "answer": "violet",
+            "expect": 0
+          },
+          {
+            "answer": "green",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-red-shift-q21",
@@ -618,7 +1085,52 @@
         "1 mark: it is not moving away from us",
         "1 mark: so it is likely to be relatively close (most distant galaxies are receding)"
       ],
-      "explanation": "Red-shift is observed for most distant galaxies; a nearby galaxy may not show it."
+      "explanation": "Red-shift is observed for most distant galaxies; a nearby galaxy may not show it.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It is not moving away from us",
+            "hint": "Say what the lack of red-shift tells you about its motion.",
+            "any": [
+              [
+                "not|isnt|no|doesnt|neither",
+                "moving away|receding|move away|moving apart|move apart|recede|moves away|travelling away|traveling away|going away|red-shift*|redshift*|red shift*|shifted|moving"
+              ],
+              [
+                "same position|same place|unshifted"
+              ]
+            ]
+          },
+          {
+            "text": "So it is likely to be relatively close (most distant galaxies are receding)",
+            "hint": "Suggest its distance.",
+            "any": [
+              [
+                "close|near*|nearby|not far"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Galaxy Z shows no red-shift, so it is not moving away from us. So it is likely to be relatively close, because most distant galaxies are receding.",
+        "tests": [
+          {
+            "answer": "Galaxy Z shows no red-shift, so it is not moving away from us. So it is likely to be relatively close, because most distant galaxies are receding.",
+            "expect": 2
+          },
+          {
+            "answer": "It is not moving away from us.",
+            "expect": 1
+          },
+          {
+            "answer": "It is moving away very fast.",
+            "expect": 0
+          },
+          {
+            "answer": "It is a bigger galaxy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-red-shift-q22",
@@ -636,7 +1148,129 @@
         "Level 1 (1 to 2 marks): simple statements such as galaxies are moving away.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Red-shift: wavelength increase; meaning: receding; pattern: faster with distance."
+      "explanation": "Red-shift: wavelength increase; meaning: receding; pattern: faster with distance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Light from galaxies is split into a spectrum with dark absorption lines",
+            "hint": "Describe what is observed.",
+            "any": [
+              [
+                "absorption|dark line*|spectrum|spectra"
+              ]
+            ]
+          },
+          {
+            "text": "Compared with the Sun or a lab source, lines are shifted towards the red end",
+            "hint": "Describe where the lines are.",
+            "any": [
+              [
+                "shift*|moved",
+                "red|longer"
+              ]
+            ],
+            "reject": [
+              [
+                "towards the blue|to the blue|blue end|shorter wavelength*|wavelength decreas*|decrease in wavelength|blue-shift|blueshift|blue shift"
+              ]
+            ]
+          },
+          {
+            "text": "This is an increase in wavelength (decrease in frequency), called red-shift",
+            "hint": "Say what happens to the wavelength.",
+            "any": [
+              [
+                "increas*|longer|stretch*",
+                "wavelength"
+              ],
+              [
+                "decreas*|lower|reduc*",
+                "frequency"
+              ]
+            ]
+          },
+          {
+            "text": "Shows the galaxy is moving away",
+            "hint": "Say what red-shift tells us about the galaxy's motion.",
+            "any": [
+              [
+                "moving away|receding|move away|moving apart|move apart|recede|moves away|travelling away|traveling away|going away"
+              ]
+            ],
+            "reject": [
+              [
+                "moving towards|move towards|coming towards"
+              ]
+            ]
+          },
+          {
+            "text": "Observed for most distant galaxies",
+            "hint": "Say how common red-shift is.",
+            "any": [
+              [
+                "most|all|almost all|nearly all|every",
+                "galax*"
+              ]
+            ]
+          },
+          {
+            "text": "Further galaxies have bigger red-shift, so move away faster",
+            "hint": "Link red-shift to distance.",
+            "any": [
+              {
+                "terms": [
+                  "further|more distant|farther|further away|greater distance|distance",
+                  "faster|quicker|more quickly|greater speed|higher speed|greater velocity|higher velocity|bigger|greater|larger|more"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Light from a galaxy is split into a spectrum with dark absorption lines. Compared with the spectrum from the Sun, the lines are shifted towards the red end. This is an increase in wavelength, so it is called red-shift. It shows that the galaxy is moving away from us. Red-shift is observed for most distant galaxies, and further galaxies have a bigger red-shift, so they are moving away faster.",
+        "tests": [
+          {
+            "answer": "The galaxies are moving away.",
+            "expect": 1
+          },
+          {
+            "answer": "The lines are shifted towards the red end, which is an increase in wavelength, so the galaxy is moving away. Further galaxies move away faster.",
+            "expect": 4
+          },
+          {
+            "answer": "The galaxy is red hot.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-red-shift-q23",
@@ -652,7 +1286,185 @@
         "Level 1 (1 to 2 marks): simple statements about red-shift or the Big Bang.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Red-shift provides strong evidence for expansion and the Big Bang, but unexplained observations show our understanding is incomplete."
+      "explanation": "Red-shift provides strong evidence for expansion and the Big Bang, but unexplained observations show our understanding is incomplete.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Dark lines in spectra of distant galaxies shifted towards red: increased wavelength",
+            "hint": "Describe the observation.",
+            "any": [
+              [
+                "shifted|shift towards|shifts towards|moved|move towards",
+                "red end|towards the red|to the red|longer"
+              ],
+              [
+                "increas*|longer|stretch*",
+                "wavelength"
+              ]
+            ],
+            "reject": [
+              [
+                "towards the blue|to the blue|blue end|shorter wavelength*|wavelength decreas*|decrease in wavelength|blue-shift|blueshift|blue shift"
+              ]
+            ]
+          },
+          {
+            "text": "Galaxies are moving away",
+            "hint": "Say what red-shift shows.",
+            "any": [
+              [
+                "moving away|receding|move away|moving apart|move apart|recede|moves away|travelling away|traveling away|going away"
+              ]
+            ]
+          },
+          {
+            "text": "The further away, the faster they recede and the bigger the red-shift",
+            "hint": "Link red-shift to distance.",
+            "any": [
+              {
+                "terms": [
+                  "further|more distant|farther|further away|greater distance",
+                  "faster|quicker|more quickly|greater speed|higher speed|greater velocity|higher velocity|bigger red|greater red|larger red|bigger the red|greater the red"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Seen in all directions",
+            "hint": "Think about the direction of the galaxies.",
+            "any": [
+              [
+                "all directions|every direction|whichever direction|any direction"
+              ]
+            ]
+          },
+          {
+            "text": "Best explained by space itself expanding",
+            "hint": "Say what this tells us about the universe.",
+            "any": [
+              [
+                "expand*"
+              ]
+            ]
+          },
+          {
+            "text": "Expanding now means smaller in the past",
+            "hint": "Think about running the expansion backwards.",
+            "any": [
+              [
+                "past|earlier|backwards|back in time|used to be|once|began|beginning|started",
+                "small*"
+              ]
+            ]
+          },
+          {
+            "text": "Big Bang: universe began from a very small region that was extremely hot and dense",
+            "hint": "State the Big Bang theory.",
+            "any": [
+              [
+                "hot",
+                "dense"
+              ]
+            ]
+          },
+          {
+            "text": "Since 1998, distant galaxies are receding ever faster, which was unexpected",
+            "hint": "Give a recent unexpected observation.",
+            "any": [
+              [
+                "accelerat*|ever faster|faster and faster|speeding up"
+              ]
+            ]
+          },
+          {
+            "text": "Dark energy suggested but not understood",
+            "hint": "Name something proposed to explain the acceleration.",
+            "any": [
+              [
+                "dark energy"
+              ]
+            ]
+          },
+          {
+            "text": "Galaxy rotation suggests dark mass (dark matter), not yet explained",
+            "hint": "Name something unexplained about galaxies.",
+            "any": [
+              [
+                "dark mass|dark matter"
+              ]
+            ]
+          },
+          {
+            "text": "Much remains unknown and theories may change with new evidence",
+            "hint": "Make a judgement on how complete our understanding is.",
+            "any": [
+              [
+                "not|unknown|incomplete|dont|do not|still|may change|might change|could change|new evidence",
+                "understand*|know*|explain*|complete|change|evidence"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 8,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5,
+              7,
+              9,
+              10
+            ]
+          },
+          {
+            "points": 7,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              5,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The dark lines in the spectra of distant galaxies are shifted towards the red, which is an increase in wavelength. This shows the galaxies are moving away. The further away a galaxy is, the faster it recedes and the bigger its red-shift, and this is seen in all directions. This is best explained by space itself expanding. If the universe is expanding now, it must have been smaller in the past. So the Big Bang theory says the universe began from a very small region that was extremely hot and dense. However, our understanding is incomplete. Since 1998, observations of supernovae show that distant galaxies are receding ever faster, which was unexpected. Dark energy has been suggested to explain this, but it is not understood. The rotation of galaxies suggests there is dark mass (dark matter), which has not yet been explained. So much remains unknown, and theories may change with new evidence.",
+        "tests": [
+          {
+            "answer": "The dark lines in the spectra of distant galaxies are shifted towards the red, which is an increase in wavelength. This shows the galaxies are moving away. The further away a galaxy is, the faster it recedes and the bigger its red-shift, and this is seen in all directions. This is best explained by space itself expanding. If the universe is expanding now, it must have been smaller in the past. So the Big Bang theory says the universe began from a very small region that was extremely hot and dense. However, our understanding is incomplete. Since 1998, observations of supernovae show that distant galaxies are receding ever faster, which was unexpected. Dark energy has been suggested to explain this, but it is not understood. The rotation of galaxies suggests there is dark mass (dark matter), which has not yet been explained. So much remains unknown, and theories may change with new evidence.",
+            "expect": 6
+          },
+          {
+            "answer": "The Big Bang happened.",
+            "expect": 0
+          },
+          {
+            "answer": "Galaxies are moving away, so the universe is expanding. The further away they are, the faster they move. So it started from a small, hot, dense region.",
+            "expect": 4
+          },
+          {
+            "answer": "Red-shift shows galaxies moving away.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p8-red-shift-q24",
@@ -708,7 +1520,54 @@
         "1 mark: it is measured from light received on Earth (by comparing galaxy spectra with known spectra)",
         "1 mark: the light emitted by the galaxy has normal wavelengths; it is the wavelength we receive that is increased"
       ],
-      "explanation": "Red-shift is what we detect, because the galaxy is moving away."
+      "explanation": "Red-shift is what we detect, because the galaxy is moving away.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It is measured from light received on Earth (by comparing galaxy spectra with known spectra)",
+            "hint": "Say where and how red-shift is detected.",
+            "any": [
+              [
+                "measur*|detect*|observ*|seen|see|receiv*",
+                "earth|us|we|telescope*|compar*|here"
+              ]
+            ]
+          },
+          {
+            "text": "The light emitted by the galaxy has normal wavelengths; it is the wavelength we receive that is increased",
+            "hint": "Compare the light emitted with the light received.",
+            "any": [
+              [
+                "emit*|given out|leaves|sent|produced",
+                "normal|same|unchanged|not shifted|usual|ordinary"
+              ],
+              [
+                "receiv*|detect*|arrive*|reach*|observe*",
+                "longer|increas*|stretch*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Red-shift is measured from the light received on Earth, by comparing the galaxy's spectrum with known spectra. The light emitted by the galaxy has normal wavelengths; it is the wavelength we receive that is increased.",
+        "tests": [
+          {
+            "answer": "Red-shift is measured from the light received on Earth, by comparing the galaxy's spectrum with known spectra. The light emitted by the galaxy has normal wavelengths; it is the wavelength we receive that is increased.",
+            "expect": 2
+          },
+          {
+            "answer": "It is measured from Earth by comparing spectra.",
+            "expect": 1
+          },
+          {
+            "answer": "Because the galaxy is red.",
+            "expect": 0
+          },
+          {
+            "answer": "Because scientists cannot prove it.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

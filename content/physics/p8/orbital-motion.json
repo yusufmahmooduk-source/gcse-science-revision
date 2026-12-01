@@ -525,7 +525,76 @@
       "markScheme": [
         "1 mark each for any two: communications (TV, phone); GPS or navigation; weather monitoring; observing the Earth (mapping, spying); astronomy (space telescopes)"
       ],
-      "explanation": "Artificial satellites are placed in orbit for practical purposes."
+      "explanation": "Artificial satellites are placed in orbit for practical purposes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Communications (TV, phone)",
+            "hint": "Think about sending signals.",
+            "any": [
+              [
+                "communicat*|tv|television|phone*|telephone|broadcast*|internet|radio"
+              ]
+            ]
+          },
+          {
+            "text": "GPS or navigation",
+            "hint": "Think about finding your position.",
+            "any": [
+              [
+                "gps|navigation|navigat*|sat nav|satnav|positioning|location"
+              ]
+            ]
+          },
+          {
+            "text": "Weather monitoring",
+            "hint": "Think about forecasting.",
+            "any": [
+              [
+                "weather|climate|forecast*"
+              ]
+            ]
+          },
+          {
+            "text": "Observing the Earth (mapping, spying)",
+            "hint": "Think about looking down at the Earth.",
+            "any": [
+              [
+                "observ*|mapping|map*|spy*|surveillance|monitor*|imaging|photograph*|military"
+              ]
+            ]
+          },
+          {
+            "text": "Astronomy (space telescopes)",
+            "hint": "Think about looking out into space.",
+            "any": [
+              [
+                "telescope*|astronomy|hubble|scientific research"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Communications, GPS navigation.",
+        "tests": [
+          {
+            "answer": "Communications, GPS navigation.",
+            "expect": 2
+          },
+          {
+            "answer": "weather forecasting",
+            "expect": 1
+          },
+          {
+            "answer": "lighting up the sky at night, holding up the Moon",
+            "expect": 0
+          },
+          {
+            "answer": "making it rain, weather forecasting",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p8-orbital-motion-q16",
@@ -541,7 +610,36 @@
       "markScheme": [
         "1 mark: a natural satellite (moon) occurs naturally, an artificial satellite is made by people and launched into orbit"
       ],
-      "explanation": "Both orbit a larger body under gravity."
+      "explanation": "Both orbit a larger body under gravity.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A natural satellite (moon) occurs naturally, an artificial satellite is made by people and launched into orbit",
+            "hint": "Say who or what makes each kind.",
+            "any": [
+              [
+                "artificial",
+                "made|built|man-made|manmade|human*|people|launched|engineer*|by us"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A natural satellite, such as a moon, occurs naturally, whereas an artificial satellite is made by people and launched into orbit.",
+        "tests": [
+          {
+            "answer": "An artificial satellite is made by humans.",
+            "expect": 1
+          },
+          {
+            "answer": "A natural satellite is bigger.",
+            "expect": 0
+          },
+          {
+            "answer": "Artificial satellites orbit the Sun.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-orbital-motion-q17",
@@ -558,7 +656,63 @@
         "1 mark: speed has size (magnitude) only",
         "1 mark: velocity has size and direction"
       ],
-      "explanation": "This is why an orbiting object can have a constant speed but a changing velocity."
+      "explanation": "This is why an orbiting object can have a constant speed but a changing velocity.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Speed has size (magnitude) only",
+            "hint": "Say what speed has.",
+            "any": [
+              {
+                "terms": [
+                  "speed",
+                  "magnitude|size|value|number|how fast"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "speed has direction|speed has a direction|speed has magnitude and direction|speed has size and direction|speed is a vector"
+              ]
+            ]
+          },
+          {
+            "text": "Velocity has size and direction",
+            "hint": "Say what velocity has that speed does not.",
+            "any": [
+              [
+                "velocity",
+                "direction"
+              ]
+            ],
+            "reject": [
+              [
+                "velocity does not|velocity doesnt|velocity has no direction|velocity has magnitude only|velocity only has|velocity has size only|velocity is a scalar"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Speed has size (magnitude) only. Velocity has both size and direction.",
+        "tests": [
+          {
+            "answer": "Speed has size (magnitude) only. Velocity has both size and direction.",
+            "expect": 2
+          },
+          {
+            "answer": "Velocity has a direction.",
+            "expect": 1
+          },
+          {
+            "answer": "Speed has direction but velocity does not.",
+            "expect": 0
+          },
+          {
+            "answer": "Velocity is faster.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-orbital-motion-q18",
@@ -577,7 +731,63 @@
         "1 mark: both follow (nearly) circular orbits kept by gravity",
         "1 mark: the Moon orbits a planet (the Earth), while the Earth orbits a star (the Sun)"
       ],
-      "explanation": "The same force, gravity, controls both orbits."
+      "explanation": "The same force, gravity, controls both orbits.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both follow (nearly) circular orbits kept by gravity",
+            "hint": "Say what the two motions have in common.",
+            "any": [
+              [
+                "both|same",
+                "gravit*|circular|orbit*"
+              ],
+              [
+                "gravit*",
+                "both|each|keeps|keep"
+              ]
+            ]
+          },
+          {
+            "text": "The Moon orbits a planet (the Earth), while the Earth orbits a star (the Sun)",
+            "hint": "Compare what each one orbits.",
+            "any": [
+              [
+                "moon",
+                "planet"
+              ],
+              [
+                "earth",
+                "orbit*|around|round",
+                "star"
+              ],
+              [
+                "planet",
+                "star"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Both follow nearly circular orbits kept by gravity. The Moon orbits a planet (the Earth), while the Earth orbits a star (the Sun).",
+        "tests": [
+          {
+            "answer": "Both follow nearly circular orbits kept by gravity. The Moon orbits a planet (the Earth), while the Earth orbits a star (the Sun).",
+            "expect": 2
+          },
+          {
+            "answer": "Both are kept in orbit by gravity.",
+            "expect": 1
+          },
+          {
+            "answer": "They both spin.",
+            "expect": 0
+          },
+          {
+            "answer": "The Moon is smaller.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-orbital-motion-q19",
@@ -597,7 +807,68 @@
         "1 mark: so it changes the direction of motion but not the speed",
         "1 mark: velocity includes direction, so the velocity changes (the satellite accelerates) while the speed stays constant"
       ],
-      "explanation": "A perpendicular force changes direction only."
+      "explanation": "A perpendicular force changes direction only.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Gravity acts towards the centre of the orbit, at right angles to the direction of motion",
+            "hint": "Describe the direction of the gravitational force.",
+            "any": [
+              [
+                "gravit*|force",
+                "centre|center|towards the earth|towards earth|inwards|inward"
+              ],
+              [
+                "gravit*|force",
+                "right angles|perpendicular|90"
+              ]
+            ]
+          },
+          {
+            "text": "So it changes the direction of motion but not the speed",
+            "hint": "Say what the force changes.",
+            "any": [
+              [
+                "chang*",
+                "direction"
+              ]
+            ]
+          },
+          {
+            "text": "Velocity includes direction, so the velocity changes (the satellite accelerates) while the speed stays constant",
+            "hint": "Link direction to velocity.",
+            "any": [
+              [
+                "velocity",
+                "direction|vector"
+              ],
+              [
+                "accelerat*",
+                "velocity|direction|centre|center"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Gravity acts towards the centre of the orbit, at right angles to the direction of motion. So it changes the direction of motion but not the speed. Velocity includes direction, so the velocity changes (the satellite accelerates) while the speed stays constant.",
+        "tests": [
+          {
+            "answer": "Gravity acts towards the centre of the orbit, at right angles to the direction of motion. So it changes the direction of motion but not the speed. Velocity includes direction, so the velocity changes (the satellite accelerates) while the speed stays constant.",
+            "expect": 3
+          },
+          {
+            "answer": "Gravity acts towards the centre of the Earth. It changes the direction of the satellite.",
+            "expect": 2
+          },
+          {
+            "answer": "Gravity slows it down and speeds it up.",
+            "expect": 0
+          },
+          {
+            "answer": "There is no gravity in space.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-orbital-motion-q20",
@@ -615,7 +886,59 @@
         "1 mark: closer to the Earth the gravitational force is stronger",
         "1 mark: so a higher speed is needed to stay in a stable orbit (rather than falling inwards)"
       ],
-      "explanation": "The radius and speed of a stable orbit are linked: smaller radius, higher speed."
+      "explanation": "The radius and speed of a stable orbit are linked: smaller radius, higher speed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Closer to the Earth the gravitational force is stronger",
+            "hint": "Compare the gravitational force in low and high orbits.",
+            "any": [
+              [
+                "gravit*|force|pull",
+                "stronger|greater|bigger|larger"
+              ],
+              [
+                "closer|nearer|lower",
+                "stronger|greater"
+              ]
+            ],
+            "reject": [
+              [
+                "gravity is weaker closer|weaker closer|weaker in low|weaker nearer"
+              ]
+            ]
+          },
+          {
+            "text": "So a higher speed is needed to stay in a stable orbit (rather than falling inwards)",
+            "hint": "Link the speed to staying in orbit.",
+            "any": [
+              [
+                "faster|higher speed|greater speed|more speed|move quickly|travel quickly",
+                "orbit|fall*|stable|stay|pulled in|crash"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Closer to the Earth the gravitational force is stronger, so a satellite in a low orbit needs a higher speed to stay in a stable orbit rather than falling inwards.",
+        "tests": [
+          {
+            "answer": "Closer to the Earth the gravitational force is stronger, so a satellite in a low orbit needs a higher speed to stay in a stable orbit rather than falling inwards.",
+            "expect": 2
+          },
+          {
+            "answer": "Gravity is stronger closer to the Earth.",
+            "expect": 1
+          },
+          {
+            "answer": "There is less air resistance.",
+            "expect": 0
+          },
+          {
+            "answer": "Gravity is weaker closer to the Earth.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-orbital-motion-q21",
@@ -631,7 +954,40 @@
       "markScheme": [
         "1 mark: gravity (gravitational attraction of the Sun)"
       ],
-      "explanation": "Gravity is the only significant force on the orbiting planet."
+      "explanation": "Gravity is the only significant force on the orbiting planet.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Gravity (gravitational attraction of the Sun)",
+            "hint": "Name the force.",
+            "any": [
+              [
+                "gravit*"
+              ]
+            ],
+            "reject": [
+              [
+                "magnet*|friction"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Gravity (the gravitational attraction of the Sun).",
+        "tests": [
+          {
+            "answer": "gravitational force",
+            "expect": 1
+          },
+          {
+            "answer": "magnetism",
+            "expect": 0
+          },
+          {
+            "answer": "friction",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-orbital-motion-q22",
@@ -650,7 +1006,67 @@
         "1 mark: its orbit radius decreases (it moves closer to the Earth)",
         "1 mark: because for a stable orbit the radius must change when the speed changes; at its lower speed gravity pulls it inwards"
       ],
-      "explanation": "Losing speed means gravity is more than enough to keep it in its current circle, so it moves inwards to a smaller orbit. Over time, this makes the satellite fall back into the atmosphere."
+      "explanation": "Losing speed means gravity is more than enough to keep it in its current circle, so it moves inwards to a smaller orbit. Over time, this makes the satellite fall back into the atmosphere.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Its orbit radius decreases (it moves closer to the Earth)",
+            "hint": "Say what happens to the size of the orbit.",
+            "any": [
+              [
+                "radius",
+                "decreas*|smaller|less|reduc*"
+              ],
+              [
+                "closer|lower|nearer|inwards|spiral*|fall*",
+                "earth|orbit|in|down"
+              ],
+              [
+                "smaller",
+                "orbit"
+              ]
+            ],
+            "reject": [
+              [
+                "radius increas*|moves further|higher orbit|larger orbit|flies away|moves away|flies off|drifts away"
+              ]
+            ]
+          },
+          {
+            "text": "Because for a stable orbit the radius must change when the speed changes; at its lower speed gravity pulls it inwards",
+            "hint": "Explain why, linking speed and gravity.",
+            "any": [
+              [
+                "gravit*",
+                "pull*|inward*|closer|down|in"
+              ],
+              [
+                "slower|lower speed|less speed|speed decreas*",
+                "radius|closer|smaller|cannot|not enough|too slow"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Its orbit radius decreases, so it moves closer to the Earth. This is because for a stable orbit the radius must change when the speed changes: at its lower speed, gravity pulls it inwards to a smaller orbit.",
+        "tests": [
+          {
+            "answer": "Its orbit radius decreases, so it moves closer to the Earth. This is because for a stable orbit the radius must change when the speed changes: at its lower speed, gravity pulls it inwards to a smaller orbit.",
+            "expect": 2
+          },
+          {
+            "answer": "It moves closer to the Earth.",
+            "expect": 1
+          },
+          {
+            "answer": "It flies off into space.",
+            "expect": 0
+          },
+          {
+            "answer": "Nothing happens.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-orbital-motion-q23",
@@ -665,7 +1081,135 @@
         "Level 1 (1 to 2 marks): simple statements about one type of object.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Gravity unites them all; what they orbit and whether they are natural separates them."
+      "explanation": "Gravity unites them all; what they orbit and whether they are natural separates them.",
+      "rubric": {
+        "points": [
+          {
+            "text": "All orbit a larger body",
+            "hint": "Give a similarity in their motion.",
+            "any": [
+              [
+                "all|both|each|they",
+                "orbit*"
+              ]
+            ]
+          },
+          {
+            "text": "All kept in orbit by gravity",
+            "hint": "Name the force for all of them.",
+            "any": [
+              [
+                "gravit*"
+              ]
+            ]
+          },
+          {
+            "text": "Orbits approximately circular",
+            "hint": "Describe the shape of the orbits.",
+            "any": [
+              [
+                "circular|circle*|elliptical|ellipse*"
+              ]
+            ]
+          },
+          {
+            "text": "All reflect light rather than produce it",
+            "hint": "Think about whether they make their own light.",
+            "any": [
+              [
+                "reflect*",
+                "light"
+              ]
+            ]
+          },
+          {
+            "text": "Planets orbit a star (the Sun)",
+            "hint": "Say what planets orbit.",
+            "any": [
+              {
+                "terms": [
+                  "planet*",
+                  "orbit*|around|round",
+                  "star|sun"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Moons (natural satellites) orbit planets",
+            "hint": "Say what moons orbit.",
+            "any": [
+              {
+                "terms": [
+                  "moon*|natural satellite*",
+                  "orbit*|around|round",
+                  "planet*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Artificial satellites are made by people and launched",
+            "hint": "Say how artificial satellites differ.",
+            "any": [
+              [
+                "artificial",
+                "made|built|man-made|manmade|human*|people|launched|engineer*|by us"
+              ]
+            ]
+          },
+          {
+            "text": "Artificial satellites used for communications, GPS, weather, observation",
+            "hint": "Give a use of artificial satellites.",
+            "any": [
+              [
+                "communicat*|gps|weather|navigation|observ*|telescope*|tv|phone*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              5,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Planets, moons and artificial satellites all orbit a larger body, and they are all kept in orbit by gravity. Their orbits are approximately circular, and they all reflect light rather than produce it. However, planets orbit a star (the Sun), whereas moons are natural satellites that orbit planets. Artificial satellites are made by people and launched, and they are used for communications, GPS and weather monitoring.",
+        "tests": [
+          {
+            "answer": "Planets orbit the Sun.",
+            "expect": 1
+          },
+          {
+            "answer": "They are all kept in orbit by gravity. Planets orbit the Sun, whereas moons orbit planets. Artificial satellites are made by people.",
+            "expect": 4
+          },
+          {
+            "answer": "They are all in space.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-orbital-motion-q24",
@@ -684,7 +1228,201 @@
         "Level 1 (1 to 2 marks): simple statements, for example gravity keeps it in orbit.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Gravity, perpendicular to the motion, changes direction only. Weaker gravity in the higher orbit means a lower orbital speed."
+      "explanation": "Gravity, perpendicular to the motion, changes direction only. Weaker gravity in the higher orbit means a lower orbital speed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Gravity acts towards the centre of the Earth",
+            "hint": "Describe the direction of the force.",
+            "any": [
+              [
+                "gravit*|force",
+                "centre|center|towards the earth|towards earth|inwards|inward"
+              ]
+            ]
+          },
+          {
+            "text": "At right angles to the satellite's motion",
+            "hint": "Compare the direction of the force with the direction of motion.",
+            "any": [
+              [
+                "right angles|perpendicular|90"
+              ]
+            ]
+          },
+          {
+            "text": "Changes the direction of motion, not the speed",
+            "hint": "Say what the force changes.",
+            "any": [
+              [
+                "chang*",
+                "direction"
+              ]
+            ]
+          },
+          {
+            "text": "So velocity changes continuously while speed is constant",
+            "hint": "Compare speed and velocity in one orbit.",
+            "any": [
+              [
+                "velocity",
+                "chang*|direction|vector"
+              ],
+              [
+                "speed",
+                "constant|same|stays|does not change|doesnt change|unchanged|not change"
+              ]
+            ]
+          },
+          {
+            "text": "This is an acceleration towards the centre",
+            "hint": "Say what the change in velocity means.",
+            "any": [
+              [
+                "accelerat*",
+                "centre|center|towards|inwards|velocity|direction"
+              ]
+            ]
+          },
+          {
+            "text": "Without gravity it would move in a straight line along the tangent",
+            "hint": "Say what would happen with no gravity.",
+            "any": [
+              [
+                "straight line|tangent*"
+              ]
+            ]
+          },
+          {
+            "text": "In the higher orbit the gravitational force is weaker",
+            "hint": "Compare gravity in the two orbits.",
+            "any": [
+              {
+                "terms": [
+                  "higher|high|larger radius|further|bigger orbit|farther|outer",
+                  "weaker|less|smaller"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "weaker",
+                  "gravit*|force",
+                  "higher|further|high|farther"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "stronger in the higher|stronger in the high|higher orbit has stronger|gravity is stronger further"
+              ]
+            ]
+          },
+          {
+            "text": "A lower speed is needed for a stable orbit at a larger radius, so it moves more slowly in the higher orbit",
+            "hint": "Compare the speeds in the two orbits.",
+            "any": [
+              {
+                "terms": [
+                  "higher|high|larger orbit|further|bigger orbit|outer",
+                  "slower|lower speed|less speed|smaller speed|more slowly"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "slower|lower speed|more slowly",
+                  "higher|high|larger|further|outer"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "faster in the higher orbit|higher orbit is faster|faster in the high orbit|high orbit is faster|higher orbit faster|high orbit faster|moves faster when higher"
+              ]
+            ]
+          },
+          {
+            "text": "It takes longer to complete each orbit (greater distance, lower speed)",
+            "hint": "Compare the time for one orbit.",
+            "any": [
+              [
+                "longer|more time|greater period|longer period",
+                "orbit|each|complete"
+              ]
+            ]
+          },
+          {
+            "text": "For a stable orbit the radius must change if the speed changes",
+            "hint": "Link radius and speed.",
+            "any": [
+              [
+                "radius",
+                "speed"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              4,
+              8
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4,
+              8
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Gravity acts towards the centre of the Earth, at right angles to the satellite's motion. So it changes the direction of motion but not the speed. This means the velocity changes continuously while the speed is constant, which is an acceleration towards the centre. Without gravity the satellite would move off in a straight line along the tangent. In the higher orbit the gravitational force is weaker, so a lower speed is needed for a stable orbit at the larger radius. So the satellite moves more slowly in the higher orbit, and it takes longer to complete each orbit. For a stable orbit the radius must change if the speed changes.",
+        "tests": [
+          {
+            "answer": "Gravity acts towards the centre of the Earth, at right angles to the satellite's motion. So it changes the direction of motion but not the speed. This means the velocity changes continuously while the speed is constant, which is an acceleration towards the centre. Without gravity the satellite would move off in a straight line along the tangent. In the higher orbit the gravitational force is weaker, so a lower speed is needed for a stable orbit at the larger radius. So the satellite moves more slowly in the higher orbit, and it takes longer to complete each orbit. For a stable orbit the radius must change if the speed changes.",
+            "expect": 6
+          },
+          {
+            "answer": "Gravity keeps it in orbit.",
+            "expect": 0
+          },
+          {
+            "answer": "Gravity pulls it towards the centre of the Earth. In the higher orbit gravity is weaker, so it moves more slowly.",
+            "expect": 3
+          },
+          {
+            "answer": "It is faster in the higher orbit because it is further away.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-orbital-motion-q25",
@@ -721,7 +1459,66 @@
         "1 mark: its direction of motion is continuously changing, so its velocity is changing",
         "1 mark: acceleration is a change in velocity, so it is accelerating (towards the centre)"
       ],
-      "explanation": "Acceleration is about velocity, which includes direction."
+      "explanation": "Acceleration is about velocity, which includes direction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Its direction of motion is continuously changing, so its velocity is changing",
+            "hint": "Say what is changing about its motion.",
+            "any": [
+              [
+                "direction",
+                "chang*|always|continuous*|constantly"
+              ],
+              [
+                "velocity",
+                "direction"
+              ]
+            ]
+          },
+          {
+            "text": "Acceleration is a change in velocity, so it is accelerating (towards the centre)",
+            "hint": "Link the change to acceleration.",
+            "any": [
+              {
+                "terms": [
+                  "accelerat*",
+                  "chang*|rate",
+                  "velocity"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "velocity",
+                  "chang*",
+                  "accelerat*|means"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Its direction of motion is continuously changing, so its velocity is changing. Acceleration is a change in velocity, so it is accelerating towards the centre.",
+        "tests": [
+          {
+            "answer": "Its direction of motion is continuously changing, so its velocity is changing. Acceleration is a change in velocity, so it is accelerating towards the centre.",
+            "expect": 2
+          },
+          {
+            "answer": "Its direction keeps changing.",
+            "expect": 1
+          },
+          {
+            "answer": "It is speeding up.",
+            "expect": 0
+          },
+          {
+            "answer": "Gravity is pulling it.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

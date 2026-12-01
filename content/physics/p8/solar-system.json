@@ -415,7 +415,58 @@
       "markScheme": [
         "1 mark each for any two: planets; dwarf planets; moons (natural satellites)"
       ],
-      "explanation": "The solar system includes everything orbiting the Sun and the moons orbiting planets."
+      "explanation": "The solar system includes everything orbiting the Sun and the moons orbiting planets.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Planets",
+            "hint": "Think about the largest bodies orbiting the Sun.",
+            "any": [
+              [
+                "planet*"
+              ]
+            ]
+          },
+          {
+            "text": "Dwarf planets",
+            "hint": "Think about smaller bodies like Pluto.",
+            "any": [
+              [
+                "dwarf"
+              ]
+            ]
+          },
+          {
+            "text": "Moons (natural satellites)",
+            "hint": "Think about what orbits planets.",
+            "any": [
+              [
+                "moon*|natural satellite*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Planets, moons.",
+        "tests": [
+          {
+            "answer": "Planets, moons.",
+            "expect": 2
+          },
+          {
+            "answer": "moons, stars",
+            "expect": 1
+          },
+          {
+            "answer": "galaxies, nebulae",
+            "expect": 0
+          },
+          {
+            "answer": "black holes, planets",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p8-solar-system-q12",
@@ -431,7 +482,41 @@
       "markScheme": [
         "1 mark: a natural object (such as a moon) that orbits a planet"
       ],
-      "explanation": "Natural satellites are not made by humans; artificial satellites are."
+      "explanation": "Natural satellites are not made by humans; artificial satellites are.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A natural object (such as a moon) that orbits a planet",
+            "hint": "Say what a natural satellite orbits.",
+            "any": [
+              [
+                "orbit*|around|round|goes round|goes around|revolves around|travels around",
+                "planet*"
+              ]
+            ],
+            "reject": [
+              [
+                "made by humans|artificial|man-made|manmade|made by people"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A natural object, such as a moon, that orbits a planet.",
+        "tests": [
+          {
+            "answer": "A moon that orbits a planet.",
+            "expect": 1
+          },
+          {
+            "answer": "A satellite made by humans that orbits a planet.",
+            "expect": 0
+          },
+          {
+            "answer": "A star.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-solar-system-q13",
@@ -446,7 +531,35 @@
       "markScheme": [
         "1 mark: nebula"
       ],
-      "explanation": "Stars, including the Sun, form from nebulae."
+      "explanation": "Stars, including the Sun, form from nebulae.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Nebula",
+            "hint": "Name the cloud.",
+            "any": [
+              [
+                "nebula*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A nebula.",
+        "tests": [
+          {
+            "answer": "nebula",
+            "expect": 1
+          },
+          {
+            "answer": "galaxy",
+            "expect": 0
+          },
+          {
+            "answer": "black hole",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-solar-system-q14",
@@ -466,7 +579,68 @@
         "1 mark: a planet orbits a star (the Sun)",
         "1 mark: a moon orbits a planet"
       ],
-      "explanation": "Both are held in orbit by gravity, but they orbit different types of object."
+      "explanation": "Both are held in orbit by gravity, but they orbit different types of object.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A planet orbits a star (the Sun)",
+            "hint": "Say what a planet orbits.",
+            "any": [
+              {
+                "terms": [
+                  "planet*",
+                  "orbit*|around|round|goes round|goes around|revolves around|travels around",
+                  "star|sun"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "planet orbits a moon|planet orbits the moon|planets orbit moons"
+              ]
+            ]
+          },
+          {
+            "text": "A moon orbits a planet",
+            "hint": "Say what a moon orbits.",
+            "any": [
+              {
+                "terms": [
+                  "moon*",
+                  "orbit*|around|round|goes round|goes around|revolves around|travels around",
+                  "planet*|earth"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "moon orbits the sun|moon orbits a star|moons orbit stars|moons orbit the sun"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A planet orbits a star, such as the Sun. A moon orbits a planet.",
+        "tests": [
+          {
+            "answer": "A planet orbits a star, such as the Sun. A moon orbits a planet.",
+            "expect": 2
+          },
+          {
+            "answer": "A moon orbits a planet.",
+            "expect": 1
+          },
+          {
+            "answer": "A planet is bigger than a moon.",
+            "expect": 0
+          },
+          {
+            "answer": "A moon orbits the Sun and a planet orbits the moon.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-solar-system-q15",
@@ -485,7 +659,54 @@
         "1 mark: gravitational attraction pulled the dust and gas of the nebula together",
         "1 mark: the material became denser and hotter until fusion could start"
       ],
-      "explanation": "Gravity drives the collapse that heats the core enough for fusion."
+      "explanation": "Gravity drives the collapse that heats the core enough for fusion.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Gravitational attraction pulled the dust and gas of the nebula together",
+            "hint": "Say what gravity did to the dust and gas.",
+            "any": [
+              [
+                "gravit*",
+                "pull*|together|collapse*|attract*|clump*"
+              ]
+            ]
+          },
+          {
+            "text": "The material became denser and hotter until fusion could start",
+            "hint": "Say what happened to the material as it was pulled together.",
+            "any": [
+              [
+                "dens*|hotter|hot|temperature",
+                "fusion|fuse*"
+              ],
+              [
+                "denser|more dense",
+                "hotter"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Gravitational attraction pulled the dust and gas of the nebula together. The material became denser and hotter until fusion could start.",
+        "tests": [
+          {
+            "answer": "Gravitational attraction pulled the dust and gas of the nebula together. The material became denser and hotter until fusion could start.",
+            "expect": 2
+          },
+          {
+            "answer": "Gravity pulled the dust and gas together.",
+            "expect": 1
+          },
+          {
+            "answer": "Gravity made it explode.",
+            "expect": 0
+          },
+          {
+            "answer": "Gravity keeps the planets in orbit.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-solar-system-q16",
@@ -504,7 +725,49 @@
         "1 mark: it is a small part of the Milky Way galaxy",
         "1 mark: the Milky Way is one of billions of galaxies in the universe"
       ],
-      "explanation": "This shows the scale: solar system, galaxy, universe."
+      "explanation": "This shows the scale: solar system, galaxy, universe.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It is a small part of the Milky Way galaxy",
+            "hint": "Name the galaxy.",
+            "any": [
+              [
+                "milky way"
+              ]
+            ]
+          },
+          {
+            "text": "The Milky Way is one of billions of galaxies in the universe",
+            "hint": "Say how many galaxies there are.",
+            "any": [
+              [
+                "billion*|many|millions|lots of|one of|other",
+                "galax*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Our solar system is a small part of the Milky Way galaxy. The Milky Way is one of billions of galaxies in the universe.",
+        "tests": [
+          {
+            "answer": "Our solar system is a small part of the Milky Way galaxy. The Milky Way is one of billions of galaxies in the universe.",
+            "expect": 2
+          },
+          {
+            "answer": "It is in the Milky Way.",
+            "expect": 1
+          },
+          {
+            "answer": "At the centre of the universe.",
+            "expect": 0
+          },
+          {
+            "answer": "Near the Moon.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-solar-system-q17",
@@ -527,7 +790,64 @@
         "1 mark: this creates an outward pressure (expansion force)",
         "1 mark: which balances the inward pull of gravity, so the star is stable"
       ],
-      "explanation": "Equilibrium means the inward and outward effects are equal, so the star neither collapses nor expands."
+      "explanation": "Equilibrium means the inward and outward effects are equal, so the star neither collapses nor expands.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Fusion releases energy that heats the core",
+            "hint": "Say what fusion releases.",
+            "any": [
+              [
+                "fusion|fuse*",
+                "releas*|energy|heat*|produc*"
+              ]
+            ]
+          },
+          {
+            "text": "This creates an outward pressure (expansion force)",
+            "hint": "Say what direction this energy pushes.",
+            "any": [
+              [
+                "pressure|force",
+                "outward*|out|expan*"
+              ],
+              [
+                "expan*|push* out|pushes outward"
+              ]
+            ]
+          },
+          {
+            "text": "Which balances the inward pull of gravity, so the star is stable",
+            "hint": "Compare the outward force with gravity.",
+            "any": [
+              [
+                "balanc*|equilibrium|equal*|cancel*",
+                "gravit*|inward*"
+              ]
+            ],
+            "reject": [
+              [
+                "gravity is bigger|gravity is greater|gravity is stronger"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Fusion releases energy that heats the core. This creates an outward pressure. This balances the inward pull of gravity, so the star is stable.",
+        "tests": [
+          {
+            "answer": "Fusion releases energy. Gravity is balanced by the outward pressure.",
+            "expect": 3
+          },
+          {
+            "answer": "Fusion releases energy that pushes outwards.",
+            "expect": 2
+          },
+          {
+            "answer": "The star burns its fuel.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-solar-system-q18",
@@ -546,7 +866,58 @@
         "1 mark: the outward pressure would decrease, so gravity would be greater than the outward force",
         "1 mark: the star would contract (shrink) until a new balance was reached"
       ],
-      "explanation": "When the forces are unbalanced, the star changes size until equilibrium is restored."
+      "explanation": "When the forces are unbalanced, the star changes size until equilibrium is restored.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The outward pressure would decrease, so gravity would be greater than the outward force",
+            "hint": "Compare the forces after the change.",
+            "any": [
+              [
+                "gravit*",
+                "greater|bigger|stronger|larger|more|wins|exceed*|overcome*|unbalanced"
+              ],
+              [
+                "pressure|outward",
+                "decreas*|less|lower|smaller|reduc*|falls|drops"
+              ]
+            ]
+          },
+          {
+            "text": "The star would contract (shrink) until a new balance was reached",
+            "hint": "Say what happens to the size of the star.",
+            "any": [
+              [
+                "contract*|shrink*|collapse*|smaller|compress*"
+              ]
+            ],
+            "reject": [
+              [
+                "star would expand|star expands|it expands|it would expand|star gets bigger|would get bigger|it explodes|would explode"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The outward pressure would decrease, so gravity would be greater than the outward force. The star would contract (shrink) until a new balance was reached.",
+        "tests": [
+          {
+            "answer": "The outward pressure would decrease, so gravity would be greater than the outward force. The star would contract (shrink) until a new balance was reached.",
+            "expect": 2
+          },
+          {
+            "answer": "The star would shrink.",
+            "expect": 1
+          },
+          {
+            "answer": "The star would expand.",
+            "expect": 0
+          },
+          {
+            "answer": "Nothing would happen.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-solar-system-q19",
@@ -603,7 +974,58 @@
         "1 mark: nearest: Mercury",
         "1 mark: furthest: Neptune"
       ],
-      "explanation": "Pluto was once called the furthest planet but is now classed as a dwarf planet."
+      "explanation": "Pluto was once called the furthest planet but is now classed as a dwarf planet.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Nearest: Mercury",
+            "hint": "Use the table to find the smallest distance.",
+            "any": [
+              [
+                "mercury"
+              ]
+            ],
+            "reject": [
+              [
+                "furthest is mercury|furthest mercury|mercury is the furthest|mercury is furthest|farthest is mercury|furthest planet is mercury"
+              ]
+            ]
+          },
+          {
+            "text": "Furthest: Neptune",
+            "hint": "Use the table to find the largest distance.",
+            "any": [
+              [
+                "neptune"
+              ]
+            ],
+            "reject": [
+              [
+                "nearest is neptune|neptune is the nearest|neptune is nearest|closest is neptune|neptune is closest|nearest neptune|nearest planet is neptune|closest planet is neptune|furthest is pluto|pluto is the furthest"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Nearest: Mercury. Furthest: Neptune.",
+        "tests": [
+          {
+            "answer": "Mercury and Neptune",
+            "expect": 2
+          },
+          {
+            "answer": "Nearest is Mercury, furthest is Pluto.",
+            "expect": 1
+          },
+          {
+            "answer": "Nearest is Neptune, furthest is Mercury.",
+            "expect": 0
+          },
+          {
+            "answer": "Earth and Jupiter",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-solar-system-q20",
@@ -677,7 +1099,60 @@
         "1 mark: the inner planets (Mercury to Mars) are small (diameters less than about 13 000 km) and dense, so rocky",
         "1 mark: the outer planets (Jupiter to Neptune) are much larger (diameters about 49 000 km or more) with low density, so they are gas or ice giants"
       ],
-      "explanation": "Table 1 shows that the four inner planets have small diameters (4900 km to 12 700 km) and high densities (3.9 to 5.5 g/cm³), so they are small and rocky. The four outer planets have much larger diameters (49 000 km to 140 000 km) and low densities (0.7 to 1.6 g/cm³), so they are gas or ice giants. This difference arose as the solar system formed from the nebula."
+      "explanation": "Table 1 shows that the four inner planets have small diameters (4900 km to 12 700 km) and high densities (3.9 to 5.5 g/cm³), so they are small and rocky. The four outer planets have much larger diameters (49 000 km to 140 000 km) and low densities (0.7 to 1.6 g/cm³), so they are gas or ice giants. This difference arose as the solar system formed from the nebula.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The inner planets (Mercury to Mars) are small (diameters less than about 13 000 km) and dense, so rocky",
+            "hint": "Describe the inner planets, using the data.",
+            "any": [
+              [
+                "inner",
+                "small*|dens*|rocky|rock|high density"
+              ]
+            ],
+            "reject": [
+              [
+                "inner planets are larger|inner planets are bigger|inner planets are less dense|inner planets are gas"
+              ]
+            ]
+          },
+          {
+            "text": "The outer planets (Jupiter to Neptune) are much larger (diameters about 49 000 km or more) with low density, so they are gas or ice giants",
+            "hint": "Describe the outer planets, using the data.",
+            "any": [
+              [
+                "outer",
+                "larg*|bigger|gas|giant*|low density|lower density|less dense|ice"
+              ]
+            ],
+            "reject": [
+              [
+                "outer planets are smaller|outer planets are denser|outer planets are rocky|outer planets are more dense"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The inner planets are small, with diameters from 4900 km to 12 700 km, and dense, with densities of 3.9 to 5.5 g/cm³, so they are rocky. The outer planets are much larger, with diameters of 49 000 km to 140 000 km, and have low densities of 0.7 to 1.6 g/cm³, so they are gas or ice giants.",
+        "tests": [
+          {
+            "answer": "The inner planets are small, with diameters from 4900 km to 12 700 km, and dense, with densities of 3.9 to 5.5 g/cm³, so they are rocky. The outer planets are much larger, with diameters of 49 000 km to 140 000 km, and have low densities of 0.7 to 1.6 g/cm³, so they are gas or ice giants.",
+            "expect": 2
+          },
+          {
+            "answer": "The inner planets are small and rocky.",
+            "expect": 1
+          },
+          {
+            "answer": "The outer planets are smaller and denser.",
+            "expect": 0
+          },
+          {
+            "answer": "They are all different colours.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-solar-system-q21",
@@ -692,7 +1167,153 @@
         "Level 1 (1 to 2 marks): simple list of bodies with little organisation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A good answer moves from the Sun outwards and then zooms out to the galaxy."
+      "explanation": "A good answer moves from the Sun outwards and then zooms out to the galaxy.",
+      "rubric": {
+        "points": [
+          {
+            "text": "One star, the Sun, at the centre",
+            "hint": "Say what is at the centre.",
+            "any": [
+              [
+                "sun",
+                "centre|center|middle|star"
+              ]
+            ]
+          },
+          {
+            "text": "Eight planets orbit the Sun",
+            "hint": "Say what orbits the Sun.",
+            "any": [
+              [
+                "eight|8",
+                "planet*"
+              ],
+              {
+                "terms": [
+                  "planet*",
+                  "orbit*|around|round|goes round|goes around|revolves around|travels around",
+                  "sun"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Inner planets rocky, outer planets gas giants",
+            "hint": "Describe the two kinds of planet.",
+            "any": [
+              [
+                "inner",
+                "rocky|rock|small"
+              ],
+              [
+                "outer",
+                "gas|giant*"
+              ]
+            ]
+          },
+          {
+            "text": "Dwarf planets such as Pluto orbit the Sun",
+            "hint": "Name another type of body that orbits the Sun.",
+            "any": [
+              [
+                "dwarf planet*|pluto"
+              ]
+            ]
+          },
+          {
+            "text": "Natural satellites (moons) orbit planets",
+            "hint": "Say what orbits the planets.",
+            "any": [
+              {
+                "terms": [
+                  "moon*|natural satellite*",
+                  "orbit*|around|round|goes round|goes around|revolves around|travels around",
+                  "planet*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Held in orbit by gravity",
+            "hint": "Name the force.",
+            "any": [
+              [
+                "gravit*"
+              ]
+            ]
+          },
+          {
+            "text": "The solar system is a small part of the Milky Way galaxy",
+            "hint": "Say where the solar system is.",
+            "any": [
+              [
+                "milky way"
+              ]
+            ]
+          },
+          {
+            "text": "The Milky Way is one of billions of galaxies",
+            "hint": "Say how the Milky Way fits into the universe.",
+            "any": [
+              [
+                "billion*|many|millions|lots of|one of|other",
+                "galax*"
+              ]
+            ]
+          },
+          {
+            "text": "Names the main bodies (Sun, planets, moons)",
+            "hint": "Name the bodies in the solar system.",
+            "any": [
+              [
+                "sun|star",
+                "planet*|moon*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "There is one star, the Sun, at the centre of our solar system. Eight planets orbit the Sun: the inner planets are small and rocky, so the outer planets, which are much larger, are gas giants. Dwarf planets such as Pluto also orbit the Sun, and natural satellites (moons) orbit the planets. They are all held in orbit by gravity. The solar system is a small part of the Milky Way galaxy, and the Milky Way is one of billions of galaxies in the universe.",
+        "tests": [
+          {
+            "answer": "It has the Sun and planets.",
+            "expect": 1
+          },
+          {
+            "answer": "The Sun is at the centre and eight planets orbit it. Moons orbit the planets, held by gravity, so they stay in orbit. It is part of the Milky Way galaxy.",
+            "expect": 4
+          },
+          {
+            "answer": "It is very big.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-solar-system-q22",
@@ -708,7 +1329,174 @@
         "Level 1 (1 to 2 marks): simple statements, such as the Sun formed from gas and dust.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The two halves: gravity drives formation and fusion; fusion pressure then balances gravity."
+      "explanation": "The two halves: gravity drives formation and fusion; fusion pressure then balances gravity.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The Sun formed from a nebula (cloud of dust and gas)",
+            "hint": "Say what the Sun formed from.",
+            "any": [
+              [
+                "nebula*|cloud of dust|dust and gas|gas and dust"
+              ]
+            ]
+          },
+          {
+            "text": "Gravitational attraction pulled the material together",
+            "hint": "Say what pulled the material together.",
+            "any": [
+              [
+                "gravit*",
+                "pull*|together|collapse*|attract*"
+              ]
+            ]
+          },
+          {
+            "text": "As it collapsed it became denser and hotter",
+            "hint": "Say what happened to the material as it collapsed.",
+            "any": [
+              [
+                "denser|more dense|hotter|temperature increas*|heats up|heated up"
+              ]
+            ]
+          },
+          {
+            "text": "A protostar formed",
+            "hint": "Name the stage before fusion starts.",
+            "any": [
+              [
+                "protostar|proto-star|proto star"
+              ]
+            ]
+          },
+          {
+            "text": "Hydrogen nuclei fused to form helium",
+            "hint": "Say what is fused.",
+            "any": [
+              {
+                "terms": [
+                  "hydrogen",
+                  "fuse*|fusion|into|to form|forms|make*",
+                  "helium"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Fusion releases large amounts of energy",
+            "hint": "Say what fusion releases.",
+            "any": [
+              [
+                "fusion|fuse*",
+                "releas*|energy|produc*"
+              ]
+            ]
+          },
+          {
+            "text": "Energy from fusion produces outward pressure",
+            "hint": "Describe the outward effect.",
+            "any": [
+              [
+                "pressure|force",
+                "outward*|out|expan*"
+              ],
+              [
+                "expan*|push* out"
+              ]
+            ]
+          },
+          {
+            "text": "Gravity pulls inwards",
+            "hint": "Describe the inward effect.",
+            "any": [
+              [
+                "gravit*",
+                "inward*|in|collapse|pull* in|centre|center"
+              ]
+            ]
+          },
+          {
+            "text": "Forces balanced: equilibrium",
+            "hint": "Compare the inward and outward effects.",
+            "any": [
+              [
+                "balanc*|equilibrium|equal*|cancel*"
+              ]
+            ]
+          },
+          {
+            "text": "Stable on the main sequence for billions of years while hydrogen fuel lasts",
+            "hint": "Explain why it has lasted so long.",
+            "any": [
+              [
+                "main sequence"
+              ],
+              [
+                "hydrogen|fuel",
+                "lasts|enough|plenty|lot*|large amount|runs out|billion*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              5,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              6,
+              9
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The Sun formed from a nebula, a cloud of dust and gas. Gravitational attraction pulled the material together. As it collapsed it became denser and hotter, and a protostar formed. When the core was hot and dense enough, hydrogen nuclei fused to form helium. Fusion releases large amounts of energy, so the Sun began to shine. The energy from fusion produces an outward pressure, while gravity pulls inwards. These forces are balanced, so the Sun is in equilibrium. It has stayed stable on the main sequence for billions of years because it has a large amount of hydrogen fuel.",
+        "tests": [
+          {
+            "answer": "The Sun formed from a nebula, a cloud of dust and gas. Gravitational attraction pulled the material together. As it collapsed it became denser and hotter, and a protostar formed. When the core was hot and dense enough, hydrogen nuclei fused to form helium. Fusion releases large amounts of energy, so the Sun began to shine. The energy from fusion produces an outward pressure, while gravity pulls inwards. These forces are balanced, so the Sun is in equilibrium. It has stayed stable on the main sequence for billions of years because it has a large amount of hydrogen fuel.",
+            "expect": 6
+          },
+          {
+            "answer": "The Sun formed from gas and dust.",
+            "expect": 1
+          },
+          {
+            "answer": "Gravity pulled the dust and gas together so it got hotter. Hydrogen fused into helium. The outward pressure balances gravity.",
+            "expect": 4
+          },
+          {
+            "answer": "The Sun has always been there.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-solar-system-q23",
@@ -743,7 +1531,40 @@
       "markScheme": [
         "1 mark: gravity (gravitational attraction)"
       ],
-      "explanation": "Gravity provides the force that keeps planets and moons in their orbits."
+      "explanation": "Gravity provides the force that keeps planets and moons in their orbits.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Gravity (gravitational attraction)",
+            "hint": "Name the force.",
+            "any": [
+              [
+                "gravit*"
+              ]
+            ],
+            "reject": [
+              [
+                "magnet*|friction"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Gravity.",
+        "tests": [
+          {
+            "answer": "gravitational attraction",
+            "expect": 1
+          },
+          {
+            "answer": "magnetism",
+            "expect": 0
+          },
+          {
+            "answer": "air resistance",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p8-solar-system-q25",
@@ -777,7 +1598,117 @@
         "Level 1 (1 to 2 marks): simple statements about one or two of the objects.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The key distinction is size and what each body orbits."
+      "explanation": "The key distinction is size and what each body orbits.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Planet: large body orbiting the Sun (eight in our solar system)",
+            "hint": "Say what a planet orbits.",
+            "any": [
+              {
+                "terms": [
+                  "planet*",
+                  "orbit*|around|round|goes round|goes around|revolves around|travels around",
+                  "sun|star"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Dwarf planet: also orbits the Sun but much smaller, such as Pluto",
+            "hint": "Say how a dwarf planet differs from a planet.",
+            "any": [
+              [
+                "dwarf",
+                "smaller|small|pluto|less mass|tiny"
+              ]
+            ]
+          },
+          {
+            "text": "Natural satellite: orbits a planet, such as the Moon",
+            "hint": "Say what a natural satellite orbits.",
+            "any": [
+              {
+                "terms": [
+                  "natural satellite*|moon*|satellite*",
+                  "orbit*|around|round|goes round|goes around|revolves around|travels around",
+                  "planet*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "All held in orbit by gravity",
+            "hint": "Name the force for all of them.",
+            "any": [
+              [
+                "gravit*"
+              ]
+            ]
+          },
+          {
+            "text": "All are part of the solar system",
+            "hint": "Give another similarity.",
+            "any": [
+              [
+                "all|both|each|they",
+                "solar system"
+              ]
+            ]
+          },
+          {
+            "text": "All reflect light from the Sun rather than producing their own",
+            "hint": "Think about whether they make their own light.",
+            "any": [
+              [
+                "reflect*",
+                "light"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              3
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "A planet is a large body that orbits the Sun, and there are eight in our solar system. A dwarf planet also orbits the Sun but is much smaller, such as Pluto. A natural satellite orbits a planet, such as the Moon orbiting the Earth. They are all held in orbit by gravity, so they are all part of the solar system, and they all reflect light from the Sun rather than producing their own.",
+        "tests": [
+          {
+            "answer": "A moon orbits a planet.",
+            "expect": 1
+          },
+          {
+            "answer": "A planet orbits the Sun. A dwarf planet is smaller, like Pluto. A natural satellite orbits a planet. They are all held in orbit by gravity, so they are all part of the solar system.",
+            "expect": 4
+          },
+          {
+            "answer": "They are all stars.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }
