@@ -570,7 +570,46 @@
       "markScheme": [
         "1 mark: the point where rays parallel to the principal axis are brought together (focused) after passing through the lens"
       ],
-      "explanation": "For a concave lens, it is the point the refracted rays appear to come from."
+      "explanation": "For a concave lens, it is the point the refracted rays appear to come from.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The point where rays parallel to the principal axis are brought together (focused) after passing through the lens",
+            "hint": "Say which rays meet there, and where they start out going.",
+            "any": [
+              [
+                "parallel",
+                "meet*|converge*|focus*|cross*|come together|brought together|intersect*"
+              ],
+              [
+                "parallel",
+                "point|where|position"
+              ]
+            ],
+            "reject": [
+              [
+                "parallel",
+                "diverg*|spread*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The principal focus is the point where rays of light parallel to the principal axis are brought together (focused) after passing through the lens.",
+        "tests": [
+          {
+            "answer": "The point where parallel rays meet after passing through the lens.",
+            "expect": 1
+          },
+          {
+            "answer": "The middle of the lens.",
+            "expect": 0
+          },
+          {
+            "answer": "Where the light is focused.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-lenses-q19",
@@ -589,7 +628,101 @@
         "1 mark: a real image is where light rays actually meet / can be projected onto a screen",
         "1 mark: a virtual image is where rays only appear to come from / cannot be projected onto a screen"
       ],
-      "explanation": "This is why a projector (real image) can show a picture on a wall but a magnifying glass (virtual) cannot."
+      "explanation": "This is why a projector (real image) can show a picture on a wall but a magnifying glass (virtual) cannot.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A real image is where light rays actually meet / can be projected onto a screen",
+            "hint": "Describe what makes an image real.",
+            "any": [
+              [
+                "real",
+                "meet*|cross*|converge*|focus*|come together|intersect*"
+              ],
+              [
+                "real",
+                "project*|screen|seen on a|formed on a"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "real",
+                  "cannot|cant|not",
+                  "project*|screen"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "real",
+                  "appear*|seem*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "virtual",
+                  "actually meet*|can be projected|project* onto"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "A virtual image is where rays only appear to come from / cannot be projected onto a screen",
+            "hint": "Describe what makes an image virtual.",
+            "any": [
+              [
+                "virtual",
+                "appear*|seem*|look* like|traced back|imaginary"
+              ],
+              [
+                "virtual",
+                "cannot|cant|not|unable",
+                "project*|screen|meet"
+              ],
+              [
+                "virtual",
+                "dont|do not|never|cannot",
+                "meet|cross"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "virtual",
+                  "can be projected"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "real",
+                  "cannot|cant",
+                  "project*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "A real image is formed where light rays actually meet, so it can be projected onto a screen. A virtual image is formed where rays only appear to come from, so it cannot be projected onto a screen.",
+        "tests": [
+          {
+            "answer": "A real image can be projected onto a screen.",
+            "expect": 1
+          },
+          {
+            "answer": "A real image is a proper picture and a virtual image is fake.",
+            "expect": 0
+          },
+          {
+            "answer": "A virtual image can be projected onto a screen and a real image cannot.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-lenses-q20",
@@ -611,7 +744,62 @@
         "1 mark: convex: rays converge / are brought to a focus at the principal focus",
         "1 mark: concave: rays diverge / spread out as if from the principal focus"
       ],
-      "explanation": "A comparison needs a point about each lens."
+      "explanation": "A comparison needs a point about each lens.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Convex: rays converge / are brought to a focus at the principal focus",
+            "hint": "Describe what the convex lens does to the rays.",
+            "any": [
+              [
+                "convex|converging",
+                "converge*|meet*|focus*|together|bend* inward*|bend* towards each other|refract* inwards"
+              ]
+            ],
+            "reject": [
+              [
+                "convex lens* make* the rays diverge*|convex lens* make* them diverge*|convex lens* make* rays diverge*|convex lens* make* light diverge*|convex lens* make* the light diverge*|convex lens* make* parallel rays diverge*|convex lens* diverge*|convex lens* will diverge*|convex diverge*|convex lens* make* the rays spread*|convex lens* make* them spread*|convex lens* make* rays spread*|convex lens* make* light spread*|convex lens* make* the light spread*|convex lens* make* parallel rays spread*|convex lens* spread*|convex lens* will spread*|convex spread*|converging lens* make* the rays diverge*|converging lens* make* them diverge*|converging lens* make* rays diverge*|converging lens* make* light diverge*|converging lens* make* the light diverge*|converging lens* make* parallel rays diverge*|converging lens* diverge*|converging lens* will diverge*|converging diverge*|converging lens* make* the rays spread*|converging lens* make* them spread*|converging lens* make* rays spread*|converging lens* make* light spread*|converging lens* make* the light spread*|converging lens* make* parallel rays spread*|converging lens* spread*|converging lens* will spread*|converging spread*"
+              ],
+              [
+                "concave lens* make* the rays converge*|concave lens* make* them converge*|concave lens* make* rays converge*|concave lens* make* light converge*|concave lens* make* the light converge*|concave lens* make* parallel rays converge*|concave lens* converge*|concave lens* will converge*|concave converge*|concave lens* make* the rays meet*|concave lens* make* them meet*|concave lens* make* rays meet*|concave lens* make* light meet*|concave lens* make* the light meet*|concave lens* make* parallel rays meet*|concave lens* meet*|concave lens* will meet*|concave meet*|concave lens* make* the rays focus*|concave lens* make* them focus*|concave lens* make* rays focus*|concave lens* make* light focus*|concave lens* make* the light focus*|concave lens* make* parallel rays focus*|concave lens* focus*|concave lens* will focus*|concave focus*|diverging lens* make* the rays converge*|diverging lens* make* them converge*|diverging lens* make* rays converge*|diverging lens* make* light converge*|diverging lens* make* the light converge*|diverging lens* make* parallel rays converge*|diverging lens* converge*|diverging lens* will converge*|diverging converge*|diverging lens* make* the rays meet*|diverging lens* make* them meet*|diverging lens* make* rays meet*|diverging lens* make* light meet*|diverging lens* make* the light meet*|diverging lens* make* parallel rays meet*|diverging lens* meet*|diverging lens* will meet*|diverging meet*|diverging lens* make* the rays focus*|diverging lens* make* them focus*|diverging lens* make* rays focus*|diverging lens* make* light focus*|diverging lens* make* the light focus*|diverging lens* make* parallel rays focus*|diverging lens* focus*|diverging lens* will focus*|diverging focus*"
+              ]
+            ]
+          },
+          {
+            "text": "Concave: rays diverge / spread out as if from the principal focus",
+            "hint": "Describe what the concave lens does to the rays.",
+            "any": [
+              [
+                "concave|diverging",
+                "diverge*|spread*|apart|bend* outward*|away from each other|refract* outwards"
+              ]
+            ],
+            "reject": [
+              [
+                "convex lens* make* the rays diverge*|convex lens* make* them diverge*|convex lens* make* rays diverge*|convex lens* make* light diverge*|convex lens* make* the light diverge*|convex lens* make* parallel rays diverge*|convex lens* diverge*|convex lens* will diverge*|convex diverge*|convex lens* make* the rays spread*|convex lens* make* them spread*|convex lens* make* rays spread*|convex lens* make* light spread*|convex lens* make* the light spread*|convex lens* make* parallel rays spread*|convex lens* spread*|convex lens* will spread*|convex spread*|converging lens* make* the rays diverge*|converging lens* make* them diverge*|converging lens* make* rays diverge*|converging lens* make* light diverge*|converging lens* make* the light diverge*|converging lens* make* parallel rays diverge*|converging lens* diverge*|converging lens* will diverge*|converging diverge*|converging lens* make* the rays spread*|converging lens* make* them spread*|converging lens* make* rays spread*|converging lens* make* light spread*|converging lens* make* the light spread*|converging lens* make* parallel rays spread*|converging lens* spread*|converging lens* will spread*|converging spread*"
+              ],
+              [
+                "concave lens* make* the rays converge*|concave lens* make* them converge*|concave lens* make* rays converge*|concave lens* make* light converge*|concave lens* make* the light converge*|concave lens* make* parallel rays converge*|concave lens* converge*|concave lens* will converge*|concave converge*|concave lens* make* the rays meet*|concave lens* make* them meet*|concave lens* make* rays meet*|concave lens* make* light meet*|concave lens* make* the light meet*|concave lens* make* parallel rays meet*|concave lens* meet*|concave lens* will meet*|concave meet*|concave lens* make* the rays focus*|concave lens* make* them focus*|concave lens* make* rays focus*|concave lens* make* light focus*|concave lens* make* the light focus*|concave lens* make* parallel rays focus*|concave lens* focus*|concave lens* will focus*|concave focus*|diverging lens* make* the rays converge*|diverging lens* make* them converge*|diverging lens* make* rays converge*|diverging lens* make* light converge*|diverging lens* make* the light converge*|diverging lens* make* parallel rays converge*|diverging lens* converge*|diverging lens* will converge*|diverging converge*|diverging lens* make* the rays meet*|diverging lens* make* them meet*|diverging lens* make* rays meet*|diverging lens* make* light meet*|diverging lens* make* the light meet*|diverging lens* make* parallel rays meet*|diverging lens* meet*|diverging lens* will meet*|diverging meet*|diverging lens* make* the rays focus*|diverging lens* make* them focus*|diverging lens* make* rays focus*|diverging lens* make* light focus*|diverging lens* make* the light focus*|diverging lens* make* parallel rays focus*|diverging lens* focus*|diverging lens* will focus*|diverging focus*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The convex lens makes the parallel rays converge, so they are brought together at the principal focus. The concave lens makes the parallel rays diverge, so they spread out as if they came from the principal focus.",
+        "tests": [
+          {
+            "answer": "The convex lens makes the rays converge.",
+            "expect": 1
+          },
+          {
+            "answer": "The convex lens makes the rays spread out and the concave lens makes them meet.",
+            "expect": 0
+          },
+          {
+            "answer": "They both bend the light.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-lenses-q21",
@@ -630,7 +818,72 @@
         "1 mark: upright",
         "1 mark: magnified"
       ],
-      "explanation": "Each of the three words earns a mark."
+      "explanation": "Each of the three words earns a mark.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Virtual",
+            "hint": "Say whether the image can be projected.",
+            "any": [
+              [
+                "virtual"
+              ]
+            ],
+            "reject": [
+              [
+                "real image|is real|its real|real ,|real and|, real"
+              ]
+            ]
+          },
+          {
+            "text": "Upright",
+            "hint": "Say which way up the image is.",
+            "any": [
+              [
+                "upright|right way up|right side up|same way up|erect|not inverted|not upside down"
+              ]
+            ],
+            "reject": [
+              [
+                "inverted|upside down|upside-down"
+              ]
+            ]
+          },
+          {
+            "text": "Magnified",
+            "hint": "Say how big the image is.",
+            "any": [
+              [
+                "magnified|enlarged|bigger|larger|greater|taller"
+              ]
+            ],
+            "reject": [
+              [
+                "diminished|smaller|reduced"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The image is virtual, upright and magnified.",
+        "tests": [
+          {
+            "answer": "virtual, upright, magnified",
+            "expect": 3
+          },
+          {
+            "answer": "It is magnified.",
+            "expect": 1
+          },
+          {
+            "answer": "Real, inverted and diminished.",
+            "expect": 0
+          },
+          {
+            "answer": "Virtual and upside down",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p6-lenses-q22",
@@ -648,7 +901,74 @@
         "1 mark: magnification has no units",
         "1 mark: because it is a ratio of two heights measured in the same unit, so the units cancel"
       ],
-      "explanation": "Magnification should be written as a number only, for example 3."
+      "explanation": "Magnification should be written as a number only, for example 3.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Magnification has no units",
+            "hint": "Say what is wrong with writing cm.",
+            "any": [
+              [
+                "no|not|without|doesnt|does not|dont|shouldnt",
+                "unit*|cm"
+              ],
+              [
+                "unitless|dimensionless|just a number|only a number"
+              ]
+            ],
+            "reject": [
+              [
+                "magnification",
+                "unit*",
+                "is|in|are",
+                "cm|centimetre*|mm|m"
+              ],
+              {
+                "terms": [
+                  "should be|units are|unit is",
+                  "times|x|mm|metres"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Because it is a ratio of two heights measured in the same unit, so the units cancel",
+            "hint": "Explain why it has no units, using how magnification is calculated.",
+            "any": [
+              [
+                "ratio"
+              ],
+              [
+                "cancel*"
+              ],
+              [
+                "image height|image size",
+                "divided by|over|÷",
+                "object height|object size"
+              ],
+              [
+                "same unit*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Magnification has no units. This is because it is a ratio of two heights, image height ÷ object height, measured in the same unit, so the units cancel. It should just be 3.",
+        "tests": [
+          {
+            "answer": "Magnification does not have units.",
+            "expect": 1
+          },
+          {
+            "answer": "It should be 3 mm.",
+            "expect": 0
+          },
+          {
+            "answer": "It is too big.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-lenses-q23",
@@ -669,7 +989,77 @@
         "1 mark: a concave lens makes the rays diverge, so they never actually meet / the image is always virtual",
         "1 mark: a virtual image cannot be projected onto a screen"
       ],
-      "explanation": "Only real images, where rays meet, can be projected."
+      "explanation": "Only real images, where rays meet, can be projected.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A concave lens makes the rays diverge, so they never actually meet / the image is always virtual",
+            "hint": "Say what the concave lens does to the rays, or what type of image it makes.",
+            "any": [
+              [
+                "diverge*|spread*|apart"
+              ],
+              [
+                "never|dont|do not|cannot|not",
+                "meet|cross|converge|come together"
+              ],
+              [
+                "image",
+                "always|is|only|forms a",
+                "virtual"
+              ]
+            ],
+            "reject": [
+              [
+                "concave lens* make* the rays converge*|concave lens* make* them converge*|concave lens* make* rays converge*|concave lens* make* light converge*|concave lens* make* the light converge*|concave lens* make* parallel rays converge*|concave lens* converge*|concave lens* will converge*|concave converge*|concave lens* make* the rays meet*|concave lens* make* them meet*|concave lens* make* rays meet*|concave lens* make* light meet*|concave lens* make* the light meet*|concave lens* make* parallel rays meet*|concave lens* meet*|concave lens* will meet*|concave meet*|concave lens* make* the rays focus*|concave lens* make* them focus*|concave lens* make* rays focus*|concave lens* make* light focus*|concave lens* make* the light focus*|concave lens* make* parallel rays focus*|concave lens* focus*|concave lens* will focus*|concave focus*|diverging lens* make* the rays converge*|diverging lens* make* them converge*|diverging lens* make* rays converge*|diverging lens* make* light converge*|diverging lens* make* the light converge*|diverging lens* make* parallel rays converge*|diverging lens* converge*|diverging lens* will converge*|diverging converge*|diverging lens* make* the rays meet*|diverging lens* make* them meet*|diverging lens* make* rays meet*|diverging lens* make* light meet*|diverging lens* make* the light meet*|diverging lens* make* parallel rays meet*|diverging lens* meet*|diverging lens* will meet*|diverging meet*|diverging lens* make* the rays focus*|diverging lens* make* them focus*|diverging lens* make* rays focus*|diverging lens* make* light focus*|diverging lens* make* the light focus*|diverging lens* make* parallel rays focus*|diverging lens* focus*|diverging lens* will focus*|diverging focus*"
+              ],
+              [
+                "concave|it",
+                "real image"
+              ]
+            ]
+          },
+          {
+            "text": "A virtual image cannot be projected onto a screen",
+            "hint": "Say what kind of image can't be projected.",
+            "any": [
+              [
+                "virtual",
+                "cannot|cant|not|unable|only real",
+                "project*|screen"
+              ],
+              [
+                "only real",
+                "project*|screen"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "virtual",
+                  "can be projected"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "A concave lens makes the rays diverge, so they never actually meet and the image is always virtual. A virtual image cannot be projected onto a screen.",
+        "tests": [
+          {
+            "answer": "The rays spread out so they never meet.",
+            "expect": 1
+          },
+          {
+            "answer": "The lens is too small.",
+            "expect": 0
+          },
+          {
+            "answer": "The image is real so it cannot be projected.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-lenses-q24",
@@ -692,7 +1082,161 @@
         "Level 2 (3 to 4 marks): both construction rays correctly described and image located and described.",
         "Level 1 (1 to 2 marks): one ray described or image described without construction."
       ],
-      "explanation": "Two rays are enough to locate an image: parallel then through F, and straight through the centre."
+      "explanation": "Two rays are enough to locate an image: parallel then through F, and straight through the centre.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Draw the principal axis and the lens symbol; mark F and 2F on both sides",
+            "hint": "Describe how to set up the diagram.",
+            "any": [
+              [
+                "axis|axes",
+                "symbol"
+              ],
+              [
+                "2f|2 f|twice the focal length|two focal lengths",
+                "both sides|each side|either side|mark*|label*"
+              ],
+              [
+                "mark*|label*",
+                "f|focal point*|principal focus",
+                "both sides|each side|either side|axis"
+              ]
+            ]
+          },
+          {
+            "text": "Draw the object as an upright arrow on the axis beyond 2F",
+            "hint": "Describe where to draw the object.",
+            "any": [
+              [
+                "object",
+                "arrow|beyond|further than|past|outside",
+                "2f|2 f|twice"
+              ],
+              [
+                "object",
+                "arrow",
+                "axis"
+              ]
+            ]
+          },
+          {
+            "text": "Draw a ray from the top of the object parallel to the axis to the lens, then refracted through F on the other side",
+            "hint": "Describe the first construction ray.",
+            "any": [
+              [
+                "parallel",
+                "through|to|via|passes|pass",
+                "f|focal point|principal focus|focus"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "parallel",
+                  "through",
+                  "centre"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Draw a ray from the top of the object through the centre of the lens, undeviated",
+            "hint": "Describe the second construction ray.",
+            "any": [
+              [
+                "centre|center|middle",
+                "lens|optical centre|optical center"
+              ],
+              [
+                "undeviated|straight|does not bend|doesnt bend|unchanged"
+              ]
+            ]
+          },
+          {
+            "text": "Where the two rays cross is the top of the image",
+            "hint": "Say how you find the image from the rays.",
+            "any": [
+              [
+                "where|point",
+                "cross*|meet*|intersect*",
+                "image|top"
+              ]
+            ]
+          },
+          {
+            "text": "Image is real, inverted and diminished, between F and 2F",
+            "hint": "Describe the image.",
+            "any": [
+              [
+                "real",
+                "inverted|upside down"
+              ],
+              [
+                "diminished|smaller",
+                "inverted|upside down|real"
+              ],
+              [
+                "between",
+                "f",
+                "2f|2 f"
+              ]
+            ],
+            "reject": [
+              [
+                "virtual image|image is virtual|is virtual|its virtual"
+              ],
+              [
+                "magnified|enlarged|bigger|larger"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              5,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Draw the principal axis and the convex lens symbol, and mark F and 2F on both sides of the lens. Draw the object as an upright arrow standing on the axis beyond 2F. Draw a ray from the top of the object parallel to the axis to the lens, then refracted through F on the other side. Draw a second ray from the top of the object straight through the centre of the lens, undeviated. Where the two rays cross is the top of the image, so the image is real, inverted and diminished, and it is between F and 2F on the other side.",
+        "tests": [
+          {
+            "answer": "The image is real, inverted and diminished.",
+            "expect": 1
+          },
+          {
+            "answer": "Draw a ray parallel to the axis that then passes through F. Draw a ray through the centre of the lens. Where they cross is the image, so it is real, inverted and diminished.",
+            "expect": 4
+          },
+          {
+            "answer": "Draw the lens and the object and the image.",
+            "expect": 0
+          },
+          {
+            "answer": "Draw a ray parallel to the axis that then passes through F. The image is virtual and magnified.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p6-lenses-q25",
@@ -716,7 +1260,223 @@
         "Level 2 (3 to 4 marks): some comparison of ray behaviour and image types.",
         "Level 1 (1 to 2 marks): simple statements about one or both lenses."
       ],
-      "explanation": "Good answers contrast converging and diverging, and the real/virtual nature of images for each lens."
+      "explanation": "Good answers contrast converging and diverging, and the real/virtual nature of images for each lens.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both lenses refract light to form images; symbols differ",
+            "hint": "Say what both lenses do to light.",
+            "any": [
+              [
+                "refract*"
+              ],
+              [
+                "symbol*",
+                "arrow*|outward*|inward*"
+              ]
+            ]
+          },
+          {
+            "text": "Convex: parallel rays converge to the principal focus; concave: parallel rays diverge as if from the principal focus",
+            "hint": "Contrast what each lens does to parallel rays.",
+            "any": [
+              [
+                "convex|converging",
+                "converge*|meet*|focus*|bring* together|brought together"
+              ],
+              [
+                "concave|diverging",
+                "diverge*|spread*"
+              ]
+            ],
+            "reject": [
+              [
+                "convex lens* make* the rays diverge*|convex lens* make* them diverge*|convex lens* make* rays diverge*|convex lens* make* light diverge*|convex lens* make* the light diverge*|convex lens* make* parallel rays diverge*|convex lens* diverge*|convex lens* will diverge*|convex diverge*|convex lens* make* the rays spread*|convex lens* make* them spread*|convex lens* make* rays spread*|convex lens* make* light spread*|convex lens* make* the light spread*|convex lens* make* parallel rays spread*|convex lens* spread*|convex lens* will spread*|convex spread*|converging lens* make* the rays diverge*|converging lens* make* them diverge*|converging lens* make* rays diverge*|converging lens* make* light diverge*|converging lens* make* the light diverge*|converging lens* make* parallel rays diverge*|converging lens* diverge*|converging lens* will diverge*|converging diverge*|converging lens* make* the rays spread*|converging lens* make* them spread*|converging lens* make* rays spread*|converging lens* make* light spread*|converging lens* make* the light spread*|converging lens* make* parallel rays spread*|converging lens* spread*|converging lens* will spread*|converging spread*"
+              ],
+              [
+                "concave lens* make* the rays converge*|concave lens* make* them converge*|concave lens* make* rays converge*|concave lens* make* light converge*|concave lens* make* the light converge*|concave lens* make* parallel rays converge*|concave lens* converge*|concave lens* will converge*|concave converge*|concave lens* make* the rays meet*|concave lens* make* them meet*|concave lens* make* rays meet*|concave lens* make* light meet*|concave lens* make* the light meet*|concave lens* make* parallel rays meet*|concave lens* meet*|concave lens* will meet*|concave meet*|concave lens* make* the rays focus*|concave lens* make* them focus*|concave lens* make* rays focus*|concave lens* make* light focus*|concave lens* make* the light focus*|concave lens* make* parallel rays focus*|concave lens* focus*|concave lens* will focus*|concave focus*|diverging lens* make* the rays converge*|diverging lens* make* them converge*|diverging lens* make* rays converge*|diverging lens* make* light converge*|diverging lens* make* the light converge*|diverging lens* make* parallel rays converge*|diverging lens* converge*|diverging lens* will converge*|diverging converge*|diverging lens* make* the rays meet*|diverging lens* make* them meet*|diverging lens* make* rays meet*|diverging lens* make* light meet*|diverging lens* make* the light meet*|diverging lens* make* parallel rays meet*|diverging lens* meet*|diverging lens* will meet*|diverging meet*|diverging lens* make* the rays focus*|diverging lens* make* them focus*|diverging lens* make* rays focus*|diverging lens* make* light focus*|diverging lens* make* the light focus*|diverging lens* make* parallel rays focus*|diverging lens* focus*|diverging lens* will focus*|diverging focus*"
+              ]
+            ]
+          },
+          {
+            "text": "Ray through centre is undeviated for both",
+            "hint": "Describe the ray through the centre of a lens.",
+            "any": [
+              [
+                "centre|center|middle",
+                "straight|undeviated|does not bend|doesnt bend|without bending|unchanged"
+              ]
+            ]
+          },
+          {
+            "text": "Convex: parallel ray refracted through F on far side; concave: parallel ray traced back (dashed) to F on near side",
+            "hint": "Describe the parallel construction ray for each lens.",
+            "any": [
+              [
+                "parallel",
+                "through|to|via",
+                "f|focal point|principal focus|focus"
+              ],
+              [
+                "traced back|trace back|extended back|dashed|dotted|appear* to come from",
+                "f|focal point|principal focus|focus"
+              ]
+            ]
+          },
+          {
+            "text": "Convex, object beyond F: real, inverted image (diminished beyond 2F, magnified between F and 2F)",
+            "hint": "Describe the convex image for a distant object.",
+            "any": [
+              [
+                "real",
+                "inverted|upside down"
+              ],
+              [
+                "beyond|further than|past",
+                "2f|2 f",
+                "diminished|smaller"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "concave",
+                  "real"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Convex, object inside F: virtual, upright, magnified (magnifying glass)",
+            "hint": "Describe the convex image for a close object.",
+            "any": [
+              [
+                "virtual",
+                "upright|right way up",
+                "magnified|enlarged|bigger|larger"
+              ],
+              [
+                "magnifying glass|magnifier"
+              ]
+            ]
+          },
+          {
+            "text": "Concave: always virtual, upright, diminished",
+            "hint": "Describe the image a concave lens forms.",
+            "any": [
+              [
+                "concave|diverging",
+                "virtual",
+                "diminished|smaller"
+              ],
+              [
+                "concave|diverging",
+                "always|only",
+                "virtual"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "concave",
+                  "magnified|real image|can be real"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Real images can be projected, virtual cannot",
+            "hint": "Say which type of image can go on a screen.",
+            "any": [
+              [
+                "real",
+                "project*|screen"
+              ],
+              [
+                "virtual",
+                "cannot|cant|not|unable",
+                "project*|screen"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "virtual",
+                  "can be projected"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Magnification = image height ÷ object height",
+            "hint": "Give the equation for magnification.",
+            "any": [
+              {
+                "terms": [
+                  "magnification",
+                  "image height|image size|height of image|size of image",
+                  "divided by|over",
+                  "object height|object size|height of object|size of object"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              2
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Both lenses refract light to form images, and their symbols differ: a convex lens has outward arrowheads and a concave lens has inward ones. A convex lens makes parallel rays converge to the principal focus, whereas a concave lens makes parallel rays diverge as if they came from the principal focus. In a ray diagram, the ray through the centre of either lens goes straight on, undeviated. For a convex lens, a ray parallel to the axis is refracted through F on the far side; for a concave lens it is refracted away and traced back with a dashed line to F on the near side. A convex lens with the object beyond F gives a real, inverted image, which is diminished if the object is beyond 2F. If the object is inside F, the convex lens gives a virtual, upright, magnified image, as in a magnifying glass. A concave lens always gives a virtual, upright, diminished image. Real images can be projected onto a screen but virtual images cannot. Magnification = image height ÷ object height.",
+        "tests": [
+          {
+            "answer": "A convex lens makes rays converge and a concave lens makes rays diverge. A concave lens always forms a virtual image.",
+            "expect": 2
+          },
+          {
+            "answer": "Lenses make things bigger.",
+            "expect": 0
+          },
+          {
+            "answer": "A convex lens makes rays converge but a concave lens makes them diverge. The ray through the centre goes straight on. A convex lens can form a real, inverted image, so it can be projected onto a screen, whereas a concave lens always forms a virtual, upright, diminished image.",
+            "expect": 6
+          }
+        ]
+      }
     },
     {
       "id": "p6-lenses-q26",
@@ -749,7 +1509,40 @@
       "markScheme": [
         "1 mark: convex (converging) lens"
       ],
-      "explanation": "Only a convex lens can produce a magnified image; a concave lens always gives a diminished image."
+      "explanation": "Only a convex lens can produce a magnified image; a concave lens always gives a diminished image.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Convex (converging) lens",
+            "hint": "Name the type of lens.",
+            "any": [
+              [
+                "convex|converging"
+              ]
+            ],
+            "reject": [
+              [
+                "concave|diverging"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A convex (converging) lens.",
+        "tests": [
+          {
+            "answer": "convex",
+            "expect": 1
+          },
+          {
+            "answer": "concave",
+            "expect": 0
+          },
+          {
+            "answer": "A glass lens",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

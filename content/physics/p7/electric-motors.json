@@ -519,7 +519,91 @@
         "1 mark: use a stronger magnet (greater flux density)",
         "1 mark: increase the number of turns on the coil"
       ],
-      "explanation": "Each change increases the forces on the sides of the coil."
+      "explanation": "Each change increases the forces on the sides of the coil.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Increase the current (or p.d.)",
+            "hint": "Think about the electrical supply.",
+            "any": [
+              [
+                "increas*|more|bigger|larger|greater|higher|raise*|stronger",
+                "current|pd|potential difference|voltage"
+              ],
+              [
+                "increas*|more|bigger|larger|greater|higher|raise*|stronger",
+                "battery|batteries|cells"
+              ]
+            ],
+            "reject": [
+              [
+                "decreas*|less|smaller|lower|reduc*|weaker|fewer",
+                "current"
+              ]
+            ]
+          },
+          {
+            "text": "Use a stronger magnet (greater flux density)",
+            "hint": "Think about the magnet.",
+            "any": [
+              [
+                "stronger|more powerful|bigger|larger",
+                "magnet*|magnetic field|field"
+              ],
+              [
+                "increas*|more|bigger|larger|greater|higher|raise*|stronger",
+                "flux density|field strength|magnetic field"
+              ]
+            ],
+            "reject": [
+              [
+                "weaker",
+                "magnet*|field"
+              ]
+            ]
+          },
+          {
+            "text": "Increase the number of turns on the coil",
+            "hint": "Think about the coil.",
+            "any": [
+              [
+                "increas*|more|bigger|larger|greater|higher|raise*|stronger|extra|add",
+                "turns|coils|loops|windings"
+              ],
+              [
+                "number of turns",
+                "increas*|more|bigger|larger|greater|higher|raise*|stronger"
+              ]
+            ],
+            "reject": [
+              [
+                "fewer|less",
+                "turns|coils|loops|windings"
+              ]
+            ]
+          }
+        ],
+        "firstN": 3,
+        "modelAnswer": "Increase the current, use a stronger magnet, increase the number of turns on the coil.",
+        "tests": [
+          {
+            "answer": "Increase the current, use a stronger magnet, increase the number of turns on the coil.",
+            "expect": 3
+          },
+          {
+            "answer": "more current, stronger magnet",
+            "expect": 2
+          },
+          {
+            "answer": "Make it bigger, oil it, paint it",
+            "expect": 0
+          },
+          {
+            "answer": "Use a longer axle, increase the current, more turns",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p7-electric-motors-q17",
@@ -538,7 +622,47 @@
         "1 mark: reverse the current (swap the connections to the supply)",
         "1 mark: reverse the magnetic field (swap the magnetic poles)"
       ],
-      "explanation": "Either change reverses the forces on the coil."
+      "explanation": "Either change reverses the forces on the coil.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Reverse the current (swap the connections to the supply)",
+            "hint": "Think about the supply connections.",
+            "any": [
+              [
+                "revers*|swap*|switch* round|switch* over|turn* round|chang* the direction|opposite|flip*",
+                "current|battery|cell*|connection*|supply|terminals|wires|leads"
+              ]
+            ]
+          },
+          {
+            "text": "Reverse the magnetic field (swap the magnetic poles)",
+            "hint": "Think about the magnet.",
+            "any": [
+              [
+                "revers*|swap*|switch* round|switch* over|turn* round|chang* the direction|opposite|flip*",
+                "magnet*|poles|field"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Reverse the direction of the current, reverse the direction of the magnetic field (swap the poles of the magnet).",
+        "tests": [
+          {
+            "answer": "Reverse the direction of the current, reverse the direction of the magnetic field (swap the poles of the magnet).",
+            "expect": 2
+          },
+          {
+            "answer": "swap the battery connections round",
+            "expect": 1
+          },
+          {
+            "answer": "Make it spin faster, use a bigger coil",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-electric-motors-q18",
@@ -560,7 +684,77 @@
         "1 mark: the forces on the two sides of the coil are in opposite directions (because the current is in opposite directions)",
         "1 mark: so they produce a turning effect (moment) about the axle"
       ],
-      "explanation": "Equal and opposite forces on opposite sides of an axle form a couple that turns the coil."
+      "explanation": "Equal and opposite forces on opposite sides of an axle form a couple that turns the coil.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The forces on the two sides of the coil are in opposite directions (because the current is in opposite directions)",
+            "hint": "Compare the forces on the two sides of the coil.",
+            "any": [
+              [
+                "force*",
+                "opposite|different direction*"
+              ],
+              {
+                "terms": [
+                  "one side",
+                  "up*",
+                  "other side",
+                  "down*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "one side",
+                  "down*",
+                  "other side",
+                  "up*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "forces",
+                "same direction"
+              ]
+            ]
+          },
+          {
+            "text": "So they produce a turning effect (moment) about the axle",
+            "hint": "Say what the two forces together produce.",
+            "any": [
+              [
+                "turning effect|moment|torque|couple"
+              ],
+              [
+                "turn*|rotat*",
+                "axle|pivot|axis|centre|center"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The current in the two sides of the coil is in opposite directions, so the forces on the two sides are in opposite directions. Together they produce a turning effect (moment) about the axle, so the coil rotates.",
+        "tests": [
+          {
+            "answer": "The current in the two sides of the coil is in opposite directions, so the forces on the two sides are in opposite directions. Together they produce a turning effect (moment) about the axle, so the coil rotates.",
+            "expect": 2
+          },
+          {
+            "answer": "The forces on each side of the coil act in opposite directions.",
+            "expect": 1
+          },
+          {
+            "answer": "Because of the motor effect it spins.",
+            "expect": 0
+          },
+          {
+            "answer": "The forces on both sides are in the same direction, so it produces a moment.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p7-electric-motors-q19",
@@ -577,7 +771,56 @@
         "1 mark: it reverses the current in the coil every half turn",
         "1 mark: so the side of the coil on each side of the axle always has a force in the same direction, keeping the rotation going the same way"
       ],
-      "explanation": "Without the commutator, the forces would reverse their turning effect after half a turn and the coil would stop."
+      "explanation": "Without the commutator, the forces would reverse their turning effect after half a turn and the coil would stop.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It reverses the current in the coil every half turn",
+            "hint": "Say what the commutator does to the current, and when.",
+            "any": [
+              [
+                "revers*|swap*|switch* round|switch* over|turn* round|chang* the direction|opposite|flip*|chang*",
+                "current|connection*",
+                "half|180|every half turn|vertical"
+              ]
+            ]
+          },
+          {
+            "text": "So the force on each side of the axle is always in the same direction, keeping the rotation going the same way",
+            "hint": "Say what this means for the forces and the rotation.",
+            "any": [
+              [
+                "force*|turning effect|moment",
+                "same direction|same way"
+              ],
+              [
+                "keep*|continu*|always|carr* on",
+                "rotat*|turn*|spin*",
+                "same direction|same way|one direction"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The split-ring commutator reverses the current in the coil every half turn. This means the force on the side of the coil on each side of the axle is always in the same direction, so the coil keeps rotating the same way.",
+        "tests": [
+          {
+            "answer": "The split-ring commutator reverses the current in the coil every half turn. This means the force on the side of the coil on each side of the axle is always in the same direction, so the coil keeps rotating the same way.",
+            "expect": 2
+          },
+          {
+            "answer": "It reverses the current every half turn.",
+            "expect": 1
+          },
+          {
+            "answer": "It stops the wires getting twisted.",
+            "expect": 0
+          },
+          {
+            "answer": "It changes the current so it keeps turning.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-electric-motors-q20",
@@ -597,7 +840,59 @@
         "1 mark: they make (sliding) electrical contact between the supply and the rotating commutator",
         "1 mark: carbon conducts electricity and is slippery or soft, so causes little friction or wear"
       ],
-      "explanation": "The brushes allow the coil to rotate while still connected to the supply."
+      "explanation": "The brushes allow the coil to rotate while still connected to the supply.",
+      "rubric": {
+        "points": [
+          {
+            "text": "They make (sliding) electrical contact between the supply and the rotating commutator",
+            "hint": "Say what the brushes connect.",
+            "any": [
+              [
+                "contact|connect*|touch*",
+                "commutator|coil|supply|circuit|rotating"
+              ],
+              [
+                "conduct*|carr*|pass*",
+                "current",
+                "commutator|coil"
+              ]
+            ]
+          },
+          {
+            "text": "Carbon conducts electricity and is slippery or soft, so causes little friction or wear",
+            "hint": "Think about the properties of carbon that suit a sliding contact.",
+            "any": [
+              [
+                "soft|slippery|slides|low friction|little friction|less friction|reduc* friction|lubricat*|smooth|wear*|slide*"
+              ]
+            ],
+            "reject": [
+              [
+                "high friction|lots of friction|more friction"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The brushes make sliding electrical contact between the supply and the rotating commutator, so current can reach the coil. Carbon conducts electricity and is soft and slippery, so it causes little friction and wear.",
+        "tests": [
+          {
+            "answer": "The brushes make sliding electrical contact between the supply and the rotating commutator, so current can reach the coil. Carbon conducts electricity and is soft and slippery, so it causes little friction and wear.",
+            "expect": 2
+          },
+          {
+            "answer": "They connect the supply to the commutator.",
+            "expect": 1
+          },
+          {
+            "answer": "They clean the motor.",
+            "expect": 0
+          },
+          {
+            "answer": "Carbon is cheap.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-electric-motors-q21",
@@ -620,7 +915,82 @@
         "1 mark: when the coil is parallel to the field the forces act at the maximum perpendicular distance from the axle, giving the greatest moment",
         "1 mark: when the coil is at right angles to the field the forces act along lines through the axle, so the moment is zero"
       ],
-      "explanation": "The forces stay vertical; the turning effect depends on how far their lines of action are from the axle."
+      "explanation": "The forces stay vertical; the turning effect depends on how far their lines of action are from the axle.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The forces on the sides are always at right angles to the field (up and down)",
+            "hint": "Describe the direction of the forces on the sides of the coil.",
+            "any": [
+              [
+                "force*",
+                "right angles|perpendicular|90",
+                "field"
+              ],
+              [
+                "force*",
+                "up|upward*",
+                "down*"
+              ],
+              [
+                "force*",
+                "vertical*|always"
+              ]
+            ]
+          },
+          {
+            "text": "When the coil is parallel to the field the forces act at the maximum perpendicular distance from the axle, giving the greatest moment",
+            "hint": "Think about the distance from the axle to the line of each force in position P.",
+            "any": [
+              [
+                "perpendicular distance|distance from the axle|distance to the axle|distance from the pivot|lever arm",
+                "maximum|greatest|largest|biggest|max|furthest|farthest|most"
+              ],
+              [
+                "furthest|farthest",
+                "axle|pivot|axis"
+              ]
+            ]
+          },
+          {
+            "text": "When the coil is at right angles to the field the forces act along lines through the axle, so the moment is zero",
+            "hint": "Think about where the lines of the forces go in position Q.",
+            "any": [
+              [
+                "through|pass*|along|in line with",
+                "axle|pivot|axis"
+              ],
+              [
+                "distance|lever arm",
+                "zero|0"
+              ],
+              [
+                "no|zero",
+                "perpendicular distance"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The forces on the sides of the coil are always at right angles to the magnetic field, one up and one down. In position P the forces act at the maximum perpendicular distance from the axle, so the moment is greatest. In position Q the forces act along lines that pass through the axle, so the perpendicular distance is zero and the moment is zero.",
+        "tests": [
+          {
+            "answer": "The forces on the sides of the coil are always at right angles to the magnetic field, one up and one down. In position P the forces act at the maximum perpendicular distance from the axle, so the moment is greatest. In position Q the forces act along lines that pass through the axle, so the perpendicular distance is zero and the moment is zero.",
+            "expect": 3
+          },
+          {
+            "answer": "In P the forces are the greatest perpendicular distance from the axle. In Q the forces act through the axle.",
+            "expect": 2
+          },
+          {
+            "answer": "It is just how the coil is facing.",
+            "expect": 0
+          },
+          {
+            "answer": "In P the force is bigger and in Q there is no force.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-electric-motors-q22",
@@ -639,7 +1009,52 @@
         "1 mark: the coil has resistance so energy is dissipated by heating",
         "1 mark: friction at the axle and brushes (or sound) also wastes energy"
       ],
-      "explanation": "Electrical heating of the wires and friction both transfer energy to thermal stores of the motor and surroundings."
+      "explanation": "Electrical heating of the wires and friction both transfer energy to thermal stores of the motor and surroundings.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The coil has resistance so energy is dissipated by heating",
+            "hint": "Think about the current in the wires of the coil.",
+            "any": [
+              [
+                "resistance|current|wire*|coil|electrical",
+                "heat*|thermal|warm*|hot"
+              ]
+            ]
+          },
+          {
+            "text": "Friction at the axle and brushes (or sound) also wastes energy",
+            "hint": "Think about the moving parts.",
+            "any": [
+              [
+                "friction"
+              ],
+              [
+                "sound|noise"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The coil has resistance, so the current heats the wires and energy is dissipated to the thermal store of the surroundings. There is also friction at the axle and brushes, and some energy is transferred as sound.",
+        "tests": [
+          {
+            "answer": "The wires get hot because of the current.",
+            "expect": 1
+          },
+          {
+            "answer": "Some energy is lost.",
+            "expect": 0
+          },
+          {
+            "answer": "It is not perfect.",
+            "expect": 0
+          },
+          {
+            "answer": "The coil has resistance so it heats up, and there is friction at the axle.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p7-electric-motors-q23",
@@ -654,7 +1069,154 @@
         "Level 1 (1 to 2 marks): simple statements such as the coil spins in the magnet.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Key points: motor effect on each side, opposite forces give rotation, commutator maintains direction."
+      "explanation": "Key points: motor effect on each side, opposite forces give rotation, commutator maintains direction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Coil of wire between the poles of a magnet, on an axle",
+            "hint": "Describe the parts and where the coil is.",
+            "any": [
+              [
+                "coil|wire*|loop",
+                "between the poles|between poles|between two poles|in a magnetic field|in the magnetic field|in the field|between the magnet*|between two magnet*"
+              ]
+            ]
+          },
+          {
+            "text": "Current flows through the coil from a d.c. supply via brushes and commutator",
+            "hint": "Say how the current reaches the coil.",
+            "any": [
+              [
+                "current",
+                "coil|wire*|loop",
+                "flow*|through|pass*|in"
+              ],
+              [
+                "brush*",
+                "current|supply|connect*|contact"
+              ]
+            ]
+          },
+          {
+            "text": "The current's magnetic field interacts with the magnet's field (motor effect): a force acts on each side",
+            "hint": "Name the effect that produces the force.",
+            "any": [
+              [
+                "motor effect"
+              ],
+              [
+                "field*",
+                "interact*"
+              ],
+              [
+                "force",
+                "wire|side*|coil",
+                "field"
+              ]
+            ]
+          },
+          {
+            "text": "Current in opposite directions in the two sides gives forces in opposite directions (Fleming's left-hand rule)",
+            "hint": "Compare the forces on the two sides.",
+            "any": [
+              [
+                "opposite|different direction*",
+                "force*"
+              ],
+              {
+                "terms": [
+                  "one side",
+                  "up*",
+                  "other",
+                  "down*"
+                ],
+                "ordered": true
+              },
+              [
+                "fleming*|left hand rule|left-hand rule"
+              ]
+            ]
+          },
+          {
+            "text": "This causes a turning effect, so the coil rotates",
+            "hint": "Say what the two forces do to the coil.",
+            "any": [
+              [
+                "turning effect|moment|torque|couple"
+              ],
+              [
+                "forces",
+                "rotat*|turn*|spin*"
+              ]
+            ]
+          },
+          {
+            "text": "The split-ring commutator reverses the current every half turn so it keeps turning the same way",
+            "hint": "Say what keeps it turning the same way.",
+            "any": [
+              [
+                "commutator",
+                "revers*|swap*|switch* round|switch* over|turn* round|chang* the direction|opposite|flip*|chang*"
+              ],
+              [
+                "revers*|swap*|switch* round|switch* over|turn* round|chang* the direction|opposite|flip*",
+                "current",
+                "half"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "A coil of wire sits on an axle between the poles of a magnet. A d.c. supply drives a current through the coil via the brushes and the split-ring commutator. The current produces a magnetic field that interacts with the magnet's field, so a force acts on each side of the coil (the motor effect). Because the current is in opposite directions in the two sides, the forces are in opposite directions (Fleming's left-hand rule). This causes a turning effect, so the coil rotates. The split-ring commutator reverses the current every half turn, so the forces keep turning the coil the same way.",
+        "tests": [
+          {
+            "answer": "A coil of wire sits on an axle between the poles of a magnet. A d.c. supply drives a current through the coil via the brushes and the split-ring commutator. The current produces a magnetic field that interacts with the magnet's field, so a force acts on each side of the coil (the motor effect). Because the current is in opposite directions in the two sides, the forces are in opposite directions (Fleming's left-hand rule). This causes a turning effect, so the coil rotates. The split-ring commutator reverses the current every half turn, so the forces keep turning the coil the same way.",
+            "expect": 4
+          },
+          {
+            "answer": "The coil is in a magnetic field. A current flows in the coil so there is a force on it and it spins.",
+            "expect": 2
+          },
+          {
+            "answer": "The forces on the two sides are in opposite directions, so there is a turning effect and the coil rotates. There is a current in the coil.",
+            "expect": 3
+          },
+          {
+            "answer": "The magnet spins the coil.",
+            "expect": 0
+          },
+          {
+            "answer": "It uses electricity to make it move.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-electric-motors-q24",
@@ -670,7 +1232,196 @@
         "Level 1 (1 to 2 marks): simple statements about improvements or rotation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A high-level answer links each improvement to F = BIl and considers drawbacks such as mass, heating and cost."
+      "explanation": "A high-level answer links each improvement to F = BIl and considers drawbacks such as mass, heating and cost.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Current in the coil within a magnetic field produces a force (motor effect)",
+            "hint": "Explain where the force on the coil comes from.",
+            "any": [
+              [
+                "motor effect"
+              ],
+              [
+                "force",
+                "current|wire|coil",
+                "field|magnet*"
+              ]
+            ]
+          },
+          {
+            "text": "Forces on the two sides are in opposite directions (Fleming's left-hand rule), giving a turning effect",
+            "hint": "Explain why the coil turns.",
+            "any": [
+              [
+                "opposite|different direction*",
+                "force*"
+              ],
+              [
+                "turning effect|moment|torque|couple"
+              ]
+            ]
+          },
+          {
+            "text": "The split-ring commutator reverses the current every half turn",
+            "hint": "Say what keeps the rotation going one way.",
+            "any": [
+              [
+                "commutator",
+                "revers*|swap*|switch* round|switch* over|turn* round|chang* the direction|opposite|flip*|chang*"
+              ],
+              [
+                "revers*|swap*|switch* round|switch* over|turn* round|chang* the direction|opposite|flip*",
+                "current",
+                "half"
+              ]
+            ]
+          },
+          {
+            "text": "F = BIl on each side",
+            "hint": "Use the equation for the force on a wire.",
+            "any": [
+              [
+                "bil"
+              ],
+              [
+                "force",
+                "proportional|depends on",
+                "current|flux density|length"
+              ]
+            ]
+          },
+          {
+            "text": "Increase the current (higher p.d. battery)",
+            "hint": "Think about the electrical supply.",
+            "any": [
+              [
+                "increas*|more|bigger|larger|greater|higher|raise*|stronger",
+                "current|pd|potential difference|voltage"
+              ],
+              [
+                "increas*|more|bigger|larger|greater|higher|raise*|stronger",
+                "battery|batteries|cells"
+              ]
+            ]
+          },
+          {
+            "text": "Use a stronger magnet (greater B)",
+            "hint": "Think about the magnet.",
+            "any": [
+              [
+                "stronger|more powerful",
+                "magnet*|field"
+              ],
+              [
+                "increas*|more|bigger|larger|greater|higher|raise*|stronger",
+                "flux density|field strength"
+              ]
+            ]
+          },
+          {
+            "text": "Use more turns or longer sides in the field (or an iron core)",
+            "hint": "Think about the coil.",
+            "any": [
+              [
+                "increas*|more|bigger|larger|greater|higher|raise*|stronger|extra|add",
+                "turns|coils|loops|windings|length|longer"
+              ],
+              [
+                "longer",
+                "side*|coil|wire"
+              ],
+              [
+                "iron core|soft iron|armature"
+              ]
+            ]
+          },
+          {
+            "text": "Drawbacks: battery runs down faster, coil may overheat, heavier, more expensive, more resistance",
+            "hint": "Evaluate: give a disadvantage of a change.",
+            "any": [
+              [
+                "heavier|mass|weight|overheat*|heat* up|hotter|expensive|cost*|runs down|run down|runs out|run out|flat|resistance|bigger motor|larger motor"
+              ]
+            ]
+          },
+          {
+            "text": "A reasoned judgement on the best option",
+            "hint": "Finish with a conclusion about which change is best.",
+            "any": [
+              [
+                "best|most effective|recommend*|overall|conclusion|conclude|i would|should choose|should use"
+              ]
+            ]
+          },
+          {
+            "text": "Reduce friction (lubrication)",
+            "hint": "Think about wasted energy at the moving parts.",
+            "any": [
+              [
+                "lubric*|oil*|reduc* friction|less friction|bearings"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              8,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              2,
+              8
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "There is a current in the coil, which is in a magnetic field, so a force acts on each side of the coil (the motor effect). The current is in opposite directions in the two sides, so by Fleming's left-hand rule the forces are in opposite directions, giving a turning effect. The split-ring commutator reverses the current every half turn so the coil keeps turning the same way. The force on each side is F = BIl. Increasing the current with a higher p.d. battery increases the force, but the battery runs down faster and the coil may overheat. Using a stronger magnet increases B, but it is heavier and more expensive. Using more turns increases the total force, but the coil has more resistance and is heavier. Lubricating the axle reduces friction. Overall I would recommend a stronger magnet, because it increases the force without wasting energy by heating.",
+        "tests": [
+          {
+            "answer": "There is a current in the coil, which is in a magnetic field, so a force acts on each side of the coil (the motor effect). The current is in opposite directions in the two sides, so by Fleming's left-hand rule the forces are in opposite directions, giving a turning effect. The split-ring commutator reverses the current every half turn so the coil keeps turning the same way. The force on each side is F = BIl. Increasing the current with a higher p.d. battery increases the force, but the battery runs down faster and the coil may overheat. Using a stronger magnet increases B, but it is heavier and more expensive. Using more turns increases the total force, but the coil has more resistance and is heavier. Lubricating the axle reduces friction. Overall I would recommend a stronger magnet, because it increases the force without wasting energy by heating.",
+            "expect": 6
+          },
+          {
+            "answer": "The current in the coil in the magnetic field produces a force. The forces on each side are opposite so there is a turning effect. To make it faster increase the current, use a stronger magnet and add more turns.",
+            "expect": 4
+          },
+          {
+            "answer": "Use a bigger battery and a stronger magnet.",
+            "expect": 2
+          },
+          {
+            "answer": "Make the car lighter and give it bigger wheels.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-electric-motors-q25",
@@ -689,7 +1440,40 @@
       "markScheme": [
         "1 mark: split-ring commutator"
       ],
-      "explanation": "The split-ring commutator swaps the connections between the coil and the brushes every half turn."
+      "explanation": "The split-ring commutator swaps the connections between the coil and the brushes every half turn.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Split-ring commutator",
+            "hint": "Name the part that swaps the connections every half turn.",
+            "any": [
+              [
+                "split ring|split-ring|commutator"
+              ]
+            ],
+            "reject": [
+              [
+                "slip ring*|slip-ring*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Split-ring commutator",
+        "tests": [
+          {
+            "answer": "commutator",
+            "expect": 1
+          },
+          {
+            "answer": "brush",
+            "expect": 0
+          },
+          {
+            "answer": "slip rings",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-electric-motors-q26",
