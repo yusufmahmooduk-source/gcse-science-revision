@@ -2,6 +2,7 @@
 import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
+import zlib from "node:zlib";
 
 const root = path.resolve("out");
 const port = Number(process.env.PORT) || 3000;
@@ -19,6 +20,14 @@ function resolveFile(urlPath) {
     try { if (fs.statSync(c).isFile()) return c; } catch {}
   }
   return null;
+}
+
+const gzCache = new Map();
+function gzipped(file) {
+  const st = fs.statSync(file);
+  const key = `${file}:${st.mtimeMs}`;
+  if (!gzCache.has(key)) gzCache.set(key, zlib.gzipSync(fs.readFileSync(file), { level: 9 }));
+  return gzCache.get(key);
 }
 
 http.createServer((req, res) => {
@@ -40,6 +49,15 @@ http.createServer((req, res) => {
       return res.end();
     }
   } catch {}
+  // Compress text files (pages, scripts, question data) so they load fast on phones.
+  const compressible = /^(text\/|application\/json|image\/svg)/.test(headers["Content-Type"]);
+  if (compressible && /\bgzip\b/.test(String(req.headers["accept-encoding"] || ""))) {
+    headers["Content-Encoding"] = "gzip";
+    headers["Vary"] = "Accept-Encoding";
+    res.writeHead(status, headers);
+    if (req.method === "HEAD") return res.end();
+    return res.end(gzipped(file));
+  }
   res.writeHead(status, headers);
   if (req.method === "HEAD") return res.end();
   fs.createReadStream(file).on("error", () => res.end()).pipe(res);

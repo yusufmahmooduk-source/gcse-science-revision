@@ -49,8 +49,10 @@ export function getSubtopic(science: ScienceId, topicId: string, slug: string): 
 }
 
 function withSource(q: Question, sub: Subtopic): Question {
+  const rubric = q.rubric ? { ...q.rubric, tests: [] } : undefined; // tests are for the checker only
   return {
     ...q,
+    rubric,
     source: { science: sub.science, topicId: sub.topicId, slug: sub.slug, title: sub.title, higherOnly: sub.higherOnly, separateOnly: sub.separateOnly },
   };
 }
@@ -89,7 +91,11 @@ export function getPracticals(): Practical[] {
   return fs
     .readdirSync(dir)
     .filter((f) => f.endsWith(".json"))
-    .map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")) as Practical)
+    .map((f) => {
+      const p = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")) as Practical;
+      p.questions = p.questions.map((q) => (q.rubric ? { ...q, rubric: { ...q.rubric, tests: [] } } : q));
+      return p;
+    })
     .sort((a, b) => a.science.localeCompare(b.science) || a.number - b.number);
 }
 
