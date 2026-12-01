@@ -597,7 +597,58 @@
       "markScheme": [
         "1 mark each for any two: A: extracting and processing raw materials / B: manufacturing and packaging / C: use and operation during its lifetime"
       ],
-      "explanation": "The four stages are raw materials, manufacture and packaging, use, and disposal."
+      "explanation": "The four stages are raw materials, manufacture and packaging, use, and disposal.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "A: extracting and processing raw materials",
+            "hint": "Name an LCA stage.",
+            "any": [
+              [
+                "raw material*|extract*"
+              ]
+            ]
+          },
+          {
+            "text": "B: manufacturing and packaging",
+            "hint": "Name an LCA stage.",
+            "any": [
+              [
+                "manufactur*|packag*"
+              ]
+            ]
+          },
+          {
+            "text": "C: use and operation during its lifetime",
+            "hint": "Name an LCA stage.",
+            "any": [
+              [
+                "use|using|operation|lifetime|used"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Extracting and processing raw materials; manufacturing and packaging.",
+        "tests": [
+          {
+            "answer": "Extracting and processing raw materials; manufacturing and packaging.",
+            "expect": 2
+          },
+          {
+            "answer": "raw materials, use",
+            "expect": 2
+          },
+          {
+            "answer": "disposal, manufacture",
+            "expect": 1
+          },
+          {
+            "answer": "recycling, burning",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-life-cycle-assessment-q17",
@@ -617,7 +668,67 @@
       "markScheme": [
         "1 mark each for any two: use of water / energy / resources (raw materials) / production of some wastes"
       ],
-      "explanation": "These can be quantified fairly easily, unlike the effects of pollutants."
+      "explanation": "These can be quantified fairly easily, unlike the effects of pollutants.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "use of water",
+            "hint": "Name a quantity that is easy to measure.",
+            "any": [
+              [
+                "water"
+              ]
+            ]
+          },
+          {
+            "text": "energy",
+            "hint": "Name a quantity that is easy to measure.",
+            "any": [
+              [
+                "energy|electricity|fuel"
+              ]
+            ]
+          },
+          {
+            "text": "resources (raw materials)",
+            "hint": "Name a quantity that is easy to measure.",
+            "any": [
+              [
+                "resource*|raw material*"
+              ]
+            ]
+          },
+          {
+            "text": "production of some wastes",
+            "hint": "Name a quantity that is easy to measure.",
+            "any": [
+              [
+                "waste*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The use of water and the use of energy.",
+        "tests": [
+          {
+            "answer": "The use of water and the use of energy.",
+            "expect": 2
+          },
+          {
+            "answer": "water, waste",
+            "expect": 2
+          },
+          {
+            "answer": "the effects of pollution, energy",
+            "expect": 1
+          },
+          {
+            "answer": "How people feel about it and the price",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-life-cycle-assessment-q18",
@@ -636,7 +747,46 @@
         "1 mark: allocating numerical values to the effects of pollutants is difficult",
         "1 mark: it requires value judgements (opinions), which may differ between people"
       ],
-      "explanation": "Different people may judge the importance of different pollutants differently."
+      "explanation": "Different people may judge the importance of different pollutants differently.",
+      "rubric": {
+        "points": [
+          {
+            "text": "allocating numerical values to the effects of pollutants is difficult",
+            "hint": "Which effects are hard to put a number on?",
+            "any": [
+              [
+                "pollut*|emission*|effect*|harm*|impact*",
+                "difficult|hard|cannot|cant|not easy|not easily|impossible|not possible|tricky",
+                "number*|numerical|value*|quantif*|measur*|score*"
+              ]
+            ]
+          },
+          {
+            "text": "it requires value judgements (opinions), which may differ between people",
+            "hint": "What do people have to bring to the assessment?",
+            "any": [
+              [
+                "value judgement*|value judgment*|opinion*|subjective|judgement*|judgment*|personal view*|biased"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It is difficult to give numerical values to the effects of pollutants, so the LCA requires value judgements, which are opinions that may differ between people.",
+        "tests": [
+          {
+            "answer": "It is difficult to give numerical values to the effects of pollutants, so the LCA requires value judgements, which are opinions that may differ between people.",
+            "expect": 2
+          },
+          {
+            "answer": "It is based on opinions.",
+            "expect": 1
+          },
+          {
+            "answer": "It takes too long.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-life-cycle-assessment-q19",
@@ -659,7 +809,44 @@
         "1 mark: the LCA may be selective/abbreviated and leave out stages where the product performs badly",
         "1 mark: the company may be biased because it wants to sell the product / may make value judgements in its favour"
       ],
-      "explanation": "Selective LCAs can be misused to reach pre-determined conclusions in support of advertising claims."
+      "explanation": "Selective LCAs can be misused to reach pre-determined conclusions in support of advertising claims.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the LCA may be selective/abbreviated and leave out stages where the product performs badly",
+            "hint": "Has the company necessarily included every stage?",
+            "any": [
+              [
+                "selective|abbreviat*|leave* out|left out|miss* out|missed out|omit*|ignor*|not include*|exclude*|only include*|incomplete|some stages|partial|not all"
+              ]
+            ]
+          },
+          {
+            "text": "the company may be biased because it wants to sell the product / may make value judgements in its favour",
+            "hint": "Why might the company want a good result?",
+            "any": [
+              [
+                "bias*|sell|sales|advertis*|profit*|money|own product|in their favour|in its favour|favour*|favor*|not independent|marketing|look good|value judgement*|value judgment*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The LCA may be selective and leave out the stages where the product performs badly. The company may also be biased because it wants to sell the product, so it may make value judgements in its own favour.",
+        "tests": [
+          {
+            "answer": "The LCA may be selective and leave out the stages where the product performs badly. The company may also be biased because it wants to sell the product, so it may make value judgements in its own favour.",
+            "expect": 2
+          },
+          {
+            "answer": "The company wants to sell its product.",
+            "expect": 1
+          },
+          {
+            "answer": "It might be wrong. It might be old.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-life-cycle-assessment-q20",
@@ -684,7 +871,76 @@
         "1 mark: advantage: less energy or water to make / lighter so less fuel to transport / can be reused many times / can be recycled",
         "1 mark: disadvantage: made from crude oil (finite) / not biodegradable so lasts in landfill or as litter"
       ],
-      "explanation": "Plastic bags win on manufacture, transport and reuse; paper bags win on raw material and biodegradability."
+      "explanation": "Plastic bags win on manufacture, transport and reuse; paper bags win on raw material and biodegradability.",
+      "rubric": {
+        "points": [
+          {
+            "text": "advantage: less energy or water to make / lighter so less fuel to transport / can be reused many times / can be recycled",
+            "hint": "Give a way plastic bags are better for the environment.",
+            "any": [
+              [
+                "less|lower|smaller|fewer",
+                "energy|water|fuel"
+              ],
+              [
+                "paper",
+                "more",
+                "energy|water"
+              ],
+              [
+                "light*",
+                "transport*|fuel|less|carry"
+              ],
+              [
+                "reus*|re-us*|used many times|used again|more than once|recycl*|multiple times|last* longer|used more times"
+              ]
+            ]
+          },
+          {
+            "text": "disadvantage: made from crude oil (finite) / not biodegradable so lasts in landfill or as litter",
+            "hint": "Give a way plastic bags are worse for the environment.",
+            "any": [
+              [
+                "crude oil|oil|finite|nonrenewable|non-renewable|fossil fuel*"
+              ],
+              [
+                "not|doesnt|dont|wont|never|cannot|cant|isnt|without|no",
+                "biodegrad*"
+              ],
+              [
+                "nonbiodegradable|non-biodegradable"
+              ],
+              [
+                "litter*|landfill|wildlife|animals|ocean*|sea|microplastic*"
+              ]
+            ],
+            "reject": [
+              [
+                "plastic bags are biodegradable|plastic is biodegradable|plastic bags biodegrade|plastic biodegrades"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Advantage: plastic bags need less energy and water to make, and they can be reused many times. Disadvantage: they are made from crude oil, which is finite, and they are not biodegradable, so they last for a long time in landfill or as litter.",
+        "tests": [
+          {
+            "answer": "Advantage: plastic bags need less energy and water to make, and they can be reused many times. Disadvantage: they are made from crude oil, which is finite, and they are not biodegradable, so they last for a long time in landfill or as litter.",
+            "expect": 2
+          },
+          {
+            "answer": "Plastic bags use less energy to make.",
+            "expect": 1
+          },
+          {
+            "answer": "Plastic bags are not biodegradable.",
+            "expect": 1
+          },
+          {
+            "answer": "Plastic is better and cheaper.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-life-cycle-assessment-q21",
@@ -707,7 +963,67 @@
         "1 mark: extracting raw materials and manufacturing the car and battery use energy and cause pollution",
         "1 mark: electricity may be generated from fossil fuels / disposal of batteries has an impact"
       ],
-      "explanation": "A full LCA includes all stages; an electric car still has impacts from raw materials, manufacture, electricity generation and disposal."
+      "explanation": "A full LCA includes all stages; an electric car still has impacts from raw materials, manufacture, electricity generation and disposal.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the claim only considers the use stage (selective LCA)",
+            "hint": "Which stage of the life cycle is the advert looking at?",
+            "any": [
+              [
+                "selective|abbreviat*"
+              ],
+              [
+                "only|just|ignor*|not consider*|doesnt consider|does not consider|does not include|doesnt include|leave* out|left out|one stage",
+                "use|using|driving|stage*|whole life|life cycle|lifetime"
+              ]
+            ]
+          },
+          {
+            "text": "extracting raw materials and manufacturing the car and battery use energy and cause pollution",
+            "hint": "Think about what happens before the car is driven.",
+            "any": [
+              [
+                "extract*|mining|mined|raw material*|manufactur*|making|made|production|build*|built",
+                "energy|pollut*|emission*|carbon dioxide|co2|impact*|fuel*|greenhouse"
+              ]
+            ]
+          },
+          {
+            "text": "electricity may be generated from fossil fuels / disposal of batteries has an impact",
+            "hint": "Think about where the electricity comes from, or what happens at the end of the car's life.",
+            "any": [
+              [
+                "electricity|power|charg*",
+                "fossil fuel*|coal|gas|oil|power station*|burning"
+              ],
+              [
+                "dispos*|landfill|recycl*|scrap*|end of life|thrown away",
+                "battery|batteries|car*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The claim only considers the use stage, so it is a selective LCA. Extracting the raw materials and manufacturing the car and its battery use energy and cause pollution. The electricity used to charge the car may be generated by burning fossil fuels, and disposal of the batteries also has an environmental impact.",
+        "tests": [
+          {
+            "answer": "The claim only considers the use stage, so it is a selective LCA. Extracting the raw materials and manufacturing the car and its battery use energy and cause pollution. The electricity used to charge the car may be generated by burning fossil fuels, and disposal of the batteries also has an environmental impact.",
+            "expect": 3
+          },
+          {
+            "answer": "Making the battery uses a lot of energy.",
+            "expect": 1
+          },
+          {
+            "answer": "It only looks at driving. The electricity comes from power stations burning coal.",
+            "expect": 2
+          },
+          {
+            "answer": "Electric cars still cause pollution.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-life-cycle-assessment-q22",
@@ -724,7 +1040,39 @@
       "markScheme": [
         "1 mark: transport and distribution"
       ],
-      "explanation": "Moving materials and products between stages uses fuel and causes emissions."
+      "explanation": "Moving materials and products between stages uses fuel and causes emissions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "transport and distribution",
+            "hint": "What happens between each stage?",
+            "any": [
+              [
+                "transport*|distribut*|delivery|delivering|shipping|moving"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Transport and distribution.",
+        "tests": [
+          {
+            "answer": "Transport and distribution",
+            "expect": 1
+          },
+          {
+            "answer": "transporting the materials",
+            "expect": 1
+          },
+          {
+            "answer": "Energy",
+            "expect": 0
+          },
+          {
+            "answer": "Packaging",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-life-cycle-assessment-q23",
@@ -745,7 +1093,48 @@
         "1 mark: paper bags are weaker / tear easily, especially when wet",
         "1 mark: so more paper bags are needed, increasing the total impact (higher impact per use)"
       ],
-      "explanation": "The number of uses strongly affects the comparison, so LCAs often compare impact per use."
+      "explanation": "The number of uses strongly affects the comparison, so LCAs often compare impact per use.",
+      "rubric": {
+        "points": [
+          {
+            "text": "paper bags are weaker / tear easily, especially when wet",
+            "hint": "What happens to paper bags when they are used?",
+            "any": [
+              [
+                "weak*|tear*|rip*|break*|fall* apart|soggy|less strong|not as strong|not strong|less durable|not durable|damaged|disintegrat*"
+              ]
+            ]
+          },
+          {
+            "text": "so more paper bags are needed, increasing the total impact (higher impact per use)",
+            "hint": "How does this change the total impact of using paper bags?",
+            "any": [
+              [
+                "more|extra|several|many",
+                "bags|paper bags"
+              ],
+              [
+                "per use|each use|per trip|each time|total impact|overall impact|impact overall|in total|replac*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Paper bags are weaker and tear easily, especially when wet, so they are used fewer times. This means more paper bags are needed, so the total impact is higher and the impact per use is greater than for plastic bags.",
+        "tests": [
+          {
+            "answer": "Paper bags are weaker and tear easily, especially when wet, so they are used fewer times. This means more paper bags are needed, so the total impact is higher and the impact per use is greater than for plastic bags.",
+            "expect": 2
+          },
+          {
+            "answer": "They tear easily.",
+            "expect": 1
+          },
+          {
+            "answer": "Paper is made from trees.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-life-cycle-assessment-q24",
@@ -799,7 +1188,190 @@
         "Level 2 (3 to 4 marks): comparison across some stages with some use of data and a conclusion.",
         "Level 1 (1 to 2 marks): simple statements about one or both bags, with little use of data."
       ],
-      "explanation": "Use the data actively: compare figures, calculate per-use impacts and refer to each stage of the life cycle before concluding."
+      "explanation": "Use the data actively: compare figures, calculate per-use impacts and refer to each stage of the life cycle before concluding.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Raw materials: crude oil is finite, wood is renewable",
+            "hint": "Compare the raw materials.",
+            "any": [
+              [
+                "crude oil|oil|finite|nonrenewable|non-renewable",
+                "wood|renewable|tree*"
+              ],
+              [
+                "wood|tree*",
+                "renewable"
+              ]
+            ]
+          },
+          {
+            "text": "Manufacture: paper uses more energy (2.4 v 1.6 MJ)",
+            "hint": "Compare the energy data.",
+            "any": [
+              [
+                "2.4|1.6",
+                "energy|mj"
+              ],
+              [
+                "paper",
+                "more energy"
+              ],
+              [
+                "plastic",
+                "less energy"
+              ]
+            ]
+          },
+          {
+            "text": "Manufacture: paper uses much more water (4 v 0.3 dm³)",
+            "hint": "Compare the water data.",
+            "any": [
+              [
+                "water",
+                "0.3|4|ten times|13 times|thirteen times"
+              ],
+              [
+                "paper",
+                "more water"
+              ],
+              [
+                "plastic",
+                "less water"
+              ]
+            ]
+          },
+          {
+            "text": "Transport: paper bag is over 6 times heavier, so more fuel to transport",
+            "hint": "Use the mass data to compare transport.",
+            "any": [
+              [
+                "50|heav*|6 times|six times|mass|weigh*",
+                "transport*|fuel|lorr*|vehicle*|deliver*"
+              ]
+            ]
+          },
+          {
+            "text": "Use: plastic used about 5 times, so energy per use 0.32 MJ v 2.4 MJ",
+            "hint": "Work out an impact per use.",
+            "any": [
+              [
+                "0.32"
+              ],
+              [
+                "0.06"
+              ],
+              [
+                "per use|each use",
+                "energy|mj|impact|water"
+              ]
+            ]
+          },
+          {
+            "text": "Disposal: paper biodegrades, plastic does not but can be recycled",
+            "hint": "Compare what happens to the bags at the end of their life.",
+            "any": [
+              [
+                "paper|it",
+                "biodegrad*"
+              ],
+              [
+                "plastic",
+                "not|doesnt|dont|wont|never|cannot|cant|isnt|without|no",
+                "biodegrad*"
+              ],
+              [
+                "nonbiodegradable|non-biodegradable"
+              ],
+              [
+                "plastic",
+                "recycl*|landfill"
+              ]
+            ],
+            "reject": [
+              [
+                "plastic bags are biodegradable|plastic is biodegradable|paper is not biodegradable|paper bags are not biodegradable"
+              ]
+            ]
+          },
+          {
+            "text": "Plastic litter harms wildlife",
+            "hint": "Think about plastic that is not disposed of properly.",
+            "any": [
+              [
+                "litter*|wildlife|animals|ocean*|sea|marine|microplastic*"
+              ]
+            ]
+          },
+          {
+            "text": "Conclusion with justification",
+            "hint": "Finish by deciding which bag has the lower impact, and why.",
+            "any": [
+              [
+                "overall|conclu*|on balance|i think|in summary|i would|judge*",
+                "plastic|paper"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5,
+              8
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              8
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "requires": [
+              8
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The plastic bag is made from crude oil, which is finite, whereas the paper bag is made from wood, which is renewable. Making a paper bag uses more energy, 2.4 MJ compared with 1.6 MJ, and much more water, 4 dm³ compared with 0.3 dm³. The paper bag has a mass of 50 g, over 6 times heavier than the 8 g plastic bag, so more fuel is needed to transport paper bags. The plastic bag is used about 5 times, so its energy per use is 1.6 ÷ 5 = 0.32 MJ, compared with 2.4 MJ for the paper bag. At disposal, paper biodegrades but plastic does not, although plastic can be recycled. Plastic litter can harm wildlife. Overall, I think the plastic bag has the lower environmental impact per use if it is reused, but the paper bag is better at the disposal stage.",
+        "tests": [
+          {
+            "answer": "The plastic bag is made from crude oil, which is finite, whereas the paper bag is made from wood, which is renewable. Making a paper bag uses more energy, 2.4 MJ compared with 1.6 MJ, and much more water, 4 dm³ compared with 0.3 dm³. The paper bag has a mass of 50 g, over 6 times heavier than the 8 g plastic bag, so more fuel is needed to transport paper bags. The plastic bag is used about 5 times, so its energy per use is 1.6 ÷ 5 = 0.32 MJ, compared with 2.4 MJ for the paper bag. At disposal, paper biodegrades but plastic does not, although plastic can be recycled. Plastic litter can harm wildlife. Overall, I think the plastic bag has the lower environmental impact per use if it is reused, but the paper bag is better at the disposal stage.",
+            "expect": 6
+          },
+          {
+            "answer": "Paper uses more energy and more water to make. Paper is biodegradable. Overall I think plastic is better because it uses less energy.",
+            "expect": 4
+          },
+          {
+            "answer": "Paper is biodegradable but plastic is made from oil.",
+            "expect": 1
+          },
+          {
+            "answer": "Paper bags are better because they are natural.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-life-cycle-assessment-q25",
@@ -813,7 +1385,122 @@
         "Level 2 (3 to 4 marks): balanced evaluation with at least one strength and one limitation clearly explained and a conclusion.",
         "Level 1 (1 to 2 marks): a strength or a limitation stated."
       ],
-      "explanation": "Evaluation requires both strengths and limitations, ending with a judgement."
+      "explanation": "Evaluation requires both strengths and limitations, ending with a judgement.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Useful: considers all stages, so gives a fuller picture",
+            "hint": "Give a strength of LCAs.",
+            "any": [
+              [
+                "all|every|whole|each|entire|full*",
+                "stage*|life cycle|lifetime|picture"
+              ]
+            ]
+          },
+          {
+            "text": "Energy, water, resources and some wastes can be measured and compared",
+            "hint": "What can be compared fairly in an LCA?",
+            "any": [
+              [
+                "energy|water|resource*|waste",
+                "measur*|compar*|quantif*|number*|data"
+              ]
+            ]
+          },
+          {
+            "text": "Can show which stage has the largest impact and where improvements can be made",
+            "hint": "How can an LCA help a manufacturer?",
+            "any": [
+              [
+                "improv*|largest impact|biggest impact|which stage|greatest impact"
+              ]
+            ]
+          },
+          {
+            "text": "Limitation: valuing effects of pollutants needs value judgements; not purely objective",
+            "hint": "Give a limitation related to judgement.",
+            "any": [
+              [
+                "value judgement*|value judgment*|opinion*|subjective|not objective|judgement*|judgment*"
+              ],
+              [
+                "pollut*",
+                "difficult|hard|cannot|cant|not easy|impossible|quantif*|value*"
+              ]
+            ]
+          },
+          {
+            "text": "Selective or abbreviated LCAs can be misused to support advertising",
+            "hint": "How can LCAs be misused?",
+            "any": [
+              [
+                "selective|abbreviat*|misuse*|misused|advertis*|bias*|leave* out|left out|mislead*"
+              ]
+            ]
+          },
+          {
+            "text": "Data may be estimates and depend on assumptions such as number of uses",
+            "hint": "How reliable are the numbers?",
+            "any": [
+              [
+                "estimat*|assum*|number of uses|uncertain*|unreliable|not accurate|inaccurate|vary|varies"
+              ]
+            ]
+          },
+          {
+            "text": "Conclusion",
+            "hint": "End with a judgement on how useful LCAs are.",
+            "any": [
+              [
+                "overall|conclu*|on balance|i think|in summary|useful but|useful as long|still useful|helpful but|with care|with caution|cautious*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "LCAs are useful because they consider all stages of a product's life, so they give a fuller picture than looking at one stage. The use of energy, water, resources and some wastes can be measured and compared, and an LCA can show which stage has the largest impact so improvements can be made. However, giving values to the effects of pollutants needs value judgements, so an LCA is not purely objective. Selective LCAs can also be misused to support advertising claims, and the data may depend on assumptions such as how many times a product is used. Overall, LCAs are useful for comparing products as long as they are complete and independent.",
+        "tests": [
+          {
+            "answer": "LCAs are useful because they consider all stages of a product's life, so they give a fuller picture than looking at one stage. The use of energy, water, resources and some wastes can be measured and compared, and an LCA can show which stage has the largest impact so improvements can be made. However, giving values to the effects of pollutants needs value judgements, so an LCA is not purely objective. Selective LCAs can also be misused to support advertising claims, and the data may depend on assumptions such as how many times a product is used. Overall, LCAs are useful for comparing products as long as they are complete and independent.",
+            "expect": 4
+          },
+          {
+            "answer": "They look at every stage of the life cycle. But they need value judgements.",
+            "expect": 2
+          },
+          {
+            "answer": "They look at every stage of the life cycle, so they give a full picture. However, they need value judgements. Overall they are useful but should be used with care.",
+            "expect": 3
+          },
+          {
+            "answer": "They are good because they help people.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-life-cycle-assessment-q26",
@@ -830,7 +1517,39 @@
       "markScheme": [
         "1 mark: trees can be replanted / regrown as fast as they are used"
       ],
-      "explanation": "Managed forests replace the trees that are cut down."
+      "explanation": "Managed forests replace the trees that are cut down.",
+      "rubric": {
+        "points": [
+          {
+            "text": "trees can be replanted / regrown as fast as they are used",
+            "hint": "What can be done after trees are cut down?",
+            "any": [
+              [
+                "replant*|regrow*|grow back|grows back|grown back|regrown|replaced|re-plant*|plant more|plant new|grow* again|grown again|replenish*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Trees can be replanted and regrown as fast as they are used.",
+        "tests": [
+          {
+            "answer": "Trees can be replanted and regrown as fast as they are used.",
+            "expect": 1
+          },
+          {
+            "answer": "More trees can be grown back",
+            "expect": 1
+          },
+          {
+            "answer": "Wood is natural.",
+            "expect": 0
+          },
+          {
+            "answer": "It will never run out because there are lots of trees.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-life-cycle-assessment-q27",

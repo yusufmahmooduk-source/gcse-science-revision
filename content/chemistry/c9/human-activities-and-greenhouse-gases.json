@@ -543,7 +543,57 @@
         "1 mark: burning fossil fuels (accept named fuel or use, for example driving petrol cars, coal power stations)",
         "1 mark: deforestation"
       ],
-      "explanation": "These are the two activities named in the specification for carbon dioxide."
+      "explanation": "These are the two activities named in the specification for carbon dioxide.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "burning fossil fuels (accept named fuel or use, for example driving petrol cars, coal power stations)",
+            "hint": "Think about how we get energy.",
+            "any": [
+              [
+                "burn*|combust*",
+                "fossil fuel*|fuel*|coal|oil|petrol|diesel|gas"
+              ],
+              [
+                "driv*|car|cars|vehicle*|plane*|fly*|flight*|power station*|aeroplane*"
+              ]
+            ]
+          },
+          {
+            "text": "deforestation",
+            "hint": "Think about what happens to forests.",
+            "any": [
+              [
+                "deforest*"
+              ],
+              [
+                "cut* down|chop* down|burn*|clear*|destroy*|fell*|logging",
+                "tree*|forest*|rainforest*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Burning fossil fuels. Deforestation.",
+        "tests": [
+          {
+            "answer": "Burning fossil fuels. Deforestation.",
+            "expect": 2
+          },
+          {
+            "answer": "Driving petrol cars and cutting down trees",
+            "expect": 2
+          },
+          {
+            "answer": "Burning fossil fuels, breathing",
+            "expect": 1
+          },
+          {
+            "answer": "Breathing, recycling",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-human-activities-and-greenhouse-gases-q17",
@@ -564,7 +614,45 @@
         "1 mark: animal farming (cattle/livestock digestion)",
         "1 mark: decomposition of rubbish in landfill sites (accept rice paddy fields)"
       ],
-      "explanation": "Methane comes from digestion in livestock and from decay without oxygen in landfill and waterlogged rice fields."
+      "explanation": "Methane comes from digestion in livestock and from decay without oxygen in landfill and waterlogged rice fields.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "animal farming (cattle/livestock digestion)",
+            "hint": "Think about farm animals.",
+            "any": [
+              [
+                "cattle|cow*|livestock|sheep|beef|dairy|farm* animal*|animal farm*|rear* animal*|animals"
+              ]
+            ]
+          },
+          {
+            "text": "decomposition of rubbish in landfill sites (accept rice paddy fields)",
+            "hint": "Think about where rubbish goes, or a crop grown in water.",
+            "any": [
+              [
+                "landfill|rubbish|waste|decompos*|rice|paddy|paddies"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Cattle farming. Landfill sites.",
+        "tests": [
+          {
+            "answer": "Cattle farming. Landfill sites.",
+            "expect": 2
+          },
+          {
+            "answer": "Burning fossil fuels, cattle",
+            "expect": 1
+          },
+          {
+            "answer": "Cars and factories",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-human-activities-and-greenhouse-gases-q18",
@@ -580,7 +668,77 @@
         "1 mark: CH₄ + 2O₂ → CO₂ + 2H₂O",
         "1 mark: state symbols (g), (g), (g), (l); accept H₂O(g)"
       ],
-      "explanation": "Methane and oxygen are gases; carbon dioxide is a gas; water is liquid at room temperature (or gas at the flame temperature)."
+      "explanation": "Methane and oxygen are gases; carbon dioxide is a gas; water is liquid at room temperature (or gas at the flame temperature).",
+      "rubric": {
+        "points": [
+          {
+            "text": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+            "hint": "Check the formulae and balance the oxygen and hydrogen.",
+            "any": [
+              {
+                "terms": [
+                  "ch4|ch₄",
+                  "2o2|2o₂|2 o2|2 o₂",
+                  "co2|co₂",
+                  "2h2o|2h₂o|2 h2o|2 h₂o"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "ch4|ch₄",
+                  "2o2|2o₂|2 o2|2 o₂",
+                  "2h2o|2h₂o|2 h2o|2 h₂o",
+                  "co2|co₂"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "state symbols (g), (g), (g), (l); accept H₂O(g)",
+            "hint": "Add the correct state symbol after each substance.",
+            "any": [
+              {
+                "terms": [
+                  "ch4|ch₄",
+                  "g",
+                  "2o2|2o₂|2 o2|2 o₂",
+                  "g",
+                  "co2|co₂",
+                  "g",
+                  "2h2o|2h₂o|2 h2o|2 h₂o",
+                  "l|g"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)",
+        "tests": [
+          {
+            "answer": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)",
+            "expect": 2
+          },
+          {
+            "answer": "CH4(g) + 2O2(g) → CO2(g) + 2H2O(g)",
+            "expect": 2
+          },
+          {
+            "answer": "CH4 + 2O2 → CO2 + 2H2O",
+            "expect": 1
+          },
+          {
+            "answer": "CH4(aq) + 2O2(g) → CO2(g) + 2H2O(l)",
+            "expect": 1
+          },
+          {
+            "answer": "CH4 + O2 → CO2 + H2O",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-human-activities-and-greenhouse-gases-q19",
@@ -600,7 +758,46 @@
         "1 mark: more people need more food / produce more waste",
         "1 mark: so more cattle are farmed (or more rice grown, or more rubbish in landfill), which release methane"
       ],
-      "explanation": "Link population to a source of methane: livestock, rice paddies or landfill."
+      "explanation": "Link population to a source of methane: livestock, rice paddies or landfill.",
+      "rubric": {
+        "points": [
+          {
+            "text": "more people need more food / produce more waste",
+            "hint": "Say what a bigger population needs or produces.",
+            "any": [
+              [
+                "more|increas*|bigger|larger|growing",
+                "food|waste|rubbish|meat"
+              ]
+            ]
+          },
+          {
+            "text": "so more cattle are farmed (or more rice grown, or more rubbish in landfill), which release methane",
+            "hint": "Link this to a source of methane.",
+            "any": [
+              [
+                "more|increas*",
+                "cattle|cow*|livestock|rice|paddy|paddies|landfill|animals|farm animal*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "More people need more food and produce more waste. So more cattle are farmed and more rubbish goes to landfill, and these release methane.",
+        "tests": [
+          {
+            "answer": "More people need more food and produce more waste. So more cattle are farmed and more rubbish goes to landfill, and these release methane.",
+            "expect": 2
+          },
+          {
+            "answer": "More people need more food.",
+            "expect": 1
+          },
+          {
+            "answer": "More people breathe out methane.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-human-activities-and-greenhouse-gases-q20",
@@ -620,7 +817,52 @@
         "1 mark: other scientists/experts check the methods, data and conclusions",
         "1 mark: so errors or bias are more likely to be found, making the evidence more reliable/trustworthy"
       ],
-      "explanation": "Peer review is a quality check; it does not guarantee results are correct but increases confidence."
+      "explanation": "Peer review is a quality check; it does not guarantee results are correct but increases confidence.",
+      "rubric": {
+        "points": [
+          {
+            "text": "other scientists/experts check the methods, data and conclusions",
+            "hint": "Say who checks the work and what they check.",
+            "any": [
+              [
+                "other|independent|different",
+                "scientist*|expert*|researcher*"
+              ],
+              [
+                "check*|review*|evaluat*|scrutin*|examin*|assess*",
+                "method*|data|result*|conclusion*|research|paper*|evidence"
+              ]
+            ]
+          },
+          {
+            "text": "so errors or bias are more likely to be found, making the evidence more reliable/trustworthy",
+            "hint": "Say what the checking achieves.",
+            "any": [
+              [
+                "error*|mistake*|bias*|flaw*|fraud*"
+              ],
+              [
+                "reliab*|trust*|valid*|credib*|accura*|confidence|quality"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Other scientists who are experts check the methods, data and conclusions. So errors or bias are more likely to be found, making the evidence more reliable.",
+        "tests": [
+          {
+            "answer": "Other scientists who are experts check the methods, data and conclusions. So errors or bias are more likely to be found, making the evidence more reliable.",
+            "expect": 2
+          },
+          {
+            "answer": "Other scientists check the data.",
+            "expect": 1
+          },
+          {
+            "answer": "So people believe it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-human-activities-and-greenhouse-gases-q21",
@@ -642,7 +884,82 @@
       "markScheme": [
         "1 mark each for up to three: climate is complex so models are simplified; future human emissions are unknown; natural variation (for example volcanic eruptions, solar changes); effects of clouds or oceans hard to model; past temperature records are limited or indirect"
       ],
-      "explanation": "Describe uncertainties in the evidence base, not reasons why climate change is not happening."
+      "explanation": "Describe uncertainties in the evidence base, not reasons why climate change is not happening.",
+      "rubric": {
+        "firstN": 3,
+        "points": [
+          {
+            "text": "climate is complex so models are simplified",
+            "hint": "Think about how complicated the climate is.",
+            "any": [
+              [
+                "complex|complicated|simplif*|many factors|lots of factors|too many"
+              ]
+            ]
+          },
+          {
+            "text": "future human emissions are unknown",
+            "hint": "Think about what humans will do in the future.",
+            "any": [
+              [
+                "future|how much|what humans|what people",
+                "emission*|carbon dioxide|co2|co₂|pollution|population|fossil|humans|people|polic*"
+              ],
+              [
+                "emission*",
+                "unknown|uncertain|predict*|dont know|not known"
+              ]
+            ]
+          },
+          {
+            "text": "natural variation (for example volcanic eruptions, solar changes)",
+            "hint": "Think about natural causes of change.",
+            "any": [
+              [
+                "natural*|volcan*|solar|sun"
+              ]
+            ]
+          },
+          {
+            "text": "effects of clouds or oceans hard to model",
+            "hint": "Think about parts of the climate system that are hard to model.",
+            "any": [
+              [
+                "cloud*|ocean*|ice sheet*|ice"
+              ]
+            ]
+          },
+          {
+            "text": "past temperature records are limited or indirect",
+            "hint": "Think about the data from the past.",
+            "any": [
+              [
+                "past|historic*|old|ice core*|proxy",
+                "record*|data|measurement*|limited|indirect|inaccura*"
+              ],
+              [
+                "measurement*|data|record*",
+                "error*|limited|inaccura*|few|gap*|missing"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The climate is complex so models are simplified. Future human emissions are unknown. Natural variation, such as volcanic eruptions, cannot be predicted.",
+        "tests": [
+          {
+            "answer": "The climate is complex so models are simplified. Future human emissions are unknown. Natural variation, such as volcanic eruptions, cannot be predicted.",
+            "expect": 3
+          },
+          {
+            "answer": "Natural variation; clouds; the weather",
+            "expect": 2
+          },
+          {
+            "answer": "Climate change is not real",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-human-activities-and-greenhouse-gases-q22",
@@ -663,7 +980,48 @@
         "1 mark: so the public and politicians/decision makers understand the evidence",
         "1 mark: so informed decisions or policies can be made / to counter misleading or biased reports"
       ],
-      "explanation": "Climate decisions are made by governments and individuals, so they need accurate, understandable information."
+      "explanation": "Climate decisions are made by governments and individuals, so they need accurate, understandable information.",
+      "rubric": {
+        "points": [
+          {
+            "text": "so the public and politicians/decision makers understand the evidence",
+            "hint": "Say who needs to understand the results.",
+            "any": [
+              [
+                "public|people|politician*|government*|decision maker*|policy maker*|everyone|leaders",
+                "understand*|know|aware*|learn*"
+              ]
+            ]
+          },
+          {
+            "text": "so informed decisions or policies can be made / to counter misleading or biased reports",
+            "hint": "Say what this understanding allows.",
+            "any": [
+              [
+                "decision*|polic*|laws|choice*|vote*|take action"
+              ],
+              [
+                "mislead*|misinformation|bias*|fake|false|myth*|wrong information"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "So the public and politicians understand the evidence. Then informed decisions and policies can be made, and misleading or biased reports can be countered.",
+        "tests": [
+          {
+            "answer": "So the public and politicians understand the evidence. Then informed decisions and policies can be made, and misleading or biased reports can be countered.",
+            "expect": 2
+          },
+          {
+            "answer": "So the public understand the evidence.",
+            "expect": 1
+          },
+          {
+            "answer": "So they become famous.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-human-activities-and-greenhouse-gases-q23",
@@ -681,7 +1039,48 @@
       "markScheme": [
         "1 mark: the rubbish is buried so there is little or no oxygen, and decomposition without oxygen produces methane"
       ],
-      "explanation": "When waste decays with plenty of oxygen, carbon dioxide is the main product. Buried waste is cut off from air, so methane is produced instead."
+      "explanation": "When waste decays with plenty of oxygen, carbon dioxide is the main product. Buried waste is cut off from air, so methane is produced instead.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the rubbish is buried so there is little or no oxygen, and decomposition without oxygen produces methane",
+            "hint": "Think about what is missing when rubbish is buried.",
+            "any": [
+              [
+                "little|no|not enough|lack*|without|limited|less|hardly any|cannot reach|cant reach",
+                "oxygen|o2|o₂|air"
+              ],
+              [
+                "anaerobic*"
+              ]
+            ],
+            "reject": [
+              [
+                "lots of oxygen|plenty of oxygen|with oxygen"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The rubbish is buried so there is little or no oxygen, and decomposition without oxygen produces methane.",
+        "tests": [
+          {
+            "answer": "The rubbish is buried so there is little or no oxygen, and decomposition without oxygen produces methane.",
+            "expect": 1
+          },
+          {
+            "answer": "Anaerobic decomposition",
+            "expect": 1
+          },
+          {
+            "answer": "Because rubbish contains methane",
+            "expect": 0
+          },
+          {
+            "answer": "There is lots of oxygen",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-human-activities-and-greenhouse-gases-q24",
@@ -724,7 +1123,62 @@
         "1 mark: more fossil fuels burned (more industry, vehicles, power stations, energy use)",
         "1 mark: more deforestation / growing world population"
       ],
-      "explanation": "A steeper gradient means carbon dioxide is being added faster; link this to the growth of human activities that release it."
+      "explanation": "A steeper gradient means carbon dioxide is being added faster; link this to the growth of human activities that release it.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "more fossil fuels burned (more industry, vehicles, power stations, energy use)",
+            "hint": "Say what activity has grown, not just what releases carbon dioxide.",
+            "any": [
+              [
+                "more|increas*|growing|grown|rise*|rising",
+                "fossil fuel*|fuel*|coal|oil|gas|industr*|vehicle*|cars|power station*|energy|electricity|factor*|flight*|plane*"
+              ]
+            ]
+          },
+          {
+            "text": "more deforestation / growing world population",
+            "hint": "Say what else has grown.",
+            "any": [
+              [
+                "more|increas*|growing|faster",
+                "deforest*|tree* cut down|cutting down|forest*"
+              ],
+              [
+                "population",
+                "increas*|grow*|more|bigger|larger|rise*|rising"
+              ],
+              [
+                "more people"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "More fossil fuels are burned in power stations and vehicles. The world population is growing.",
+        "tests": [
+          {
+            "answer": "More fossil fuels are burned in power stations and vehicles. The world population is growing.",
+            "expect": 2
+          },
+          {
+            "answer": "More cars on the roads; more deforestation",
+            "expect": 2
+          },
+          {
+            "answer": "More fossil fuels burned",
+            "expect": 1
+          },
+          {
+            "answer": "Burning fossil fuels, deforestation",
+            "expect": 0
+          },
+          {
+            "answer": "Because of global warming",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-human-activities-and-greenhouse-gases-q26",
@@ -738,7 +1192,112 @@
         "Level 2 (3 to 4 marks): two activities for each gas, with some explanation of how each releases the gas.",
         "Level 1 (1 to 2 marks): one or two activities named with little explanation."
       ],
-      "explanation": "Give two named activities per gas and say how each one produces the gas."
+      "explanation": "Give two named activities per gas and say how each one produces the gas.",
+      "rubric": {
+        "points": [
+          {
+            "text": "carbon dioxide from burning fossil fuels (power stations, vehicles, heating); combustion converts carbon in fuels to CO₂",
+            "hint": "Describe the main source of carbon dioxide.",
+            "any": [
+              [
+                "burn*|combust*",
+                "fossil fuel*|fuel*|coal|oil|petrol|diesel|natural gas"
+              ]
+            ]
+          },
+          {
+            "text": "deforestation: trees burned release CO₂ and fewer trees for photosynthesis",
+            "hint": "Describe how cutting down forests affects carbon dioxide.",
+            "any": [
+              [
+                "deforest*|cut* down|chop* down|clear*|tree*|forest*",
+                "photosynth*|absorb*|fewer|less|burn*|releas*"
+              ]
+            ]
+          },
+          {
+            "text": "methane from animal farming (cattle digestion)",
+            "hint": "Describe a farming source of methane.",
+            "any": [
+              [
+                "cattle|cow*|livestock|animals|sheep",
+                "methane|digest*|burp*|fart*|belch*|farm*"
+              ]
+            ]
+          },
+          {
+            "text": "landfill (decomposition of rubbish without oxygen)",
+            "hint": "Describe what happens to rubbish.",
+            "any": [
+              [
+                "landfill|rubbish|waste",
+                "decompos*|decay*|rot*|break* down|methane|without oxygen|anaerobic*"
+              ]
+            ]
+          },
+          {
+            "text": "rice paddy fields",
+            "hint": "Think about a crop grown in waterlogged fields.",
+            "any": [
+              [
+                "rice|paddy|paddies"
+              ]
+            ]
+          },
+          {
+            "text": "increasing population increases these activities",
+            "hint": "Say why these activities have grown.",
+            "any": [
+              [
+                "population",
+                "increas*|grow*|more|larger|bigger|rise*|rising"
+              ],
+              [
+                "more people"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              2
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Burning fossil fuels in power stations, vehicles and heating converts the carbon in the fuels to carbon dioxide. Deforestation increases carbon dioxide because the trees are burned, releasing carbon dioxide, and there are fewer trees to absorb it for photosynthesis. Methane is released by cattle farming because cattle produce methane when they digest food. Rubbish in landfill decomposes without oxygen and releases methane. Rice paddy fields also release methane. The increasing population means all of these activities increase.",
+        "tests": [
+          {
+            "answer": "Burning fossil fuels in power stations, vehicles and heating converts the carbon in the fuels to carbon dioxide. Deforestation increases carbon dioxide because the trees are burned, releasing carbon dioxide, and there are fewer trees to absorb it for photosynthesis. Methane is released by cattle farming because cattle produce methane when they digest food. Rubbish in landfill decomposes without oxygen and releases methane. Rice paddy fields also release methane. The increasing population means all of these activities increase.",
+            "expect": 4
+          },
+          {
+            "answer": "Burning fossil fuels releases carbon dioxide. Cows produce methane when they digest food, so farming increases methane.",
+            "expect": 2
+          },
+          {
+            "answer": "Cars and factories.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c9-human-activities-and-greenhouse-gases-q27",
@@ -756,7 +1315,176 @@
         "Level 2 (3 to 4 marks): some evaluation of one part of the claim with relevant science, and a conclusion.",
         "Level 1 (1 to 2 marks): simple agreement or disagreement with limited reasons."
       ],
-      "explanation": "Evaluate means consider strengths and weaknesses of the claim, then reach a supported conclusion."
+      "explanation": "Evaluate means consider strengths and weaknesses of the claim, then reach a supported conclusion.",
+      "rubric": {
+        "points": [
+          {
+            "text": "true that CO₂ has changed naturally in the past",
+            "hint": "Say which part of the claim has some truth.",
+            "any": [
+              [
+                "true|correct|agree*|right|accept*|yes",
+                "natural*|past"
+              ]
+            ]
+          },
+          {
+            "text": "but the current rise (about 280 ppm to about 420 ppm, 50%) is rapid",
+            "hint": "Use the data in Figure 1 to compare with natural change.",
+            "any": [
+              [
+                "rapid*|fast*|quick*|steep*|faster|accelerat*",
+                "rise|rising|increas*|recent|now|today|current"
+              ],
+              [
+                "280|315|320|400|410|420|50%|50 %"
+              ]
+            ]
+          },
+          {
+            "text": "matches the timing of increased burning of fossil fuels and deforestation",
+            "hint": "Name the human activities that release carbon dioxide.",
+            "any": [
+              [
+                "burn*|combust*",
+                "fossil fuel*|fuel*|coal|oil|gas"
+              ],
+              [
+                "deforest*"
+              ]
+            ]
+          },
+          {
+            "text": "methane also increased from farming and landfill",
+            "hint": "Mention another greenhouse gas from human activities.",
+            "any": [
+              [
+                "methane",
+                "cattle|cow*|livestock|farm*|landfill|rice"
+              ]
+            ]
+          },
+          {
+            "text": "based on peer-reviewed evidence many scientists believe human activities will increase surface temperatures and cause climate change",
+            "hint": "Refer to what scientists agree and how their evidence is checked.",
+            "any": [
+              [
+                "peer review*|peer-review*|peer reviewed"
+              ],
+              [
+                "scientists|scientific",
+                "agree*|consensus|believe|majority"
+              ]
+            ]
+          },
+          {
+            "text": "models are simplified because the climate is complex, so there are uncertainties",
+            "hint": "Give a fair weakness of climate models.",
+            "any": [
+              [
+                "model*",
+                "simplif*|complex|uncertain*|not perfect|limitation*"
+              ],
+              [
+                "complex|uncertain*"
+              ]
+            ]
+          },
+          {
+            "text": "but models are based on physics and data, and are checked against past measurements; not 'just guesses'",
+            "hint": "Explain why models are more than guesses.",
+            "any": [
+              [
+                "model*",
+                "based on|physics|data|measurement*|tested|checked|evidence|scientific"
+              ]
+            ]
+          },
+          {
+            "text": "website not peer reviewed, may be biased or use only part of the evidence",
+            "hint": "Comment on the source of the claim.",
+            "any": [
+              [
+                "website|claim|source",
+                "bias*|not peer|unreliable|not reliable|not scientific|opinion|not checked|cherry|only part|selective"
+              ]
+            ]
+          },
+          {
+            "text": "conclusion: claim not supported by the weight of peer-reviewed evidence",
+            "hint": "Finish with a justified judgement on the claim.",
+            "any": [
+              [
+                "claim|website|statement",
+                "not supported|unsupported|not justified|wrong|incorrect|not valid|not correct|not true|false|disagree|misleading"
+              ],
+              [
+                "conclusion|overall|on balance"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5,
+              6,
+              9
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              6,
+              9
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              9
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "It is true that carbon dioxide levels have changed naturally in the past. However, Figure 1 shows a rapid rise, to about 420 ppm by 2020, which is much faster than natural changes. This rise matches the timing of increased burning of fossil fuels and deforestation, and methane has also increased because of cattle farming and landfill. Based on peer-reviewed evidence, most scientists agree that human activities are increasing surface temperatures and causing climate change. Climate models are simplified because the climate is complex, so there are uncertainties. But the models are based on physics and data and are checked against past measurements, so they are not just guesses. The website is not peer reviewed and may be biased. Overall, the claim is not supported by the weight of peer-reviewed evidence.",
+        "tests": [
+          {
+            "answer": "It is true that carbon dioxide levels have changed naturally in the past. However, Figure 1 shows a rapid rise, to about 420 ppm by 2020, which is much faster than natural changes. This rise matches the timing of increased burning of fossil fuels and deforestation, and methane has also increased because of cattle farming and landfill. Based on peer-reviewed evidence, most scientists agree that human activities are increasing surface temperatures and causing climate change. Climate models are simplified because the climate is complex, so there are uncertainties. But the models are based on physics and data and are checked against past measurements, so they are not just guesses. The website is not peer reviewed and may be biased. Overall, the claim is not supported by the weight of peer-reviewed evidence.",
+            "expect": 6
+          },
+          {
+            "answer": "The graph shows carbon dioxide rising quickly since 1960 because we burn more fossil fuels. Models are based on data. So the claim is wrong.",
+            "expect": 4
+          },
+          {
+            "answer": "The claim is wrong because we burn fossil fuels.",
+            "expect": 2
+          },
+          {
+            "answer": "I agree with the website.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

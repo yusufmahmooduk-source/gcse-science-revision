@@ -372,7 +372,40 @@
       "markScheme": [
         "1 mark: it increases / more infrared is emitted in a given time"
       ],
-      "explanation": "Hotter objects emit more infrared per second."
+      "explanation": "Hotter objects emit more infrared per second.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It increases / more infrared is emitted in a given time",
+            "hint": "Say which way the rate changes.",
+            "any": [
+              [
+                "increas*|goes up|rises|higher|greater|more|faster"
+              ]
+            ],
+            "reject": [
+              [
+                "decreas*|goes down|falls|lower|less|slower|stays the same"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The rate increases: more infrared is emitted in a given time.",
+        "tests": [
+          {
+            "answer": "It increases.",
+            "expect": 1
+          },
+          {
+            "answer": "It emits less infrared.",
+            "expect": 0
+          },
+          {
+            "answer": "It stays the same.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-infrared-emission-and-absorption-q11",
@@ -392,7 +425,100 @@
         "1 mark: best: matt black",
         "1 mark: worst: shiny silver"
       ],
-      "explanation": "Dark and matt emit more; light and shiny emit less."
+      "explanation": "Dark and matt emit more; light and shiny emit less.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Best: matt black",
+            "hint": "Name the surface that emits most.",
+            "any": [
+              {
+                "terms": [
+                  "best",
+                  "matt|matte|dull",
+                  "black|dark"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "matt|matte|dull",
+                  "black|dark",
+                  "best|most"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "best",
+                  "shiny|silver|white"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "shiny|silver|white",
+                  "best"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Worst: shiny silver",
+            "hint": "Name the surface that emits least.",
+            "any": [
+              {
+                "terms": [
+                  "worst|least|poorest",
+                  "shiny|silver|polished"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "shiny|silver|polished",
+                  "worst|least|poorest"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "worst|least|poorest",
+                  "matt|matte|black|dull"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "matt|matte|black|dull",
+                  "worst|least|poorest"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Best emitter: the matt black surface. Worst emitter: the shiny silver surface.",
+        "tests": [
+          {
+            "answer": "Best: matt black.",
+            "expect": 1
+          },
+          {
+            "answer": "Best is shiny silver. Worst is matt black.",
+            "expect": 0
+          },
+          {
+            "answer": "Best: matt black. Worst: matt white.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p6-infrared-emission-and-absorption-q12",
@@ -410,7 +536,84 @@
         "1 mark: the potato is hotter than its surroundings, so it emits infrared faster than it absorbs it",
         "1 mark: so there is a net transfer of energy away and its temperature falls"
       ],
-      "explanation": "Compare the rates of emission and absorption."
+      "explanation": "Compare the rates of emission and absorption.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The potato is hotter than its surroundings, so it emits infrared faster than it absorbs it",
+            "hint": "Compare its rates of emitting and absorbing.",
+            "any": [
+              {
+                "terms": [
+                  "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing",
+                  "faster|more|greater|quicker|higher",
+                  "than",
+                  "absorb*|absorption|take* in|takes in|gain*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing",
+                  "more|greater",
+                  "absorb*|absorption|take* in|takes in|gain*",
+                  "than",
+                  "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "emit*|emission",
+                  "more|faster|greater",
+                  "absorb*|absorption"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "So there is a net transfer of energy away and its temperature falls",
+            "hint": "Say what happens to the energy overall.",
+            "any": [
+              [
+                "net|overall",
+                "energy|heat|transfer|loss|lose*|lost"
+              ],
+              [
+                "net|overall",
+                "loss|lose*|transfer*"
+              ],
+              [
+                "energy",
+                "transfer*|lost|lose*|loses",
+                "surroundings|air|plate|room|away"
+              ]
+            ],
+            "reject": [
+              [
+                "cold|coldness",
+                "enters|transfer* into|goes into|flows into"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The potato is hotter than its surroundings, so it emits infrared radiation faster than it absorbs it. So there is a net transfer of energy away from the potato and its temperature falls.",
+        "tests": [
+          {
+            "answer": "It emits more infrared than it absorbs.",
+            "expect": 1
+          },
+          {
+            "answer": "The cold goes into the potato.",
+            "expect": 0
+          },
+          {
+            "answer": "It is hot.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-infrared-emission-and-absorption-q13",
@@ -431,7 +634,74 @@
         "1 mark: matt black is the best absorber of infrared",
         "1 mark: so more energy from the Sun is transferred to the water, heating it more"
       ],
-      "explanation": "Good absorbers increase the energy transferred from sunlight."
+      "explanation": "Good absorbers increase the energy transferred from sunlight.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Matt black is the best absorber of infrared",
+            "hint": "Say how good matt black is at absorbing.",
+            "any": [
+              [
+                "black|matt|it|dark",
+                "good|better|best|great|most|more|lot*",
+                "absorb*"
+              ],
+              [
+                "absorb*",
+                "most|more|lot*|all",
+                "infrared|radiation|light|energy"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "black|matt",
+                  "reflect*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "black",
+                  "absorb*",
+                  "less|least"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "So more energy from the Sun is transferred to the water, heating it more",
+            "hint": "Say what happens to the water as a result.",
+            "any": [
+              [
+                "more|greater|faster|most",
+                "energy|heat|infrared|radiation",
+                "water"
+              ],
+              [
+                "water",
+                "hotter|heats up more|heat up more|warmer|heat* faster|heat* up faster|heat* up quicker|heat* more|higher temperature"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Matt black is the best absorber of infrared radiation, so more energy from the Sun is transferred to the water, heating it more.",
+        "tests": [
+          {
+            "answer": "Black is a good absorber of infrared.",
+            "expect": 1
+          },
+          {
+            "answer": "Matt black reflects the heat into the water.",
+            "expect": 0
+          },
+          {
+            "answer": "It looks better.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-infrared-emission-and-absorption-q14",
@@ -450,7 +720,81 @@
         "1 mark: at first it absorbs infrared faster than it emits, so its temperature rises",
         "1 mark: as it gets hotter it emits more, until emission equals absorption and the temperature stays constant"
       ],
-      "explanation": "Emission rises with temperature until the two rates balance."
+      "explanation": "Emission rises with temperature until the two rates balance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "At first it absorbs infrared faster than it emits, so its temperature rises",
+            "hint": "Compare the rates of absorbing and emitting at the start.",
+            "any": [
+              {
+                "terms": [
+                  "absorb*|absorption|take* in|takes in|gain*",
+                  "faster|more|greater|quicker|higher",
+                  "than",
+                  "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "absorb*|absorption|take* in|takes in|gain*",
+                  "more|greater",
+                  "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing",
+                  "than",
+                  "absorb*|absorption|take* in|takes in|gain*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "absorb*|absorption",
+                  "more|faster|greater",
+                  "emit*|emission"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "emit*",
+                  "more|faster|greater",
+                  "than",
+                  "absorb*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "As it gets hotter it emits more, until emission equals absorption and the temperature stays constant",
+            "hint": "Compare the rates when the temperature is steady.",
+            "any": [
+              [
+                "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing",
+                "absorb*|absorption|take* in|takes in|gain*",
+                "same|equal*|balance*|match*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "At first the car absorbs infrared faster than it emits it, so its temperature rises. As it gets hotter it emits more infrared, until the rate of emission equals the rate of absorption, so the temperature stays constant.",
+        "tests": [
+          {
+            "answer": "It absorbs more infrared than it emits so it gets hotter.",
+            "expect": 1
+          },
+          {
+            "answer": "The sun heats it until it is as hot as the sun.",
+            "expect": 0
+          },
+          {
+            "answer": "It gets hot and then stops.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-infrared-emission-and-absorption-q15",
@@ -470,7 +814,88 @@
         "1 mark: so less energy is lost from the blanket's outer surface by radiation",
         "1 mark: the inner shiny surface also reflects infrared emitted by the runner back towards them, keeping them warm"
       ],
-      "explanation": "Shiny surfaces reduce radiation losses in both ways."
+      "explanation": "Shiny surfaces reduce radiation losses in both ways.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Shiny surfaces are poor emitters of infrared",
+            "hint": "Say how well shiny surfaces emit.",
+            "any": [
+              [
+                "shiny|silver|it|blanket",
+                "poor|bad|worst|weak",
+                "emitter*|emit*"
+              ],
+              {
+                "terms": [
+                  "shiny|silver|blanket|it",
+                  "emit*",
+                  "less|little|less infrared|less radiation"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "shiny|silver|blanket|it",
+                  "not",
+                  "emit*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "shiny|silver",
+                "good|better|best",
+                "emit*"
+              ]
+            ]
+          },
+          {
+            "text": "So less energy is lost from the blanket's outer surface by radiation",
+            "hint": "Say what this means for the energy lost.",
+            "any": [
+              [
+                "less|reduc*|little|minimi*|prevent*|stop*",
+                "energy|heat",
+                "lost|loss|lose*|transfer*|escape*"
+              ],
+              {
+                "terms": [
+                  "reduc*|less|minimi*",
+                  "radiat*|emission|emit*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "The inner shiny surface also reflects infrared emitted by the runner back towards them, keeping them warm",
+            "hint": "Say what the inside of the blanket does to the runner's radiation.",
+            "any": [
+              [
+                "reflect*",
+                "back|body|runner|them|towards"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Shiny surfaces are poor emitters of infrared, so less energy is lost from the outer surface of the blanket by radiation. The shiny inner surface also reflects infrared emitted by the runner back towards their body, which keeps them warm.",
+        "tests": [
+          {
+            "answer": "Shiny surfaces reflect infrared back to the runner's body.",
+            "expect": 1
+          },
+          {
+            "answer": "To keep them warm.",
+            "expect": 0
+          },
+          {
+            "answer": "Shiny surfaces are good emitters so they keep the runner warm.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-infrared-emission-and-absorption-q16",
@@ -488,7 +913,80 @@
         "1 mark: all objects emit infrared whatever their temperature",
         "1 mark: it absorbs infrared at the same rate as it emits it, so its temperature stays constant"
       ],
-      "explanation": "Constant temperature means balanced rates, not zero emission."
+      "explanation": "Constant temperature means balanced rates, not zero emission.",
+      "rubric": {
+        "points": [
+          {
+            "text": "All objects emit infrared whatever their temperature",
+            "hint": "Say which objects emit infrared.",
+            "any": [
+              [
+                "all|every|any",
+                "object*|bod*|thing*",
+                "emit*|radiat*|give* out"
+              ],
+              [
+                "emit*",
+                "infrared|radiation",
+                "all|any|whatever|every|always",
+                "temperature*|time*"
+              ]
+            ]
+          },
+          {
+            "text": "It absorbs infrared at the same rate as it emits it, so its temperature stays constant",
+            "hint": "Compare the rates of emitting and absorbing.",
+            "any": [
+              [
+                "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing",
+                "absorb*|absorption|take* in|takes in|gain*",
+                "same|equal*|balance*|match*"
+              ],
+              [
+                "absorb*|absorption|take* in|takes in|gain*",
+                "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing",
+                "same rate|equal rate*|balance*|equal|same"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing",
+                  "faster|more|greater|quicker|higher",
+                  "than",
+                  "absorb*|absorption|take* in|takes in|gain*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing",
+                  "more|greater",
+                  "absorb*|absorption|take* in|takes in|gain*",
+                  "than",
+                  "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "All objects emit infrared radiation whatever their temperature. The object absorbs infrared at the same rate as it emits it, so its temperature stays constant.",
+        "tests": [
+          {
+            "answer": "All objects emit infrared.",
+            "expect": 1
+          },
+          {
+            "answer": "It is too cold to emit anything.",
+            "expect": 0
+          },
+          {
+            "answer": "The student is right.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-infrared-emission-and-absorption-q17",
@@ -504,7 +1002,44 @@
       "markScheme": [
         "1 mark: thermal imaging camera / infrared camera"
       ],
-      "explanation": "Infrared cameras show warmer objects as brighter."
+      "explanation": "Infrared cameras show warmer objects as brighter.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Thermal imaging camera / infrared camera",
+            "hint": "Name the type of camera.",
+            "any": [
+              [
+                "thermal|infrared|ir|heat",
+                "camera*|imag*|imager|scope|goggles"
+              ],
+              [
+                "night vision"
+              ]
+            ],
+            "reject": [
+              [
+                "x-ray|xray|microwave"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A thermal imaging camera (infrared camera).",
+        "tests": [
+          {
+            "answer": "Thermal imaging camera",
+            "expect": 1
+          },
+          {
+            "answer": "An X-ray machine",
+            "expect": 0
+          },
+          {
+            "answer": "A camera",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-infrared-emission-and-absorption-q18",
@@ -524,7 +1059,175 @@
         "Level 2 (3 to 4 marks): clear description of both temperature and surface effects.",
         "Level 1 (1 to 2 marks): one factor described simply."
       ],
-      "explanation": "Both the temperature and the surface affect the rate of emission."
+      "explanation": "Both the temperature and the surface affect the rate of emission.",
+      "rubric": {
+        "points": [
+          {
+            "text": "All objects emit infrared whatever their temperature",
+            "hint": "Say which objects emit infrared.",
+            "any": [
+              [
+                "all|every|any",
+                "object*|bod*|thing*",
+                "emit*|radiat*|give* out"
+              ]
+            ]
+          },
+          {
+            "text": "The hotter the object, the more infrared it emits in a given time",
+            "hint": "Link temperature to the rate of emission.",
+            "any": [
+              [
+                "hotter|higher temperature|temperature increas*|temperature rise*|warmer",
+                "more|faster|increas*|greater",
+                "emit*|emission|infrared|radiat*"
+              ]
+            ],
+            "reject": [
+              [
+                "hotter|higher temperature",
+                "less|fewer",
+                "emit*|infrared"
+              ]
+            ]
+          },
+          {
+            "text": "Matt black surfaces emit the most infrared",
+            "hint": "Name the best emitting surface.",
+            "any": [
+              [
+                "black|dark",
+                "emit*|emitter*",
+                "most|more|best|good|better"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "shiny|silver|white",
+                  "best|most",
+                  "emit*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Shiny silver / light shiny surfaces emit the least",
+            "hint": "Name the worst emitting surface.",
+            "any": [
+              [
+                "shiny|silver|white|light|polished",
+                "emit*|emitter*",
+                "least|less|worst|poor|bad"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "shiny|silver",
+                  "emit*",
+                  "most|best"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Dark surfaces emit more than light; matt more than shiny",
+            "hint": "Compare matt with shiny, or dark with light.",
+            "any": [
+              {
+                "terms": [
+                  "matt|matte|dull",
+                  "more|better",
+                  "than",
+                  "shiny|glossy"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "dark|black",
+                  "more|better",
+                  "than",
+                  "light|white|silver"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "shiny|glossy",
+                  "less",
+                  "than",
+                  "matt|matte|dull"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "light|white|silver",
+                  "less",
+                  "than",
+                  "dark|black"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Good emitters are also good absorbers",
+            "hint": "Link emitting to absorbing.",
+            "any": [
+              [
+                "good|best|better",
+                "emitter*|emit*",
+                "good|best|better|also",
+                "absorber*|absorb*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "All objects emit infrared radiation whatever their temperature. The hotter the object, the more infrared it emits in a given time. Matt black surfaces emit the most infrared, and shiny silver surfaces emit the least. Dark surfaces emit more than light ones, and matt surfaces emit more than shiny ones. Good emitters are also good absorbers, so a black surface also absorbs infrared well.",
+        "tests": [
+          {
+            "answer": "Hotter objects emit more infrared.",
+            "expect": 1
+          },
+          {
+            "answer": "The hotter the object, the more infrared it emits. Matt black surfaces emit the most and shiny silver surfaces emit the least, so surface matters.",
+            "expect": 3
+          },
+          {
+            "answer": "Black objects are hot.",
+            "expect": 0
+          },
+          {
+            "answer": "Shiny silver surfaces emit the most infrared.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-infrared-emission-and-absorption-q19",
@@ -546,7 +1249,210 @@
         "Level 2 (3 to 4 marks): correct surface for both or one with good explanation; some reference to temperature.",
         "Level 1 (1 to 2 marks): simple statements about surfaces or temperature."
       ],
-      "explanation": "Choose poor emitters to keep things hot and good emitters to transfer energy away quickly."
+      "explanation": "Choose poor emitters to keep things hot and good emitters to transfer energy away quickly.",
+      "rubric": {
+        "points": [
+          {
+            "text": "All objects emit and absorb infrared; hotter objects emit more in a given time",
+            "hint": "Link temperature to the rate of emission.",
+            "any": [
+              [
+                "hotter|higher temperature|temperature increas*|warmer",
+                "more|faster|increas*|greater",
+                "emit*|emission|infrared|radiat*"
+              ],
+              [
+                "all|every",
+                "object*|bod*",
+                "emit*"
+              ]
+            ]
+          },
+          {
+            "text": "Hot water tank is hotter than the room so it emits more than it absorbs and cools",
+            "hint": "Compare the tank's emission and absorption.",
+            "any": [
+              {
+                "terms": [
+                  "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing",
+                  "faster|more|greater|quicker|higher",
+                  "than",
+                  "absorb*|absorption|take* in|takes in|gain*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing",
+                  "more|greater",
+                  "absorb*|absorption|take* in|takes in|gain*",
+                  "than",
+                  "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "emit*|emission",
+                  "more|faster|greater",
+                  "absorb*|absorption"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Tank should have a shiny / light surface: poor emitter, so less energy lost by radiation",
+            "hint": "Choose a surface for the tank and explain it.",
+            "any": [
+              [
+                "tank",
+                "shiny|silver|white|light|polished|reflective"
+              ],
+              [
+                "shiny|silver|white|light|polished",
+                "poor|bad|worst|less|least",
+                "emit*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "tank",
+                  "matt|black|dark"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Radiator should be matt black / dark: good emitter, so more infrared emitted per second to warm the room",
+            "hint": "Choose a surface for the radiator and explain it.",
+            "any": [
+              [
+                "radiator",
+                "matt|black|dark"
+              ],
+              [
+                "matt|black|dark",
+                "good|better|best|more|most",
+                "emit*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "radiator",
+                  "shiny|silver|white|polished"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "The hotter the radiator, the more infrared it emits",
+            "hint": "Say how the radiator's temperature affects its emission.",
+            "any": [
+              [
+                "radiator",
+                "hotter|higher temperature|temperature",
+                "more|faster|greater|increas*",
+                "emit*|infrared|radiat*"
+              ]
+            ]
+          },
+          {
+            "text": "As the tank cools, it emits less, so cooling slows",
+            "hint": "Say how cooling changes as the tank's temperature falls.",
+            "any": [
+              [
+                "cool*|colder|temperature fall*|temperature drop*|temperature decreas*",
+                "emit*|emission|radiat*",
+                "less|slower|decreas*|fewer"
+              ],
+              [
+                "cooling|cools",
+                "slow*"
+              ]
+            ]
+          },
+          {
+            "text": "Objects reach constant temperature when absorption and emission rates are equal",
+            "hint": "Use the idea of balanced rates.",
+            "any": [
+              [
+                "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing",
+                "absorb*|absorption|take* in|takes in|gain*",
+                "same|equal*|balance*|match*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              4
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 3,
+            "requires": [
+              3,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "All objects emit and absorb infrared, and hotter objects emit more infrared in a given time. The hot water tank is hotter than the room, so it emits more infrared than it absorbs and it cools. The tank should have a shiny, light surface because this is a poor emitter, so less energy is lost by radiation. The radiator should be matt black because this is a good emitter, so more infrared is emitted per second to warm the room. The hotter the radiator, the more infrared it emits. As the tank cools it emits less, so its cooling slows down. Objects reach a constant temperature when the rates of absorption and emission are equal.",
+        "tests": [
+          {
+            "answer": "The tank should be shiny because shiny surfaces are poor emitters. The radiator should be matt black because black is a good emitter.",
+            "expect": 3
+          },
+          {
+            "answer": "The tank should be black to keep it hot.",
+            "expect": 0
+          },
+          {
+            "answer": "The radiator should be black. The tank should be silver.",
+            "expect": 3
+          },
+          {
+            "answer": "The tank should be shiny because shiny surfaces are poor emitters. The radiator should be matt black because black is a good emitter. Hotter objects emit more infrared, so the hotter the radiator the more infrared it emits.",
+            "expect": 5
+          }
+        ]
+      }
     },
     {
       "id": "p6-infrared-emission-and-absorption-q20",
@@ -673,7 +1579,53 @@
       "markScheme": [
         "1 mark: a surface that absorbs most of the infrared radiation falling on it (reflects little)"
       ],
-      "explanation": "Matt black surfaces are good absorbers."
+      "explanation": "Matt black surfaces are good absorbers.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A surface that absorbs most of the infrared radiation falling on it (reflects little)",
+            "hint": "Say how much of the infrared hitting it is absorbed.",
+            "any": [
+              [
+                "absorb*|take* in|takes in",
+                "most|lot*|large|high|majority|all|much|nearly all"
+              ],
+              [
+                "reflect*",
+                "little|few|very little|hardly"
+              ],
+              [
+                "reflect*|transmit*",
+                "not|no|none"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "reflect*",
+                  "most|lot*|all"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "A surface that absorbs most of the infrared radiation falling on it and reflects very little.",
+        "tests": [
+          {
+            "answer": "It absorbs most of the infrared that hits it.",
+            "expect": 1
+          },
+          {
+            "answer": "It is black.",
+            "expect": 0
+          },
+          {
+            "answer": "It reflects most of the infrared.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-infrared-emission-and-absorption-q26",
@@ -707,7 +1659,80 @@
         "1 mark: the cup on the cold day cools faster",
         "1 mark: it absorbs less infrared from the colder surroundings, so the difference between emission and absorption (net loss) is greater"
       ],
-      "explanation": "Both cups emit at the same rate at 80 °C; what differs is how much they absorb."
+      "explanation": "Both cups emit at the same rate at 80 °C; what differs is how much they absorb.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The cup on the cold day cools faster",
+            "hint": "Choose the cup.",
+            "any": [
+              [
+                "cold day|colder day|5|cold one|cold weather|colder",
+                "cool* faster|cool* quicker|cool* more quickly|faster|quicker|more quickly"
+              ]
+            ],
+            "reject": [
+              [
+                "warm day|warmer day|25",
+                "cool* faster|cool* quicker|cools more quickly|cool* more quickly"
+              ]
+            ]
+          },
+          {
+            "text": "It absorbs less infrared from the colder surroundings, so the difference between emission and absorption (net loss) is greater",
+            "hint": "Compare how much infrared each cup absorbs from its surroundings.",
+            "any": [
+              [
+                "absorb*",
+                "less|fewer|lower|slower",
+                "surroundings|air|environment|cold|colder|it"
+              ],
+              [
+                "difference|net",
+                "greater|bigger|larger|more"
+              ],
+              [
+                "absorb*",
+                "more",
+                "warm|warmer"
+              ]
+            ],
+            "reject": [
+              [
+                "absorb*",
+                "more",
+                "cold day|colder day|cold surroundings|colder surroundings|colder air"
+              ],
+              {
+                "terms": [
+                  "warm day|warmer day|25",
+                  "cool* faster|cool* quicker|cool* more quickly|faster|quicker"
+                ],
+                "ordered": true
+              },
+              [
+                "cold|coldness",
+                "enters|transfer* into|goes into|flows into"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The cup on the cold day cools faster. Both cups emit infrared at the same rate at 80 °C, but the cup on the cold day absorbs less infrared from the colder surroundings, so the difference between emission and absorption (the net loss) is greater.",
+        "tests": [
+          {
+            "answer": "The cup on the cold day cools faster.",
+            "expect": 1
+          },
+          {
+            "answer": "The cup on the warm day cools faster because it absorbs more.",
+            "expect": 0
+          },
+          {
+            "answer": "The one on the cold day cools faster because cold goes into the tea.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p6-infrared-emission-and-absorption-q27",
@@ -730,7 +1755,140 @@
         "Level 2 (3 to 4 marks): full explanation linking temperature to emission rate and the balance with absorption.",
         "Level 1 (1 to 2 marks): states it emits infrared and cools, with little explanation."
       ],
-      "explanation": "Rate of cooling depends on the gap between emission and absorption, which shrinks as the object cools."
+      "explanation": "Rate of cooling depends on the gap between emission and absorption, which shrinks as the object cools.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The object emits and absorbs infrared at all times",
+            "hint": "Say what the object is doing all the time.",
+            "any": [
+              [
+                "emit*|emission",
+                "absorb*|absorption",
+                "all times|always|all the time|whole time|throughout|continuous*|both"
+              ]
+            ]
+          },
+          {
+            "text": "At first it is much hotter than the room, so it emits much more infrared than it absorbs: rapid net loss",
+            "hint": "Compare emission and absorption at the start.",
+            "any": [
+              {
+                "terms": [
+                  "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing",
+                  "faster|more|greater|quicker|higher",
+                  "than",
+                  "absorb*|absorption|take* in|takes in|gain*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing",
+                  "more|greater",
+                  "absorb*|absorption|take* in|takes in|gain*",
+                  "than",
+                  "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "emit*|emission",
+                  "more|faster|greater",
+                  "absorb*|absorption"
+                ],
+                "ordered": true
+              },
+              [
+                "hotter|much hotter",
+                "room|surroundings",
+                "net|large|big|rapid*|quick*|fast"
+              ]
+            ]
+          },
+          {
+            "text": "As it cools it emits less infrared in a given time",
+            "hint": "Say how its emission changes as it cools.",
+            "any": [
+              [
+                "cool*|colder|temperature fall*|temperature drop*|temperature decreas*|lower temperature",
+                "emit*|emission|radiat*",
+                "less|slower|decreas*|fewer|lower"
+              ]
+            ]
+          },
+          {
+            "text": "So the difference between emission and absorption gets smaller and cooling slows",
+            "hint": "Say what happens to the gap between emitting and absorbing.",
+            "any": [
+              [
+                "difference|gap|net",
+                "smaller|less|decreas*|reduc*"
+              ]
+            ]
+          },
+          {
+            "text": "At room temperature it emits and absorbs at the same rate",
+            "hint": "Compare the rates at room temperature.",
+            "any": [
+              [
+                "emit*|emission|radiat*|give* out|gives off|lose*|loses|losing",
+                "absorb*|absorption|take* in|takes in|gain*",
+                "same|equal*|balance*|match*"
+              ]
+            ]
+          },
+          {
+            "text": "So its temperature stays constant",
+            "hint": "Say what happens to the temperature at the end.",
+            "any": [
+              [
+                "temperature",
+                "constant|steady|stays the same|stops changing|doesnt change|does not change|stops falling|stops decreasing"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The object emits and absorbs infrared at all times. At first it is much hotter than the room, so it emits much more infrared than it absorbs, giving a rapid net loss of energy. As it cools it emits less infrared in a given time, so the difference between emission and absorption gets smaller and the cooling slows. At room temperature it emits and absorbs infrared at the same rate, so its temperature stays constant.",
+        "tests": [
+          {
+            "answer": "It emits infrared and cools down.",
+            "expect": 0
+          },
+          {
+            "answer": "At first it emits more infrared than it absorbs. As it cools it emits less infrared, so it cools more slowly.",
+            "expect": 2
+          },
+          {
+            "answer": "At first it emits much more infrared than it absorbs, so it cools quickly. As it cools it emits less infrared so the difference gets smaller. At room temperature it emits and absorbs at the same rate.",
+            "expect": 4
+          }
+        ]
+      }
     }
   ]
 }
