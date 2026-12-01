@@ -519,7 +519,40 @@
       "markScheme": [
         "1 mark: it decreases"
       ],
-      "explanation": "Large hydrocarbons are harder to ignite than small ones."
+      "explanation": "Large hydrocarbons are harder to ignite than small ones.",
+      "rubric": {
+        "points": [
+          {
+            "text": "it decreases",
+            "hint": "Say which way flammability changes.",
+            "any": [
+              [
+                "decreas*|less flammable|lower flammab*|goes down|reduc*|falls|harder to ignite|less easily"
+              ]
+            ],
+            "reject": [
+              [
+                "more flammable|flammability increases|becomes more flammable|flammability goes up"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Flammability decreases as the size of the molecules increases.",
+        "tests": [
+          {
+            "answer": "It decreases.",
+            "expect": 1
+          },
+          {
+            "answer": "They become more flammable.",
+            "expect": 0
+          },
+          {
+            "answer": "It changes.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-properties-of-hydrocarbons-q16",
@@ -535,7 +568,78 @@
         "1 mark: methane + oxygen on the left",
         "1 mark: carbon dioxide + water on the right"
       ],
-      "explanation": "Methane + oxygen → carbon dioxide + water. Oxygen is a reactant, which is often forgotten."
+      "explanation": "Methane + oxygen → carbon dioxide + water. Oxygen is a reactant, which is often forgotten.",
+      "rubric": {
+        "points": [
+          {
+            "text": "methane + oxygen on the left",
+            "hint": "Write both reactants.",
+            "any": [
+              {
+                "terms": [
+                  "methane",
+                  "oxygen",
+                  "carbon dioxide|water"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "carbon dioxide + water on the right",
+            "hint": "Write both products of complete combustion.",
+            "any": [
+              {
+                "terms": [
+                  "methane|oxygen",
+                  "carbon dioxide",
+                  "water"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "methane|oxygen",
+                  "water",
+                  "carbon dioxide"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "carbon monoxide"
+              ],
+              {
+                "terms": [
+                  "carbon dioxide|water",
+                  "oxygen"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "methane + oxygen → carbon dioxide + water",
+        "tests": [
+          {
+            "answer": "methane + oxygen → carbon dioxide + water",
+            "expect": 2
+          },
+          {
+            "answer": "methane → carbon dioxide + water",
+            "expect": 1
+          },
+          {
+            "answer": "methane + oxygen → carbon monoxide + water",
+            "expect": 1
+          },
+          {
+            "answer": "methane burns to make energy",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-properties-of-hydrocarbons-q17",
@@ -568,7 +672,60 @@
         "1 mark: propane: gas",
         "1 mark: hexane: liquid"
       ],
-      "explanation": "20 °C is above propane's boiling point, so it is a gas. It is below hexane's boiling point, so hexane is a liquid."
+      "explanation": "20 °C is above propane's boiling point, so it is a gas. It is below hexane's boiling point, so hexane is a liquid.",
+      "rubric": {
+        "points": [
+          {
+            "text": "propane: gas",
+            "hint": "Compare 20 °C with the boiling point of propane.",
+            "any": [
+              [
+                "propane",
+                "gas*"
+              ]
+            ],
+            "reject": [
+              [
+                "propane is a liquid|propane liquid|propane is liquid|propane is a solid"
+              ]
+            ]
+          },
+          {
+            "text": "hexane: liquid",
+            "hint": "Compare 20 °C with the boiling point of hexane.",
+            "any": [
+              [
+                "hexane",
+                "liquid"
+              ]
+            ],
+            "reject": [
+              [
+                "hexane is a gas|hexane gas|hexane is gas|hexane is a solid"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Propane is a gas and hexane is a liquid.",
+        "tests": [
+          {
+            "answer": "Propane is a gas and hexane is a liquid.",
+            "expect": 2
+          },
+          {
+            "answer": "Propane: gas. Hexane: gas.",
+            "expect": 1
+          },
+          {
+            "answer": "They are both solids.",
+            "expect": 0
+          },
+          {
+            "answer": "Propane is a liquid and hexane is a gas.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-properties-of-hydrocarbons-q18",
@@ -584,7 +741,59 @@
         "1 mark: correct formulae CO₂ and H₂O",
         "1 mark: balanced CH₄ + 2O₂ → CO₂ + 2H₂O"
       ],
-      "explanation": "1 C gives 1 CO₂; 4 H gives 2 H₂O; total 4 O atoms on the right, so 2O₂."
+      "explanation": "1 C gives 1 CO₂; 4 H gives 2 H₂O; total 4 O atoms on the right, so 2O₂.",
+      "rubric": {
+        "points": [
+          {
+            "text": "correct formulae CO₂ and H₂O",
+            "hint": "Write the formulae of both products.",
+            "any": [
+              [
+                "co₂|co2",
+                "h₂o|h2o|2h₂o|2h2o|2 h₂o|2 h2o"
+              ],
+              [
+                "co₂|co2",
+                "2h₂o|2h2o|2 h₂o|2 h2o"
+              ]
+            ]
+          },
+          {
+            "text": "balanced CH₄ + 2O₂ → CO₂ + 2H₂O",
+            "hint": "Balance the oxygen atoms and the hydrogen atoms.",
+            "any": [
+              {
+                "terms": [
+                  "ch₄|ch4",
+                  "2o₂|2o2|2 o₂|2 o2",
+                  "co₂|co2",
+                  "2h₂o|2h2o|2 h₂o|2 h2o"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+        "tests": [
+          {
+            "answer": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+            "expect": 2
+          },
+          {
+            "answer": "CH4 + 2O2 -> CO2 + 2H2O",
+            "expect": 2
+          },
+          {
+            "answer": "CH₄ + O₂ → CO₂ + H₂O",
+            "expect": 1
+          },
+          {
+            "answer": "CH₄ + O₂ → C + H₂",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-properties-of-hydrocarbons-q19",
@@ -604,7 +813,66 @@
         "1 mark: petrol is more flammable / ignites more easily",
         "1 mark: petrol is less viscous / flows more easily (or vaporises more easily)"
       ],
-      "explanation": "Short-chain hydrocarbons ignite and flow easily; long chains are thick and hard to ignite."
+      "explanation": "Short-chain hydrocarbons ignite and flow easily; long chains are thick and hard to ignite.",
+      "rubric": {
+        "points": [
+          {
+            "text": "petrol is more flammable / ignites more easily",
+            "hint": "Compare how easily the two fuels catch fire.",
+            "any": [
+              [
+                "more flammable|ignit* more easily|ignit* easily|easier to ignite|easier to light|light* easily|light* more easily|burns easily|burns more easily|catch* fire easily|catch* fire more easily"
+              ],
+              [
+                "30",
+                "less flammable|harder to ignite|hard to ignite|harder to light"
+              ]
+            ],
+            "reject": [
+              [
+                "petrol is less flammable|petrol is harder to ignite"
+              ]
+            ]
+          },
+          {
+            "text": "petrol is less viscous / flows more easily (or vaporises more easily)",
+            "hint": "Compare how easily the two fuels flow or vaporise.",
+            "any": [
+              [
+                "less viscous|lower viscosity|flows more easily|flows easily|flow more easily|flow easily|runnier|more runny|less thick|vapori* more easily|vapori* easily|evaporat* more easily|evaporat* easily|lower boiling point*"
+              ],
+              [
+                "30",
+                "more viscous|higher viscosity|thick*|higher boiling point*"
+              ]
+            ],
+            "reject": [
+              [
+                "petrol is more viscous|petrol is thicker"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Petrol has smaller molecules, so it is more flammable and ignites more easily. It is also less viscous, so it flows more easily through the fuel system and vaporises more easily.",
+        "tests": [
+          {
+            "answer": "Petrol is more flammable and less viscous so it flows more easily.",
+            "expect": 2
+          },
+          {
+            "answer": "Petrol ignites more easily.",
+            "expect": 1
+          },
+          {
+            "answer": "Petrol is cheaper.",
+            "expect": 0
+          },
+          {
+            "answer": "Petrol is less flammable but flows more easily.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c7-properties-of-hydrocarbons-q20",
@@ -621,7 +889,68 @@
         "1 mark: correct products CO₂ and H₂O with 4CO₂ and 5H₂O per butane",
         "1 mark: 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O (accept 6½O₂ for one butane)"
       ],
-      "explanation": "13 O atoms are needed per butane, which is 6½ O₂, so the whole equation is doubled."
+      "explanation": "13 O atoms are needed per butane, which is 6½ O₂, so the whole equation is doubled.",
+      "rubric": {
+        "points": [
+          {
+            "text": "correct products CO₂ and H₂O with 4CO₂ and 5H₂O per butane",
+            "hint": "Work out how many CO₂ and H₂O are made from one butane molecule.",
+            "any": [
+              [
+                "4co₂|4co2|4 co₂|4 co2",
+                "5h₂o|5h2o|5 h₂o|5 h2o"
+              ],
+              [
+                "8co₂|8co2|8 co₂|8 co2",
+                "10h₂o|10h2o|10 h₂o|10 h2o"
+              ]
+            ]
+          },
+          {
+            "text": "2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O (accept 6½O₂ for one butane)",
+            "hint": "Balance the oxygen; you may need to double the whole equation.",
+            "any": [
+              {
+                "terms": [
+                  "2c₄h₁₀|2c4h10|2 c₄h₁₀|2 c4h10",
+                  "13o₂|13o2|13 o₂|13 o2",
+                  "8co₂|8co2|8 co₂|8 co2",
+                  "10h₂o|10h2o|10 h₂o|10 h2o"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "c₄h₁₀|c4h10",
+                  "6 half o₂|6 half o2|6.5o₂|6.5o2|6.5 o₂|6.5 o2",
+                  "4co₂|4co2|4 co₂|4 co2",
+                  "5h₂o|5h2o|5 h₂o|5 h2o"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O",
+        "tests": [
+          {
+            "answer": "2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O",
+            "expect": 2
+          },
+          {
+            "answer": "C4H10 + 6.5O2 -> 4CO2 + 5H2O",
+            "expect": 2
+          },
+          {
+            "answer": "C₄H₁₀ + 6O₂ → 4CO₂ + 5H₂O",
+            "expect": 1
+          },
+          {
+            "answer": "C₄H₁₀ + O₂ → CO₂ + H₂O",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-properties-of-hydrocarbons-q21",
@@ -643,7 +972,72 @@
         "1 mark: more energy is needed to overcome these forces",
         "1 mark: covalent bonds within the molecules are not broken when boiling"
       ],
-      "explanation": "Boiling separates molecules from each other. Larger molecules attract each other more strongly, so more energy (a higher temperature) is needed."
+      "explanation": "Boiling separates molecules from each other. Larger molecules attract each other more strongly, so more energy (a higher temperature) is needed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "longer chains have stronger intermolecular forces (forces between molecules)",
+            "hint": "Compare the forces between the molecules.",
+            "any": [
+              [
+                "stronger|greater|more|bigger|larger",
+                "intermolecular force*|forces between molecules|forces between the molecules|forces of attraction between molecules|attraction between molecules|intermolecular attraction*|attractive forces"
+              ]
+            ],
+            "reject": [
+              [
+                "stronger covalent bond*|covalent bonds are stronger|more covalent bonds to break"
+              ]
+            ]
+          },
+          {
+            "text": "more energy is needed to overcome these forces",
+            "hint": "Say what is needed to overcome the forces.",
+            "any": [
+              [
+                "more|greater|larger",
+                "energy|heat"
+              ]
+            ],
+            "reject": [
+              [
+                "break*|broken",
+                "covalent bond*"
+              ]
+            ]
+          },
+          {
+            "text": "covalent bonds within the molecules are not broken when boiling",
+            "hint": "Say what does not happen to the bonds inside the molecules.",
+            "any": [
+              [
+                "not|arent|isnt|nt|no|never",
+                "covalent bond*|bonds within|bonds in the molecule*|bonds inside",
+                "broken|break*|overcome"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Longer chains have stronger intermolecular forces between the molecules. So more energy is needed to overcome these forces when the hydrocarbon boils. The covalent bonds within the molecules are not broken when boiling.",
+        "tests": [
+          {
+            "answer": "Longer molecules have stronger forces between molecules, so more energy is needed to overcome them. The covalent bonds are not broken.",
+            "expect": 3
+          },
+          {
+            "answer": "There are stronger intermolecular forces.",
+            "expect": 1
+          },
+          {
+            "answer": "They are bigger so they need more energy to break the covalent bonds.",
+            "expect": 0
+          },
+          {
+            "answer": "They are heavier.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-properties-of-hydrocarbons-q22",
@@ -676,7 +1070,54 @@
         "1 mark: C₆H₁₂ (6 C from 6CO₂; 12 H from 6H₂O)",
         "1 mark: not an alkane, since an alkane with 6 C would be C₆H₁₄"
       ],
-      "explanation": "Each CO₂ contains 1 C atom and each H₂O contains 2 H atoms, so the fuel is C₆H₁₂. It does not fit CₙH₂ₙ₊₂."
+      "explanation": "Each CO₂ contains 1 C atom and each H₂O contains 2 H atoms, so the fuel is C₆H₁₂. It does not fit CₙH₂ₙ₊₂.",
+      "rubric": {
+        "points": [
+          {
+            "text": "C₆H₁₂ (6 C from 6CO₂; 12 H from 6H₂O)",
+            "hint": "Count the carbon atoms in the CO₂ and the hydrogen atoms in the H₂O.",
+            "any": [
+              [
+                "c₆h₁₂|c6h12"
+              ]
+            ]
+          },
+          {
+            "text": "not an alkane, since an alkane with 6 C would be C₆H₁₄",
+            "hint": "Compare with the alkane that has the same number of carbon atoms.",
+            "any": [
+              [
+                "c₆h₁₄|c6h14|14 hydrogen*|14 h"
+              ],
+              [
+                "not|doesnt|dont|isnt",
+                "fit*|follow*|match*|obey*",
+                "c h₂ ₂|cnh2n+2|cnh2n 2|cnh 2n+2|cnh 2n 2|c nh2n+2|2n+2|2n + 2|2n 2|general formula"
+              ]
+            ],
+            "reject": [
+              [
+                "it is an alkane|its an alkane|yes"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The formula is C₆H₁₂. It is not an alkane, because an alkane with 6 carbon atoms would be C₆H₁₄ (it does not fit CₙH₂ₙ₊₂).",
+        "tests": [
+          {
+            "answer": "C₆H₁₂. It is not an alkane because an alkane with 6 carbons would be C₆H₁₄.",
+            "expect": 2
+          },
+          {
+            "answer": "C6H12. It is not an alkane.",
+            "expect": 1
+          },
+          {
+            "answer": "CH₂. Yes it is an alkane.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-properties-of-hydrocarbons-q23",
@@ -690,7 +1131,134 @@
         "Level 2 (3 to 4 marks): all three trends correct and clearly linked to use as fuels.",
         "Level 1 (1 to 2 marks): one or two trends stated with little link to fuels."
       ],
-      "explanation": "Link each trend to a fuel property: ignition (flammability), flow (viscosity) and vaporising (boiling point)."
+      "explanation": "Link each trend to a fuel property: ignition (flammability), flow (viscosity) and vaporising (boiling point).",
+      "rubric": {
+        "points": [
+          {
+            "text": "boiling point increases with size",
+            "hint": "Describe the trend in boiling point.",
+            "any": [
+              [
+                "boiling point*",
+                "increas*|higher|rise*|goes up|go up"
+              ],
+              [
+                "large*|bigger|longer",
+                "higher boiling point*"
+              ]
+            ],
+            "reject": [
+              [
+                "boiling point decreases|boiling points decrease|boiling point goes down|boiling points go down|larger molecules have lower boiling point*|larger molecules have a lower boiling point"
+              ]
+            ]
+          },
+          {
+            "text": "viscosity increases with size",
+            "hint": "Describe the trend in viscosity.",
+            "any": [
+              [
+                "viscosity|viscous",
+                "increas*|more|higher|thick*|rise*|goes up"
+              ],
+              [
+                "thicker"
+              ]
+            ],
+            "reject": [
+              [
+                "viscosity decreases|larger molecules are less viscous|become less viscous|get less viscous"
+              ]
+            ]
+          },
+          {
+            "text": "flammability decreases with size",
+            "hint": "Describe the trend in flammability.",
+            "any": [
+              [
+                "flammab*",
+                "decreas*|less|lower|falls|goes down"
+              ],
+              [
+                "harder to ignite|less flammable"
+              ]
+            ],
+            "reject": [
+              [
+                "flammability increases|larger molecules are more flammable|become more flammable|get more flammable"
+              ]
+            ]
+          },
+          {
+            "text": "small hydrocarbons ignite easily, flow easily and vaporise easily, so they are good fuels (e.g. petrol, LPG)",
+            "hint": "Link the properties of small hydrocarbons to their use as fuels.",
+            "any": [
+              [
+                "small*|short*|petrol|lpg",
+                "fuel*"
+              ]
+            ]
+          },
+          {
+            "text": "large hydrocarbons are thick and hard to ignite, so less useful as fuels or used as lubricants or bitumen",
+            "hint": "Say how large hydrocarbons are used instead.",
+            "any": [
+              [
+                "lubricant*|bitumen|road surfac*"
+              ],
+              [
+                "large*|long*|bigger|heav*",
+                "less useful|not good|poor|harder to ignite|hard to ignite|not used|not as good|worse"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "As hydrocarbon molecules get larger, their boiling point increases, their viscosity increases and their flammability decreases. Small hydrocarbons ignite easily, flow easily and vaporise easily, so they make good fuels, such as petrol and LPG. Large hydrocarbons are thick and hard to ignite, so they are less useful as fuels and are used for other purposes, such as lubricants or bitumen for roads.",
+        "tests": [
+          {
+            "answer": "Boiling point increases, viscosity increases and flammability decreases as the molecules get bigger. Small hydrocarbons make good fuels because they ignite easily. Large ones are used as bitumen.",
+            "expect": 4
+          },
+          {
+            "answer": "Boiling point increases and viscosity increases as the molecules get larger.",
+            "expect": 2
+          },
+          {
+            "answer": "Bigger molecules are better fuels.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-properties-of-hydrocarbons-q24",
@@ -725,7 +1293,222 @@
         "Level 1 (1 to 2 marks): simple statements, e.g. pentane is more flammable, with limited balancing.",
         "0 marks: no relevant content."
       ],
-      "explanation": "For hexadecane: 16 CO₂ and 17 H₂O per molecule need 32 + 17 = 49 O atoms, so 24½ O₂; doubling gives 2C₁₆H₃₄ + 49O₂ → 32CO₂ + 34H₂O."
+      "explanation": "For hexadecane: 16 CO₂ and 17 H₂O per molecule need 32 + 17 = 49 O atoms, so 24½ O₂; doubling gives 2C₁₆H₃₄ + 49O₂ → 32CO₂ + 34H₂O.",
+      "rubric": {
+        "points": [
+          {
+            "text": "pentane has smaller molecules",
+            "hint": "Compare the size of the molecules.",
+            "any": [
+              [
+                "pentane",
+                "smaller|shorter|fewer carbon*"
+              ],
+              [
+                "hexadecane",
+                "larger|bigger|longer|more carbon*"
+              ]
+            ]
+          },
+          {
+            "text": "pentane has a lower boiling point, so it vaporises easily (hexadecane higher boiling point)",
+            "hint": "Compare the boiling points.",
+            "any": [
+              [
+                "pentane",
+                "lower boiling point*|vapori* easily|vapori* more easily|evaporat* easily|evaporat* more easily"
+              ],
+              [
+                "hexadecane",
+                "higher boiling point*"
+              ]
+            ],
+            "reject": [
+              [
+                "pentane has a higher boiling point|hexadecane has a lower boiling point"
+              ]
+            ]
+          },
+          {
+            "text": "pentane has a lower viscosity, so it flows easily (hexadecane more viscous)",
+            "hint": "Compare the viscosities.",
+            "any": [
+              [
+                "pentane",
+                "less viscous|lower viscosity|flows easily|flows more easily|runnier"
+              ],
+              [
+                "hexadecane",
+                "more viscous|higher viscosity|thick*"
+              ]
+            ],
+            "reject": [
+              [
+                "pentane is more viscous|hexadecane is less viscous"
+              ]
+            ]
+          },
+          {
+            "text": "pentane is more flammable, so it ignites easily (hexadecane less flammable)",
+            "hint": "Compare the flammabilities.",
+            "any": [
+              [
+                "pentane",
+                "more flammable|ignit* easily|ignit* more easily|lights easily|easier to light|easier to ignite"
+              ],
+              [
+                "hexadecane",
+                "less flammable|harder to ignite|hard to ignite"
+              ]
+            ],
+            "reject": [
+              [
+                "pentane is less flammable|hexadecane is more flammable"
+              ]
+            ]
+          },
+          {
+            "text": "C₅H₁₂ + 8O₂ → 5CO₂ + 6H₂O",
+            "hint": "Write and balance the equation for pentane.",
+            "any": [
+              {
+                "terms": [
+                  "c₅h₁₂|c5h12",
+                  "8o₂|8o2|8 o₂|8 o2",
+                  "5co₂|5co2|5 co₂|5 co2",
+                  "6h₂o|6h2o|6 h₂o|6 h2o"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "2C₁₆H₃₄ + 49O₂ → 32CO₂ + 34H₂O",
+            "hint": "Write and balance the equation for hexadecane; you may need to double it.",
+            "any": [
+              {
+                "terms": [
+                  "2c₁₆h₃₄|2c16h34|2 c₁₆h₃₄|2 c16h34",
+                  "49o₂|49o2|49 o₂|49 o2",
+                  "32co₂|32co2|32 co₂|32 co2",
+                  "34h₂o|34h2o|34 h₂o|34 h2o"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "c₁₆h₃₄|c16h34",
+                  "24 half o₂|24 half o2|24.5o₂|24.5o2|24.5 o₂|24.5 o2",
+                  "16co₂|16co2|16 co₂|16 co2",
+                  "17h₂o|17h2o|17 h₂o|17 h2o"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "both release energy and are oxidised to CO₂ and H₂O",
+            "hint": "What do both fuels have in common when they burn?",
+            "any": [
+              [
+                "both|each",
+                "releas*|give out|gives out|exothermic|oxidis*|oxidiz*"
+              ],
+              [
+                "releas*|give out|gives out|transfer*",
+                "energy|heat"
+              ]
+            ],
+            "reject": [
+              [
+                "energy is made|makes energy|creates energy|energy is created|produce energy|produces energy|produces heat energy"
+              ]
+            ]
+          },
+          {
+            "text": "pentane more suitable as it lights easily and burns readily",
+            "hint": "Give a justified choice of fuel.",
+            "any": [
+              [
+                "pentane",
+                "more suitable|better|best|most suitable|should be used|choose|chosen|use pentane|camping"
+              ]
+            ],
+            "reject": [
+              [
+                "hexadecane is more suitable|hexadecane is better|hexadecane would be better|hexadecane is best"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              8
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              5,
+              6,
+              8
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              8
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              8
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Pentane has smaller molecules than hexadecane. Pentane has a lower boiling point, so it vaporises easily, while hexadecane has a higher boiling point. Pentane is less viscous, so it flows easily, but hexadecane is more viscous. Pentane is more flammable, so it ignites easily, and hexadecane is less flammable. The equations are C₅H₁₂ + 8O₂ → 5CO₂ + 6H₂O and 2C₁₆H₃₄ + 49O₂ → 32CO₂ + 34H₂O. Both fuels release energy when they burn and are oxidised to carbon dioxide and water. Pentane is more suitable for a camping stove because it lights easily and burns readily, although it must be stored carefully because it is so flammable.",
+        "tests": [
+          {
+            "answer": "Pentane has smaller molecules. Pentane has a lower boiling point and is less viscous. Pentane is more flammable. C5H12 + 8O2 → 5CO2 + 6H2O. 2C16H34 + 49O2 → 32CO2 + 34H2O. Pentane is better for camping because it lights easily.",
+            "expect": 6
+          },
+          {
+            "answer": "Pentane is more flammable and less viscous than hexadecane. C5H12 + 8O2 → 5CO2 + 6H2O. Pentane is better because it lights easily.",
+            "expect": 4
+          },
+          {
+            "answer": "Pentane is more flammable.",
+            "expect": 1
+          },
+          {
+            "answer": "Hexadecane is better because it has more energy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-properties-of-hydrocarbons-q25",
@@ -761,7 +1544,44 @@
       "markScheme": [
         "1 mark: combustion releases (a lot of) energy"
       ],
-      "explanation": "Combustion of hydrocarbons is exothermic: it releases energy that can be used for heating, transport and generating electricity."
+      "explanation": "Combustion of hydrocarbons is exothermic: it releases energy that can be used for heating, transport and generating electricity.",
+      "rubric": {
+        "points": [
+          {
+            "text": "combustion releases (a lot of) energy",
+            "hint": "What useful thing is given out when a fuel burns?",
+            "any": [
+              [
+                "releas*|give* out|gives off|give off|transfer*",
+                "energy|heat"
+              ],
+              [
+                "exothermic"
+              ]
+            ],
+            "reject": [
+              [
+                "energy is made|makes energy|creates energy|energy is created|produce energy|produces energy|produces heat energy"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Combustion of hydrocarbons releases a lot of energy.",
+        "tests": [
+          {
+            "answer": "They release a lot of energy when they burn.",
+            "expect": 1
+          },
+          {
+            "answer": "Because they burn.",
+            "expect": 0
+          },
+          {
+            "answer": "They make energy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c7-properties-of-hydrocarbons-q27",

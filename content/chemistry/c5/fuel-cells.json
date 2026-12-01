@@ -495,7 +495,45 @@
         "1 mark: hydrogen",
         "1 mark: oxygen / air"
       ],
-      "explanation": "The fuel is hydrogen and it reacts with oxygen, which can come from the air."
+      "explanation": "The fuel is hydrogen and it reacts with oxygen, which can come from the air.",
+      "rubric": {
+        "points": [
+          {
+            "text": "hydrogen",
+            "hint": "Name the fuel.",
+            "any": [
+              [
+                "hydrogen|h2|h₂"
+              ]
+            ]
+          },
+          {
+            "text": "oxygen / air",
+            "hint": "What does the fuel react with?",
+            "any": [
+              [
+                "oxygen|air|o2|o₂"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Hydrogen and oxygen (from the air).",
+        "tests": [
+          {
+            "answer": "hydrogen and oxygen",
+            "expect": 2
+          },
+          {
+            "answer": "Hydrogen, water",
+            "expect": 1
+          },
+          {
+            "answer": "Water and electricity",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-fuel-cells-q15",
@@ -511,7 +549,44 @@
       "markScheme": [
         "1 mark: water"
       ],
-      "explanation": "The overall reaction is 2H₂ + O₂ → 2H₂O."
+      "explanation": "The overall reaction is 2H₂ + O₂ → 2H₂O.",
+      "rubric": {
+        "points": [
+          {
+            "text": "water",
+            "hint": "What forms when hydrogen reacts with oxygen?",
+            "any": [
+              [
+                "water|h2o|h₂o|steam|water vapour"
+              ]
+            ],
+            "reject": [
+              [
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Water (H₂O).",
+        "tests": [
+          {
+            "answer": "water",
+            "expect": 1
+          },
+          {
+            "answer": "H2O",
+            "expect": 1
+          },
+          {
+            "answer": "carbon dioxide and water",
+            "expect": 0
+          },
+          {
+            "answer": "electricity",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-fuel-cells-q16",
@@ -530,7 +605,46 @@
         "1 mark: a cell supplied by an external source of fuel and oxygen or air",
         "1 mark: in which the fuel is oxidised electrochemically to produce a potential difference / electricity"
       ],
-      "explanation": "The two key ideas are the external supply of fuel and oxygen, and the electrochemical oxidation that produces a voltage."
+      "explanation": "The two key ideas are the external supply of fuel and oxygen, and the electrochemical oxidation that produces a voltage.",
+      "rubric": {
+        "points": [
+          {
+            "text": "a cell supplied by an external source of fuel and oxygen or air",
+            "hint": "Where do the reactants come from?",
+            "any": [
+              [
+                "fuel|hydrogen",
+                "suppl*|external*|outside|fed|pumped|continuous*|constant*|added"
+              ]
+            ]
+          },
+          {
+            "text": "in which the fuel is oxidised electrochemically to produce a potential difference / electricity",
+            "hint": "What happens to the fuel, and what does this produce?",
+            "any": [
+              [
+                "oxidi*|react* with oxygen|electrochemical*|react* with air",
+                "electricity|potential difference|pd|voltage|current|electrical"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A fuel cell is a cell that is supplied by an external source of fuel and oxygen or air. The fuel is oxidised electrochemically within the cell to produce a potential difference.",
+        "tests": [
+          {
+            "answer": "A cell supplied with fuel and oxygen from outside, in which the fuel is oxidised to produce a potential difference.",
+            "expect": 2
+          },
+          {
+            "answer": "A cell where the fuel is oxidised to produce electricity.",
+            "expect": 1
+          },
+          {
+            "answer": "A battery that runs on petrol.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-fuel-cells-q17",
@@ -547,7 +661,48 @@
       "markScheme": [
         "1 mark: the only product is water, so no carbon dioxide or other pollutants are released by the bus"
       ],
-      "explanation": "The bus itself only releases water vapour. 'At the point of use' means emissions from producing the hydrogen are not counted."
+      "explanation": "The bus itself only releases water vapour. 'At the point of use' means emissions from producing the hydrogen are not counted.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the only product is water, so no carbon dioxide or other pollutants are released by the bus",
+            "hint": "What does the bus give out?",
+            "any": [
+              [
+                "only|just",
+                "water|h2o|h₂o|water vapour|steam"
+              ],
+              [
+                "no|not|doesnt|dont|without|none",
+                "carbon dioxide|co2|co₂"
+              ],
+              [
+                "no|not|doesnt|dont|without|none",
+                "pollut*|emission*|harmful gas*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The only product is water, so no carbon dioxide or other pollutants are released by the bus.",
+        "tests": [
+          {
+            "answer": "The only product is water.",
+            "expect": 1
+          },
+          {
+            "answer": "It does not release any carbon dioxide.",
+            "expect": 1
+          },
+          {
+            "answer": "It runs on electricity.",
+            "expect": 0
+          },
+          {
+            "answer": "It is good for the environment.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-fuel-cells-q18",
@@ -564,7 +719,54 @@
         "1 mark: hydrogen + oxygen → water",
         "1 mark: 2H₂ + O₂ → 2H₂O"
       ],
-      "explanation": "Two hydrogen molecules react with one oxygen molecule to make two water molecules, so the numbers of atoms balance."
+      "explanation": "Two hydrogen molecules react with one oxygen molecule to make two water molecules, so the numbers of atoms balance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "hydrogen + oxygen → water",
+            "hint": "Write the word equation.",
+            "any": [
+              {
+                "terms": [
+                  "hydrogen",
+                  "oxygen",
+                  "water"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "2H₂ + O₂ → 2H₂O",
+            "hint": "Write the balanced symbol equation.",
+            "any": [
+              {
+                "terms": [
+                  "2h2|2 h2|2h₂|2 h₂",
+                  "o2|o₂",
+                  "2h2o|2 h2o|2h₂o|2 h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "hydrogen + oxygen → water; 2H₂ + O₂ → 2H₂O",
+        "tests": [
+          {
+            "answer": "hydrogen + oxygen -> water. 2H2 + O2 -> 2H2O",
+            "expect": 2
+          },
+          {
+            "answer": "hydrogen + oxygen → water. H₂ + O₂ → H₂O",
+            "expect": 1
+          },
+          {
+            "answer": "hydrogen → water + electricity",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-fuel-cells-q19",
@@ -584,7 +786,92 @@
       "markScheme": [
         "1 mark each, any two: only product is water; refuelled quickly instead of recharging for hours; keep working while fuel supplied / longer range; fewer toxic metal compounds to dispose of; batteries can only be recharged a limited number of times"
       ],
-      "explanation": "Fuel cells can be refuelled in minutes and only produce water. Batteries take time to recharge and eventually wear out."
+      "explanation": "Fuel cells can be refuelled in minutes and only produce water. Batteries take time to recharge and eventually wear out.",
+      "rubric": {
+        "points": [
+          {
+            "text": "only product is water",
+            "hint": "Think about what fuel cells give out.",
+            "any": [
+              [
+                "only|just",
+                "water|h2o|h₂o|water vapour|steam"
+              ],
+              [
+                "no|not|doesnt|dont|without|none",
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "refuelled quickly instead of recharging for hours",
+            "hint": "Compare refuelling with recharging.",
+            "any": [
+              [
+                "refuel*|fill* up|filled up|fill* the tank",
+                "quick*|fast*|minutes|short time|less time"
+              ],
+              [
+                "recharg*|charg*",
+                "hours|long time|slow*|takes longer|longer"
+              ],
+              [
+                "dont|do not|doesnt|no|not",
+                "need*|have to",
+                "recharg*|charg*"
+              ]
+            ]
+          },
+          {
+            "text": "keep working while fuel supplied / longer range",
+            "hint": "How far can the car go?",
+            "any": [
+              [
+                "range|distance|further|longer journey*|keep* working|keeps going|as long as|continuous*"
+              ]
+            ]
+          },
+          {
+            "text": "fewer toxic metal compounds to dispose of",
+            "hint": "Think about disposal.",
+            "any": [
+              [
+                "fewer|less|no|not",
+                "toxic|harmful|dispos*|metal compound*|heavy metal*"
+              ]
+            ]
+          },
+          {
+            "text": "batteries can only be recharged a limited number of times",
+            "hint": "Think about the lifetime of batteries.",
+            "any": [
+              [
+                "limited number|limited times|wear out|wears out|worn out|degrad*|lose capacity|loses capacity|lifespan|life span|only be recharged"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Fuel cells can be refuelled quickly instead of recharging for hours. The only product is water.",
+        "tests": [
+          {
+            "answer": "They can be refuelled quickly. The only product is water.",
+            "expect": 2
+          },
+          {
+            "answer": "Longer range, cheaper",
+            "expect": 1
+          },
+          {
+            "answer": "They are better, they are cleaner",
+            "expect": 0
+          },
+          {
+            "answer": "Cheaper, safer, quicker to refuel",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-fuel-cells-q20",
@@ -605,7 +892,79 @@
       "markScheme": [
         "1 mark each, any two: hydrogen is flammable / explosive; hydrogen is a gas that is difficult to store (high-pressure tanks); few hydrogen filling stations; fuel cells are expensive; hydrogen is usually made from fossil fuels or by electrolysis using electricity"
       ],
-      "explanation": "Storing and supplying hydrogen is the main practical problem, and producing it often still relies on fossil fuels."
+      "explanation": "Storing and supplying hydrogen is the main practical problem, and producing it often still relies on fossil fuels.",
+      "rubric": {
+        "points": [
+          {
+            "text": "hydrogen is flammable / explosive",
+            "hint": "Think about safety.",
+            "any": [
+              [
+                "flammable|explosive|explod*|inflammable|catch* fire|ignite*|burn* easily"
+              ]
+            ]
+          },
+          {
+            "text": "hydrogen is a gas that is difficult to store (high-pressure tanks)",
+            "hint": "Think about storage.",
+            "any": [
+              [
+                "stor*|tank*|compress*|high pressure|leak*",
+                "difficult|hard|problem*|need*|high pressure|large|heavy|dangerous|expensive|leak*"
+              ]
+            ]
+          },
+          {
+            "text": "few hydrogen filling stations",
+            "hint": "Think about refuelling.",
+            "any": [
+              [
+                "few|not many|lack|limited|no|not enough|hard to find|rare",
+                "station*|refuel*|filling|garage*|places|infrastructure|pumps"
+              ]
+            ]
+          },
+          {
+            "text": "fuel cells are expensive",
+            "hint": "Think about cost.",
+            "any": [
+              [
+                "expensive|cost*|price*|dear"
+              ]
+            ]
+          },
+          {
+            "text": "hydrogen is usually made from fossil fuels or by electrolysis using electricity",
+            "hint": "Think about how the hydrogen is produced.",
+            "any": [
+              [
+                "fossil fuel*|natural gas|methane|coal|crude oil|power station*|nonrenewable|non-renewable|electrolysis|electricity",
+                "made|produc*|from|uses|needs|requires|obtain*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Hydrogen is flammable, and it is a gas that is difficult to store because it needs high-pressure tanks.",
+        "tests": [
+          {
+            "answer": "Hydrogen is flammable. It is hard to store.",
+            "expect": 2
+          },
+          {
+            "answer": "Pollution, expensive",
+            "expect": 1
+          },
+          {
+            "answer": "They are worse, they are slow",
+            "expect": 0
+          },
+          {
+            "answer": "Produce carbon dioxide, hydrogen is explosive",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c5-fuel-cells-q21",
@@ -623,7 +982,49 @@
         "1 mark: the reactants (hydrogen and oxygen) are supplied from outside the cell",
         "1 mark: so they are continuously replaced and do not run out while the supply continues"
       ],
-      "explanation": "In a non-rechargeable cell the reactants are sealed inside. In a fuel cell, fresh fuel and oxygen are fed in continuously."
+      "explanation": "In a non-rechargeable cell the reactants are sealed inside. In a fuel cell, fresh fuel and oxygen are fed in continuously.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the reactants (hydrogen and oxygen) are supplied from outside the cell",
+            "hint": "Where do the reactants in a fuel cell come from?",
+            "any": [
+              [
+                "suppl*|fed|pumped|added|external*|outside|refill*|refuel*|tank",
+                "hydrogen|oxygen|fuel|reactant*|it"
+              ]
+            ]
+          },
+          {
+            "text": "so they are continuously replaced and do not run out while the supply continues",
+            "hint": "Why don't the reactants run out?",
+            "any": [
+              [
+                "continuous*|constant*|replac*|replenish*|topped up|fresh|keeps being|kept being|all the time|as long as"
+              ],
+              [
+                "not|never|dont|doesnt|wont",
+                "run out|used up|run* out|ran out"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In a fuel cell, the reactants (hydrogen and oxygen) are supplied from outside the cell. So they are continuously replaced and do not run out while the supply continues.",
+        "tests": [
+          {
+            "answer": "The hydrogen and oxygen are supplied from outside so they are continuously replaced.",
+            "expect": 2
+          },
+          {
+            "answer": "The fuel is supplied from a tank.",
+            "expect": 1
+          },
+          {
+            "answer": "Fuel cells are more efficient.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-fuel-cells-q22",
@@ -640,7 +1041,80 @@
         "1 mark: correct species (H₂, H⁺ and e⁻) with electrons on the right",
         "1 mark: balanced: 2H₂ → 4H⁺ + 4e⁻ (or H₂ → 2H⁺ + 2e⁻)"
       ],
-      "explanation": "Each hydrogen molecule loses two electrons to form two hydrogen ions. Atoms and charge balance: 0 on the left, 4+ and 4− (total 0) on the right."
+      "explanation": "Each hydrogen molecule loses two electrons to form two hydrogen ions. Atoms and charge balance: 0 on the left, 4+ and 4− (total 0) on the right.",
+      "rubric": {
+        "points": [
+          {
+            "text": "correct species (H₂, H⁺ and e⁻) with electrons on the right",
+            "hint": "Which species are involved, and which side are the electrons on?",
+            "any": [
+              {
+                "terms": [
+                  "h2|h₂|2h2|2 h2|2h₂|2 h₂",
+                  "h+|h⁺|hydrogen ion*|2h+|2 h+|2h⁺|2 h⁺|4h+|4 h+|4h⁺|4 h⁺",
+                  "e-|e⁻|electron*|2e-|2e⁻|2e|2 e-|2 e⁻|2 electrons|2e−|4e-|4e⁻|4e|4 e-|4 e⁻|4 electrons|4e−"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "balanced: 2H₂ → 4H⁺ + 4e⁻ (or H₂ → 2H⁺ + 2e⁻)",
+            "hint": "Balance atoms and charge.",
+            "any": [
+              {
+                "terms": [
+                  "2h2|2 h2|2h₂|2 h₂",
+                  "4h+|4 h+|4h⁺|4 h⁺",
+                  "4e-|4e⁻|4e|4 e-|4 e⁻|4 electrons|4e−"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "h2|h₂",
+                  "2h+|2 h+|2h⁺|2 h⁺",
+                  "2e-|2e⁻|2e|2 e-|2 e⁻|2 electrons|2e−"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "2h2|2 h2|2h₂|2 h₂",
+                  "2h+|2 h+|2h⁺|2 h⁺",
+                  "2e-|2e⁻|2e|2 e-|2 e⁻|2 electrons|2e−"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "2H₂ → 4H⁺ + 4e⁻",
+        "tests": [
+          {
+            "answer": "2H2 → 4H+ + 4e-",
+            "expect": 2
+          },
+          {
+            "answer": "H₂ → 2H⁺ + 2e⁻",
+            "expect": 2
+          },
+          {
+            "answer": "H2 → H+ + e-",
+            "expect": 1
+          },
+          {
+            "answer": "H2 + 2e- → 2H+",
+            "expect": 0
+          },
+          {
+            "answer": "O2 + 4H+ + 4e- → 2H2O",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-fuel-cells-q23",
@@ -659,7 +1133,74 @@
         "1 mark: O₂, H⁺ and e⁻ on the left and H₂O on the right",
         "1 mark: balanced: O₂ + 4H⁺ + 4e⁻ → 2H₂O"
       ],
-      "explanation": "One oxygen molecule gains four electrons and combines with four hydrogen ions to make two water molecules."
+      "explanation": "One oxygen molecule gains four electrons and combines with four hydrogen ions to make two water molecules.",
+      "rubric": {
+        "points": [
+          {
+            "text": "O₂, H⁺ and e⁻ on the left and H₂O on the right",
+            "hint": "Which species react, and what forms?",
+            "any": [
+              {
+                "terms": [
+                  "o2|o₂",
+                  "h+|h⁺|hydrogen ion*|2h+|2 h+|2h⁺|2 h⁺|4h+|4 h+|4h⁺|4 h⁺",
+                  "e-|e⁻|electron*|2e-|2e⁻|2e|2 e-|2 e⁻|2 electrons|2e−|4e-|4e⁻|4e|4 e-|4 e⁻|4 electrons|4e−",
+                  "h2o|h₂o|2h2o|2 h2o|2h₂o|2 h₂o"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "o2|o₂",
+                  "e-|e⁻|electron*|2e-|2e⁻|2e|2 e-|2 e⁻|2 electrons|2e−|4e-|4e⁻|4e|4 e-|4 e⁻|4 electrons|4e−",
+                  "h+|h⁺|hydrogen ion*|2h+|2 h+|2h⁺|2 h⁺|4h+|4 h+|4h⁺|4 h⁺",
+                  "h2o|h₂o|2h2o|2 h2o|2h₂o|2 h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "balanced: O₂ + 4H⁺ + 4e⁻ → 2H₂O",
+            "hint": "Balance atoms and charge.",
+            "any": [
+              {
+                "terms": [
+                  "o2|o₂",
+                  "4h+|4 h+|4h⁺|4 h⁺",
+                  "4e-|4e⁻|4e|4 e-|4 e⁻|4 electrons|4e−",
+                  "2h2o|2 h2o|2h₂o|2 h₂o"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "o2|o₂",
+                  "4e-|4e⁻|4e|4 e-|4 e⁻|4 electrons|4e−",
+                  "4h+|4 h+|4h⁺|4 h⁺",
+                  "2h2o|2 h2o|2h₂o|2 h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "O₂ + 4H⁺ + 4e⁻ → 2H₂O",
+        "tests": [
+          {
+            "answer": "O2 + 4H+ + 4e- → 2H2O",
+            "expect": 2
+          },
+          {
+            "answer": "O₂ + H⁺ + e⁻ → H₂O",
+            "expect": 1
+          },
+          {
+            "answer": "2H2 → 4H+ + 4e-",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-fuel-cells-q24",
@@ -676,7 +1217,83 @@
         "1 mark: hydrogen (molecules) lose electrons (2H₂ → 4H⁺ + 4e⁻)",
         "1 mark: loss of electrons is oxidation"
       ],
-      "explanation": "Oxidation is loss of electrons (OIL RIG). Hydrogen molecules lose electrons to form H⁺ ions."
+      "explanation": "Oxidation is loss of electrons (OIL RIG). Hydrogen molecules lose electrons to form H⁺ ions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "hydrogen (molecules) lose electrons (2H₂ → 4H⁺ + 4e⁻)",
+            "hint": "What happens to hydrogen's electrons?",
+            "any": [
+              {
+                "terms": [
+                  "hydrogen|h2|h₂",
+                  "lose*|lost|losing|give* up|give* away|donat*|releas*",
+                  "electron*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "2h2|2 h2|2h₂|2 h₂",
+                  "4h+|4 h+|4h⁺|4 h⁺",
+                  "4e-|4e⁻|4e|4 e-|4 e⁻|4 electrons|4e−"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "h2|h₂",
+                  "2h+|2 h+|2h⁺|2 h⁺",
+                  "2e-|2e⁻|2e|2 e-|2 e⁻|2 electrons|2e−"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "hydrogen gains electron*|hydrogen molecules gain electron*|hydrogen gain electron*"
+              ]
+            ]
+          },
+          {
+            "text": "loss of electrons is oxidation",
+            "hint": "Define oxidation.",
+            "any": [
+              [
+                "oxidation|oxidised",
+                "loss of electrons|lose* electrons|losing electrons|lost electrons|lose electron"
+              ],
+              [
+                "oil rig|oilrig"
+              ]
+            ],
+            "reject": [
+              [
+                "oxidation is gain|oxidation is the gain|gain of electrons is oxidation"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Hydrogen molecules lose electrons (2H₂ → 4H⁺ + 4e⁻), and loss of electrons is oxidation.",
+        "tests": [
+          {
+            "answer": "Hydrogen loses electrons and oxidation is loss of electrons.",
+            "expect": 2
+          },
+          {
+            "answer": "Hydrogen loses electrons.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it reacts with oxygen.",
+            "expect": 0
+          },
+          {
+            "answer": "Hydrogen gains electrons, which is oxidation.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-fuel-cells-q25",
@@ -698,7 +1315,74 @@
         "1 mark: but most hydrogen is made from fossil fuels such as natural gas, or by electrolysis using electricity from fossil fuels, which releases carbon dioxide",
         "1 mark: conclusion: the claim is not fully correct; pollution may be produced when the hydrogen (or the car) is made, compressed and transported"
       ],
-      "explanation": "An evaluation considers both sides. The exhaust is clean, but the whole life cycle of the fuel may not be."
+      "explanation": "An evaluation considers both sides. The exhaust is clean, but the whole life cycle of the fuel may not be.",
+      "rubric": {
+        "points": [
+          {
+            "text": "partly true: the car only produces water, so no carbon dioxide or pollutants from the exhaust",
+            "hint": "What does the car itself give out?",
+            "any": [
+              [
+                "only|just",
+                "water|h2o|h₂o|water vapour|steam"
+              ],
+              [
+                "no|not|doesnt|dont|without|none",
+                "carbon dioxide|co2|co₂"
+              ],
+              [
+                "exhaust|car|tailpipe",
+                "only|just",
+                "water|h2o|h₂o"
+              ]
+            ]
+          },
+          {
+            "text": "but most hydrogen is made from fossil fuels such as natural gas, or by electrolysis using electricity from fossil fuels, which releases carbon dioxide",
+            "hint": "How is the hydrogen produced?",
+            "any": [
+              [
+                "hydrogen|it",
+                "made|produc*|comes|obtained|from",
+                "fossil fuel*|natural gas|methane|coal|crude oil|power station*|nonrenewable|non-renewable"
+              ],
+              [
+                "electrolysis|electricity",
+                "fossil fuel*|natural gas|methane|coal|crude oil|power station*|nonrenewable|non-renewable|carbon dioxide|co2|co₂|not renewable"
+              ]
+            ]
+          },
+          {
+            "text": "conclusion: the claim is not fully correct; pollution may be produced when the hydrogen (or the car) is made, compressed and transported",
+            "hint": "Finish with a judgement on the claim.",
+            "any": [
+              [
+                "claim|statement|newspaper|it",
+                "not fully|not completely|not entirely|not totally|partly|partially|wrong|incorrect|false|untrue|misleading|only true|exaggerat*|not true|not correct|isnt true"
+              ],
+              [
+                "pollut*|carbon dioxide|co2|emission*",
+                "manufactur*|transport*|compress*|build*|making the car|car is made|making"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The claim is partly true: the car only produces water, so no carbon dioxide or pollutants come out of the exhaust. But most hydrogen is made from natural gas, a fossil fuel, or by electrolysis using electricity from fossil fuels, which releases carbon dioxide. So the claim is not fully correct, because pollution is produced when the hydrogen and the car are made and transported.",
+        "tests": [
+          {
+            "answer": "The car only produces water. But hydrogen is made from natural gas which releases carbon dioxide. So the claim is not fully correct.",
+            "expect": 3
+          },
+          {
+            "answer": "The only product is water so there is no carbon dioxide.",
+            "expect": 1
+          },
+          {
+            "answer": "Fuel cells are clean.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-fuel-cells-q26",
@@ -713,7 +1397,167 @@
         "Level 2 (3 to 4 marks): advantages and disadvantages given for at least one of the two, with some comparison; conclusion may be missing or not justified.",
         "Level 1 (1 to 2 marks): simple, isolated statements about fuel cells or batteries."
       ],
-      "explanation": "A top answer compares both technologies point by point (products, refuelling, storage, cost, disposal, how the energy source is produced) and reaches a reasoned conclusion."
+      "explanation": "A top answer compares both technologies point by point (products, refuelling, storage, cost, disposal, how the energy source is produced) and reaches a reasoned conclusion.",
+      "rubric": {
+        "points": [
+          {
+            "text": "fuel cells: only product is water, so no carbon dioxide at the point of use",
+            "hint": "What do fuel cells give out?",
+            "any": [
+              [
+                "only|just",
+                "water|h2o|h₂o|water vapour|steam"
+              ],
+              [
+                "no|not|doesnt|dont|without|none",
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "fuel cells: refuelled quickly and keep working as long as fuel is supplied (long range)",
+            "hint": "Compare refuelling and range.",
+            "any": [
+              [
+                "refuel*|fill* up|filled up",
+                "quick*|fast*|minutes|short time|less time"
+              ],
+              [
+                "range|distance|further|as long as|keep* working|keeps going"
+              ]
+            ]
+          },
+          {
+            "text": "fuel cells: hydrogen is flammable and needs high-pressure storage; few filling stations; expensive",
+            "hint": "Give a drawback of fuel cells.",
+            "any": [
+              [
+                "flammable|explosive|explod*"
+              ],
+              [
+                "stor*|tank*|compress*|high pressure",
+                "difficult|hard|problem*|need*|high pressure|dangerous"
+              ],
+              [
+                "few|not many|lack|limited|not enough",
+                "station*|refuel*|filling|places|pumps"
+              ]
+            ]
+          },
+          {
+            "text": "hydrogen is often produced from natural gas or by electrolysis using electricity from fossil fuels",
+            "hint": "How is the hydrogen produced?",
+            "any": [
+              [
+                "hydrogen|it",
+                "made|produc*|comes|obtained|from",
+                "fossil fuel*|natural gas|methane|coal|crude oil|power station*|nonrenewable|non-renewable"
+              ],
+              [
+                "electrolysis",
+                "electricity|fossil fuel*|natural gas|methane|coal|crude oil|power station*|nonrenewable|non-renewable"
+              ]
+            ]
+          },
+          {
+            "text": "batteries: charged from mains electricity at home; charging points widely available; no flammable gas",
+            "hint": "Give an advantage of batteries.",
+            "any": [
+              [
+                "home|mains|plug*|socket*|charging point*|charging station*",
+                "charg*|plug*|widely|available|many|easy|convenient"
+              ],
+              [
+                "no|not|without",
+                "flammable|explosive|gas"
+              ]
+            ]
+          },
+          {
+            "text": "batteries: slow to recharge; limited number of recharge cycles; toxic metal compounds to dispose of",
+            "hint": "Give a drawback of batteries.",
+            "any": [
+              [
+                "recharg*|charg*",
+                "slow*|hours|long time|takes longer|longer"
+              ],
+              [
+                "limited number|wear out|wears out|replac*|degrad*|lose capacity"
+              ],
+              [
+                "toxic|harmful|heavy metal*|metal compound*",
+                "dispos*|recycl*|thrown|landfill|waste"
+              ]
+            ]
+          },
+          {
+            "text": "electricity for charging batteries may come from fossil fuels",
+            "hint": "Where does the charging electricity come from?",
+            "any": [
+              [
+                "electricity|charging|charge",
+                "fossil fuel*|natural gas|methane|coal|crude oil|power station*|nonrenewable|non-renewable"
+              ]
+            ]
+          },
+          {
+            "text": "justified conclusion",
+            "hint": "Finish with a judgement and a reason.",
+            "any": [
+              [
+                "overall|conclusion|conclude|best|recommend|i think|better choice|better option|better for"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              8
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Fuel cells are supplied with hydrogen, and the only product is water, so there is no carbon dioxide at the point of use. They can be refuelled quickly and keep working as long as fuel is supplied, so they have a long range. However, hydrogen is flammable and needs high-pressure storage tanks, there are few filling stations, and hydrogen is often produced from natural gas. Rechargeable batteries can be charged from mains electricity at home and there is no flammable gas, but they are slow to recharge, can only be recharged a limited number of times and contain toxic metal compounds that must be disposed of carefully. The electricity used to charge them may also come from fossil fuels. Overall, batteries are better for most cars today because charging at home is convenient, but fuel cells may be better for long journeys if the hydrogen is made using renewable electricity.",
+        "tests": [
+          {
+            "answer": "Fuel cells only produce water and can be refuelled quickly, but hydrogen is flammable and hard to store. Batteries can be charged at home but take hours to recharge. Overall batteries are better because charging points are easier to find.",
+            "expect": 6
+          },
+          {
+            "answer": "Fuel cells only produce water. Batteries take a long time to charge.",
+            "expect": 2
+          },
+          {
+            "answer": "Both are good for the environment.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c5-fuel-cells-q27",
@@ -730,7 +1574,201 @@
         "Level 2 (3 to 4 marks): a clear description of the processes at both electrodes with both half equations correct, and the flow of electrons through the external circuit.",
         "Level 1 (1 to 2 marks): some correct points, for example hydrogen and oxygen react to form water, or one correct half equation."
       ],
-      "explanation": "The electric current is the flow of electrons released by oxidation of hydrogen at the negative electrode and used in the reduction of oxygen at the positive electrode."
+      "explanation": "The electric current is the flow of electrons released by oxidation of hydrogen at the negative electrode and used in the reduction of oxygen at the positive electrode.",
+      "rubric": {
+        "points": [
+          {
+            "text": "hydrogen is supplied to the negative electrode and oxygen (air) to the positive electrode",
+            "hint": "Which gas goes to which electrode?",
+            "any": [
+              {
+                "terms": [
+                  "hydrogen",
+                  "negative|anode"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "oxygen|air",
+                  "positive|cathode"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "hydrogen is supplied to the positive|oxygen is supplied to the negative|hydrogen to the positive|oxygen to the negative"
+              ]
+            ]
+          },
+          {
+            "text": "at the negative electrode hydrogen is oxidised: 2H₂ → 4H⁺ + 4e⁻",
+            "hint": "Give the half equation at the negative electrode.",
+            "any": [
+              {
+                "terms": [
+                  "2h2|2 h2|2h₂|2 h₂",
+                  "4h+|4 h+|4h⁺|4 h⁺",
+                  "4e-|4e⁻|4e|4 e-|4 e⁻|4 electrons|4e−"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "h2|h₂",
+                  "2h+|2 h+|2h⁺|2 h⁺",
+                  "2e-|2e⁻|2e|2 e-|2 e⁻|2 electrons|2e−"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "electrons flow through the external circuit from the negative to the positive electrode (the current)",
+            "hint": "How do the electrons get to the other electrode?",
+            "any": [
+              [
+                "electron*",
+                "external circuit|wire|circuit"
+              ],
+              {
+                "terms": [
+                  "electron*",
+                  "negative|anode",
+                  "to",
+                  "positive|cathode"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "H⁺ ions move through the electrolyte to the positive electrode",
+            "hint": "How do the hydrogen ions get to the other electrode?",
+            "any": [
+              [
+                "h+|h⁺|hydrogen ion*|2h+|2 h+|2h⁺|2 h⁺|4h+|4 h+|4h⁺|4 h⁺",
+                "electrolyte|membrane|move*|travel*|pass*|positive|cathode"
+              ]
+            ]
+          },
+          {
+            "text": "at the positive electrode oxygen is reduced: O₂ + 4H⁺ + 4e⁻ → 2H₂O",
+            "hint": "Give the half equation at the positive electrode.",
+            "any": [
+              {
+                "terms": [
+                  "o2|o₂",
+                  "4h+|4 h+|4h⁺|4 h⁺",
+                  "4e-|4e⁻|4e|4 e-|4 e⁻|4 electrons|4e−",
+                  "2h2o|2 h2o|2h₂o|2 h₂o"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "o2|o₂",
+                  "4e-|4e⁻|4e|4 e-|4 e⁻|4 electrons|4e−",
+                  "4h+|4 h+|4h⁺|4 h⁺",
+                  "2h2o|2 h2o|2h₂o|2 h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "overall 2H₂ + O₂ → 2H₂O; water is the only product",
+            "hint": "What is the overall reaction?",
+            "any": [
+              {
+                "terms": [
+                  "2h2|2 h2|2h₂|2 h₂",
+                  "o2|o₂",
+                  "2h2o|2 h2o|2h₂o|2 h₂o"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "hydrogen",
+                  "oxygen",
+                  "water"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "hydrogen is oxidised (loses electrons) and oxygen is reduced (gains electrons)",
+            "hint": "Use the words oxidised and reduced.",
+            "any": [
+              {
+                "terms": [
+                  "hydrogen",
+                  "oxidi*|lose* electron*|loses electron*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "oxygen",
+                  "reduc*|gain* electron*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "hydrogen is reduced|oxygen is oxidised"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Hydrogen is supplied to the negative electrode and oxygen from the air to the positive electrode. At the negative electrode hydrogen is oxidised: 2H₂ → 4H⁺ + 4e⁻. The electrons flow through the external circuit from the negative to the positive electrode, which is the electric current. The H⁺ ions move through the electrolyte to the positive electrode. There oxygen is reduced: O₂ + 4H⁺ + 4e⁻ → 2H₂O. Overall, 2H₂ + O₂ → 2H₂O, so water is the only product.",
+        "tests": [
+          {
+            "answer": "At the negative electrode 2H2 → 4H+ + 4e-. The electrons flow through the wire to the positive electrode, so there is a current. At the positive electrode O2 + 4H+ + 4e- → 2H2O.",
+            "expect": 4
+          },
+          {
+            "answer": "Hydrogen and oxygen react to make water.",
+            "expect": 1
+          },
+          {
+            "answer": "It makes electricity from fuel.",
+            "expect": 0
+          },
+          {
+            "answer": "Hydrogen goes to the negative electrode and is oxidised. Oxygen is reduced at the positive electrode.",
+            "expect": 2
+          }
+        ]
+      }
     }
   ]
 }

@@ -571,7 +571,7 @@
             "hint": "Think about whether the two sex chromosomes in a female are the same or different.",
             "any": [
               [
-                "xx|x x|two x|2 x|x and x|x and an x|x-x|x , x"
+                "=XX|X X|two X|2 X|X and X|X and an X|X-X|X, X|2 X chromosomes|two X chromosomes"
               ]
             ],
             "reject": [
@@ -593,6 +593,10 @@
           },
           {
             "answer": "XY",
+            "expect": 0
+          },
+          {
+            "answer": "xx",
             "expect": 0
           },
           {
@@ -728,7 +732,7 @@
               [
                 "egg*|ova|ovum|mother|she|woman|female",
                 "always|all|only|every|can only|must|both|each",
-                "x"
+                "=X"
               ]
             ]
           },
@@ -738,7 +742,11 @@
             "any": [
               [
                 "sperm|father|male|man|he|his",
-                "y|either"
+                "=Y"
+              ],
+              [
+                "sperm|father|male|man|he|his",
+                "either"
               ]
             ]
           }
@@ -794,7 +802,7 @@
             "any": [
               [
                 "woman|womans|mother|female|egg*|her",
-                "x"
+                "=X"
               ]
             ]
           },
@@ -804,8 +812,8 @@
             "any": [
               [
                 "man|mans|father|male|sperm|his",
-                "x",
-                "y"
+                "=X",
+                "=Y"
               ]
             ]
           },
@@ -814,8 +822,8 @@
             "hint": "Give the four possible offspring.",
             "any": [
               [
-                "xx",
-                "xy",
+                "=XX",
+                "=XY",
                 "offspring|children|child|babies|baby|girl*|boy*|half|50%|two|2|equal|1 1|each|ratio|could be|possible"
               ],
               {
@@ -823,7 +831,9 @@
                   "xx",
                   "xx",
                   "xy",
-                  "xy"
+                  "xy",
+                  "=XX",
+                  "=XY"
                 ],
                 "ordered": true
               },
@@ -832,7 +842,9 @@
                   "xx",
                   "xy",
                   "xx",
-                  "xy"
+                  "xy",
+                  "=XX",
+                  "=XY"
                 ],
                 "ordered": true
               }
@@ -855,6 +867,10 @@
           },
           {
             "answer": "Woman XX, man XY.",
+            "expect": 0
+          },
+          {
+            "answer": "Eggs: x, x. Sperm: x, y. Children: half xx and half xy.",
             "expect": 0
           }
         ]
@@ -955,11 +971,12 @@
             "any": [
               [
                 "female*|girl*|women|woman|daughter*|she",
-                "xx|x x|two x|2 x|x and x|x and an x|x-x|x , x"
+                "=XX|X X|two X|2 X|X and X|X and an X|X-X|X, X|2 X chromosomes|two X chromosomes"
               ],
               [
                 "female*|women|woman",
-                "same|identical|both x"
+                "same|identical",
+                "=X"
               ]
             ],
             "reject": [
@@ -989,7 +1006,7 @@
             "any": [
               [
                 "male|males|boy*|men|man|son|sons|he",
-                "xy|x y|x and y|x and a y|x and one y|an x and a y|one x and one y|x-y|x , y|y"
+                "=XY|X Y|X and Y|X and a Y|X and one Y|an X and a Y|one X and one Y|X-Y|X, Y|X and an Y|Y"
               ]
             ],
             "reject": [
@@ -1034,6 +1051,10 @@
           },
           {
             "answer": "Males are bigger.",
+            "expect": 0
+          },
+          {
+            "answer": "Females are xx whereas males are xy.",
             "expect": 0
           }
         ]
@@ -1158,10 +1179,11 @@
               [
                 "mother*|egg*|female*|woman|women|ova|ovum|she",
                 "only|all|always|every|must|can only|cannot|cant|never|no",
-                "x|y"
+                "=X|Y"
               ],
               [
-                "at least one x|always have an x|always has an x|always an x|always one x"
+                "at least one|always",
+                "=X"
               ]
             ]
           }
@@ -1204,11 +1226,11 @@
             "any": [
               [
                 "mother|female|woman|women|she|parent*",
-                "xx|x x|two x|2 x|x and x|x and an x|x-x|x , x"
+                "=XX|X X|two X|2 X|X and X|X and an X|X-X|X, X|2 X chromosomes|two X chromosomes"
               ],
               [
                 "father|male|man|men|he|parent*",
-                "xy|x y|x and y|x and a y|x and one y|an x and a y|one x and one y|x-y|x , y"
+                "=XY|X Y|X and Y|X and a Y|X and one Y|an X and a Y|one X and one Y|X-Y|X, Y|X and an Y"
               ]
             ]
           },
@@ -1233,7 +1255,7 @@
               [
                 "egg*|ova|ovum|mother|she|woman|female",
                 "always|all|only|every|can only|must|both|each",
-                "x"
+                "=X"
               ]
             ]
           },
@@ -1252,8 +1274,8 @@
             "hint": "Give the offspring from the cross.",
             "any": [
               [
-                "xx",
-                "xy",
+                "=XX",
+                "=XY",
                 "offspring|children|child|babies|baby|girl*|boy*|half|50%|two|2|equal|1 1|each|ratio|could be|possible"
               ],
               {
@@ -1261,7 +1283,9 @@
                   "xx",
                   "xx",
                   "xy",
-                  "xy"
+                  "xy",
+                  "=XX",
+                  "=XY"
                 ],
                 "ordered": true
               },
@@ -1270,7 +1294,9 @@
                   "xx",
                   "xy",
                   "xx",
-                  "xy"
+                  "xy",
+                  "=XX",
+                  "=XY"
                 ],
                 "ordered": true
               }
@@ -1283,28 +1309,32 @@
               {
                 "terms": [
                   "xx",
-                  "female*|girl*|women|woman|daughter*"
+                  "female*|girl*|women|woman|daughter*",
+                  "=XX"
                 ],
                 "ordered": true
               },
               {
                 "terms": [
                   "xy",
-                  "male|males|boy*|men|man|son|sons"
+                  "male|males|boy*|men|man|son|sons",
+                  "=XY"
                 ],
                 "ordered": true
               },
               {
                 "terms": [
                   "female*|girl*|women|woman|daughter*",
-                  "xx"
+                  "xx",
+                  "=XX"
                 ],
                 "ordered": true
               },
               {
                 "terms": [
                   "male|males|boy*|men|man|son|sons",
-                  "xy"
+                  "xy",
+                  "=XY"
                 ],
                 "ordered": true
               }
@@ -1447,11 +1477,11 @@
             "any": [
               [
                 "female*|girl*|women|woman|daughter*",
-                "xx|x x|two x|2 x|x and x|x and an x|x-x|x , x"
+                "=XX|X X|two X|2 X|X and X|X and an X|X-X|X, X|2 X chromosomes|two X chromosomes"
               ],
               [
                 "male|males|boy*|men|man|son|sons",
-                "xy|x y|x and y|x and a y|x and one y|an x and a y|one x and one y|x-y|x , y"
+                "=XY|X Y|X and Y|X and a Y|X and one Y|an X and a Y|one X and one Y|X-Y|X, Y|X and an Y"
               ]
             ],
             "reject": [
@@ -1492,7 +1522,7 @@
               [
                 "egg*|ova|ovum|mother|she|woman|female",
                 "always|all|only|every|can only|must|both|each",
-                "x"
+                "=X"
               ]
             ]
           },
@@ -1502,7 +1532,11 @@
             "any": [
               [
                 "sperm",
-                "x or y|x or a y|either|half|50%|equal|y"
+                "either|half|50%|equal"
+              ],
+              [
+                "sperm",
+                "=Y"
               ]
             ]
           },
@@ -1511,14 +1545,14 @@
             "hint": "Say what happens at fertilisation with each type of sperm.",
             "any": [
               [
-                "y",
+                "=Y",
                 "sperm",
-                "xy|boy*|male"
+                "boy*|male|=XY"
               ],
               [
-                "x",
+                "=X",
                 "sperm",
-                "xx|girl*|female"
+                "girl*|female|=XX"
               ],
               [
                 "sperm|father",
