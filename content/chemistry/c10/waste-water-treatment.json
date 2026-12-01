@@ -522,7 +522,58 @@
       "markScheme": [
         "1 mark each for any two: sewage from homes / agriculture / industry"
       ],
-      "explanation": "Urban lifestyles, farming and industry all produce large volumes of waste water."
+      "explanation": "Urban lifestyles, farming and industry all produce large volumes of waste water.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "sewage from homes",
+            "hint": "Name a source of waste water.",
+            "any": [
+              [
+                "home*|house*|domestic|sewage|toilet*|urban|household*|bathroom*"
+              ]
+            ]
+          },
+          {
+            "text": "agriculture",
+            "hint": "Name a source of waste water.",
+            "any": [
+              [
+                "agricultur*|farm*"
+              ]
+            ]
+          },
+          {
+            "text": "industry",
+            "hint": "Name a source of waste water.",
+            "any": [
+              [
+                "industr*|factor*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Sewage from homes and waste water from industry.",
+        "tests": [
+          {
+            "answer": "Sewage from homes and waste water from industry.",
+            "expect": 2
+          },
+          {
+            "answer": "homes and farms",
+            "expect": 2
+          },
+          {
+            "answer": "rain, industry",
+            "expect": 1
+          },
+          {
+            "answer": "Rain and rivers",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-waste-water-treatment-q16",
@@ -539,7 +590,44 @@
         "1 mark: sludge (solid at bottom)",
         "1 mark: effluent (liquid on top)"
       ],
-      "explanation": "Sludge and effluent are then treated by different biological processes."
+      "explanation": "Sludge and effluent are then treated by different biological processes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "sludge (solid at bottom)",
+            "hint": "Name the solid part.",
+            "any": [
+              [
+                "sludge"
+              ]
+            ]
+          },
+          {
+            "text": "effluent (liquid on top)",
+            "hint": "Name the liquid part.",
+            "any": [
+              [
+                "effluent"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Sludge, the solid that settles at the bottom, and effluent, the liquid on top.",
+        "tests": [
+          {
+            "answer": "Sludge, the solid that settles at the bottom, and effluent, the liquid on top.",
+            "expect": 2
+          },
+          {
+            "answer": "Sludge and water",
+            "expect": 1
+          },
+          {
+            "answer": "Solids and liquids",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-waste-water-treatment-q17",
@@ -556,7 +644,39 @@
       "markScheme": [
         "1 mark: methane (biogas)"
       ],
-      "explanation": "Biogas is mainly methane, which can be burned as a fuel."
+      "explanation": "Biogas is mainly methane, which can be burned as a fuel.",
+      "rubric": {
+        "points": [
+          {
+            "text": "methane (biogas)",
+            "hint": "Name the fuel gas produced.",
+            "any": [
+              [
+                "methane|biogas|ch4"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Methane.",
+        "tests": [
+          {
+            "answer": "Methane",
+            "expect": 1
+          },
+          {
+            "answer": "biogas",
+            "expect": 1
+          },
+          {
+            "answer": "Carbon dioxide",
+            "expect": 0
+          },
+          {
+            "answer": "Oxygen",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-waste-water-treatment-q18",
@@ -579,7 +699,54 @@
         "1 mark: bacteria break down the organic matter in the absence of oxygen",
         "1 mark: producing biogas (methane) / a solid that can be used as fertiliser"
       ],
-      "explanation": "Anaerobic bacteria digest the organic matter in sealed tanks."
+      "explanation": "Anaerobic bacteria digest the organic matter in sealed tanks.",
+      "rubric": {
+        "points": [
+          {
+            "text": "bacteria break down the organic matter in the absence of oxygen",
+            "hint": "What breaks down the sludge, and under what conditions?",
+            "any": [
+              [
+                "bacteri*|microb*|microorganism*",
+                "anaerobic|without oxygen|absence of oxygen|no oxygen|lack of oxygen"
+              ],
+              [
+                "anaerobic",
+                "digest*|break* down|broken down|decompos*"
+              ]
+            ],
+            "reject": [
+              [
+                "aerobic|with oxygen|oxygen is added|air is bubbled|air bubbled"
+              ]
+            ]
+          },
+          {
+            "text": "producing biogas (methane) / a solid that can be used as fertiliser",
+            "hint": "What useful products are made?",
+            "any": [
+              [
+                "methane|biogas|ch4|fertilis*|fertiliz*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The sludge undergoes anaerobic digestion: bacteria break down the organic matter in the absence of oxygen. This produces biogas (methane), which can be used as a fuel, and a solid that can be used as fertiliser.",
+        "tests": [
+          {
+            "answer": "The sludge undergoes anaerobic digestion: bacteria break down the organic matter in the absence of oxygen. This produces biogas (methane), which can be used as a fuel, and a solid that can be used as fertiliser.",
+            "expect": 2
+          },
+          {
+            "answer": "It produces methane.",
+            "expect": 1
+          },
+          {
+            "answer": "Air is bubbled through it and aerobic bacteria break it down.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-waste-water-treatment-q19",
@@ -598,7 +765,54 @@
         "1 mark: industrial waste water may contain harmful chemicals (for example toxic metal compounds)",
         "1 mark: these are not removed by biological treatment and must be removed before release"
       ],
-      "explanation": "Bacteria break down organic matter, but toxic chemicals need other methods to remove them."
+      "explanation": "Bacteria break down organic matter, but toxic chemicals need other methods to remove them.",
+      "rubric": {
+        "points": [
+          {
+            "text": "industrial waste water may contain harmful chemicals (for example toxic metal compounds)",
+            "hint": "What might industrial waste water contain that sewage does not?",
+            "any": [
+              [
+                "toxic|poison*|heavy metal*|metal compound*|harmful chemical*|dangerous chemical*|metal ion*|chemicals"
+              ]
+            ]
+          },
+          {
+            "text": "these are not removed by biological treatment and must be removed before release",
+            "hint": "Can the normal sewage treatment deal with these?",
+            "any": [
+              [
+                "bacteri*|biological|microb*|sedimentation|normal treatment|usual treatment|sewage treatment",
+                "not|doesnt|dont|wont|never|cannot|cant|isnt|without|no|unable",
+                "remov*|break* down|broken down|treat*|destroy*|deal with|get rid"
+              ],
+              [
+                "kill*|harm*|poison*",
+                "bacteri*|microb*"
+              ],
+              [
+                "remov*",
+                "before"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Industrial waste water may contain harmful chemicals, such as toxic metal compounds. These are not removed by the biological treatment used for sewage, so they must be removed by extra treatment before the water is released.",
+        "tests": [
+          {
+            "answer": "Industrial waste water may contain harmful chemicals, such as toxic metal compounds. These are not removed by the biological treatment used for sewage, so they must be removed by extra treatment before the water is released.",
+            "expect": 2
+          },
+          {
+            "answer": "It contains toxic metal compounds.",
+            "expect": 1
+          },
+          {
+            "answer": "It is dirtier.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-waste-water-treatment-q20",
@@ -619,7 +833,53 @@
         "1 mark: it contains harmful microbes that could spread disease",
         "1 mark: organic matter / harmful chemicals would pollute the river and harm living organisms"
       ],
-      "explanation": "Untreated sewage spreads disease and organic matter is broken down by microbes that use up oxygen in the river, harming fish."
+      "explanation": "Untreated sewage spreads disease and organic matter is broken down by microbes that use up oxygen in the river, harming fish.",
+      "rubric": {
+        "points": [
+          {
+            "text": "it contains harmful microbes that could spread disease",
+            "hint": "What living things in sewage are a danger to people?",
+            "any": [
+              [
+                "microb*|bacteri*|pathogen*|germ*|microorganism*|micro-organism*|virus*",
+                "disease*|ill*|infect*|harmful|sick*"
+              ],
+              [
+                "disease*|cholera|typhoid"
+              ]
+            ]
+          },
+          {
+            "text": "organic matter / harmful chemicals would pollute the river and harm living organisms",
+            "hint": "What would the waste do to the river and the life in it?",
+            "any": [
+              [
+                "organic matter|chemical*|pollut*|toxic|sewage|waste",
+                "fish|organism*|wildlife|animals|plants|life|habitat*|oxygen|ecosystem*|aquatic"
+              ],
+              [
+                "oxygen",
+                "use* up|deplet*|less|reduc*|lower"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Waste water contains harmful microbes that could spread disease. It also contains organic matter and harmful chemicals that would pollute the river; microbes breaking down the organic matter use up oxygen, which harms fish and other living organisms.",
+        "tests": [
+          {
+            "answer": "Waste water contains harmful microbes that could spread disease. It also contains organic matter and harmful chemicals that would pollute the river; microbes breaking down the organic matter use up oxygen, which harms fish and other living organisms.",
+            "expect": 2
+          },
+          {
+            "answer": "It contains bacteria that cause disease.",
+            "expect": 1
+          },
+          {
+            "answer": "It smells bad.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-waste-water-treatment-q21",
@@ -642,7 +902,62 @@
         "1 mark: so it uses more energy and costs more",
         "1 mark: many people are unwilling to drink water made from sewage"
       ],
-      "explanation": "Ground water is already fairly clean, so it is cheaper and more acceptable to use."
+      "explanation": "Ground water is already fairly clean, so it is cheaper and more acceptable to use.",
+      "rubric": {
+        "points": [
+          {
+            "text": "waste water needs many more treatment stages (to remove organic matter, microbes and chemicals)",
+            "hint": "Compare how much treatment each source needs.",
+            "any": [
+              [
+                "more|many|extra|several|lots of|additional|longer",
+                "stage*|step*|treatment*|process*|purif*"
+              ],
+              [
+                "remov*",
+                "organic matter|microb*|bacteri*|chemical*|pathogen*"
+              ]
+            ]
+          },
+          {
+            "text": "so it uses more energy and costs more",
+            "hint": "What does extra treatment mean for cost?",
+            "any": [
+              [
+                "energy|cost*|expensive|money"
+              ]
+            ]
+          },
+          {
+            "text": "many people are unwilling to drink water made from sewage",
+            "hint": "Think about how the public would feel.",
+            "any": [
+              [
+                "people|public|consumer*|customer*",
+                "unwilling|not want|dont want|wouldnt want|refuse*|disgust*|object*|accept*|happy|like|worried|concern*|put off|reluctant|trust"
+              ],
+              [
+                "yuck|disgust*|psycholog*|public perception|acceptab*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Waste water needs many more treatment stages to remove organic matter, harmful microbes and chemicals, so it uses more energy and costs more. Also, many people are unwilling to drink water that has been made from sewage.",
+        "tests": [
+          {
+            "answer": "Waste water needs many more treatment stages to remove organic matter, harmful microbes and chemicals, so it uses more energy and costs more. Also, many people are unwilling to drink water that has been made from sewage.",
+            "expect": 3
+          },
+          {
+            "answer": "It is more expensive.",
+            "expect": 1
+          },
+          {
+            "answer": "Waste water is dirty.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-waste-water-treatment-q22",
@@ -662,7 +977,45 @@
         "1 mark: effluent still contains dissolved organic matter and harmful microbes",
         "1 mark: it needs aerobic biological treatment (and further purification and sterilising) before it could be safe"
       ],
-      "explanation": "Sedimentation only lets heavy solids settle; it does not remove dissolved or tiny suspended material or kill microbes."
+      "explanation": "Sedimentation only lets heavy solids settle; it does not remove dissolved or tiny suspended material or kill microbes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "effluent still contains dissolved organic matter and harmful microbes",
+            "hint": "What is still in the effluent after sedimentation?",
+            "any": [
+              [
+                "organic matter|microb*|bacteri*|pathogen*|germ*|microorganism*|micro-organism*|virus*|dissolved|chemical*",
+                "still|contain*|remain*|left|has"
+              ]
+            ]
+          },
+          {
+            "text": "it needs aerobic biological treatment (and further purification and sterilising) before it could be safe",
+            "hint": "What further treatment is needed?",
+            "any": [
+              [
+                "aerobic|biological treatment|steril*|chlorin*|purif*|disinfect*|ozone|ultraviolet|uv"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Sedimentation only removes heavy solids, so the effluent still contains dissolved organic matter and harmful microbes. It needs aerobic biological treatment, then further purification and sterilising, before it could be safe to drink.",
+        "tests": [
+          {
+            "answer": "Sedimentation only removes heavy solids, so the effluent still contains dissolved organic matter and harmful microbes. It needs aerobic biological treatment, then further purification and sterilising, before it could be safe to drink.",
+            "expect": 2
+          },
+          {
+            "answer": "It still has microbes in it.",
+            "expect": 1
+          },
+          {
+            "answer": "The student is wrong because it is dirty.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-waste-water-treatment-q23",
@@ -677,7 +1030,178 @@
         "Level 2 (3 to 4 marks): most stages described, with some detail, but possibly with minor errors in order or terms.",
         "Level 1 (1 to 2 marks): one or two stages named or simple descriptions."
       ],
-      "explanation": "The key is the split after sedimentation: sludge goes to anaerobic digestion, effluent to aerobic treatment."
+      "explanation": "The key is the split after sedimentation: sludge goes to anaerobic digestion, effluent to aerobic treatment.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Screening removes large objects such as rags and plastics",
+            "hint": "What is the first stage?",
+            "any": [
+              [
+                "screen*"
+              ],
+              [
+                "mesh|sieve*|grid",
+                "large|rag*|plastic*|object*|solid*|rubbish|debris|remov*|twig*"
+              ]
+            ]
+          },
+          {
+            "text": "Grit removal lets sand and stones settle",
+            "hint": "How are sand and stones removed?",
+            "any": [
+              [
+                "grit"
+              ]
+            ]
+          },
+          {
+            "text": "Sedimentation in settlement tanks",
+            "hint": "Name the stage that separates solids and liquid.",
+            "any": [
+              [
+                "sediment*|settlement tank*|settling tank*"
+              ]
+            ]
+          },
+          {
+            "text": "Heavy solids sink as sewage sludge",
+            "hint": "What forms at the bottom of the tank?",
+            "any": [
+              [
+                "sludge",
+                "sink*|settle*|bottom|heavy|solid*"
+              ]
+            ]
+          },
+          {
+            "text": "Liquid effluent removed from the top",
+            "hint": "What is removed from the top of the tank?",
+            "any": [
+              [
+                "effluent",
+                "top|liquid|removed|above"
+              ]
+            ]
+          },
+          {
+            "text": "Sludge undergoes anaerobic digestion by bacteria (without oxygen)",
+            "hint": "What happens to the sludge?",
+            "any": [
+              [
+                "sludge|digest*",
+                "anaerobic|without oxygen|absence of oxygen|no oxygen|lack of oxygen"
+              ]
+            ],
+            "reject": [
+              [
+                "sludge undergoes aerobic|aerobic digestion of the sludge|sludge is aerated|sludge is treated aerobically|effluent undergoes anaerobic|anaerobic treatment of the effluent|effluent is treated anaerobically|effluent is digested anaerobically"
+              ]
+            ]
+          },
+          {
+            "text": "Biogas (methane) produced and used as fuel; digested sludge used as fertiliser",
+            "hint": "What useful products come from the sludge?",
+            "any": [
+              [
+                "methane|biogas|fertilis*|fertiliz*"
+              ]
+            ]
+          },
+          {
+            "text": "Effluent undergoes aerobic biological treatment; air bubbled through",
+            "hint": "What happens to the effluent?",
+            "any": [
+              [
+                "effluent|it",
+                "aerobic|air|oxygen",
+                "bacteri*|biological|treat*|bubbl*|break* down|microb*"
+              ]
+            ],
+            "reject": [
+              [
+                "sludge undergoes aerobic|aerobic digestion of the sludge|sludge is aerated|sludge is treated aerobically|effluent undergoes anaerobic|anaerobic treatment of the effluent|effluent is treated anaerobically|effluent is digested anaerobically"
+              ]
+            ]
+          },
+          {
+            "text": "Bacteria break down organic matter and harmful microbes",
+            "hint": "What do the bacteria do?",
+            "any": [
+              [
+                "bacteri*|microb*|microorganism*",
+                "break* down|broken down|digest*|decompos*|feed on|consume*",
+                "organic|matter|waste|sewage|microb*|pathogen*"
+              ]
+            ]
+          },
+          {
+            "text": "Treated water released",
+            "hint": "What happens to the water at the end?",
+            "any": [
+              [
+                "release*|discharg*",
+                "river*|sea|environment|water"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 8,
+            "mark": 6,
+            "requires": [
+              3,
+              6,
+              8
+            ]
+          },
+          {
+            "points": 7,
+            "mark": 5,
+            "requires": [
+              6,
+              8
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "First, screening removes large objects such as rags and plastics, and grit removal lets sand and stones settle out. Next, the sewage goes into settlement tanks for sedimentation. The heavy solids sink to the bottom as sewage sludge, and the liquid effluent is removed from the top. The sludge undergoes anaerobic digestion, where bacteria break it down without oxygen. This produces biogas (methane), which is used as a fuel, and the digested sludge is used as fertiliser. The effluent undergoes aerobic biological treatment: air is bubbled through it so that aerobic bacteria break down the organic matter and harmful microbes. The treated water is then released into the river.",
+        "tests": [
+          {
+            "answer": "First, screening removes large objects such as rags and plastics, and grit removal lets sand and stones settle out. Next, the sewage goes into settlement tanks for sedimentation. The heavy solids sink to the bottom as sewage sludge, and the liquid effluent is removed from the top. The sludge undergoes anaerobic digestion, where bacteria break it down without oxygen. This produces biogas (methane), which is used as a fuel, and the digested sludge is used as fertiliser. The effluent undergoes aerobic biological treatment: air is bubbled through it so that aerobic bacteria break down the organic matter and harmful microbes. The treated water is then released into the river.",
+            "expect": 6
+          },
+          {
+            "answer": "The sewage is screened to remove large objects. Then sedimentation happens and sludge settles at the bottom. The sludge is digested anaerobically.",
+            "expect": 3
+          },
+          {
+            "answer": "The sewage is screened and then cleaned.",
+            "expect": 1
+          },
+          {
+            "answer": "The water is cleaned and put back in the river.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-waste-water-treatment-q24",
@@ -691,7 +1215,128 @@
         "Level 2 (3 to 4 marks): clear comparison of all three sources, referring to the processing needed and energy or cost.",
         "Level 1 (1 to 2 marks): simple statements about one or two sources."
       ],
-      "explanation": "Comparisons should rank the sources and give reasons linked to treatment steps and energy."
+      "explanation": "Comparisons should rank the sources and give reasons linked to treatment steps and energy.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Ground water is naturally filtered so only needs filtering and sterilising; lowest energy and cost",
+            "hint": "How much treatment does ground water need?",
+            "any": [
+              [
+                "ground water|groundwater|aquifer*",
+                "filter*|steril*|clean*|easy|easiest|little treatment|less treatment|only|cheap*|less energy|lowest"
+              ]
+            ]
+          },
+          {
+            "text": "But ground water supply may be limited in a dry region",
+            "hint": "What is the problem with ground water in this town?",
+            "any": [
+              [
+                "ground water|groundwater|aquifer*|it",
+                "limited|scarce|run out|not enough|shortage|small supply|may not|little rain|dry"
+              ]
+            ]
+          },
+          {
+            "text": "Waste water needs screening, sedimentation, biological treatment, then further purification and sterilising",
+            "hint": "How much treatment does waste water need?",
+            "any": [
+              [
+                "waste water|wastewater|sewage",
+                "screen*|sediment*|biological|stages|steps|treatment*|bacteri*|purif*|steril*"
+              ]
+            ]
+          },
+          {
+            "text": "Waste water treatment needs more energy, and there may be public objections",
+            "hint": "What are the costs or drawbacks of using waste water?",
+            "any": [
+              [
+                "waste water|wastewater|sewage",
+                "energy|cost*|expensive|people|public|unwilling|object*|disgust*|accept*"
+              ]
+            ]
+          },
+          {
+            "text": "Desalination of sea water needs large amounts of energy and is expensive",
+            "hint": "What is the main drawback of desalination?",
+            "any": [
+              [
+                "sea water|seawater|desalinat*|sea",
+                "energy|expensive|cost*"
+              ]
+            ]
+          },
+          {
+            "text": "Desalination by distillation or reverse osmosis",
+            "hint": "Name a desalination method.",
+            "any": [
+              [
+                "distil*|reverse osmosis|membrane*"
+              ]
+            ]
+          },
+          {
+            "text": "Sea water is plentiful on the coast",
+            "hint": "What is the advantage of sea water here?",
+            "any": [
+              [
+                "sea water|seawater|sea",
+                "plentiful|lots|large|unlimited|coast*|abundant|plenty"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Ground water is the easiest source because it is naturally filtered, so it only needs filtering and sterilising, which uses the least energy and costs least. However, in a dry region the supply of ground water may be limited. Waste water needs screening, sedimentation and biological treatment, then further purification and sterilising, so it uses more energy, and some people may object to drinking it. Sea water is plentiful on the coast, but desalination by distillation or reverse osmosis needs large amounts of energy, so it is the most expensive.",
+        "tests": [
+          {
+            "answer": "Ground water is the easiest source because it is naturally filtered, so it only needs filtering and sterilising, which uses the least energy and costs least. However, in a dry region the supply of ground water may be limited. Waste water needs screening, sedimentation and biological treatment, then further purification and sterilising, so it uses more energy, and some people may object to drinking it. Sea water is plentiful on the coast, but desalination by distillation or reverse osmosis needs large amounts of energy, so it is the most expensive.",
+            "expect": 4
+          },
+          {
+            "answer": "Desalination uses a lot of energy. Ground water is easy to clean.",
+            "expect": 2
+          },
+          {
+            "answer": "Ground water only needs sterilising. Waste water needs many treatment stages. Desalinating sea water is expensive.",
+            "expect": 3
+          },
+          {
+            "answer": "They all give clean water.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-waste-water-treatment-q25",
@@ -730,7 +1375,39 @@
       "markScheme": [
         "1 mark: bacteria (microorganisms)"
       ],
-      "explanation": "Useful bacteria break down organic matter: anaerobic bacteria in sludge, aerobic bacteria in effluent."
+      "explanation": "Useful bacteria break down organic matter: anaerobic bacteria in sludge, aerobic bacteria in effluent.",
+      "rubric": {
+        "points": [
+          {
+            "text": "bacteria (microorganisms)",
+            "hint": "Name the living things involved.",
+            "any": [
+              [
+                "bacteri*|microb*|microorganism*|micro-organism*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Bacteria.",
+        "tests": [
+          {
+            "answer": "Bacteria",
+            "expect": 1
+          },
+          {
+            "answer": "microorganisms",
+            "expect": 1
+          },
+          {
+            "answer": "Oxygen",
+            "expect": 0
+          },
+          {
+            "answer": "Chlorine",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c10-waste-water-treatment-q27",
@@ -751,7 +1428,49 @@
         "1 mark: it contains nutrients (for example nitrogen and phosphorus compounds)",
         "1 mark: which plants need for growth / so less manufactured fertiliser is needed"
       ],
-      "explanation": "Human waste is rich in nitrogen and phosphorus compounds, which remain in the digested sludge."
+      "explanation": "Human waste is rich in nitrogen and phosphorus compounds, which remain in the digested sludge.",
+      "rubric": {
+        "points": [
+          {
+            "text": "it contains nutrients (for example nitrogen and phosphorus compounds)",
+            "hint": "What useful substances does the solid contain?",
+            "any": [
+              [
+                "nutrient*|nitrogen|phosphorus|phosphate*|nitrate*|mineral*|potassium|npk|organic matter"
+              ]
+            ]
+          },
+          {
+            "text": "which plants need for growth / so less manufactured fertiliser is needed",
+            "hint": "Why do farmers want these substances?",
+            "any": [
+              [
+                "plant*|crop*",
+                "grow*|growth|need*|yield*|healthy"
+              ],
+              [
+                "less|fewer|reduc*|replace*|instead|save*",
+                "fertilis*|fertiliz*|artificial|manufactured|synthetic"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It contains nutrients such as nitrogen and phosphorus compounds, which plants need for growth, so less manufactured fertiliser is needed.",
+        "tests": [
+          {
+            "answer": "It contains nutrients such as nitrogen and phosphorus compounds, which plants need for growth, so less manufactured fertiliser is needed.",
+            "expect": 2
+          },
+          {
+            "answer": "It contains nitrogen.",
+            "expect": 1
+          },
+          {
+            "answer": "It is solid and smells.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

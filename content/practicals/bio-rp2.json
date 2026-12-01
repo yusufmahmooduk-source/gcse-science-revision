@@ -272,7 +272,63 @@
         "1 mark: it is a control",
         "1 mark: to show that any clear zone is caused by the antiseptic and not by the paper disc (or handling)"
       ],
-      "explanation": "If the water disc has no clear zone, then the clear zones around the other discs must be due to the antiseptics. Without a control you could not be sure the disc itself was not affecting growth."
+      "explanation": "If the water disc has no clear zone, then the clear zones around the other discs must be due to the antiseptics. Without a control you could not be sure the disc itself was not affecting growth.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It is a control",
+            "hint": "What is the name for a disc that is set up for comparison?",
+            "any": [
+              [
+                "control"
+              ],
+              [
+                "compar*"
+              ]
+            ],
+            "reject": [
+              [
+                "control variable"
+              ]
+            ]
+          },
+          {
+            "text": "To show that any clear zone is caused by the antiseptic and not by the paper disc (or handling)",
+            "hint": "What does disc W allow you to rule out?",
+            "any": [
+              [
+                "disc|paper|water|handling",
+                "not|no|doesnt|dont|didnt|nothing|isnt|wont",
+                "affect*|effect|kill*|stop*|zone|clear*|growth|inhibit*|cause*"
+              ],
+              [
+                "clear zone|zone|clear area|clearing|effect|bacteria killed|kill*|no growth",
+                "due to|caused by|because of|from|only",
+                "antiseptic*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It is a control. It shows that any clear zone is caused by the antiseptic and not by the paper disc itself.",
+        "tests": [
+          {
+            "answer": "It is a control. It shows that any clear zone is caused by the antiseptic and not by the paper disc itself.",
+            "expect": 2
+          },
+          {
+            "answer": "It is a control.",
+            "expect": 1
+          },
+          {
+            "answer": "To show that the paper disc on its own does not kill the bacteria.",
+            "expect": 1
+          },
+          {
+            "answer": "To see what happens with water.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp2-q07",
@@ -291,7 +347,59 @@
         "1 mark: to kill any (unwanted) microorganisms present",
         "1 mark: so the culture is not contaminated and only the bacterium being investigated grows"
       ],
-      "explanation": "Agar and dishes could contain other bacteria or fungal spores. Contaminants would compete with the test bacterium and could even be pathogens. Autoclaving uses steam under pressure to kill them."
+      "explanation": "Agar and dishes could contain other bacteria or fungal spores. Contaminants would compete with the test bacterium and could even be pathogens. Autoclaving uses steam under pressure to kill them.",
+      "rubric": {
+        "points": [
+          {
+            "text": "To kill any (unwanted) microorganisms present",
+            "hint": "What does sterilising do?",
+            "any": [
+              [
+                "kill*|destroy*|remove*|get rid",
+                "microorganism*|micro-organism*|microbe*|bacteria|bacterium|fung*|spore*|germ*|organism*"
+              ]
+            ]
+          },
+          {
+            "text": "So the culture is not contaminated and only the bacterium being investigated grows",
+            "hint": "Why would anything else growing on the plate be a problem?",
+            "any": [
+              [
+                "prevent*|avoid*|stop*|reduce*|free|minimi*",
+                "contaminat*"
+              ],
+              [
+                "not|no|isnt|wont|doesnt|without",
+                "contaminat*"
+              ],
+              [
+                "only",
+                "bacteri*|microorganism*|culture|species|one",
+                "grow*|present"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "To kill any unwanted microorganisms that are present. This means the culture is not contaminated, so only the bacterium being investigated grows.",
+        "tests": [
+          {
+            "answer": "To kill any unwanted microorganisms that are present. This means the culture is not contaminated, so only the bacterium being investigated grows.",
+            "expect": 2
+          },
+          {
+            "answer": "To kill bacteria.",
+            "expect": 1
+          },
+          {
+            "answer": "To prevent contamination.",
+            "expect": 1
+          },
+          {
+            "answer": "To keep it clean and make it safe.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp2-q08",
@@ -409,7 +517,61 @@
         "1 mark: so each disc holds the same volume (amount) of antiseptic",
         "1 mark: because the amount of antiseptic affects the size of the clear zone, so only the type of antiseptic changes (fair test)"
       ],
-      "explanation": "A larger disc, or one soaked for longer, would release more antiseptic into the agar and produce a bigger clear zone even if the antiseptic was no more effective."
+      "explanation": "A larger disc, or one soaked for longer, would release more antiseptic into the agar and produce a bigger clear zone even if the antiseptic was no more effective.",
+      "rubric": {
+        "points": [
+          {
+            "text": "So each disc holds the same volume (amount) of antiseptic",
+            "hint": "Think about how much antiseptic each disc carries.",
+            "any": [
+              [
+                "same|equal|identical",
+                "volume|amount|quantity",
+                "antiseptic|absorb*|soak*|hold*"
+              ],
+              [
+                "bigger|larger|longer",
+                "more",
+                "antiseptic"
+              ]
+            ]
+          },
+          {
+            "text": "Because the amount of antiseptic affects the size of the clear zone, so only the type of antiseptic changes (fair test)",
+            "hint": "Why does the amount of antiseptic matter for the results?",
+            "any": [
+              [
+                "fair test|control variable|controlled variable"
+              ],
+              [
+                "only",
+                "type|antiseptic",
+                "chang*|vary|varies|differ*|independent|affect*"
+              ],
+              [
+                "amount|volume|more|less",
+                "antiseptic",
+                "zone|clear"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "So that each disc holds the same volume of antiseptic. The amount of antiseptic affects the size of the clear zone, so only the type of antiseptic changes and it is a fair test.",
+        "tests": [
+          {
+            "answer": "So that each disc holds the same volume of antiseptic. The amount of antiseptic affects the size of the clear zone, so only the type of antiseptic changes and it is a fair test.",
+            "expect": 2
+          },
+          {
+            "answer": "It is a fair test.",
+            "expect": 1
+          },
+          {
+            "answer": "So it looks neat and tidy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp2-q12",
@@ -431,7 +593,61 @@
         "1 mark: measure the diameter at right angles (in two or more directions)",
         "1 mark: calculate the mean diameter and use half of it as r in πr² (or place the dish over graph paper and count squares)"
       ],
-      "explanation": "One measurement of an irregular zone may be too large or too small. Averaging several diameters, or counting squares on a grid, gives a better estimate of the true area."
+      "explanation": "One measurement of an irregular zone may be too large or too small. Averaging several diameters, or counting squares on a grid, gives a better estimate of the true area.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Measure the diameter at right angles (in two or more directions)",
+            "hint": "One measurement of an irregular shape is not enough. What should be measured, and how?",
+            "any": [
+              [
+                "diameter*|width*|across|radius|radii",
+                "two|2|several|more than one|different|right angle*|perpendicular|90|multiple|both|three|3|four|4|many"
+              ]
+            ]
+          },
+          {
+            "text": "Calculate the mean diameter and use half of it as r in πr² (or place the dish over graph paper and count squares)",
+            "hint": "How do you combine the measurements to get an area?",
+            "any": [
+              [
+                "mean|average",
+                "diameter*|radius|radii|width*|reading*|measurement*|value*"
+              ],
+              [
+                "graph paper|grid|squared paper",
+                "count*|square*|over|on|place*"
+              ],
+              [
+                "count*",
+                "square*"
+              ],
+              [
+                "image analysis|software"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Measure the diameter of the clear zone in two directions at right angles to each other. Calculate the mean diameter, halve it to get the radius r, and use area = πr².",
+        "tests": [
+          {
+            "answer": "Measure the diameter of the clear zone in two directions at right angles to each other. Calculate the mean diameter, halve it to get the radius r, and use area = πr².",
+            "expect": 2
+          },
+          {
+            "answer": "Place the dish over graph paper and count the squares inside the clear zone.",
+            "expect": 1
+          },
+          {
+            "answer": "Measure the diameter several times.",
+            "expect": 1
+          },
+          {
+            "answer": "Use a ruler and measure it more carefully.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp2-q13",
@@ -450,7 +666,49 @@
         "1 mark: pass through a hot Bunsen flame (until red hot) and allow to cool",
         "1 mark: to kill any microorganisms on it (so the culture is not contaminated)"
       ],
-      "explanation": "Heating to red hot kills microorganisms. The loop must cool before use, otherwise it would kill the bacteria being transferred."
+      "explanation": "Heating to red hot kills microorganisms. The loop must cool before use, otherwise it would kill the bacteria being transferred.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Pass through a hot Bunsen flame (until red hot) and allow to cool",
+            "hint": "How is the loop heated?",
+            "any": [
+              [
+                "flame|bunsen|red hot|red-hot"
+              ]
+            ]
+          },
+          {
+            "text": "To kill any microorganisms on it (so the culture is not contaminated)",
+            "hint": "What does heating the loop achieve?",
+            "any": [
+              [
+                "kill*|destroy*",
+                "microorganism*|micro-organism*|microbe*|bacteria|bacterium|fung*|spore*|germ*|organism*"
+              ],
+              [
+                "prevent*|avoid*|stop*|reduce*|not|no",
+                "contaminat*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Pass the loop through a hot Bunsen burner flame until it glows red hot, then let it cool. This kills any microorganisms on the loop, so the culture is not contaminated.",
+        "tests": [
+          {
+            "answer": "Pass the loop through a hot Bunsen burner flame until it glows red hot, then let it cool. This kills any microorganisms on the loop, so the culture is not contaminated.",
+            "expect": 2
+          },
+          {
+            "answer": "Heat it in a Bunsen flame.",
+            "expect": 1
+          },
+          {
+            "answer": "Wash it with water to clean it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp2-q14",
@@ -466,7 +724,204 @@
         "Level 1 (1 to 2 marks): simple, relevant statements such as placing discs of antiseptic on agar and looking at clear zones, with little detail.",
         "0 marks: no relevant content."
       ],
-      "explanation": "High-scoring answers combine a valid comparison (same disc size, same bacterium, control disc) with safe aseptic technique and a clear way of measuring the outcome (diameter, then area using πr²)."
+      "explanation": "High-scoring answers combine a valid comparison (same disc size, same bacterium, control disc) with safe aseptic technique and a clear way of measuring the outcome (diameter, then area using πr²).",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Sterilise Petri dishes and agar (autoclave)",
+            "hint": "What must be done to the equipment before use?",
+            "any": [
+              [
+                "steril*|autoclav*",
+                "dish*|agar|plate*|equipment|petri"
+              ],
+              [
+                "autoclav*"
+              ]
+            ]
+          },
+          {
+            "text": "Aseptic technique: disinfect bench, work near a Bunsen flame, lift the lid only slightly, use sterile pipette, spreader and forceps",
+            "hint": "How do you stop microorganisms from the air or bench getting in?",
+            "any": [
+              [
+                "disinfect*",
+                "bench|surface|table"
+              ],
+              [
+                "flame|bunsen",
+                "near|next to|close|beside|by|upward*|air"
+              ],
+              [
+                "lid",
+                "slight*|partly|partially|little|briefly|angle|quickly"
+              ],
+              [
+                "steril*",
+                "pipette|spreader|forceps"
+              ]
+            ]
+          },
+          {
+            "text": "Add bacterial culture and spread it evenly over the agar",
+            "hint": "How do the bacteria get onto the plate?",
+            "any": [
+              [
+                "bacteri*|culture",
+                "spread*|evenly|pipette|add*|pour*|spreader"
+              ]
+            ]
+          },
+          {
+            "text": "Soak same-sized paper discs in each antiseptic (the independent variable)",
+            "hint": "How are the different antiseptics tested?",
+            "any": [
+              [
+                "disc*|paper",
+                "antiseptic*"
+              ]
+            ]
+          },
+          {
+            "text": "Include a disc soaked in sterile water as a control",
+            "hint": "How would you show the disc itself has no effect?",
+            "any": [
+              [
+                "water",
+                "disc*|control"
+              ],
+              [
+                "control",
+                "disc*"
+              ]
+            ]
+          },
+          {
+            "text": "Tape the lid (not sealed) and incubate upside down at 25 °C for about 48 hours",
+            "hint": "How and where are the plates left to grow?",
+            "any": [
+              [
+                "incubat*|leave|left|oven",
+                "25|°c|degrees|temperature|48|hour*|day*|upside"
+              ],
+              [
+                "tape*",
+                "lid"
+              ]
+            ],
+            "reject": [
+              [
+                "incubat*|leave|left|oven",
+                "37"
+              ]
+            ]
+          },
+          {
+            "text": "Measure the diameter of the clear zone and calculate area = πr²",
+            "hint": "What do you measure to compare the antiseptics?",
+            "any": [
+              [
+                "diameter*|area|radius|measure*|size",
+                "zone|clear area|clearing|inhibition"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat and calculate a mean",
+            "hint": "How do you make the results more reliable?",
+            "any": [
+              [
+                "repeat*|replicate*",
+                "plate*|dish*|experiment*|investigation|test*|it|each|times"
+              ],
+              [
+                "mean|average"
+              ]
+            ]
+          },
+          {
+            "text": "Control variables: same size discs, same soaking time, same concentration of antiseptic",
+            "hint": "What must be the same about each disc of antiseptic?",
+            "any": [
+              [
+                "same|equal|identical|constant",
+                "size*|sized|time|concentration|volume of antiseptic|amount of antiseptic"
+              ]
+            ]
+          },
+          {
+            "text": "Control variables: same bacterium, same volume of culture, same agar, same temperature and time",
+            "hint": "What else must be kept the same for every plate?",
+            "any": [
+              [
+                "same|equal|identical|constant",
+                "bacteri*|species|culture|agar|temperature|incubation"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 8,
+            "mark": 6,
+            "requires": [
+              4,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "points": 7,
+            "mark": 5,
+            "requires": [
+              4,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 4
+          },
+          {
+            "points": 4,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Sterilise the Petri dishes and nutrient agar in an autoclave before use. Disinfect the bench and work next to a lit Bunsen burner flame. Label the base of each dish. Lift the lid slightly and use a sterile pipette to add the bacterial culture, then spread it evenly with a sterile spreader. Use sterile forceps to soak paper discs of the same size in each antiseptic for the same time. Also soak a disc in sterile water as a control. Place the discs evenly spaced on the agar. Tape the lid on with two strips of tape, but do not seal it completely. Incubate the dish upside down at 25 °C for about 48 hours. Measure the diameter of the clear zone around each disc and calculate its area using πr². Repeat with three plates and calculate a mean area for each antiseptic. Keep the bacterium, the volume of culture, the agar and the incubation temperature the same.",
+        "tests": [
+          {
+            "answer": "Sterilise the Petri dishes and nutrient agar in an autoclave before use. Disinfect the bench and work next to a lit Bunsen burner flame. Label the base of each dish. Lift the lid slightly and use a sterile pipette to add the bacterial culture, then spread it evenly with a sterile spreader. Use sterile forceps to soak paper discs of the same size in each antiseptic for the same time. Also soak a disc in sterile water as a control. Place the discs evenly spaced on the agar. Tape the lid on with two strips of tape, but do not seal it completely. Incubate the dish upside down at 25 °C for about 48 hours. Measure the diameter of the clear zone around each disc and calculate its area using πr². Repeat with three plates and calculate a mean area for each antiseptic. Keep the bacterium, the volume of culture, the agar and the incubation temperature the same.",
+            "expect": 6
+          },
+          {
+            "answer": "Sterilise the Petri dishes and nutrient agar in an autoclave before use. Disinfect the bench and work next to a lit Bunsen burner flame. Label the base of each dish. Lift the lid slightly and use a sterile pipette to add the bacterial culture, then spread it evenly with a sterile spreader. Use sterile forceps to soak paper discs of the same size in each antiseptic for the same time. Also soak a disc in sterile water as a control. Place the discs evenly spaced on the agar. Tape the lid on with two strips of tape, but do not seal it completely. Incubate the dish upside down at 25 °C for about 48 hours. Measure the diameter of the clear zone around each disc and calculate its area using πr². Keep the bacterium, the volume of culture, the agar and the incubation temperature the same.",
+            "expect": 5
+          },
+          {
+            "answer": "Spread bacteria on an agar plate. Put paper discs soaked in different antiseptics on the agar. Leave it in an incubator at 25 °C. Measure the clear zone around each disc.",
+            "expect": 3
+          },
+          {
+            "answer": "Put antiseptic discs on agar and look at the clear zone.",
+            "expect": 1
+          },
+          {
+            "answer": "Put antiseptic on the bacteria and see which kills the most.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp2-q15",
@@ -520,7 +975,166 @@
         "Level 1 (1 to 2 marks): a one-sided answer, either simply agreeing that B had the biggest zone or giving a single limitation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "'Evaluate' needs points for and against plus a judgement. The data support B being most effective against this bacterium on agar, but the conclusion goes beyond the evidence because wounds involve different bacteria, temperatures and living tissue."
+      "explanation": "'Evaluate' needs points for and against plus a judgement. The data support B being most effective against this bacterium on agar, but the conclusion goes beyond the evidence because wounds involve different bacteria, temperatures and living tissue.",
+      "rubric": {
+        "points": [
+          {
+            "text": "B gave the largest mean clear zone (380 mm²), so it was most effective against this bacterium in this test",
+            "hint": "What do the data show in favour of the conclusion?",
+            "any": [
+              [
+                "b|380",
+                "largest|biggest|highest|most|greatest|larger|bigger|best|380"
+              ]
+            ]
+          },
+          {
+            "text": "Repeats were close, so results are repeatable",
+            "hint": "Look at the three plates for each antiseptic.",
+            "any": [
+              [
+                "repeat*|results|plates|values|readings",
+                "close|similar|consistent|repeatable|little variation|small range|reliable"
+              ]
+            ]
+          },
+          {
+            "text": "The water control showed no effect",
+            "hint": "What does the sterile water row show?",
+            "any": [
+              [
+                "water|control",
+                "0|no|zero|none|nothing"
+              ]
+            ]
+          },
+          {
+            "text": "Only one species of bacterium was tested; others may respond differently",
+            "hint": "Think about which microorganisms were tested.",
+            "any": [
+              [
+                "one|single|only",
+                "species|bacteri*|type|kind"
+              ],
+              [
+                "other|different",
+                "bacteri*|species|microorganism*|pathogen*"
+              ]
+            ]
+          },
+          {
+            "text": "Tested on agar at 25 °C, not on human tissue at 37 °C",
+            "hint": "Think about how the test conditions differ from a real wound.",
+            "any": [
+              [
+                "37|body temperature"
+              ],
+              [
+                "agar|petri|dish|plate|lab*",
+                "not|different|unlike|isnt",
+                "skin|wound*|human|body|tissue|person|people"
+              ],
+              [
+                "skin|wound*|human|body|tissue",
+                "not|different|unlike|isnt",
+                "agar|petri|dish|plate|lab*"
+              ]
+            ]
+          },
+          {
+            "text": "B may irritate or damage skin cells",
+            "hint": "Is the strongest antiseptic always safe to put on a wound?",
+            "any": [
+              [
+                "irritat*|damage*|harm*|toxic|sting*|hurt*|burn*|dangerous|unsafe",
+                "skin|human|tissue|wound|person|body|patient|people"
+              ],
+              [
+                "kill*",
+                "human|skin|body cell*|tissue"
+              ]
+            ]
+          },
+          {
+            "text": "Other limitations: concentration may differ from that used on a wound; only three plates; diffusion rate may affect zone size",
+            "hint": "Think about the concentration, the number of repeats or how the antiseptic spreads through the agar.",
+            "any": [
+              [
+                "concentration",
+                "differ*|different|unknown|wound|use*|same"
+              ],
+              [
+                "diffus*"
+              ],
+              [
+                "only",
+                "three|3",
+                "plate*|repeat*|dish*"
+              ]
+            ]
+          },
+          {
+            "text": "Judgement: B was most effective in this test, but more evidence is needed before saying it is best for wounds",
+            "hint": "Finish with a judgement on how far the conclusion is supported.",
+            "any": [
+              [
+                "more|further|other",
+                "evidence|test*|research|data|investigat*|experiment*"
+              ],
+              [
+                "partly|partially|some extent|cannot|cant|not",
+                "conclu*|support*|valid|say|sure|prove*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              8
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Antiseptic B gave the largest mean clear zone, 380 mm², so it was the most effective against this bacterium in this test. The repeat results for each antiseptic were close together, so the results are repeatable, and the sterile water control had no clear zone. However, only one species of bacterium was tested, and other bacteria found in wounds may respond differently. The plates were incubated on agar at 25 °C, which is not the same as living skin at 37 °C. Antiseptic B might also irritate or damage skin cells. So the data support B being the most effective antiseptic in this test, but more evidence is needed before saying it is the best for cleaning a wound.",
+        "tests": [
+          {
+            "answer": "Antiseptic B gave the largest mean clear zone, 380 mm², so it was the most effective against this bacterium in this test. The repeat results for each antiseptic were close together, so the results are repeatable, and the sterile water control had no clear zone. However, only one species of bacterium was tested, and other bacteria found in wounds may respond differently. The plates were incubated on agar at 25 °C, which is not the same as living skin at 37 °C. Antiseptic B might also irritate or damage skin cells. So the data support B being the most effective antiseptic in this test, but more evidence is needed before saying it is the best for cleaning a wound.",
+            "expect": 4
+          },
+          {
+            "answer": "B had the largest clear zone so it is best. But only one type of bacteria was tested.",
+            "expect": 2
+          },
+          {
+            "answer": "B had the biggest clear zone so it is the best antiseptic.",
+            "expect": 1
+          },
+          {
+            "answer": "The conclusion is right because B is a good antiseptic.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

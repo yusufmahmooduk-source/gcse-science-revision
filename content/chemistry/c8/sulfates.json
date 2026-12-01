@@ -437,7 +437,68 @@
         "1 mark: add dilute hydrochloric acid then barium chloride solution",
         "1 mark: white precipitate"
       ],
-      "explanation": "Both reagents and the result are needed."
+      "explanation": "Both reagents and the result are needed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Add dilute hydrochloric acid then barium chloride solution",
+            "hint": "Say which two reagents are added, in order.",
+            "any": [
+              [
+                "acid|hcl",
+                "barium chloride|bacl2|bacl₂|barium nitrate"
+              ]
+            ],
+            "reject": [
+              [
+                "silver nitrate"
+              ],
+              [
+                "sulfuric|sulphuric|h2so4|h₂so₄"
+              ]
+            ]
+          },
+          {
+            "text": "White precipitate",
+            "hint": "Give the positive result.",
+            "any": [
+              [
+                "white",
+                "precipitate|ppt|solid"
+              ]
+            ],
+            "reject": [
+              [
+                "cream|yellow|blue|green|brown|red",
+                "precipitate|ppt"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Add dilute hydrochloric acid and then barium chloride solution. A white precipitate shows that sulfate ions are present.",
+        "tests": [
+          {
+            "answer": "Add dilute hydrochloric acid and then barium chloride solution. A white precipitate shows that sulfate ions are present.",
+            "expect": 2
+          },
+          {
+            "answer": "Add barium chloride and hydrochloric acid and a white precipitate forms.",
+            "expect": 2
+          },
+          {
+            "answer": "A white precipitate forms.",
+            "expect": 1
+          },
+          {
+            "answer": "Add acid and silver nitrate and a white precipitate forms.",
+            "expect": 1
+          },
+          {
+            "answer": "Add sodium hydroxide.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-sulfates-q12",
@@ -453,7 +514,44 @@
       "markScheme": [
         "1 mark: barium sulfate"
       ],
-      "explanation": "Barium sulfate is insoluble."
+      "explanation": "Barium sulfate is insoluble.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Barium sulfate",
+            "hint": "Name the precipitate.",
+            "any": [
+              [
+                "baso4|baso₄|barium sulfate|barium sulphate"
+              ]
+            ],
+            "reject": [
+              [
+                "barium chloride|barium sulfide|barium sulphide|silver"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Barium sulfate (BaSO₄).",
+        "tests": [
+          {
+            "answer": "Barium sulfate",
+            "expect": 1
+          },
+          {
+            "answer": "BaSO4",
+            "expect": 1
+          },
+          {
+            "answer": "Barium chloride",
+            "expect": 0
+          },
+          {
+            "answer": "A white solid",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-sulfates-q13",
@@ -472,7 +570,52 @@
         "1 mark: to remove carbonate ions (as carbon dioxide)",
         "1 mark: carbonate ions would form a white precipitate with barium ions, giving a false positive"
       ],
-      "explanation": "Both barium carbonate and barium sulfate are white."
+      "explanation": "Both barium carbonate and barium sulfate are white.",
+      "rubric": {
+        "points": [
+          {
+            "text": "To remove carbonate ions (as carbon dioxide)",
+            "hint": "What does the acid react with?",
+            "any": [
+              [
+                "remov*|react*|destroy*|get rid|gets rid|eliminat*|use* up|decompos*",
+                "carbonate*"
+              ]
+            ]
+          },
+          {
+            "text": "Carbonate ions would form a white precipitate with barium ions, giving a false positive",
+            "hint": "What would carbonate ions do with barium chloride?",
+            "any": [
+              [
+                "barium carbonate|baco3|baco₃"
+              ],
+              [
+                "carbonate*",
+                "false positive|false result|white precipitate|precipitate with barium|precipitate"
+              ],
+              [
+                "false positive"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The acid removes any carbonate ions, as carbon dioxide. Otherwise carbonate ions would form a white precipitate of barium carbonate with the barium ions, giving a false positive.",
+        "tests": [
+          {
+            "answer": "The acid removes any carbonate ions, as carbon dioxide. Otherwise carbonate ions would form a white precipitate of barium carbonate with the barium ions, giving a false positive.",
+            "expect": 2
+          },
+          {
+            "answer": "To get rid of carbonate ions.",
+            "expect": 1
+          },
+          {
+            "answer": "To make it work faster.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-sulfates-q14",
@@ -488,7 +631,104 @@
         "1 mark: correct formulae and balancing (2NaCl)",
         "1 mark: correct state symbols with (s) for BaSO₄"
       ],
-      "explanation": "Na₂SO₄ has two Na, so 2NaCl form."
+      "explanation": "Na₂SO₄ has two Na, so 2NaCl form.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Correct formulae and balancing (2NaCl)",
+            "hint": "Check the formulae and the balancing.",
+            "any": [
+              [
+                "na2so4|na₂so₄",
+                "bacl2|bacl₂",
+                "baso4|baso₄",
+                "2nacl|2 nacl"
+              ]
+            ]
+          },
+          {
+            "text": "Correct state symbols with (s) for BaSO₄",
+            "hint": "Add a state symbol to each substance.",
+            "any": [
+              {
+                "terms": [
+                  "na2so4|na₂so₄",
+                  "aq",
+                  "bacl2|bacl₂",
+                  "aq",
+                  "baso4|baso₄",
+                  "s",
+                  "nacl|2nacl|2 nacl",
+                  "aq"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "na2so4|na₂so₄",
+                  "aq",
+                  "bacl2|bacl₂",
+                  "aq",
+                  "nacl|2nacl|2 nacl",
+                  "aq",
+                  "baso4|baso₄",
+                  "s"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "bacl2|bacl₂",
+                  "aq",
+                  "na2so4|na₂so₄",
+                  "aq",
+                  "baso4|baso₄",
+                  "s",
+                  "nacl|2nacl|2 nacl",
+                  "aq"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "bacl2|bacl₂",
+                  "aq",
+                  "na2so4|na₂so₄",
+                  "aq",
+                  "nacl|2nacl|2 nacl",
+                  "aq",
+                  "baso4|baso₄",
+                  "s"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s) + 2NaCl(aq)",
+        "tests": [
+          {
+            "answer": "Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s) + 2NaCl(aq)",
+            "expect": 2
+          },
+          {
+            "answer": "Na2SO4(aq) + BaCl2(aq) -> BaSO4(s) + 2NaCl(aq)",
+            "expect": 2
+          },
+          {
+            "answer": "Na2SO4 + BaCl2 → BaSO4 + 2NaCl",
+            "expect": 1
+          },
+          {
+            "answer": "Na2SO4(aq) + BaCl2(aq) → BaSO4(s) + NaCl(aq)",
+            "expect": 1
+          },
+          {
+            "answer": "NaSO4 + BaCl → BaSO4 + NaCl",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-sulfates-q15",
@@ -506,7 +746,68 @@
         "1 mark: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
         "1 mark: spectator ions Cu²⁺ and Cl⁻"
       ],
-      "explanation": "Copper and chloride ions remain dissolved and unchanged."
+      "explanation": "Copper and chloride ions remain dissolved and unchanged.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
+            "hint": "Write the ionic equation with state symbols.",
+            "any": [
+              {
+                "terms": [
+                  "ba²⁺|ba2+|ba 2+",
+                  "aq",
+                  "so4²⁻|so42-|so4 2-|so42−|so₄²⁻|so₄2-|so₄ 2-|so₄2−",
+                  "aq",
+                  "baso4|baso₄",
+                  "s"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "so4²⁻|so42-|so4 2-|so42−|so₄²⁻|so₄2-|so₄ 2-|so₄2−",
+                  "aq",
+                  "ba²⁺|ba2+|ba 2+",
+                  "aq",
+                  "baso4|baso₄",
+                  "s"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Spectator ions Cu²⁺ and Cl⁻",
+            "hint": "Name both spectator ions.",
+            "any": [
+              [
+                "copper|cu²⁺|cu2+|cu 2+",
+                "chloride|cl⁻|cl-|cl -"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s). The spectator ions are Cu²⁺ and Cl⁻.",
+        "tests": [
+          {
+            "answer": "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s). The spectator ions are Cu²⁺ and Cl⁻.",
+            "expect": 2
+          },
+          {
+            "answer": "Ba2+(aq) + SO4 2-(aq) -> BaSO4(s). Spectator ions: Cu2+ and Cl-",
+            "expect": 2
+          },
+          {
+            "answer": "Ba2+ + SO4 2- → BaSO4. The spectator ions are copper and chloride ions.",
+            "expect": 1
+          },
+          {
+            "answer": "CuSO4 + BaCl2 → BaSO4 + CuCl2",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-sulfates-q16",
@@ -524,7 +825,52 @@
         "1 mark: chloride ions do not form a precipitate with barium ions, so they do not affect the sulfate test",
         "1 mark: in the halide test chloride ions would form white silver chloride with silver nitrate"
       ],
-      "explanation": "The choice of acid depends on which ions the reagent would precipitate."
+      "explanation": "The choice of acid depends on which ions the reagent would precipitate.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Chloride ions do not form a precipitate with barium ions, so they do not affect the sulfate test",
+            "hint": "Do chloride ions react with barium ions?",
+            "any": [
+              [
+                "chloride|cl⁻|cl-|hcl|hydrochloric",
+                "not|no|dont|doesnt|wont|cannot|cant",
+                "precipitat*|react*|affect*|interfer*",
+                "barium|ba²⁺|ba2+|sulfate|sulphate"
+              ]
+            ]
+          },
+          {
+            "text": "In the halide test chloride ions would form white silver chloride with silver nitrate",
+            "hint": "What would chloride ions do in the halide test?",
+            "any": [
+              [
+                "silver chloride|agcl"
+              ],
+              [
+                "chloride|cl⁻|cl-",
+                "silver",
+                "precipitat*|white|react*|false"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Chloride ions do not form a precipitate with barium ions, so they do not affect the sulfate test. In the halide test, the chloride ions from the acid would react with silver nitrate to form a white precipitate of silver chloride, giving a false positive.",
+        "tests": [
+          {
+            "answer": "Chloride ions do not form a precipitate with barium ions, so they do not affect the sulfate test. In the halide test, the chloride ions from the acid would react with silver nitrate to form a white precipitate of silver chloride, giving a false positive.",
+            "expect": 2
+          },
+          {
+            "answer": "It would make silver chloride in the halide test.",
+            "expect": 1
+          },
+          {
+            "answer": "Hydrochloric acid is stronger.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-sulfates-q17",
@@ -557,6 +903,52 @@
             "White precipitate"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Sodium sulfate",
+            "hint": "Use both results to name the compound.",
+            "any": [
+              [
+                "sodium sulfate|sodium sulphate"
+              ]
+            ],
+            "reject": [
+              [
+                "potassium|lithium|calcium|carbonate|chloride"
+              ]
+            ]
+          },
+          {
+            "text": "Na₂SO₄",
+            "hint": "Give the formula.",
+            "any": [
+              [
+                "na2so4|na₂so₄"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Sodium sulfate, Na₂SO₄.",
+        "tests": [
+          {
+            "answer": "Sodium sulfate, Na₂SO₄",
+            "expect": 2
+          },
+          {
+            "answer": "Sodium sulfate, NaSO4",
+            "expect": 1
+          },
+          {
+            "answer": "Sodium chloride, NaCl",
+            "expect": 0
+          },
+          {
+            "answer": "A salt",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -576,7 +968,45 @@
       "markScheme": [
         "1 mark: precaution (eye protection / gloves / wash hands / small volumes) with reason: barium chloride is toxic"
       ],
-      "explanation": "Soluble barium compounds are toxic."
+      "explanation": "Soluble barium compounds are toxic.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Precaution (eye protection / gloves / wash hands / small volumes) with reason: barium chloride is toxic",
+            "hint": "Give a precaution and say why it is needed.",
+            "any": [
+              [
+                "toxic|poison*|harmful",
+                "goggles|eye protection|glove*|wash* hands|wash* your hands|small volume*|small amount*|avoid contact|avoid skin|safety glasses|swallow*|ingest*"
+              ]
+            ],
+            "reject": [
+              [
+                "flammable"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Wear eye protection and wash your hands afterwards, because barium chloride is toxic.",
+        "tests": [
+          {
+            "answer": "Wear eye protection and wash your hands afterwards, because barium chloride is toxic.",
+            "expect": 1
+          },
+          {
+            "answer": "Wear goggles.",
+            "expect": 0
+          },
+          {
+            "answer": "Wear gloves because it is toxic.",
+            "expect": 1
+          },
+          {
+            "answer": "Keep it away from flames because it is flammable.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-sulfates-q19",
@@ -591,7 +1021,44 @@
       "markScheme": [
         "1 mark: white"
       ],
-      "explanation": "Barium sulfate is a white solid."
+      "explanation": "Barium sulfate is a white solid.",
+      "rubric": {
+        "points": [
+          {
+            "text": "White",
+            "hint": "Give the colour.",
+            "any": [
+              [
+                "white"
+              ]
+            ],
+            "reject": [
+              [
+                "cream|yellow|blue|green|brown"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "White.",
+        "tests": [
+          {
+            "answer": "White",
+            "expect": 1
+          },
+          {
+            "answer": "A white precipitate",
+            "expect": 1
+          },
+          {
+            "answer": "Cream",
+            "expect": 0
+          },
+          {
+            "answer": "Colourless",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-sulfates-q20",
@@ -610,7 +1077,137 @@
         "Level 2 (3 to 4 marks): correct reagents in order with result and purposes explained",
         "Level 1 (1 to 2 marks): barium chloride and white precipitate mentioned"
       ],
-      "explanation": "Full marks need the method, result and why each reagent is used."
+      "explanation": "Full marks need the method, result and why each reagent is used.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Put a small amount of fertiliser solution in a test tube",
+            "hint": "How is the sample set up?",
+            "any": [
+              [
+                "solution|sample|fertiliser|fertilizer|small amount",
+                "test tube|tube|boiling tube"
+              ]
+            ]
+          },
+          {
+            "text": "Add a few drops of dilute hydrochloric acid",
+            "hint": "Which acid is added first?",
+            "any": [
+              [
+                "hydrochloric|hcl"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "add*",
+                  "sulfuric|sulphuric|h2so4|h₂so₄"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Purpose: removes carbonate ions, which would also form a white precipitate",
+            "hint": "Why add the acid?",
+            "any": [
+              [
+                "remov*|react*|destroy*|get rid|gets rid|eliminat*",
+                "carbonate*"
+              ]
+            ]
+          },
+          {
+            "text": "Add a few drops of barium chloride solution",
+            "hint": "Which reagent tests for sulfate?",
+            "any": [
+              [
+                "barium chloride|bacl2|bacl₂|barium nitrate"
+              ]
+            ]
+          },
+          {
+            "text": "Purpose: provides barium ions, which form insoluble barium sulfate with sulfate ions",
+            "hint": "Why add barium chloride?",
+            "any": [
+              [
+                "barium|ba²⁺|ba2+",
+                "sulfate|sulphate|so4|so₄",
+                "insoluble|precipitat*|react*|form*|combin*"
+              ]
+            ]
+          },
+          {
+            "text": "White precipitate shows sulfate ions",
+            "hint": "Give the positive result.",
+            "any": [
+              [
+                "white",
+                "precipitate|ppt|solid"
+              ]
+            ],
+            "reject": [
+              [
+                "cream|yellow|blue|green|brown|red",
+                "precipitate|ppt"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              4,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Put a small amount of the fertiliser solution in a test tube. Add a few drops of dilute hydrochloric acid, which removes any carbonate ions, because they would also form a white precipitate. Then add a few drops of barium chloride solution, which provides barium ions that react with sulfate ions to form insoluble barium sulfate. A white precipitate shows that sulfate ions are present.",
+        "tests": [
+          {
+            "answer": "Put a small amount of the fertiliser solution in a test tube. Add a few drops of dilute hydrochloric acid, which removes any carbonate ions, because they would also form a white precipitate. Then add a few drops of barium chloride solution, which provides barium ions that react with sulfate ions to form insoluble barium sulfate. A white precipitate shows that sulfate ions are present.",
+            "expect": 4
+          },
+          {
+            "answer": "Add hydrochloric acid and then barium chloride. A white precipitate forms, so sulfate is present.",
+            "expect": 2
+          },
+          {
+            "answer": "Add hydrochloric acid to remove carbonate ions and then barium chloride. A white precipitate forms, so sulfate is present.",
+            "expect": 3
+          },
+          {
+            "answer": "Add barium chloride and you get a white precipitate.",
+            "expect": 2
+          },
+          {
+            "answer": "Add silver nitrate and look for a cream precipitate.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-sulfates-q21",
@@ -635,7 +1232,219 @@
         "Level 2 (3 to 4 marks): identifies at least three with mostly correct reagents and some explanation",
         "Level 1 (1 to 2 marks): one or two correct tests"
       ],
-      "explanation": "Top answers recognise that the flame test cannot distinguish these, use the negative-ion tests in a logical order and justify each acid."
+      "explanation": "Top answers recognise that the flame test cannot distinguish these, use the negative-ion tests in a logical order and justify each acid.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Flame test not useful: all give yellow (all sodium)",
+            "hint": "Why is a flame test no help here?",
+            "any": [
+              [
+                "flame",
+                "all|every|same|each",
+                "yellow|sodium"
+              ],
+              [
+                "flame",
+                "not|no|useless|cannot|cant|wont",
+                "useful|help|work|distinguish|identif*|tell"
+              ]
+            ]
+          },
+          {
+            "text": "Add dilute acid: only sodium carbonate fizzes; gas turns limewater milky",
+            "hint": "How is the carbonate identified?",
+            "any": [
+              [
+                "carbonate*",
+                "fizz*|bubbl*|effervesc*"
+              ],
+              [
+                "carbonate*|gas",
+                "limewater|lime water|calcium hydroxide solution|calcium hydroxide",
+                "milky|cloudy|turbid|chalky|white precipitate|white ppt|goes white|turns white|white solid"
+              ]
+            ]
+          },
+          {
+            "text": "CO₃²⁻ + 2H⁺ → H₂O + CO₂",
+            "hint": "Give the ionic equation for the gas.",
+            "any": [
+              [
+                "co3²⁻|co32-|co3 2-|co32−|co₃²⁻|co₃2-|co₃ 2-|co₃2−",
+                "2h⁺|2h+|2 h⁺|2 h+",
+                "h2o|h₂o",
+                "co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "Sulfate test: dilute HCl then barium chloride: white precipitate only with sodium sulfate",
+            "hint": "How is the sulfate identified?",
+            "any": [
+              [
+                "sulfate|sulphate",
+                "barium",
+                "white|precipitate"
+              ]
+            ]
+          },
+          {
+            "text": "Ba²⁺ + SO₄²⁻ → BaSO₄",
+            "hint": "Give the ionic equation for the sulfate precipitate.",
+            "any": [
+              [
+                "ba²⁺|ba2+|ba 2+",
+                "so4²⁻|so42-|so4 2-|so42−|so₄²⁻|so₄2-|so₄ 2-|so₄2−",
+                "baso4|baso₄"
+              ]
+            ]
+          },
+          {
+            "text": "Halide test on fresh samples: dilute nitric acid then silver nitrate",
+            "hint": "Which reagents test for halides?",
+            "any": [
+              [
+                "nitric",
+                "silver nitrate|agno3|agno₃|silver"
+              ]
+            ]
+          },
+          {
+            "text": "Sodium chloride: white precipitate (AgCl)",
+            "hint": "Give the result for the chloride.",
+            "any": [
+              [
+                "chloride|cl⁻|cl-",
+                "white",
+                "silver|agno3|agno₃|agcl"
+              ]
+            ],
+            "reject": [
+              [
+                "chloride is cream|chloride is a cream|chloride are cream|chloride give cream|chloride give a cream|chloride give an cream|chloride produce a cream|chloride burn with a cream|chloride has a cream|chloride flame is cream|chloride - cream|chloride for cream|cream for chloride|cream is chloride|cream flame for chloride|cream flame is chloride|cream means chloride|chloride ion is cream|chloride ion are cream|chloride ion give cream|chloride ion give a cream|chloride ion produce a cream|chloride ion form a cream|chloride form a cream|chloride is yellow|chloride is a yellow|chloride are yellow|chloride give yellow|chloride give a yellow|chloride give an yellow|chloride produce a yellow|chloride burn with a yellow|chloride has a yellow|chloride flame is yellow|chloride - yellow|chloride for yellow|yellow for chloride|yellow is chloride|yellow flame for chloride|yellow flame is chloride|yellow means chloride|chloride ion is yellow|chloride ion are yellow|chloride ion give yellow|chloride ion give a yellow|chloride ion produce a yellow|chloride ion form a yellow|chloride form a yellow"
+              ]
+            ]
+          },
+          {
+            "text": "Sodium iodide: yellow precipitate (AgI)",
+            "hint": "Give the result for the iodide.",
+            "any": [
+              [
+                "iodide|i⁻|i-|agi",
+                "yellow"
+              ]
+            ],
+            "reject": [
+              [
+                "iodide is white|iodide is a white|iodide are white|iodide give white|iodide give a white|iodide give an white|iodide produce a white|iodide burn with a white|iodide has a white|iodide flame is white|iodide - white|iodide for white|white for iodide|white is iodide|white flame for iodide|white flame is iodide|white means iodide|iodide ion is white|iodide ion are white|iodide ion give white|iodide ion give a white|iodide ion produce a white|iodide ion form a white|iodide form a white|iodide is cream|iodide is a cream|iodide are cream|iodide give cream|iodide give a cream|iodide give an cream|iodide produce a cream|iodide burn with a cream|iodide has a cream|iodide flame is cream|iodide - cream|iodide for cream|cream for iodide|cream is iodide|cream flame for iodide|cream flame is iodide|cream means iodide|iodide ion is cream|iodide ion are cream|iodide ion give cream|iodide ion give a cream|iodide ion produce a cream|iodide ion form a cream|iodide form a cream"
+              ]
+            ]
+          },
+          {
+            "text": "Ag⁺ + Cl⁻ → AgCl or Ag⁺ + I⁻ → AgI",
+            "hint": "Give an ionic equation for a silver halide precipitate.",
+            "any": [
+              [
+                "ag⁺|ag+|ag +",
+                "cl⁻|cl-|cl -",
+                "agcl"
+              ],
+              [
+                "ag⁺|ag+|ag +",
+                "i⁻|i-|i -",
+                "agi"
+              ]
+            ]
+          },
+          {
+            "text": "Acid choice: HCl acceptable for sulfate test but not for halide test (would add Cl⁻); nitric acid for halides",
+            "hint": "Explain the choice of acids.",
+            "any": [
+              [
+                "hydrochloric|hcl",
+                "chloride|cl⁻|cl-|silver"
+              ]
+            ]
+          },
+          {
+            "text": "Never sulfuric acid in the sulfate test",
+            "hint": "Which acid must not be used in the sulfate test?",
+            "any": [
+              [
+                "sulfuric|sulphuric|h2so4|h₂so₄",
+                "not|never|dont|cannot|cant|avoid|add* sulfate|contain* sulfate|sulfate ion*"
+              ]
+            ]
+          },
+          {
+            "text": "Acids remove carbonate to prevent false positives",
+            "hint": "Why add acid before the precipitate tests?",
+            "any": [
+              [
+                "remov*|react* with|destroy*|get rid|gets rid",
+                "carbonate*"
+              ],
+              [
+                "false positive"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 9,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5,
+              9,
+              10
+            ]
+          },
+          {
+            "points": 7,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "A flame test is not useful, because all four contain sodium and all give a yellow flame. First add dilute acid to a sample of each: only sodium carbonate fizzes, and the gas turns limewater milky: CO₃²⁻ + 2H⁺ → H₂O + CO₂. Next, add dilute hydrochloric acid then barium chloride to fresh samples: only sodium sulfate gives a white precipitate with barium chloride: Ba²⁺ + SO₄²⁻ → BaSO₄. Hydrochloric acid is fine here because chloride ions do not precipitate with barium ions, and the acid removes carbonate ions to prevent a false positive. Sulfuric acid must never be used because it adds sulfate ions. Then add dilute nitric acid and silver nitrate to fresh samples. Nitric acid is used, not hydrochloric acid, because hydrochloric acid would add chloride ions. Sodium chloride gives a white precipitate with silver nitrate: Ag⁺ + Cl⁻ → AgCl. Sodium iodide gives a yellow precipitate: Ag⁺ + I⁻ → AgI.",
+        "tests": [
+          {
+            "answer": "A flame test is not useful, because all four contain sodium and all give a yellow flame. First add dilute acid to a sample of each: only sodium carbonate fizzes, and the gas turns limewater milky: CO₃²⁻ + 2H⁺ → H₂O + CO₂. Next, add dilute hydrochloric acid then barium chloride to fresh samples: only sodium sulfate gives a white precipitate with barium chloride: Ba²⁺ + SO₄²⁻ → BaSO₄. Hydrochloric acid is fine here because chloride ions do not precipitate with barium ions, and the acid removes carbonate ions to prevent a false positive. Sulfuric acid must never be used because it adds sulfate ions. Then add dilute nitric acid and silver nitrate to fresh samples. Nitric acid is used, not hydrochloric acid, because hydrochloric acid would add chloride ions. Sodium chloride gives a white precipitate with silver nitrate: Ag⁺ + Cl⁻ → AgCl. Sodium iodide gives a yellow precipitate: Ag⁺ + I⁻ → AgI.",
+            "expect": 6
+          },
+          {
+            "answer": "Add acid: the carbonate fizzes. Add barium chloride: the sulfate gives a white precipitate. Add nitric acid and silver nitrate: the chloride gives a white precipitate with silver nitrate and the iodide gives a yellow one, so each can be identified.",
+            "expect": 4
+          },
+          {
+            "answer": "Add acid to each and the carbonate fizzes.",
+            "expect": 1
+          },
+          {
+            "answer": "Do a flame test and see what colour each one is.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-sulfates-q22",
@@ -746,7 +1555,47 @@
         "1 mark: only barium ions and sulfate ions react to form insoluble barium sulfate",
         "1 mark: the metal ion is a spectator ion and stays in solution"
       ],
-      "explanation": "This is why the test identifies the sulfate ion only, and a separate test is needed for the metal."
+      "explanation": "This is why the test identifies the sulfate ion only, and a separate test is needed for the metal.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Only barium ions and sulfate ions react to form insoluble barium sulfate",
+            "hint": "Which ions actually react?",
+            "any": [
+              [
+                "barium|ba²⁺|ba2+",
+                "sulfate|sulphate|so4|so₄",
+                "react*|form*|combin*|precipitat*|insoluble"
+              ]
+            ]
+          },
+          {
+            "text": "The metal ion is a spectator ion and stays in solution",
+            "hint": "What happens to the metal ion?",
+            "any": [
+              [
+                "metal ion*|metal|cation*|positive ion*",
+                "spectator|stay*|remain*|not|doesnt|dont|no part|unchanged"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Only the barium ions and sulfate ions react, forming insoluble barium sulfate. The metal ion is a spectator ion and stays in solution, so it does not affect the result.",
+        "tests": [
+          {
+            "answer": "Only the barium ions and sulfate ions react, forming insoluble barium sulfate. The metal ion is a spectator ion and stays in solution, so it does not affect the result.",
+            "expect": 2
+          },
+          {
+            "answer": "The metal ion is a spectator ion.",
+            "expect": 1
+          },
+          {
+            "answer": "Because they are all sulfates.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-sulfates-q26",

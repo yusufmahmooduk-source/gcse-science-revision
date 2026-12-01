@@ -549,7 +549,56 @@
         "1 mark: atoms of the same element / same number of protons",
         "1 mark: with different numbers of neutrons"
       ],
-      "explanation": "Both parts are needed: same protons and different neutrons."
+      "explanation": "Both parts are needed: same protons and different neutrons.",
+      "rubric": {
+        "points": [
+          {
+            "text": "atoms of the same element / same number of protons",
+            "hint": "Say what is the same in isotopes.",
+            "any": [
+              [
+                "same",
+                "proton*|element|atomic number"
+              ]
+            ],
+            "reject": [
+              [
+                "different number* of proton*|different atomic number*|different element*"
+              ]
+            ]
+          },
+          {
+            "text": "with different numbers of neutrons",
+            "hint": "Say what is different in isotopes.",
+            "any": [
+              [
+                "different|more|fewer|varying",
+                "neutron*"
+              ]
+            ],
+            "reject": [
+              [
+                "same number* of neutron*|same neutron number"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Isotopes are atoms of the same element, with the same number of protons but different numbers of neutrons.",
+        "tests": [
+          {
+            "answer": "Isotopes are atoms of the same element, with the same number of protons but different numbers of neutrons.",
+            "expect": 2
+          },
+          {
+            "answer": "Atoms with the same number of protons.",
+            "expect": 1
+          },
+          {
+            "answer": "Atoms with different numbers of protons and the same number of neutrons.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-isotopes-q16",
@@ -565,7 +614,45 @@
       "markScheme": [
         "1 mark: total number of protons and neutrons (in the nucleus)"
       ],
-      "explanation": "Mass number counts all particles in the nucleus."
+      "explanation": "Mass number counts all particles in the nucleus.",
+      "rubric": {
+        "points": [
+          {
+            "text": "total number of protons and neutrons (in the nucleus)",
+            "hint": "Name the particles counted.",
+            "any": [
+              [
+                "proton*",
+                "neutron*"
+              ]
+            ],
+            "reject": [
+              [
+                "electron*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The total number of protons and neutrons in the nucleus.",
+        "tests": [
+          {
+            "answer": "The total number of protons and neutrons in the nucleus.",
+            "expect": 1
+          },
+          {
+            "answer": "protons plus neutrons",
+            "expect": 1
+          },
+          {
+            "answer": "The number of protons and electrons.",
+            "expect": 0
+          },
+          {
+            "answer": "The mass of the atom.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-isotopes-q17",
@@ -584,7 +671,66 @@
         "1 mark: 30 neutrons",
         "1 mark: 26 electrons"
       ],
-      "explanation": "Protons = atomic number = 26. Neutrons = 56 − 26 = 30. The atom is neutral, so electrons = 26."
+      "explanation": "Protons = atomic number = 26. Neutrons = 56 − 26 = 30. The atom is neutral, so electrons = 26.",
+      "rubric": {
+        "points": [
+          {
+            "text": "26 protons",
+            "hint": "Use the atomic number.",
+            "any": [
+              [
+                "26 proton*|proton* is 26|proton* are 26|proton* number is 26|number of proton* is 26|number of protons is 26|26 of proton*"
+              ],
+              [
+                "=protons: 26|protons = 26|protons=26|protons - 26|protons:26|Protons: 26|Protons = 26|Protons=26|Protons - 26|Protons:26|proton: 26|proton = 26|proton=26|proton - 26|proton:26|Proton: 26|Proton = 26|Proton=26|Proton - 26|Proton:26"
+              ]
+            ]
+          },
+          {
+            "text": "30 neutrons",
+            "hint": "Subtract the atomic number from the mass number.",
+            "any": [
+              [
+                "30 neutron*|neutron* is 30|neutron* are 30|neutron* number is 30|number of neutron* is 30|number of neutrons is 30|30 of neutron*"
+              ],
+              [
+                "=neutrons: 30|neutrons = 30|neutrons=30|neutrons - 30|neutrons:30|Neutrons: 30|Neutrons = 30|Neutrons=30|Neutrons - 30|Neutrons:30|neutron: 30|neutron = 30|neutron=30|neutron - 30|neutron:30|Neutron: 30|Neutron = 30|Neutron=30|Neutron - 30|Neutron:30"
+              ]
+            ]
+          },
+          {
+            "text": "26 electrons",
+            "hint": "Think about the charge of an atom.",
+            "any": [
+              [
+                "26 electron*|electron* is 26|electron* are 26|electron* number is 26|number of electron* is 26|number of electrons is 26|26 of electron*"
+              ],
+              [
+                "=electrons: 26|electrons = 26|electrons=26|electrons - 26|electrons:26|Electrons: 26|Electrons = 26|Electrons=26|Electrons - 26|Electrons:26|electron: 26|electron = 26|electron=26|electron - 26|electron:26|Electron: 26|Electron = 26|Electron=26|Electron - 26|Electron:26"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "26 protons, 30 neutrons and 26 electrons.",
+        "tests": [
+          {
+            "answer": "26 protons, 30 neutrons and 26 electrons.",
+            "expect": 3
+          },
+          {
+            "answer": "Protons: 26, Neutrons: 30, Electrons: 26",
+            "expect": 3
+          },
+          {
+            "answer": "26 protons, 56 neutrons, 30 electrons",
+            "expect": 1
+          },
+          {
+            "answer": "56 protons, 26 neutrons, 56 electrons",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-isotopes-q18",
@@ -605,6 +751,58 @@
       "explanation": "The element depends only on the number of protons. The different number of neutrons changes the mass, not the element.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"82.3\" cy=\"56.4\" r=\"9\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"100.8\" cy=\"56.4\" r=\"9\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"119.2\" cy=\"56.4\" r=\"9\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"137.7\" cy=\"56.4\" r=\"9\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"91.6\" cy=\"72.1\" r=\"9\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"110\" cy=\"72.1\" r=\"9\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"128.5\" cy=\"72.1\" r=\"9\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"82.3\" cy=\"87.9\" r=\"9\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"100.8\" cy=\"87.9\" r=\"9\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"119.2\" cy=\"87.9\" r=\"9\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"137.7\" cy=\"87.9\" r=\"9\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"110\" cy=\"103.6\" r=\"9\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"110\" y=\"150\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">carbon-12</text><circle cx=\"262.3\" cy=\"56.4\" r=\"9\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"280.8\" cy=\"56.4\" r=\"9\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"299.2\" cy=\"56.4\" r=\"9\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"317.7\" cy=\"56.4\" r=\"9\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"271.6\" cy=\"72.1\" r=\"9\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"290\" cy=\"72.1\" r=\"9\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"308.5\" cy=\"72.1\" r=\"9\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"262.3\" cy=\"87.9\" r=\"9\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"280.8\" cy=\"87.9\" r=\"9\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"299.2\" cy=\"87.9\" r=\"9\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"317.7\" cy=\"87.9\" r=\"9\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"271.6\" cy=\"103.6\" r=\"9\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"290\" cy=\"103.6\" r=\"9\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"308.5\" cy=\"103.6\" r=\"9\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"290\" y=\"150\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">carbon-14</text><circle cx=\"130\" cy=\"180\" r=\"7\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"142\" y=\"184\" font-size=\"12\" fill=\"currentColor\">proton</text><circle cx=\"210\" cy=\"180\" r=\"7\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"222\" y=\"184\" font-size=\"12\" fill=\"currentColor\">neutron</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "they have the same number of protons (6) / same atomic number",
+            "hint": "Compare the number of protons.",
+            "any": [
+              [
+                "same",
+                "proton*|atomic number"
+              ],
+              [
+                "6 proton*|proton* is 6|proton* are 6|proton* number is 6|number of proton* is 6|number of protons is 6|6 of proton*|six proton*|proton* is six|proton* are six|proton* number is six|number of proton* is six|number of protons is six|six of proton*"
+              ]
+            ],
+            "reject": [
+              [
+                "different number* of proton*|different atomic number*"
+              ]
+            ]
+          },
+          {
+            "text": "the number of protons determines the element",
+            "hint": "Say what decides which element an atom is.",
+            "any": [
+              [
+                "proton*|atomic number",
+                "determin*|decid*|defin*|identif*|which element|what element|tells you the element|fix*|sets"
+              ],
+              [
+                "element",
+                "depend*|based on",
+                "proton*|atomic number"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "They have the same number of protons, 6, so the same atomic number. The number of protons determines which element an atom is.",
+        "tests": [
+          {
+            "answer": "They have the same number of protons, 6, so the same atomic number. The number of protons determines which element an atom is.",
+            "expect": 2
+          },
+          {
+            "answer": "Both have 6 protons.",
+            "expect": 1
+          },
+          {
+            "answer": "They have the same number of neutrons.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -623,7 +821,74 @@
         "1 mark: it now has one more proton than electrons (11 protons, 10 electrons)",
         "1 mark: so one positive charge is not cancelled, giving +1"
       ],
-      "explanation": "In the atom, 11 positive charges balance 11 negative charges. After losing an electron, one positive charge is left unbalanced."
+      "explanation": "In the atom, 11 positive charges balance 11 negative charges. After losing an electron, one positive charge is left unbalanced.",
+      "rubric": {
+        "points": [
+          {
+            "text": "it now has one more proton than electrons (11 protons, 10 electrons)",
+            "hint": "Compare the numbers of protons and electrons.",
+            "any": [
+              [
+                "more|extra",
+                "proton*",
+                "electron*"
+              ],
+              [
+                "fewer|less",
+                "electron*",
+                "proton*"
+              ],
+              [
+                "11",
+                "proton*",
+                "10",
+                "electron*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "more",
+                  "electron*",
+                  "than",
+                  "proton*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "so one positive charge is not cancelled, giving +1",
+            "hint": "Explain what happens to the balance of charges.",
+            "any": [
+              [
+                "positive|charge*|proton*",
+                "not cancel*|unbalanced|not balanced|uncancelled|left over|outweigh*|no longer balanced|isnt balanced|isnt cancelled"
+              ],
+              [
+                "positive|proton*",
+                "charge*",
+                "more than|outweigh*|greater than|exceed*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It now has 11 protons and 10 electrons, so one more proton than electrons. This means one positive charge is not cancelled, giving a charge of +1.",
+        "tests": [
+          {
+            "answer": "It now has 11 protons and 10 electrons, so one more proton than electrons. This means one positive charge is not cancelled, giving a charge of +1.",
+            "expect": 2
+          },
+          {
+            "answer": "It has one more proton than electrons.",
+            "expect": 1
+          },
+          {
+            "answer": "It gained a proton.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-isotopes-q20",
@@ -660,6 +925,54 @@
             "40"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "A and B have different atomic numbers / numbers of protons",
+            "hint": "Compare the atomic numbers.",
+            "any": [
+              [
+                "different",
+                "atomic number*|proton*"
+              ]
+            ],
+            "reject": [
+              [
+                "they have the same atomic number|they have the same number of protons|a and b have the same atomic number|a and b have the same number of protons"
+              ]
+            ]
+          },
+          {
+            "text": "so they are different elements, and isotopes must be the same element",
+            "hint": "Say what isotopes must have in common.",
+            "any": [
+              [
+                "different",
+                "element*"
+              ],
+              [
+                "isotope*",
+                "same element|same atomic number|same number of protons|same proton*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A and B have different atomic numbers, so different numbers of protons. So they are different elements, and isotopes must be the same element.",
+        "tests": [
+          {
+            "answer": "A and B have different atomic numbers, so different numbers of protons. So they are different elements, and isotopes must be the same element.",
+            "expect": 2
+          },
+          {
+            "answer": "They have different atomic numbers.",
+            "expect": 1
+          },
+          {
+            "answer": "They are isotopes because the mass number is the same.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -678,7 +991,40 @@
       "markScheme": [
         "1 mark: at the top (left) of the symbol"
       ],
-      "explanation": "Mass number at the top, atomic number at the bottom."
+      "explanation": "Mass number at the top, atomic number at the bottom.",
+      "rubric": {
+        "points": [
+          {
+            "text": "at the top (left) of the symbol",
+            "hint": "Think about the position of the bigger number.",
+            "any": [
+              [
+                "top|above|upper|superscript"
+              ]
+            ],
+            "reject": [
+              [
+                "bottom|below|lower|subscript"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "At the top left of the symbol.",
+        "tests": [
+          {
+            "answer": "top left",
+            "expect": 1
+          },
+          {
+            "answer": "above the atomic number",
+            "expect": 1
+          },
+          {
+            "answer": "at the bottom",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-isotopes-q22",
@@ -698,7 +1044,60 @@
         "1 mark: both have 17 electrons",
         "1 mark: chlorine-35 has 18 neutrons and chlorine-37 has 20 neutrons (2 more)"
       ],
-      "explanation": "Isotopes share proton and electron numbers in neutral atoms. Only the neutron number differs: 35 − 17 = 18 and 37 − 17 = 20."
+      "explanation": "Isotopes share proton and electron numbers in neutral atoms. Only the neutron number differs: 35 − 17 = 18 and 37 − 17 = 20.",
+      "rubric": {
+        "points": [
+          {
+            "text": "both have 17 protons",
+            "hint": "Compare the numbers of protons.",
+            "any": [
+              [
+                "17 proton*|proton* is 17|proton* are 17|proton* number is 17|number of proton* is 17|number of protons is 17|17 of proton*|same number of proton*|same proton*"
+              ]
+            ]
+          },
+          {
+            "text": "both have 17 electrons",
+            "hint": "Compare the numbers of electrons.",
+            "any": [
+              [
+                "17 electron*|electron* is 17|electron* are 17|electron* number is 17|number of electron* is 17|number of electrons is 17|17 of electron*|same number of electron*|same electron*"
+              ]
+            ]
+          },
+          {
+            "text": "chlorine-35 has 18 neutrons and chlorine-37 has 20 neutrons (2 more)",
+            "hint": "Work out the number of neutrons in each.",
+            "any": [
+              [
+                "18",
+                "20",
+                "neutron*"
+              ],
+              [
+                "2|two",
+                "more",
+                "neutron*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Both atoms have 17 protons. Both have 17 electrons. Chlorine-35 has 18 neutrons and chlorine-37 has 20 neutrons, so chlorine-37 has 2 more neutrons.",
+        "tests": [
+          {
+            "answer": "Both atoms have 17 protons. Both have 17 electrons. Chlorine-35 has 18 neutrons and chlorine-37 has 20 neutrons, so chlorine-37 has 2 more neutrons.",
+            "expect": 3
+          },
+          {
+            "answer": "They both have 17 protons and 17 electrons.",
+            "expect": 2
+          },
+          {
+            "answer": "Chlorine-37 has 2 more protons.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-isotopes-q23",
@@ -751,7 +1150,129 @@
         "Level 1 (1 to 2 marks): some correct numbers or terms with little comparison.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A good comparison gives similarities and differences with numbers: same protons and electrons, different neutrons, so isotopes."
+      "explanation": "A good comparison gives similarities and differences with numbers: same protons and electrons, different neutrons, so isotopes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both have atomic number 8",
+            "hint": "Use the term atomic number.",
+            "any": [
+              [
+                "atomic number*",
+                "8|eight|same"
+              ]
+            ]
+          },
+          {
+            "text": "So 8 protons; both are oxygen",
+            "hint": "Compare the protons.",
+            "any": [
+              [
+                "8 proton*|proton* is 8|proton* are 8|proton* number is 8|number of proton* is 8|number of protons is 8|8 of proton*|eight proton*|proton* is eight|proton* are eight|proton* number is eight|number of proton* is eight|number of protons is eight|eight of proton*|same number of proton*|same proton*"
+              ]
+            ]
+          },
+          {
+            "text": "Both neutral atoms have 8 electrons",
+            "hint": "Compare the electrons.",
+            "any": [
+              [
+                "8 electron*|electron* is 8|electron* are 8|electron* number is 8|number of electron* is 8|number of electrons is 8|8 of electron*|eight electron*|electron* is eight|electron* are eight|electron* number is eight|number of electron* is eight|number of electrons is eight|eight of electron*|same number of electron*|same electron*"
+              ]
+            ]
+          },
+          {
+            "text": "Mass numbers 16 and 18",
+            "hint": "Use the term mass number.",
+            "any": [
+              [
+                "mass number*",
+                "16",
+                "18"
+              ],
+              [
+                "mass number*",
+                "different"
+              ]
+            ]
+          },
+          {
+            "text": "Neutrons 8 and 10",
+            "hint": "Compare the neutrons.",
+            "any": [
+              [
+                "8",
+                "10",
+                "neutron*"
+              ],
+              [
+                "2|two",
+                "more",
+                "neutron*"
+              ]
+            ]
+          },
+          {
+            "text": "Same element with different numbers of neutrons, so they are isotopes",
+            "hint": "Use the term isotope and say why it applies.",
+            "any": [
+              [
+                "isotope*",
+                "neutron*|same element|same atomic number|same number of protons"
+              ]
+            ]
+          },
+          {
+            "text": "¹⁸O has greater mass",
+            "hint": "Compare their masses.",
+            "any": [
+              [
+                "heavier|greater mass|more mass|larger mass|more massive"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              4,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Both atoms have an atomic number of 8, so both have 8 protons and are oxygen. As neutral atoms, both have 8 electrons. Their mass numbers are different: 16 and 18. This means ¹⁶O has 8 neutrons and ¹⁸O has 10 neutrons. They are isotopes because they are the same element with different numbers of neutrons, so ¹⁸O is heavier.",
+        "tests": [
+          {
+            "answer": "Both atoms have an atomic number of 8, so both have 8 protons and are oxygen. As neutral atoms, both have 8 electrons. Their mass numbers are different: 16 and 18. This means ¹⁶O has 8 neutrons and ¹⁸O has 10 neutrons. They are isotopes because they are the same element with different numbers of neutrons, so ¹⁸O is heavier.",
+            "expect": 4
+          },
+          {
+            "answer": "They both have 8 protons. One has 8 neutrons and the other has 10 neutrons.",
+            "expect": 2
+          },
+          {
+            "answer": "They are different elements because they have different masses.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-isotopes-q26",
@@ -767,7 +1288,163 @@
         "Level 1 (1 to 2 marks): basic statements, e.g. identifies atomic number or mass number, with little explanation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Work through each part with numbers: 63 − 29 = 34, 65 − 29 = 36, and 29 − 27 = +2 for the ion."
+      "explanation": "Work through each part with numbers: 63 − 29 = 34, 65 − 29 = 36, and 29 − 27 = +2 for the ion.",
+      "rubric": {
+        "points": [
+          {
+            "text": "29 is the atomic number: 29 protons in both",
+            "hint": "Say what the bottom number tells you.",
+            "any": [
+              [
+                "29",
+                "atomic number|proton number"
+              ],
+              [
+                "29 proton*|proton* is 29|proton* are 29|proton* number is 29|number of proton* is 29|number of protons is 29|29 of proton*"
+              ]
+            ]
+          },
+          {
+            "text": "63 and 65 are mass numbers: protons + neutrons",
+            "hint": "Say what the top number tells you.",
+            "any": [
+              [
+                "mass number*",
+                "proton*",
+                "neutron*"
+              ],
+              [
+                "mass number*",
+                "63|65"
+              ]
+            ]
+          },
+          {
+            "text": "Neutrons 34 and 36",
+            "hint": "Work out the number of neutrons in each.",
+            "any": [
+              [
+                "34",
+                "36"
+              ],
+              [
+                "34",
+                "neutron*"
+              ]
+            ]
+          },
+          {
+            "text": "Same number of protons so same element; different neutrons so isotopes",
+            "hint": "Explain why they are isotopes.",
+            "any": [
+              [
+                "isotope*",
+                "neutron*|same element|same number of protons|same atomic number"
+              ]
+            ]
+          },
+          {
+            "text": "Neutral atoms have 29 electrons because electrons = protons",
+            "hint": "Say how many electrons a neutral atom has.",
+            "any": [
+              [
+                "29 electron*|electron* is 29|electron* are 29|electron* number is 29|number of electron* is 29|number of electrons is 29|29 of electron*"
+              ],
+              [
+                "electron*",
+                "equal*|same as|same number",
+                "proton*"
+              ]
+            ]
+          },
+          {
+            "text": "Losing two outer electrons leaves 27 electrons",
+            "hint": "Work out the new number of electrons.",
+            "any": [
+              [
+                "27"
+              ]
+            ]
+          },
+          {
+            "text": "29 protons and 27 electrons gives a charge of +2; it becomes a positive ion",
+            "hint": "Give the charge and name the particle formed.",
+            "any": [
+              [
+                "+2|2+|plus 2|positive 2|2 positive|charge of 2"
+              ],
+              [
+                "positive",
+                "ion"
+              ]
+            ]
+          },
+          {
+            "text": "Nucleus unchanged so still copper with mass number 63",
+            "hint": "Say what happens to the nucleus.",
+            "any": [
+              [
+                "nucleus|mass number",
+                "unchanged|same|not change|doesnt change|remain*|stays"
+              ],
+              [
+                "still",
+                "copper|63|same element"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "29 is the atomic number, so both atoms have 29 protons. 63 and 65 are the mass numbers, which are the number of protons plus neutrons. So ⁶³Cu has 63 − 29 = 34 neutrons and ⁶⁵Cu has 65 − 29 = 36 neutrons. They are isotopes because they have the same number of protons, so they are the same element, but different numbers of neutrons. A neutral atom has 29 electrons because the number of electrons equals the number of protons. When ⁶³Cu loses two outer electrons it has 27 electrons. It has 29 protons and 27 electrons, so it has a charge of +2 and becomes a positive ion. The nucleus is unchanged, so it is still copper with a mass number of 63.",
+        "tests": [
+          {
+            "answer": "29 is the atomic number, so both atoms have 29 protons. 63 and 65 are the mass numbers, which are the number of protons plus neutrons. So ⁶³Cu has 63 − 29 = 34 neutrons and ⁶⁵Cu has 65 − 29 = 36 neutrons. They are isotopes because they have the same number of protons, so they are the same element, but different numbers of neutrons. A neutral atom has 29 electrons because the number of electrons equals the number of protons. When ⁶³Cu loses two outer electrons it has 27 electrons. It has 29 protons and 27 electrons, so it has a charge of +2 and becomes a positive ion. The nucleus is unchanged, so it is still copper with a mass number of 63.",
+            "expect": 6
+          },
+          {
+            "answer": "29 is the atomic number. 63 and 65 are the mass numbers. It loses two electrons so it becomes a positive ion.",
+            "expect": 3
+          },
+          {
+            "answer": "The numbers are the masses of the atoms and it becomes negative.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

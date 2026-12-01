@@ -612,7 +612,86 @@
       "markScheme": [
         "1 mark: distance from a point on one wave to the equivalent point on the next / adjacent wave"
       ],
-      "explanation": "For example the distance from one peak to the next, or from one compression to the next."
+      "explanation": "For example the distance from one peak to the next, or from one compression to the next.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Distance from a point on one wave to the equivalent point on the next / adjacent wave",
+            "hint": "Say what distance is measured, and between which points.",
+            "any": [
+              [
+                "distance|length",
+                "point",
+                "equivalent|same|corresponding",
+                "next|adjacent|neighbouring|following"
+              ],
+              [
+                "distance|length",
+                "peak|crest|trough|compression|rarefaction",
+                "next|adjacent"
+              ],
+              [
+                "distance|length",
+                "one",
+                "complete|full|whole",
+                "wave|cycle|oscillation"
+              ],
+              {
+                "terms": [
+                  "peak|crest",
+                  "to",
+                  "peak|crest"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "trough",
+                  "to",
+                  "trough"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "compression",
+                  "to",
+                  "compression"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "peak|crest",
+                  "to",
+                  "trough"
+                ],
+                "ordered": true
+              },
+              [
+                "height"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The distance from a point on one wave to the equivalent point on the adjacent wave, for example from one peak to the next peak.",
+        "tests": [
+          {
+            "answer": "The distance from one peak to the next peak.",
+            "expect": 1
+          },
+          {
+            "answer": "The distance from a peak to a trough.",
+            "expect": 0
+          },
+          {
+            "answer": "How long the wave is.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-properties-of-waves-q20",
@@ -627,7 +706,41 @@
       "markScheme": [
         "1 mark: number of waves passing a point each second (per second)"
       ],
-      "explanation": "Frequency is measured in hertz; 1 Hz means one wave per second."
+      "explanation": "Frequency is measured in hertz; 1 Hz means one wave per second.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Number of waves passing a point each second (per second)",
+            "hint": "Say what is counted, and over what time.",
+            "any": [
+              [
+                "number|how many",
+                "wave*|oscillation*|vibration*|cycle*",
+                "per second|each second|every second|in one second|in 1 second|a second"
+              ],
+              [
+                "wave*|oscillation*|vibration*|cycle*",
+                "per second|each second|every second|in one second|in 1 second"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The number of waves passing a point each second.",
+        "tests": [
+          {
+            "answer": "The number of waves passing a point each second.",
+            "expect": 1
+          },
+          {
+            "answer": "How fast the wave is.",
+            "expect": 0
+          },
+          {
+            "answer": "How often the wave happens.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-properties-of-waves-q21",
@@ -645,7 +758,83 @@
         "1 mark: count the number of waves passing a fixed point in a measured time (for example 10 s)",
         "1 mark: divide the number of waves by the time"
       ],
-      "explanation": "Frequency is waves per second, so count waves over a known time and divide. A longer counting time reduces the effect of timing errors."
+      "explanation": "Frequency is waves per second, so count waves over a known time and divide. A longer counting time reduces the effect of timing errors.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Count the number of waves passing a fixed point in a measured time (for example 10 s)",
+            "hint": "Say what to count and how long for.",
+            "any": [
+              [
+                "count*",
+                "wave*|ripple*|wavefront*",
+                "time|second*|10 s|stopwatch|timer|minute"
+              ]
+            ]
+          },
+          {
+            "text": "Divide the number of waves by the time",
+            "hint": "Say how to calculate the frequency from your count.",
+            "any": [
+              {
+                "terms": [
+                  "number|waves|count",
+                  "divided by|over",
+                  "time|second*|10"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "divid*",
+                  "number|waves|count",
+                  "by",
+                  "time|second*|10"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "divid*",
+                  "time|second*",
+                  "by",
+                  "number|waves|count"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "time|second*",
+                  "divided by|over",
+                  "number|waves|count"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Count the number of waves passing a fixed point in a measured time, for example 10 s. Then divide the number of waves by the time.",
+        "tests": [
+          {
+            "answer": "Count the number of waves passing a point in 10 seconds.",
+            "expect": 1
+          },
+          {
+            "answer": "Count the waves in 10 seconds and divide the number of waves by 10.",
+            "expect": 2
+          },
+          {
+            "answer": "Use a ruler.",
+            "expect": 0
+          },
+          {
+            "answer": "Divide the time by the number of waves.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-properties-of-waves-q22",
@@ -665,7 +854,60 @@
         "1 mark: each loop is half a wavelength",
         "1 mark: so one wavelength equals two loops / two times one loop"
       ],
-      "explanation": "A standing wave has nodes every half wavelength, so each loop between nodes is λ/2."
+      "explanation": "A standing wave has nodes every half wavelength, so each loop between nodes is λ/2.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Each loop is half a wavelength",
+            "hint": "Say what fraction of a wavelength one loop is.",
+            "any": [
+              [
+                "loop*|it|one",
+                "half|½|0.5|1 2"
+              ],
+              [
+                "half a wavelength|half of a wavelength|half a wave|half of a wave|half a cycle"
+              ]
+            ],
+            "reject": [
+              [
+                "quarter|loop is a whole wavelength|loop is one wavelength|loop is a wavelength|loop is a full wavelength"
+              ]
+            ]
+          },
+          {
+            "text": "So one wavelength equals two loops / two times one loop",
+            "hint": "Say how many loops make one wavelength.",
+            "any": [
+              [
+                "two|2",
+                "loops",
+                "wavelength|wave|cycle"
+              ],
+              [
+                "wavelength|wave",
+                "two|2|twice|double",
+                "loop*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Each loop is half a wavelength, so one wavelength is equal to two loops.",
+        "tests": [
+          {
+            "answer": "Each loop is half a wavelength.",
+            "expect": 1
+          },
+          {
+            "answer": "Because each loop is a quarter of a wavelength.",
+            "expect": 0
+          },
+          {
+            "answer": "To make it more accurate.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-properties-of-waves-q23",
@@ -682,7 +924,61 @@
         "1 mark: speed at which energy is transferred / wave moves through the medium",
         "1 mark: m/s"
       ],
-      "explanation": "Wave speed is how fast the energy moves through the medium, measured in metres per second."
+      "explanation": "Wave speed is how fast the energy moves through the medium, measured in metres per second.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Speed at which energy is transferred / wave moves through the medium",
+            "hint": "Say what is moving at this speed.",
+            "any": [
+              [
+                "energy|wave|disturbance|vibration*",
+                "transfer*|moves|travel*|carried|move*|passes"
+              ],
+              [
+                "distance",
+                "wave|energy",
+                "per second|each second|divided by|over|time"
+              ]
+            ],
+            "reject": [
+              [
+                "water|particles|medium",
+                "move* with|travel* with|carried along"
+              ]
+            ]
+          },
+          {
+            "text": "m/s",
+            "hint": "Give the unit.",
+            "any": [
+              [
+                "m divided by s|m s-1|ms-1|metres per second|meters per second|metre per second|m per s|ms"
+              ]
+            ],
+            "reject": [
+              [
+                "km|mph|km divided by h"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Wave speed is the speed at which the energy is transferred (the speed the wave moves through the medium). The unit is m/s.",
+        "tests": [
+          {
+            "answer": "The speed at which energy is transferred. m/s",
+            "expect": 2
+          },
+          {
+            "answer": "m/s",
+            "expect": 1
+          },
+          {
+            "answer": "How fast it is. mph",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-properties-of-waves-q24",
@@ -703,7 +999,78 @@
         "1 mark: parallax or the ruler is not at the same level as the shadows",
         "1 mark: improvement: take a photograph with a ruler in view / use a stroboscope to freeze the pattern / measure across 10 waves and divide by 10"
       ],
-      "explanation": "Moving, fuzzy shadows make individual wavelengths hard to measure, so freezing the image and measuring across many waves both help."
+      "explanation": "Moving, fuzzy shadows make individual wavelengths hard to measure, so freezing the image and measuring across many waves both help.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The waves are moving, so lines are hard to measure / the shadow lines are blurred or have no sharp edges",
+            "hint": "Think about what the waves and shadows look like.",
+            "any": [
+              [
+                "wave*|shadow*|line*|ripple*",
+                "moving|move*|blur*|fuzzy|unclear|not sharp|no sharp|hard to see|faint|dim|not clear"
+              ]
+            ]
+          },
+          {
+            "text": "Parallax or the ruler is not at the same level as the shadows",
+            "hint": "Think about where the ruler is and how you read it.",
+            "any": [
+              [
+                "parallax"
+              ],
+              [
+                "ruler",
+                "not|different",
+                "level|height|same place|line"
+              ],
+              [
+                "ruler",
+                "angle|eye level|above|distance from"
+              ],
+              [
+                "shadow*",
+                "magnif*|bigger|larger|enlarged"
+              ]
+            ]
+          },
+          {
+            "text": "Improvement: take a photograph with a ruler in view / use a stroboscope to freeze the pattern / measure across 10 waves and divide by 10",
+            "hint": "Suggest a way to make the measurement better.",
+            "any": [
+              [
+                "photo*|picture|video|film|camera|strobe*|stroboscop*|freeze"
+              ],
+              [
+                "measure*|across|over",
+                "10|ten|several|many|number of",
+                "wave*|wavelengths",
+                "divid*"
+              ],
+              [
+                "measure*|across|over",
+                "10|ten|several|many|number of",
+                "wave*|wavelengths"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The waves are moving, so the shadow lines are blurred and hard to measure. The ruler is not at the same level as the shadows, so there may be a parallax error. To improve, take a photograph of the pattern with a ruler in view, and measure across 10 waves and divide by 10.",
+        "tests": [
+          {
+            "answer": "The waves keep moving so it is hard to measure them.",
+            "expect": 1
+          },
+          {
+            "answer": "She made a mistake.",
+            "expect": 0
+          },
+          {
+            "answer": "The waves are blurred. Measure across 10 waves and divide by 10.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p6-properties-of-waves-q25",
@@ -723,7 +1090,170 @@
         "Level 2 (3 to 4 marks): clear, logically ordered method including measurement of distance and time and the calculation.",
         "Level 1 (1 to 2 marks): some relevant steps but missing either a measurement or the calculation."
       ],
-      "explanation": "Light arrives almost instantly, so the time between seeing and hearing is the time for sound to travel the distance. speed = distance ÷ time."
+      "explanation": "Light arrives almost instantly, so the time between seeing and hearing is the time for sound to travel the distance. speed = distance ÷ time.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Measure a large distance (e.g. 400 m) between two people using a trundle wheel",
+            "hint": "Say how to measure the distance and how big it should be.",
+            "any": [
+              [
+                "trundle wheel|measur*",
+                "distance|metres|m"
+              ],
+              [
+                "large|long|big|100|200|300|400|500",
+                "distance|metres|m apart|away"
+              ]
+            ]
+          },
+          {
+            "text": "One person fires the pistol, making a visible action",
+            "hint": "Say how the sound is made.",
+            "any": [
+              [
+                "fire*|shoot*|bang*|pull*",
+                "pistol|gun|trigger"
+              ]
+            ]
+          },
+          {
+            "text": "The other starts the stopwatch when they see the action and stops it when they hear the sound",
+            "hint": "Say exactly when to start and stop timing.",
+            "any": [
+              {
+                "terms": [
+                  "start*",
+                  "stopwatch|timer|timing|clock|watch",
+                  "see*|smoke|flash"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "start*",
+                  "see*|smoke|flash"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "see*|smoke|flash",
+                  "start*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "start* the stopwatch when you hear|start* the stopwatch when they hear|start* timing when you hear|start* timing when they hear|start* when you hear|start* when they hear|start* it when you hear|start* the timer when you hear|start* the stopwatch on hearing"
+              ]
+            ]
+          },
+          {
+            "text": "Stops it when they hear the sound",
+            "hint": "Say when to stop timing.",
+            "any": [
+              {
+                "terms": [
+                  "stop*",
+                  "hear*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Speed = distance ÷ time",
+            "hint": "Say how to calculate the speed.",
+            "any": [
+              {
+                "terms": [
+                  "speed",
+                  "distance",
+                  "divided by|over",
+                  "time"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "divid*",
+                  "distance",
+                  "by",
+                  "time"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "time",
+                  "divided by|over",
+                  "distance"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Repeat several times and calculate a mean time",
+            "hint": "Say how to make the result more reliable.",
+            "any": [
+              [
+                "repeat*|mean|average"
+              ]
+            ]
+          },
+          {
+            "text": "Large distance so reaction time is a small fraction of the measured time",
+            "hint": "Explain why the distance should be large.",
+            "any": [
+              [
+                "reaction time*|reaction*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Use the trundle wheel to measure a large distance, for example 400 m, between two people. One person fires the starting pistol. The other person starts the stopwatch when they see the smoke from the pistol, and stops it when they hear the bang. Calculate the speed using speed = distance ÷ time. Repeat several times and calculate a mean time. A large distance is used so that the reaction time is only a small fraction of the measured time.",
+        "tests": [
+          {
+            "answer": "Fire the pistol and time how long the sound takes.",
+            "expect": 1
+          },
+          {
+            "answer": "Measure 400 m with the trundle wheel. Fire the pistol. Start the stopwatch when you see the smoke and stop it when you hear the bang. Speed = distance ÷ time.",
+            "expect": 4
+          },
+          {
+            "answer": "Use a stopwatch to time the sound.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-properties-of-waves-q26",
@@ -749,7 +1279,220 @@
         "Level 2 (3 to 4 marks): a method with most steps; wavelength or frequency measurement may lack detail.",
         "Level 1 (1 to 2 marks): simple statements; not a workable method."
       ],
-      "explanation": "The key is measuring wavelength across several waves with a ruler on the shadow pattern, finding frequency, and using v = f λ."
+      "explanation": "The key is measuring wavelength across several waves with a ruler on the shadow pattern, finding frequency, and using v = f λ.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Set up ripple tank with a small depth of water; dipper connected to a motor and power supply / signal generator",
+            "hint": "Describe how the waves are made.",
+            "any": [
+              [
+                "dipper|motor|vibrat*|signal generator|power supply|bar|paddle|oscillator"
+              ]
+            ]
+          },
+          {
+            "text": "Lamp above the tank, white paper or card below to show the shadows of the ripples",
+            "hint": "Describe how to see the waves clearly.",
+            "any": [
+              [
+                "lamp|light|bulb",
+                "above|over|shine*|shadow*|paper|card"
+              ],
+              [
+                "shadow*",
+                "paper|card|screen|below|floor"
+              ]
+            ]
+          },
+          {
+            "text": "Adjust frequency so waves are clearly visible / evenly spaced",
+            "hint": "Say how to get a clear pattern.",
+            "any": [
+              [
+                "adjust*|change*|set|turn",
+                "frequency|power|signal|clear|visible"
+              ]
+            ]
+          },
+          {
+            "text": "Measure the length across a number of waves (e.g. 10) and divide to find one wavelength",
+            "hint": "Describe how to measure the wavelength.",
+            "any": [
+              [
+                "ruler|measure*",
+                "10|ten|several|many|number of",
+                "wave*|wavelength*|ripple*|shadow*|line*"
+              ],
+              [
+                "divid*",
+                "10|ten|number of",
+                "wave*|wavelength*"
+              ]
+            ]
+          },
+          {
+            "text": "Convert wavelength from cm to m",
+            "hint": "Think about units.",
+            "any": [
+              [
+                "convert*|change*",
+                "metre*|m|cm"
+              ],
+              [
+                "cm",
+                "to m|into m|metres"
+              ]
+            ]
+          },
+          {
+            "text": "Frequency from signal generator, or count waves passing a point in 10 s and divide by 10",
+            "hint": "Describe how to find the frequency.",
+            "any": [
+              [
+                "frequency",
+                "signal generator|power supply|read*|count*|dial"
+              ],
+              [
+                "count*",
+                "wave*|ripple*",
+                "second*|10 s|time|stopwatch|timer"
+              ]
+            ]
+          },
+          {
+            "text": "Calculate v = f × λ",
+            "hint": "Say how to calculate the speed.",
+            "any": [
+              {
+                "terms": [
+                  "v|speed|wave speed",
+                  "=|equals|is",
+                  "f|frequency",
+                  "times|x|×|multiplied|lambda|wavelength"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "frequency|f",
+                  "times|x|multipl*",
+                  "wavelength|lambda"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "multiply|multiplying|times",
+                  "frequency|f",
+                  "by|and|times",
+                  "wavelength|lambda"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "multiply|multiplying",
+                  "wavelength|lambda",
+                  "by|and",
+                  "frequency|f"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "wavelength|lambda",
+                  "times|x|multipl*",
+                  "frequency|f"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "frequency|f",
+                  "divided by|over",
+                  "wavelength|lambda"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "wavelength|lambda",
+                  "divided by|over",
+                  "frequency|f"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Repeat measurements and calculate a mean; use photograph or stroboscope to freeze the waves",
+            "hint": "Say how to make the results more accurate or reliable.",
+            "any": [
+              [
+                "repeat*|mean|average"
+              ],
+              [
+                "photo*|picture|camera|strobe*|stroboscop*|freeze"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "requires": [
+              4,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "requires": [
+              4,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Set up the ripple tank with a small depth of water, with the dipper connected to a motor and power supply. Place a lamp above the tank and white paper below it, so the shadows of the ripples can be seen on the paper. Adjust the frequency so the waves are clearly visible and evenly spaced. Place a ruler on the paper and measure the length across 10 waves, then divide by 10 to find one wavelength. Convert the wavelength from cm to m. Read the frequency from the signal generator, or count the waves passing a point in 10 s and divide by 10. Calculate the speed using v = f × λ. Take a photograph with the ruler in view to freeze the waves, repeat the measurements and calculate a mean.",
+        "tests": [
+          {
+            "answer": "Measure the wavelength and the frequency and then work out the speed.",
+            "expect": 0
+          },
+          {
+            "answer": "Use a ruler to measure across 10 waves and divide by 10 to get the wavelength. Count the waves passing a point in 10 seconds to get the frequency. Then multiply frequency by wavelength.",
+            "expect": 4
+          },
+          {
+            "answer": "Speed = frequency × wavelength",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p6-properties-of-waves-q27",
@@ -772,7 +1515,186 @@
         "Level 2 (3 to 4 marks): workable method with how λ and f are obtained and the calculation.",
         "Level 1 (1 to 2 marks): partial method, for example only stating v = f λ or how to set up."
       ],
-      "explanation": "Measuring across several loops reduces uncertainty. Remember each loop is half a wavelength."
+      "explanation": "Measuring across several loops reduces uncertainty. Remember each loop is half a wavelength.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "String attached to vibration generator, passing over pulley, with masses hanging to keep it taut",
+            "hint": "Describe how the equipment is set up.",
+            "any": [
+              [
+                "string",
+                "vibration generator|vibrator|oscillator|pulley|mass*|weight*"
+              ],
+              [
+                "mass*|weight*",
+                "taut|tension|tight|pulley|hang*"
+              ]
+            ]
+          },
+          {
+            "text": "Adjust the signal generator frequency until a clear standing wave (stationary loops) forms",
+            "hint": "Say how to get a clear wave pattern.",
+            "any": [
+              [
+                "adjust*|change*|vary|turn",
+                "frequency|signal generator|dial|until"
+              ],
+              [
+                "standing|stationary|clear",
+                "wave*|loop*|pattern"
+              ]
+            ]
+          },
+          {
+            "text": "Measure the length of as many loops (half wavelengths) as possible with a metre ruler",
+            "hint": "Say how to measure the loops.",
+            "any": [
+              [
+                "measure*|ruler",
+                "loop*|half wavelength*"
+              ],
+              [
+                "metre rule*|meter rule*",
+                "length"
+              ]
+            ]
+          },
+          {
+            "text": "Divide by the number of loops and multiply by 2 to get the wavelength",
+            "hint": "Say how to get one wavelength from your measurement.",
+            "any": [
+              [
+                "divid*|number of loops",
+                "loop*"
+              ],
+              [
+                "two|2|twice|double",
+                "loop*|wavelength"
+              ],
+              [
+                "loop*",
+                "half"
+              ]
+            ]
+          },
+          {
+            "text": "Read frequency from the signal generator",
+            "hint": "Say how the frequency is found.",
+            "any": [
+              [
+                "frequency",
+                "signal generator|read*|dial|display"
+              ]
+            ]
+          },
+          {
+            "text": "v = f × λ",
+            "hint": "Say how to calculate the speed.",
+            "any": [
+              {
+                "terms": [
+                  "v|speed|wave speed",
+                  "=|equals|is",
+                  "f|frequency",
+                  "times|x|×|multiplied|lambda|wavelength"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "frequency|f",
+                  "times|x|multipl*",
+                  "wavelength|lambda"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "multiply|multiplying|times",
+                  "frequency|f",
+                  "by|and|times",
+                  "wavelength|lambda"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "multiply|multiplying",
+                  "wavelength|lambda",
+                  "by|and",
+                  "frequency|f"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "wavelength|lambda",
+                  "times|x|multipl*",
+                  "frequency|f"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "frequency|f",
+                  "divided by|over",
+                  "wavelength|lambda"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "wavelength|lambda",
+                  "divided by|over",
+                  "frequency|f"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Attach the string to the vibration generator, pass it over the pulley and hang masses on the end to keep it taut. Switch on and adjust the signal generator frequency until a clear standing wave with stationary loops forms. Measure the length of as many loops as possible with a metre ruler. Divide by the number of loops and multiply by 2 to get the wavelength, because each loop is half a wavelength. Read the frequency from the signal generator. Calculate the speed using v = f × λ.",
+        "tests": [
+          {
+            "answer": "Use v = f × λ.",
+            "expect": 1
+          },
+          {
+            "answer": "Adjust the frequency until a standing wave forms. Measure the length of several loops, divide by the number of loops and multiply by 2 to get the wavelength. Read the frequency from the signal generator and multiply frequency by wavelength.",
+            "expect": 4
+          },
+          {
+            "answer": "Watch the string vibrate.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

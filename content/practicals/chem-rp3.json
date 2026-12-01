@@ -212,7 +212,62 @@
         "1 mark: hold damp (blue) litmus paper in the gas",
         "1 mark: the litmus paper is bleached / turns white"
       ],
-      "explanation": "Chlorine bleaches damp litmus paper. Blue litmus may turn red first because chlorine forms an acidic solution, then turns white. The paper must be damp."
+      "explanation": "Chlorine bleaches damp litmus paper. Blue litmus may turn red first because chlorine forms an acidic solution, then turns white. The paper must be damp.",
+      "rubric": {
+        "points": [
+          {
+            "text": "hold damp (blue) litmus paper in the gas",
+            "hint": "Which indicator paper is used, and what condition must it be in?",
+            "any": [
+              [
+                "damp|moist|wet",
+                "litmus|indicator paper"
+              ]
+            ]
+          },
+          {
+            "text": "the litmus paper is bleached / turns white",
+            "hint": "What happens to the paper if chlorine is present?",
+            "any": [
+              [
+                "bleach*"
+              ],
+              [
+                "turn*|goes|go|become*",
+                "white"
+              ]
+            ],
+            "reject": [
+              [
+                "relight*|squeaky pop|milky|cloudy"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Hold damp blue litmus paper in the gas. If the gas is chlorine, the litmus paper is bleached white.",
+        "tests": [
+          {
+            "answer": "Hold damp blue litmus paper in the gas. If the gas is chlorine, the litmus paper is bleached white.",
+            "expect": 2
+          },
+          {
+            "answer": "Use litmus paper and it turns white.",
+            "expect": 1
+          },
+          {
+            "answer": "Put damp litmus paper in it.",
+            "expect": 1
+          },
+          {
+            "answer": "Use a lighted splint and it makes a squeaky pop.",
+            "expect": 0
+          },
+          {
+            "answer": "It turns red.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp3-q04",
@@ -278,7 +333,76 @@
         "1 mark: sodium is more reactive than hydrogen",
         "1 mark: so hydrogen ions (from water) are discharged / gain electrons instead of sodium ions"
       ],
-      "explanation": "Water provides H⁺ ions. At the cathode, the ion of the less reactive element is discharged, and hydrogen is less reactive than sodium."
+      "explanation": "Water provides H⁺ ions. At the cathode, the ion of the less reactive element is discharged, and hydrogen is less reactive than sodium.",
+      "rubric": {
+        "points": [
+          {
+            "text": "sodium is more reactive than hydrogen",
+            "hint": "Compare the reactivity of sodium and hydrogen.",
+            "any": [
+              {
+                "terms": [
+                  "sodium",
+                  "more reactive",
+                  "hydrogen"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "hydrogen",
+                  "less reactive",
+                  "sodium"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "sodium",
+                  "higher",
+                  "reactivity series",
+                  "hydrogen"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "hydrogen is more reactive than sodium|sodium is less reactive than hydrogen|hydrogen is more reactive"
+              ]
+            ]
+          },
+          {
+            "text": "so hydrogen ions (from water) are discharged / gain electrons instead of sodium ions",
+            "hint": "Which ions are discharged at the cathode, and where do they come from?",
+            "any": [
+              [
+                "hydrogen ion*|h+",
+                "discharg*|gain* electron*|reduc*|form*|produc*|turn* into"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Sodium is more reactive than hydrogen. So hydrogen ions from the water are discharged at the cathode, gaining electrons, instead of sodium ions.",
+        "tests": [
+          {
+            "answer": "Sodium is more reactive than hydrogen. So hydrogen ions from the water are discharged at the cathode, gaining electrons, instead of sodium ions.",
+            "expect": 2
+          },
+          {
+            "answer": "Sodium is more reactive than hydrogen.",
+            "expect": 1
+          },
+          {
+            "answer": "Hydrogen is more reactive than sodium, so hydrogen ions are discharged.",
+            "expect": 1
+          },
+          {
+            "answer": "Because sodium is a metal.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp3-q06",
@@ -328,7 +452,62 @@
         "1 mark: oxygen",
         "1 mark: any solution without halide ions, for example copper(II) sulfate, sodium sulfate, or a nitrate solution"
       ],
-      "explanation": "Oxygen relights a glowing splint. It forms at the anode when the solution has no chloride, bromide or iodide ions."
+      "explanation": "Oxygen relights a glowing splint. It forms at the anode when the solution has no chloride, bromide or iodide ions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "oxygen",
+            "hint": "Which gas relights a glowing splint?",
+            "any": [
+              [
+                "oxygen|o2"
+              ]
+            ],
+            "reject": [
+              [
+                "hydrogen|chlorine|carbon dioxide"
+              ]
+            ]
+          },
+          {
+            "text": "any solution without halide ions, for example copper(II) sulfate, sodium sulfate, or a nitrate solution",
+            "hint": "Which kind of negative ion must the solution not contain if oxygen forms at the anode?",
+            "any": [
+              [
+                "sulfate|sulphate|nitrate|sulfuric acid|sulphuric acid|hydroxide"
+              ]
+            ],
+            "reject": [
+              [
+                "chloride|bromide|iodide|halide"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The gas is oxygen. The solution could have been copper(II) sulfate solution.",
+        "tests": [
+          {
+            "answer": "The gas is oxygen. The solution could have been copper(II) sulfate solution.",
+            "expect": 2
+          },
+          {
+            "answer": "Oxygen, sodium sulphate solution.",
+            "expect": 2
+          },
+          {
+            "answer": "Oxygen. Sodium chloride solution.",
+            "expect": 1
+          },
+          {
+            "answer": "Hydrogen. Sodium chloride.",
+            "expect": 0
+          },
+          {
+            "answer": "Chlorine from copper chloride.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp3-q08",
@@ -345,7 +524,43 @@
       "markScheme": [
         "1 mark: graphite is inert / unreactive so it does not react with the electrolyte or products (and it conducts electricity)"
       ],
-      "explanation": "Inert electrodes take no part in the reaction, so the products depend only on the ions in the solution. A reactive electrode, such as copper, would itself dissolve at the anode."
+      "explanation": "Inert electrodes take no part in the reaction, so the products depend only on the ions in the solution. A reactive electrode, such as copper, would itself dissolve at the anode.",
+      "rubric": {
+        "points": [
+          {
+            "text": "graphite is inert / unreactive so it does not react with the electrolyte or products (and it conducts electricity)",
+            "hint": "Think about whether graphite takes part in the reactions.",
+            "any": [
+              [
+                "inert|unreactive"
+              ],
+              [
+                "not|doesnt|wont|dont|never",
+                "react*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Graphite is inert, so it does not react with the electrolyte or the products, and it conducts electricity.",
+        "tests": [
+          {
+            "answer": "Graphite is inert, so it does not react with the electrolyte or the products, and it conducts electricity.",
+            "expect": 1
+          },
+          {
+            "answer": "It is unreactive.",
+            "expect": 1
+          },
+          {
+            "answer": "It conducts electricity.",
+            "expect": 0
+          },
+          {
+            "answer": "It is cheap.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp3-q09",
@@ -450,7 +665,66 @@
         "1 mark: Cu²⁺ + 2e⁻ → Cu",
         "1 mark: reduction, because the copper ions gain electrons"
       ],
-      "explanation": "OIL RIG: oxidation is loss, reduction is gain of electrons. Positive ions gain electrons at the cathode, so reduction always occurs at the cathode."
+      "explanation": "OIL RIG: oxidation is loss, reduction is gain of electrons. Positive ions gain electrons at the cathode, so reduction always occurs at the cathode.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Cu²⁺ + 2e⁻ → Cu",
+            "hint": "Show the copper ion, the electrons and the product, on the correct sides.",
+            "any": [
+              {
+                "terms": [
+                  "cu2+",
+                  "2e-|2e",
+                  "cu"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "reduction, because the copper ions gain electrons",
+            "hint": "Is a gain of electrons oxidation or reduction?",
+            "any": [
+              [
+                "reduc*"
+              ]
+            ],
+            "reject": [
+              [
+                "oxidation|oxidised|oxidized|oxidising"
+              ],
+              [
+                "cu2+|copper ion*|copper",
+                "lose*|lost|loss"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Cu²⁺ + 2e⁻ → Cu. This is reduction, because the copper ions gain electrons.",
+        "tests": [
+          {
+            "answer": "Cu²⁺ + 2e⁻ → Cu. This is reduction, because the copper ions gain electrons.",
+            "expect": 2
+          },
+          {
+            "answer": "Cu2+ + 2e- -> Cu, reduction",
+            "expect": 2
+          },
+          {
+            "answer": "Cu2+ + 2e- → Cu. Oxidation.",
+            "expect": 1
+          },
+          {
+            "answer": "Cu → Cu2+ + 2e-. Reduction.",
+            "expect": 1
+          },
+          {
+            "answer": "Copper is formed. It is oxidation.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp3-q13",
@@ -490,7 +764,63 @@
         "1 mark: any one precaution: work in a well-ventilated room or fume cupboard; run for only a short time; wear eye protection; use a low-voltage supply",
         "1 mark: matching explanation, for example because chlorine is a toxic gas / copper chloride is harmful and irritant"
       ],
-      "explanation": "The main hazard is the toxic chlorine produced at the anode, so it should not be allowed to build up in the room."
+      "explanation": "The main hazard is the toxic chlorine produced at the anode, so it should not be allowed to build up in the room.",
+      "rubric": {
+        "points": [
+          {
+            "text": "any one precaution: work in a well-ventilated room or fume cupboard; run for only a short time; wear eye protection; use a low-voltage supply",
+            "hint": "Name something practical the student does to stay safe.",
+            "any": [
+              [
+                "ventilat*|fume cupboard|fume hood"
+              ],
+              [
+                "eye protection|goggles|safety glasses|safety spectacles"
+              ],
+              [
+                "low",
+                "voltage|pd|potential difference|power supply"
+              ],
+              [
+                "short time|short period|few minutes|briefly|not too long|short amount of time"
+              ]
+            ]
+          },
+          {
+            "text": "matching explanation, for example because chlorine is a toxic gas / copper chloride is harmful and irritant",
+            "hint": "Explain the hazard that the precaution protects against.",
+            "any": [
+              [
+                "chlorine",
+                "toxic|poisonous|harmful|irritant|irritat*|dangerous|damage*"
+              ],
+              [
+                "copper chloride|copper ii chloride|solution|electrolyte",
+                "harmful|irritant|irritat*|toxic"
+              ],
+              [
+                "eye*",
+                "splash*|spray*|irritat*|harm*|damage*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Work in a fume cupboard because chlorine is a toxic gas. Wear eye protection.",
+        "tests": [
+          {
+            "answer": "Work in a fume cupboard because chlorine is a toxic gas. Wear eye protection.",
+            "expect": 2
+          },
+          {
+            "answer": "Wear goggles. Use a low voltage.",
+            "expect": 1
+          },
+          {
+            "answer": "Be careful and do not touch it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp3-q15",
@@ -506,7 +836,198 @@
         "Level 1 (1 to 2 marks): simple statements, such as pass electricity through salt water and test the gases, with little detail.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The question asks for method, results and explanation. Many students describe the apparatus but forget to explain why hydrogen (not sodium) forms at the cathode."
+      "explanation": "The question asks for method, results and explanation. Many students describe the apparatus but forget to explain why hydrogen (not sodium) forms at the cathode.",
+      "rubric": {
+        "points": [
+          {
+            "text": "pour sodium chloride solution into an electrolysis cell or beaker",
+            "hint": "What goes into the container?",
+            "any": [
+              [
+                "sodium chloride|salt|brine|nacl",
+                "beaker|cell|container|pour*|put"
+              ]
+            ]
+          },
+          {
+            "text": "use two inert graphite electrodes held apart",
+            "hint": "What are the electrodes made of?",
+            "any": [
+              [
+                "graphite|carbon|inert",
+                "electrode*|rod*"
+              ]
+            ]
+          },
+          {
+            "text": "connect to a low-voltage d.c. supply",
+            "hint": "What provides the current?",
+            "any": [
+              [
+                "dc|direct current|power supply|power pack|battery|low voltage|low-voltage"
+              ]
+            ]
+          },
+          {
+            "text": "invert test tubes full of solution over each electrode to collect gases",
+            "hint": "How are the gases collected?",
+            "any": [
+              [
+                "test tube*|tube*",
+                "collect*|over|invert*|upside down"
+              ],
+              [
+                "collect*",
+                "gas*"
+              ]
+            ]
+          },
+          {
+            "text": "test gas at the cathode with a lighted splint: squeaky pop shows hydrogen",
+            "hint": "Give the test and result for the gas at the negative electrode.",
+            "any": [
+              [
+                "squeaky pop|pops|pop",
+                "hydrogen|splint|cathode|negative"
+              ],
+              [
+                "lit|lighted|burning",
+                "splint",
+                "hydrogen|cathode|negative"
+              ]
+            ],
+            "reject": [
+              [
+                "glowing splint",
+                "hydrogen"
+              ]
+            ]
+          },
+          {
+            "text": "hold damp litmus near the anode: bleached shows chlorine",
+            "hint": "Give the test and result for the gas at the positive electrode.",
+            "any": [
+              [
+                "litmus|indicator paper",
+                "bleach*|white"
+              ]
+            ]
+          },
+          {
+            "text": "hydrogen forms because sodium is more reactive than hydrogen so H⁺ ions from water are discharged",
+            "hint": "Explain why sodium is not produced at the cathode.",
+            "any": [
+              {
+                "terms": [
+                  "sodium",
+                  "more reactive",
+                  "hydrogen"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "hydrogen",
+                  "less reactive",
+                  "sodium"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "sodium",
+                  "higher",
+                  "reactivity series",
+                  "hydrogen"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "hydrogen is more reactive than sodium|sodium is less reactive than hydrogen|hydrogen is more reactive"
+              ]
+            ]
+          },
+          {
+            "text": "chlorine forms because chloride (halide) ions are discharged at the anode",
+            "hint": "Explain why chlorine, not oxygen, forms at the anode.",
+            "any": [
+              [
+                "chloride|halide|cl-",
+                "discharg*|lose* electron*|oxidis*|oxidiz*|form* chlorine|produce* chlorine|turn* into chlorine|preference"
+              ]
+            ]
+          },
+          {
+            "text": "carry out in a well-ventilated room because chlorine is toxic",
+            "hint": "What safety step is needed for this experiment?",
+            "any": [
+              [
+                "ventilat*|fume cupboard|fume hood"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              5,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Pour sodium chloride solution into an electrolysis cell. Use two inert graphite electrodes held apart, and connect them to a low-voltage d.c. power supply. Fill two test tubes with the solution and invert them over the electrodes to collect the gases. Switch on; bubbles form at both electrodes. Test the gas from the cathode with a lighted splint: it burns with a squeaky pop, so it is hydrogen. Hold damp blue litmus paper in the gas from the anode: it is bleached white, so it is chlorine. Hydrogen forms at the cathode because sodium is more reactive than hydrogen, so hydrogen ions from the water are discharged instead of sodium ions. Chlorine forms at the anode because chloride ions are halide ions, which are discharged in preference to hydroxide ions. Work in a well-ventilated room because chlorine is toxic.",
+        "tests": [
+          {
+            "answer": "Pour sodium chloride solution into an electrolysis cell. Use two inert graphite electrodes held apart, and connect them to a low-voltage d.c. power supply. Fill two test tubes with the solution and invert them over the electrodes to collect the gases. Switch on; bubbles form at both electrodes. Test the gas from the cathode with a lighted splint: it burns with a squeaky pop, so it is hydrogen. Hold damp blue litmus paper in the gas from the anode: it is bleached white, so it is chlorine. Hydrogen forms at the cathode because sodium is more reactive than hydrogen, so hydrogen ions from the water are discharged instead of sodium ions. Chlorine forms at the anode because chloride ions are halide ions, which are discharged in preference to hydroxide ions. Work in a well-ventilated room because chlorine is toxic.",
+            "expect": 6
+          },
+          {
+            "answer": "Put salt water in a beaker with two graphite electrodes connected to a power pack. Test the gases. Hydrogen gives a squeaky pop with a lighted splint.",
+            "expect": 3
+          },
+          {
+            "answer": "Put sodium chloride solution in a beaker and pass electricity through it. Chlorine bleaches damp litmus paper so it is at the anode.",
+            "expect": 2
+          },
+          {
+            "answer": "Pass electricity through it and see what happens.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

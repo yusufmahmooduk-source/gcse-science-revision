@@ -200,7 +200,56 @@
       "markScheme": [
         "1 mark: pink to colourless (both colours needed, in the correct order)"
       ],
-      "explanation": "Phenolphthalein is pink in alkaline solution and colourless in neutral or acidic solution. 'Clear' is not accepted for colourless."
+      "explanation": "Phenolphthalein is pink in alkaline solution and colourless in neutral or acidic solution. 'Clear' is not accepted for colourless.",
+      "rubric": {
+        "points": [
+          {
+            "text": "pink to colourless (both colours needed, in the correct order)",
+            "hint": "Give the starting colour and the final colour, in that order.",
+            "any": [
+              {
+                "terms": [
+                  "pink|magenta",
+                  "colourless|colorless"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "colourless|colorless",
+                  "pink|magenta"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "It changes from pink to colourless.",
+        "tests": [
+          {
+            "answer": "It changes from pink to colourless.",
+            "expect": 1
+          },
+          {
+            "answer": "pink to colourless",
+            "expect": 1
+          },
+          {
+            "answer": "colourless to pink",
+            "expect": 0
+          },
+          {
+            "answer": "pink to clear",
+            "expect": 0
+          },
+          {
+            "answer": "It changes colour.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp2-q04",
@@ -330,7 +379,59 @@
         "1 mark: swirling mixes the acid and alkali so they react completely / the indicator colour is even",
         "1 mark: the white tile makes the colour change easier to see"
       ],
-      "explanation": "Without swirling, acid could sit in one place and change the indicator locally before all the alkali has reacted. The white background shows a faint pink colour clearly."
+      "explanation": "Without swirling, acid could sit in one place and change the indicator locally before all the alkali has reacted. The white background shows a faint pink colour clearly.",
+      "rubric": {
+        "points": [
+          {
+            "text": "swirling mixes the acid and alkali so they react completely / the indicator colour is even",
+            "hint": "What does swirling do to the contents of the flask?",
+            "any": [
+              [
+                "swirl*",
+                "mix*|react*|even*|spread*|distribut*"
+              ],
+              [
+                "mix*",
+                "acid|alkali|solution*|reactant*|contents|chemical*|indicator"
+              ]
+            ]
+          },
+          {
+            "text": "the white tile makes the colour change easier to see",
+            "hint": "What does the white tile help the student to do?",
+            "any": [
+              [
+                "tile|white",
+                "see*|seen|visible|clear*|easier|notice*|spot*|show*",
+                "colour*|color*|end point|change*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Swirling mixes the acid and alkali so they react completely and the indicator colour is even. The white tile makes the colour change at the end point easier to see.",
+        "tests": [
+          {
+            "answer": "Swirling mixes the acid and alkali so they react completely and the indicator colour is even. The white tile makes the colour change at the end point easier to see.",
+            "expect": 2
+          },
+          {
+            "answer": "To mix the solutions.",
+            "expect": 1
+          },
+          {
+            "answer": "The white tile helps you see the colour change clearly.",
+            "expect": 1
+          },
+          {
+            "answer": "To make it safe and to protect the bench.",
+            "expect": 0
+          },
+          {
+            "answer": "To speed up the reaction.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp2-q08",
@@ -381,7 +482,81 @@
       "markScheme": [
         "1 mark each, up to 2: did a rough titration first to find the approximate end point; added acid dropwise near the end point; swirled the flask after each drop; used a white tile; washed the sides of the flask with distilled water"
       ],
-      "explanation": "Adding the last few cm³ one drop at a time stops the student overshooting, so the titre is accurate to within one drop."
+      "explanation": "Adding the last few cm³ one drop at a time stops the student overshooting, so the titre is accurate to within one drop.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "did a rough titration first to find the approximate end point",
+            "hint": "What can be done before the accurate titrations?",
+            "any": [
+              [
+                "rough|trial|approximate titration"
+              ]
+            ]
+          },
+          {
+            "text": "added acid dropwise near the end point",
+            "hint": "How should the acid be added as the end point gets close?",
+            "any": [
+              [
+                "drop by drop|dropwise|drop-by-drop|one drop at a time|a drop at a time|drop at a time"
+              ],
+              [
+                "slow*",
+                "end|near|close"
+              ]
+            ]
+          },
+          {
+            "text": "swirled the flask after each drop",
+            "hint": "What should be done to the flask while adding acid?",
+            "any": [
+              [
+                "swirl*"
+              ]
+            ]
+          },
+          {
+            "text": "used a white tile",
+            "hint": "How can the colour change be made easier to see?",
+            "any": [
+              [
+                "white tile|white paper|white background|white surface"
+              ]
+            ]
+          },
+          {
+            "text": "washed the sides of the flask with distilled water",
+            "hint": "Think about drops that stick to the inside of the flask.",
+            "any": [
+              [
+                "wash*|rins*",
+                "side*|wall*|inside"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Do a rough titration first to find the approximate end point. Add the acid drop by drop near the end point.",
+        "tests": [
+          {
+            "answer": "Do a rough titration first to find the approximate end point. Add the acid drop by drop near the end point.",
+            "expect": 2
+          },
+          {
+            "answer": "Swirl the flask after each drop. Put the flask on a white tile.",
+            "expect": 2
+          },
+          {
+            "answer": "Repeat the titration. Swirl the flask. Use a white tile.",
+            "expect": 1
+          },
+          {
+            "answer": "Repeat it three times. Calculate a mean.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp2-q09",
@@ -526,7 +701,56 @@
       "markScheme": [
         "1 mark: H⁺(aq) + OH⁻(aq) → H₂O(l)"
       ],
-      "explanation": "Hydrogen ions from the acid react with hydroxide ions from the alkali to form water. The other ions (such as Na⁺ and Cl⁻) are spectator ions."
+      "explanation": "Hydrogen ions from the acid react with hydroxide ions from the alkali to form water. The other ions (such as Na⁺ and Cl⁻) are spectator ions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+            "hint": "Use only the ions that react, and include state symbols for every species.",
+            "any": [
+              {
+                "terms": [
+                  "h+",
+                  "aq",
+                  "oh-",
+                  "aq",
+                  "h2o",
+                  "l"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "na+|cl-|nacl|hcl|naoh"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+        "tests": [
+          {
+            "answer": "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+            "expect": 1
+          },
+          {
+            "answer": "H+(aq) + OH-(aq) -> H2O(l)",
+            "expect": 1
+          },
+          {
+            "answer": "H+ + OH- → H2O",
+            "expect": 0
+          },
+          {
+            "answer": "HCl(aq) + NaOH(aq) → NaCl(aq) + H2O(l)",
+            "expect": 0
+          },
+          {
+            "answer": "H2O(l) → H+(aq) + OH-(aq)",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp2-q15",
@@ -542,7 +766,203 @@
         "Level 1 (1 to 2 marks): simple statements such as add acid to alkali with an indicator until it changes colour, with little detail.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Top answers name both pieces of measuring apparatus correctly, name a suitable indicator and its colour change, explain how the end point is approached carefully, and describe repeating to get concordant titres."
+      "explanation": "Top answers name both pieces of measuring apparatus correctly, name a suitable indicator and its colour change, explain how the end point is approached carefully, and describe repeating to get concordant titres.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "use a pipette (and pipette filler) to measure 25.0 cm³ of sodium hydroxide into a conical flask",
+            "hint": "How do you measure out the alkali accurately?",
+            "any": [
+              [
+                "pipette",
+                "25|sodium hydroxide|alkali|naoh|conical flask"
+              ]
+            ]
+          },
+          {
+            "text": "add a few drops of a suitable indicator such as phenolphthalein or methyl orange",
+            "hint": "How will you see the end point?",
+            "any": [
+              [
+                "indicator|phenolphthalein|methyl orange"
+              ]
+            ],
+            "reject": [
+              [
+                "universal indicator|litmus"
+              ]
+            ]
+          },
+          {
+            "text": "place flask on a white tile",
+            "hint": "How do you see the colour change clearly?",
+            "any": [
+              [
+                "white tile|white paper|white background|white surface"
+              ]
+            ]
+          },
+          {
+            "text": "fill a burette with hydrochloric acid using a funnel, below eye level",
+            "hint": "What apparatus holds and measures the acid?",
+            "any": [
+              [
+                "burette",
+                "acid|hydrochloric|hcl"
+              ]
+            ]
+          },
+          {
+            "text": "record initial burette reading at eye level from bottom of meniscus",
+            "hint": "How do you read the burette accurately before you start?",
+            "any": [
+              [
+                "meniscus|eye level|initial reading|starting reading|start reading|first reading"
+              ]
+            ]
+          },
+          {
+            "text": "add acid while swirling",
+            "hint": "How do you mix the solutions as you add acid?",
+            "any": [
+              [
+                "swirl*"
+              ]
+            ]
+          },
+          {
+            "text": "add acid dropwise near the end point",
+            "hint": "How do you add acid near the end?",
+            "any": [
+              [
+                "drop by drop|dropwise|drop-by-drop|one drop at a time|a drop at a time|drop at a time"
+              ]
+            ]
+          },
+          {
+            "text": "stop when the indicator changes colour (pink to colourless for phenolphthalein)",
+            "hint": "Give the colour change of the indicator at the end point.",
+            "any": [
+              {
+                "terms": [
+                  "pink",
+                  "colourless|colorless"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "yellow",
+                  "orange|red|peach"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "colourless|colorless",
+                  "pink"
+                ],
+                "ordered": true
+              },
+              [
+                "red to yellow|orange to yellow"
+              ]
+            ]
+          },
+          {
+            "text": "record final reading; titre = final − initial",
+            "hint": "How do you work out the volume of acid added?",
+            "any": [
+              [
+                "final reading|end reading|final volume|subtract*|minus|difference|titre"
+              ]
+            ]
+          },
+          {
+            "text": "do a rough titration first",
+            "hint": "What do you do before the accurate titrations?",
+            "any": [
+              [
+                "rough|trial"
+              ]
+            ]
+          },
+          {
+            "text": "repeat until concordant titres within 0.10 cm³",
+            "hint": "How do you get repeatable results?",
+            "any": [
+              [
+                "concordant|within 0.1|within 0.10|0.1 cm|0.10 cm"
+              ]
+            ]
+          },
+          {
+            "text": "calculate mean of concordant titres",
+            "hint": "How do you process the results?",
+            "any": [
+              [
+                "mean|average"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 9,
+            "mark": 6,
+            "requires": [
+              7,
+              8,
+              11
+            ]
+          },
+          {
+            "points": 7,
+            "mark": 5,
+            "requires": [
+              8
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 4
+          },
+          {
+            "points": 4,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Use a pipette and pipette filler to measure 25.0 cm³ of sodium hydroxide solution into a conical flask. Add a few drops of phenolphthalein indicator and place the flask on a white tile. Fill a burette with hydrochloric acid using a funnel, with the burette below eye level. Record the initial burette reading at eye level from the bottom of the meniscus. Add the acid while swirling the flask, then add it drop by drop near the end point. Stop when the indicator changes from pink to colourless. Record the final reading; the titre is the final reading minus the initial reading. Do a rough titration first, then repeat until you have concordant titres within 0.10 cm³, and calculate the mean of the concordant titres.",
+        "tests": [
+          {
+            "answer": "Use a pipette and pipette filler to measure 25.0 cm³ of sodium hydroxide solution into a conical flask. Add a few drops of phenolphthalein indicator and place the flask on a white tile. Fill a burette with hydrochloric acid using a funnel, with the burette below eye level. Record the initial burette reading at eye level from the bottom of the meniscus. Add the acid while swirling the flask, then add it drop by drop near the end point. Stop when the indicator changes from pink to colourless. Record the final reading; the titre is the final reading minus the initial reading. Do a rough titration first, then repeat until you have concordant titres within 0.10 cm³, and calculate the mean of the concordant titres.",
+            "expect": 6
+          },
+          {
+            "answer": "Use a pipette to put 25 cm³ of sodium hydroxide in a flask with phenolphthalein. Add hydrochloric acid from a burette until the colour changes from pink to colourless. Read the burette at eye level.",
+            "expect": 4
+          },
+          {
+            "answer": "Put the alkali in a flask with indicator and add acid from a burette until the colour changes.",
+            "expect": 2
+          },
+          {
+            "answer": "Mix the acid and alkali together.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

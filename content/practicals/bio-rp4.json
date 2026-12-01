@@ -237,7 +237,66 @@
         "1 mark: heat in a (hot) water bath (about 75 °C) for a few minutes",
         "1 mark: positive colour: green, yellow, orange or brick red (from blue)"
       ],
-      "explanation": "Benedict's test is the only food test that needs heating. The final colour depends on the amount of reducing sugar, from green for a trace to brick red for a large amount."
+      "explanation": "Benedict's test is the only food test that needs heating. The final colour depends on the amount of reducing sugar, from green for a trace to brick red for a large amount.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Add (an equal volume of) Benedict's solution",
+            "hint": "Which reagent is used for reducing sugar?",
+            "any": [
+              [
+                "benedict*"
+              ]
+            ]
+          },
+          {
+            "text": "Heat in a (hot) water bath (about 75 °C) for a few minutes",
+            "hint": "What must be done after adding the reagent?",
+            "any": [
+              [
+                "water bath"
+              ],
+              [
+                "heat*|warm*",
+                "75|°c|degrees|minutes|bath|hot"
+              ]
+            ]
+          },
+          {
+            "text": "Positive colour: green, yellow, orange or brick red (from blue)",
+            "hint": "What colour shows reducing sugar is present?",
+            "any": [
+              [
+                "brick red|brick-red|red|orange|yellow|green"
+              ]
+            ],
+            "reject": [
+              [
+                "purple|blue-black|blue black|black"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Add an equal volume of Benedict's solution to the food solution. Heat it in a water bath at about 75 °C for a few minutes. A positive result changes from blue to green, yellow, orange or brick red.",
+        "tests": [
+          {
+            "answer": "Add an equal volume of Benedict's solution to the food solution. Heat it in a water bath at about 75 °C for a few minutes. A positive result changes from blue to green, yellow, orange or brick red.",
+            "expect": 3
+          },
+          {
+            "answer": "Add Benedict's solution and it goes brick red.",
+            "expect": 2
+          },
+          {
+            "answer": "Add Benedict's and heat it. It turns purple.",
+            "expect": 1
+          },
+          {
+            "answer": "Add iodine and it turns blue-black.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp4-q04",
@@ -294,7 +353,45 @@
         "1 mark: shake the food with ethanol, then pour (the ethanol) into water",
         "1 mark: a cloudy white emulsion forms if lipid is present"
       ],
-      "explanation": "Lipids dissolve in ethanol but not in water. When the ethanol is added to water, the lipid comes out of solution as tiny droplets, which make the liquid look cloudy white."
+      "explanation": "Lipids dissolve in ethanol but not in water. When the ethanol is added to water, the lipid comes out of solution as tiny droplets, which make the liquid look cloudy white.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Shake the food with ethanol, then pour (the ethanol) into water",
+            "hint": "What is the food mixed with, and what is it then added to?",
+            "any": [
+              [
+                "ethanol",
+                "shake*|shook|mix*|dissolve*|water|pour*"
+              ]
+            ]
+          },
+          {
+            "text": "A cloudy white emulsion forms if lipid is present",
+            "hint": "What does a positive result look like?",
+            "any": [
+              [
+                "cloudy|milky|white|emulsion"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Shake the food with ethanol, then pour the ethanol into water. If lipid is present, a cloudy white emulsion forms.",
+        "tests": [
+          {
+            "answer": "Shake the food with ethanol, then pour the ethanol into water. If lipid is present, a cloudy white emulsion forms.",
+            "expect": 2
+          },
+          {
+            "answer": "Add ethanol and shake, then pour into water.",
+            "expect": 1
+          },
+          {
+            "answer": "Add Sudan III and it goes red.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp4-q06",
@@ -375,7 +472,62 @@
         "1 mark: it acts as a (negative) control",
         "1 mark: to show the colour of a negative result / to compare, so any colour change must be caused by the food"
       ],
-      "explanation": "The control shows what each reagent looks like when the nutrient is absent. This makes it easier to spot small colour changes and shows the reagents themselves are not contaminated."
+      "explanation": "The control shows what each reagent looks like when the nutrient is absent. This makes it easier to spot small colour changes and shows the reagents themselves are not contaminated.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It acts as a (negative) control",
+            "hint": "What is the name for a tube set up for comparison?",
+            "any": [
+              [
+                "control"
+              ]
+            ],
+            "reject": [
+              [
+                "control variable"
+              ]
+            ]
+          },
+          {
+            "text": "To show the colour of a negative result / to compare, so any colour change must be caused by the food",
+            "hint": "What does the tube of water show you?",
+            "any": [
+              [
+                "compar*"
+              ],
+              [
+                "negative",
+                "result|colour|color|look*"
+              ],
+              [
+                "colour|color|change|purple",
+                "due to|caused by|because of|from",
+                "food|protein"
+              ],
+              [
+                "blue",
+                "no protein|negative|without|absent|stay*|remain*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It acts as a negative control. It shows the colour of a negative result, so any colour change must be caused by the food.",
+        "tests": [
+          {
+            "answer": "It acts as a negative control. It shows the colour of a negative result, so any colour change must be caused by the food.",
+            "expect": 2
+          },
+          {
+            "answer": "It is a control.",
+            "expect": 1
+          },
+          {
+            "answer": "To dilute the biuret reagent.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp4-q08",
@@ -397,7 +549,65 @@
         "1 mark: hazard, for example hot water bath, flammable ethanol, irritant biuret reagent or iodine",
         "1 mark: matching precaution, for example use a test tube holder, keep ethanol away from flames, wear eye protection"
       ],
-      "explanation": "A good answer pairs a specific hazard with a specific precaution. 'Be careful' is not enough: say exactly what you would do."
+      "explanation": "A good answer pairs a specific hazard with a specific precaution. 'Be careful' is not enough: say exactly what you would do.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Hazard, for example hot water bath, flammable ethanol, irritant biuret reagent or iodine",
+            "hint": "Name something in this practical that could cause harm, and say why.",
+            "any": [
+              [
+                "hot|boiling|scald*|burn*",
+                "water|bath|liquid|tube"
+              ],
+              [
+                "ethanol|alcohol",
+                "flammable|fire|catch* fire|ignite*"
+              ],
+              [
+                "biuret|iodine|sudan|benedict*|chemical*|reagent*|sodium hydroxide|copper sulfate|copper sulphate",
+                "irritant|harmful|corrosive|irritat*|toxic"
+              ]
+            ]
+          },
+          {
+            "text": "Matching precaution, for example use a test tube holder, keep ethanol away from flames, wear eye protection",
+            "hint": "Say exactly what you would do to reduce the risk from that hazard.",
+            "any": [
+              [
+                "test tube holder|holder|tongs|heatproof glove*|oven glove*"
+              ],
+              [
+                "ethanol|alcohol",
+                "away|no|not|without|extinguish*|turn off|off",
+                "flame*|bunsen|fire"
+              ],
+              [
+                "eye protection|goggles|safety glasses|safety spectacles"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Ethanol is flammable. Keep the ethanol away from any naked flames.",
+        "tests": [
+          {
+            "answer": "Ethanol is flammable. Keep the ethanol away from any naked flames.",
+            "expect": 2
+          },
+          {
+            "answer": "The water bath is hot and could scald you. Use a test tube holder to move the tubes.",
+            "expect": 2
+          },
+          {
+            "answer": "Ethanol is flammable.",
+            "expect": 1
+          },
+          {
+            "answer": "Be careful and wash your hands.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp4-q09",
@@ -455,7 +665,57 @@
         "1 mark: make a set of colour standards using known concentrations of glucose (and compare), or use a colorimeter",
         "1 mark: use the same volumes of juice and Benedict's and the same heating time and temperature"
       ],
-      "explanation": "Judging colour by eye is subjective. Comparing with standards of known concentration, or measuring the colour with a colorimeter, gives a more objective, semi-quantitative result."
+      "explanation": "Judging colour by eye is subjective. Comparing with standards of known concentration, or measuring the colour with a colorimeter, gives a more objective, semi-quantitative result.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Make a set of colour standards using known concentrations of glucose (and compare), or use a colorimeter",
+            "hint": "How could the colour be judged without relying on your eyes alone?",
+            "any": [
+              [
+                "colorimeter|colourimeter"
+              ],
+              [
+                "standard*|known|reference",
+                "concentration*|glucose|sugar|colour*|color*"
+              ],
+              [
+                "absorbance|light|transmission",
+                "measure*|meter|sensor"
+              ],
+              [
+                "filter*|weigh*",
+                "precipitate"
+              ]
+            ]
+          },
+          {
+            "text": "Use the same volumes of juice and Benedict's and the same heating time and temperature",
+            "hint": "What must be kept the same for both juices?",
+            "any": [
+              [
+                "same|equal|identical|constant",
+                "volume*|amount*|time|temperature|heating"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Make a set of colour standards by doing the test on known concentrations of glucose, and compare each juice with them, or use a colorimeter. Use the same volumes of juice and Benedict's solution and the same heating time and temperature.",
+        "tests": [
+          {
+            "answer": "Make a set of colour standards by doing the test on known concentrations of glucose, and compare each juice with them, or use a colorimeter. Use the same volumes of juice and Benedict's solution and the same heating time and temperature.",
+            "expect": 2
+          },
+          {
+            "answer": "Use a colorimeter.",
+            "expect": 1
+          },
+          {
+            "answer": "Look at the colours more carefully.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp4-q12",
@@ -513,7 +773,54 @@
         "1 mark: reducing sugar and protein",
         "1 mark: lipid (fat)"
       ],
-      "explanation": "Each positive result points to one nutrient: orange with Benedict's shows reducing sugar (lactose), purple with biuret shows protein, and the red layer with Sudan III shows lipid."
+      "explanation": "Each positive result points to one nutrient: orange with Benedict's shows reducing sugar (lactose), purple with biuret shows protein, and the red layer with Sudan III shows lipid.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Reducing sugar and protein",
+            "hint": "Use the Benedict's and biuret results.",
+            "any": [
+              [
+                "sugar|glucose|lactose",
+                "protein"
+              ]
+            ],
+            "reject": [
+              [
+                "starch"
+              ]
+            ]
+          },
+          {
+            "text": "Lipid (fat)",
+            "hint": "Use the Sudan III result.",
+            "any": [
+              [
+                "lipid*|fat*|oil*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Milk contains reducing sugar, protein and lipid (fat).",
+        "tests": [
+          {
+            "answer": "Milk contains reducing sugar, protein and lipid (fat).",
+            "expect": 2
+          },
+          {
+            "answer": "Protein and fat.",
+            "expect": 1
+          },
+          {
+            "answer": "Reducing sugar, protein, lipid and starch.",
+            "expect": 1
+          },
+          {
+            "answer": "Starch and vitamins.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp4-q14",
@@ -529,7 +836,167 @@
         "Level 1 (1 to 2 marks): names one or two reagents or colours with little method.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Notice the question does not ask about sugars, so Benedict's test earns no marks here. Top answers give the reagent, the method and the starting and final colours for each test."
+      "explanation": "Notice the question does not ask about sugars, so Benedict's test earns no marks here. Top answers give the reagent, the method and the starting and final colours for each test.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Grind the food with distilled water (pestle and mortar) and filter",
+            "hint": "How do you prepare the food for testing?",
+            "any": [
+              [
+                "grind*|ground|crush*|blend*|mash*",
+                "food|water|sample"
+              ],
+              [
+                "pestle|mortar"
+              ],
+              [
+                "filter*"
+              ]
+            ]
+          },
+          {
+            "text": "Starch: add iodine solution",
+            "hint": "Which reagent tests for starch?",
+            "any": [
+              [
+                "iodine"
+              ]
+            ]
+          },
+          {
+            "text": "Starch: positive result blue-black (from orange-brown)",
+            "hint": "What colour shows starch?",
+            "any": [
+              [
+                "blue-black|blue black|black|dark blue"
+              ]
+            ]
+          },
+          {
+            "text": "Protein: add (an equal volume of) biuret reagent",
+            "hint": "Which reagent tests for protein?",
+            "any": [
+              [
+                "biuret"
+              ]
+            ]
+          },
+          {
+            "text": "Protein: positive result purple (from blue)",
+            "hint": "What colour shows protein?",
+            "any": [
+              [
+                "purple|lilac|violet|mauve"
+              ]
+            ]
+          },
+          {
+            "text": "Lipid: add Sudan III (or shake with ethanol, then pour into water)",
+            "hint": "Which reagent tests for lipid?",
+            "any": [
+              [
+                "sudan"
+              ],
+              [
+                "ethanol"
+              ]
+            ]
+          },
+          {
+            "text": "Lipid: positive result red oily layer on top (or cloudy white emulsion)",
+            "hint": "What shows lipid is present?",
+            "any": [
+              [
+                "red",
+                "layer|top|oil*"
+              ],
+              [
+                "cloudy|milky|emulsion"
+              ]
+            ]
+          },
+          {
+            "text": "Distilled water control; clean equipment between tests; eye protection; no flames with ethanol",
+            "hint": "How do you make the tests reliable and safe?",
+            "any": [
+              [
+                "control"
+              ],
+              [
+                "clean*|wash*|rinse*",
+                "equipment|between|pipette*|test tube*|apparatus|tile"
+              ],
+              [
+                "eye protection|goggles|safety glasses"
+              ],
+              [
+                "ethanol",
+                "flame*|bunsen|fire"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "requires": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "requires": [
+              2,
+              4,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Grind the food with distilled water using a pestle and mortar, then filter it to get a food solution. To test for starch, put a few drops of the food solution on a spotting tile and add iodine solution: if starch is present, it changes from orange-brown to blue-black. To test for protein, add an equal volume of biuret reagent to the food solution: if protein is present, it changes from blue to purple. To test for lipid, add a few drops of Sudan III stain: if lipid is present, a red oily layer forms on top. Test distilled water in the same way as a control, and clean the equipment between tests. Wear eye protection.",
+        "tests": [
+          {
+            "answer": "Grind the food with distilled water using a pestle and mortar, then filter it to get a food solution. To test for starch, put a few drops of the food solution on a spotting tile and add iodine solution: if starch is present, it changes from orange-brown to blue-black. To test for protein, add an equal volume of biuret reagent to the food solution: if protein is present, it changes from blue to purple. To test for lipid, add a few drops of Sudan III stain: if lipid is present, a red oily layer forms on top. Test distilled water in the same way as a control, and clean the equipment between tests. Wear eye protection.",
+            "expect": 6
+          },
+          {
+            "answer": "Add iodine and it turns blue-black for starch. Add biuret and it turns purple for protein.",
+            "expect": 4
+          },
+          {
+            "answer": "Use iodine for starch, biuret for protein and Sudan III for lipid.",
+            "expect": 3
+          },
+          {
+            "answer": "Use Benedict's solution and heat it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp4-q15",
@@ -544,7 +1011,135 @@
         "Level 1 (1 to 2 marks): states that Benedict's solution is added and heated and the colours compared, with little control of variables.",
         "0 marks: no relevant content."
       ],
-      "explanation": "To compare amounts, everything except the juice must stay the same: volumes, temperature and heating time. Because Benedict's test is only semi-quantitative, colour standards or a colorimeter make the comparison more objective."
+      "explanation": "To compare amounts, everything except the juice must stay the same: volumes, temperature and heating time. Because Benedict's test is only semi-quantitative, colour standards or a colorimeter make the comparison more objective.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Add the same volume of each juice (for example 2 cm³) to separate test tubes",
+            "hint": "How much of each juice is tested?",
+            "any": [
+              [
+                "same|equal|measured",
+                "volume|amount|cm3",
+                "juice*"
+              ]
+            ]
+          },
+          {
+            "text": "Add the same volume of Benedict's solution to each",
+            "hint": "How much reagent is added?",
+            "any": [
+              [
+                "same|equal|measured",
+                "volume|amount|cm3",
+                "benedict*"
+              ]
+            ]
+          },
+          {
+            "text": "Heat in the same water bath at the same temperature (about 75 °C) for the same time",
+            "hint": "How is the heating kept the same?",
+            "any": [
+              [
+                "same|equal|constant|fixed",
+                "temperature|time|water bath|minutes"
+              ]
+            ]
+          },
+          {
+            "text": "Compare final colours; the colour nearest brick red shows the most reducing sugar",
+            "hint": "How do you decide which juice has most sugar?",
+            "any": [
+              [
+                "brick red|red|orange",
+                "most|more|highest|greatest"
+              ],
+              [
+                "compar*",
+                "colour*|color*"
+              ]
+            ]
+          },
+          {
+            "text": "Include a distilled water control",
+            "hint": "How do you show what a negative result looks like?",
+            "any": [
+              [
+                "distilled water|water only|blank"
+              ],
+              [
+                "control",
+                "tube|test tube|blank|distilled"
+              ]
+            ]
+          },
+          {
+            "text": "Use colour standards from known glucose concentrations, or a colorimeter, to make the comparison objective",
+            "hint": "How could the colour comparison be made less subjective?",
+            "any": [
+              [
+                "colorimeter|colourimeter"
+              ],
+              [
+                "standard*|known",
+                "concentration*|glucose|colour*|color*"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat each test",
+            "hint": "How do you check the results are repeatable?",
+            "any": [
+              [
+                "repeat*|three times|mean|average"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "requires": [
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Add the same volume, 2 cm³, of each juice to separate test tubes. Add the same volume of Benedict's solution to each tube. Heat all the tubes in the same water bath at about 75 °C for the same time. Compare the final colours against a white background: the juice whose colour is nearest to brick red contains the most reducing sugar. Set up a tube of distilled water and Benedict's solution as a control. To make the comparison objective, compare the colours with standards made from known concentrations of glucose, or use a colorimeter. Repeat each test and check the results are consistent.",
+        "tests": [
+          {
+            "answer": "Add the same volume, 2 cm³, of each juice to separate test tubes. Add the same volume of Benedict's solution to each tube. Heat all the tubes in the same water bath at about 75 °C for the same time. Compare the final colours against a white background: the juice whose colour is nearest to brick red contains the most reducing sugar. Set up a tube of distilled water and Benedict's solution as a control. To make the comparison objective, compare the colours with standards made from known concentrations of glucose, or use a colorimeter. Repeat each test and check the results are consistent.",
+            "expect": 4
+          },
+          {
+            "answer": "Add Benedict's to each juice. Heat in a water bath at the same temperature. The most orange-red one has the most sugar.",
+            "expect": 2
+          },
+          {
+            "answer": "Add Benedict's solution to each juice and heat it. See which goes the most red.",
+            "expect": 1
+          },
+          {
+            "answer": "Taste the juices to see which is sweetest.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

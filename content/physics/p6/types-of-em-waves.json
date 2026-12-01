@@ -571,7 +571,62 @@
         "1 mark: P: radio waves",
         "1 mark: Q: gamma rays"
       ],
-      "explanation": "Radio waves have the longest wavelength and gamma rays the shortest."
+      "explanation": "Radio waves have the longest wavelength and gamma rays the shortest.",
+      "rubric": {
+        "points": [
+          {
+            "text": "P: radio waves",
+            "hint": "Name the group at the long-wavelength end.",
+            "any": [
+              {
+                "terms": [
+                  "p",
+                  "radio"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "p gamma|p is gamma|p are gamma|p = gamma|p is the gamma|p equals gamma|p microwave*|p is microwave*|p are microwave*|p = microwave*|p is the microwave*|p equals microwave*|p x-ray*|p is x-ray*|p are x-ray*|p = x-ray*|p is the x-ray*|p equals x-ray*"
+              ]
+            ]
+          },
+          {
+            "text": "Q: gamma rays",
+            "hint": "Name the group at the short-wavelength end.",
+            "any": [
+              {
+                "terms": [
+                  "q",
+                  "gamma|γ"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "q radio|q is radio|q are radio|q = radio|q is the radio|q equals radio|q x-ray*|q is x-ray*|q are x-ray*|q = x-ray*|q is the x-ray*|q equals x-ray*|q microwave*|q is microwave*|q are microwave*|q = microwave*|q is the microwave*|q equals microwave*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "P: radio waves. Q: gamma rays.",
+        "tests": [
+          {
+            "answer": "P is radio waves and Q is gamma rays.",
+            "expect": 2
+          },
+          {
+            "answer": "P: gamma rays. Q: radio waves.",
+            "expect": 0
+          },
+          {
+            "answer": "P: radio",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p6-types-of-em-waves-q19",
@@ -586,7 +641,40 @@
       "markScheme": [
         "1 mark: energy"
       ],
-      "explanation": "EM waves transfer energy (and can carry information)."
+      "explanation": "EM waves transfer energy (and can carry information).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Energy",
+            "hint": "Name what is transferred.",
+            "any": [
+              [
+                "energy"
+              ]
+            ],
+            "reject": [
+              [
+                "matter|particles|mass"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Energy.",
+        "tests": [
+          {
+            "answer": "energy",
+            "expect": 1
+          },
+          {
+            "answer": "particles",
+            "expect": 0
+          },
+          {
+            "answer": "light",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-types-of-em-waves-q20",
@@ -601,7 +689,60 @@
       "markScheme": [
         "2 marks: radio, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays (1 mark if one pair is swapped)"
       ],
-      "explanation": "Increasing frequency is the same as decreasing wavelength."
+      "explanation": "Increasing frequency is the same as decreasing wavelength.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Radio, microwaves, infrared, visible light in that order",
+            "hint": "Check the order of the lower-frequency groups.",
+            "any": [
+              {
+                "terms": [
+                  "radio",
+                  "microwave*|micro wave*",
+                  "infrared|infra red|infra-red|ir",
+                  "visible|light"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Visible light, ultraviolet, X-rays, gamma rays in that order",
+            "hint": "Check the order of the higher-frequency groups.",
+            "any": [
+              {
+                "terms": [
+                  "visible|light",
+                  "ultraviolet|ultra violet|ultra-violet|uv",
+                  "x-ray*|x ray*|xray*",
+                  "gamma|γ"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays.",
+        "tests": [
+          {
+            "answer": "radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma",
+            "expect": 2
+          },
+          {
+            "answer": "radio, infrared, microwaves, visible, ultraviolet, X-rays, gamma",
+            "expect": 1
+          },
+          {
+            "answer": "gamma, X-rays, ultraviolet, visible, infrared, microwaves, radio",
+            "expect": 0
+          },
+          {
+            "answer": "light, sound, radio",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-types-of-em-waves-q21",
@@ -620,7 +761,90 @@
         "1 mark: correct source and absorber pair, e.g. the Sun and skin, microwave oven and food",
         "1 mark: correct type of EM wave for the example, e.g. infrared, microwaves"
       ],
-      "explanation": "Any valid source, absorber and matching wave type gains credit."
+      "explanation": "Any valid source, absorber and matching wave type gains credit.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Correct source and absorber pair, e.g. the Sun and skin, microwave oven and food",
+            "hint": "Name a real source and the thing that absorbs its waves.",
+            "any": [
+              [
+                "sun",
+                "skin|earth|ground|solar panel|plant*|leaf|leaves|eye*|body|you|person|road|car|water"
+              ],
+              [
+                "microwave oven|oven",
+                "food|water"
+              ],
+              [
+                "transmitter|aerial|mast|radio station|phone",
+                "receiver|aerial|radio|tv|television|phone|mast"
+              ],
+              [
+                "lamp|bulb|torch|screen|candle",
+                "eye*|retina"
+              ],
+              [
+                "fire|heater|radiator|grill|toaster|hob",
+                "food|bread|skin|hand*|person|you|room"
+              ],
+              [
+                "remote",
+                "tv|television"
+              ],
+              [
+                "x-ray machine|x-ray tube",
+                "film|detector|plate|bone*"
+              ]
+            ]
+          },
+          {
+            "text": "Correct type of EM wave for the example, e.g. infrared, microwaves",
+            "hint": "Name the type of EM wave that fits your example.",
+            "any": [
+              [
+                "sun",
+                "infrared|ir|visible|light|ultraviolet|uv"
+              ],
+              [
+                "oven",
+                "microwaves|microwave radiation"
+              ],
+              [
+                "transmitter|aerial|mast|radio station|phone",
+                "radio|microwave*"
+              ],
+              [
+                "lamp|bulb|torch|screen|candle",
+                "visible|light"
+              ],
+              [
+                "fire|heater|radiator|grill|toaster|hob|remote",
+                "infrared|ir"
+              ],
+              [
+                "x-ray machine|x-ray tube",
+                "x-ray"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Source: the Sun. Absorber: your skin. Type of wave: infrared. The Sun transfers energy to your skin by infrared radiation.",
+        "tests": [
+          {
+            "answer": "The Sun heats your skin with infrared.",
+            "expect": 2
+          },
+          {
+            "answer": "A microwave oven heats food.",
+            "expect": 1
+          },
+          {
+            "answer": "A speaker and your ear with sound waves.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-types-of-em-waves-q22",
@@ -655,7 +879,83 @@
         "1 mark: all EM waves travel at the same speed in a vacuum",
         "1 mark: gamma rays have a much higher frequency, so from v = f λ their wavelength must be much shorter"
       ],
-      "explanation": "With v fixed, λ is inversely proportional to f."
+      "explanation": "With v fixed, λ is inversely proportional to f.",
+      "rubric": {
+        "points": [
+          {
+            "text": "All EM waves travel at the same speed in a vacuum",
+            "hint": "Compare the speeds of the two waves.",
+            "any": [
+              [
+                "all|both|every|same",
+                "same speed|same velocity|3 times 10|3 x 10|300 000 000|300,000,000|speed of light|equal speed"
+              ],
+              [
+                "speed",
+                "same|equal|constant"
+              ]
+            ],
+            "reject": [
+              [
+                "gamma",
+                "faster|quicker"
+              ],
+              [
+                "radio",
+                "slower"
+              ]
+            ]
+          },
+          {
+            "text": "Gamma rays have a much higher frequency, so from v = f λ their wavelength must be much shorter",
+            "hint": "Use the frequencies and the wave equation.",
+            "any": [
+              {
+                "terms": [
+                  "gamma",
+                  "higher|greater|bigger|larger|more",
+                  "frequency"
+                ],
+                "ordered": true
+              },
+              [
+                "inversely proportional"
+              ],
+              [
+                "frequency",
+                "higher|greater|bigger|increas*",
+                "wavelength",
+                "shorter|smaller|lower|decreas*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "gamma",
+                  "lower|smaller",
+                  "frequency"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "All electromagnetic waves travel at the same speed in a vacuum. Gamma rays have a much higher frequency than radio waves, so from v = f λ their wavelength must be much shorter.",
+        "tests": [
+          {
+            "answer": "Gamma rays have a higher frequency so they have a shorter wavelength.",
+            "expect": 1
+          },
+          {
+            "answer": "Gamma rays travel faster.",
+            "expect": 0
+          },
+          {
+            "answer": "Gamma is more dangerous.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-types-of-em-waves-q23",
@@ -671,7 +971,52 @@
       "markScheme": [
         "1 mark: there are no gaps; the wavelength (frequency) varies smoothly across the spectrum"
       ],
-      "explanation": "The seven named groups merge into each other; there is no sudden jump in wavelength."
+      "explanation": "The seven named groups merge into each other; there is no sudden jump in wavelength.",
+      "rubric": {
+        "points": [
+          {
+            "text": "There are no gaps; the wavelength (frequency) varies smoothly across the spectrum",
+            "hint": "Describe how the wavelengths change from one group to the next.",
+            "any": [
+              [
+                "no|not|without|never",
+                "gap*|break*|jump*|missing"
+              ],
+              [
+                "smooth*|gradual*|continuous*",
+                "change*|var*|merge*|blend*|range"
+              ],
+              [
+                "every|all|any",
+                "wavelength*|frequenc*",
+                "between|possible"
+              ]
+            ],
+            "reject": [
+              [
+                "gap*",
+                "between",
+                "group*|type*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "There are no gaps in the spectrum: the wavelength (and frequency) varies smoothly from one end to the other.",
+        "tests": [
+          {
+            "answer": "There are no gaps.",
+            "expect": 1
+          },
+          {
+            "answer": "It goes on forever.",
+            "expect": 0
+          },
+          {
+            "answer": "It is made of seven groups.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-types-of-em-waves-q24",
@@ -692,7 +1037,212 @@
         "Level 2 (3 to 4 marks): correct order with clear statements about wavelength, frequency and speed.",
         "Level 1 (1 to 2 marks): partial order or only one property described."
       ],
-      "explanation": "A complete answer gives the order and links it to wavelength, frequency and constant speed."
+      "explanation": "A complete answer gives the order and links it to wavelength, frequency and constant speed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "EM waves are transverse and transfer energy from source to absorber",
+            "hint": "Say what type of wave they are and what they transfer.",
+            "any": [
+              [
+                "transverse"
+              ],
+              [
+                "transfer*|carry|carries",
+                "energy"
+              ]
+            ]
+          },
+          {
+            "text": "The spectrum is continuous",
+            "hint": "Say whether there are gaps.",
+            "any": [
+              [
+                "continuous|no gaps"
+              ]
+            ]
+          },
+          {
+            "text": "Order: radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma rays",
+            "hint": "Give the order of the seven groups.",
+            "any": [
+              {
+                "terms": [
+                  "radio",
+                  "microwave*|micro wave*",
+                  "infrared|infra red|infra-red|ir",
+                  "visible|light",
+                  "ultraviolet|ultra violet|ultra-violet|uv",
+                  "x-ray*|x ray*|xray*",
+                  "gamma|γ"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Wavelength decreases from radio to gamma",
+            "hint": "Say how the wavelength changes along the spectrum.",
+            "any": [
+              {
+                "terms": [
+                  "wavelength",
+                  "decreas*|shorter|smaller|gets less",
+                  "gamma|γ"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "radio",
+                  "longest|long|longer",
+                  "wavelength"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "gamma|γ",
+                  "shortest|short|shorter",
+                  "wavelength"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "wavelength",
+                  "increas*|longer",
+                  "radio"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "radio shortest wavelength|radio is shortest wavelength|radio are shortest wavelength|radio = shortest wavelength|radio is the shortest wavelength|radio equals shortest wavelength|radio have shortest wavelength|radio has shortest wavelength|radio have the shortest wavelength|radio has the shortest wavelength|radio have a shortest wavelength|radio has a shortest wavelength|radio rays have shortest wavelength|radio rays have the shortest wavelength|radio rays have a shortest wavelength|radio waves have shortest wavelength|radio waves have the shortest wavelength|radio waves have a shortest wavelength|radio ray* shortest wavelength|radio wave* shortest wavelength|radio rays are shortest wavelength|radio waves are shortest wavelength|radio is the one with the shortest wavelength|radio with the shortest wavelength|radio with a shortest wavelength|radio has got the shortest wavelength|radio have got the shortest wavelength|radio short wavelength|radio is short wavelength|radio are short wavelength|radio = short wavelength|radio is the short wavelength|radio equals short wavelength|radio have short wavelength|radio has short wavelength|radio have the short wavelength|radio has the short wavelength|radio have a short wavelength|radio has a short wavelength|radio rays have short wavelength|radio rays have the short wavelength|radio rays have a short wavelength|radio waves have short wavelength|radio waves have the short wavelength|radio waves have a short wavelength|radio ray* short wavelength|radio wave* short wavelength|radio rays are short wavelength|radio waves are short wavelength|radio is the one with the short wavelength|radio with the short wavelength|radio with a short wavelength|radio has got the short wavelength|radio have got the short wavelength|radio shorter wavelength|radio is shorter wavelength|radio are shorter wavelength|radio = shorter wavelength|radio is the shorter wavelength|radio equals shorter wavelength|radio have shorter wavelength|radio has shorter wavelength|radio have the shorter wavelength|radio has the shorter wavelength|radio have a shorter wavelength|radio has a shorter wavelength|radio rays have shorter wavelength|radio rays have the shorter wavelength|radio rays have a shorter wavelength|radio waves have shorter wavelength|radio waves have the shorter wavelength|radio waves have a shorter wavelength|radio ray* shorter wavelength|radio wave* shorter wavelength|radio rays are shorter wavelength|radio waves are shorter wavelength|radio is the one with the shorter wavelength|radio with the shorter wavelength|radio with a shorter wavelength|radio has got the shorter wavelength|radio have got the shorter wavelength|radio highest frequency|radio is highest frequency|radio are highest frequency|radio = highest frequency|radio is the highest frequency|radio equals highest frequency|radio have highest frequency|radio has highest frequency|radio have the highest frequency|radio has the highest frequency|radio have a highest frequency|radio has a highest frequency|radio rays have highest frequency|radio rays have the highest frequency|radio rays have a highest frequency|radio waves have highest frequency|radio waves have the highest frequency|radio waves have a highest frequency|radio ray* highest frequency|radio wave* highest frequency|radio rays are highest frequency|radio waves are highest frequency|radio is the one with the highest frequency|radio with the highest frequency|radio with a highest frequency|radio has got the highest frequency|radio have got the highest frequency|radio high frequency|radio is high frequency|radio are high frequency|radio = high frequency|radio is the high frequency|radio equals high frequency|radio have high frequency|radio has high frequency|radio have the high frequency|radio has the high frequency|radio have a high frequency|radio has a high frequency|radio rays have high frequency|radio rays have the high frequency|radio rays have a high frequency|radio waves have high frequency|radio waves have the high frequency|radio waves have a high frequency|radio ray* high frequency|radio wave* high frequency|radio rays are high frequency|radio waves are high frequency|radio is the one with the high frequency|radio with the high frequency|radio with a high frequency|radio has got the high frequency|radio have got the high frequency|radio higher frequency|radio is higher frequency|radio are higher frequency|radio = higher frequency|radio is the higher frequency|radio equals higher frequency|radio have higher frequency|radio has higher frequency|radio have the higher frequency|radio has the higher frequency|radio have a higher frequency|radio has a higher frequency|radio rays have higher frequency|radio rays have the higher frequency|radio rays have a higher frequency|radio waves have higher frequency|radio waves have the higher frequency|radio waves have a higher frequency|radio ray* higher frequency|radio wave* higher frequency|radio rays are higher frequency|radio waves are higher frequency|radio is the one with the higher frequency|radio with the higher frequency|radio with a higher frequency|radio has got the higher frequency|radio have got the higher frequency"
+              ],
+              [
+                "gamma longest wavelength|gamma is longest wavelength|gamma are longest wavelength|gamma = longest wavelength|gamma is the longest wavelength|gamma equals longest wavelength|gamma have longest wavelength|gamma has longest wavelength|gamma have the longest wavelength|gamma has the longest wavelength|gamma have a longest wavelength|gamma has a longest wavelength|gamma rays have longest wavelength|gamma rays have the longest wavelength|gamma rays have a longest wavelength|gamma waves have longest wavelength|gamma waves have the longest wavelength|gamma waves have a longest wavelength|gamma ray* longest wavelength|gamma wave* longest wavelength|gamma rays are longest wavelength|gamma waves are longest wavelength|gamma is the one with the longest wavelength|gamma with the longest wavelength|gamma with a longest wavelength|gamma has got the longest wavelength|gamma have got the longest wavelength|gamma long wavelength|gamma is long wavelength|gamma are long wavelength|gamma = long wavelength|gamma is the long wavelength|gamma equals long wavelength|gamma have long wavelength|gamma has long wavelength|gamma have the long wavelength|gamma has the long wavelength|gamma have a long wavelength|gamma has a long wavelength|gamma rays have long wavelength|gamma rays have the long wavelength|gamma rays have a long wavelength|gamma waves have long wavelength|gamma waves have the long wavelength|gamma waves have a long wavelength|gamma ray* long wavelength|gamma wave* long wavelength|gamma rays are long wavelength|gamma waves are long wavelength|gamma is the one with the long wavelength|gamma with the long wavelength|gamma with a long wavelength|gamma has got the long wavelength|gamma have got the long wavelength|gamma longer wavelength|gamma is longer wavelength|gamma are longer wavelength|gamma = longer wavelength|gamma is the longer wavelength|gamma equals longer wavelength|gamma have longer wavelength|gamma has longer wavelength|gamma have the longer wavelength|gamma has the longer wavelength|gamma have a longer wavelength|gamma has a longer wavelength|gamma rays have longer wavelength|gamma rays have the longer wavelength|gamma rays have a longer wavelength|gamma waves have longer wavelength|gamma waves have the longer wavelength|gamma waves have a longer wavelength|gamma ray* longer wavelength|gamma wave* longer wavelength|gamma rays are longer wavelength|gamma waves are longer wavelength|gamma is the one with the longer wavelength|gamma with the longer wavelength|gamma with a longer wavelength|gamma has got the longer wavelength|gamma have got the longer wavelength|gamma lowest frequency|gamma is lowest frequency|gamma are lowest frequency|gamma = lowest frequency|gamma is the lowest frequency|gamma equals lowest frequency|gamma have lowest frequency|gamma has lowest frequency|gamma have the lowest frequency|gamma has the lowest frequency|gamma have a lowest frequency|gamma has a lowest frequency|gamma rays have lowest frequency|gamma rays have the lowest frequency|gamma rays have a lowest frequency|gamma waves have lowest frequency|gamma waves have the lowest frequency|gamma waves have a lowest frequency|gamma ray* lowest frequency|gamma wave* lowest frequency|gamma rays are lowest frequency|gamma waves are lowest frequency|gamma is the one with the lowest frequency|gamma with the lowest frequency|gamma with a lowest frequency|gamma has got the lowest frequency|gamma have got the lowest frequency|gamma low frequency|gamma is low frequency|gamma are low frequency|gamma = low frequency|gamma is the low frequency|gamma equals low frequency|gamma have low frequency|gamma has low frequency|gamma have the low frequency|gamma has the low frequency|gamma have a low frequency|gamma has a low frequency|gamma rays have low frequency|gamma rays have the low frequency|gamma rays have a low frequency|gamma waves have low frequency|gamma waves have the low frequency|gamma waves have a low frequency|gamma ray* low frequency|gamma wave* low frequency|gamma rays are low frequency|gamma waves are low frequency|gamma is the one with the low frequency|gamma with the low frequency|gamma with a low frequency|gamma has got the low frequency|gamma have got the low frequency|gamma lower frequency|gamma is lower frequency|gamma are lower frequency|gamma = lower frequency|gamma is the lower frequency|gamma equals lower frequency|gamma have lower frequency|gamma has lower frequency|gamma have the lower frequency|gamma has the lower frequency|gamma have a lower frequency|gamma has a lower frequency|gamma rays have lower frequency|gamma rays have the lower frequency|gamma rays have a lower frequency|gamma waves have lower frequency|gamma waves have the lower frequency|gamma waves have a lower frequency|gamma ray* lower frequency|gamma wave* lower frequency|gamma rays are lower frequency|gamma waves are lower frequency|gamma is the one with the lower frequency|gamma with the lower frequency|gamma with a lower frequency|gamma has got the lower frequency|gamma have got the lower frequency"
+              ]
+            ]
+          },
+          {
+            "text": "Frequency increases from radio to gamma",
+            "hint": "Say how the frequency changes along the spectrum.",
+            "any": [
+              {
+                "terms": [
+                  "frequency",
+                  "increas*|higher|bigger|greater",
+                  "gamma|γ"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "gamma|γ",
+                  "highest|high|higher",
+                  "frequency"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "radio",
+                  "lowest|low|lower",
+                  "frequency"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "radio shortest wavelength|radio is shortest wavelength|radio are shortest wavelength|radio = shortest wavelength|radio is the shortest wavelength|radio equals shortest wavelength|radio have shortest wavelength|radio has shortest wavelength|radio have the shortest wavelength|radio has the shortest wavelength|radio have a shortest wavelength|radio has a shortest wavelength|radio rays have shortest wavelength|radio rays have the shortest wavelength|radio rays have a shortest wavelength|radio waves have shortest wavelength|radio waves have the shortest wavelength|radio waves have a shortest wavelength|radio ray* shortest wavelength|radio wave* shortest wavelength|radio rays are shortest wavelength|radio waves are shortest wavelength|radio is the one with the shortest wavelength|radio with the shortest wavelength|radio with a shortest wavelength|radio has got the shortest wavelength|radio have got the shortest wavelength|radio short wavelength|radio is short wavelength|radio are short wavelength|radio = short wavelength|radio is the short wavelength|radio equals short wavelength|radio have short wavelength|radio has short wavelength|radio have the short wavelength|radio has the short wavelength|radio have a short wavelength|radio has a short wavelength|radio rays have short wavelength|radio rays have the short wavelength|radio rays have a short wavelength|radio waves have short wavelength|radio waves have the short wavelength|radio waves have a short wavelength|radio ray* short wavelength|radio wave* short wavelength|radio rays are short wavelength|radio waves are short wavelength|radio is the one with the short wavelength|radio with the short wavelength|radio with a short wavelength|radio has got the short wavelength|radio have got the short wavelength|radio shorter wavelength|radio is shorter wavelength|radio are shorter wavelength|radio = shorter wavelength|radio is the shorter wavelength|radio equals shorter wavelength|radio have shorter wavelength|radio has shorter wavelength|radio have the shorter wavelength|radio has the shorter wavelength|radio have a shorter wavelength|radio has a shorter wavelength|radio rays have shorter wavelength|radio rays have the shorter wavelength|radio rays have a shorter wavelength|radio waves have shorter wavelength|radio waves have the shorter wavelength|radio waves have a shorter wavelength|radio ray* shorter wavelength|radio wave* shorter wavelength|radio rays are shorter wavelength|radio waves are shorter wavelength|radio is the one with the shorter wavelength|radio with the shorter wavelength|radio with a shorter wavelength|radio has got the shorter wavelength|radio have got the shorter wavelength|radio highest frequency|radio is highest frequency|radio are highest frequency|radio = highest frequency|radio is the highest frequency|radio equals highest frequency|radio have highest frequency|radio has highest frequency|radio have the highest frequency|radio has the highest frequency|radio have a highest frequency|radio has a highest frequency|radio rays have highest frequency|radio rays have the highest frequency|radio rays have a highest frequency|radio waves have highest frequency|radio waves have the highest frequency|radio waves have a highest frequency|radio ray* highest frequency|radio wave* highest frequency|radio rays are highest frequency|radio waves are highest frequency|radio is the one with the highest frequency|radio with the highest frequency|radio with a highest frequency|radio has got the highest frequency|radio have got the highest frequency|radio high frequency|radio is high frequency|radio are high frequency|radio = high frequency|radio is the high frequency|radio equals high frequency|radio have high frequency|radio has high frequency|radio have the high frequency|radio has the high frequency|radio have a high frequency|radio has a high frequency|radio rays have high frequency|radio rays have the high frequency|radio rays have a high frequency|radio waves have high frequency|radio waves have the high frequency|radio waves have a high frequency|radio ray* high frequency|radio wave* high frequency|radio rays are high frequency|radio waves are high frequency|radio is the one with the high frequency|radio with the high frequency|radio with a high frequency|radio has got the high frequency|radio have got the high frequency|radio higher frequency|radio is higher frequency|radio are higher frequency|radio = higher frequency|radio is the higher frequency|radio equals higher frequency|radio have higher frequency|radio has higher frequency|radio have the higher frequency|radio has the higher frequency|radio have a higher frequency|radio has a higher frequency|radio rays have higher frequency|radio rays have the higher frequency|radio rays have a higher frequency|radio waves have higher frequency|radio waves have the higher frequency|radio waves have a higher frequency|radio ray* higher frequency|radio wave* higher frequency|radio rays are higher frequency|radio waves are higher frequency|radio is the one with the higher frequency|radio with the higher frequency|radio with a higher frequency|radio has got the higher frequency|radio have got the higher frequency"
+              ],
+              [
+                "gamma longest wavelength|gamma is longest wavelength|gamma are longest wavelength|gamma = longest wavelength|gamma is the longest wavelength|gamma equals longest wavelength|gamma have longest wavelength|gamma has longest wavelength|gamma have the longest wavelength|gamma has the longest wavelength|gamma have a longest wavelength|gamma has a longest wavelength|gamma rays have longest wavelength|gamma rays have the longest wavelength|gamma rays have a longest wavelength|gamma waves have longest wavelength|gamma waves have the longest wavelength|gamma waves have a longest wavelength|gamma ray* longest wavelength|gamma wave* longest wavelength|gamma rays are longest wavelength|gamma waves are longest wavelength|gamma is the one with the longest wavelength|gamma with the longest wavelength|gamma with a longest wavelength|gamma has got the longest wavelength|gamma have got the longest wavelength|gamma long wavelength|gamma is long wavelength|gamma are long wavelength|gamma = long wavelength|gamma is the long wavelength|gamma equals long wavelength|gamma have long wavelength|gamma has long wavelength|gamma have the long wavelength|gamma has the long wavelength|gamma have a long wavelength|gamma has a long wavelength|gamma rays have long wavelength|gamma rays have the long wavelength|gamma rays have a long wavelength|gamma waves have long wavelength|gamma waves have the long wavelength|gamma waves have a long wavelength|gamma ray* long wavelength|gamma wave* long wavelength|gamma rays are long wavelength|gamma waves are long wavelength|gamma is the one with the long wavelength|gamma with the long wavelength|gamma with a long wavelength|gamma has got the long wavelength|gamma have got the long wavelength|gamma longer wavelength|gamma is longer wavelength|gamma are longer wavelength|gamma = longer wavelength|gamma is the longer wavelength|gamma equals longer wavelength|gamma have longer wavelength|gamma has longer wavelength|gamma have the longer wavelength|gamma has the longer wavelength|gamma have a longer wavelength|gamma has a longer wavelength|gamma rays have longer wavelength|gamma rays have the longer wavelength|gamma rays have a longer wavelength|gamma waves have longer wavelength|gamma waves have the longer wavelength|gamma waves have a longer wavelength|gamma ray* longer wavelength|gamma wave* longer wavelength|gamma rays are longer wavelength|gamma waves are longer wavelength|gamma is the one with the longer wavelength|gamma with the longer wavelength|gamma with a longer wavelength|gamma has got the longer wavelength|gamma have got the longer wavelength|gamma lowest frequency|gamma is lowest frequency|gamma are lowest frequency|gamma = lowest frequency|gamma is the lowest frequency|gamma equals lowest frequency|gamma have lowest frequency|gamma has lowest frequency|gamma have the lowest frequency|gamma has the lowest frequency|gamma have a lowest frequency|gamma has a lowest frequency|gamma rays have lowest frequency|gamma rays have the lowest frequency|gamma rays have a lowest frequency|gamma waves have lowest frequency|gamma waves have the lowest frequency|gamma waves have a lowest frequency|gamma ray* lowest frequency|gamma wave* lowest frequency|gamma rays are lowest frequency|gamma waves are lowest frequency|gamma is the one with the lowest frequency|gamma with the lowest frequency|gamma with a lowest frequency|gamma has got the lowest frequency|gamma have got the lowest frequency|gamma low frequency|gamma is low frequency|gamma are low frequency|gamma = low frequency|gamma is the low frequency|gamma equals low frequency|gamma have low frequency|gamma has low frequency|gamma have the low frequency|gamma has the low frequency|gamma have a low frequency|gamma has a low frequency|gamma rays have low frequency|gamma rays have the low frequency|gamma rays have a low frequency|gamma waves have low frequency|gamma waves have the low frequency|gamma waves have a low frequency|gamma ray* low frequency|gamma wave* low frequency|gamma rays are low frequency|gamma waves are low frequency|gamma is the one with the low frequency|gamma with the low frequency|gamma with a low frequency|gamma has got the low frequency|gamma have got the low frequency|gamma lower frequency|gamma is lower frequency|gamma are lower frequency|gamma = lower frequency|gamma is the lower frequency|gamma equals lower frequency|gamma have lower frequency|gamma has lower frequency|gamma have the lower frequency|gamma has the lower frequency|gamma have a lower frequency|gamma has a lower frequency|gamma rays have lower frequency|gamma rays have the lower frequency|gamma rays have a lower frequency|gamma waves have lower frequency|gamma waves have the lower frequency|gamma waves have a lower frequency|gamma ray* lower frequency|gamma wave* lower frequency|gamma rays are lower frequency|gamma waves are lower frequency|gamma is the one with the lower frequency|gamma with the lower frequency|gamma with a lower frequency|gamma has got the lower frequency|gamma have got the lower frequency"
+              ]
+            ]
+          },
+          {
+            "text": "All travel at the same speed (3 × 10⁸ m/s) in a vacuum",
+            "hint": "Compare their speeds.",
+            "any": [
+              [
+                "all|both|every|same",
+                "same speed|same velocity|3 times 10|3 x 10|300 000 000|300,000,000|speed of light|equal speed"
+              ],
+              [
+                "speed",
+                "same|equal|constant"
+              ]
+            ],
+            "reject": [
+              [
+                "gamma",
+                "faster"
+              ],
+              [
+                "radio",
+                "slower"
+              ]
+            ]
+          },
+          {
+            "text": "Eyes detect only visible light",
+            "hint": "Say which part of the spectrum we can see.",
+            "any": [
+              [
+                "eye*|see|human*",
+                "visible|light"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Electromagnetic waves are transverse waves that transfer energy from a source to an absorber. The spectrum is continuous. In order, the groups are radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays. The wavelength decreases from radio to gamma, so radio waves have the longest wavelength. The frequency increases from radio to gamma, so gamma rays have the highest frequency. All of them travel at the same speed, 3 × 10⁸ m/s, in a vacuum. Our eyes can detect only visible light.",
+        "tests": [
+          {
+            "answer": "Radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma.",
+            "expect": 1
+          },
+          {
+            "answer": "Radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma. Gamma rays have the highest frequency and the shortest wavelength, so radio waves have the longest wavelength. They all travel at the same speed in a vacuum.",
+            "expect": 4
+          },
+          {
+            "answer": "It is a rainbow of colours.",
+            "expect": 0
+          },
+          {
+            "answer": "Radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma. Gamma rays travel fastest.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p6-types-of-em-waves-q25",
@@ -715,7 +1265,216 @@
         "Level 2 (3 to 4 marks): identifies some correct and incorrect points with some explanation.",
         "Level 1 (1 to 2 marks): simple statements about radio or gamma waves without evaluation."
       ],
-      "explanation": "Evaluate means judging which parts are right and which are wrong, with reasons, then concluding."
+      "explanation": "Evaluate means judging which parts are right and which are wrong, with reasons, then concluding.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both are electromagnetic waves: transverse, can travel through a vacuum, transfer energy",
+            "hint": "Say what radio and gamma have in common.",
+            "any": [
+              [
+                "both|all|same",
+                "electromagnetic|em|transverse|vacuum"
+              ],
+              [
+                "radio",
+                "gamma|γ",
+                "electromagnetic|em wave*|transverse"
+              ]
+            ]
+          },
+          {
+            "text": "Both are part of the same continuous spectrum",
+            "hint": "Say how they fit in the spectrum.",
+            "any": [
+              [
+                "same|continuous|both",
+                "spectrum"
+              ]
+            ]
+          },
+          {
+            "text": "The student is wrong about speed: all EM waves travel at 3 × 10⁸ m/s in a vacuum",
+            "hint": "Judge the claim about speed.",
+            "any": [
+              [
+                "all|both|every|same",
+                "same speed|same velocity|3 times 10|3 x 10|300 000 000|300,000,000|speed of light|equal speed"
+              ],
+              [
+                "speed",
+                "same|equal|constant"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "gamma|γ",
+                  "faster|quicker"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "radio",
+                  "slower"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "They differ in wavelength and frequency: radio long wavelength / low frequency; gamma short wavelength / high frequency",
+            "hint": "Describe how they are different.",
+            "any": [
+              {
+                "terms": [
+                  "radio",
+                  "long*|low*",
+                  "wavelength|frequency"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "gamma|γ",
+                  "short*|high*",
+                  "wavelength|frequency"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "radio",
+                  "wavelength|frequency",
+                  "long*|low*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "gamma|γ",
+                  "wavelength|frequency",
+                  "short*|high*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "radio shortest wavelength|radio is shortest wavelength|radio are shortest wavelength|radio = shortest wavelength|radio is the shortest wavelength|radio equals shortest wavelength|radio have shortest wavelength|radio has shortest wavelength|radio have the shortest wavelength|radio has the shortest wavelength|radio have a shortest wavelength|radio has a shortest wavelength|radio rays have shortest wavelength|radio rays have the shortest wavelength|radio rays have a shortest wavelength|radio waves have shortest wavelength|radio waves have the shortest wavelength|radio waves have a shortest wavelength|radio ray* shortest wavelength|radio wave* shortest wavelength|radio rays are shortest wavelength|radio waves are shortest wavelength|radio is the one with the shortest wavelength|radio with the shortest wavelength|radio with a shortest wavelength|radio has got the shortest wavelength|radio have got the shortest wavelength|radio short wavelength|radio is short wavelength|radio are short wavelength|radio = short wavelength|radio is the short wavelength|radio equals short wavelength|radio have short wavelength|radio has short wavelength|radio have the short wavelength|radio has the short wavelength|radio have a short wavelength|radio has a short wavelength|radio rays have short wavelength|radio rays have the short wavelength|radio rays have a short wavelength|radio waves have short wavelength|radio waves have the short wavelength|radio waves have a short wavelength|radio ray* short wavelength|radio wave* short wavelength|radio rays are short wavelength|radio waves are short wavelength|radio is the one with the short wavelength|radio with the short wavelength|radio with a short wavelength|radio has got the short wavelength|radio have got the short wavelength|radio shorter wavelength|radio is shorter wavelength|radio are shorter wavelength|radio = shorter wavelength|radio is the shorter wavelength|radio equals shorter wavelength|radio have shorter wavelength|radio has shorter wavelength|radio have the shorter wavelength|radio has the shorter wavelength|radio have a shorter wavelength|radio has a shorter wavelength|radio rays have shorter wavelength|radio rays have the shorter wavelength|radio rays have a shorter wavelength|radio waves have shorter wavelength|radio waves have the shorter wavelength|radio waves have a shorter wavelength|radio ray* shorter wavelength|radio wave* shorter wavelength|radio rays are shorter wavelength|radio waves are shorter wavelength|radio is the one with the shorter wavelength|radio with the shorter wavelength|radio with a shorter wavelength|radio has got the shorter wavelength|radio have got the shorter wavelength|radio highest frequency|radio is highest frequency|radio are highest frequency|radio = highest frequency|radio is the highest frequency|radio equals highest frequency|radio have highest frequency|radio has highest frequency|radio have the highest frequency|radio has the highest frequency|radio have a highest frequency|radio has a highest frequency|radio rays have highest frequency|radio rays have the highest frequency|radio rays have a highest frequency|radio waves have highest frequency|radio waves have the highest frequency|radio waves have a highest frequency|radio ray* highest frequency|radio wave* highest frequency|radio rays are highest frequency|radio waves are highest frequency|radio is the one with the highest frequency|radio with the highest frequency|radio with a highest frequency|radio has got the highest frequency|radio have got the highest frequency|radio high frequency|radio is high frequency|radio are high frequency|radio = high frequency|radio is the high frequency|radio equals high frequency|radio have high frequency|radio has high frequency|radio have the high frequency|radio has the high frequency|radio have a high frequency|radio has a high frequency|radio rays have high frequency|radio rays have the high frequency|radio rays have a high frequency|radio waves have high frequency|radio waves have the high frequency|radio waves have a high frequency|radio ray* high frequency|radio wave* high frequency|radio rays are high frequency|radio waves are high frequency|radio is the one with the high frequency|radio with the high frequency|radio with a high frequency|radio has got the high frequency|radio have got the high frequency|radio higher frequency|radio is higher frequency|radio are higher frequency|radio = higher frequency|radio is the higher frequency|radio equals higher frequency|radio have higher frequency|radio has higher frequency|radio have the higher frequency|radio has the higher frequency|radio have a higher frequency|radio has a higher frequency|radio rays have higher frequency|radio rays have the higher frequency|radio rays have a higher frequency|radio waves have higher frequency|radio waves have the higher frequency|radio waves have a higher frequency|radio ray* higher frequency|radio wave* higher frequency|radio rays are higher frequency|radio waves are higher frequency|radio is the one with the higher frequency|radio with the higher frequency|radio with a higher frequency|radio has got the higher frequency|radio have got the higher frequency"
+              ],
+              [
+                "gamma longest wavelength|gamma is longest wavelength|gamma are longest wavelength|gamma = longest wavelength|gamma is the longest wavelength|gamma equals longest wavelength|gamma have longest wavelength|gamma has longest wavelength|gamma have the longest wavelength|gamma has the longest wavelength|gamma have a longest wavelength|gamma has a longest wavelength|gamma rays have longest wavelength|gamma rays have the longest wavelength|gamma rays have a longest wavelength|gamma waves have longest wavelength|gamma waves have the longest wavelength|gamma waves have a longest wavelength|gamma ray* longest wavelength|gamma wave* longest wavelength|gamma rays are longest wavelength|gamma waves are longest wavelength|gamma is the one with the longest wavelength|gamma with the longest wavelength|gamma with a longest wavelength|gamma has got the longest wavelength|gamma have got the longest wavelength|gamma long wavelength|gamma is long wavelength|gamma are long wavelength|gamma = long wavelength|gamma is the long wavelength|gamma equals long wavelength|gamma have long wavelength|gamma has long wavelength|gamma have the long wavelength|gamma has the long wavelength|gamma have a long wavelength|gamma has a long wavelength|gamma rays have long wavelength|gamma rays have the long wavelength|gamma rays have a long wavelength|gamma waves have long wavelength|gamma waves have the long wavelength|gamma waves have a long wavelength|gamma ray* long wavelength|gamma wave* long wavelength|gamma rays are long wavelength|gamma waves are long wavelength|gamma is the one with the long wavelength|gamma with the long wavelength|gamma with a long wavelength|gamma has got the long wavelength|gamma have got the long wavelength|gamma longer wavelength|gamma is longer wavelength|gamma are longer wavelength|gamma = longer wavelength|gamma is the longer wavelength|gamma equals longer wavelength|gamma have longer wavelength|gamma has longer wavelength|gamma have the longer wavelength|gamma has the longer wavelength|gamma have a longer wavelength|gamma has a longer wavelength|gamma rays have longer wavelength|gamma rays have the longer wavelength|gamma rays have a longer wavelength|gamma waves have longer wavelength|gamma waves have the longer wavelength|gamma waves have a longer wavelength|gamma ray* longer wavelength|gamma wave* longer wavelength|gamma rays are longer wavelength|gamma waves are longer wavelength|gamma is the one with the longer wavelength|gamma with the longer wavelength|gamma with a longer wavelength|gamma has got the longer wavelength|gamma have got the longer wavelength|gamma lowest frequency|gamma is lowest frequency|gamma are lowest frequency|gamma = lowest frequency|gamma is the lowest frequency|gamma equals lowest frequency|gamma have lowest frequency|gamma has lowest frequency|gamma have the lowest frequency|gamma has the lowest frequency|gamma have a lowest frequency|gamma has a lowest frequency|gamma rays have lowest frequency|gamma rays have the lowest frequency|gamma rays have a lowest frequency|gamma waves have lowest frequency|gamma waves have the lowest frequency|gamma waves have a lowest frequency|gamma ray* lowest frequency|gamma wave* lowest frequency|gamma rays are lowest frequency|gamma waves are lowest frequency|gamma is the one with the lowest frequency|gamma with the lowest frequency|gamma with a lowest frequency|gamma has got the lowest frequency|gamma have got the lowest frequency|gamma low frequency|gamma is low frequency|gamma are low frequency|gamma = low frequency|gamma is the low frequency|gamma equals low frequency|gamma have low frequency|gamma has low frequency|gamma have the low frequency|gamma has the low frequency|gamma have a low frequency|gamma has a low frequency|gamma rays have low frequency|gamma rays have the low frequency|gamma rays have a low frequency|gamma waves have low frequency|gamma waves have the low frequency|gamma waves have a low frequency|gamma ray* low frequency|gamma wave* low frequency|gamma rays are low frequency|gamma waves are low frequency|gamma is the one with the low frequency|gamma with the low frequency|gamma with a low frequency|gamma has got the low frequency|gamma have got the low frequency|gamma lower frequency|gamma is lower frequency|gamma are lower frequency|gamma = lower frequency|gamma is the lower frequency|gamma equals lower frequency|gamma have lower frequency|gamma has lower frequency|gamma have the lower frequency|gamma has the lower frequency|gamma have a lower frequency|gamma has a lower frequency|gamma rays have lower frequency|gamma rays have the lower frequency|gamma rays have a lower frequency|gamma waves have lower frequency|gamma waves have the lower frequency|gamma waves have a lower frequency|gamma ray* lower frequency|gamma wave* lower frequency|gamma rays are lower frequency|gamma waves are lower frequency|gamma is the one with the lower frequency|gamma with the lower frequency|gamma with a lower frequency|gamma has got the lower frequency|gamma have got the lower frequency"
+              ]
+            ]
+          },
+          {
+            "text": "v = f λ means same speed so higher frequency gives shorter wavelength",
+            "hint": "Link frequency and wavelength with the wave equation.",
+            "any": [
+              [
+                "v = f|v=f|v f lambda|speed = frequency|speed equals frequency|wave equation|inversely proportional"
+              ],
+              [
+                "higher|greater",
+                "frequency",
+                "shorter|smaller",
+                "wavelength"
+              ]
+            ]
+          },
+          {
+            "text": "Higher frequency EM waves transfer more energy, so gamma rays are more hazardous (ionising)",
+            "hint": "Explain why gamma rays are dangerous.",
+            "any": [
+              [
+                "gamma|γ",
+                "ionis*|ioniz*|more energy|lot of energy|cancer|mutation*|dna"
+              ],
+              [
+                "higher frequency",
+                "more energy|more dangerous|more harmful"
+              ]
+            ]
+          },
+          {
+            "text": "Radio waves are generally harmless at normal intensities, so this part has some truth",
+            "hint": "Judge the claim about radio waves being harmless.",
+            "any": [
+              [
+                "radio",
+                "harmless|safe|not harmful|not dangerous|not ionis*|low energy|little energy|less energy|less dangerous|no harm"
+              ]
+            ]
+          },
+          {
+            "text": "Conclusion: partly correct about danger, wrong about speed and about being completely different",
+            "hint": "Reach an overall judgement.",
+            "any": [
+              [
+                "partly|partially|some|half|part",
+                "correct|right|true|wrong|incorrect"
+              ],
+              [
+                "conclusion|overall|in conclusion"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              8
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3,
+              8
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Radio waves and gamma rays are both electromagnetic waves: they are transverse, can travel through a vacuum and transfer energy. They are part of the same continuous spectrum, so they are not completely different things. The student is wrong about speed, because all EM waves travel at the same speed, 3 × 10⁸ m/s, in a vacuum. They differ in wavelength and frequency: radio waves have a long wavelength and low frequency, while gamma rays have a short wavelength and high frequency. Since v = f λ and the speed is the same, a higher frequency gives a shorter wavelength. Higher frequency EM waves transfer more energy, so gamma rays are ionising and more hazardous. Radio waves are generally harmless at normal intensities, so this part of the statement has some truth. In conclusion, the student is partly correct about the danger but wrong about the speed and about them being completely different.",
+        "tests": [
+          {
+            "answer": "Gamma rays are dangerous and radio waves are not.",
+            "expect": 0
+          },
+          {
+            "answer": "The student is wrong because all EM waves travel at the same speed in a vacuum. Gamma rays have a short wavelength and are ionising, so they are dangerous. Radio waves are harmless.",
+            "expect": 4
+          },
+          {
+            "answer": "Gamma rays are ionising so they can cause cancer. Radio waves are safe.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p6-types-of-em-waves-q26",
@@ -757,7 +1516,57 @@
         "1 mark: use instruments / detectors that respond to the wave",
         "1 mark: two named examples, e.g. aerial for radio waves, infrared camera, photographic film for X-rays, Geiger counter for gamma"
       ],
-      "explanation": "Our eyes detect only a limited range, so other detectors absorb the radiation and produce a signal or image."
+      "explanation": "Our eyes detect only a limited range, so other detectors absorb the radiation and produce a signal or image.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Use instruments / detectors that respond to the wave",
+            "hint": "Say what scientists use instead of eyes.",
+            "any": [
+              [
+                "detector*|instrument*|sensor*|aerial*|antenna*|camera*|film|geiger|receiver*|telescope*|equipment|device*|machine*"
+              ]
+            ]
+          },
+          {
+            "text": "Two named examples, e.g. aerial for radio waves, infrared camera, photographic film for X-rays, Geiger counter for gamma",
+            "hint": "Name two specific detectors.",
+            "any": [
+              [
+                "aerial|antenna|radio receiver|radio telescope|receiver",
+                "infrared camera|thermal|infrared detector|film|geiger|fluoresc*|ccd|photographic|x-ray detector|uv detector|ultraviolet detector|thermometer"
+              ],
+              [
+                "infrared camera|thermal|infrared detector|thermometer",
+                "film|geiger|fluoresc*|photographic|x-ray detector|uv detector|ultraviolet detector|ccd"
+              ],
+              [
+                "film|photographic|x-ray detector",
+                "geiger|fluoresc*|uv detector|ultraviolet detector|ccd"
+              ],
+              [
+                "geiger",
+                "fluoresc*|uv detector|ultraviolet detector|ccd"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Scientists use instruments or detectors that respond to the waves, for example an aerial to detect radio waves and photographic film to detect X-rays.",
+        "tests": [
+          {
+            "answer": "They use detectors.",
+            "expect": 1
+          },
+          {
+            "answer": "They use special glasses.",
+            "expect": 0
+          },
+          {
+            "answer": "An aerial for radio waves and a Geiger counter for gamma rays.",
+            "expect": 2
+          }
+        ]
+      }
     }
   ]
 }

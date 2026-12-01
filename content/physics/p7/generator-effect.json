@@ -505,7 +505,88 @@
         "1 mark: an alternator produces a.c. (p.d. that reverses direction)",
         "1 mark: a dynamo produces d.c. (p.d. that does not reverse)"
       ],
-      "explanation": "The difference is due to slip rings versus a split-ring commutator."
+      "explanation": "The difference is due to slip rings versus a split-ring commutator.",
+      "rubric": {
+        "points": [
+          {
+            "text": "An alternator produces a.c. (p.d. that reverses direction)",
+            "hint": "Say what kind of output an alternator gives.",
+            "any": [
+              {
+                "terms": [
+                  "alternator",
+                  "ac|alternating"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "alternator",
+                  "revers*|changes direction|change direction"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "alternator produces dc|alternator gives dc|alternator is dc|alternator produces direct|alternator gives direct|alternator dc"
+              ]
+            ]
+          },
+          {
+            "text": "A dynamo produces d.c. (p.d. that does not reverse)",
+            "hint": "Say what kind of output a dynamo gives.",
+            "any": [
+              {
+                "terms": [
+                  "dynamo",
+                  "dc|direct"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "dynamo",
+                  "never|not|doesnt",
+                  "revers*|change direction"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "dynamo",
+                  "one direction|same direction"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "dynamo produces ac|dynamo gives ac|dynamo is ac|dynamo produces alternating|dynamo gives alternating|dynamo ac"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "An alternator produces a.c., a p.d. that reverses direction. A dynamo produces d.c., a p.d. that does not reverse.",
+        "tests": [
+          {
+            "answer": "An alternator produces a.c. and a dynamo produces d.c.",
+            "expect": 2
+          },
+          {
+            "answer": "An alternator gives alternating current.",
+            "expect": 1
+          },
+          {
+            "answer": "An alternator produces d.c. and a dynamo produces a.c.",
+            "expect": 0
+          },
+          {
+            "answer": "A dynamo is bigger.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-generator-effect-q17",
@@ -523,7 +604,60 @@
         "1 mark: use a stronger magnet (field)",
         "1 mark: use more turns on the coil (or add an iron core)"
       ],
-      "explanation": "Turning faster also increases the peak but changes the frequency, so it is not allowed here."
+      "explanation": "Turning faster also increases the peak but changes the frequency, so it is not allowed here.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Use a stronger magnet (field)",
+            "hint": "Think about the magnet.",
+            "any": [
+              [
+                "stronger|more powerful",
+                "magnet*|field"
+              ],
+              [
+                "increas*|more|bigger|larger|greater|higher|raise*|stronger",
+                "flux density|field strength"
+              ]
+            ]
+          },
+          {
+            "text": "Use more turns on the coil (or add an iron core)",
+            "hint": "Think about the coil.",
+            "any": [
+              [
+                "increas*|more|bigger|larger|greater|higher|raise*|stronger|add|extra",
+                "turns|coils|loops|windings"
+              ],
+              [
+                "iron core|soft iron"
+              ]
+            ],
+            "reject": [
+              [
+                "fewer",
+                "turns|coils|loops|windings"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Use a stronger magnet, use more turns on the coil.",
+        "tests": [
+          {
+            "answer": "Use a stronger magnet, use more turns on the coil.",
+            "expect": 2
+          },
+          {
+            "answer": "turn it faster, stronger magnet",
+            "expect": 1
+          },
+          {
+            "answer": "turn it faster, use thicker wire",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-generator-effect-q18",
@@ -543,7 +677,55 @@
         "1 mark: the sides of the coil are moving at right angles to the field lines",
         "1 mark: so they cut the field lines at the greatest rate"
       ],
-      "explanation": "The induced p.d. depends on the rate of cutting field lines."
+      "explanation": "The induced p.d. depends on the rate of cutting field lines.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The sides of the coil are moving at right angles to the field lines",
+            "hint": "Describe the direction the sides of the coil are moving compared with the field.",
+            "any": [
+              [
+                "right angles|perpendicular|90|straight across|directly across",
+                "field|lines|move*|moving"
+              ]
+            ]
+          },
+          {
+            "text": "So they cut the field lines at the greatest rate",
+            "hint": "Link the movement to the rate of cutting field lines.",
+            "any": [
+              [
+                "cut*",
+                "fastest|greatest rate|most|maximum|highest rate|quickest|most quickly|faster|max"
+              ],
+              [
+                "rate",
+                "cut*",
+                "greatest|maximum|highest"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The sides of the coil are moving at right angles to the field lines, so they cut the field lines at the greatest rate, giving the greatest induced p.d.",
+        "tests": [
+          {
+            "answer": "The sides of the coil are moving at right angles to the field lines, so they cut the field lines at the greatest rate, giving the greatest induced p.d.",
+            "expect": 2
+          },
+          {
+            "answer": "The coil cuts the field lines fastest in this position.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is parallel.",
+            "expect": 0
+          },
+          {
+            "answer": "It is closest to the magnet.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-generator-effect-q19",
@@ -564,7 +746,59 @@
         "1 mark: each slip ring is always connected to the same end of the coil",
         "1 mark: so when the p.d. in the coil reverses every half turn, the output p.d. also reverses"
       ],
-      "explanation": "Slip rings pass on the coil's own alternating p.d. unchanged."
+      "explanation": "Slip rings pass on the coil's own alternating p.d. unchanged.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Each slip ring is always connected to the same end of the coil",
+            "hint": "Say what each slip ring is connected to.",
+            "any": [
+              [
+                "ring*",
+                "same end|one end|same side|end of the coil|always connected|permanently connected|attached to one"
+              ]
+            ]
+          },
+          {
+            "text": "So when the p.d. in the coil reverses every half turn, the output p.d. also reverses",
+            "hint": "Say what happens to the output when the p.d. in the coil reverses.",
+            "any": [
+              {
+                "terms": [
+                  "coil|induced",
+                  "revers*|changes direction|change direction",
+                  "output|so|too|also|external|circuit"
+                ],
+                "ordered": true
+              },
+              [
+                "revers*|changes direction",
+                "half turn|every half|each half|half a turn",
+                "output|current|so"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Each slip ring is always connected to the same end of the coil. So when the p.d. in the coil reverses every half turn, the output p.d. also reverses, giving a.c.",
+        "tests": [
+          {
+            "answer": "Each slip ring is always connected to the same end of the coil. So when the p.d. in the coil reverses every half turn, the output p.d. also reverses, giving a.c.",
+            "expect": 2
+          },
+          {
+            "answer": "Each slip ring stays connected to one end of the coil.",
+            "expect": 1
+          },
+          {
+            "answer": "Slip rings make it a.c.",
+            "expect": 0
+          },
+          {
+            "answer": "The slip rings swap the connections every half turn.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-generator-effect-q20",
@@ -585,7 +819,51 @@
         "1 mark: the commutator swaps the connections between the coil and the brushes every half turn",
         "1 mark: this happens just as the p.d. in the coil reverses, so the output is always in the same direction"
       ],
-      "explanation": "Two reversals cancel: the coil's p.d. reverses and the connections reverse together."
+      "explanation": "Two reversals cancel: the coil's p.d. reverses and the connections reverse together.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The commutator swaps the connections between the coil and the brushes every half turn",
+            "hint": "Say what the commutator does, and when.",
+            "any": [
+              [
+                "swap*|revers*|switch*|chang*|alternat*",
+                "connection*|contact*|brushes|ends|sides",
+                "half|180"
+              ]
+            ]
+          },
+          {
+            "text": "This happens just as the p.d. in the coil reverses, so the output is always in the same direction",
+            "hint": "Say what this means for the output.",
+            "any": [
+              [
+                "output|current|pd|voltage",
+                "same direction|one direction|never revers*|does not reverse|doesnt reverse|always positive|dc|direct"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The split-ring commutator swaps the connections between the coil and the brushes every half turn. This happens just as the p.d. in the coil reverses, so the output is always in the same direction (d.c.).",
+        "tests": [
+          {
+            "answer": "The split-ring commutator swaps the connections between the coil and the brushes every half turn. This happens just as the p.d. in the coil reverses, so the output is always in the same direction (d.c.).",
+            "expect": 2
+          },
+          {
+            "answer": "It swaps the connections every half turn.",
+            "expect": 1
+          },
+          {
+            "answer": "It makes electricity.",
+            "expect": 0
+          },
+          {
+            "answer": "Each half is connected to the same end of the coil all the time.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-generator-effect-q21",
@@ -608,7 +886,92 @@
         "1 mark: the cycles are further apart (period doubles)",
         "1 mark: so the frequency halves"
       ],
-      "explanation": "Slower rotation cuts field lines more slowly and completes fewer cycles each second."
+      "explanation": "Slower rotation cuts field lines more slowly and completes fewer cycles each second.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The peak p.d. decreases (about halves)",
+            "hint": "Describe the height of the peaks.",
+            "any": [
+              [
+                "peak*|maximum|height|amplitude|tall*",
+                "decreas*|less|smaller|lower|reduc*|weaker|fewer|half|halv*|shorter"
+              ],
+              [
+                "lower|smaller|shorter",
+                "peak*|wave*|waves"
+              ]
+            ],
+            "reject": [
+              [
+                "peak*|amplitude|height",
+                "increas*|higher|bigger|taller"
+              ]
+            ]
+          },
+          {
+            "text": "The cycles are further apart (period doubles)",
+            "hint": "Describe the time for each cycle.",
+            "any": [
+              {
+                "terms": [
+                  "period|time for each cycle|time for one cycle",
+                  "double*|twice|longer|increas*"
+                ],
+                "ordered": true
+              },
+              [
+                "cycle*|waves|peaks",
+                "further apart|more spread out|spread out|wider|stretch*"
+              ]
+            ],
+            "reject": [
+              [
+                "period halves|period is halved|period decreases|shorter period|period gets shorter|period is shorter"
+              ]
+            ]
+          },
+          {
+            "text": "So the frequency halves",
+            "hint": "Describe the number of cycles per second.",
+            "any": [
+              [
+                "frequency",
+                "half|halv*|decreas*|lower|less|smaller"
+              ],
+              [
+                "fewer",
+                "cycles|waves",
+                "per second|each second|every second"
+              ]
+            ],
+            "reject": [
+              [
+                "frequency doubles|frequency increases|higher frequency|frequency is doubled|frequency goes up|frequency is higher|frequency would double|frequency would increase"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The peak p.d. decreases, to about half. The cycles are further apart because the period doubles, so the frequency halves.",
+        "tests": [
+          {
+            "answer": "The peak p.d. decreases, to about half. The cycles are further apart because the period doubles, so the frequency halves.",
+            "expect": 3
+          },
+          {
+            "answer": "The peaks would be lower and the frequency lower.",
+            "expect": 2
+          },
+          {
+            "answer": "The graph would be smaller.",
+            "expect": 0
+          },
+          {
+            "answer": "The peaks are lower and the frequency doubles.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p7-generator-effect-q22",
@@ -626,7 +989,58 @@
         "1 mark: the dynamo's p.d. falls to zero twice every rotation",
         "1 mark: at low speeds these gaps are long enough for the lamp to dim visibly"
       ],
-      "explanation": "The output of a simple dynamo is a series of humps with zeros in between."
+      "explanation": "The output of a simple dynamo is a series of humps with zeros in between.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The dynamo's p.d. falls to zero twice every rotation",
+            "hint": "Describe the dynamo's output over one turn.",
+            "any": [
+              [
+                "zero|0",
+                "pd|output|voltage|current|it|falls|drops"
+              ],
+              [
+                "vari*|not constant|rises and falls|goes up and down|hump*",
+                "pd|output|voltage|current"
+              ]
+            ]
+          },
+          {
+            "text": "At low speeds these gaps are long enough for the lamp to dim visibly",
+            "hint": "Link the slow speed to what you would see.",
+            "any": [
+              [
+                "dim*|goes out|go out|off|darker",
+                "long enough|longer|see|notice*|visibl*|slow*"
+              ],
+              [
+                "slow*",
+                "long*|longer"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The dynamo's p.d. falls to zero twice every rotation. When it turns slowly, these gaps last long enough for the lamp to dim visibly.",
+        "tests": [
+          {
+            "answer": "The dynamo's p.d. falls to zero twice every rotation. When it turns slowly, these gaps last long enough for the lamp to dim visibly.",
+            "expect": 2
+          },
+          {
+            "answer": "The p.d. drops to zero twice each turn.",
+            "expect": 1
+          },
+          {
+            "answer": "The bulb is broken.",
+            "expect": 0
+          },
+          {
+            "answer": "There is not enough electricity.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-generator-effect-q23",
@@ -641,7 +1055,145 @@
         "Level 1 (1 to 2 marks): simple statements such as the coil spins in a magnet.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Generator effect plus slip rings gives a.c."
+      "explanation": "Generator effect plus slip rings gives a.c.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A coil is rotated in a magnetic field (or a magnet rotated in a coil)",
+            "hint": "Say what moves and where.",
+            "any": [
+              [
+                "coil|wire|magnet",
+                "rotat*|turn*|spin*",
+                "field|magnet*|coil"
+              ]
+            ]
+          },
+          {
+            "text": "The sides of the coil cut magnetic field lines",
+            "hint": "Say what the sides of the coil do to the field.",
+            "any": [
+              [
+                "cut*",
+                "field lines|lines|field"
+              ]
+            ]
+          },
+          {
+            "text": "A p.d. is induced (generator effect)",
+            "hint": "Name the effect and what it produces.",
+            "any": [
+              [
+                "induc*",
+                "pd|potential difference|voltage|emf|current"
+              ],
+              [
+                "generator effect|electromagnetic induction"
+              ]
+            ]
+          },
+          {
+            "text": "Each half turn the sides move in the opposite direction through the field, so the p.d. reverses",
+            "hint": "Say what happens to the p.d. every half turn.",
+            "any": [
+              [
+                "revers*|changes direction|change direction|opposite direction",
+                "half"
+              ],
+              [
+                "side*",
+                "opposite direction|other way"
+              ]
+            ]
+          },
+          {
+            "text": "Slip rings, each connected to one end of the coil, and brushes connect to the external circuit",
+            "hint": "Say how the coil is connected to the circuit.",
+            "any": [
+              [
+                "slip ring*",
+                "connect*|end|brush*|attached|circuit"
+              ]
+            ],
+            "reject": [
+              [
+                "split ring|split-ring|commutator"
+              ]
+            ]
+          },
+          {
+            "text": "So the output reverses too: a.c.",
+            "hint": "Say what happens to the output current.",
+            "any": [
+              [
+                "output|external|circuit|lamp",
+                "revers*|alternat*|ac|changes direction"
+              ]
+            ]
+          },
+          {
+            "text": "Maximum p.d. when the coil is parallel to the field, zero when perpendicular",
+            "hint": "Say where in the rotation the p.d. is largest and smallest.",
+            "any": [
+              [
+                "maximum|greatest|largest|biggest|peak|highest",
+                "parallel"
+              ],
+              [
+                "zero|0",
+                "perpendicular|right angles|90"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "A coil is rotated in a magnetic field, so the sides of the coil cut the magnetic field lines. This induces a p.d. across the coil (the generator effect). Each half turn, each side moves in the opposite direction through the field, so the p.d. reverses every half turn. Slip rings, each connected to one end of the coil, and brushes connect the coil to the external circuit, so the output current reverses too, giving a.c. The p.d. is maximum when the coil is parallel to the field and zero when it is perpendicular.",
+        "tests": [
+          {
+            "answer": "The coil spins in the magnetic field and cuts the field lines, so a p.d. is induced.",
+            "expect": 3
+          },
+          {
+            "answer": "The coil spins in the magnet.",
+            "expect": 1
+          },
+          {
+            "answer": "It makes electricity from a battery.",
+            "expect": 0
+          },
+          {
+            "answer": "The coil rotates in a magnetic field. It cuts field lines so a p.d. is induced. The p.d. reverses every half turn. It uses slip rings connected to the brushes.",
+            "expect": 4
+          }
+        ]
+      }
     },
     {
       "id": "p7-generator-effect-q24",
@@ -657,7 +1209,216 @@
         "Level 1 (1 to 2 marks): simple statements, such as alternator gives a.c. and dynamo gives d.c.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The only structural difference is slip rings versus split-ring commutator, which determines a.c. or d.c. output."
+      "explanation": "The only structural difference is slip rings versus split-ring commutator, which determines a.c. or d.c. output.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both: coil rotated in a magnetic field, sides cut field lines, p.d. induced by the generator effect",
+            "hint": "Explain how a p.d. is produced in both.",
+            "any": [
+              [
+                "cut*",
+                "field lines|lines|field"
+              ],
+              [
+                "induc*",
+                "pd|potential difference|voltage|emf|current"
+              ],
+              [
+                "generator effect|electromagnetic induction"
+              ]
+            ]
+          },
+          {
+            "text": "P.d. maximum when the coil is parallel to the field, zero when perpendicular",
+            "hint": "Say where in the rotation the p.d. is largest and smallest.",
+            "any": [
+              [
+                "maximum|greatest|largest|biggest|peak|highest",
+                "parallel"
+              ],
+              [
+                "zero|0",
+                "perpendicular|right angles|90"
+              ]
+            ]
+          },
+          {
+            "text": "The p.d. in the coil reverses every half turn",
+            "hint": "Say what happens to the p.d. in the coil each half turn.",
+            "any": [
+              [
+                "revers*|changes direction|change direction",
+                "half"
+              ]
+            ]
+          },
+          {
+            "text": "Alternator: slip rings, each connected to one end of the coil",
+            "hint": "Name the part an alternator uses to connect the coil.",
+            "any": [
+              [
+                "slip ring*"
+              ]
+            ]
+          },
+          {
+            "text": "Alternator graph: a smooth wave above and below the axis, one cycle per rotation",
+            "hint": "Describe the alternator's graph.",
+            "any": [
+              [
+                "above and below|positive and negative|negative values|goes negative|crosses the axis|both sides of the axis|sine|smooth wave|wave shape"
+              ]
+            ]
+          },
+          {
+            "text": "Dynamo: split-ring commutator swaps connections every half turn",
+            "hint": "Name the part a dynamo uses to connect the coil.",
+            "any": [
+              [
+                "split ring|split-ring|commutator"
+              ]
+            ]
+          },
+          {
+            "text": "Dynamo graph: humps all above the axis, falling to zero twice per rotation",
+            "hint": "Describe the dynamo's graph.",
+            "any": [
+              [
+                "hump*|bump*|arch*|all above|always positive|never negative|only positive|above the axis|never goes below|positive only"
+              ]
+            ]
+          },
+          {
+            "text": "Faster rotation: higher peaks",
+            "hint": "Say how the peaks change with faster rotation.",
+            "any": [
+              {
+                "terms": [
+                  "faster|quicker|more quickly|speed",
+                  "higher|bigger|larger|taller|greater|increas*",
+                  "peak*|pd|maximum|amplitude|voltage"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "higher|bigger|larger|taller|greater",
+                  "peak*|pd|maximum|amplitude",
+                  "faster|quicker|speed"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "faster",
+                  "lower|smaller",
+                  "peak*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Faster rotation: more cycles or humps in the same time (higher frequency)",
+            "hint": "Say how the frequency changes with faster rotation.",
+            "any": [
+              [
+                "faster|quicker|more quickly|speed",
+                "frequency|more cycles|more humps|closer together|more waves|shorter period|period decreas*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "faster",
+                  "lower|smaller|decreas*",
+                  "frequency"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Alternator gives a.c.; dynamo gives d.c.",
+            "hint": "Compare the outputs of the two devices.",
+            "any": [
+              {
+                "terms": [
+                  "alternator",
+                  "ac|alternating"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "dynamo",
+                  "dc|direct"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "In both devices a coil is rotated in a magnetic field, so the sides of the coil cut the field lines and a p.d. is induced by the generator effect. The p.d. is maximum when the coil is parallel to the field and zero when it is perpendicular. The p.d. in the coil reverses every half turn. An alternator uses slip rings, each connected to one end of the coil, so the output also reverses and it gives a.c. Its graph is a smooth wave above and below the axis, with one cycle per rotation. A dynamo uses a split-ring commutator that swaps the connections every half turn, so the output never reverses and it gives d.c. Its graph is a series of humps all above the axis, falling to zero twice per rotation. Rotating the coil faster gives higher peaks and a higher frequency, with more cycles or humps in the same time, for both.",
+        "tests": [
+          {
+            "answer": "In both devices a coil is rotated in a magnetic field, so the sides of the coil cut the field lines and a p.d. is induced by the generator effect. The p.d. is maximum when the coil is parallel to the field and zero when it is perpendicular. The p.d. in the coil reverses every half turn. An alternator uses slip rings, each connected to one end of the coil, so the output also reverses and it gives a.c. Its graph is a smooth wave above and below the axis, with one cycle per rotation. A dynamo uses a split-ring commutator that swaps the connections every half turn, so the output never reverses and it gives d.c. Its graph is a series of humps all above the axis, falling to zero twice per rotation. Rotating the coil faster gives higher peaks and a higher frequency, with more cycles or humps in the same time, for both.",
+            "expect": 6
+          },
+          {
+            "answer": "An alternator gives a.c. and a dynamo gives d.c.",
+            "expect": 1
+          },
+          {
+            "answer": "Both have a coil that cuts field lines so a p.d. is induced. The alternator has slip rings and its graph goes above and below the axis. The dynamo has a split-ring commutator so its graph is humps above the axis.",
+            "expect": 4
+          },
+          {
+            "answer": "They both make electricity.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-generator-effect-q25",
@@ -673,7 +1434,40 @@
       "markScheme": [
         "1 mark: the generator effect (electromagnetic induction)"
       ],
-      "explanation": "Both rely on a p.d. being induced by relative motion between a coil and a magnetic field."
+      "explanation": "Both rely on a p.d. being induced by relative motion between a coil and a magnetic field.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The generator effect (electromagnetic induction)",
+            "hint": "Name the effect that induces a p.d.",
+            "any": [
+              [
+                "generator effect|electromagnetic induction|induction"
+              ]
+            ],
+            "reject": [
+              [
+                "motor effect"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The generator effect (electromagnetic induction).",
+        "tests": [
+          {
+            "answer": "electromagnetic induction",
+            "expect": 1
+          },
+          {
+            "answer": "the motor effect",
+            "expect": 0
+          },
+          {
+            "answer": "magnetism",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-generator-effect-q26",

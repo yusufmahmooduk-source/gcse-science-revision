@@ -383,7 +383,80 @@
         "1 mark: so the temperature rise of the block is smaller than expected",
         "1 mark: c = ΔE ÷ (m Δθ), so a smaller Δθ for the measured energy gives a larger value of c"
       ],
-      "explanation": "The joulemeter measures all the energy supplied, but some of it heats the air and the bench. The block warms up less, so dividing the energy by a smaller temperature change gives a value of c that is too big."
+      "explanation": "The joulemeter measures all the energy supplied, but some of it heats the air and the bench. The block warms up less, so dividing the energy by a smaller temperature change gives a value of c that is too big.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Some energy is transferred to the surroundings (not all heats the block)",
+            "hint": "Think about where some of the energy supplied ends up.",
+            "any": [
+              [
+                "energy|heat",
+                "los*|wast*|escap*|dissipat*|surroundings|the air|to air|bench"
+              ],
+              [
+                "not",
+                "all",
+                "energy|heat",
+                "block"
+              ]
+            ]
+          },
+          {
+            "text": "So the temperature rise of the block is smaller than expected",
+            "hint": "Say how this affects the block's temperature change.",
+            "any": [
+              [
+                "temperature rise|temperature increase|temperature change|rise in temperature|increase in temperature|change in temperature|delta theta|block warms up|block heats up|warms up|heats up",
+                "smaller|less|lower|reduced|too small|too low"
+              ],
+              [
+                "smaller|less|lower|reduced",
+                "temperature rise|temperature increase|temperature change|rise in temperature|increase in temperature|change in temperature|delta theta|block warms up|block heats up|warms up|heats up"
+              ]
+            ]
+          },
+          {
+            "text": "c = ΔE ÷ (m Δθ), so a smaller Δθ for the measured energy gives a larger value of c",
+            "hint": "Use the equation to link the temperature change to the calculated value of c.",
+            "any": [
+              [
+                "divid*|equation|formula|delta e|delta theta",
+                "larger|bigger|greater|higher|too high|too big|too large|overestimat*"
+              ],
+              [
+                "smaller|less|lower",
+                "temperature",
+                "larger|bigger|greater|higher|too high|too big|too large",
+                "c|specific heat capacity|shc|value"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Some of the energy supplied is transferred to the surroundings, so not all of it heats the block. This means the temperature rise of the block is smaller than it should be. Since c = ΔE ÷ (m Δθ), dividing the measured energy by a smaller Δθ gives a larger value of c.",
+        "tests": [
+          {
+            "answer": "Some of the energy supplied is transferred to the surroundings, so not all of it heats the block. This means the temperature rise of the block is smaller than it should be. Since c = ΔE ÷ (m Δθ), dividing the measured energy by a smaller Δθ gives a larger value of c.",
+            "expect": 3
+          },
+          {
+            "answer": "Energy is lost to the surroundings, so the temperature rise is smaller.",
+            "expect": 2
+          },
+          {
+            "answer": "Heat was lost.",
+            "expect": 1
+          },
+          {
+            "answer": "The student made a mistake reading the thermometer.",
+            "expect": 0
+          },
+          {
+            "answer": "The temperature rise was bigger than it should have been.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "phys-rp1-q09",
@@ -403,7 +476,54 @@
       "markScheme": [
         "1 mark: to improve thermal contact between the block and the thermometer (water conducts better than air)"
       ],
-      "explanation": "Without water, there is air around the bulb. Air is a poor thermal conductor, so the thermometer would read lower than the true temperature of the block."
+      "explanation": "Without water, there is air around the bulb. Air is a poor thermal conductor, so the thermometer would read lower than the true temperature of the block.",
+      "rubric": {
+        "points": [
+          {
+            "text": "To improve thermal contact between the block and the thermometer (water conducts better than air)",
+            "hint": "Think about how well energy passes from the block to the thermometer.",
+            "any": [
+              [
+                "thermal contact|contact",
+                "improv*|better|good|increas*"
+              ],
+              [
+                "water",
+                "conduct*",
+                "better|than air|more"
+              ],
+              [
+                "air",
+                "poor conductor|bad conductor|insulator|poor thermal conductor"
+              ],
+              [
+                "conduct*|transfer*",
+                "thermometer",
+                "better|improv*|more|faster|quicker"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "To improve the thermal contact between the block and the thermometer, because water is a better conductor than air.",
+        "tests": [
+          {
+            "answer": "To improve the thermal contact between the block and the thermometer, because water is a better conductor than air.",
+            "expect": 1
+          },
+          {
+            "answer": "air is a poor conductor",
+            "expect": 1
+          },
+          {
+            "answer": "To cool the block down.",
+            "expect": 0
+          },
+          {
+            "answer": "So the thermometer fits in the hole.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "phys-rp1-q10",
@@ -443,7 +563,51 @@
         "1 mark: the heater itself has to warm up first / energy is stored in the heater",
         "1 mark: energy takes time to be conducted through the block to the thermometer"
       ],
-      "explanation": "There is a delay before energy reaches the thermometer. This is why the gradient should be taken from the straight part of the graph, not from the very first readings."
+      "explanation": "There is a delay before energy reaches the thermometer. This is why the gradient should be taken from the straight part of the graph, not from the very first readings.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The heater itself has to warm up first / energy is stored in the heater",
+            "hint": "Think about the heater itself at the start.",
+            "any": [
+              [
+                "heater",
+                "warm* up|heat* up|get* hot|gets hotter|become* hot|store*|absorb*|itself"
+              ]
+            ]
+          },
+          {
+            "text": "Energy takes time to be conducted through the block to the thermometer",
+            "hint": "Think about how the energy gets from the heater to the thermometer.",
+            "any": [
+              [
+                "energy|heat",
+                "conduct*|travel*|spread*|reach*|get* to|pass* through|move* through",
+                "thermometer|block"
+              ],
+              [
+                "thermometer",
+                "respond*|react*|take* time|delay|lag*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The heater itself has to warm up first, so some energy is stored in the heater. Then the energy takes time to be conducted through the block to the thermometer.",
+        "tests": [
+          {
+            "answer": "The heater itself has to warm up first, so some energy is stored in the heater. Then the energy takes time to be conducted through the block to the thermometer.",
+            "expect": 2
+          },
+          {
+            "answer": "The heater has to warm up first.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is cold at the start.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "phys-rp1-q12",
@@ -511,7 +675,60 @@
         "1 mark: ammeter in series with the heater",
         "1 mark: voltmeter in parallel across the heater"
       ],
-      "explanation": "An ammeter measures the current through a component, so it goes in series. A voltmeter measures the potential difference across a component, so it is connected in parallel with it."
+      "explanation": "An ammeter measures the current through a component, so it goes in series. A voltmeter measures the potential difference across a component, so it is connected in parallel with it.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Ammeter in series with the heater",
+            "hint": "Say how the ammeter is connected.",
+            "any": [
+              [
+                "ammeter",
+                "series"
+              ]
+            ],
+            "reject": [
+              [
+                "ammeter in parallel|ammeter is in parallel|ammeter connected in parallel|ammeter is connected in parallel|ammeter across|ammeter connected across|ammeter is connected across"
+              ]
+            ]
+          },
+          {
+            "text": "Voltmeter in parallel across the heater",
+            "hint": "Say how the voltmeter is connected.",
+            "any": [
+              [
+                "voltmeter",
+                "parallel|across"
+              ]
+            ],
+            "reject": [
+              [
+                "voltmeter in series|voltmeter is in series|voltmeter connected in series|voltmeter is connected in series"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The ammeter is connected in series with the heater, and the voltmeter is connected in parallel across the heater.",
+        "tests": [
+          {
+            "answer": "The ammeter is connected in series with the heater, and the voltmeter is connected in parallel across the heater.",
+            "expect": 2
+          },
+          {
+            "answer": "Ammeter in series with the heater.",
+            "expect": 1
+          },
+          {
+            "answer": "Ammeter in parallel and voltmeter in series.",
+            "expect": 0
+          },
+          {
+            "answer": "Connect them both to the heater.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "phys-rp1-q15",
@@ -527,7 +744,190 @@
         "Level 1 (1 to 2 marks): simple statements about heating the block and measuring temperature, with little detail of the calculation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Top answers list every measurement (mass, energy or V, I and t, start and later temperatures), give a sensible order, mention insulation and thermal contact, and state how c is calculated, either from ΔE = m c Δθ or from the gradient of a graph."
+      "explanation": "Top answers list every measurement (mass, energy or V, I and t, start and later temperatures), give a sensible order, mention insulation and thermal contact, and state how c is calculated, either from ΔE = m c Δθ or from the gradient of a graph.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Measure the mass of the block with a balance",
+            "hint": "Say how you find the mass of the block.",
+            "any": [
+              [
+                "mass",
+                "balance|scale*"
+              ],
+              [
+                "weigh*",
+                "balance|scale*|block"
+              ]
+            ]
+          },
+          {
+            "text": "Wrap the block in insulation",
+            "hint": "Think about reducing energy transfer to the surroundings.",
+            "any": [
+              [
+                "insulat*|lagging"
+              ]
+            ]
+          },
+          {
+            "text": "Put the immersion heater in one hole and a thermometer in the other, with a drop of water for good thermal contact",
+            "hint": "Describe how the heater and thermometer are fitted into the block.",
+            "any": [
+              [
+                "heater|thermometer",
+                "hole*"
+              ],
+              [
+                "water|oil",
+                "contact|thermometer"
+              ]
+            ]
+          },
+          {
+            "text": "Connect the heater to a power supply and a joulemeter (or ammeter in series and voltmeter in parallel)",
+            "hint": "Say how the energy supplied is measured.",
+            "any": [
+              [
+                "joulemeter*|joule meter*"
+              ],
+              [
+                "ammeter",
+                "voltmeter"
+              ],
+              [
+                "vit|v i t|ivt|i v t|power times time|p times t"
+              ]
+            ]
+          },
+          {
+            "text": "Record the starting temperature",
+            "hint": "Say what temperature you record before heating.",
+            "any": [
+              [
+                "start*|initial|original|before",
+                "temperature"
+              ]
+            ]
+          },
+          {
+            "text": "Switch on and record the energy (or V and I) and temperature every minute for about 10 minutes",
+            "hint": "Say what readings you take as it heats, and how often.",
+            "any": [
+              [
+                "temperature|reading*",
+                "every minute|every 1 minute|each minute|every 60 s|regular|interval*|10 minutes|ten minutes"
+              ],
+              [
+                "final|highest|maximum",
+                "temperature"
+              ]
+            ]
+          },
+          {
+            "text": "c = ΔE ÷ (m Δθ), or plot temperature against energy and use c = 1 ÷ (m × gradient)",
+            "hint": "Say exactly how c is calculated from your measurements.",
+            "any": [
+              {
+                "terms": [
+                  "c|specific heat capacity|shc",
+                  "energy|delta e|e",
+                  "divided by",
+                  "mass|m"
+                ],
+                "ordered": true
+              },
+              [
+                "gradient",
+                "1 divided by|one divided by|mass"
+              ]
+            ]
+          },
+          {
+            "text": "Plot temperature against energy and use the straight part",
+            "hint": "Say what graph you would plot.",
+            "any": [
+              [
+                "plot*|graph",
+                "temperature",
+                "energy"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat and calculate a mean",
+            "hint": "Think about how to make the result more reliable.",
+            "any": [
+              [
+                "repeat*"
+              ],
+              [
+                "mean|average"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "requires": [
+              1,
+              2,
+              4,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "requires": [
+              1,
+              4,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Measure the mass of the aluminium block with a balance. Wrap the block in insulation. Put the immersion heater in one hole and the thermometer in the other, with a drop of water in the thermometer hole for good thermal contact. Connect the heater to the power supply through a joulemeter. Record the starting temperature. Switch on and record the joulemeter reading and the temperature every minute for 10 minutes. Plot a graph of temperature against energy and find the gradient of the straight part. Then c = 1 ÷ (mass × gradient), or use c = ΔE ÷ (m × Δθ). Repeat the experiment and calculate a mean value of c.",
+        "tests": [
+          {
+            "answer": "Measure the mass of the aluminium block with a balance. Wrap the block in insulation. Put the immersion heater in one hole and the thermometer in the other, with a drop of water in the thermometer hole for good thermal contact. Connect the heater to the power supply through a joulemeter. Record the starting temperature. Switch on and record the joulemeter reading and the temperature every minute for 10 minutes. Plot a graph of temperature against energy and find the gradient of the straight part. Then c = 1 ÷ (mass × gradient), or use c = ΔE ÷ (m × Δθ). Repeat the experiment and calculate a mean value of c.",
+            "expect": 6
+          },
+          {
+            "answer": "Weigh the block on a balance. Put the heater and thermometer in the holes and connect a joulemeter. Record the starting temperature. Heat for 10 minutes. Work out c = energy ÷ (mass × temperature change).",
+            "expect": 5
+          },
+          {
+            "answer": "Put the heater in the block and connect a joulemeter. Record the start temperature and heat for 10 minutes.",
+            "expect": 3
+          },
+          {
+            "answer": "Heat the block and see how hot it gets.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

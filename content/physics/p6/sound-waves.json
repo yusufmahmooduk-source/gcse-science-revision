@@ -602,7 +602,40 @@
       "markScheme": [
         "1 mark: cochlea"
       ],
-      "explanation": "The cochlea in the inner ear produces electrical signals that travel along the auditory nerve to the brain."
+      "explanation": "The cochlea in the inner ear produces electrical signals that travel along the auditory nerve to the brain.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Cochlea",
+            "hint": "Name the part of the inner ear.",
+            "any": [
+              [
+                "cochlea*|cochlear|cochela"
+              ]
+            ],
+            "reject": [
+              [
+                "eardrum|ear drum|ossicle*|anvil|hammer|stirrup"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The cochlea.",
+        "tests": [
+          {
+            "answer": "cochlea",
+            "expect": 1
+          },
+          {
+            "answer": "eardrum",
+            "expect": 0
+          },
+          {
+            "answer": "the brain",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-sound-waves-q18",
@@ -621,7 +654,60 @@
         "1 mark: the eardrum vibrates",
         "1 mark: at the same frequency as the sound wave / pushed in by compressions and moves out at rarefactions"
       ],
-      "explanation": "The pressure changes of the sound wave make the thin eardrum vibrate back and forth at the frequency of the sound."
+      "explanation": "The pressure changes of the sound wave make the thin eardrum vibrate back and forth at the frequency of the sound.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The eardrum vibrates",
+            "hint": "Say what the eardrum does.",
+            "any": [
+              [
+                "eardrum|ear drum|it|drum",
+                "vibrat*|oscillat*|move* back and forth|move* backwards and forwards|move* in and out"
+              ]
+            ]
+          },
+          {
+            "text": "At the same frequency as the sound wave / pushed in by compressions and moves out at rarefactions",
+            "hint": "Say how the vibration matches the sound, or what pushes and pulls it.",
+            "any": [
+              [
+                "frequency",
+                "same|equal|match*"
+              ],
+              [
+                "compression*",
+                "in|push*"
+              ],
+              [
+                "rarefaction*",
+                "out|pull*"
+              ]
+            ],
+            "reject": [
+              [
+                "frequency",
+                "different|higher|lower"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The eardrum vibrates at the same frequency as the sound wave. It is pushed in by compressions and moves out at rarefactions.",
+        "tests": [
+          {
+            "answer": "The eardrum vibrates.",
+            "expect": 1
+          },
+          {
+            "answer": "The eardrum vibrates at the same frequency as the sound.",
+            "expect": 2
+          },
+          {
+            "answer": "It hears the sound.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-sound-waves-q19",
@@ -640,7 +726,73 @@
         "1 mark: the speed of sound changes (increases) in water while the frequency stays the same",
         "1 mark: since v = f λ, the wavelength must change (increase) in proportion"
       ],
-      "explanation": "Wavelength is proportional to speed when frequency is constant."
+      "explanation": "Wavelength is proportional to speed when frequency is constant.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The speed of sound changes (increases) in water while the frequency stays the same",
+            "hint": "Say what changes and what stays the same as the sound enters water.",
+            "any": [
+              [
+                "speed|velocity|faster|travels quicker",
+                "increas*|faster|changes|change|higher|quicker"
+              ],
+              [
+                "frequency",
+                "same|unchanged|constant|not change|doesnt change|does not change"
+              ]
+            ],
+            "reject": [
+              [
+                "speed|sound",
+                "decreas*|slows|slower in water"
+              ],
+              {
+                "terms": [
+                  "frequency",
+                  "increas*|decreas*|changes|change"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Since v = f λ, the wavelength must change (increase) in proportion",
+            "hint": "Link speed, frequency and wavelength with the wave equation.",
+            "any": [
+              [
+                "v = f|v=f|v = f lambda|v=flambda|v f lambda|speed = frequency|speed equals frequency|frequency times wavelength|frequency x wavelength|proportional"
+              ],
+              [
+                "wavelength",
+                "increas*|longer|bigger",
+                "speed|faster"
+              ]
+            ],
+            "reject": [
+              [
+                "wavelength",
+                "decreas*|shorter|smaller"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The speed of sound increases in water, while the frequency stays the same. Since v = f λ, the wavelength must increase in proportion to the speed.",
+        "tests": [
+          {
+            "answer": "Sound travels faster in water but the frequency stays the same.",
+            "expect": 1
+          },
+          {
+            "answer": "Water is denser so the sound slows down.",
+            "expect": 0
+          },
+          {
+            "answer": "Because it is in water.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-sound-waves-q20",
@@ -660,7 +812,70 @@
         "1 mark: this only works over a limited frequency range",
         "1 mark: with age (or noise damage) the ear becomes less able to respond to high frequencies, so the upper limit falls"
       ],
-      "explanation": "The range of hearing narrows with age, mostly at the high-frequency end."
+      "explanation": "The range of hearing narrows with age, mostly at the high-frequency end.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Hearing depends on the eardrum / bones / cochlea converting sound into vibrations",
+            "hint": "Name the parts of the ear involved in turning sound into vibrations.",
+            "any": [
+              [
+                "eardrum|ear drum|bones|ossicle*|cochlea|hair cell*|hairs",
+                "vibrat*|oscillat*|move* back and forth|move* backwards and forwards|move* in and out|convert*|respond*|detect*"
+              ]
+            ]
+          },
+          {
+            "text": "This only works over a limited frequency range",
+            "hint": "Say what limits which sounds can be heard.",
+            "any": [
+              [
+                "limited|certain|particular|small|narrow|only",
+                "range|frequenc*"
+              ],
+              [
+                "range",
+                "frequenc*|hearing"
+              ]
+            ]
+          },
+          {
+            "text": "With age (or noise damage) the ear becomes less able to respond to high frequencies, so the upper limit falls",
+            "hint": "Explain what changes as people get older.",
+            "any": [
+              [
+                "age|older|ageing|aging|damage*|loud",
+                "high frequenc*|high-frequenc*|high pitch*|upper limit|higher frequenc*"
+              ],
+              [
+                "upper limit|maximum frequency|highest frequency",
+                "decreas*|fall*|lower|drop*|reduc*"
+              ]
+            ],
+            "reject": [
+              [
+                "upper limit",
+                "increas*|rises"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Hearing depends on the eardrum, the small bones and the cochlea converting sound into vibrations. This only works over a limited frequency range. With age, or noise damage, the ear becomes less able to respond to high frequencies, so the upper limit of hearing falls.",
+        "tests": [
+          {
+            "answer": "As you get older you cannot hear high frequencies as well because the upper limit decreases.",
+            "expect": 1
+          },
+          {
+            "answer": "Old people are deaf.",
+            "expect": 0
+          },
+          {
+            "answer": "The eardrum can only vibrate over a limited range of frequencies. With age the upper limit decreases.",
+            "expect": 3
+          }
+        ]
+      }
     },
     {
       "id": "p6-sound-waves-q21",
@@ -694,7 +909,72 @@
         "1 mark: sound travels faster in metal (a solid) than in air",
         "1 mark: so the sound through the rail arrives first"
       ],
-      "explanation": "Sound travels about 15 times faster in steel than in air, so the sound in the rail arrives first."
+      "explanation": "Sound travels about 15 times faster in steel than in air, so the sound in the rail arrives first.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Sound travels faster in metal (a solid) than in air",
+            "hint": "Compare the speed of sound in the two materials.",
+            "any": [
+              {
+                "terms": [
+                  "faster|quicker|higher speed|greater speed|more quickly",
+                  "steel|metal|rail|solid"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "steel|metal|rail|solid",
+                  "faster|quicker|higher|greater|more quickly",
+                  "air"
+                ],
+                "ordered": true
+              },
+              [
+                "5000",
+                "340"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "air",
+                  "faster|quicker",
+                  "than",
+                  "steel|metal|rail|solid"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "So the sound through the rail arrives first",
+            "hint": "Say what this means for when each sound arrives.",
+            "any": [
+              [
+                "arrive*|reach*|get* there|gets to|heard|hear*|takes less time|less time|shorter time",
+                "first|sooner|before|earlier|less time|shorter"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Sound travels faster in steel (a solid) than in air: 5000 m/s compared with 340 m/s. So the sound through the rail arrives first.",
+        "tests": [
+          {
+            "answer": "Sound travels faster in steel than air.",
+            "expect": 1
+          },
+          {
+            "answer": "Sound travels faster in air.",
+            "expect": 0
+          },
+          {
+            "answer": "The rail is closer.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-sound-waves-q22",
@@ -709,7 +989,40 @@
       "markScheme": [
         "1 mark: infrasound"
       ],
-      "explanation": "Infrasound is below the lower limit of human hearing. Some animals, such as elephants, use it to communicate."
+      "explanation": "Infrasound is below the lower limit of human hearing. Some animals, such as elephants, use it to communicate.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Infrasound",
+            "hint": "Name the type of sound below the range of human hearing.",
+            "any": [
+              [
+                "infrasound|infra-sound|infra sound|infrasonic"
+              ]
+            ],
+            "reject": [
+              [
+                "ultrasound|ultrasonic"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Infrasound.",
+        "tests": [
+          {
+            "answer": "infrasound",
+            "expect": 1
+          },
+          {
+            "answer": "ultrasound",
+            "expect": 0
+          },
+          {
+            "answer": "low sound",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-sound-waves-q23",
@@ -732,7 +1045,106 @@
         "Level 2 (3 to 4 marks): clear, correct sequence from sound wave to brain including the eardrum and conversion to electrical signals.",
         "Level 1 (1 to 2 marks): one or two correct steps, sequence incomplete."
       ],
-      "explanation": "The key idea is the conversion of sound waves into vibrations of solids (eardrum and bones), then into electrical signals."
+      "explanation": "The key idea is the conversion of sound waves into vibrations of solids (eardrum and bones), then into electrical signals.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Sound waves travel down the ear canal",
+            "hint": "Say how the sound reaches the eardrum.",
+            "any": [
+              [
+                "ear canal|canal|outer ear|pinna|funnel*|down the ear|into the ear|enter*"
+              ]
+            ]
+          },
+          {
+            "text": "They make the eardrum vibrate",
+            "hint": "Say what the sound does to the eardrum.",
+            "any": [
+              [
+                "eardrum|ear drum",
+                "vibrat*|oscillat*|move* back and forth|move* backwards and forwards|move* in and out"
+              ]
+            ]
+          },
+          {
+            "text": "The vibrations are passed to the small bones (ossicles), which vibrate",
+            "hint": "Say what the eardrum passes its vibrations to.",
+            "any": [
+              [
+                "bone*|ossicle*|hammer|anvil|stirrup|malleus|incus|stapes"
+              ]
+            ]
+          },
+          {
+            "text": "The bones pass vibrations to the cochlea",
+            "hint": "Say where the vibrations go next.",
+            "any": [
+              [
+                "cochlea"
+              ]
+            ]
+          },
+          {
+            "text": "The cochlea converts the vibrations into electrical signals",
+            "hint": "Say what the cochlea makes from the vibrations.",
+            "any": [
+              [
+                "electrical|electric|nerve impulse*|impulse*",
+                "signal*|impulse*"
+              ]
+            ]
+          },
+          {
+            "text": "Signals travel along a nerve to the brain",
+            "hint": "Say how the signal reaches the brain.",
+            "any": [
+              [
+                "nerve|neuron*|neurone*",
+                "brain"
+              ]
+            ]
+          }
+        ],
+        "method": true,
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "requires": [
+              2,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Sound waves, made of compressions and rarefactions, travel down the ear canal. They make the eardrum vibrate. The eardrum's vibrations are passed to the small bones, which vibrate. The bones pass the vibrations to the cochlea, which converts the vibrations into electrical signals. These signals travel along a nerve to the brain.",
+        "tests": [
+          {
+            "answer": "The eardrum vibrates and the brain hears it.",
+            "expect": 1
+          },
+          {
+            "answer": "The sound goes into the ear canal and makes the eardrum vibrate. The vibrations pass through the small bones to the cochlea, which turns them into electrical signals.",
+            "expect": 4
+          },
+          {
+            "answer": "You hear with your ears.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-sound-waves-q24",
@@ -756,7 +1168,194 @@
         "Level 2 (3 to 4 marks): describes how the ear works and states the range, with some explanation.",
         "Level 1 (1 to 2 marks): simple statements about sound or hearing, little explanation."
       ],
-      "explanation": "The best answers connect the idea of sound causing vibrations in solids with the limited frequency response of the eardrum and bones."
+      "explanation": "The best answers connect the idea of sound causing vibrations in solids with the limited frequency response of the eardrum and bones.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Sound is a longitudinal wave of compressions and rarefactions; particles vibrate parallel to the direction of travel",
+            "hint": "Describe the type of wave and how the particles move.",
+            "any": [
+              [
+                "longitudinal"
+              ],
+              [
+                "compression*",
+                "rarefaction*"
+              ],
+              [
+                "particle*|molecule*",
+                "vibrat*|oscillat*|move* back and forth|move* backwards and forwards|move* in and out|move*",
+                "parallel|same direction|along"
+              ]
+            ],
+            "reject": [
+              [
+                "sound",
+                "transverse"
+              ]
+            ]
+          },
+          {
+            "text": "Needs a medium; travels through solids, liquids and gases",
+            "hint": "Say what sound needs in order to travel.",
+            "any": [
+              [
+                "medium|particles",
+                "need*|require*|travel*|pass*"
+              ],
+              [
+                "cannot|cant|not|no",
+                "vacuum|space|empty"
+              ],
+              [
+                "solid*",
+                "liquid*|gas*"
+              ]
+            ]
+          },
+          {
+            "text": "Sound waves hitting a solid cause the solid to vibrate; frequency unchanged at a boundary, speed and wavelength change",
+            "hint": "Say what happens when sound reaches or enters a solid.",
+            "any": [
+              [
+                "solid*|door|wall|window|object",
+                "vibrat*|oscillat*|move* back and forth|move* backwards and forwards|move* in and out"
+              ],
+              [
+                "particles",
+                "solid",
+                "vibrat*|oscillat*|move* back and forth|move* backwards and forwards|move* in and out|pass*|collide*"
+              ],
+              [
+                "frequency",
+                "same|unchanged|constant|not change|doesnt change|does not change"
+              ],
+              [
+                "faster|quicker|higher speed|greater speed",
+                "solid*"
+              ]
+            ]
+          },
+          {
+            "text": "In the ear, the eardrum vibrates, the small bones pass vibrations to the cochlea",
+            "hint": "Describe the parts of the ear that vibrate.",
+            "any": [
+              [
+                "eardrum|ear drum",
+                "vibrat*|oscillat*|move* back and forth|move* backwards and forwards|move* in and out"
+              ],
+              [
+                "bone*|ossicle*",
+                "cochlea|vibrat*|pass*"
+              ]
+            ]
+          },
+          {
+            "text": "Cochlea converts vibrations to electrical signals sent to the brain",
+            "hint": "Say how the vibrations become a signal to the brain.",
+            "any": [
+              [
+                "cochlea|it",
+                "electrical|electric|nerve impulse*|impulse*"
+              ],
+              [
+                "electrical|electric",
+                "signal*|impulse*",
+                "brain"
+              ]
+            ]
+          },
+          {
+            "text": "The eardrum and bones can only vibrate in response to (convert) a limited range of frequencies",
+            "hint": "Explain why the range is limited.",
+            "any": [
+              [
+                "only|limited|certain|particular|narrow",
+                "range|frequenc*"
+              ]
+            ]
+          },
+          {
+            "text": "Human range about 20 Hz to 20 kHz; ultrasound above, infrasound below",
+            "hint": "Give the human range of hearing.",
+            "any": [
+              [
+                "20",
+                "20 000|20000|20,000|20 khz|20khz"
+              ],
+              [
+                "ultrasound|infrasound"
+              ]
+            ],
+            "reject": [
+              [
+                "20 000 khz|2000 hz to|20 hz to 2000 hz"
+              ]
+            ]
+          },
+          {
+            "text": "Range decreases with age / damage",
+            "hint": "Say how the range changes over a lifetime.",
+            "any": [
+              [
+                "age|older|ageing|aging|damage*|loud noise*|loud music|loud sound*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Sound is a longitudinal wave of compressions and rarefactions, and the particles vibrate parallel to the direction the wave travels. Sound needs a medium, so it travels through solids, liquids and gases but not through a vacuum. When sound waves hit a solid they cause the solid to vibrate, for example a door or the eardrum. The frequency stays the same at a boundary, but the speed and wavelength change: sound travels faster in solids. In the ear, the eardrum vibrates and the small bones pass the vibrations to the cochlea. The cochlea converts the vibrations into electrical signals that are sent to the brain. The eardrum and bones can only vibrate in response to a limited range of frequencies, so humans can only hear about 20 Hz to 20 kHz. Sound above this is ultrasound and below it is infrasound. The range decreases with age or damage.",
+        "tests": [
+          {
+            "answer": "Sound is a wave. We can hear from 20 Hz to 20 000 Hz.",
+            "expect": 1
+          },
+          {
+            "answer": "Sound is a longitudinal wave with compressions and rarefactions. The eardrum vibrates and the cochlea changes the vibrations into electrical signals. We can only hear 20 Hz to 20 kHz because the eardrum can only vibrate over a limited range of frequencies.",
+            "expect": 4
+          },
+          {
+            "answer": "Sound is loud and goes in your ears.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-sound-waves-q25",
@@ -791,7 +1390,40 @@
       "markScheme": [
         "1 mark: the pitch gets higher"
       ],
-      "explanation": "Pitch depends on frequency: a higher frequency sounds higher pitched."
+      "explanation": "Pitch depends on frequency: a higher frequency sounds higher pitched.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The pitch gets higher",
+            "hint": "Say which way the pitch changes.",
+            "any": [
+              [
+                "higher|increas*|goes up|rises|raised|more high"
+              ]
+            ],
+            "reject": [
+              [
+                "lower|decreas*|goes down|deeper|falls"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The pitch gets higher.",
+        "tests": [
+          {
+            "answer": "It gets higher.",
+            "expect": 1
+          },
+          {
+            "answer": "It gets lower.",
+            "expect": 0
+          },
+          {
+            "answer": "It gets louder.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-sound-waves-q27",

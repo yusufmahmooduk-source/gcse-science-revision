@@ -404,7 +404,60 @@
         "1 mark: bubble the gas through / shake with limewater",
         "1 mark: limewater turns milky / cloudy"
       ],
-      "explanation": "Both method and result are required."
+      "explanation": "Both method and result are required.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Bubble the gas through / shake with limewater",
+            "hint": "Say what the gas is passed into.",
+            "any": [
+              [
+                "bubbl*|shake*|pass*|blow*|through|into",
+                "limewater|lime water|calcium hydroxide solution|calcium hydroxide"
+              ]
+            ]
+          },
+          {
+            "text": "Limewater turns milky / cloudy",
+            "hint": "Give the positive result.",
+            "any": [
+              [
+                "milky|cloudy|turbid|chalky|white precipitate|white ppt|goes white|turns white|white solid"
+              ]
+            ],
+            "reject": [
+              [
+                "squeaky pop"
+              ],
+              [
+                "relight*"
+              ],
+              [
+                "bleach*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Bubble the gas through limewater. If it is carbon dioxide, the limewater turns milky.",
+        "tests": [
+          {
+            "answer": "Bubble the gas through limewater. If it is carbon dioxide, the limewater turns milky.",
+            "expect": 2
+          },
+          {
+            "answer": "It turns cloudy.",
+            "expect": 1
+          },
+          {
+            "answer": "Shake the gas with limewater.",
+            "expect": 1
+          },
+          {
+            "answer": "Put a lit splint in and it goes out.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-carbon-dioxide-q12",
@@ -420,7 +473,47 @@
       "markScheme": [
         "1 mark: carbon dioxide"
       ],
-      "explanation": "Carbonate + acid → salt + water + carbon dioxide."
+      "explanation": "Carbonate + acid → salt + water + carbon dioxide.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Carbon dioxide",
+            "hint": "Name the gas.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂"
+              ]
+            ],
+            "reject": [
+              [
+                "hydrogen"
+              ],
+              [
+                "oxygen"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Carbon dioxide (CO₂).",
+        "tests": [
+          {
+            "answer": "Carbon dioxide",
+            "expect": 1
+          },
+          {
+            "answer": "CO2",
+            "expect": 1
+          },
+          {
+            "answer": "Hydrogen",
+            "expect": 0
+          },
+          {
+            "answer": "Carbon monoxide",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-carbon-dioxide-q13",
@@ -439,7 +532,53 @@
         "1 mark: carbon dioxide reacts with calcium hydroxide (in limewater)",
         "1 mark: to form insoluble calcium carbonate / a white precipitate"
       ],
-      "explanation": "The insoluble solid particles scatter light, making the liquid look milky."
+      "explanation": "The insoluble solid particles scatter light, making the liquid look milky.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Carbon dioxide reacts with calcium hydroxide (in limewater)",
+            "hint": "What substance in limewater does carbon dioxide react with?",
+            "any": [
+              [
+                "calcium hydroxide|ca(oh)2|ca(oh)₂|caoh2|caoh₂",
+                "react*|combin*|form*"
+              ]
+            ]
+          },
+          {
+            "text": "To form insoluble calcium carbonate / a white precipitate",
+            "hint": "What product makes it look milky?",
+            "any": [
+              [
+                "calcium carbonate|caco3|caco₃"
+              ],
+              [
+                "white precipitate|insoluble|precipitate"
+              ]
+            ],
+            "reject": [
+              [
+                "calcium oxide|calcium chloride"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Carbon dioxide reacts with the calcium hydroxide in limewater. This forms insoluble calcium carbonate, which appears as a white precipitate.",
+        "tests": [
+          {
+            "answer": "Carbon dioxide reacts with the calcium hydroxide in limewater. This forms insoluble calcium carbonate, which appears as a white precipitate.",
+            "expect": 2
+          },
+          {
+            "answer": "Calcium carbonate is formed.",
+            "expect": 1
+          },
+          {
+            "answer": "The gas makes the water dirty.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-carbon-dioxide-q14",
@@ -456,7 +595,87 @@
         "1 mark: calcium carbonate + hydrochloric acid → calcium chloride + water + carbon dioxide",
         "1 mark: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂"
       ],
-      "explanation": "Calcium ions are 2+, so 2 HCl are needed to form CaCl₂."
+      "explanation": "Calcium ions are 2+, so 2 HCl are needed to form CaCl₂.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Calcium carbonate + hydrochloric acid → calcium chloride + water + carbon dioxide",
+            "hint": "Give the word equation with all the products.",
+            "any": [
+              {
+                "terms": [
+                  "calcium carbonate",
+                  "hydrochloric acid",
+                  "calcium chloride",
+                  "water",
+                  "carbon dioxide"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "calcium carbonate",
+                  "hydrochloric acid",
+                  "calcium chloride",
+                  "carbon dioxide",
+                  "water"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "hydrogen"
+              ]
+            ]
+          },
+          {
+            "text": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂",
+            "hint": "Give the balanced symbol equation.",
+            "any": [
+              {
+                "terms": [
+                  "caco3|caco₃",
+                  "2hcl|2 hcl",
+                  "cacl2|cacl₂",
+                  "h2o|h₂o",
+                  "co2|co₂"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "caco3|caco₃",
+                  "2hcl|2 hcl",
+                  "cacl2|cacl₂",
+                  "co2|co₂",
+                  "h2o|h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "calcium carbonate + hydrochloric acid → calcium chloride + water + carbon dioxide\nCaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂",
+        "tests": [
+          {
+            "answer": "calcium carbonate + hydrochloric acid → calcium chloride + water + carbon dioxide\nCaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂",
+            "expect": 2
+          },
+          {
+            "answer": "calcium carbonate + hydrochloric acid → calcium chloride + water + carbon dioxide",
+            "expect": 1
+          },
+          {
+            "answer": "CaCO3 + HCl → CaCl2 + H2O + CO2",
+            "expect": 0
+          },
+          {
+            "answer": "calcium carbonate + hydrochloric acid → calcium chloride + hydrogen",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-carbon-dioxide-q15",
@@ -473,7 +692,75 @@
         "1 mark: CH₄ + 2O₂ → CO₂ + 2H₂O",
         "1 mark: pass the gases through limewater, which turns milky"
       ],
-      "explanation": "Complete combustion of a hydrocarbon gives carbon dioxide and water; the CO₂ is identified with limewater."
+      "explanation": "Complete combustion of a hydrocarbon gives carbon dioxide and water; the CO₂ is identified with limewater.",
+      "rubric": {
+        "points": [
+          {
+            "text": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+            "hint": "Give the balanced symbol equation.",
+            "any": [
+              {
+                "terms": [
+                  "ch4|ch₄",
+                  "2o2|2 o2|2o₂|2 o₂",
+                  "co2|co₂",
+                  "2h2o|2 h2o|2h₂o|2 h₂o"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "ch4|ch₄",
+                  "2o2|2 o2|2o₂|2 o₂",
+                  "2h2o|2 h2o|2h₂o|2 h₂o",
+                  "co2|co₂"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Pass the gases through limewater, which turns milky",
+            "hint": "How would you show carbon dioxide is made?",
+            "any": [
+              [
+                "limewater|lime water|calcium hydroxide solution|calcium hydroxide",
+                "milky|cloudy|turbid|chalky|white precipitate|white ppt|goes white|turns white|white solid"
+              ]
+            ],
+            "reject": [
+              [
+                "squeaky pop"
+              ],
+              [
+                "relight*"
+              ],
+              [
+                "bleach*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "CH₄ + 2O₂ → CO₂ + 2H₂O. Pass the gases through limewater: it turns milky, showing carbon dioxide is present.",
+        "tests": [
+          {
+            "answer": "CH₄ + 2O₂ → CO₂ + 2H₂O. Pass the gases through limewater: it turns milky, showing carbon dioxide is present.",
+            "expect": 2
+          },
+          {
+            "answer": "CH4 + O2 → CO2 + H2O. Bubble it through limewater and it goes cloudy.",
+            "expect": 1
+          },
+          {
+            "answer": "CH4 + 2O2 -> CO2 + 2H2O",
+            "expect": 1
+          },
+          {
+            "answer": "Methane burns to make carbon dioxide.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-carbon-dioxide-q16",
@@ -489,7 +776,104 @@
         "1 mark: correct formulae Ca(OH)₂ + CO₂ → CaCO₃ + H₂O",
         "1 mark: correct state symbols (aq), (g), (s), (l)"
       ],
-      "explanation": "The (s) for calcium carbonate shows it is the precipitate responsible for the cloudiness."
+      "explanation": "The (s) for calcium carbonate shows it is the precipitate responsible for the cloudiness.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Correct formulae Ca(OH)₂ + CO₂ → CaCO₃ + H₂O",
+            "hint": "Check the formulae.",
+            "any": [
+              [
+                "ca(oh)2|ca(oh)₂|caoh2|caoh₂",
+                "co2|co₂",
+                "caco3|caco₃",
+                "h2o|h₂o"
+              ]
+            ]
+          },
+          {
+            "text": "Correct state symbols (aq), (g), (s), (l)",
+            "hint": "Add a state symbol to each substance.",
+            "any": [
+              {
+                "terms": [
+                  "ca(oh)2|ca(oh)₂|caoh2|caoh₂",
+                  "aq",
+                  "co2|co₂",
+                  "g",
+                  "caco3|caco₃",
+                  "s",
+                  "h2o|h₂o",
+                  "l"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "ca(oh)2|ca(oh)₂|caoh2|caoh₂",
+                  "aq",
+                  "co2|co₂",
+                  "g",
+                  "h2o|h₂o",
+                  "l",
+                  "caco3|caco₃",
+                  "s"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "co2|co₂",
+                  "g",
+                  "ca(oh)2|ca(oh)₂|caoh2|caoh₂",
+                  "aq",
+                  "caco3|caco₃",
+                  "s",
+                  "h2o|h₂o",
+                  "l"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "co2|co₂",
+                  "g",
+                  "ca(oh)2|ca(oh)₂|caoh2|caoh₂",
+                  "aq",
+                  "h2o|h₂o",
+                  "l",
+                  "caco3|caco₃",
+                  "s"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)",
+        "tests": [
+          {
+            "answer": "Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)",
+            "expect": 2
+          },
+          {
+            "answer": "Ca(OH)2(aq) + CO2(g) -> CaCO3(s) + H2O(l)",
+            "expect": 2
+          },
+          {
+            "answer": "Ca(OH)2 + CO2 → CaCO3 + H2O",
+            "expect": 1
+          },
+          {
+            "answer": "Ca(OH)2(aq) + CO2(g) → CaCO3(aq) + H2O(l)",
+            "expect": 1
+          },
+          {
+            "answer": "CaOH + CO2 → CaCO2 + H2O",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-carbon-dioxide-q17",
@@ -510,6 +894,67 @@
       "explanation": "Metal carbonates thermally decompose to the metal oxide and carbon dioxide: ZnCO₃ → ZnO + CO₂.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 520 260\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(60 0)\"><path d=\"M103 189 V193 A17 17 0 0 0 137 193 V189 Z\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><path d=\"M103 70 V193 A17 17 0 0 0 137 193 V70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M283 133 V193 A17 17 0 0 0 317 193 V133 Z\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><path d=\"M283 70 V193 A17 17 0 0 0 317 193 V70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"101\" y=\"56\" width=\"38\" height=\"20\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" rx=\"2\"/><path d=\"M120 56 V30 H300 V180\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"296\" cy=\"165\" r=\"3\" fill=\"none\" stroke=\"currentColor\"/><circle cx=\"305\" cy=\"151\" r=\"3\" fill=\"none\" stroke=\"currentColor\"/><circle cx=\"296\" cy=\"137\" r=\"3\" fill=\"none\" stroke=\"currentColor\"/><path d=\"M112 252 Q108 232 120 214 Q132 232 128 252 Z\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\"/><line x1=\"103\" y1=\"200\" x2=\"70\" y2=\"185\" stroke=\"currentColor\"/><text x=\"66\" y=\"189\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"end\">zinc carbonate</text><line x1=\"128\" y1=\"240\" x2=\"160\" y2=\"240\" stroke=\"currentColor\"/><text x=\"164\" y=\"244\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"start\">heat</text><line x1=\"317\" y1=\"190\" x2=\"345\" y2=\"190\" stroke=\"currentColor\"/><text x=\"349\" y=\"194\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"start\">limewater</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Limewater turns milky",
+            "hint": "Predict what you see in the limewater.",
+            "any": [
+              [
+                "milky|cloudy|turbid|chalky|white precipitate|white ppt|goes white|turns white|white solid"
+              ]
+            ],
+            "reject": [
+              [
+                "squeaky pop"
+              ],
+              [
+                "relight*"
+              ],
+              [
+                "bleach*"
+              ],
+              [
+                "limewater stays clear|stays colourless|remains clear"
+              ]
+            ]
+          },
+          {
+            "text": "Zinc oxide and carbon dioxide",
+            "hint": "Name both products.",
+            "any": [
+              [
+                "zinc oxide|zno",
+                "carbon dioxide|co2|co₂|co2|co₂"
+              ]
+            ],
+            "reject": [
+              [
+                "hydrogen|zinc chloride|zinc hydroxide"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The limewater turns milky. The products are zinc oxide and carbon dioxide.",
+        "tests": [
+          {
+            "answer": "The limewater turns milky. The products are zinc oxide and carbon dioxide.",
+            "expect": 2
+          },
+          {
+            "answer": "It goes cloudy.",
+            "expect": 1
+          },
+          {
+            "answer": "Zinc oxide and carbon dioxide.",
+            "expect": 1
+          },
+          {
+            "answer": "Zinc and oxygen.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -526,7 +971,44 @@
       "markScheme": [
         "1 mark: clear / colourless"
       ],
-      "explanation": "It changes from clear to milky when carbon dioxide is present."
+      "explanation": "It changes from clear to milky when carbon dioxide is present.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Clear / colourless",
+            "hint": "Describe how limewater looks.",
+            "any": [
+              [
+                "colourless|colorless|clear|transparent"
+              ]
+            ],
+            "reject": [
+              [
+                "milky|cloudy|white"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Limewater is colourless (clear).",
+        "tests": [
+          {
+            "answer": "Colourless",
+            "expect": 1
+          },
+          {
+            "answer": "clear",
+            "expect": 1
+          },
+          {
+            "answer": "Milky",
+            "expect": 0
+          },
+          {
+            "answer": "White",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-carbon-dioxide-q19",
@@ -545,7 +1027,128 @@
         "Level 2 (3 to 4 marks): correct test and results for both gases plus explanation of why the splint test fails",
         "Level 1 (1 to 2 marks): limewater test or result given"
       ],
-      "explanation": "Only the limewater test is specific to carbon dioxide."
+      "explanation": "Only the limewater test is specific to carbon dioxide.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Bubble/shake each gas with limewater",
+            "hint": "Which chemical test should be used?",
+            "any": [
+              [
+                "bubbl*|shake*|pass*|blow*|through|into",
+                "limewater|lime water|calcium hydroxide solution|calcium hydroxide"
+              ]
+            ]
+          },
+          {
+            "text": "Carbon dioxide turns limewater milky (cloudy)",
+            "hint": "Give the result for carbon dioxide.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "milky|cloudy|turbid|chalky|white precipitate|white ppt|goes white|turns white|white solid"
+              ]
+            ],
+            "reject": [
+              [
+                "nitrogen turns limewater milky|nitrogen turns it milky|nitrogen makes limewater milky|nitrogen makes it milky|nitrogen turns limewater cloudy|nitrogen turns it cloudy|both turn limewater milky|both turn it milky|both go milky|both turn milky"
+              ]
+            ]
+          },
+          {
+            "text": "Nitrogen has no effect; limewater stays clear",
+            "hint": "Give the result for nitrogen.",
+            "any": [
+              [
+                "nitrogen|other gas|other tube",
+                "no|not|doesnt|stays|remains|nothing|unchanged|clear|colourless"
+              ]
+            ],
+            "reject": [
+              [
+                "nitrogen turns limewater milky|nitrogen turns it milky|nitrogen makes limewater milky|nitrogen makes it milky|nitrogen turns limewater cloudy|nitrogen turns it cloudy|both turn limewater milky|both turn it milky|both go milky|both turn milky"
+              ]
+            ]
+          },
+          {
+            "text": "Milky because insoluble calcium carbonate forms",
+            "hint": "Why does the limewater go milky?",
+            "any": [
+              [
+                "calcium carbonate|caco3|caco₃|insoluble"
+              ]
+            ]
+          },
+          {
+            "text": "Both gases do not support combustion, so both put out a flame",
+            "hint": "Why do both gases put out the splint?",
+            "any": [
+              [
+                "both|neither|nitrogen",
+                "not|neither|dont|doesnt|nor|no|without",
+                "combust*|burn*|support*|oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "So the splint test gives the same result for both",
+            "hint": "What does this mean for the splint test?",
+            "any": [
+              [
+                "same|identical|cannot tell|cant tell|cannot distinguish|cant distinguish|not distinguish|no difference|not tell",
+                "splint|test|result|flame|apart"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              2
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Bubble each gas through limewater. Carbon dioxide turns the limewater milky, because insoluble calcium carbonate forms. Nitrogen has no effect, so the limewater stays clear. The burning splint test cannot tell them apart because neither gas supports combustion, so both put out the flame and the splint test gives the same result for both.",
+        "tests": [
+          {
+            "answer": "Bubble each gas through limewater. Carbon dioxide turns the limewater milky, because insoluble calcium carbonate forms. Nitrogen has no effect, so the limewater stays clear. The burning splint test cannot tell them apart because neither gas supports combustion, so both put out the flame and the splint test gives the same result for both.",
+            "expect": 4
+          },
+          {
+            "answer": "Bubble the gases through limewater. Carbon dioxide turns it milky but nitrogen does not, so you can tell which is which.",
+            "expect": 2
+          },
+          {
+            "answer": "Carbon dioxide turns limewater milky.",
+            "expect": 1
+          },
+          {
+            "answer": "Use a glowing splint and see which relights.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-carbon-dioxide-q20",
@@ -568,7 +1171,197 @@
         "Level 2 (3 to 4 marks): one method with test and result, some equations or explanation",
         "Level 1 (1 to 2 marks): basic statement of limewater test or one method"
       ],
-      "explanation": "The best answers include both routes to CO₂ with balanced equations and explain the chemistry of the limewater test."
+      "explanation": "The best answers include both routes to CO₂ with balanced equations and explain the chemistry of the limewater test.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Method 1: add dilute hydrochloric acid to the powder; fizzing",
+            "hint": "Give a first way to make the gas.",
+            "any": [
+              [
+                "add*|react*|mix*|pour*",
+                "acid|hcl"
+              ]
+            ]
+          },
+          {
+            "text": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂",
+            "hint": "Give the equation for the acid reaction.",
+            "any": [
+              {
+                "terms": [
+                  "caco3|caco₃",
+                  "2hcl|2 hcl",
+                  "cacl2|cacl₂",
+                  "h2o|h₂o",
+                  "co2|co₂"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "caco3|caco₃",
+                  "2hcl|2 hcl",
+                  "cacl2|cacl₂",
+                  "co2|co₂",
+                  "h2o|h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Method 2: heat strongly (thermal decomposition)",
+            "hint": "Give a second way to make the gas.",
+            "any": [
+              [
+                "heat*",
+                "strong*|powder|carbonate|bunsen|it|solid"
+              ],
+              [
+                "thermal decomposition|thermally decompos*"
+              ]
+            ]
+          },
+          {
+            "text": "CaCO₃ → CaO + CO₂",
+            "hint": "Give the equation for the decomposition.",
+            "any": [
+              {
+                "terms": [
+                  "caco3|caco₃",
+                  "cao",
+                  "co2|co₂"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Pass gas through limewater with a delivery tube (or shake with limewater)",
+            "hint": "How is the gas tested?",
+            "any": [
+              [
+                "bubbl*|shake*|pass*|blow*|through|into|delivery tube",
+                "limewater|lime water|calcium hydroxide solution|calcium hydroxide"
+              ]
+            ]
+          },
+          {
+            "text": "Limewater turns milky",
+            "hint": "Give the result.",
+            "any": [
+              [
+                "limewater|lime water|calcium hydroxide solution|calcium hydroxide|it",
+                "milky|cloudy|turbid|chalky|white precipitate|white ppt|goes white|turns white|white solid"
+              ]
+            ],
+            "reject": [
+              [
+                "squeaky pop"
+              ],
+              [
+                "relight*"
+              ],
+              [
+                "bleach*"
+              ]
+            ]
+          },
+          {
+            "text": "Explanation: CO₂ reacts with calcium hydroxide to form insoluble calcium carbonate",
+            "hint": "Explain why it turns milky.",
+            "any": [
+              [
+                "calcium hydroxide|ca(oh)2|ca(oh)₂|caoh2|caoh₂",
+                "calcium carbonate|caco3|caco₃|insoluble|precipitate"
+              ],
+              [
+                "insoluble",
+                "calcium carbonate|caco3|caco₃"
+              ]
+            ]
+          },
+          {
+            "text": "Ca(OH)₂ + CO₂ → CaCO₃ + H₂O",
+            "hint": "Give the equation for the limewater reaction.",
+            "any": [
+              [
+                "ca(oh)2|ca(oh)₂|caoh2|caoh₂",
+                "co2|co₂",
+                "caco3|caco₃",
+                "h2o|h₂o"
+              ]
+            ]
+          },
+          {
+            "text": "Safety: remove delivery tube from limewater before stopping heating to avoid suck-back; eye protection",
+            "hint": "Give a safety point.",
+            "any": [
+              [
+                "suck*|eye protection|goggles|safety glasses"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              3,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Method 1: add dilute hydrochloric acid to some of the powder; it fizzes. CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. Method 2: heat the powder strongly so that it undergoes thermal decomposition. CaCO₃ → CaO + CO₂. In each case, pass the gas through limewater using a delivery tube. The limewater turns milky. This is because carbon dioxide reacts with the calcium hydroxide in limewater to form insoluble calcium carbonate: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O. Wear eye protection, and when heating, remove the delivery tube from the limewater before stopping heating to avoid suck-back.",
+        "tests": [
+          {
+            "answer": "Method 1: add dilute hydrochloric acid to some of the powder; it fizzes. CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. Method 2: heat the powder strongly so that it undergoes thermal decomposition. CaCO₃ → CaO + CO₂. In each case, pass the gas through limewater using a delivery tube. The limewater turns milky. This is because carbon dioxide reacts with the calcium hydroxide in limewater to form insoluble calcium carbonate: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O. Wear eye protection, and when heating, remove the delivery tube from the limewater before stopping heating to avoid suck-back.",
+            "expect": 6
+          },
+          {
+            "answer": "Add acid to the powder and bubble the gas through limewater. The limewater goes milky, so it is carbon dioxide. CaCO3 + 2HCl → CaCl2 + H2O + CO2",
+            "expect": 4
+          },
+          {
+            "answer": "Bubble the gas through limewater.",
+            "expect": 1
+          },
+          {
+            "answer": "Burn the powder and see if it pops.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-carbon-dioxide-q21",
@@ -663,6 +1456,49 @@
             "Slightly cloudy"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Carbon dioxide from the air has reacted with the limewater, forming calcium carbonate",
+            "hint": "Where has the cloudiness come from?",
+            "any": [
+              [
+                "air|atmospher*",
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "So a change to milky would be hard to see / the result is unclear",
+            "hint": "Why does this spoil the test?",
+            "any": [
+              [
+                "hard|difficult|cannot|cant|not|unclear|impossible|wont|wouldnt",
+                "see|tell|notice|detect|distinguish|obvious|clear"
+              ],
+              [
+                "already",
+                "cloudy|milky"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Carbon dioxide from the air has reacted with the limewater, forming some calcium carbonate. So the limewater is already cloudy and it would be hard to see a change to milky in the test.",
+        "tests": [
+          {
+            "answer": "Carbon dioxide from the air has reacted with the limewater, forming some calcium carbonate. So the limewater is already cloudy and it would be hard to see a change to milky in the test.",
+            "expect": 2
+          },
+          {
+            "answer": "It has absorbed carbon dioxide from the air.",
+            "expect": 1
+          },
+          {
+            "answer": "It is old and has gone off.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -679,7 +1515,45 @@
       "markScheme": [
         "1 mark: carbon dioxide is denser than air, so it sinks into the tube and pushes the air out"
       ],
-      "explanation": "Gases denser than air collect at the bottom of an upright container."
+      "explanation": "Gases denser than air collect at the bottom of an upright container.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Carbon dioxide is denser than air, so it sinks into the tube and pushes the air out",
+            "hint": "Compare carbon dioxide with air.",
+            "any": [
+              [
+                "denser|more dense|heavier|higher density",
+                "air"
+              ]
+            ],
+            "reject": [
+              [
+                "less dense|lighter|lower density"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Carbon dioxide is denser than air, so it sinks into the tube and pushes the air out.",
+        "tests": [
+          {
+            "answer": "Carbon dioxide is denser than air, so it sinks into the tube and pushes the air out.",
+            "expect": 1
+          },
+          {
+            "answer": "It is heavier than air",
+            "expect": 1
+          },
+          {
+            "answer": "It is lighter than air",
+            "expect": 0
+          },
+          {
+            "answer": "It is a gas",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-test-for-carbon-dioxide-q26",

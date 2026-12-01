@@ -284,7 +284,65 @@
         "1 mark: the current heats the wire / keeps the temperature of the wire constant",
         "1 mark: the resistance of a metal increases as its temperature increases (so temperature is a control variable)"
       ],
-      "explanation": "If the wire warms up, its resistance changes for a reason other than length, so the test is no longer fair. Short lengths carry the largest current and heat most."
+      "explanation": "If the wire warms up, its resistance changes for a reason other than length, so the test is no longer fair. Short lengths carry the largest current and heat most.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The current heats the wire / switching off keeps the temperature of the wire constant",
+            "hint": "Think about what the current does to the wire.",
+            "any": [
+              [
+                "current|wire|it",
+                "heat*|hot|warm*"
+              ],
+              [
+                "temperature",
+                "constant|same|stay*|control*|rising|increas*"
+              ]
+            ]
+          },
+          {
+            "text": "The resistance of a metal increases as its temperature increases (so temperature is a control variable)",
+            "hint": "Link temperature to resistance.",
+            "any": [
+              [
+                "resistance",
+                "increas*|higher|greater|change*|affect*|depend*|rise*|go* up",
+                "temperature|hot|heat*|warm*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "hot*|temperature|heat*|warm*",
+                  "resistance",
+                  "decreas*|lower|fall*|goes down"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The current heats the wire, so switching off keeps the temperature of the wire constant. The resistance of a metal increases as its temperature increases, so temperature must be controlled.",
+        "tests": [
+          {
+            "answer": "The current heats the wire, so switching off keeps the temperature of the wire constant. The resistance of a metal increases as its temperature increases, so temperature must be controlled.",
+            "expect": 2
+          },
+          {
+            "answer": "To stop the wire getting hot.",
+            "expect": 1
+          },
+          {
+            "answer": "To save the battery.",
+            "expect": 0
+          },
+          {
+            "answer": "The wire gets hot, and when it is hotter the resistance decreases.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "phys-rp3-q06",
@@ -397,7 +455,59 @@
         "1 mark: systematic error (or zero error)",
         "1 mark: extra resistance of the crocodile clips / contacts / leads, or the fixed clip was not at 0 cm"
       ],
-      "explanation": "Every reading is too high by the same amount, which shifts the whole line up without changing its gradient. This is typical of a systematic error, not a random one."
+      "explanation": "Every reading is too high by the same amount, which shifts the whole line up without changing its gradient. This is typical of a systematic error, not a random one.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Systematic error (or zero error)",
+            "hint": "Name the type of error.",
+            "any": [
+              [
+                "systematic|zero error"
+              ]
+            ],
+            "reject": [
+              [
+                "random"
+              ]
+            ]
+          },
+          {
+            "text": "Extra resistance of the crocodile clips / contacts / leads, or the fixed clip was not at 0 cm",
+            "hint": "Suggest what adds the same amount to every reading.",
+            "any": [
+              [
+                "resistance",
+                "clip*|contact*|lead*|connecting wire*|wires connecting"
+              ],
+              [
+                "clip*|wire|ruler",
+                "not|wasnt|isnt",
+                "0|zero|start|end"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It is a systematic error. The crocodile clips and leads have some resistance, so every reading is too high by the same amount.",
+        "tests": [
+          {
+            "answer": "It is a systematic error. The crocodile clips and leads have some resistance, so every reading is too high by the same amount.",
+            "expect": 2
+          },
+          {
+            "answer": "A systematic error.",
+            "expect": 1
+          },
+          {
+            "answer": "A random error, because the student misread the meters.",
+            "expect": 0
+          },
+          {
+            "answer": "The graph was drawn wrong.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "phys-rp3-q11",
@@ -457,7 +567,63 @@
         "1 mark: hazard: the wire gets hot (could burn) / short circuit if clips touch",
         "1 mark: precaution: switch off between readings / use a low potential difference / do not touch the wire / keep clips apart"
       ],
-      "explanation": "The precaution must match the hazard. A large current in a short length of wire can make it hot enough to burn the skin."
+      "explanation": "The precaution must match the hazard. A large current in a short length of wire can make it hot enough to burn the skin.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Hazard: the wire gets hot (could burn) / short circuit if clips touch",
+            "hint": "Name something that could cause harm.",
+            "any": [
+              [
+                "wire|it",
+                "hot|heat*"
+              ],
+              [
+                "burn*"
+              ],
+              [
+                "short circuit"
+              ]
+            ]
+          },
+          {
+            "text": "Precaution: switch off between readings / use a low potential difference / do not touch the wire / keep clips apart",
+            "hint": "Give an action that reduces the risk from the hazard you named.",
+            "any": [
+              [
+                "switch* off|turn* off"
+              ],
+              [
+                "low|small",
+                "potential difference|pd|voltage|current"
+              ],
+              [
+                "not|dont|never|avoid",
+                "touch*"
+              ],
+              [
+                "clip*",
+                "apart|separate"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The wire can get hot and burn you. Switch off the circuit between readings.",
+        "tests": [
+          {
+            "answer": "The wire can get hot and burn you. Switch off the circuit between readings.",
+            "expect": 2
+          },
+          {
+            "answer": "The wire gets hot.",
+            "expect": 1
+          },
+          {
+            "answer": "Electric shock. Be careful.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "phys-rp3-q14",
@@ -491,7 +657,73 @@
         "1 mark: the longer wire has a greater resistance",
         "1 mark: so for the same supply, less current flows (electrons collide with more ions)"
       ],
-      "explanation": "Electrons travel past more ions in a longer wire, so there are more collisions and the resistance is higher. A higher resistance in the circuit means a smaller current."
+      "explanation": "Electrons travel past more ions in a longer wire, so there are more collisions and the resistance is higher. A higher resistance in the circuit means a smaller current.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The longer wire has a greater resistance",
+            "hint": "Compare the resistance of the two wires.",
+            "any": [
+              [
+                "long*",
+                "resistance",
+                "more|greater|higher|larger|bigger|increas*"
+              ]
+            ],
+            "reject": [
+              [
+                "long*",
+                "less resistance|lower resistance|smaller resistance|resistance is lower|resistance is smaller|resistance decreases|resistance is less"
+              ]
+            ]
+          },
+          {
+            "text": "So for the same supply, less current flows (electrons collide with more ions)",
+            "hint": "Link the resistance to the current, or explain it in terms of electrons.",
+            "any": [
+              {
+                "terms": [
+                  "resistance",
+                  "less|smaller|lower|decreas*|reduc*",
+                  "current"
+                ],
+                "ordered": true
+              },
+              [
+                "collision*|collide*",
+                "ion*|atom*"
+              ],
+              [
+                "same|fixed|constant",
+                "potential difference|pd|voltage|battery|supply",
+                "current"
+              ],
+              [
+                "v divided by r"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The longer wire has a greater resistance. So with the same battery, a smaller current flows, because the electrons collide with more ions.",
+        "tests": [
+          {
+            "answer": "The longer wire has a greater resistance. So with the same battery, a smaller current flows, because the electrons collide with more ions.",
+            "expect": 2
+          },
+          {
+            "answer": "The longer wire has more resistance.",
+            "expect": 1
+          },
+          {
+            "answer": "The current gets used up along the wire.",
+            "expect": 0
+          },
+          {
+            "answer": "The longer wire has less resistance so the current is smaller.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "phys-rp3-q15",
@@ -507,7 +739,206 @@
         "Level 1 (1 to 2 marks): simple statements about changing the length and measuring something, without a workable method.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Strong answers describe exactly where the meters go, give a range and interval of lengths, use R = V ÷ I, mention keeping the temperature constant, and say what graph to plot and what it should show."
+      "explanation": "Strong answers describe exactly where the meters go, give a range and interval of lengths, use R = V ÷ I, mention keeping the temperature constant, and say what graph to plot and what it should show.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Tape the wire to a metre ruler",
+            "hint": "Say how the length of wire is measured.",
+            "any": [
+              [
+                "wire",
+                "ruler|metre rule"
+              ]
+            ]
+          },
+          {
+            "text": "Connect a battery or power supply, switch and ammeter in series with the wire using crocodile clips",
+            "hint": "Say how the ammeter is connected.",
+            "any": [
+              [
+                "ammeter",
+                "series"
+              ]
+            ],
+            "reject": [
+              [
+                "ammeter in parallel|ammeter is in parallel|ammeter connected in parallel|ammeter is connected in parallel|ammeter across|ammeter connected across|ammeter is connected across"
+              ]
+            ]
+          },
+          {
+            "text": "Connect a voltmeter in parallel across the wire between the clips",
+            "hint": "Say how the voltmeter is connected.",
+            "any": [
+              [
+                "voltmeter",
+                "parallel|across"
+              ]
+            ],
+            "reject": [
+              [
+                "voltmeter in series|voltmeter is in series|voltmeter connected in series|voltmeter is connected in series"
+              ]
+            ]
+          },
+          {
+            "text": "Change the length by moving the clip, for example in 10 cm steps from 10 cm to 100 cm",
+            "hint": "Say how the length is changed, and over what range.",
+            "any": [
+              [
+                "length*",
+                "differ*|vary|vari*|chang*|increas*|move*|steps|range|every|intervals"
+              ],
+              [
+                "clip",
+                "move*|slide*"
+              ]
+            ]
+          },
+          {
+            "text": "Switch on, read V and I for each length, then switch off",
+            "hint": "Say which readings you take for each length.",
+            "any": [
+              [
+                "read*|record*|measure*|note",
+                "potential difference|pd|voltage|voltmeter|v",
+                "current|ammeter|i"
+              ]
+            ]
+          },
+          {
+            "text": "Calculate R = V ÷ I for each length",
+            "hint": "Say how resistance is worked out.",
+            "any": [
+              {
+                "terms": [
+                  "r|resistance",
+                  "v|potential difference|pd|voltage",
+                  "divided by",
+                  "i|current"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Keep the current low / switch off between readings so the temperature stays constant",
+            "hint": "Think about stopping the wire changing temperature.",
+            "any": [
+              [
+                "switch* off|turn* off"
+              ],
+              [
+                "low|small",
+                "current|pd|potential difference|voltage"
+              ],
+              [
+                "temperature",
+                "constant|same|control*"
+              ]
+            ]
+          },
+          {
+            "text": "Control the material and diameter of the wire",
+            "hint": "Name the wire properties kept the same.",
+            "any": [
+              [
+                "same|constant|control*|fixed|identical",
+                "material|diameter|thickness|type of wire|cross*|width"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat and calculate means",
+            "hint": "Think about how to make the results more reliable.",
+            "any": [
+              [
+                "mean|average"
+              ],
+              [
+                "repeat*",
+                "three times|3 times|twice|several times|more times|at least|again"
+              ]
+            ]
+          },
+          {
+            "text": "Plot resistance against length; a straight line through the origin shows resistance is directly proportional to length",
+            "hint": "Say what graph you would plot.",
+            "any": [
+              [
+                "plot*|graph",
+                "resistance",
+                "length"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "requires": [
+              2,
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Tape the wire to a metre ruler. Connect a power supply, a switch and an ammeter in series with the wire, using crocodile clips on the wire. Connect a voltmeter in parallel across the wire between the clips. Set the length to 10 cm. Switch on, read the potential difference and the current, then switch off. Move the clip to change the length in 10 cm steps up to 100 cm. Calculate R = V ÷ I for each length. Keep the current low and switch off between readings so the temperature of the wire stays constant. Use the same material and diameter of wire throughout. Repeat the readings three times and calculate means. Plot a graph of resistance against length.",
+        "tests": [
+          {
+            "answer": "Tape the wire to a metre ruler. Connect a power supply, a switch and an ammeter in series with the wire, using crocodile clips on the wire. Connect a voltmeter in parallel across the wire between the clips. Set the length to 10 cm. Switch on, read the potential difference and the current, then switch off. Move the clip to change the length in 10 cm steps up to 100 cm. Calculate R = V ÷ I for each length. Keep the current low and switch off between readings so the temperature of the wire stays constant. Use the same material and diameter of wire throughout. Repeat the readings three times and calculate means. Plot a graph of resistance against length.",
+            "expect": 6
+          },
+          {
+            "answer": "Connect the wire to a battery and ammeter in series and put a voltmeter across the wire. Change the length of the wire. Record the voltage and current. Work out resistance = V / I.",
+            "expect": 4
+          },
+          {
+            "answer": "Change the length of the wire and record the current and voltage.",
+            "expect": 2
+          },
+          {
+            "answer": "Use a long wire and a short wire and see which is brighter.",
+            "expect": 0
+          },
+          {
+            "answer": "Put the ammeter in parallel with the wire and the voltmeter in series. Change the length of the wire. Record the voltage and current. Work out resistance = V / I.",
+            "expect": 3
+          }
+        ]
+      }
     }
   ]
 }
