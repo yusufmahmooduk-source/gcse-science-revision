@@ -505,7 +505,36 @@
       "markScheme": [
         "1 mark: from fractions of a second to billions of years"
       ],
-      "explanation": "The spread of values is enormous."
+      "explanation": "The spread of values is enormous.",
+      "rubric": {
+        "points": [
+          {
+            "text": "from fractions of a second to billions of years",
+            "hint": "Give both the shortest and the longest end of the range.",
+            "any": [
+              [
+                "second*|fraction*",
+                "billion*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "From fractions of a second to billions of years.",
+        "tests": [
+          {
+            "answer": "From fractions of a second to billions of years.",
+            "expect": 1
+          },
+          {
+            "answer": "less than a second up to billions of years",
+            "expect": 1
+          },
+          {
+            "answer": "a few days to a few years",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-different-half-lives-q15",
@@ -525,7 +554,81 @@
         "1 mark: advantage: its activity falls quickly so the hazard does not last long",
         "1 mark: disadvantage: high activity at first / must be used quickly / cannot be stored for long"
       ],
-      "explanation": "A short half-life is good for safety afterwards but means the material decays before it can be stored."
+      "explanation": "A short half-life is good for safety afterwards but means the material decays before it can be stored.",
+      "rubric": {
+        "points": [
+          {
+            "text": "advantage: its activity falls quickly so the hazard does not last long",
+            "hint": "Think about how long the hazard lasts.",
+            "any": [
+              {
+                "terms": [
+                  "decay*|activity|radioactivity|hazard*|danger*|radiation",
+                  "quick*|fast*|rapid*|soon|short time"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "safe",
+                  "quick*|soon|fast*"
+                ],
+                "ordered": true
+              },
+              [
+                "not|no|never|cannot|cant|couldnt|wouldnt|wont|doesnt|dont|unable",
+                "last* long|stay* radioactive|remain* radioactive|remain* hazardous|stay* hazardous|dangerous for long|hazardous for long|radioactive for long|dangerous for a long|radioactive for a long"
+              ]
+            ]
+          },
+          {
+            "text": "disadvantage: high activity at first / must be used quickly / cannot be stored for long",
+            "hint": "Think about activity at the start, or about storing it.",
+            "any": [
+              [
+                "high|higher|large|intense|strong",
+                "activity|dose|radiation|count rate"
+              ],
+              [
+                "used|use",
+                "quick*|soon|fast*|straight away|immediately"
+              ],
+              [
+                "not|no|never|cannot|cant|couldnt|wouldnt|wont|doesnt|dont|unable",
+                "stor*|kept|keep"
+              ],
+              [
+                "stor*",
+                "short|difficult|hard"
+              ],
+              [
+                "decay*",
+                "before",
+                "used|use|reach*|deliver*|arrive*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Advantage: its activity falls quickly, so the hazard does not last long. Disadvantage: it has a high activity at first and cannot be stored for long.",
+        "tests": [
+          {
+            "answer": "Advantage: its activity falls quickly, so the hazard does not last long. Disadvantage: it has a high activity at first and cannot be stored for long.",
+            "expect": 2
+          },
+          {
+            "answer": "It decays quickly.",
+            "expect": 1
+          },
+          {
+            "answer": "It must be used quickly before it decays.",
+            "expect": 1
+          },
+          {
+            "answer": "It is cheaper and easier to find.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-different-half-lives-q16",
@@ -544,7 +647,60 @@
         "1 mark: the activity falls very slowly / it remains radioactive for a long time",
         "1 mark: so it remains hazardous for many years (it takes many half-lives to reach a safe level)"
       ],
-      "explanation": "Long half-life waste stays radioactive for thousands of years."
+      "explanation": "Long half-life waste stays radioactive for thousands of years.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the activity falls very slowly / it remains radioactive for a long time",
+            "hint": "Say how quickly the activity falls.",
+            "any": [
+              [
+                "activity|radioactiv*|it|waste",
+                "fall*|drop*|decreas*|decay*",
+                "slow*"
+              ],
+              [
+                "remain*|stay*|keep*|still",
+                "radioactive",
+                "long|thousand*|million*|many years|centur*"
+              ]
+            ],
+            "reject": [
+              [
+                "decay* quickly|decay* fast|activity falls quickly|activity drops quickly"
+              ]
+            ]
+          },
+          {
+            "text": "so it remains hazardous for many years (it takes many half-lives to reach a safe level)",
+            "hint": "Say how long it stays a danger, or how many half-lives are needed.",
+            "any": [
+              [
+                "hazard*|danger*|harm*|unsafe|safe level|safe|risk*|ionis*|cancer*",
+                "many|long|thousand*|year*|centur*|generation*"
+              ],
+              [
+                "many half-lives|many half lives|several half-lives|lot of half-lives"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The activity of the waste falls very slowly, so it remains radioactive for a long time. This means it stays hazardous for thousands of years, because it takes many half-lives to fall to a safe level.",
+        "tests": [
+          {
+            "answer": "The activity of the waste falls very slowly, so it remains radioactive for a long time. This means it stays hazardous for thousands of years, because it takes many half-lives to fall to a safe level.",
+            "expect": 2
+          },
+          {
+            "answer": "It stays radioactive for a long time.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is very hot and might explode.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-different-half-lives-q17",
@@ -562,7 +718,50 @@
         "1 mark: each nucleus of the short half-life isotope has a greater chance of decaying in a given time",
         "1 mark: so there are more decays per second (higher activity)"
       ],
-      "explanation": "Activity is decays per second, and short half-life nuclei decay more readily."
+      "explanation": "Activity is decays per second, and short half-life nuclei decay more readily.",
+      "rubric": {
+        "points": [
+          {
+            "text": "each nucleus of the short half-life isotope has a greater chance of decaying in a given time",
+            "hint": "Think about the probability of each nucleus decaying.",
+            "any": [
+              [
+                "greater|higher|more|bigger|larger",
+                "chance|probability|likel*"
+              ],
+              [
+                "decay*",
+                "faster|quicker|more quickly|more readily|more easily|sooner"
+              ]
+            ]
+          },
+          {
+            "text": "so there are more decays per second (higher activity)",
+            "hint": "Link the decays to the activity.",
+            "any": [
+              [
+                "more decays|more nuclei decay|more emissions|more atoms decay|more radiation emitted|more particles emitted|more nuclei will decay|more of the nuclei decay",
+                "second|time|minute"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Each nucleus of the short half-life isotope has a greater chance of decaying in a given time. So there are more decays per second, which means a higher activity.",
+        "tests": [
+          {
+            "answer": "Each nucleus of the short half-life isotope has a greater chance of decaying in a given time. So there are more decays per second, which means a higher activity.",
+            "expect": 2
+          },
+          {
+            "answer": "The nuclei are more likely to decay.",
+            "expect": 1
+          },
+          {
+            "answer": "It has more nuclei so it is more radioactive.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-different-half-lives-q18",
@@ -579,7 +778,41 @@
       "markScheme": [
         "1 mark: so the patient is not exposed to radiation for long / lower dose"
       ],
-      "explanation": "The tracer only needs to be active during the test."
+      "explanation": "The tracer only needs to be active during the test.",
+      "rubric": {
+        "points": [
+          {
+            "text": "so the patient is not exposed to radiation for long / lower dose",
+            "hint": "Think about the patient's exposure.",
+            "any": [
+              [
+                "less|lower|reduc*|minimi*|small*",
+                "dose|expos*|radiation|harm*|damag*|risk*"
+              ],
+              [
+                "not|no|never|cannot|cant|couldnt|wouldnt|wont|doesnt|dont|unable",
+                "expos*|stay*|remain*|last*|irradiat*",
+                "long|radioactive|in the body|inside"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "So the patient is not exposed to radiation for long, which gives a lower dose.",
+        "tests": [
+          {
+            "answer": "So the patient is not exposed to radiation for long.",
+            "expect": 1
+          },
+          {
+            "answer": "The patient gets a lower dose.",
+            "expect": 1
+          },
+          {
+            "answer": "So the doctor can see it better.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-different-half-lives-q19",
@@ -615,6 +848,61 @@
             "30 years"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "iodine-131 has a high activity at first so is a major short-term hazard",
+            "hint": "Describe the hazard from iodine-131 soon after the accident.",
+            "any": [
+              [
+                "iodine|131",
+                "high|higher|greater|more|intense",
+                "activity|count rate"
+              ],
+              [
+                "iodine|131",
+                "short-term|short term|immediate|at first|initially|soon after"
+              ]
+            ]
+          },
+          {
+            "text": "iodine-131 decays to a very low level within a few months (many half-lives)",
+            "hint": "Say what happens to iodine-131 over the following months.",
+            "any": [
+              [
+                "iodine|131",
+                "decay*|gone|low|safe|fall*|drop*",
+                "month*|week*|quick*|soon|few|rapid*"
+              ]
+            ]
+          },
+          {
+            "text": "caesium-137 remains radioactive for decades, so it is the main long-term hazard",
+            "hint": "Describe the hazard from caesium-137 over the years.",
+            "any": [
+              [
+                "caesium|cesium|137",
+                "remain*|stay*|long-term|long term|last*|persist*|decade*|many years|longer"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Iodine-131 has a high activity at first, so it is the major short-term hazard. Because its half-life is only 8 days, iodine-131 decays to a very low level within a few months. Caesium-137 remains radioactive for decades, so it is the main long-term hazard.",
+        "tests": [
+          {
+            "answer": "Iodine-131 has a high activity at first, so it is the major short-term hazard. Because its half-life is only 8 days, iodine-131 decays to a very low level within a few months. Caesium-137 remains radioactive for decades, so it is the main long-term hazard.",
+            "expect": 3
+          },
+          {
+            "answer": "Caesium stays radioactive for much longer.",
+            "expect": 1
+          },
+          {
+            "answer": "Iodine-131 is more dangerous because it has a smaller number.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -633,7 +921,57 @@
         "1 mark: long half-life gives lower activity so less intense radiation at any time / short half-life gives more intense short-term hazard",
         "1 mark: so it depends on the timescale (and type of radiation); long half-life is more of a long-term hazard"
       ],
-      "explanation": "An evaluation should consider both sides and reach a judgement."
+      "explanation": "An evaluation should consider both sides and reach a judgement.",
+      "rubric": {
+        "points": [
+          {
+            "text": "long half-life gives lower activity so less intense radiation at any time / short half-life gives more intense short-term hazard",
+            "hint": "Compare the activity of long and short half-life materials.",
+            "any": [
+              [
+                "long",
+                "lower|low|less|smaller",
+                "activity|intense|count rate|radiation|emission*"
+              ],
+              [
+                "short",
+                "high|higher|more|greater|intense",
+                "activity|hazard*|danger*"
+              ]
+            ]
+          },
+          {
+            "text": "so it depends on the timescale (and type of radiation); long half-life is more of a long-term hazard",
+            "hint": "Say what the danger depends on.",
+            "any": [
+              [
+                "depend*",
+                "time|timescale|time scale|type|alpha|beta|gamma|how long|exposure"
+              ],
+              [
+                "long half*",
+                "long-term|long term|longer time|for a long time|longer",
+                "hazard*|danger*|radioactive"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The statement is not fully correct. A material with a long half-life has a lower activity, so its radiation is less intense at any time, while a short half-life material gives a more intense short-term hazard. So it depends on the timescale and the type of radiation: a long half-life material is more of a long-term hazard.",
+        "tests": [
+          {
+            "answer": "The statement is not fully correct. A material with a long half-life has a lower activity, so its radiation is less intense at any time, while a short half-life material gives a more intense short-term hazard. So it depends on the timescale and the type of radiation: a long half-life material is more of a long-term hazard.",
+            "expect": 2
+          },
+          {
+            "answer": "Short half-life materials have a higher activity.",
+            "expect": 1
+          },
+          {
+            "answer": "I agree because they stay radioactive longer.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-different-half-lives-q21",
@@ -689,7 +1027,40 @@
       "markScheme": [
         "1 mark: e.g. uranium-238, plutonium-239, carbon-14"
       ],
-      "explanation": "These isotopes remain radioactive for very long times, which matters for waste storage."
+      "explanation": "These isotopes remain radioactive for very long times, which matters for waste storage.",
+      "rubric": {
+        "points": [
+          {
+            "text": "e.g. uranium-238, plutonium-239, carbon-14",
+            "hint": "Think about isotopes used in nuclear fuel or in dating.",
+            "any": [
+              [
+                "uranium|plutonium|carbon-14|carbon 14|c-14|c14|14c|¹⁴c|thorium|potassium-40|potassium 40"
+              ]
+            ],
+            "reject": [
+              [
+                "iodine|technetium|cobalt|caesium|cesium|radon"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Uranium-238",
+        "tests": [
+          {
+            "answer": "uranium-238",
+            "expect": 1
+          },
+          {
+            "answer": "carbon-14",
+            "expect": 1
+          },
+          {
+            "answer": "iodine-131",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-different-half-lives-q24",
@@ -723,7 +1094,125 @@
         "Level 1 (1 to 2 marks): simple statements about half-life and hazard.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Contrast intensity (activity) with duration for short and long half-lives."
+      "explanation": "Contrast intensity (activity) with duration for short and long half-lives.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Half-lives vary from fractions of a second to billions of years",
+            "hint": "Give the range of half-lives.",
+            "any": [
+              [
+                "second*|fraction*",
+                "billion*"
+              ]
+            ]
+          },
+          {
+            "text": "Short half-life gives high activity at first",
+            "hint": "Describe the activity of a short half-life isotope.",
+            "any": [
+              [
+                "short",
+                "high|higher|more|greater|intense",
+                "activity|count rate|radiation|dose"
+              ]
+            ]
+          },
+          {
+            "text": "But activity falls quickly so hazard is short-lived",
+            "hint": "Say how long the hazard from a short half-life isotope lasts.",
+            "any": [
+              [
+                "short",
+                "quick*|fast*|rapid*|soon|short-lived|short time"
+              ]
+            ]
+          },
+          {
+            "text": "Long half-life gives lower activity",
+            "hint": "Describe the activity of a long half-life isotope.",
+            "any": [
+              [
+                "long",
+                "low|lower|less|smaller",
+                "activity|count rate|radiation|intense"
+              ]
+            ]
+          },
+          {
+            "text": "But stays radioactive for a long time",
+            "hint": "Say how long a long half-life isotope stays radioactive.",
+            "any": [
+              [
+                "long|it",
+                "remain*|stay*|keep*|last*|persist*",
+                "radioactive|hazard*|danger*|long time|years"
+              ]
+            ]
+          },
+          {
+            "text": "Long-term hazard for contamination and waste",
+            "hint": "Give an example where a long half-life is a problem.",
+            "any": [
+              [
+                "waste|contaminat*|stor*",
+                "long|thousand*|year*|centur*"
+              ]
+            ]
+          },
+          {
+            "text": "Hazard also depends on type of radiation",
+            "hint": "Say what else affects the hazard.",
+            "any": [
+              [
+                "type|alpha|beta|gamma",
+                "radiation|depend*|ionis*|penetrat*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Half-lives vary from fractions of a second to billions of years. An isotope with a short half-life has a high activity at first, so it gives a large dose quickly. However, its activity falls quickly, so the hazard is short-lived. An isotope with a long half-life has a lower activity at any time, but it remains radioactive for a very long time. This means it is a long-term hazard, for example as contamination or radioactive waste that must be stored for thousands of years. The hazard also depends on the type of radiation emitted, because alpha, beta and gamma differ in how ionising and penetrating they are.",
+        "tests": [
+          {
+            "answer": "Half-lives vary from fractions of a second to billions of years. An isotope with a short half-life has a high activity at first, so it gives a large dose quickly. However, its activity falls quickly, so the hazard is short-lived. An isotope with a long half-life has a lower activity at any time, but it remains radioactive for a very long time. This means it is a long-term hazard, for example as contamination or radioactive waste that must be stored for thousands of years. The hazard also depends on the type of radiation emitted, because alpha, beta and gamma differ in how ionising and penetrating they are.",
+            "expect": 4
+          },
+          {
+            "answer": "Short half-life isotopes have a high activity. Long half-life isotopes have a low activity.",
+            "expect": 2
+          },
+          {
+            "answer": "A longer half-life is always more dangerous.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-different-half-lives-q26",
@@ -767,6 +1256,165 @@
             "gamma",
             "30 years"
           ]
+        ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Radiation must pass through soil and pipe to reach the detector above ground, so gamma needed",
+            "hint": "Think about what the radiation has to pass through.",
+            "any": [
+              [
+                "gamma",
+                "soil|ground|pipe|penetrat*|pass* through|reach*|detect*"
+              ]
+            ]
+          },
+          {
+            "text": "Alpha (B) would be absorbed by water and pipe",
+            "hint": "Evaluate isotope B.",
+            "any": [
+              [
+                "alpha|b",
+                "absorb*|stopped|blocked"
+              ],
+              [
+                "alpha",
+                "not|no|never|cannot|cant|couldnt|wouldnt|wont|doesnt|dont|unable",
+                "penetrat*|reach*|pass*|get through|detect*|go through"
+              ]
+            ]
+          },
+          {
+            "text": "Beta (A) absorbed by soil/pipe",
+            "hint": "Evaluate isotope A.",
+            "any": [
+              [
+                "beta|isotope a",
+                "absorb*|stopped|blocked"
+              ],
+              [
+                "beta",
+                "not|no|never|cannot|cant|couldnt|wouldnt|wont|doesnt|dont|unable",
+                "penetrat*|reach*|pass*|get through|detect*|go through"
+              ]
+            ]
+          },
+          {
+            "text": "D has a very long half-life so it would contaminate the water supply for decades",
+            "hint": "Evaluate isotope D.",
+            "any": [
+              [
+                "d",
+                "too long|contaminat*|decade*|remain*|stay*|persist*|long time"
+              ],
+              [
+                "30 years",
+                "contaminat*|decade*|remain*|stay*|persist*|too long"
+              ]
+            ]
+          },
+          {
+            "text": "C has a short half-life: long enough to carry out the test (hours)",
+            "hint": "Is C's half-life long enough for the test?",
+            "any": [
+              [
+                "c|6 hours",
+                "long enough|enough time"
+              ],
+              [
+                "c",
+                "short",
+                "test|experiment|detect*|measure*"
+              ]
+            ]
+          },
+          {
+            "text": "But C decays to a low level within a few days",
+            "hint": "What happens to C after the test?",
+            "any": [
+              [
+                "c",
+                "decay*|fall*|drop*",
+                "quick*|soon|day*|low|safe"
+              ]
+            ]
+          },
+          {
+            "text": "So C is best",
+            "hint": "Make a final choice.",
+            "any": [
+              [
+                "c",
+                "best|most suitable|suitable|choose|chosen|ideal|should be used"
+              ]
+            ]
+          },
+          {
+            "text": "Precautions still needed",
+            "hint": "Mention safety.",
+            "any": [
+              [
+                "precaution*|safety|careful|monitor*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              4,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The radiation must pass through the soil and the pipe to reach the detector above ground, so a gamma emitter is needed. Alpha from isotope B would be absorbed by the water and the pipe, so it could not be detected. Beta from isotope A would be absorbed by the soil and the pipe. Isotope D emits gamma, but its half-life of 30 years is too long, so it would contaminate the water supply for decades. Isotope C emits gamma and its half-life of 6 hours is long enough to carry out the test. C would then decay to a low level within a few days. Therefore C is the most suitable isotope, although safety precautions are still needed.",
+        "tests": [
+          {
+            "answer": "The radiation must pass through the soil and the pipe to reach the detector above ground, so a gamma emitter is needed. Alpha from isotope B would be absorbed by the water and the pipe, so it could not be detected. Beta from isotope A would be absorbed by the soil and the pipe. Isotope D emits gamma, but its half-life of 30 years is too long, so it would contaminate the water supply for decades. Isotope C emits gamma and its half-life of 6 hours is long enough to carry out the test. C would then decay to a low level within a few days. Therefore C is the most suitable isotope, although safety precautions are still needed.",
+            "expect": 6
+          },
+          {
+            "answer": "C is the best because gamma can pass through the soil. B would be absorbed.",
+            "expect": 3
+          },
+          {
+            "answer": "D is the best because it lasts the longest.",
+            "expect": 0
+          }
         ]
       }
     }

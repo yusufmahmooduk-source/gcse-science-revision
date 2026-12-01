@@ -544,7 +544,55 @@
         "1 mark: an alternating / oscillating current is supplied to the aerial",
         "1 mark: electrons oscillate in the aerial, producing radio waves of the same frequency"
       ],
-      "explanation": "Radio waves are produced by oscillations in electrical circuits."
+      "explanation": "Radio waves are produced by oscillations in electrical circuits.",
+      "rubric": {
+        "points": [
+          {
+            "text": "An alternating / oscillating current is supplied to the aerial",
+            "hint": "Say what kind of current is in the transmitter.",
+            "any": [
+              [
+                "alternating|oscillat*|ac|changing direction|vibrat*",
+                "current|voltage|pd|potential difference"
+              ]
+            ],
+            "reject": [
+              [
+                "direct current|dc"
+              ]
+            ]
+          },
+          {
+            "text": "Electrons oscillate in the aerial, producing radio waves of the same frequency",
+            "hint": "Say what the electrons do, and how the frequency of the waves compares.",
+            "any": [
+              [
+                "electron*|charge*",
+                "oscillat*|vibrat*|move* back and forth|move* backwards and forwards|move* up and down"
+              ],
+              [
+                "same frequency|equal frequency|frequency",
+                "same|equal|match*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "An alternating current is supplied to the aerial, which makes electrons oscillate in the aerial. This produces radio waves with the same frequency as the current.",
+        "tests": [
+          {
+            "answer": "An alternating current flows in the aerial.",
+            "expect": 1
+          },
+          {
+            "answer": "A direct current in the aerial.",
+            "expect": 0
+          },
+          {
+            "answer": "It sends out a signal.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-properties-of-em-waves-2-q18",
@@ -565,7 +613,65 @@
         "1 mark: an alternating current is induced / electrons in the aerial oscillate",
         "1 mark: with the same frequency as the radio wave"
       ],
-      "explanation": "Radio waves can induce oscillations in an electrical circuit."
+      "explanation": "Radio waves can induce oscillations in an electrical circuit.",
+      "rubric": {
+        "points": [
+          {
+            "text": "An alternating current is induced / electrons in the aerial oscillate",
+            "hint": "Say what happens to the electrons or current in the aerial.",
+            "any": [
+              [
+                "alternating|oscillat*|ac|changing direction|vibrat*",
+                "current|voltage|pd|potential difference"
+              ],
+              [
+                "electron*|charge*",
+                "oscillat*|vibrat*|move* back and forth|move* backwards and forwards|move* up and down"
+              ],
+              [
+                "induc*",
+                "current|voltage|pd"
+              ]
+            ],
+            "reject": [
+              [
+                "direct current|dc"
+              ]
+            ]
+          },
+          {
+            "text": "With the same frequency as the radio wave",
+            "hint": "Compare the frequency with the radio wave.",
+            "any": [
+              [
+                "frequency",
+                "same|equal|match*"
+              ]
+            ],
+            "reject": [
+              [
+                "frequency",
+                "different|higher|lower"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The radio waves make electrons in the receiving aerial oscillate, inducing an alternating current with the same frequency as the radio wave.",
+        "tests": [
+          {
+            "answer": "An alternating current is induced.",
+            "expect": 1
+          },
+          {
+            "answer": "The radio waves are reflected.",
+            "expect": 0
+          },
+          {
+            "answer": "It gets a signal.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-properties-of-em-waves-2-q19",
@@ -582,7 +688,49 @@
         "1 mark: X-rays",
         "1 mark: gamma rays"
       ],
-      "explanation": "X-rays and gamma rays are ionising. (High-frequency UV is also ionising, but the spec names X-rays and gamma rays.)"
+      "explanation": "X-rays and gamma rays are ionising. (High-frequency UV is also ionising, but the spec names X-rays and gamma rays.)",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "X-rays",
+            "hint": "Name an ionising EM wave used in medical imaging.",
+            "any": [
+              [
+                "x-ray*|x ray*|xray*|x-radiation"
+              ]
+            ]
+          },
+          {
+            "text": "Gamma rays",
+            "hint": "Name the most ionising EM wave.",
+            "any": [
+              [
+                "gamma|γ"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "X-rays and gamma rays.",
+        "tests": [
+          {
+            "answer": "X-rays and gamma rays",
+            "expect": 2
+          },
+          {
+            "answer": "Gamma",
+            "expect": 1
+          },
+          {
+            "answer": "Microwaves and radio waves",
+            "expect": 0
+          },
+          {
+            "answer": "Microwaves, X-rays, gamma",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p6-properties-of-em-waves-2-q20",
@@ -599,7 +747,53 @@
         "1 mark: the type of radiation",
         "1 mark: the size of the dose"
       ],
-      "explanation": "The spec states that effects depend on the type of radiation and the size of the dose."
+      "explanation": "The spec states that effects depend on the type of radiation and the size of the dose.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "The type of radiation",
+            "hint": "Think about which radiation it is.",
+            "any": [
+              [
+                "type|kind|sort|which",
+                "radiation|ray*|wave*"
+              ],
+              [
+                "type of radiation|kind of radiation"
+              ]
+            ]
+          },
+          {
+            "text": "The size of the dose",
+            "hint": "Think about how much radiation is received.",
+            "any": [
+              [
+                "size|amount|how much|how large|how big|magnitude|level",
+                "dose|radiation|exposure"
+              ],
+              [
+                "dose"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The type of radiation, and the size of the dose.",
+        "tests": [
+          {
+            "answer": "Type of radiation, size of dose",
+            "expect": 2
+          },
+          {
+            "answer": "The dose",
+            "expect": 1
+          },
+          {
+            "answer": "Age, weight",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-properties-of-em-waves-2-q21",
@@ -618,7 +812,54 @@
         "1 mark: sunlight contains ultraviolet radiation",
         "1 mark: which can cause premature skin ageing / increase the risk of skin cancer; sunscreen absorbs or reflects UV"
       ],
-      "explanation": "Sunscreen reduces the UV reaching the skin and so reduces the risk."
+      "explanation": "Sunscreen reduces the UV reaching the skin and so reduces the risk.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Sunlight contains ultraviolet radiation",
+            "hint": "Name the harmful radiation in sunlight.",
+            "any": [
+              [
+                "ultraviolet|ultra violet|uv"
+              ]
+            ],
+            "reject": [
+              [
+                "infrared",
+                "cancer"
+              ]
+            ]
+          },
+          {
+            "text": "Which can cause premature skin ageing / increase the risk of skin cancer; sunscreen absorbs or reflects UV",
+            "hint": "Say what harm it does, or what sunscreen does to it.",
+            "any": [
+              [
+                "skin cancer|cancer|premature*|ageing|aging|wrinkle*|sunburn|mutation*|dna"
+              ],
+              [
+                "sunscreen|cream|it",
+                "absorb*|reflect*|block*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Sunlight contains ultraviolet radiation, which can cause premature ageing of the skin and increase the risk of skin cancer. Sunscreen absorbs or reflects UV, so less reaches the skin.",
+        "tests": [
+          {
+            "answer": "Sunlight contains UV radiation.",
+            "expect": 1
+          },
+          {
+            "answer": "To stop you getting hot.",
+            "expect": 0
+          },
+          {
+            "answer": "UV can cause skin cancer, so sunscreen absorbs the UV.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "p6-properties-of-em-waves-2-q22",
@@ -654,7 +895,74 @@
         "1 mark: so the CT scan has a much greater risk of harm / cancer",
         "1 mark: used when the benefit (diagnosing a serious condition) outweighs the risk"
       ],
-      "explanation": "Drawing conclusions from data means calculating a comparison and weighing benefit against risk."
+      "explanation": "Drawing conclusions from data means calculating a comparison and weighing benefit against risk.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The CT dose is 2000 times larger (10 ÷ 0.005)",
+            "hint": "Use the numbers to say how many times bigger one dose is.",
+            "any": [
+              [
+                "2000|2 000|2,000|two thousand"
+              ]
+            ],
+            "reject": [
+              [
+                "200 times|20000|20 000"
+              ]
+            ]
+          },
+          {
+            "text": "So the CT scan has a much greater risk of harm / cancer",
+            "hint": "Say which procedure is riskier.",
+            "any": [
+              [
+                "ct|scan",
+                "greater|higher|more|bigger|larger|riskier",
+                "risk*|danger*|harm*|cancer"
+              ],
+              [
+                "ct|scan",
+                "riskier|more dangerous|more harmful"
+              ]
+            ],
+            "reject": [
+              [
+                "dental x-ray has a greater risk|dental x-ray has a higher risk|dental x-ray is riskier|dental x-ray is more dangerous|dental x-ray has more risk|dental x-ray is more harmful"
+              ]
+            ]
+          },
+          {
+            "text": "Used when the benefit (diagnosing a serious condition) outweighs the risk",
+            "hint": "Explain why doctors still choose it.",
+            "any": [
+              [
+                "benefit*|useful",
+                "outweigh*|greater than|more than|worth"
+              ],
+              [
+                "diagnos*|detect*|find*|identify*|see*",
+                "serious|illness|disease|condition|tumour*|cancer|injur*|problem*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The CT scan dose is 2000 times larger than the dental X-ray dose (10 ÷ 0.005 = 2000), so the CT scan has a much greater risk of harm, such as cancer. Doctors still use CT scans when the benefit of diagnosing a serious condition outweighs the risk.",
+        "tests": [
+          {
+            "answer": "The CT scan has a much higher risk because its dose is bigger.",
+            "expect": 1
+          },
+          {
+            "answer": "The CT scan dose is 2000 times bigger so the risk is greater.",
+            "expect": 2
+          },
+          {
+            "answer": "X-rays are dangerous.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-properties-of-em-waves-2-q23",
@@ -670,7 +978,44 @@
       "markScheme": [
         "1 mark: electromagnetic waves / radiation (over a wide frequency range)"
       ],
-      "explanation": "Changes in atoms and nuclei generate or absorb EM waves; nuclear changes produce gamma rays."
+      "explanation": "Changes in atoms and nuclei generate or absorb EM waves; nuclear changes produce gamma rays.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Electromagnetic waves / radiation (over a wide frequency range)",
+            "hint": "Name the type of wave.",
+            "any": [
+              [
+                "electromagnetic|em|e-m"
+              ]
+            ],
+            "reject": [
+              [
+                "sound"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Electromagnetic waves (electromagnetic radiation).",
+        "tests": [
+          {
+            "answer": "Electromagnetic waves",
+            "expect": 1
+          },
+          {
+            "answer": "EM radiation",
+            "expect": 1
+          },
+          {
+            "answer": "Sound waves",
+            "expect": 0
+          },
+          {
+            "answer": "Energy",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-properties-of-em-waves-2-q24",
@@ -693,7 +1038,129 @@
         "Level 2 (3 to 4 marks): links oscillating current, radio waves and induced AC with the same frequency.",
         "Level 1 (1 to 2 marks): simple statements about transmitters or receivers."
       ],
-      "explanation": "Production and absorption of radio waves are reverse processes; the frequency is the same throughout."
+      "explanation": "Production and absorption of radio waves are reverse processes; the frequency is the same throughout.",
+      "rubric": {
+        "points": [
+          {
+            "text": "An alternating current in the transmitter circuit makes electrons oscillate in the transmitter aerial",
+            "hint": "Describe the current in the transmitter.",
+            "any": [
+              [
+                "alternating|oscillat*|ac|changing direction|vibrat*",
+                "current|voltage|pd"
+              ],
+              [
+                "electron*|charge*",
+                "oscillat*|vibrat*|move* back and forth|move* backwards and forwards|move* up and down",
+                "transmit*"
+              ]
+            ]
+          },
+          {
+            "text": "This produces radio waves of the same frequency",
+            "hint": "Say what the oscillations produce.",
+            "any": [
+              [
+                "produc*|creat*|generat*|emit*|make*|give* out",
+                "radio wave*|em wave*|electromagnetic wave*|waves"
+              ]
+            ]
+          },
+          {
+            "text": "Radio waves travel at 3 × 10⁸ m/s to the receiver",
+            "hint": "Say how the waves get to the receiver.",
+            "any": [
+              [
+                "travel*|move*|go|goes|sent|send*|pass*",
+                "receiv*|speed of light|3 times 10|300 000 000|300,000,000|3 x 10"
+              ]
+            ]
+          },
+          {
+            "text": "The receiving aerial absorbs the radio waves",
+            "hint": "Say what happens to the waves at the receiver.",
+            "any": [
+              [
+                "absorb*"
+              ]
+            ]
+          },
+          {
+            "text": "Electrons in the receiving aerial oscillate, inducing an alternating current",
+            "hint": "Describe what happens in the receiving aerial.",
+            "any": [
+              [
+                "induc*",
+                "current|voltage|pd"
+              ],
+              [
+                "receiv*",
+                "electron*|charge*",
+                "oscillat*|vibrat*|move* back and forth|move* backwards and forwards|move* up and down"
+              ],
+              [
+                "receiv*",
+                "alternating|oscillat*|ac|changing direction|vibrat*",
+                "current"
+              ]
+            ]
+          },
+          {
+            "text": "The induced current has the same frequency as the radio wave",
+            "hint": "Compare the frequencies.",
+            "any": [
+              [
+                "frequency",
+                "same|equal|match*"
+              ]
+            ],
+            "reject": [
+              [
+                "frequency",
+                "different|higher|lower"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "An alternating current in the transmitter circuit makes electrons oscillate in the transmitter aerial. This produces radio waves with the same frequency. The radio waves travel at 3 × 10⁸ m/s to the receiver. The receiving aerial absorbs the radio waves, so electrons in the receiving aerial oscillate, inducing an alternating current. The induced current has the same frequency as the radio wave.",
+        "tests": [
+          {
+            "answer": "The transmitter sends radio waves to the receiver.",
+            "expect": 1
+          },
+          {
+            "answer": "An alternating current in the transmitter produces radio waves. The receiving aerial absorbs them, so an alternating current is induced with the same frequency.",
+            "expect": 4
+          },
+          {
+            "answer": "Sound goes along the wire.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-properties-of-em-waves-2-q25",
@@ -742,7 +1209,167 @@
         "Level 2 (3 to 4 marks): describes hazards and refers to dose and risk with limited use of data.",
         "Level 1 (1 to 2 marks): simple statements that radiation is harmful."
       ],
-      "explanation": "A full answer links each radiation to its effect and explains dose as a measure of risk."
+      "explanation": "A full answer links each radiation to its effect and explains dose as a measure of risk.",
+      "rubric": {
+        "points": [
+          {
+            "text": "UV, X-rays and gamma are high-frequency EM waves that transfer a lot of energy",
+            "hint": "Say what these three waves have in common.",
+            "any": [
+              [
+                "high frequency|high-frequency|higher frequency|short wavelength|lot of energy|high energy|more energy|most energy"
+              ]
+            ]
+          },
+          {
+            "text": "UV causes premature ageing of skin and increases risk of skin cancer",
+            "hint": "Describe the hazards of UV.",
+            "any": [
+              [
+                "ultraviolet|uv",
+                "skin cancer|cancer|ageing|aging|premature|sunburn|eye*|wrinkle*|blind*"
+              ]
+            ]
+          },
+          {
+            "text": "X-rays and gamma rays are ionising radiation",
+            "hint": "Name the property of X-rays and gamma rays that makes them dangerous.",
+            "any": [
+              [
+                "x-ray*|x ray*|xray*|gamma",
+                "ionis*|ioniz*"
+              ]
+            ]
+          },
+          {
+            "text": "Ionisation can damage DNA, causing mutation of genes, which can lead to cancer",
+            "hint": "Explain what ionising radiation does inside cells.",
+            "any": [
+              [
+                "dna|gene*|cell*",
+                "mutat*|damag*|kill*"
+              ],
+              [
+                "mutat*",
+                "cancer"
+              ]
+            ]
+          },
+          {
+            "text": "Harm depends on the type of radiation and the size of the dose",
+            "hint": "Say what the harm depends on.",
+            "any": [
+              [
+                "depend*|affect*|determin*",
+                "type|dose|amount|size"
+              ]
+            ]
+          },
+          {
+            "text": "Radiation dose (in sieverts) is a measure of the risk of harm",
+            "hint": "Say what a dose number tells you.",
+            "any": [
+              [
+                "dose",
+                "measure*|indicat*|tells|shows|related|linked",
+                "risk|harm|danger"
+              ],
+              [
+                "sievert*|sv"
+              ]
+            ]
+          },
+          {
+            "text": "Compare doses, e.g. CT scan about 10 mSv versus chest X-ray about 0.02 mSv",
+            "hint": "Use numbers from the table.",
+            "any": [
+              [
+                "10|0.02|0.005|2.7|500|2000|2 000|2,000"
+              ]
+            ]
+          },
+          {
+            "text": "Larger dose means greater risk; risk must be weighed against the medical benefit",
+            "hint": "Say how doctors decide whether to use a procedure.",
+            "any": [
+              [
+                "benefit*",
+                "risk*|outweigh*|weigh*|greater|worth"
+              ],
+              {
+                "terms": [
+                  "larger|bigger|higher|greater|more",
+                  "dose",
+                  "greater|higher|more|bigger",
+                  "risk|harm|danger"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Limit number of scans; protect staff (lead screens, distance, dosimeters)",
+            "hint": "Give a way the risk is reduced.",
+            "any": [
+              [
+                "lead|shield*|screen*|dosimeter*|badge*|distance|limit*|minimi*|few*|leave the room"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              8
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3,
+              8
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Ultraviolet, X-rays and gamma rays are high-frequency electromagnetic waves that transfer a lot of energy. UV can cause premature ageing of the skin and increases the risk of skin cancer. X-rays and gamma rays are ionising radiation. Ionisation can damage DNA, causing mutation of genes, which can lead to cancer. The harm depends on the type of radiation and the size of the dose. The radiation dose, in sieverts, is a measure of the risk of harm, so doctors can compare doses: a CT scan gives about 10 mSv but a chest X-ray gives only about 0.02 mSv, which is 500 times less. A larger dose means a greater risk, so the risk must be weighed against the medical benefit. The number of scans is limited, and staff are protected by lead screens and wear dosimeters.",
+        "tests": [
+          {
+            "answer": "Radiation is harmful and can give you cancer.",
+            "expect": 0
+          },
+          {
+            "answer": "UV can cause skin cancer. X-rays and gamma rays are ionising so they can damage DNA. A CT scan has a dose of 10 mSv, which is a bigger risk.",
+            "expect": 4
+          },
+          {
+            "answer": "X-rays are bad for you.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p6-properties-of-em-waves-2-q26",
@@ -780,7 +1407,56 @@
         "1 mark: the radiographer would be exposed many times, so their total dose (and risk) would build up",
         "1 mark: lead absorbs X-rays, reducing their dose and risk of cancer / gene mutation"
       ],
-      "explanation": "Patients have occasional scans, but staff would receive repeated doses without shielding."
+      "explanation": "Patients have occasional scans, but staff would receive repeated doses without shielding.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The radiographer would be exposed many times, so their total dose (and risk) would build up",
+            "hint": "Think about how often the radiographer is exposed.",
+            "any": [
+              [
+                "dose|exposure|radiation|risk",
+                "build* up|add* up|accumulat*|increas*|large|total|cumulative|over time"
+              ],
+              [
+                "many|lots of|every day|repeated*|each day|daily|several",
+                "time*|exposure*|dose*|x-ray*|image*"
+              ]
+            ]
+          },
+          {
+            "text": "Lead absorbs X-rays, reducing their dose and risk of cancer / gene mutation",
+            "hint": "Say what the lead does to the X-rays.",
+            "any": [
+              [
+                "lead|screen|it",
+                "absorb*|block*|stop*"
+              ]
+            ],
+            "reject": [
+              [
+                "lead|screen",
+                "reflect*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Radiographers take many X-ray images every day, so they would be exposed many times and their total dose, and so their risk, would build up. The lead screen absorbs X-rays, which reduces their dose and their risk of cancer from gene mutation.",
+        "tests": [
+          {
+            "answer": "The lead absorbs the X-rays.",
+            "expect": 1
+          },
+          {
+            "answer": "The lead reflects X-rays.",
+            "expect": 0
+          },
+          {
+            "answer": "To be safe.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }
