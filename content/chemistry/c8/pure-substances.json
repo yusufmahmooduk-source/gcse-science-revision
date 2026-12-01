@@ -397,7 +397,49 @@
       "markScheme": [
         "1 mark: a single element or a single compound, not mixed with any other substance"
       ],
-      "explanation": "This is the definition in the AQA specification. Answers like 'nothing added' are the everyday meaning and do not score."
+      "explanation": "This is the definition in the AQA specification. Answers like 'nothing added' are the everyday meaning and do not score.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A single element or a single compound, not mixed with any other substance",
+            "hint": "What does a pure substance contain?",
+            "any": [
+              [
+                "element",
+                "compound",
+                "single|one|only|just"
+              ],
+              [
+                "only one substance|single substance|one substance|just one substance|one type of substance|only one type of substance|one kind of substance"
+              ]
+            ],
+            "reject": [
+              [
+                "nothing added|nothing has been added|natural state|no additives"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A pure substance is a single element or a single compound, not mixed with any other substance.",
+        "tests": [
+          {
+            "answer": "A pure substance is a single element or a single compound, not mixed with any other substance.",
+            "expect": 1
+          },
+          {
+            "answer": "Only one substance",
+            "expect": 1
+          },
+          {
+            "answer": "Something with nothing added to it",
+            "expect": 0
+          },
+          {
+            "answer": "A substance containing only one element",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-pure-substances-q12",
@@ -414,7 +456,84 @@
         "1 mark: melting point 0 °C",
         "1 mark: boiling point 100 °C"
       ],
-      "explanation": "These are fixed values for pure water. Impure water, such as sea water, has a lower melting point and a higher boiling point."
+      "explanation": "These are fixed values for pure water. Impure water, such as sea water, has a lower melting point and a higher boiling point.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Melting point 0 °C",
+            "hint": "Give the melting point.",
+            "any": [
+              {
+                "terms": [
+                  "melt*|freez*|mp",
+                  "0 °c|0°c|0 degree*|0 c|0c|zero degree*|0"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "0 °c|0°c|0 degree*|0 c|0c|zero degree*|0",
+                  "100 °c|100°c|100 degree*|100 c|100c|100"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "melting point is 100|melting point 100|melts at 100|melting point of 100|boiling point is 0|boiling point 0|boils at 0|boiling point of 0"
+              ]
+            ]
+          },
+          {
+            "text": "Boiling point 100 °C",
+            "hint": "Give the boiling point.",
+            "any": [
+              {
+                "terms": [
+                  "boil*|bp",
+                  "100 °c|100°c|100 degree*|100 c|100c|100"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "0 °c|0°c|0 degree*|0 c|0c|zero degree*|0",
+                  "100 °c|100°c|100 degree*|100 c|100c|100"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "melting point is 100|melting point 100|melts at 100|melting point of 100|boiling point is 0|boiling point 0|boils at 0|boiling point of 0"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The melting point of pure water is 0 °C and the boiling point is 100 °C.",
+        "tests": [
+          {
+            "answer": "The melting point of pure water is 0 °C and the boiling point is 100 °C.",
+            "expect": 2
+          },
+          {
+            "answer": "Melting point 0 °C, boiling point 100 °C",
+            "expect": 2
+          },
+          {
+            "answer": "It boils at 100 °C.",
+            "expect": 1
+          },
+          {
+            "answer": "The melting point is 100 °C and the boiling point is 0 °C.",
+            "expect": 0
+          },
+          {
+            "answer": "It melts when it gets warm.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-pure-substances-q13",
@@ -433,7 +552,57 @@
         "1 mark: a pure substance contains only one element or compound",
         "1 mark: apple juice contains several substances (for example water and sugars), so it is a mixture"
       ],
-      "explanation": "Food manufacturers use 'pure' to mean nothing added, but the juice still contains many different compounds."
+      "explanation": "Food manufacturers use 'pure' to mean nothing added, but the juice still contains many different compounds.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A pure substance contains only one element or compound",
+            "hint": "Give the chemistry meaning of 'pure'.",
+            "any": [
+              [
+                "element",
+                "compound",
+                "single|one|only|just"
+              ],
+              [
+                "only one substance|single substance|one substance|just one substance|one type of substance|only one type of substance|one kind of substance"
+              ]
+            ]
+          },
+          {
+            "text": "Apple juice contains several substances (for example water and sugars), so it is a mixture",
+            "hint": "What is apple juice made of?",
+            "any": [
+              [
+                "mixture"
+              ],
+              [
+                "water",
+                "sugar*|acid*|vitamin*|flavour*"
+              ],
+              [
+                "more than one|several|many|different|lots of",
+                "substance*|compound*|chemical*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In chemistry, a pure substance contains only one element or one compound. Apple juice contains several substances, such as water, sugars and acids, so it is a mixture.",
+        "tests": [
+          {
+            "answer": "In chemistry, a pure substance contains only one element or one compound. Apple juice contains several substances, such as water, sugars and acids, so it is a mixture.",
+            "expect": 2
+          },
+          {
+            "answer": "It is a mixture.",
+            "expect": 1
+          },
+          {
+            "answer": "It has had things added to it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-pure-substances-q14",
@@ -453,7 +622,56 @@
         "1 mark: measure the melting point (temperature at which it melts) and compare it with the known value for the pure substance",
         "1 mark: pure if it melts sharply at that value; impure if it melts over a range or below the known value"
       ],
-      "explanation": "Pure substances have a specific melting point. Impurities lower the melting point and spread it over a range."
+      "explanation": "Pure substances have a specific melting point. Impurities lower the melting point and spread it over a range.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Measure the melting point and compare it with the known value for the pure substance",
+            "hint": "What do you compare your measurement with?",
+            "any": [
+              [
+                "melt*|it",
+                "compar*|check*|against|known value|data book|literature|reference"
+              ]
+            ]
+          },
+          {
+            "text": "Pure if it melts sharply at that value; impure if it melts over a range or below the known value",
+            "hint": "How do pure and impure samples melt differently?",
+            "any": [
+              [
+                "range|lower|below|less than",
+                "impure|mixture|not pure|impurit*"
+              ],
+              [
+                "pure",
+                "sharp*|single|fixed|exact*|specific|one temperature"
+              ]
+            ],
+            "reject": [
+              [
+                "impure|impurit*",
+                "higher melting point|raises the melting point|increases the melting point|melts higher"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Measure the temperature at which the solid melts and compare it with the known melting point of the pure substance from a data book. If it is pure, it melts sharply at exactly that temperature; if it is impure, it melts over a range of temperatures below the known value.",
+        "tests": [
+          {
+            "answer": "Measure the temperature at which the solid melts and compare it with the known melting point of the pure substance from a data book. If it is pure, it melts sharply at exactly that temperature; if it is impure, it melts over a range of temperatures below the known value.",
+            "expect": 2
+          },
+          {
+            "answer": "An impure solid melts over a range of temperatures.",
+            "expect": 1
+          },
+          {
+            "answer": "Heat it and see if it melts.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-pure-substances-q15",
@@ -487,6 +705,53 @@
             "61 to 65"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "It melts over a range of temperatures (not a single temperature)",
+            "hint": "Look at how the sample's melting point is given.",
+            "any": [
+              [
+                "range|61 to 65|gradual*|between 61"
+              ],
+              [
+                "not|no",
+                "single|one|fixed|sharp|exact"
+              ]
+            ]
+          },
+          {
+            "text": "It melts below the melting point of the pure substance",
+            "hint": "Compare the sample's values with 69 °C.",
+            "any": [
+              [
+                "lower|below|less|under|reduc*|decreas*",
+                "69|pure|melting point|it should"
+              ]
+            ],
+            "reject": [
+              [
+                "higher than 69|above 69|higher than the pure"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The sample melts over a range of temperatures (61 to 65 °C) rather than at a single temperature. It also melts below the melting point of the pure substance, 69 °C.",
+        "tests": [
+          {
+            "answer": "The sample melts over a range of temperatures (61 to 65 °C) rather than at a single temperature. It also melts below the melting point of the pure substance, 69 °C.",
+            "expect": 2
+          },
+          {
+            "answer": "It melts over a range.",
+            "expect": 1
+          },
+          {
+            "answer": "The numbers are different.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -504,7 +769,49 @@
       "markScheme": [
         "1 mark: the salt (an impurity) lowers the melting/freezing point of water, so salty water freezes below 0 °C"
       ],
-      "explanation": "Impurities lower the melting point, so ice in contact with salt melts even below 0 °C."
+      "explanation": "Impurities lower the melting point, so ice in contact with salt melts even below 0 °C.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The salt (an impurity) lowers the melting/freezing point of water, so salty water freezes below 0 °C",
+            "hint": "What does an impurity do to the freezing point?",
+            "any": [
+              [
+                "lower*|reduc*|decreas*|below",
+                "melting point|freezing point|freez*|melt*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "rais*|increas*|higher",
+                  "melting point|freezing point"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The salt is an impurity that lowers the freezing point of water, so salty water only freezes below 0 °C.",
+        "tests": [
+          {
+            "answer": "The salt is an impurity that lowers the freezing point of water, so salty water only freezes below 0 °C.",
+            "expect": 1
+          },
+          {
+            "answer": "Salt water freezes below 0 °C.",
+            "expect": 1
+          },
+          {
+            "answer": "The salt melts the ice.",
+            "expect": 0
+          },
+          {
+            "answer": "Salt raises the melting point.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-pure-substances-q17",
@@ -525,7 +832,65 @@
         "1 mark: so the temperature does not rise until all the solid has melted, giving a fixed melting point",
         "1 mark: a mixture contains different substances (with different particles and forces), so it melts gradually over a range of temperatures"
       ],
-      "explanation": "During a change of state, energy goes into breaking forces between particles. In a mixture the particles are not all the same, so melting is spread over a range."
+      "explanation": "During a change of state, energy goes into breaking forces between particles. In a mixture the particles are not all the same, so melting is spread over a range.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Energy supplied is used to overcome the forces (attractions) between the particles",
+            "hint": "What is the energy used for during melting?",
+            "any": [
+              [
+                "energy|heat",
+                "overcom*|break*|weaken*",
+                "forces|attraction*|bonds between|bonds"
+              ]
+            ]
+          },
+          {
+            "text": "So the temperature does not rise until all the solid has melted, giving a fixed melting point",
+            "hint": "Why is there a single melting temperature?",
+            "any": [
+              [
+                "not|doesnt|until|instead of|rather than",
+                "rais*|rise*|increas*",
+                "temperature"
+              ],
+              [
+                "fixed|sharp|specific|single|exact",
+                "melting point|temperature"
+              ]
+            ]
+          },
+          {
+            "text": "A mixture contains different substances (with different particles and forces), so it melts gradually over a range of temperatures",
+            "hint": "How does a mixture melt?",
+            "any": [
+              [
+                "range|gradual*|different temperature*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "While the solid melts, the energy supplied is used to overcome the forces of attraction between the particles. So the temperature does not rise until all the solid has melted, giving a fixed melting point. A mixture contains different substances with different forces between their particles, so it melts gradually over a range of temperatures.",
+        "tests": [
+          {
+            "answer": "While the solid melts, the energy supplied is used to overcome the forces of attraction between the particles. So the temperature does not rise until all the solid has melted, giving a fixed melting point. A mixture contains different substances with different forces between their particles, so it melts gradually over a range of temperatures.",
+            "expect": 3
+          },
+          {
+            "answer": "The energy breaks the forces between particles. A mixture melts over a range.",
+            "expect": 2
+          },
+          {
+            "answer": "A mixture melts over a range of temperatures.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is pure.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-pure-substances-q18",
@@ -544,7 +909,136 @@
         "2 marks: all four correct (steel mixture, iron pure, carbon dioxide pure, crude oil mixture)",
         "1 mark: two or three correct"
       ],
-      "explanation": "Steel is an alloy (mixture) of iron with carbon and other elements. Crude oil is a mixture of hydrocarbons. Iron is an element and carbon dioxide is a compound."
+      "explanation": "Steel is an alloy (mixture) of iron with carbon and other elements. Crude oil is a mixture of hydrocarbons. Iron is an element and carbon dioxide is a compound.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Steel: mixture",
+            "hint": "Is steel pure or a mixture?",
+            "any": [
+              [
+                "steel mixture|steel alloy|steel is mixture|steel is alloy|steel is a mixture|steel is a alloy|steel is an mixture|steel is an alloy|steel - mixture|steel - alloy|steel would be mixture|steel would be alloy|steel is classed as a mixture|steel is classed as a alloy"
+              ],
+              {
+                "terms": [
+                  "mixture|alloy",
+                  "pure|mixture|alloy",
+                  "pure|mixture|alloy",
+                  "pure|mixture|alloy"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "steel is pure|steel is element|steel is compound|steel is a pure|steel is a element|steel is a compound|steel is an pure|steel is an element|steel is an compound|steel - pure|steel - element|steel - compound"
+              ]
+            ]
+          },
+          {
+            "text": "Iron: pure",
+            "hint": "Is iron pure or a mixture?",
+            "any": [
+              [
+                "iron pure|iron element|iron is pure|iron is element|iron is a pure|iron is a element|iron is an pure|iron is an element|iron - pure|iron - element|iron would be pure|iron would be element|iron is classed as a pure|iron is classed as a element"
+              ],
+              {
+                "terms": [
+                  "pure|mixture|alloy",
+                  "pure",
+                  "pure|mixture|alloy",
+                  "pure|mixture|alloy"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "iron is mixture|iron is alloy|iron is compound|iron is a mixture|iron is a alloy|iron is a compound|iron is an mixture|iron is an alloy|iron is an compound|iron - mixture|iron - alloy|iron - compound"
+              ]
+            ]
+          },
+          {
+            "text": "Carbon dioxide: pure",
+            "hint": "Is carbon dioxide pure or a mixture?",
+            "any": [
+              [
+                "carbon dioxide pure|carbon dioxide compound|carbon dioxide is pure|carbon dioxide is compound|carbon dioxide is a pure|carbon dioxide is a compound|carbon dioxide is an pure|carbon dioxide is an compound|carbon dioxide - pure|carbon dioxide - compound|carbon dioxide would be pure|carbon dioxide would be compound|carbon dioxide is classed as a pure|carbon dioxide is classed as a compound|co2 pure|co2 compound|co2 is pure|co2 is compound|co2 is a pure|co2 is a compound|co2 is an pure|co2 is an compound|co2 - pure|co2 - compound|co2 would be pure|co2 would be compound|co2 is classed as a pure|co2 is classed as a compound|co₂ pure|co₂ compound|co₂ is pure|co₂ is compound|co₂ is a pure|co₂ is a compound|co₂ is an pure|co₂ is an compound|co₂ - pure|co₂ - compound|co₂ would be pure|co₂ would be compound|co₂ is classed as a pure|co₂ is classed as a compound"
+              ],
+              {
+                "terms": [
+                  "pure|mixture|alloy",
+                  "pure|mixture|alloy",
+                  "pure",
+                  "pure|mixture|alloy"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "carbon dioxide is mixture|carbon dioxide is element|carbon dioxide is a mixture|carbon dioxide is a element|carbon dioxide is an mixture|carbon dioxide is an element|carbon dioxide - mixture|carbon dioxide - element|co2 is mixture|co2 is element|co2 is a mixture|co2 is a element|co2 is an mixture|co2 is an element|co2 - mixture|co2 - element|co₂ is mixture|co₂ is element|co₂ is a mixture|co₂ is a element|co₂ is an mixture|co₂ is an element|co₂ - mixture|co₂ - element"
+              ]
+            ]
+          },
+          {
+            "text": "Crude oil: mixture",
+            "hint": "Is crude oil pure or a mixture?",
+            "any": [
+              [
+                "crude oil mixture|crude oil is mixture|crude oil is a mixture|crude oil is an mixture|crude oil - mixture|crude oil would be mixture|crude oil is classed as a mixture"
+              ],
+              {
+                "terms": [
+                  "pure|mixture|alloy",
+                  "pure|mixture|alloy",
+                  "pure|mixture|alloy",
+                  "mixture"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "crude oil is pure|crude oil is element|crude oil is compound|crude oil is a pure|crude oil is a element|crude oil is a compound|crude oil is an pure|crude oil is an element|crude oil is an compound|crude oil - pure|crude oil - element|crude oil - compound"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 2
+          },
+          {
+            "points": 2,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "(a) Steel is a mixture. (b) Iron is a pure substance. (c) Carbon dioxide is a pure substance. (d) Crude oil is a mixture.",
+        "tests": [
+          {
+            "answer": "(a) Steel is a mixture. (b) Iron is a pure substance. (c) Carbon dioxide is a pure substance. (d) Crude oil is a mixture.",
+            "expect": 2
+          },
+          {
+            "answer": "(a) mixture (b) pure (c) pure (d) mixture",
+            "expect": 2
+          },
+          {
+            "answer": "Steel is pure, iron is pure, carbon dioxide is pure, crude oil is a mixture.",
+            "expect": 1
+          },
+          {
+            "answer": "(a) pure (b) mixture (c) mixture (d) pure",
+            "expect": 0
+          },
+          {
+            "answer": "Steel is a mixture.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-pure-substances-q19",
@@ -580,6 +1074,56 @@
             "148 to 156"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Y melts over a range and below 160 °C, so it is impure (a mixture)",
+            "hint": "What do Y's melting data show?",
+            "any": [
+              [
+                "impure|mixture|not pure|impurit*",
+                "range|lower|below|148|less than 160"
+              ]
+            ]
+          },
+          {
+            "text": "It may be the same compound containing impurities, so the conclusion is not justified without further tests (for example chromatography)",
+            "hint": "Could Y still be the same compound?",
+            "any": [
+              [
+                "same compound|same substance|could be the same|may be the same|might be the same|same chemical"
+              ],
+              [
+                "further|more|another|other|extra",
+                "test*|evidence|analysis"
+              ],
+              [
+                "chromatograph*|purif*|recrystal*"
+              ]
+            ],
+            "reject": [
+              [
+                "student is correct|student is right|conclusion is correct|conclusion is valid|conclusion is justified|y is definitely a different"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Y melts over a range of temperatures and below 160 °C, so it is impure. However, Y could be the same compound as X with impurities in it, so the student's conclusion is not justified without further tests, such as chromatography.",
+        "tests": [
+          {
+            "answer": "Y melts over a range of temperatures and below 160 °C, so it is impure. However, Y could be the same compound as X with impurities in it, so the student's conclusion is not justified without further tests, such as chromatography.",
+            "expect": 2
+          },
+          {
+            "answer": "Y is impure because it melts over a range.",
+            "expect": 1
+          },
+          {
+            "answer": "The student is correct because the melting points are different.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -596,7 +1140,44 @@
       "markScheme": [
         "1 mark: a mixture / impure substance"
       ],
-      "explanation": "Only pure substances have sharp, fixed melting points."
+      "explanation": "Only pure substances have sharp, fixed melting points.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A mixture / impure substance",
+            "hint": "Name the type of substance.",
+            "any": [
+              [
+                "mixture|impure"
+              ]
+            ],
+            "reject": [
+              [
+                "pure substance|element|compound"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A mixture (an impure substance).",
+        "tests": [
+          {
+            "answer": "A mixture",
+            "expect": 1
+          },
+          {
+            "answer": "An impure substance",
+            "expect": 1
+          },
+          {
+            "answer": "A pure substance",
+            "expect": 0
+          },
+          {
+            "answer": "A compound",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-pure-substances-q21",
@@ -715,6 +1296,56 @@
       "explanation": "Paraffin wax is a mixture of hydrocarbons, so it has no sharp freezing point.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 440 306\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"84.5\" y1=\"14\" x2=\"84.5\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"107\" y1=\"14\" x2=\"107\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"129.5\" y1=\"14\" x2=\"129.5\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"152\" y1=\"14\" x2=\"152\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"174.5\" y1=\"14\" x2=\"174.5\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"197\" y1=\"14\" x2=\"197\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"219.5\" y1=\"14\" x2=\"219.5\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"242\" y1=\"14\" x2=\"242\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"264.5\" y1=\"14\" x2=\"264.5\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"287\" y1=\"14\" x2=\"287\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"309.5\" y1=\"14\" x2=\"309.5\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"332\" y1=\"14\" x2=\"332\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"354.5\" y1=\"14\" x2=\"354.5\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"377\" y1=\"14\" x2=\"377\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"399.5\" y1=\"14\" x2=\"399.5\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"422\" y1=\"14\" x2=\"422\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"62\" y1=\"254\" x2=\"422\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"62\" y1=\"230\" x2=\"422\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"62\" y1=\"206\" x2=\"422\" y2=\"206\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"62\" y1=\"182\" x2=\"422\" y2=\"182\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"62\" y1=\"158\" x2=\"422\" y2=\"158\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"62\" y1=\"134\" x2=\"422\" y2=\"134\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"62\" y1=\"110\" x2=\"422\" y2=\"110\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"62\" y1=\"86\" x2=\"422\" y2=\"86\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"62\" y1=\"62\" x2=\"422\" y2=\"62\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"62\" y1=\"38\" x2=\"422\" y2=\"38\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"62\" y1=\"14\" x2=\"422\" y2=\"14\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"62\" y1=\"254\" x2=\"422\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"62\" y1=\"254\" x2=\"62\" y2=\"259\" stroke=\"currentColor\"/><text x=\"62\" y=\"273\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">0</text><line x1=\"107\" y1=\"254\" x2=\"107\" y2=\"259\" stroke=\"currentColor\"/><text x=\"107\" y=\"273\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2</text><line x1=\"152\" y1=\"254\" x2=\"152\" y2=\"259\" stroke=\"currentColor\"/><text x=\"152\" y=\"273\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">4</text><line x1=\"197\" y1=\"254\" x2=\"197\" y2=\"259\" stroke=\"currentColor\"/><text x=\"197\" y=\"273\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6</text><line x1=\"242\" y1=\"254\" x2=\"242\" y2=\"259\" stroke=\"currentColor\"/><text x=\"242\" y=\"273\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">8</text><line x1=\"287\" y1=\"254\" x2=\"287\" y2=\"259\" stroke=\"currentColor\"/><text x=\"287\" y=\"273\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">10</text><line x1=\"332\" y1=\"254\" x2=\"332\" y2=\"259\" stroke=\"currentColor\"/><text x=\"332\" y=\"273\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12</text><line x1=\"377\" y1=\"254\" x2=\"377\" y2=\"259\" stroke=\"currentColor\"/><text x=\"377\" y=\"273\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">14</text><line x1=\"422\" y1=\"254\" x2=\"422\" y2=\"259\" stroke=\"currentColor\"/><text x=\"422\" y=\"273\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">16</text><line x1=\"57\" y1=\"254\" x2=\"62\" y2=\"254\" stroke=\"currentColor\"/><text x=\"54\" y=\"258\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">0</text><line x1=\"57\" y1=\"206\" x2=\"62\" y2=\"206\" stroke=\"currentColor\"/><text x=\"54\" y=\"210\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">20</text><line x1=\"57\" y1=\"158\" x2=\"62\" y2=\"158\" stroke=\"currentColor\"/><text x=\"54\" y=\"162\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">40</text><line x1=\"57\" y1=\"110\" x2=\"62\" y2=\"110\" stroke=\"currentColor\"/><text x=\"54\" y=\"114\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">60</text><line x1=\"57\" y1=\"62\" x2=\"62\" y2=\"62\" stroke=\"currentColor\"/><text x=\"54\" y=\"66\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">80</text><line x1=\"57\" y1=\"14\" x2=\"62\" y2=\"14\" stroke=\"currentColor\"/><text x=\"54\" y=\"18\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">100</text><text x=\"242\" y=\"298\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Time in minutes</text><text x=\"16\" y=\"134\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" transform=\"rotate(-90 16 134)\">Temperature in °C</text><path d=\"M62 38 L73.3 47.1 L84.5 55.7 L95.8 63.8 L107 71.5 L118.3 78.7 L129.5 85.6 L140.8 92.1 L152 98.3 L163.3 104.1 L174.5 109.6 L185.8 114.8 L197 119.7 L208.3 124.4 L219.5 128.8 L230.8 133 L242 136.9 L253.3 140.7 L264.5 144.2 L275.8 147.5 L287 150.7 L298.3 153.7 L309.5 156.5 L320.8 159.2 L332 161.7 L343.3 164.1 L354.5 166.4 L365.8 168.5 L377 170.5 L388.3 172.5 L399.5 174.3 L410.8 176 L422 177.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "The wax is a mixture (not pure)",
+            "hint": "Is the wax pure?",
+            "any": [
+              [
+                "mixture|impure|not pure|isnt pure"
+              ]
+            ],
+            "reject": [
+              [
+                "wax is pure|it is pure|wax is a pure|it is a pure"
+              ]
+            ]
+          },
+          {
+            "text": "A pure substance would show a flat section at its fixed freezing/melting point; the wax solidifies over a range of temperatures",
+            "hint": "Explain using the shape of the cooling curve.",
+            "any": [
+              [
+                "flat|level|plateau|constant|horizontal",
+                "no|not|doesnt|isnt|without|never"
+              ],
+              [
+                "range|gradual*|no fixed|not fixed|no single|not a single|no sharp"
+              ],
+              [
+                "pure",
+                "flat|plateau|fixed|constant|horizontal"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The wax is a mixture, not a pure substance. A pure substance would show a flat section on the graph at its fixed freezing point, but the wax solidifies over a range of temperatures.",
+        "tests": [
+          {
+            "answer": "The wax is a mixture, not a pure substance. A pure substance would show a flat section on the graph at its fixed freezing point, but the wax solidifies over a range of temperatures.",
+            "expect": 2
+          },
+          {
+            "answer": "The wax is a mixture.",
+            "expect": 1
+          },
+          {
+            "answer": "The wax is pure because it cools down.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -734,7 +1365,122 @@
         "Level 2 (3 to 4 marks): clear comparison of both meanings with correct examples of each",
         "Level 1 (1 to 2 marks): one meaning given correctly, or both given with no examples"
       ],
-      "explanation": "A good answer states both meanings, gives an example of each, and explains that 'pure' food products are mixtures in the chemical sense."
+      "explanation": "A good answer states both meanings, gives an example of each, and explains that 'pure' food products are mixtures in the chemical sense.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Everyday 'pure' means nothing added or in its natural state",
+            "hint": "What does 'pure' mean on a food label?",
+            "any": [
+              [
+                "nothing added|nothing has been added|natural*|no additives|nothing else added|nothing else has been added|no added|unprocessed|untouched|unadulterated|no artificial"
+              ]
+            ]
+          },
+          {
+            "text": "Example: pure milk, pure orange juice, pure honey",
+            "hint": "Give an everyday example.",
+            "any": [
+              [
+                "milk|juice|honey|olive oil|wool|cotton|silk|maple syrup"
+              ]
+            ]
+          },
+          {
+            "text": "These are mixtures of many substances (water, fats, sugars, proteins)",
+            "hint": "What are these everyday 'pure' products in chemistry terms?",
+            "any": [
+              [
+                "mixture*|many substances|several substances|different substances|many compounds|more than one substance"
+              ]
+            ]
+          },
+          {
+            "text": "Chemistry: a pure substance is a single element or a single compound not mixed with anything else",
+            "hint": "Give the chemistry meaning.",
+            "any": [
+              [
+                "element",
+                "compound",
+                "single|one|only|just"
+              ],
+              [
+                "only one substance|single substance|one substance|just one substance|one type of substance|only one type of substance|one kind of substance"
+              ]
+            ]
+          },
+          {
+            "text": "Examples: pure water (only H₂O), oxygen, sodium chloride",
+            "hint": "Give a chemistry example of a pure substance.",
+            "any": [
+              [
+                "distilled water|pure water|h2o|h₂o|oxygen|sodium chloride|gold|copper|iron|carbon dioxide|nitrogen|diamond|helium"
+              ]
+            ]
+          },
+          {
+            "text": "Pure substances have fixed melting and boiling points; everyday 'pure' products melt or boil over a range",
+            "hint": "How can you tell them apart by experiment?",
+            "any": [
+              [
+                "fixed|sharp|specific|single|exact",
+                "melting|boiling"
+              ],
+              [
+                "range",
+                "melt*|boil*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              1,
+              4
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "In everyday language, 'pure' means that nothing has been added and the product is in its natural state, for example pure orange juice or pure milk. However, these are mixtures of many substances, such as water, sugars and fats. In chemistry, a pure substance is a single element or a single compound, not mixed with anything else, for example pure water (only H₂O) or oxygen. A pure substance has a fixed melting point and boiling point, whereas everyday 'pure' products melt or boil over a range of temperatures.",
+        "tests": [
+          {
+            "answer": "In everyday language, 'pure' means that nothing has been added and the product is in its natural state, for example pure orange juice or pure milk. However, these are mixtures of many substances, such as water, sugars and fats. In chemistry, a pure substance is a single element or a single compound, not mixed with anything else, for example pure water (only H₂O) or oxygen. A pure substance has a fixed melting point and boiling point, whereas everyday 'pure' products melt or boil over a range of temperatures.",
+            "expect": 4
+          },
+          {
+            "answer": "In everyday life pure means nothing added, but in chemistry it means only one element or compound, so pure orange juice is a mixture.",
+            "expect": 3
+          },
+          {
+            "answer": "In chemistry pure means one element or compound.",
+            "expect": 1
+          },
+          {
+            "answer": "Pure means clean.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-pure-substances-q26",
@@ -758,7 +1504,194 @@
         "Level 2 (3 to 4 marks): method described and results interpreted with some explanation",
         "Level 1 (1 to 2 marks): simple statements, for example 'measure the melting point'"
       ],
-      "explanation": "Top answers link the method to the scientific idea that only pure substances have fixed melting points, and describe both lower and wider melting ranges for impure batches."
+      "explanation": "Top answers link the method to the scientific idea that only pure substances have fixed melting points, and describe both lower and wider melting ranges for impure batches.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Take a small dry sample of the batch",
+            "hint": "How should the sample be prepared?",
+            "any": [
+              [
+                "small|dry|dried|powder*",
+                "sample|amount"
+              ],
+              [
+                "capillary"
+              ]
+            ]
+          },
+          {
+            "text": "Heat it slowly (for example in a melting point apparatus or water/oil bath) with a thermometer",
+            "hint": "How should the sample be heated?",
+            "any": [
+              [
+                "slow*|gentl*|gradual*",
+                "heat*|warm*"
+              ],
+              [
+                "melting point apparatus|water bath|oil bath|thermometer|thiele|electric heater"
+              ]
+            ]
+          },
+          {
+            "text": "Record the temperature at which melting starts and finishes",
+            "hint": "What temperatures are recorded?",
+            "any": [
+              [
+                "record*|note|measur*|read*",
+                "temperature*|start*|begin*|finish*|end*|melting point"
+              ]
+            ]
+          },
+          {
+            "text": "Compare with the data value for pure paracetamol (169 °C)",
+            "hint": "What is the measurement compared with?",
+            "any": [
+              [
+                "169|data|known|literature|reference",
+                "compar*|same|equal|match*|check*|against"
+              ]
+            ]
+          },
+          {
+            "text": "Pure: melts sharply at a single temperature equal to 169 °C",
+            "hint": "Describe the result for a pure batch.",
+            "any": [
+              [
+                "pure",
+                "169|sharp*|single|fixed|exact*|one temperature|specific"
+              ]
+            ],
+            "reject": [
+              [
+                "pure",
+                "over a range|range of temperatures"
+              ]
+            ]
+          },
+          {
+            "text": "Impure: melts over a range of temperatures",
+            "hint": "Describe the result for an impure batch.",
+            "any": [
+              [
+                "impure|mixture|not pure|impurit*",
+                "range|gradual*"
+              ]
+            ]
+          },
+          {
+            "text": "Impure: melting begins below 169 °C; more impurity gives lower and wider ranges",
+            "hint": "How do impurities affect the melting temperature?",
+            "any": [
+              [
+                "impure|impurit*|not pure|mixture",
+                "below|lower|less than|under|reduc*|decreas*"
+              ]
+            ],
+            "reject": [
+              [
+                "impure|impurit*",
+                "higher melting point|raises the melting point|increases the melting point|melts higher|melt above|melts above"
+              ]
+            ]
+          },
+          {
+            "text": "Explanation: pure substances have fixed melting points because all particles are the same; mixtures do not",
+            "hint": "Explain the difference in terms of particles.",
+            "any": [
+              [
+                "particle*|molecule*",
+                "same|identical|one type|only one|all the same|different"
+              ]
+            ]
+          },
+          {
+            "text": "Boiling point could also be checked: impurities raise the boiling point",
+            "hint": "What about boiling point?",
+            "any": [
+              [
+                "boil*",
+                "rais*|increas*|higher|above"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "impurit*|impure",
+                  "lower*|decreas*|reduc*",
+                  "boiling point"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Repeat to check results are repeatable",
+            "hint": "How can the results be made more reliable?",
+            "any": [
+              [
+                "repeat*|again|mean|average|several times"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5,
+              6
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              5,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Take a small, dry sample of the batch and put it in a melting point apparatus. Heat it slowly and record the temperature at which melting starts and finishes. Compare this with the data value for pure paracetamol, 169 °C. If the batch is pure, it melts sharply at a single temperature equal to 169 °C. If it is impure, it melts over a range of temperatures, and melting begins below 169 °C; the more impurity, the lower and wider the range. This is because in a pure substance all the particles are the same, so it has a fixed melting point. The boiling point could also be checked, because impurities raise the boiling point. Repeat the measurement to check the results are repeatable.",
+        "tests": [
+          {
+            "answer": "Take a small, dry sample of the batch and put it in a melting point apparatus. Heat it slowly and record the temperature at which melting starts and finishes. Compare this with the data value for pure paracetamol, 169 °C. If the batch is pure, it melts sharply at a single temperature equal to 169 °C. If it is impure, it melts over a range of temperatures, and melting begins below 169 °C; the more impurity, the lower and wider the range. This is because in a pure substance all the particles are the same, so it has a fixed melting point. The boiling point could also be checked, because impurities raise the boiling point. Repeat the measurement to check the results are repeatable.",
+            "expect": 6
+          },
+          {
+            "answer": "Heat the sample slowly and record the melting point. If it is pure it melts at exactly 169 °C. If it is impure it melts over a range, so it is not pure.",
+            "expect": 4
+          },
+          {
+            "answer": "Measure the melting point.",
+            "expect": 1
+          },
+          {
+            "answer": "Look at the colour of the tablets.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-pure-substances-q27",
