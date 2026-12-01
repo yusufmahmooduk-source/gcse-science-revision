@@ -608,7 +608,66 @@
       "markScheme": [
         "1 mark: acceleration = change in velocity ÷ time taken"
       ],
-      "explanation": "This equation must be recalled; it is not on the equation sheet."
+      "explanation": "This equation must be recalled; it is not on the equation sheet.",
+      "rubric": {
+        "points": [
+          {
+            "text": "acceleration = change in velocity ÷ time taken",
+            "hint": "Write the equation with acceleration as the subject, using the change in a vector quantity.",
+            "any": [
+              {
+                "terms": [
+                  "acceleration|a",
+                  "change in velocity|velocity change|delta v|v - u|v-u|v minus u|final velocity - initial velocity|final velocity minus initial velocity",
+                  "divided by|over",
+                  "time|t"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "x|times|multiplied by"
+              ],
+              {
+                "terms": [
+                  "time|t",
+                  "divided by|over",
+                  "change in velocity|velocity change|delta v|v - u|v-u|v minus u|final velocity - initial velocity|final velocity minus initial velocity"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "acceleration = change in velocity ÷ time taken (a = Δv ÷ t)",
+        "tests": [
+          {
+            "answer": "acceleration = change in velocity ÷ time taken (a = Δv ÷ t)",
+            "expect": 1
+          },
+          {
+            "answer": "a = Δv ÷ t",
+            "expect": 1
+          },
+          {
+            "answer": "a = (v − u) / t",
+            "expect": 1
+          },
+          {
+            "answer": "acceleration = change in speed × time",
+            "expect": 0
+          },
+          {
+            "answer": "acceleration = velocity × time",
+            "expect": 0
+          },
+          {
+            "answer": "acceleration = time ÷ change in velocity",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-acceleration-q20",
@@ -625,7 +684,55 @@
       "markScheme": [
         "1 mark: slowing down / negative acceleration"
       ],
-      "explanation": "A decelerating object has a decreasing speed."
+      "explanation": "A decelerating object has a decreasing speed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "slowing down / negative acceleration",
+            "hint": "Say what happens to the velocity of the object.",
+            "any": [
+              [
+                "slow* down|slowing|gets slower|getting slower|becomes slower|becoming slower"
+              ],
+              [
+                "negative acceleration|negative accelerat*|accelerat* negatively"
+              ],
+              [
+                "velocity|speed",
+                "decreas*|reduc*|falls|falling|drops|dropping|gets smaller|becomes smaller|goes down"
+              ]
+            ],
+            "reject": [
+              [
+                "speed* up|speeding|gets faster|getting faster"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Deceleration means slowing down: it is a negative acceleration, so the velocity decreases.",
+        "tests": [
+          {
+            "answer": "Deceleration means slowing down: it is a negative acceleration, so the velocity decreases.",
+            "expect": 1
+          },
+          {
+            "answer": "Slowing down.",
+            "expect": 1
+          },
+          {
+            "answer": "The velocity is decreasing.",
+            "expect": 1
+          },
+          {
+            "answer": "The object is moving.",
+            "expect": 0
+          },
+          {
+            "answer": "When the object speeds up.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-acceleration-q21",
@@ -647,7 +754,83 @@
         "1 mark: both show constant (uniform) acceleration",
         "1 mark: X has a greater acceleration because it has a steeper gradient"
       ],
-      "explanation": "The gradient of a velocity–time graph is the acceleration."
+      "explanation": "The gradient of a velocity–time graph is the acceleration.",
+      "rubric": {
+        "points": [
+          {
+            "text": "both show constant (uniform) acceleration",
+            "hint": "Describe the type of acceleration shown by both straight lines.",
+            "any": [
+              [
+                "both|each|x and y|they",
+                "constant*|uniform*|steady|steadily|at a constant rate",
+                "accelerat*"
+              ]
+            ],
+            "reject": [
+              [
+                "constant velocity|constant speed|steady speed|steady velocity|uniform velocity|uniform speed"
+              ]
+            ]
+          },
+          {
+            "text": "X has a greater acceleration because it has a steeper gradient",
+            "hint": "Compare the accelerations of the two cars, using the graph.",
+            "any": [
+              [
+                "x",
+                "greater|larger|bigger|higher|more",
+                "acceleration"
+              ],
+              [
+                "x",
+                "steeper|greater gradient|larger gradient|bigger gradient"
+              ],
+              [
+                "x",
+                "accelerates faster|accelerates more quickly|speeds up faster|speeds up more quickly|accelerates more|faster rate"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "y",
+                  "steeper|greater acceleration|larger acceleration|bigger acceleration|higher acceleration|accelerates faster|accelerates more quickly",
+                  "than x"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Both cars have a constant (uniform) acceleration because both graphs are straight lines. Car X has a greater acceleration than car Y because its line has a steeper gradient.",
+        "tests": [
+          {
+            "answer": "Both cars have a constant (uniform) acceleration because both graphs are straight lines. Car X has a greater acceleration than car Y because its line has a steeper gradient.",
+            "expect": 2
+          },
+          {
+            "answer": "Both cars accelerate uniformly.",
+            "expect": 1
+          },
+          {
+            "answer": "X has a steeper gradient so a bigger acceleration.",
+            "expect": 1
+          },
+          {
+            "answer": "Both cars are moving at a constant speed and X is faster.",
+            "expect": 0
+          },
+          {
+            "answer": "Y is steeper than X, so both have constant acceleration.",
+            "expect": 1
+          },
+          {
+            "answer": "They both go up.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-acceleration-q22",
@@ -667,7 +850,84 @@
         "1 mark: eventually air resistance equals weight",
         "1 mark: resultant force is zero, so acceleration is zero (terminal velocity)"
       ],
-      "explanation": "Weight does not change, but the resistive force increases with speed until the forces balance."
+      "explanation": "Weight does not change, but the resistive force increases with speed until the forces balance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "as speed increases, air resistance increases",
+            "hint": "Say how the force opposing the motion changes as the object speeds up.",
+            "any": [
+              [
+                "air resistance|drag|air friction|resistive force|resistance",
+                "increas*|bigger|greater|larger|more|rises|grows",
+                "speed|velocity|faster|speeds up"
+              ]
+            ]
+          },
+          {
+            "text": "eventually air resistance equals weight",
+            "hint": "Compare the sizes of the two forces when the object stops accelerating.",
+            "any": [
+              [
+                "air resistance|drag|air friction|resistive force|resistance",
+                "equal*|same as|same size as|balanc*",
+                "weight|gravit*|downward force"
+              ],
+              [
+                "forces",
+                "balanced|balance|equal"
+              ]
+            ],
+            "reject": [
+              [
+                "air resistance|drag|air friction|resistive force|resistance",
+                "greater than|more than|bigger than|larger than|exceeds",
+                "weight|gravit*"
+              ]
+            ]
+          },
+          {
+            "text": "resultant force is zero, so acceleration is zero (terminal velocity)",
+            "hint": "State the size of the resultant force and what this means for the acceleration.",
+            "any": [
+              [
+                "resultant force|net force|overall force|resultant|unbalanced force",
+                "zero|0|no|nothing"
+              ],
+              [
+                "terminal velocity|terminal speed"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "As the object falls faster, the air resistance on it increases. Eventually the air resistance equals the weight. The resultant force is then zero, so the acceleration is zero and the object falls at terminal velocity.",
+        "tests": [
+          {
+            "answer": "As the object falls faster, the air resistance on it increases. Eventually the air resistance equals the weight. The resultant force is then zero, so the acceleration is zero and the object falls at terminal velocity.",
+            "expect": 3
+          },
+          {
+            "answer": "As the speed increases the air resistance increases. Eventually air resistance equals weight.",
+            "expect": 2
+          },
+          {
+            "answer": "It reaches terminal velocity.",
+            "expect": 1
+          },
+          {
+            "answer": "Gravity stops acting on it at the bottom.",
+            "expect": 0
+          },
+          {
+            "answer": "As it speeds up the drag increases until the drag is bigger than the weight, so it reaches terminal velocity.",
+            "expect": 2
+          },
+          {
+            "answer": "It gets too heavy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-acceleration-q23",
@@ -686,7 +946,61 @@
         "1 mark: distance = area under the graph",
         "1 mark: count the squares under the curve (counting squares more than half covered) and multiply by the distance one square represents"
       ],
-      "explanation": "When a line is curved, the area cannot be split exactly into rectangles and triangles, so counting squares gives an estimate."
+      "explanation": "When a line is curved, the area cannot be split exactly into rectangles and triangles, so counting squares gives an estimate.",
+      "rubric": {
+        "points": [
+          {
+            "text": "distance = area under the graph",
+            "hint": "Say which feature of a velocity–time graph gives distance.",
+            "any": [
+              [
+                "area",
+                "under|beneath|below|between"
+              ]
+            ],
+            "reject": [
+              [
+                "distance",
+                "gradient|slope"
+              ]
+            ]
+          },
+          {
+            "text": "count the squares under the curve (more than half covered) and multiply by the distance one square represents",
+            "hint": "Describe how to measure that feature when the line is curved.",
+            "any": [
+              [
+                "count*|number of",
+                "square*",
+                "multipl*|times|x|represents|worth|value of|area of each|area of one|distance of one|distance for one|distance each"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The distance travelled is the area under the graph. Count the squares under the curve, including squares that are more than half covered, and multiply by the distance that one square represents.",
+        "tests": [
+          {
+            "answer": "The distance travelled is the area under the graph. Count the squares under the curve, including squares that are more than half covered, and multiply by the distance that one square represents.",
+            "expect": 2
+          },
+          {
+            "answer": "Find the area under the graph.",
+            "expect": 1
+          },
+          {
+            "answer": "Count the squares under the curve and multiply the number by the distance each square represents.",
+            "expect": 1
+          },
+          {
+            "answer": "Find the gradient of the curve.",
+            "expect": 0
+          },
+          {
+            "answer": "Look at the graph and read off the distance.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-acceleration-q24",
@@ -704,7 +1018,70 @@
         "1 mark: a = 30 ÷ 5",
         "1 mark: ~6 m/s²"
       ],
-      "explanation": "a ≈ 30 ÷ 5 = 6 m/s², which is a typical value for hard braking, about two thirds of g."
+      "explanation": "a ≈ 30 ÷ 5 = 6 m/s², which is a typical value for hard braking, about two thirds of g.",
+      "rubric": {
+        "points": [
+          {
+            "text": "a = 30 ÷ 5",
+            "hint": "Show the change in velocity divided by the time.",
+            "any": [
+              {
+                "terms": [
+                  "30",
+                  "divided by|over",
+                  "5"
+                ],
+                "ordered": true
+              },
+              [
+                "6|6.0",
+                "m divided by s²|m divided by s2|m divided by s 2|ms-2|m s-2|ms⁻²|m s⁻²|metres per second squared|metres per second per second|meters per second squared|m divided by s divided by s|m divided by s squared"
+              ]
+            ]
+          },
+          {
+            "text": "~6 m/s²",
+            "hint": "Give your final estimate.",
+            "any": [
+              [
+                "6|6.0"
+              ]
+            ],
+            "reject": [
+              [
+                "0.6|150"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "a = 30 ÷ 5 = 6 m/s², so the deceleration is about 6 m/s².",
+        "tests": [
+          {
+            "answer": "a = 30 ÷ 5 = 6 m/s², so the deceleration is about 6 m/s².",
+            "expect": 2
+          },
+          {
+            "answer": "30/5 = 0.6",
+            "expect": 1
+          },
+          {
+            "answer": "6",
+            "expect": 1
+          },
+          {
+            "answer": "6 m/s²",
+            "expect": 2
+          },
+          {
+            "answer": "30 × 5 = 150 m/s²",
+            "expect": 0
+          },
+          {
+            "answer": "It slows down quickly.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-acceleration-q25",
@@ -726,7 +1103,155 @@
         "Level 1 (1 to 2 marks): some sections correctly described or one correct calculation",
         "0 marks: no relevant content"
       ],
-      "explanation": "Using gradients gives +1.0, 0 and −1.0 m/s². (Higher) The area, 50 + 300 + 50 = 400 m, is the total distance."
+      "explanation": "Using gradients gives +1.0, 0 and −1.0 m/s². (Higher) The area, 50 + 300 + 50 = 400 m, is the total distance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A: uniform acceleration from rest",
+            "hint": "Describe how the velocity changes in the first section.",
+            "any": [
+              [
+                "accelerat*",
+                "constant*|uniform*|steady|steadily|at a constant rate|from rest|from zero"
+              ],
+              [
+                "velocity|speed",
+                "increas*",
+                "constant*|uniform*|steady|steadily|at a constant rate"
+              ]
+            ]
+          },
+          {
+            "text": "a = 10 ÷ 10 = 1.0 m/s²",
+            "hint": "Calculate the acceleration in the first section from the gradient.",
+            "any": [
+              [
+                "1|1.0",
+                "m divided by s²|m divided by s2|m divided by s 2|ms-2|m s-2|ms⁻²|m s⁻²|metres per second squared|metres per second per second|meters per second squared|m divided by s divided by s|m divided by s squared"
+              ],
+              {
+                "terms": [
+                  "10",
+                  "divided by|over",
+                  "10"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "B: constant velocity of 10 m/s",
+            "hint": "Describe the motion in the middle section.",
+            "any": [
+              [
+                "constant|steady|uniform|same",
+                "velocity|speed"
+              ]
+            ]
+          },
+          {
+            "text": "acceleration = 0 in B",
+            "hint": "State the acceleration in the middle section.",
+            "any": [
+              [
+                "acceleration is zero|acceleration is 0|zero acceleration|acceleration of zero|acceleration of 0|0 acceleration|no acceleration|acceleration 0|acceleration equals zero|not accelerating|acceleration is 0 m divided by s²|acceleration is nothing"
+              ]
+            ]
+          },
+          {
+            "text": "C: uniform deceleration to rest",
+            "hint": "Describe how the velocity changes in the last section.",
+            "any": [
+              [
+                "decelerat*|slows down|slow* down|negative acceleration",
+                "constant*|uniform*|steady|steadily|at a constant rate|to rest|to zero|stops|to a stop"
+              ]
+            ]
+          },
+          {
+            "text": "a = −10 ÷ 10 = −1.0 m/s² (deceleration 1.0 m/s²)",
+            "hint": "Calculate the acceleration in the last section, with its sign or as a deceleration.",
+            "any": [
+              [
+                "-1|-1.0|minus 1|minus 1.0|negative 1"
+              ],
+              {
+                "terms": [
+                  "-10|minus 10",
+                  "divided by|over",
+                  "10"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "decelerat*",
+                  "1|1.0",
+                  "m divided by s²|m divided by s2|m divided by s 2|ms-2|m s-2|ms⁻²|m s⁻²|metres per second squared|metres per second per second|meters per second squared|m divided by s divided by s|m divided by s squared"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "gradient of a velocity–time graph gives acceleration",
+            "hint": "Say what feature of the graph you used to work out acceleration.",
+            "any": [
+              [
+                "gradient|slope",
+                "acceleration|accelerat*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The gradient of a velocity–time graph gives the acceleration. In section A the bus has a uniform acceleration from rest, so a = 10 ÷ 10 = 1.0 m/s². In section B the bus moves at a constant velocity of 10 m/s, so the acceleration is zero. In section C the bus has a uniform deceleration to rest, so a = −10 ÷ 10 = −1.0 m/s², a deceleration of 1.0 m/s².",
+        "tests": [
+          {
+            "answer": "The gradient of a velocity–time graph gives the acceleration. In section A the bus has a uniform acceleration from rest, so a = 10 ÷ 10 = 1.0 m/s². In section B the bus moves at a constant velocity of 10 m/s, so the acceleration is zero. In section C the bus has a uniform deceleration to rest, so a = −10 ÷ 10 = −1.0 m/s², a deceleration of 1.0 m/s².",
+            "expect": 4
+          },
+          {
+            "answer": "In A it speeds up at a constant rate. In B it moves at a constant speed. In C it slows down to a stop.",
+            "expect": 2
+          },
+          {
+            "answer": "A: accelerates uniformly, 10 ÷ 10 = 1 m/s². B: constant velocity so the acceleration is zero. C: decelerates uniformly, −1 m/s².",
+            "expect": 4
+          },
+          {
+            "answer": "The bus goes up, then flat, then down.",
+            "expect": 0
+          },
+          {
+            "answer": "The bus speeds up.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p5-acceleration-q26",
@@ -749,7 +1274,200 @@
         "Level 1 (1 to 2 marks): basic description, for example she speeds up then moves at a steady speed",
         "0 marks: no relevant content"
       ],
-      "explanation": "Link the gradient (acceleration) at each stage to the size and direction of the resultant force."
+      "explanation": "Link the gradient (acceleration) at each stage to the size and direction of the resultant force.",
+      "rubric": {
+        "points": [
+          {
+            "text": "at the start, velocity zero so air resistance zero; resultant force = weight; acceleration about 9.8 m/s²; graph starts steep",
+            "hint": "Describe the forces and the gradient just after she jumps.",
+            "any": [
+              [
+                "start|beginning|first|initially|jumps|leaves",
+                "air resistance|drag|air friction|resistive force|resistance",
+                "zero|0|small|low|little|no|tiny"
+              ],
+              [
+                "start|beginning|first|initially|jumps|leaves",
+                "accelerat*|gradient|graph|slope",
+                "9.8|10|g|steep*|maximum|large|greatest|high|quickly|rapidly"
+              ],
+              [
+                "resultant force|net force",
+                "equal*|is",
+                "weight"
+              ],
+              [
+                "only force|only weight"
+              ]
+            ]
+          },
+          {
+            "text": "as velocity increases, air resistance increases",
+            "hint": "Say how the force opposing her motion changes as she speeds up.",
+            "any": [
+              [
+                "air resistance|drag|air friction|resistive force|resistance",
+                "increas*|bigger|greater|larger|more|rises|grows",
+                "speed|velocity|faster|speeds up"
+              ]
+            ]
+          },
+          {
+            "text": "resultant force decreases; acceleration decreases; gradient decreases (curve)",
+            "hint": "Say what happens to the acceleration, and to the graph, as she speeds up.",
+            "any": [
+              [
+                "acceleration|gradient|slope|resultant force|net force|resultant",
+                "decreas*|reduc*|smaller|less|falls|drops"
+              ],
+              [
+                "graph|line|curve|gradient",
+                "less steep|flatten*|levels off|level* out|shallower"
+              ]
+            ]
+          },
+          {
+            "text": "air resistance = weight; resultant force zero; constant velocity: first terminal velocity; graph horizontal",
+            "hint": "Describe the forces and the graph when she stops speeding up.",
+            "any": [
+              [
+                "air resistance|drag|air friction|resistive force|resistance",
+                "equal*|same as|same size as|balanc*",
+                "weight|gravit*"
+              ],
+              [
+                "resultant force|net force|resultant",
+                "zero|0|no"
+              ],
+              [
+                "terminal velocity|terminal speed"
+              ]
+            ],
+            "reject": [
+              [
+                "air resistance|drag|air friction|resistive force|resistance",
+                "never",
+                "equal*|balanc*"
+              ]
+            ]
+          },
+          {
+            "text": "parachute opens: surface area increases, air resistance increases suddenly and is greater than weight",
+            "hint": "Explain what opening the parachute does to the forces.",
+            "any": [
+              [
+                "parachute|opens",
+                "air resistance|drag|air friction|resistive force|resistance",
+                "increas*|bigger|greater|larger|more|rises|jumps"
+              ],
+              [
+                "parachute|opens",
+                "surface area|area",
+                "increas*|bigger|greater|larger|more"
+              ],
+              [
+                "air resistance|drag|air friction|resistive force|resistance",
+                "greater than|more than|bigger than|larger than|exceeds",
+                "weight"
+              ]
+            ]
+          },
+          {
+            "text": "resultant force upwards; she decelerates; graph slopes down steeply",
+            "hint": "Describe the resultant force and her motion just after the parachute opens.",
+            "any": [
+              [
+                "resultant force|net force|resultant",
+                "upward*|up"
+              ],
+              [
+                "decelerat*|slows down|slow* down|velocity decreases|speed decreases|negative acceleration"
+              ],
+              [
+                "graph|line|gradient|slope",
+                "down*|negative|falls|drops"
+              ]
+            ]
+          },
+          {
+            "text": "as velocity falls, air resistance decreases until it equals weight again",
+            "hint": "Say how the force opposing her motion changes as she slows.",
+            "any": [
+              [
+                "air resistance decreas*|air resistance reduc*|air resistance falls|air resistance gets smaller|air resistance becomes smaller|air resistance drops|drag decreas*|drag reduc*|drag falls|drag gets smaller|less air resistance|less drag|air resistance will decrease|air resistance then decreases|air resistance starts to decrease|air resistance gradually decreases"
+              ]
+            ]
+          },
+          {
+            "text": "new, lower terminal velocity; graph horizontal again at a lower value",
+            "hint": "Describe how her final motion compares with her first steady motion.",
+            "any": [
+              [
+                "new|lower|smaller|second|slower|reduced|less",
+                "terminal velocity|terminal speed|constant speed|constant velocity|steady speed|horizontal|flat"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "At the start her velocity is zero, so the air resistance is zero and the only force is her weight, so she accelerates at about 9.8 m/s² and the graph starts steep. As her velocity increases, the air resistance increases, so the resultant force decreases and the acceleration decreases, so the gradient of the graph gets less steep. Eventually the air resistance equals her weight, so the resultant force is zero and she falls at terminal velocity, so the graph is horizontal. When she opens the parachute, the surface area increases, so the air resistance increases suddenly and is greater than her weight. The resultant force is upwards, so she decelerates and the graph slopes down. As her velocity falls, the air resistance decreases until it equals her weight again. She then falls at a new, lower terminal velocity, so the graph is horizontal again at a lower value.",
+        "tests": [
+          {
+            "answer": "At the start her velocity is zero, so the air resistance is zero and the only force is her weight, so she accelerates at about 9.8 m/s² and the graph starts steep. As her velocity increases, the air resistance increases, so the resultant force decreases and the acceleration decreases, so the gradient of the graph gets less steep. Eventually the air resistance equals her weight, so the resultant force is zero and she falls at terminal velocity, so the graph is horizontal. When she opens the parachute, the surface area increases, so the air resistance increases suddenly and is greater than her weight. The resultant force is upwards, so she decelerates and the graph slopes down. As her velocity falls, the air resistance decreases until it equals her weight again. She then falls at a new, lower terminal velocity, so the graph is horizontal again at a lower value.",
+            "expect": 6
+          },
+          {
+            "answer": "She speeds up and then moves at a steady speed. Then she opens the parachute and slows down.",
+            "expect": 1
+          },
+          {
+            "answer": "At first she accelerates at 9.8 m/s² because the only force is her weight. As her speed increases the air resistance increases, so her acceleration decreases. When the air resistance equals her weight she reaches terminal velocity.",
+            "expect": 4
+          },
+          {
+            "answer": "She falls down to the ground.",
+            "expect": 0
+          },
+          {
+            "answer": "Gravity gets stronger as she falls.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

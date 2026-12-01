@@ -572,7 +572,62 @@
         "1 mark: mobile phase is the solvent",
         "1 mark: stationary phase is the paper"
       ],
-      "explanation": "The solvent moves through the paper, carrying the substances."
+      "explanation": "The solvent moves through the paper, carrying the substances.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Mobile phase is the solvent",
+            "hint": "Say what the mobile phase is.",
+            "any": [
+              [
+                "mobile phase is the solvent|mobile phase is solvent|mobile phase is a solvent|mobile phase solvent|mobile phase is the water|mobile phase is water|solvent is the mobile phase|solvent mobile phase|mobile phase is the liquid|mobile phase is the solution"
+              ]
+            ],
+            "reject": [
+              [
+                "mobile phase is the paper|mobile phase is paper|mobile phase paper|paper is the mobile phase"
+              ]
+            ]
+          },
+          {
+            "text": "Stationary phase is the paper",
+            "hint": "Say what the stationary phase is.",
+            "any": [
+              [
+                "stationary phase is the paper|stationary phase is paper|stationary phase paper|paper is the stationary phase|paper stationary phase|stationary phase is the chromatography paper|stationary phase is the filter paper"
+              ]
+            ],
+            "reject": [
+              [
+                "stationary phase is the solvent|stationary phase is solvent|stationary phase solvent|solvent is the stationary phase|stationary phase is water|stationary phase is the water"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The mobile phase is the solvent and the stationary phase is the paper.",
+        "tests": [
+          {
+            "answer": "The mobile phase is the solvent and the stationary phase is the paper.",
+            "expect": 2
+          },
+          {
+            "answer": "Mobile phase: solvent. Stationary phase: paper.",
+            "expect": 2
+          },
+          {
+            "answer": "The mobile phase is the solvent.",
+            "expect": 1
+          },
+          {
+            "answer": "The mobile phase is the paper and the stationary phase is the solvent.",
+            "expect": 0
+          },
+          {
+            "answer": "The ink and the beaker.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-chromatography-q18",
@@ -592,7 +647,55 @@
         "1 mark: the solvent (mobile phase) moves up the paper and carries the dyes",
         "1 mark: each dye is distributed differently between the mobile and stationary phases (different solubility / attraction to paper), so they move different distances"
       ],
-      "explanation": "More soluble dyes, less attracted to the paper, move further; this spreads the dyes into separate spots."
+      "explanation": "More soluble dyes, less attracted to the paper, move further; this spreads the dyes into separate spots.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The solvent (mobile phase) moves up the paper and carries the dyes",
+            "hint": "Describe what the solvent does.",
+            "any": [
+              [
+                "solvent|mobile phase|water",
+                "up|carr*"
+              ]
+            ]
+          },
+          {
+            "text": "Each dye is distributed differently between the mobile and stationary phases (different solubility / attraction to paper), so they move different distances",
+            "hint": "Explain why the dyes end up at different heights.",
+            "any": [
+              [
+                "different|differ*|vary|varies|varying",
+                "solub*|attract*|distribut*|affinit*|stick*|attach*"
+              ],
+              [
+                "more|less|most|least",
+                "solub*|attract*",
+                "further|higher|faster|less far|shorter|slower|more slowly"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The solvent (mobile phase) moves up the paper and carries the dyes with it. Each dye has a different solubility in the solvent and a different attraction to the paper, so the dyes are distributed differently between the two phases and travel different distances.",
+        "tests": [
+          {
+            "answer": "The solvent (mobile phase) moves up the paper and carries the dyes with it. Each dye has a different solubility in the solvent and a different attraction to the paper, so the dyes are distributed differently between the two phases and travel different distances.",
+            "expect": 2
+          },
+          {
+            "answer": "The solvent soaks up the paper carrying the ink.",
+            "expect": 1
+          },
+          {
+            "answer": "More soluble dyes travel further up the paper.",
+            "expect": 1
+          },
+          {
+            "answer": "The dyes separate because they are different colours.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-chromatography-q19",
@@ -611,7 +714,49 @@
         "1 mark: large spots spread out / overlap with each other",
         "1 mark: small spots give clearer, separate spots so Rf values can be measured accurately"
       ],
-      "explanation": "Small spots (applied several times and dried in between to concentrate them) separate cleanly."
+      "explanation": "Small spots (applied several times and dried in between to concentrate them) separate cleanly.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Large spots spread out / overlap with each other",
+            "hint": "What goes wrong with large spots as they move?",
+            "any": [
+              [
+                "spread*|overlap*|merg*|smudg*|blur*|run into|streak*|smear*"
+              ]
+            ]
+          },
+          {
+            "text": "Small spots give clearer, separate spots so Rf values can be measured accurately",
+            "hint": "Say what the benefit is when measuring the results.",
+            "any": [
+              [
+                "clear*|separate*|distinct|sharp*|well defined|neat*",
+                "spot*|dye*|separation"
+              ],
+              [
+                "rf|centre|center|distance",
+                "accura*|measur*|easier|precise*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Large spots spread out as they move and overlap with each other. Small, concentrated spots give clear, separate spots, so the centre of each spot can be found and Rf values measured accurately.",
+        "tests": [
+          {
+            "answer": "Large spots spread out as they move and overlap with each other. Small, concentrated spots give clear, separate spots, so the centre of each spot can be found and Rf values measured accurately.",
+            "expect": 2
+          },
+          {
+            "answer": "Big spots overlap.",
+            "expect": 1
+          },
+          {
+            "answer": "It is better and neater.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-chromatography-q20",
@@ -632,7 +777,58 @@
         "1 mark: place in solvent (below the line) and allow solvent to move up the paper",
         "1 mark: if the brown colouring has a spot at the same height / same Rf value (and colour) as E110, it contains E110"
       ],
-      "explanation": "Running the reference on the same paper in the same solvent gives a fair comparison."
+      "explanation": "Running the reference on the same paper in the same solvent gives a fair comparison.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Put spots of the brown colouring and of E110 on the same pencil start line",
+            "hint": "Say where both samples go on the paper.",
+            "any": [
+              [
+                "e110|reference*",
+                "brown|colouring|coloring|sample|both",
+                "line|paper"
+              ]
+            ]
+          },
+          {
+            "text": "Place in solvent (below the line) and allow solvent to move up the paper",
+            "hint": "Say what the paper is placed in and what happens next.",
+            "any": [
+              [
+                "solvent|water",
+                "below|under|beneath|lower than|up the paper|move* up|travel* up|rise*|soak* up|climb*"
+              ]
+            ]
+          },
+          {
+            "text": "If the brown colouring has a spot at the same height / same Rf value (and colour) as E110, it contains E110",
+            "hint": "Say how you would know E110 is present.",
+            "any": [
+              [
+                "same|match*|identical|equal|level with",
+                "height|rf|distance|position|level|far",
+                "e110"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Put a spot of the brown colouring and a spot of E110 on the same pencil start line near the bottom of the paper. Stand the paper in a beaker of solvent with the solvent below the line, and let the solvent move up the paper. If the brown colouring has a spot of the same colour at the same height (same Rf value) as the E110 spot, it contains E110.",
+        "tests": [
+          {
+            "answer": "Put a spot of the brown colouring and a spot of E110 on the same pencil start line near the bottom of the paper. Stand the paper in a beaker of solvent with the solvent below the line, and let the solvent move up the paper. If the brown colouring has a spot of the same colour at the same height (same Rf value) as the E110 spot, it contains E110.",
+            "expect": 3
+          },
+          {
+            "answer": "Put the paper in solvent and let it rise. If one of the spots is at the same height as E110, it contains it.",
+            "expect": 2
+          },
+          {
+            "answer": "Do chromatography and see if it has E110 in.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-chromatography-q21",
@@ -666,6 +862,60 @@
             "0.31"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "The dye has a different solubility in each solvent / its distribution between the phases depends on the solvent",
+            "hint": "Think about how well the dye dissolves in each solvent.",
+            "any": [
+              [
+                "different|differ*|vary|varies|more|less",
+                "solub*|dissolv*|attract*|distribut*|affinit*"
+              ]
+            ]
+          },
+          {
+            "text": "It is more soluble in water (spends more time in the mobile phase), so it moves further in water",
+            "hint": "Say which solvent the dye is more soluble in, and what that does.",
+            "any": [
+              [
+                "water",
+                "more solub*|dissolves better|more attract*|dissolves more|longer in the mobile|more time in the mobile",
+                "further|higher|more|greater|faster|bigger|larger"
+              ],
+              [
+                "ethanol",
+                "less solub*|dissolves less|less attract*",
+                "less far|shorter|lower|smaller|less|slower"
+              ]
+            ],
+            "reject": [
+              [
+                "more soluble in ethanol|more soluble in the ethanol|dissolves better in ethanol|less soluble in water|less soluble in the water"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The dye has a different solubility in each solvent. It is more soluble in water, so it spends more time in the mobile phase and moves further up the paper, giving a higher Rf value in water.",
+        "tests": [
+          {
+            "answer": "The dye has a different solubility in each solvent. It is more soluble in water, so it spends more time in the mobile phase and moves further up the paper, giving a higher Rf value in water.",
+            "expect": 2
+          },
+          {
+            "answer": "The dye dissolves differently in different solvents.",
+            "expect": 1
+          },
+          {
+            "answer": "The dye is more soluble in ethanol so it moves further in water.",
+            "expect": 1
+          },
+          {
+            "answer": "Because the solvents are different.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -684,6 +934,43 @@
       "explanation": "It is marked in pencil as soon as the paper is removed, before the solvent evaporates.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 310 230.39999999999998\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"60\" y=\"15\" width=\"130\" height=\"180.4\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\"/><line x1=\"60\" y1=\"162.4\" x2=\"190\" y2=\"162.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"41.4\" x2=\"190\" y2=\"41.4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><circle cx=\"97.5\" cy=\"118.4\" r=\"6\" fill=\"#fca5a5\" fill-opacity=\"0.5\" stroke=\"currentColor\"/><circle cx=\"97.5\" cy=\"63.4\" r=\"6\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\"/><text x=\"97.5\" y=\"213.4\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">P</text><circle cx=\"152.5\" cy=\"92\" r=\"6\" fill=\"#86efac\" fill-opacity=\"0.5\" stroke=\"currentColor\"/><text x=\"152.5\" y=\"213.4\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Q</text><line x1=\"190\" y1=\"41.4\" x2=\"204\" y2=\"41.4\" stroke=\"currentColor\"/><text x=\"208\" y=\"45.4\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"start\">X</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Solvent front",
+            "hint": "Name the line that shows how far the solvent travelled.",
+            "any": [
+              [
+                "solvent front"
+              ]
+            ],
+            "reject": [
+              [
+                "start line|baseline|base line|origin"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Solvent front",
+        "tests": [
+          {
+            "answer": "Solvent front",
+            "expect": 1
+          },
+          {
+            "answer": "the solvent front line",
+            "expect": 1
+          },
+          {
+            "answer": "Start line",
+            "expect": 0
+          },
+          {
+            "answer": "The top line",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -703,7 +990,55 @@
         "1 mark: the solvent evaporates so the front can no longer be seen",
         "1 mark: so the distance moved by the solvent is unknown and Rf values cannot be calculated"
       ],
-      "explanation": "The solvent front must be marked immediately, because Rf needs the solvent distance."
+      "explanation": "The solvent front must be marked immediately, because Rf needs the solvent distance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The solvent evaporates so the front can no longer be seen",
+            "hint": "What happens to the solvent as the paper dries?",
+            "any": [
+              [
+                "solvent|front|line",
+                "evaporat*|disappear*|invisible|cannot be seen|cant be seen|not visible|cant see|cannot see|can no longer see|fade*|no longer visible"
+              ]
+            ]
+          },
+          {
+            "text": "So the distance moved by the solvent is unknown and Rf values cannot be calculated",
+            "hint": "What calculation can no longer be done?",
+            "any": [
+              [
+                "rf",
+                "cannot|cant|not|unable|impossible|wont"
+              ],
+              [
+                "distance",
+                "solvent",
+                "cannot|cant|not|unknown|unable|dont know|impossible|wont"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The solvent evaporates as the paper dries, so the solvent front can no longer be seen. The distance moved by the solvent is then unknown, so the Rf values cannot be calculated.",
+        "tests": [
+          {
+            "answer": "The solvent evaporates as the paper dries, so the solvent front can no longer be seen. The distance moved by the solvent is then unknown, so the Rf values cannot be calculated.",
+            "expect": 2
+          },
+          {
+            "answer": "You can't work out the Rf values.",
+            "expect": 1
+          },
+          {
+            "answer": "The solvent evaporates so the line disappears.",
+            "expect": 1
+          },
+          {
+            "answer": "The results will be wrong.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-chromatography-q24",
@@ -723,7 +1058,147 @@
         "Level 2 (3 to 4 marks): clear, logical method including pencil line, solvent below line and allowing solvent to rise",
         "Level 1 (1 to 2 marks): some relevant steps but missing key details"
       ],
-      "explanation": "Key credit-worthy points are the pencil line, the solvent level below the line and allowing the solvent to move up the paper."
+      "explanation": "Key credit-worthy points are the pencil line, the solvent level below the line and allowing the solvent to move up the paper.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Draw a start line in pencil about 1 to 2 cm from the bottom of the paper",
+            "hint": "Say how and where the start line is drawn.",
+            "any": [
+              [
+                "pencil",
+                "line"
+              ]
+            ],
+            "reject": [
+              [
+                "pen line|line in pen|line with a pen|line in ink|biro"
+              ]
+            ]
+          },
+          {
+            "text": "Put a small spot of ink on the line",
+            "hint": "Say how the ink is put on the paper.",
+            "any": [
+              [
+                "spot|dot|drop|dab",
+                "ink|pen|line"
+              ]
+            ]
+          },
+          {
+            "text": "Pour solvent (for example water) into a beaker to a depth below the start line",
+            "hint": "Say where the solvent level must be.",
+            "any": [
+              [
+                "solvent|water",
+                "below|under|beneath|lower than"
+              ],
+              {
+                "terms": [
+                  "line|spot*",
+                  "above",
+                  "solvent|water"
+                ],
+                "ordered": true
+              },
+              [
+                "solvent|water",
+                "not|doesnt|does not|dont|never",
+                "cover*|touch*|reach*|above|submerg*",
+                "line|spot*"
+              ]
+            ]
+          },
+          {
+            "text": "Stand the paper in the beaker with the bottom edge in the solvent",
+            "hint": "Say how the paper is set up.",
+            "any": [
+              [
+                "paper",
+                "beaker|solvent|water|container|jar",
+                "stand*|hang*|place*|put*|dip*|lower*"
+              ]
+            ]
+          },
+          {
+            "text": "Put a lid on the beaker",
+            "hint": "How do you stop the solvent evaporating?",
+            "any": [
+              [
+                "lid|watch glass|cover the beaker|cover it"
+              ]
+            ]
+          },
+          {
+            "text": "Leave until the solvent has nearly reached the top",
+            "hint": "Say when to stop.",
+            "any": [
+              [
+                "leave|wait|until|allow*|let",
+                "solvent",
+                "top|rise*|move* up|travel* up|near*|climb*"
+              ]
+            ]
+          },
+          {
+            "text": "Remove the paper and mark the solvent front in pencil; let it dry",
+            "hint": "What do you do when you take the paper out?",
+            "any": [
+              [
+                "solvent front",
+                "mark*|pencil|draw*"
+              ],
+              [
+                "remove*|take* out|taken out",
+                "dry|dried|dries"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "requires": [
+              1,
+              3
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Draw a start line in pencil about 2 cm from the bottom of a piece of chromatography paper. Put a small spot of the black ink on the line. Pour water into a beaker to a depth of about 1 cm, so the solvent is below the start line. Stand the paper in the beaker with its bottom edge in the solvent and put a lid on the beaker. Leave it until the solvent has nearly reached the top of the paper. Remove the paper, mark the solvent front in pencil and leave it to dry.",
+        "tests": [
+          {
+            "answer": "Draw a start line in pencil about 2 cm from the bottom of a piece of chromatography paper. Put a small spot of the black ink on the line. Pour water into a beaker to a depth of about 1 cm, so the solvent is below the start line. Stand the paper in the beaker with its bottom edge in the solvent and put a lid on the beaker. Leave it until the solvent has nearly reached the top of the paper. Remove the paper, mark the solvent front in pencil and leave it to dry.",
+            "expect": 4
+          },
+          {
+            "answer": "Draw a line in pencil and put a dot of ink on it. Put the paper in a beaker of water and wait until the solvent rises up.",
+            "expect": 3
+          },
+          {
+            "answer": "Put a spot of ink on paper and put it in water.",
+            "expect": 2
+          },
+          {
+            "answer": "Mix the ink with water and filter it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-chromatography-q25",
@@ -748,7 +1223,207 @@
         "Level 2 (3 to 4 marks): workable method and some analysis, for example comparing positions of spots or calculating Rf",
         "Level 1 (1 to 2 marks): basic relevant statements about spotting and solvent"
       ],
-      "explanation": "Top answers combine a correct method with clear use of Rf values and an explanation of why testing in a second solvent increases confidence."
+      "explanation": "Top answers combine a correct method with clear use of Rf values and an explanation of why testing in a second solvent increases confidence.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Pencil start line near the bottom of chromatography paper",
+            "hint": "Say how the start line is drawn.",
+            "any": [
+              [
+                "pencil",
+                "line"
+              ]
+            ]
+          },
+          {
+            "text": "Small concentrated spots of the drink and of each reference dye A to D, spaced along the line",
+            "hint": "Say what is spotted on the line.",
+            "any": [
+              [
+                "drink|sample|orange",
+                "reference*|known dye*|a to d|each dye|each of the dyes|four dyes|all the dyes|dyes a|a b c|a , b , c"
+              ]
+            ]
+          },
+          {
+            "text": "Place in a beaker of solvent with the solvent below the start line; use a lid",
+            "hint": "Say where the solvent level must be.",
+            "any": [
+              [
+                "solvent|water",
+                "below|under|beneath|lower than"
+              ],
+              {
+                "terms": [
+                  "line|spot*",
+                  "above",
+                  "solvent|water"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Remove when solvent near the top; mark solvent front; dry",
+            "hint": "What do you mark when you remove the paper?",
+            "any": [
+              [
+                "solvent front",
+                "mark*|draw*|pencil"
+              ]
+            ]
+          },
+          {
+            "text": "Compare the spots from the drink with the reference spots: same height/colour means same dye",
+            "hint": "How do you match the drink's spots to the reference dyes?",
+            "any": [
+              [
+                "same|match*|identical|level with|equal",
+                "height|position|level|distance|horizontal|colour",
+                "dye*|reference*|contain*|present"
+              ]
+            ]
+          },
+          {
+            "text": "Measure distance from start line to centre of each spot and to solvent front",
+            "hint": "What measurements do you take?",
+            "any": [
+              [
+                "measur*",
+                "spot*|front|centre|center|distance"
+              ]
+            ]
+          },
+          {
+            "text": "Rf = distance moved by substance ÷ distance moved by solvent",
+            "hint": "Give the equation for Rf.",
+            "any": [
+              {
+                "terms": [
+                  "rf",
+                  "dye|substance|spot|compound|sample|solute",
+                  "divided by",
+                  "solvent"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "rf",
+                  "solvent",
+                  "divided by",
+                  "dye|substance|spot|compound|sample"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Matching Rf values (in the same solvent) identify the dyes",
+            "hint": "How are Rf values used to identify a dye?",
+            "any": [
+              [
+                "rf",
+                "same|match*|equal|identical"
+              ]
+            ]
+          },
+          {
+            "text": "Number of spots from the drink shows how many dyes (at least) it contains",
+            "hint": "What does the number of spots tell you?",
+            "any": [
+              [
+                "spot*",
+                "how many|number of|at least",
+                "dye*"
+              ],
+              [
+                "each spot|every spot",
+                "dye"
+              ]
+            ]
+          },
+          {
+            "text": "Any spot that matches no reference is an unknown dye",
+            "hint": "What if a spot matches none of A to D?",
+            "any": [
+              [
+                "unknown|unidentified|not one of the reference|not a reference",
+                "dye|substance|spot"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat with a different solvent: matching Rf values in more than one solvent gives more confidence, since two dyes could share an Rf in one solvent",
+            "hint": "How could the student be more confident?",
+            "any": [
+              [
+                "repeat*|again|confirm*|confiden*|check*|also",
+                "different|another|second|other|new",
+                "solvent"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              8,
+              11
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              8
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Draw a pencil start line near the bottom of a sheet of chromatography paper. Put small, concentrated spots of the orange drink and of each reference dye A to D along the line. Stand the paper in a beaker of solvent with the solvent below the start line and put on a lid. When the solvent is near the top, remove the paper, mark the solvent front in pencil and let it dry. The number of spots from the drink shows how many dyes it contains, at least. If a spot from the drink is at the same height and colour as a reference spot, it is the same dye. Measure the distance from the start line to the centre of each spot and to the solvent front, then calculate Rf = distance moved by substance ÷ distance moved by solvent. Dyes with the same Rf value in the same solvent match. A spot that matches none of A to D is an unknown dye. To be more confident, repeat with a different solvent, because two different dyes could have the same Rf in one solvent but are unlikely to match in two.",
+        "tests": [
+          {
+            "answer": "Draw a pencil start line near the bottom of a sheet of chromatography paper. Put small, concentrated spots of the orange drink and of each reference dye A to D along the line. Stand the paper in a beaker of solvent with the solvent below the start line and put on a lid. When the solvent is near the top, remove the paper, mark the solvent front in pencil and let it dry. The number of spots from the drink shows how many dyes it contains, at least. If a spot from the drink is at the same height and colour as a reference spot, it is the same dye. Measure the distance from the start line to the centre of each spot and to the solvent front, then calculate Rf = distance moved by substance ÷ distance moved by solvent. Dyes with the same Rf value in the same solvent match. A spot that matches none of A to D is an unknown dye. To be more confident, repeat with a different solvent, because two different dyes could have the same Rf in one solvent but are unlikely to match in two.",
+            "expect": 6
+          },
+          {
+            "answer": "Draw a pencil line and put spots of the drink and the reference dyes on it. Put it in solvent below the line. If a spot is at the same height as a reference dye, it is that dye, so the drink contains it.",
+            "expect": 4
+          },
+          {
+            "answer": "Draw a line in pencil and put the drink on it.",
+            "expect": 1
+          },
+          {
+            "answer": "Taste the drink and compare it with the dyes.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c8-chromatography-q26",
