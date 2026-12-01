@@ -269,7 +269,75 @@
       "markScheme": [
         "1 mark each, up to 2: it boils at exactly 100 °C; it freezes / melts at exactly 0 °C; it has a pH of 7 (neutral); it leaves no residue when evaporated"
       ],
-      "explanation": "Pure substances have fixed melting and boiling points. Dissolved substances raise the boiling point and would leave a solid residue."
+      "explanation": "Pure substances have fixed melting and boiling points. Dissolved substances raise the boiling point and would leave a solid residue.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "it boils at exactly 100 °C",
+            "hint": "Think about the boiling point of pure water.",
+            "any": [
+              [
+                "boil*",
+                "100"
+              ]
+            ]
+          },
+          {
+            "text": "it freezes / melts at exactly 0 °C",
+            "hint": "Think about the melting or freezing point of pure water.",
+            "any": [
+              [
+                "freez*|melt*",
+                "0|zero"
+              ]
+            ]
+          },
+          {
+            "text": "it has a pH of 7 (neutral)",
+            "hint": "Think about the pH of pure water.",
+            "any": [
+              [
+                "ph",
+                "7|neutral"
+              ]
+            ]
+          },
+          {
+            "text": "it leaves no residue when evaporated",
+            "hint": "Think about what is left if pure water is evaporated.",
+            "any": [
+              [
+                "no residue|nothing left|no solid|leaves nothing|no salt"
+              ],
+              [
+                "not|doesnt|wont|dont",
+                "leave*",
+                "residue|solid|anything|salt"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It boils at exactly 100 °C. It freezes at exactly 0 °C.",
+        "tests": [
+          {
+            "answer": "It boils at exactly 100 °C. It freezes at exactly 0 °C.",
+            "expect": 2
+          },
+          {
+            "answer": "It has a pH of 7 (neutral). Taste it.",
+            "expect": 1
+          },
+          {
+            "answer": "Taste it. It looks clear. It boils at 100 °C.",
+            "expect": 0
+          },
+          {
+            "answer": "It looks clear. It has no smell.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp8-q05",
@@ -312,7 +380,75 @@
         "1 mark: the dissolved salts do not evaporate (much higher boiling point) and are left behind in the flask",
         "1 mark: the water vapour is cooled and condenses back to liquid water, which is collected"
       ],
-      "explanation": "Distillation relies on the large difference in boiling point between water (100 °C) and salts such as sodium chloride (over 1400 °C)."
+      "explanation": "Distillation relies on the large difference in boiling point between water (100 °C) and salts such as sodium chloride (over 1400 °C).",
+      "rubric": {
+        "points": [
+          {
+            "text": "the sea water is heated until the water boils / evaporates",
+            "hint": "What happens to the water when the sea water is heated?",
+            "any": [
+              [
+                "boil*|heat*",
+                "sea water|seawater|water|solution"
+              ],
+              {
+                "terms": [
+                  "water",
+                  "evaporat*|vapori*|steam|boil*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "the dissolved salts do not evaporate (much higher boiling point) and are left behind in the flask",
+            "hint": "What happens to the salt?",
+            "any": [
+              [
+                "salt*|solids|dissolved|impurit*",
+                "left|remain*|stay*|behind"
+              ],
+              [
+                "salt*",
+                "higher boiling point|not evaporate|doesnt evaporate|dont evaporate|not boil|doesnt boil|dont boil"
+              ]
+            ],
+            "reject": [
+              [
+                "salt evaporates|salts evaporate|salt boils|salts boil|salt also evaporates|salt turns into a gas"
+              ]
+            ]
+          },
+          {
+            "text": "the water vapour is cooled and condenses back to liquid water, which is collected",
+            "hint": "What happens to the water vapour after it leaves the flask?",
+            "any": [
+              [
+                "condens*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The sea water is heated until the water boils and evaporates. The dissolved salts have a much higher boiling point, so they do not evaporate and are left behind in the flask. The water vapour is cooled and condenses back to liquid water, which is collected.",
+        "tests": [
+          {
+            "answer": "The sea water is heated until the water boils and evaporates. The dissolved salts have a much higher boiling point, so they do not evaporate and are left behind in the flask. The water vapour is cooled and condenses back to liquid water, which is collected.",
+            "expect": 3
+          },
+          {
+            "answer": "The water evaporates and then condenses.",
+            "expect": 2
+          },
+          {
+            "answer": "The salt evaporates and the water is left behind.",
+            "expect": 0
+          },
+          {
+            "answer": "The salt is filtered out.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp8-q07",
@@ -372,7 +508,52 @@
         "1 mark: to prevent suck-back (as the flask cools, the pressure drops and cold liquid is drawn back up the tube)",
         "1 mark: cold water entering the hot flask could crack it"
       ],
-      "explanation": "When heating stops, the vapour in the flask condenses and the pressure falls, which can pull liquid back up the delivery tube."
+      "explanation": "When heating stops, the vapour in the flask condenses and the pressure falls, which can pull liquid back up the delivery tube.",
+      "rubric": {
+        "points": [
+          {
+            "text": "to prevent suck-back (as the flask cools, the pressure drops and cold liquid is drawn back up the tube)",
+            "hint": "What could happen to the cold liquid in the test tube as the flask cools?",
+            "any": [
+              [
+                "suck back|suck-back|suckback|sucks back|sucked back"
+              ],
+              [
+                "suck*|drawn|draw*|pulled",
+                "back|up|into"
+              ]
+            ]
+          },
+          {
+            "text": "cold water entering the hot flask could crack it",
+            "hint": "What could happen to the hot glass flask?",
+            "any": [
+              [
+                "crack*|shatter*|break*|smash*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "To prevent suck-back: as the flask cools, the pressure inside drops and cold water could be drawn back up the tube. Cold water entering the hot flask could crack it.",
+        "tests": [
+          {
+            "answer": "To prevent suck-back: as the flask cools, the pressure inside drops and cold water could be drawn back up the tube. Cold water entering the hot flask could crack it.",
+            "expect": 2
+          },
+          {
+            "answer": "To stop suck back.",
+            "expect": 1
+          },
+          {
+            "answer": "So the steam can escape.",
+            "expect": 0
+          },
+          {
+            "answer": "So the water does not evaporate.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp8-q09",
@@ -411,7 +592,62 @@
         "1 mark: filtration (through filter beds) removes insoluble solids / particles",
         "1 mark: sterilisation (with chlorine, ozone or ultraviolet light) kills microbes"
       ],
-      "explanation": "Neither stage removes dissolved salts, which is why tap water still contains dissolved solids."
+      "explanation": "Neither stage removes dissolved salts, which is why tap water still contains dissolved solids.",
+      "rubric": {
+        "points": [
+          {
+            "text": "filtration (through filter beds) removes insoluble solids / particles",
+            "hint": "What does filtering take out of the water?",
+            "any": [
+              [
+                "filt*",
+                "remov*|separat*|get rid|take* out|trap*|catch*",
+                "solid*|particle*|insoluble|bits|debris|leaves|twigs|sand|dirt|sediment|grit"
+              ]
+            ],
+            "reject": [
+              [
+                "filtration removes bacteria|filtration kills|filtering kills|filtration removes dissolved|filtration removes salt|filtering removes bacteria|filtering removes dissolved|filtering removes salt|filtration removes microbes"
+              ]
+            ]
+          },
+          {
+            "text": "sterilisation (with chlorine, ozone or ultraviolet light) kills microbes",
+            "hint": "What is the purpose of sterilising the water?",
+            "any": [
+              [
+                "steril*|chlorin*|ozone|ultraviolet|uv",
+                "kill*|destroy*|remov*",
+                "microbe*|bacteria|germ*|microorganism*|micro-organism*|pathogen*|virus*"
+              ]
+            ],
+            "reject": [
+              [
+                "filtration kills|filtering kills|filtration removes bacteria|filtering removes bacteria|filtration removes microbes|sterilisation removes salt|sterilisation removes solid*|sterilization removes salt"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Filtration through filter beds removes insoluble solids and particles. Sterilisation with chlorine, ozone or ultraviolet light kills microbes.",
+        "tests": [
+          {
+            "answer": "Filtration through filter beds removes insoluble solids and particles. Sterilisation with chlorine, ozone or ultraviolet light kills microbes.",
+            "expect": 2
+          },
+          {
+            "answer": "Filtration removes solid particles.",
+            "expect": 1
+          },
+          {
+            "answer": "Filtration kills bacteria and sterilisation removes salt.",
+            "expect": 0
+          },
+          {
+            "answer": "To make it clean.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp8-q11",
@@ -464,7 +700,65 @@
         "1 mark: the mass is equal to the resolution of the balance, so the percentage uncertainty is very large / the true value could be anywhere from 0 to 0.002 g",
         "1 mark: evaporate a much larger volume of rain water (or use a more precise balance)"
       ],
-      "explanation": "When a measurement is close to the smallest division of the instrument, the result is not reliable. A larger sample gives a larger mass of residue, reducing the percentage uncertainty."
+      "explanation": "When a measurement is close to the smallest division of the instrument, the result is not reliable. A larger sample gives a larger mass of residue, reducing the percentage uncertainty.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the mass is equal to the resolution of the balance, so the percentage uncertainty is very large / the true value could be anywhere from 0 to 0.002 g",
+            "hint": "Compare the mass measured with the smallest mass the balance can show.",
+            "any": [
+              [
+                "same|equal|equals|as small as|only",
+                "resolution|precision|smallest|0.001"
+              ],
+              [
+                "uncertainty|error",
+                "large|high|big|huge|100"
+              ],
+              [
+                "0.002"
+              ],
+              [
+                "could|might|may",
+                "zero|0 g|0.000"
+              ]
+            ]
+          },
+          {
+            "text": "evaporate a much larger volume of rain water (or use a more precise balance)",
+            "hint": "How could the mass of solid be made larger, or measured more precisely?",
+            "any": [
+              [
+                "larger|bigger|more|greater|increase*",
+                "volume|rain water|rainwater|sample"
+              ],
+              [
+                "more precise|more sensitive|higher resolution|better resolution|more decimal places|0.0001",
+                "balance|scale*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The result is not reliable. The mass is equal to the resolution of the balance, so the percentage uncertainty is very large and the true mass could be anywhere from 0 to 0.002 g. The student should evaporate a much larger volume of rain water, or use a more precise balance.",
+        "tests": [
+          {
+            "answer": "The result is not reliable. The mass is equal to the resolution of the balance, so the percentage uncertainty is very large and the true mass could be anywhere from 0 to 0.002 g. The student should evaporate a much larger volume of rain water, or use a more precise balance.",
+            "expect": 2
+          },
+          {
+            "answer": "Use a larger volume of rain water.",
+            "expect": 1
+          },
+          {
+            "answer": "It is reliable because the balance is accurate.",
+            "expect": 0
+          },
+          {
+            "answer": "Repeat it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp8-q13",
@@ -503,7 +797,44 @@
       "markScheme": [
         "1 mark: to measure the temperature of the vapour (steam) being distilled, not the salt solution, which boils at a higher temperature"
       ],
-      "explanation": "Dissolved salt raises the boiling point of the solution. The vapour temperature (100 °C) shows that pure water is distilling over."
+      "explanation": "Dissolved salt raises the boiling point of the solution. The vapour temperature (100 °C) shows that pure water is distilling over.",
+      "rubric": {
+        "points": [
+          {
+            "text": "to measure the temperature of the vapour (steam) being distilled, not the salt solution, which boils at a higher temperature",
+            "hint": "Which substance's temperature does the student want to know?",
+            "any": [
+              [
+                "vapour|vapor|steam|gas",
+                "temperature|measur*|boiling point"
+              ],
+              [
+                "temperature|boiling point",
+                "distil*|collected|condens*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "To measure the temperature of the steam being distilled, not the salt solution, which boils at a higher temperature than pure water.",
+        "tests": [
+          {
+            "answer": "To measure the temperature of the steam being distilled, not the salt solution, which boils at a higher temperature than pure water.",
+            "expect": 1
+          },
+          {
+            "answer": "To measure the temperature of the vapour.",
+            "expect": 1
+          },
+          {
+            "answer": "So it does not get too hot.",
+            "expect": 0
+          },
+          {
+            "answer": "So it is safe.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "chem-rp8-q15",
@@ -519,7 +850,197 @@
         "Level 1 (1 to 2 marks): simple statements, such as test the pH, boil the sea water and collect the water.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The question has two parts: analysis and purification. Good answers include both, with the specific measurements (pH, masses before and after evaporation, temperature during distillation)."
+      "explanation": "The question has two parts: analysis and purification. Good answers include both, with the specific measurements (pH, masses before and after evaporation, temperature during distillation).",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "measure pH of each sample using universal indicator paper or a pH meter",
+            "hint": "Which property of the samples do you test first?",
+            "any": [
+              [
+                "ph",
+                "measur*|test*|meter|paper|indicator|check*|find"
+              ],
+              [
+                "universal indicator"
+              ]
+            ]
+          },
+          {
+            "text": "weigh a clean, dry evaporating basin",
+            "hint": "What do you weigh before adding the sample?",
+            "any": [
+              [
+                "weigh*|mass|balance",
+                "basin|dish|empty|container"
+              ]
+            ]
+          },
+          {
+            "text": "add a measured volume (for example 50 cm³ with a measuring cylinder)",
+            "hint": "How much of each sample do you use?",
+            "any": [
+              [
+                "measuring cylinder|pipette|50 cm3|known volume|measured volume|fixed volume|same volume"
+              ]
+            ]
+          },
+          {
+            "text": "evaporate the water by heating gently",
+            "hint": "How do you remove the water?",
+            "any": [
+              [
+                "evaporat*|dryness|boil* off|boil* away"
+              ]
+            ]
+          },
+          {
+            "text": "cool and reweigh; mass of dissolved solids = difference",
+            "hint": "How do you find the mass of dissolved solids?",
+            "any": [
+              [
+                "reweigh*|weigh again|weigh it again|re-weigh*"
+              ],
+              [
+                "difference|subtract*|minus"
+              ],
+              [
+                "mass",
+                "dissolved|solid*|residue"
+              ]
+            ]
+          },
+          {
+            "text": "compare samples (sea water has much more dissolved solid)",
+            "hint": "What do you expect when you compare the samples?",
+            "any": [
+              [
+                "sea water|seawater",
+                "more|higher|greater",
+                "solid*|salt*|dissolved|residue|mass"
+              ],
+              [
+                "compare*"
+              ]
+            ]
+          },
+          {
+            "text": "purification: put sea water in a conical flask with anti-bumping granules; heat to boil (distil)",
+            "hint": "How do you purify the sea water?",
+            "any": [
+              [
+                "distil*"
+              ],
+              [
+                "anti-bumping|anti bumping|antibumping"
+              ]
+            ]
+          },
+          {
+            "text": "steam passes through delivery tube into test tube cooled in ice and water; condenses",
+            "hint": "How is the steam turned back into water?",
+            "any": [
+              [
+                "condens*"
+              ],
+              [
+                "ice|cold water",
+                "tube|cool*|beaker"
+              ]
+            ]
+          },
+          {
+            "text": "check temperature reading is 100 °C",
+            "hint": "What should the thermometer read?",
+            "any": [
+              [
+                "100"
+              ]
+            ]
+          },
+          {
+            "text": "test distillate pH (7) and that it leaves no residue",
+            "hint": "How do you check the water is pure?",
+            "any": [
+              [
+                "ph",
+                "7|neutral"
+              ],
+              [
+                "no residue|nothing left|no solid"
+              ]
+            ]
+          },
+          {
+            "text": "remove delivery tube before stopping heating",
+            "hint": "What must you do before turning off the heat?",
+            "any": [
+              [
+                "remov*|take* out",
+                "delivery tube|tube"
+              ],
+              [
+                "suck*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 8,
+            "mark": 6,
+            "requires": [
+              1,
+              5,
+              7,
+              10
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "requires": [
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "To analyse each sample, measure its pH using universal indicator paper or a pH meter. Weigh a clean, dry evaporating basin. Add 50 cm³ of the sample, measured with a measuring cylinder. Heat gently to evaporate all the water, then let the basin cool and reweigh it. The mass of dissolved solids is the difference between the two masses. Compare the two samples: sea water leaves much more dissolved solid than tap water. To purify the sea water, put it in a conical flask with anti-bumping granules and fit a bung with a thermometer and a delivery tube. Heat the sea water until it boils. The steam passes along the delivery tube into a test tube cooled in a beaker of ice and water, where it condenses. Check the thermometer reads 100 °C. Test the distillate: pure water has a pH of 7 and leaves no residue when evaporated. Remove the delivery tube from the test tube before stopping heating to prevent suck-back.",
+        "tests": [
+          {
+            "answer": "To analyse each sample, measure its pH using universal indicator paper or a pH meter. Weigh a clean, dry evaporating basin. Add 50 cm³ of the sample, measured with a measuring cylinder. Heat gently to evaporate all the water, then let the basin cool and reweigh it. The mass of dissolved solids is the difference between the two masses. Compare the two samples: sea water leaves much more dissolved solid than tap water. To purify the sea water, put it in a conical flask with anti-bumping granules and fit a bung with a thermometer and a delivery tube. Heat the sea water until it boils. The steam passes along the delivery tube into a test tube cooled in a beaker of ice and water, where it condenses. Check the thermometer reads 100 °C. Test the distillate: pure water has a pH of 7 and leaves no residue when evaporated. Remove the delivery tube from the test tube before stopping heating to prevent suck-back.",
+            "expect": 6
+          },
+          {
+            "answer": "Measure the pH with universal indicator. Weigh an evaporating basin, add 50 cm³ of water and evaporate it, then reweigh. Distil the sea water and collect the water that condenses.",
+            "expect": 5
+          },
+          {
+            "answer": "Test the pH of both samples. Boil the sea water and collect the water that condenses.",
+            "expect": 2
+          },
+          {
+            "answer": "Look at the water to see if it is clean.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

@@ -408,7 +408,41 @@
       "markScheme": [
         "1 mark: a magnet that produces its own magnetic field (all the time)"
       ],
-      "explanation": "A permanent magnet does not need an external field to be magnetic; it always has its own magnetic field."
+      "explanation": "A permanent magnet does not need an external field to be magnetic; it always has its own magnetic field.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A magnet that produces its own magnetic field (all the time)",
+            "hint": "Say what a permanent magnet has without any help.",
+            "any": [
+              [
+                "own|itself|always|all the time|permanently",
+                "magnetic field|field|magnetism|magnetic"
+              ]
+            ],
+            "reject": [
+              [
+                "only when|only in a|only if"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A magnet that produces its own magnetic field all the time.",
+        "tests": [
+          {
+            "answer": "It has its own magnetic field.",
+            "expect": 1
+          },
+          {
+            "answer": "A magnet that is only magnetic when it is in a magnetic field.",
+            "expect": 0
+          },
+          {
+            "answer": "A strong magnet.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-poles-of-a-magnet-q12",
@@ -429,7 +463,91 @@
         "1 mark: any two of iron, steel, nickel, cobalt",
         "1 mark: any non-magnetic metal, such as copper, aluminium, gold, brass"
       ],
-      "explanation": "Only iron, steel, nickel and cobalt are magnetic. Most other metals, such as copper and aluminium, are not attracted to magnets."
+      "explanation": "Only iron, steel, nickel and cobalt are magnetic. Most other metals, such as copper and aluminium, are not attracted to magnets.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Any two of iron, steel, nickel, cobalt",
+            "hint": "Name two metals attracted by a magnet.",
+            "any": [
+              [
+                "iron",
+                "steel"
+              ],
+              [
+                "iron",
+                "nickel"
+              ],
+              [
+                "iron",
+                "cobalt"
+              ],
+              [
+                "steel",
+                "nickel"
+              ],
+              [
+                "steel",
+                "cobalt"
+              ],
+              [
+                "nickel",
+                "cobalt"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "not magnetic|nonmagnetic|non-magnetic|isnt magnetic",
+                  "iron|steel|nickel|cobalt"
+                ],
+                "ordered": true
+              },
+              [
+                "copper is magnetic|aluminium is magnetic|copper and aluminium are magnetic"
+              ]
+            ]
+          },
+          {
+            "text": "Any non-magnetic metal, such as copper, aluminium, gold, brass",
+            "hint": "Name a metal that is not attracted by a magnet.",
+            "any": [
+              [
+                "not|nonmagnetic|non-magnetic|isnt|non|no",
+                "copper|aluminium|aluminum|gold|brass|silver|zinc|tin|lead|magnesium|titanium"
+              ],
+              {
+                "terms": [
+                  "iron|steel|nickel|cobalt",
+                  "iron|steel|nickel|cobalt",
+                  "copper|aluminium|aluminum|gold|brass|silver|zinc|tin|lead|magnesium|titanium"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "copper is magnetic|aluminium is magnetic|aluminum is magnetic|gold is magnetic"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Iron and nickel are magnetic. Copper is not magnetic.",
+        "tests": [
+          {
+            "answer": "Magnetic: iron, cobalt. Not magnetic: copper.",
+            "expect": 2
+          },
+          {
+            "answer": "Iron and copper are magnetic. Aluminium is not.",
+            "expect": 1
+          },
+          {
+            "answer": "Gold and silver are magnetic. Iron is not.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-poles-of-a-magnet-q13",
@@ -449,7 +567,66 @@
         "1 mark: pair A (north pole near south pole) attract",
         "1 mark: pair B (south pole near south pole) repel"
       ],
-      "explanation": "Unlike poles attract and like poles repel."
+      "explanation": "Unlike poles attract and like poles repel.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Pair A (north pole near south pole) attract",
+            "hint": "Say what happens to pair A.",
+            "any": [
+              {
+                "terms": [
+                  "a",
+                  "attract*|pull* together|move* together|stick*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "a repel*|pair a repel*|a will repel|a would repel|a push* apart|a move* apart|b attract*|pair b attract*|b will attract|b would attract"
+              ]
+            ]
+          },
+          {
+            "text": "Pair B (south pole near south pole) repel",
+            "hint": "Say what happens to pair B.",
+            "any": [
+              {
+                "terms": [
+                  "b",
+                  "repel*|push* apart|move* apart|push* away"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "b attract*|pair b attract*|b will attract|b would attract|a repel*|pair a repel*|a will repel|a would repel"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The magnets in pair A attract each other. The magnets in pair B repel each other.",
+        "tests": [
+          {
+            "answer": "A attract, B repel",
+            "expect": 2
+          },
+          {
+            "answer": "Pair A attract.",
+            "expect": 1
+          },
+          {
+            "answer": "A repel and B attract.",
+            "expect": 0
+          },
+          {
+            "answer": "They both move.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-poles-of-a-magnet-q14",
@@ -467,7 +644,53 @@
         "1 mark: the magnets (objects) do not need to touch for the force to act",
         "1 mark: the force acts because each magnet is in the other's magnetic field"
       ],
-      "explanation": "Non-contact forces act across a gap. Magnets attract or repel when separated because the magnetic field of one acts on the other."
+      "explanation": "Non-contact forces act across a gap. Magnets attract or repel when separated because the magnetic field of one acts on the other.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The magnets (objects) do not need to touch for the force to act",
+            "hint": "Say whether the magnets have to touch.",
+            "any": [
+              [
+                "not|dont|no|without|never|doesnt",
+                "touch*|contact"
+              ],
+              [
+                "distance|gap|apart|separated|across"
+              ]
+            ]
+          },
+          {
+            "text": "The force acts because each magnet is in the other's magnetic field",
+            "hint": "Say what carries the force between them.",
+            "any": [
+              [
+                "field",
+                "other|each|in|within|act*|exert*|through|extends|around"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The magnets do not need to touch for the force to act. The force acts because each magnet is in the other magnet's magnetic field.",
+        "tests": [
+          {
+            "answer": "The magnets do not need to touch for the force to act. The force acts because each magnet is in the other magnet's magnetic field.",
+            "expect": 2
+          },
+          {
+            "answer": "The magnets do not have to touch.",
+            "expect": 1
+          },
+          {
+            "answer": "Because magnets are metal.",
+            "expect": 0
+          },
+          {
+            "answer": "Because the magnets touch each other.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-poles-of-a-magnet-q15",
@@ -486,7 +709,66 @@
         "1 mark: it loses most or all of its magnetism (quickly)",
         "1 mark: (soft) iron"
       ],
-      "explanation": "Induced magnetism depends on the external field. Soft iron loses almost all of it as soon as the field is removed."
+      "explanation": "Induced magnetism depends on the external field. Soft iron loses almost all of it as soon as the field is removed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It loses most or all of its magnetism (quickly)",
+            "hint": "Say what happens to its magnetism.",
+            "any": [
+              [
+                "lose*|lost",
+                "magnetism|magnetic|magnetis*"
+              ],
+              [
+                "no longer|stops being|stop being",
+                "magnet*"
+              ],
+              [
+                "demagnetis*|demagnetiz*"
+              ]
+            ],
+            "reject": [
+              [
+                "keeps|retains|stays magnetic|remains magnetic"
+              ]
+            ]
+          },
+          {
+            "text": "(Soft) iron",
+            "hint": "Name a material that behaves this way.",
+            "any": [
+              [
+                "iron|nickel"
+              ]
+            ],
+            "reject": [
+              [
+                "steel"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It loses most or all of its magnetism quickly. An example is soft iron.",
+        "tests": [
+          {
+            "answer": "It loses most or all of its magnetism quickly. An example is soft iron.",
+            "expect": 2
+          },
+          {
+            "answer": "It loses its magnetism.",
+            "expect": 1
+          },
+          {
+            "answer": "It stays magnetic. Steel.",
+            "expect": 0
+          },
+          {
+            "answer": "It becomes stronger. Copper.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-poles-of-a-magnet-q16",
@@ -506,7 +788,69 @@
         "1 mark: if the bar is a magnet, the end labelled N repels a north pole (or the N of a compass needle is pushed away)",
         "1 mark: repulsion is needed because attraction also happens with unmagnetised magnetic material"
       ],
-      "explanation": "Only repulsion proves magnetism, because a magnet also attracts unmagnetised iron or steel."
+      "explanation": "Only repulsion proves magnetism, because a magnet also attracts unmagnetised iron or steel.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Bring a known pole (or compass) near the end labelled N",
+            "hint": "Say what you would bring near the bar.",
+            "any": [
+              [
+                "compass|another magnet|known magnet|north pole of|bar magnet|second magnet|magnet",
+                "near|close|towards|next to|bring|put|hold"
+              ]
+            ]
+          },
+          {
+            "text": "If the bar is a magnet, the end labelled N repels a north pole (or the N of a compass needle is pushed away)",
+            "hint": "Say what result proves it is a magnet.",
+            "any": [
+              [
+                "repel*|push* away|pushed away|repulsion|moves away|pushes"
+              ]
+            ],
+            "reject": [
+              [
+                "it attracts so it is a magnet|if it attracts it is a magnet|attraction proves"
+              ]
+            ]
+          },
+          {
+            "text": "Repulsion is needed because attraction also happens with unmagnetised magnetic material",
+            "hint": "Explain why attraction alone does not prove it.",
+            "any": [
+              [
+                "attract*",
+                "also|any|unmagnetised|unmagnetized|iron|steel|magnetic material|not magnetised|even"
+              ],
+              [
+                "only",
+                "repulsion|repel*",
+                "prove*|test|shows|sure|magnet"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Bring the north pole of another magnet near the end labelled N. If the bar is a magnet, the end labelled N repels the north pole. Repulsion is needed, because attraction would also happen with an unmagnetised magnetic material such as iron.",
+        "tests": [
+          {
+            "answer": "Bring the north pole of another magnet near the end labelled N. If the bar is a magnet, the end labelled N repels the north pole. Repulsion is needed, because attraction would also happen with an unmagnetised magnetic material such as iron.",
+            "expect": 3
+          },
+          {
+            "answer": "Bring a magnet's north pole near the N end and it will repel.",
+            "expect": 2
+          },
+          {
+            "answer": "See if it attracts a paper clip.",
+            "expect": 0
+          },
+          {
+            "answer": "Bring a magnet near it and if it attracts it is a magnet.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p7-poles-of-a-magnet-q17",
@@ -524,7 +868,56 @@
         "1 mark: steel is a magnetic material and becomes an induced magnet, so it is attracted",
         "1 mark: aluminium is not a magnetic material, so no magnetism is induced"
       ],
-      "explanation": "Magnetism is induced only in magnetic materials. The steel door is attracted; aluminium is unaffected."
+      "explanation": "Magnetism is induced only in magnetic materials. The steel door is attracted; aluminium is unaffected.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Steel is a magnetic material and becomes an induced magnet, so it is attracted",
+            "hint": "Say what kind of material steel is.",
+            "any": [
+              [
+                "steel",
+                "magnetic|induced|magnetis*|magnetiz*"
+              ]
+            ],
+            "reject": [
+              [
+                "steel is not magnetic|steel isnt magnetic"
+              ]
+            ]
+          },
+          {
+            "text": "Aluminium is not a magnetic material, so no magnetism is induced",
+            "hint": "Say what kind of material aluminium is.",
+            "any": [
+              [
+                "aluminium|aluminum",
+                "not|isnt|nonmagnetic|non-magnetic|no"
+              ]
+            ],
+            "reject": [
+              [
+                "aluminium is magnetic|aluminum is magnetic"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Steel is a magnetic material, so it becomes an induced magnet and is attracted to the fridge magnet. Aluminium is not a magnetic material, so no magnetism is induced in it.",
+        "tests": [
+          {
+            "answer": "Steel is magnetic and aluminium is not.",
+            "expect": 2
+          },
+          {
+            "answer": "Steel is magnetic.",
+            "expect": 1
+          },
+          {
+            "answer": "Aluminium is too light.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-poles-of-a-magnet-q18",
@@ -545,7 +938,68 @@
         "1 mark: so unlike poles face each other and attraction happens whichever end is used",
         "1 mark: the second bar magnet has fixed poles, so one end of the first magnet is a like pole and repels"
       ],
-      "explanation": "Induced poles always arrange themselves to cause attraction. A permanent magnet's poles are fixed, so one combination of ends gives like poles, which repel."
+      "explanation": "Induced poles always arrange themselves to cause attraction. A permanent magnet's poles are fixed, so one combination of ends gives like poles, which repel.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The iron nail becomes an induced magnet with the opposite pole nearest the magnet",
+            "hint": "Say what happens to the nail near the magnet.",
+            "any": [
+              [
+                "induced|becomes a magnet|magnetised|magnetized|magnetis*"
+              ]
+            ]
+          },
+          {
+            "text": "So unlike poles face each other and attraction happens whichever end is used",
+            "hint": "Explain why either end attracts the nail.",
+            "any": [
+              [
+                "unlike|opposite",
+                "attract*"
+              ],
+              [
+                "always|whichever",
+                "attract*|unlike|opposite"
+              ]
+            ]
+          },
+          {
+            "text": "The second bar magnet has fixed poles, so one end of the first magnet is a like pole and repels",
+            "hint": "Explain why only one end attracts the second magnet.",
+            "any": [
+              [
+                "fixed|permanent|own|already|cannot change|cant change|dont change|do not change",
+                "pole*"
+              ],
+              [
+                "like|same",
+                "pole*",
+                "repel*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The iron nail becomes an induced magnet, with the opposite pole nearest the magnet. So unlike poles always face each other and the nail is attracted whichever end is used. The second bar magnet has fixed poles, so with one end of the first magnet like poles face each other and they repel.",
+        "tests": [
+          {
+            "answer": "The iron nail becomes an induced magnet, with the opposite pole nearest the magnet. So unlike poles always face each other and the nail is attracted whichever end is used. The second bar magnet has fixed poles, so with one end of the first magnet like poles face each other and they repel.",
+            "expect": 3
+          },
+          {
+            "answer": "The nail becomes an induced magnet. Like poles repel.",
+            "expect": 2
+          },
+          {
+            "answer": "Because the nail is made of iron.",
+            "expect": 0
+          },
+          {
+            "answer": "Magnets attract all metals.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-poles-of-a-magnet-q19",
@@ -566,7 +1020,56 @@
         "1 mark: each clip was an induced magnet in the magnet's field",
         "1 mark: when removed from the field the clips lose (most of) their magnetism, so they no longer attract each other"
       ],
-      "explanation": "Each clip was magnetised by the field of the magnet and the clips above it. Without the field, the induced magnetism is lost quickly and the attraction stops."
+      "explanation": "Each clip was magnetised by the field of the magnet and the clips above it. Without the field, the induced magnetism is lost quickly and the attraction stops.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Each clip was an induced magnet in the magnet's field",
+            "hint": "Say what each clip was while in the field.",
+            "any": [
+              [
+                "induced|magnetis*|magnetiz*|became a magnet|become magnets|becomes a magnet|temporary magnet*"
+              ]
+            ]
+          },
+          {
+            "text": "When removed from the field the clips lose (most of) their magnetism, so they no longer attract each other",
+            "hint": "Say what happens to the clips' magnetism when the field is removed.",
+            "any": [
+              [
+                "lose*|lost",
+                "magnetism|magnetic|magnetis*"
+              ],
+              [
+                "no longer|stops being|stop being",
+                "magnet*"
+              ],
+              [
+                "demagnetis*|demagnetiz*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Each clip was an induced magnet in the magnet's field. When the top clip is pulled away from the field, the clips lose most of their magnetism, so they no longer attract each other.",
+        "tests": [
+          {
+            "answer": "Each clip was an induced magnet in the magnet's field. When the top clip is pulled away from the field, the clips lose most of their magnetism, so they no longer attract each other.",
+            "expect": 2
+          },
+          {
+            "answer": "The clips were induced magnets.",
+            "expect": 1
+          },
+          {
+            "answer": "Gravity pulls them down.",
+            "expect": 0
+          },
+          {
+            "answer": "The clips are too heavy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-poles-of-a-magnet-q20",
@@ -584,7 +1087,48 @@
       "markScheme": [
         "1 mark: any valid example, such as a compass needle, fridge door seal, fridge magnet or magnetic door catch"
       ],
-      "explanation": "Permanent magnets are used wherever a magnetic force is needed without electricity, such as in compasses and door catches."
+      "explanation": "Permanent magnets are used wherever a magnetic force is needed without electricity, such as in compasses and door catches.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Any valid example, such as a compass needle, fridge door seal, fridge magnet or magnetic door catch",
+            "hint": "Name an everyday object that uses a permanent magnet.",
+            "any": [
+              [
+                "fridge"
+              ],
+              [
+                "compass*"
+              ],
+              [
+                "catch*|cupboard|door"
+              ],
+              [
+                "speaker|loudspeaker|microphone|motor|generator|headphone*"
+              ],
+              [
+                "badge|toy|whiteboard|bag|clasp|jewellery|jewelry|knife rack|tool rack"
+              ]
+            ]
+          }
+        ],
+        "firstN": 1,
+        "modelAnswer": "A fridge magnet.",
+        "tests": [
+          {
+            "answer": "compass",
+            "expect": 1
+          },
+          {
+            "answer": "an electromagnet in a scrapyard crane",
+            "expect": 0
+          },
+          {
+            "answer": "a battery",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-poles-of-a-magnet-q21",
@@ -640,7 +1184,139 @@
         "Level 1 (1 to 2 marks): simple statements about one type of magnet, with limited comparison.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A good answer links both types: both have poles and exert non-contact forces, but only permanent magnets have their own field and can repel; induced magnets only attract and quickly lose their magnetism."
+      "explanation": "A good answer links both types: both have poles and exert non-contact forces, but only permanent magnets have their own field and can repel; induced magnets only attract and quickly lose their magnetism.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Permanent magnets produce their own magnetic field",
+            "hint": "Say what a permanent magnet has.",
+            "any": [
+              [
+                "permanent",
+                "own|always|all the time"
+              ]
+            ]
+          },
+          {
+            "text": "Induced magnets become magnets only when placed in a magnetic field",
+            "hint": "Say when an induced magnet is magnetic.",
+            "any": [
+              [
+                "induced",
+                "only|when|placed|in a field|in a magnetic field"
+              ]
+            ]
+          },
+          {
+            "text": "Induced magnets lose most or all of their magnetism quickly when removed",
+            "hint": "Say what happens when an induced magnet leaves the field.",
+            "any": [
+              [
+                "lose*|lost",
+                "magnetism|magnetic|magnetis*"
+              ],
+              [
+                "no longer|stops being|stop being",
+                "magnet*"
+              ],
+              [
+                "demagnetis*|demagnetiz*"
+              ]
+            ]
+          },
+          {
+            "text": "Induced magnetism always causes attraction",
+            "hint": "Think about the force from induced magnetism.",
+            "any": [
+              [
+                "induced",
+                "always|only",
+                "attract*"
+              ],
+              [
+                "always attract*"
+              ]
+            ]
+          },
+          {
+            "text": "Permanent magnets can attract or repel other magnets",
+            "hint": "Think about the forces a permanent magnet can exert.",
+            "any": [
+              [
+                "permanent",
+                "repel*"
+              ]
+            ]
+          },
+          {
+            "text": "Permanent magnets often made of steel, induced magnets often soft iron",
+            "hint": "Name the materials usually used.",
+            "any": [
+              [
+                "permanent",
+                "steel"
+              ],
+              [
+                "induced",
+                "iron"
+              ],
+              [
+                "steel",
+                "iron"
+              ]
+            ]
+          },
+          {
+            "text": "Both have north and south poles and exert non-contact forces",
+            "hint": "Give a similarity.",
+            "any": [
+              [
+                "both",
+                "pole*|noncontact|non-contact|attract*|field"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              2
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Permanent magnets produce their own magnetic field, whereas induced magnets only become magnets when they are placed in a magnetic field. Induced magnets lose most or all of their magnetism quickly when removed from the field. Induced magnetism always causes attraction, but permanent magnets can attract or repel other magnets. Permanent magnets are often made of steel, while induced magnets are often soft iron. Both have north and south poles and exert non-contact forces.",
+        "tests": [
+          {
+            "answer": "A permanent magnet has its own magnetic field.",
+            "expect": 1
+          },
+          {
+            "answer": "Permanent magnets produce their own field, whereas induced magnets only become magnets in a magnetic field. Induced magnets lose their magnetism when removed, so they always attract.",
+            "expect": 4
+          },
+          {
+            "answer": "They are both magnets.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-poles-of-a-magnet-q24",
@@ -659,7 +1335,171 @@
         "Level 1 (1 to 2 marks): simple statements, such as aluminium is not magnetic or magnets attract iron.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Aluminium shows no force with either bar. The magnet and iron always attract, because the iron becomes an induced magnet. Because a magnet's forces are strongest at its poles, the end of the true magnet attracts the middle of the iron bar strongly, but the end of the iron bar is hardly attracted to the middle of the magnet."
+      "explanation": "Aluminium shows no force with either bar. The magnet and iron always attract, because the iron becomes an induced magnet. Because a magnet's forces are strongest at its poles, the end of the true magnet attracts the middle of the iron bar strongly, but the end of the iron bar is hardly attracted to the middle of the magnet.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Bring the ends of pairs of bars together",
+            "hint": "Say what she should do with the bars.",
+            "any": [
+              [
+                "bring|hold|put|touch|test|try",
+                "together|pairs|each|other bar|ends|end"
+              ]
+            ]
+          },
+          {
+            "text": "Aluminium is not a magnetic material, so it is neither attracted nor repelled by any bar",
+            "hint": "Say how to identify the aluminium bar.",
+            "any": [
+              [
+                "aluminium|aluminum",
+                "not|isnt|nonmagnetic|non-magnetic|no|neither|nothing|wont|doesnt"
+              ]
+            ],
+            "reject": [
+              [
+                "aluminium is magnetic|aluminium will attract|aluminium attracts"
+              ]
+            ]
+          },
+          {
+            "text": "The pair that attracts must be the magnet and the iron",
+            "hint": "Say what the attracting pair tells you.",
+            "any": [
+              [
+                "attract*",
+                "magnet",
+                "iron"
+              ]
+            ]
+          },
+          {
+            "text": "Touch the end of one bar to the middle of the other",
+            "hint": "Describe the test that separates the magnet from the iron.",
+            "any": [
+              [
+                "end",
+                "middle|centre|center"
+              ]
+            ]
+          },
+          {
+            "text": "A magnet's force is weakest in the middle and strongest at its poles (ends)",
+            "hint": "Explain why the middle of a bar matters.",
+            "any": [
+              [
+                "weak*|no force|little force|hardly|least",
+                "middle|centre|center"
+              ],
+              [
+                "strongest|strong*",
+                "end*|pole*"
+              ]
+            ]
+          },
+          {
+            "text": "If the end of Y strongly attracts the middle of X, Y is the magnet; if hardly attracted, X is the magnet",
+            "hint": "Say how to interpret the result.",
+            "any": [
+              [
+                "middle|centre|center",
+                "attract*|stick*|pull*",
+                "strong*|still|is the magnet|must be the magnet"
+              ],
+              [
+                "middle|centre|center",
+                "hardly|barely|weak*|little|not|doesnt|no",
+                "attract*|force|stick*"
+              ]
+            ]
+          },
+          {
+            "text": "Induced magnetism always attracts, so repulsion cannot be used with only one magnet",
+            "hint": "Explain why you cannot just look for repulsion.",
+            "any": [
+              [
+                "induced",
+                "attract*"
+              ],
+              [
+                "repel*|repulsion",
+                "cannot|cant|not|never|only one|no"
+              ]
+            ]
+          },
+          {
+            "text": "Iron is a magnetic material and becomes an induced magnet",
+            "hint": "Say why the iron is attracted.",
+            "any": [
+              [
+                "iron",
+                "induced|magnetic material|magnetis*|magnetiz*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              4,
+              5
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              2,
+              4
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Bring the ends of pairs of bars together. Aluminium is not a magnetic material, so the bar that is not attracted or repelled by either of the others is the aluminium. The pair that attracts must be the magnet and the iron, because iron is a magnetic material and becomes an induced magnet. Induced magnetism always attracts, so repulsion cannot be used to tell them apart. Instead, touch the end of one bar to the middle of the other. A magnet's force is weakest in the middle and strongest at its poles. So if the end of bar Y strongly attracts the middle of bar X, Y is the magnet; if the end of Y is hardly attracted to the middle of X, then X is the magnet.",
+        "tests": [
+          {
+            "answer": "Bring the ends of pairs of bars together. Aluminium is not a magnetic material, so the bar that is not attracted or repelled by either of the others is the aluminium. The pair that attracts must be the magnet and the iron, because iron is a magnetic material and becomes an induced magnet. Induced magnetism always attracts, so repulsion cannot be used to tell them apart. Instead, touch the end of one bar to the middle of the other. A magnet's force is weakest in the middle and strongest at its poles. So if the end of bar Y strongly attracts the middle of bar X, Y is the magnet; if the end of Y is hardly attracted to the middle of X, then X is the magnet.",
+            "expect": 6
+          },
+          {
+            "answer": "Aluminium is not magnetic.",
+            "expect": 1
+          },
+          {
+            "answer": "Bring the bars together. The aluminium is not attracted to anything, so it is not magnetic. The magnet and iron attract each other.",
+            "expect": 3
+          },
+          {
+            "answer": "Look at which one is shiny.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p7-poles-of-a-magnet-q25",
@@ -674,7 +1514,126 @@
         "Level 1 (1 to 2 marks): states that the nail is magnetic or becomes a magnet, with little explanation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The key idea is that the induced pole at the near end is always opposite to the pole of the magnet, so the force is always attractive."
+      "explanation": "The key idea is that the induced pole at the near end is always opposite to the pole of the magnet, so the force is always attractive.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The nail is a magnetic material",
+            "hint": "Say what kind of material the nail is.",
+            "any": [
+              [
+                "nail|iron",
+                "magnetic material|magnetic"
+              ]
+            ]
+          },
+          {
+            "text": "In the magnet's field it becomes an induced magnet",
+            "hint": "Say what happens to the nail in the field.",
+            "any": [
+              [
+                "induced|becomes a magnet|magnetised|magnetized|magnetis*"
+              ]
+            ]
+          },
+          {
+            "text": "Near the north pole, the near end of the nail becomes a south pole",
+            "hint": "Say which pole is induced near the north pole.",
+            "any": [
+              {
+                "terms": [
+                  "north",
+                  "becomes|is|forms|induced|will be|turns into|has",
+                  "south"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Near the south pole, the near end becomes a north pole",
+            "hint": "Say which pole is induced near the south pole.",
+            "any": [
+              {
+                "terms": [
+                  "south",
+                  "becomes|is|forms|induced|will be|turns into|has",
+                  "north"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Unlike poles attract in both cases",
+            "hint": "Say what force acts between unlike poles.",
+            "any": [
+              [
+                "unlike|opposite|different",
+                "pole*",
+                "attract*"
+              ]
+            ]
+          },
+          {
+            "text": "So induced magnetism always causes attraction",
+            "hint": "Draw the conclusion.",
+            "any": [
+              [
+                "always",
+                "attract*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              2
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The nail is a magnetic material, so in the magnet's field it becomes an induced magnet. Near the north pole, the near end of the nail becomes a south pole. Near the south pole, the near end becomes a north pole. Unlike poles attract in both cases, so induced magnetism always causes attraction.",
+        "tests": [
+          {
+            "answer": "The nail is a magnetic material, so in the magnet's field it becomes an induced magnet. Near the north pole, the near end of the nail becomes a south pole. Near the south pole, the near end becomes a north pole. Unlike poles attract in both cases, so induced magnetism always causes attraction.",
+            "expect": 4
+          },
+          {
+            "answer": "The nail becomes a magnet.",
+            "expect": 1
+          },
+          {
+            "answer": "Near the north pole, the near end becomes a north pole. Near the south pole, it becomes a south pole.",
+            "expect": 0
+          },
+          {
+            "answer": "The nail becomes an induced magnet. Near the north pole, the near end becomes a south pole. Unlike poles attract, so it is attracted.",
+            "expect": 3
+          }
+        ]
+      }
     },
     {
       "id": "p7-poles-of-a-magnet-q26",
@@ -714,7 +1673,56 @@
         "1 mark: steel keeps (retains) its magnetism",
         "1 mark: soft iron would lose its magnetism quickly so the needle would no longer line up with the Earth's field"
       ],
-      "explanation": "A compass needle must remain a magnet permanently. Soft iron is an induced magnet material that loses magnetism quickly."
+      "explanation": "A compass needle must remain a magnet permanently. Soft iron is an induced magnet material that loses magnetism quickly.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Steel keeps (retains) its magnetism",
+            "hint": "Say what steel does with its magnetism.",
+            "any": [
+              [
+                "steel",
+                "keep*|retain*|stays|permanent|doesnt lose|does not lose|holds|remains"
+              ]
+            ],
+            "reject": [
+              [
+                "steel",
+                "loses"
+              ]
+            ]
+          },
+          {
+            "text": "Soft iron would lose its magnetism quickly so the needle would no longer line up with the Earth's field",
+            "hint": "Say what would happen with soft iron.",
+            "any": [
+              [
+                "iron",
+                "lose*|lost|temporary|induced|doesnt keep|does not keep|not keep"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Steel keeps its magnetism. Soft iron would lose its magnetism quickly, so the needle would no longer line up with the Earth's field.",
+        "tests": [
+          {
+            "answer": "Steel keeps its magnetism. Soft iron would lose its magnetism quickly, so the needle would no longer line up with the Earth's field.",
+            "expect": 2
+          },
+          {
+            "answer": "Steel keeps its magnetism.",
+            "expect": 1
+          },
+          {
+            "answer": "Steel is stronger.",
+            "expect": 0
+          },
+          {
+            "answer": "Soft iron is too heavy.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

@@ -206,7 +206,70 @@
         "1 mark: auxin causes cells on the shaded side to elongate (grow longer) more",
         "1 mark: so the shaded side grows faster than the light side and the shoot bends towards the light"
       ],
-      "explanation": "The bending comes from unequal growth. Auxin does not make cells on the light side shrink: the shaded side simply grows more."
+      "explanation": "The bending comes from unequal growth. Auxin does not make cells on the light side shrink: the shaded side simply grows more.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Auxin builds up (moves) to the shaded side of the shoot",
+            "hint": "Where does the auxin go?",
+            "any": [
+              [
+                "auxin",
+                "shade*|shadow*|dark side|darker side|away from the light|away from light"
+              ]
+            ]
+          },
+          {
+            "text": "Auxin causes cells on the shaded side to elongate (grow longer) more",
+            "hint": "What does auxin do to the cells in a shoot?",
+            "any": [
+              [
+                "elongat*|grow* longer|longer|stretch*|expand*",
+                "cell*"
+              ]
+            ],
+            "reject": [
+              [
+                "light side|lit side",
+                "shrink*"
+              ]
+            ]
+          },
+          {
+            "text": "So the shaded side grows faster than the light side and the shoot bends towards the light",
+            "hint": "How does this make the shoot bend?",
+            "any": [
+              [
+                "bend*|bent|curv*|turn*",
+                "light"
+              ],
+              [
+                "unequal|uneven|different",
+                "growth|grow*|elongation"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Auxin moves to the shaded side of the shoot. Auxin causes the cells on the shaded side to elongate more. So the shaded side grows faster than the light side, and the shoot bends towards the light.",
+        "tests": [
+          {
+            "answer": "Auxin moves to the shaded side of the shoot. Auxin causes the cells on the shaded side to elongate more. So the shaded side grows faster than the light side, and the shoot bends towards the light.",
+            "expect": 3
+          },
+          {
+            "answer": "Auxin goes to the shaded side and the shoot bends towards the light.",
+            "expect": 2
+          },
+          {
+            "answer": "Light kills auxin on the light side, so the cells there shrink.",
+            "expect": 0
+          },
+          {
+            "answer": "The plant wants light so it grows towards it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp8-q04",
@@ -361,7 +424,84 @@
       "markScheme": [
         "1 mark each, up to 2: number of seeds; volume of water added; temperature; type of seed; amount of cotton wool; length of time"
       ],
-      "explanation": "These variables affect germination and growth, so they must be controlled. Only the direction of light should differ between the dishes."
+      "explanation": "These variables affect germination and growth, so they must be controlled. Only the direction of light should differ between the dishes.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Number of seeds",
+            "hint": "Think about the seeds in each dish.",
+            "any": [
+              [
+                "number|amount|how many|quantity",
+                "seed*"
+              ]
+            ]
+          },
+          {
+            "text": "Volume of water added",
+            "hint": "Think about what the seeds need to germinate.",
+            "any": [
+              [
+                "volume|amount|quantity",
+                "water"
+              ]
+            ]
+          },
+          {
+            "text": "Temperature",
+            "hint": "Think about the conditions around the dishes.",
+            "any": [
+              [
+                "temperature"
+              ]
+            ]
+          },
+          {
+            "text": "Type of seed",
+            "hint": "Think about the kind of plant.",
+            "any": [
+              [
+                "type|species|variety|kind",
+                "seed*|cress|plant*"
+              ]
+            ]
+          },
+          {
+            "text": "Amount of cotton wool",
+            "hint": "Think about what the seeds grow on.",
+            "any": [
+              [
+                "cotton wool|cotton"
+              ]
+            ]
+          },
+          {
+            "text": "Length of time",
+            "hint": "Think about how long they grow for.",
+            "any": [
+              [
+                "time|days|duration|how long"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The number of seeds; the volume of water added.",
+        "tests": [
+          {
+            "answer": "The number of seeds; the volume of water added.",
+            "expect": 2
+          },
+          {
+            "answer": "Direction of light; temperature; number of seeds",
+            "expect": 1
+          },
+          {
+            "answer": "Light; colour of the dish",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp8-q10",
@@ -381,7 +521,56 @@
         "1 mark: individual seedlings vary (and some may not germinate)",
         "1 mark: so a mean can be calculated, reducing the effect of unusual seedlings and giving more representative results"
       ],
-      "explanation": "One seedling could be unusual or fail to grow. Measuring many and calculating a mean gives a more reliable picture of how seedlings respond."
+      "explanation": "One seedling could be unusual or fail to grow. Measuring many and calculating a mean gives a more reliable picture of how seedlings respond.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Individual seedlings vary (and some may not germinate)",
+            "hint": "Are all seeds the same?",
+            "any": [
+              [
+                "vary|varies|variation|different|differ*|unusual|anomal*",
+                "seed*|seedling*|plant*|individual*"
+              ],
+              [
+                "germinat*",
+                "not|some|may|fail*|might|dont|wont"
+              ]
+            ]
+          },
+          {
+            "text": "So a mean can be calculated, reducing the effect of unusual seedlings and giving more representative results",
+            "hint": "What can you do with results from 10 seedlings?",
+            "any": [
+              [
+                "mean|average"
+              ],
+              [
+                "representative"
+              ],
+              [
+                "reduce*|minimi*",
+                "effect|anomal*|unusual|variation"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Individual seedlings vary, and some may not germinate. So a mean can be calculated, which reduces the effect of unusual seedlings and gives more representative results.",
+        "tests": [
+          {
+            "answer": "Individual seedlings vary, and some may not germinate. So a mean can be calculated, which reduces the effect of unusual seedlings and gives more representative results.",
+            "expect": 2
+          },
+          {
+            "answer": "Some seeds might not germinate.",
+            "expect": 1
+          },
+          {
+            "answer": "To make it a fair test and get more results.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp8-q11",
@@ -421,7 +610,66 @@
         "1 mark: in roots, auxin inhibits cell elongation",
         "1 mark: so the upper side grows more than the lower side and the root bends downwards"
       ],
-      "explanation": "The key difference from shoots is that auxin inhibits elongation in roots. More auxin on the lower side means the lower side grows less, so the root curves downwards."
+      "explanation": "The key difference from shoots is that auxin inhibits elongation in roots. More auxin on the lower side means the lower side grows less, so the root curves downwards.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Auxin builds up on the lower side of the root because of gravity",
+            "hint": "Where does the auxin collect in a horizontal root?",
+            "any": [
+              [
+                "auxin",
+                "lower side|bottom|underside|under side|lower half|lower surface"
+              ]
+            ]
+          },
+          {
+            "text": "In roots, auxin inhibits cell elongation",
+            "hint": "How is the effect of auxin in roots different from shoots?",
+            "any": [
+              [
+                "auxin",
+                "inhibit*|slow*|reduce*|less|stop*|prevent*|decrease*",
+                "elongat*|growth|grow*"
+              ],
+              [
+                "inhibit*",
+                "elongat*|growth"
+              ]
+            ]
+          },
+          {
+            "text": "So the upper side grows more than the lower side and the root bends downwards",
+            "hint": "Which side grows more?",
+            "any": [
+              [
+                "upper|top",
+                "grow*|elongat*|longer|faster|more"
+              ],
+              [
+                "lower|bottom|underside",
+                "grow*",
+                "less|slower"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Auxin builds up on the lower side of the root because of gravity. In roots, auxin inhibits cell elongation. So the upper side grows more than the lower side and the root bends downwards.",
+        "tests": [
+          {
+            "answer": "Auxin builds up on the lower side of the root because of gravity. In roots, auxin inhibits cell elongation. So the upper side grows more than the lower side and the root bends downwards.",
+            "expect": 3
+          },
+          {
+            "answer": "Gravity makes auxin collect on the bottom of the root. So the root bends down.",
+            "expect": 1
+          },
+          {
+            "answer": "Roots grow towards water.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp8-q13",
@@ -440,7 +688,55 @@
         "1 mark: use a protractor to measure the angle between each shoot and the vertical",
         "1 mark: measure several seedlings and calculate a mean angle (or photograph and measure the angle on the image)"
       ],
-      "explanation": "The angle from vertical is a quantitative measure of bending. Photographing seedlings allows careful measurement without damaging them."
+      "explanation": "The angle from vertical is a quantitative measure of bending. Photographing seedlings allows careful measurement without damaging them.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Use a protractor to measure the angle between each shoot and the vertical",
+            "hint": "What could you measure to show how much a shoot has bent?",
+            "any": [
+              [
+                "protractor"
+              ],
+              [
+                "angle",
+                "measur*|vertical|record*"
+              ]
+            ]
+          },
+          {
+            "text": "Measure several seedlings and calculate a mean angle (or photograph and measure the angle on the image)",
+            "hint": "How could you make the measurement more representative or easier?",
+            "any": [
+              [
+                "mean|average"
+              ],
+              [
+                "photo*|picture|image|camera"
+              ],
+              [
+                "several|all|each|many|10|ten",
+                "seedling*|shoot*|plant*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Use a protractor to measure the angle between each shoot and the vertical. Measure several seedlings and calculate the mean angle.",
+        "tests": [
+          {
+            "answer": "Use a protractor to measure the angle between each shoot and the vertical. Measure several seedlings and calculate the mean angle.",
+            "expect": 2
+          },
+          {
+            "answer": "Use a protractor.",
+            "expect": 1
+          },
+          {
+            "answer": "Measure their height with a ruler.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp8-q14",
@@ -456,7 +752,210 @@
         "Level 1 (1 to 2 marks): simple statements, such as putting seeds near a light and observing them, with little detail.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Top answers describe how one-sided light is achieved (a box with a slit), include a control dish, explain what is measured (height, angle, colour) and list control variables such as water, temperature and number of seeds."
+      "explanation": "Top answers describe how one-sided light is achieved (a box with a slit), include a control dish, explain what is measured (height, angle, colour) and list control variables such as water, temperature and number of seeds.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Put the same amount of cotton wool in three Petri dishes",
+            "hint": "How are the dishes prepared?",
+            "any": [
+              [
+                "cotton wool|cotton",
+                "dish*|petri|same|each"
+              ]
+            ]
+          },
+          {
+            "text": "Add the same volume of water",
+            "hint": "How much water?",
+            "any": [
+              [
+                "same|equal|measured",
+                "volume|amount",
+                "water"
+              ]
+            ]
+          },
+          {
+            "text": "Put the same number of cress seeds (for example 10) in each",
+            "hint": "How many seeds?",
+            "any": [
+              [
+                "same|equal|10|ten",
+                "number|seed*"
+              ]
+            ]
+          },
+          {
+            "text": "Allow to germinate; measure starting heights",
+            "hint": "What do you do before setting up the light conditions?",
+            "any": [
+              [
+                "start*|initial|before|first",
+                "height*|length*|measur*"
+              ],
+              [
+                "germinat*"
+              ]
+            ]
+          },
+          {
+            "text": "Place one dish in a box with a slit so light comes from one side",
+            "hint": "How do you give light from one direction?",
+            "any": [
+              [
+                "slit|hole|gap|window|opening",
+                "box"
+              ],
+              [
+                "one side|one direction",
+                "light|lamp|box"
+              ]
+            ]
+          },
+          {
+            "text": "Place one dish in a closed dark box",
+            "hint": "How do you set up a dish with no light?",
+            "any": [
+              [
+                "dark*"
+              ],
+              [
+                "closed|light-proof|lightproof|covered",
+                "box"
+              ]
+            ]
+          },
+          {
+            "text": "Place one dish with light from above (control)",
+            "hint": "What do you compare the one-sided light with?",
+            "any": [
+              [
+                "above|overhead|from the top",
+                "light|lit|lamp"
+              ],
+              [
+                "control",
+                "dish"
+              ]
+            ]
+          },
+          {
+            "text": "Keep at same temperature; water each dish with the same volume daily",
+            "hint": "What must be kept the same while they grow?",
+            "any": [
+              [
+                "same|constant|control*",
+                "temperature"
+              ],
+              [
+                "water*",
+                "daily|each day|every day"
+              ]
+            ]
+          },
+          {
+            "text": "After several days measure heights with a ruler",
+            "hint": "How do you measure growth?",
+            "any": [
+              [
+                "measur*|record*",
+                "height*|length*|tall|ruler|grow*"
+              ],
+              [
+                "ruler",
+                "height|length|measur*"
+              ]
+            ]
+          },
+          {
+            "text": "Measure the angle of bending with a protractor; record colour and direction of growth",
+            "hint": "How do you record which way they grew?",
+            "any": [
+              [
+                "protractor|angle"
+              ],
+              [
+                "colour|color|direction",
+                "record*|observ*|note"
+              ]
+            ]
+          },
+          {
+            "text": "Calculate means and repeat",
+            "hint": "How do you make the results more reliable?",
+            "any": [
+              [
+                "mean|average"
+              ],
+              [
+                "repeat*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 9,
+            "mark": 6,
+            "requires": [
+              5,
+              7,
+              8,
+              9,
+              11
+            ]
+          },
+          {
+            "points": 7,
+            "mark": 5,
+            "requires": [
+              5,
+              9
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Put the same amount of cotton wool in each of three Petri dishes. Add the same volume of water to each dish. Place the same number of cress seeds, for example 10, in each dish and let them germinate. Measure the starting height of each seedling. Put one dish in a box with a slit in one side, so light comes from one direction. Put the second dish in a closed box so it is in darkness. Leave the third dish with light from above as a control. Keep all the dishes at the same temperature and water each one with the same volume of water every day. After several days, measure the height of each seedling with a ruler and calculate a mean for each dish. Measure the angle of bending with a protractor, and record the colour and direction of growth. Repeat the investigation to check the results.",
+        "tests": [
+          {
+            "answer": "Put the same amount of cotton wool in each of three Petri dishes. Add the same volume of water to each dish. Place the same number of cress seeds, for example 10, in each dish and let them germinate. Measure the starting height of each seedling. Put one dish in a box with a slit in one side, so light comes from one direction. Put the second dish in a closed box so it is in darkness. Leave the third dish with light from above as a control. Keep all the dishes at the same temperature and water each one with the same volume of water every day. After several days, measure the height of each seedling with a ruler and calculate a mean for each dish. Measure the angle of bending with a protractor, and record the colour and direction of growth. Repeat the investigation to check the results.",
+            "expect": 6
+          },
+          {
+            "answer": "Put the same amount of cotton wool in each of three Petri dishes. Add the same volume of water to each dish. Place the same number of cress seeds, for example 10, in each dish and let them germinate. Measure the starting height of each seedling. Put one dish in a box with a slit in one side, so light comes from one direction. Put the second dish in a closed box so it is in darkness. Leave the third dish with light from above as a control. After several days, measure the height of each seedling with a ruler and calculate a mean for each dish. Measure the angle of bending with a protractor, and record the colour and direction of growth. Repeat the investigation to check the results.",
+            "expect": 5
+          },
+          {
+            "answer": "Put cress seeds on cotton wool. Put one in a box with a hole so light comes from one side. Put one in the dark. Measure how tall they grow.",
+            "expect": 3
+          },
+          {
+            "answer": "Put seeds near a window and measure how tall they grow.",
+            "expect": 1
+          },
+          {
+            "answer": "Plant the seeds in soil and give them fertiliser.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp8-q15",
@@ -491,7 +990,140 @@
         "Level 1 (1 to 2 marks): describes the results or states that shoots grow towards light, with little explanation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Explaining means giving the mechanism: unequal auxin leads to unequal elongation. The dark-grown seedlings also show that shoots respond to gravity by growing upwards."
+      "explanation": "Explaining means giving the mechanism: unequal auxin leads to unequal elongation. The dark-grown seedlings also show that shoots respond to gravity by growing upwards.",
+      "rubric": {
+        "points": [
+          {
+            "text": "One-sided light: auxin builds up on the shaded side",
+            "hint": "Where does auxin go when light comes from one side?",
+            "any": [
+              [
+                "auxin",
+                "shade*|shadow*|dark side|darker side|away from the light|other side"
+              ]
+            ]
+          },
+          {
+            "text": "Cells on the shaded side elongate more, so the shoot bends towards the light",
+            "hint": "What does the auxin do to the cells?",
+            "any": [
+              [
+                "shade*|shadow*",
+                "elongat*|grow*|longer"
+              ],
+              [
+                "cell*",
+                "elongat*"
+              ]
+            ]
+          },
+          {
+            "text": "Positive phototropism helps the shoot absorb more light for photosynthesis",
+            "hint": "Why is bending towards light useful?",
+            "any": [
+              [
+                "phototropi*"
+              ],
+              [
+                "light",
+                "photosynthes*"
+              ]
+            ]
+          },
+          {
+            "text": "Light from above: auxin evenly distributed, equal elongation on all sides, so shoots grow straight",
+            "hint": "Why are the seedlings lit from above straight?",
+            "any": [
+              [
+                "even*|equal*|all sides|uniform*|symmetric*",
+                "auxin|elongat*|grow*|sides"
+              ]
+            ]
+          },
+          {
+            "text": "Dark: no light so no chlorophyll made, so yellow",
+            "hint": "Why are the dark-grown seedlings yellow?",
+            "any": [
+              [
+                "chlorophyll",
+                "no|not|cannot|cant|without|dont|isnt|lack*|less"
+              ]
+            ]
+          },
+          {
+            "text": "Dark: seedlings use stored food to grow tall quickly",
+            "hint": "Where does the energy for growth come from in the dark?",
+            "any": [
+              [
+                "stored|store*|reserve*",
+                "food|energy|starch|reserve*"
+              ],
+              [
+                "etiolat*"
+              ],
+              [
+                "tall|taller|long|longer",
+                "search*|find|reach|look*"
+              ]
+            ]
+          },
+          {
+            "text": "Dark: they grow straight up because the only directional stimulus is gravity (negative gravitropism of shoots)",
+            "hint": "Why do the dark-grown shoots still grow upwards?",
+            "any": [
+              [
+                "gravit*|geotrop*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              2
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "With light from one side, auxin builds up on the shaded side of the shoot. The cells on the shaded side elongate more, so the shoot bends towards the light. This is positive phototropism, and it helps the shoot absorb more light for photosynthesis. With light from above, auxin is evenly distributed, so cells elongate equally on all sides and the shoots grow straight. In darkness, no chlorophyll is made, so the seedlings are yellow. They use stored food in the seed to grow tall quickly. They grow straight up because the only directional stimulus is gravity, and shoots are negatively gravitropic.",
+        "tests": [
+          {
+            "answer": "With light from one side, auxin builds up on the shaded side of the shoot. The cells on the shaded side elongate more, so the shoot bends towards the light. This is positive phototropism, and it helps the shoot absorb more light for photosynthesis. With light from above, auxin is evenly distributed, so cells elongate equally on all sides and the shoots grow straight. In darkness, no chlorophyll is made, so the seedlings are yellow. They use stored food in the seed to grow tall quickly. They grow straight up because the only directional stimulus is gravity, and shoots are negatively gravitropic.",
+            "expect": 4
+          },
+          {
+            "answer": "Auxin moves to the shaded side so those cells elongate more and the shoot bends towards the light.",
+            "expect": 2
+          },
+          {
+            "answer": "The shoots grew towards the light. In the dark they were yellow because there was no chlorophyll.",
+            "expect": 1
+          },
+          {
+            "answer": "The plants in the dark were yellow and tall.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }
