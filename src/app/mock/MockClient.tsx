@@ -7,7 +7,9 @@ import { markNumeric } from "@/lib/marking";
 import ExamQuestion from "@/components/ExamQuestion";
 import { MarkScheme } from "@/components/QuestionCard";
 import { filterForUser, pickQuestions } from "@/components/QuizRunner";
-import { Badge, Button } from "@/components/ui";
+import { Button } from "@/components/ui";
+import { aiMark, FALLBACK_MESSAGE, type AiMark } from "@/lib/examiner";
+import { AiFeedback, ScoreBanner, StrictSelfMark } from "@/components/MarkResult";
 
 const PAPER_TOPICS: Record<ScienceId, [string[], string[]]> = {
   biology: [["b1", "b2", "b3", "b4"], ["b5", "b6", "b7"]],
@@ -48,6 +50,10 @@ export default function MockClient() {
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [submitted, setSubmitted] = useState(false);
   const [self, setSelf] = useState<Record<string, number>>({});
+  const [ai, setAi] = useState<Record<string, AiMark>>({});
+  const [fallback, setFallback] = useState<Record<string, string>>({});
+  const [revealed, setRevealed] = useState<Record<string, boolean>>({});
+  const [marking, setMarking] = useState(0);
   const [endAt, setEndAt] = useState(0);
   const [now, setNow] = useState(Date.now());
 
@@ -111,7 +117,7 @@ export default function MockClient() {
             onClick={() => {
               setQs(buildPaper(pool, LENGTHS[len].marks, s.attempts));
               setAnswers({});
-              setSelf({});
+              setSelf({}); setAi({}); setFallback({}); setRevealed({}); setMarking(0);
               setSubmitted(false);
               setEndAt(Date.now() + LENGTHS[len].mins * 60000);
             }}
@@ -128,14 +134,34 @@ export default function MockClient() {
   const mm = Math.floor(left / 60000);
   const ss = Math.floor((left % 60000) / 1000);
 
+  const written = (q: Question) => q.type === "short" || q.type === "extended";
+
+  async function submitPaper() {
+    setSubmitted(true);
+    window.scrollTo({ top: 0 });
+    const todo = qs!.filter(written);
+    setMarking(todo.length);
+    let i = 0;
+    const worker = async () => {
+      while (i < todo.length) {
+        const q = todo[i++];
+        const r = await aiMark(q.id, answers[q.id] ?? "");
+        if (r.ok) setAi((m) => ({ ...m, [q.id]: r.mark }));
+        else setFallback((m) => ({ ...m, [q.id]: FALLBACK_MESSAGE[r.reason] }));
+        setMarking((n) => n - 1);
+      }
+    };
+    await Promise.all([worker(), worker(), worker()]);
+  }
+
   function autoScore(q: Question) {
     const a = answers[q.id] ?? "";
     if (q.type === "mcq") return a !== "" && +a === q.answer ? q.marks : 0;
     if (q.type === "numeric") return markNumeric(q, a).correct ? q.marks : 0;
-    return self[q.id];
+    return ai[q.id]?.score ?? self[q.id];
   }
-  const needSelf = qs.filter((q) => q.type === "short" || q.type === "extended");
-  const allMarked = needSelf.every((q) => self[q.id] !== undefined);
+  const needMark = qs.filter((q) => written(q) && autoScore(q) === undefined);
+  const allMarked = marking === 0 && needMark.length === 0;
   const score = qs.reduce((n, q) => n + (autoScore(q) ?? 0), 0);
 
   function finish() {
@@ -155,16 +181,18 @@ export default function MockClient() {
             <span className={`ml-auto font-mono text-lg ${left < 300000 ? "text-rose-600" : ""}`}>
               {left === 0 ? "Time's up" : `${mm}:${String(ss).padStart(2, "0")}`}
             </span>
-            <Button onClick={() => { setSubmitted(true); window.scrollTo({ top: 0 }); }}>Finish and mark</Button>
+            <Button onClick={submitPaper}>Finish and mark</Button>
           </>
         ) : (
           <span className="ml-auto text-sm">
-            {allMarked ? (
+            {marking > 0 ? (
+              <span className="animate-pulse font-semibold">The examiner is marking your written answers ({marking} left)…</span>
+            ) : allMarked ? (
               <strong>
                 Score: {score}/{totalMarks} ({Math.round((score / totalMarks) * 100)}%)
               </strong>
             ) : (
-              `Mark your written answers (${needSelf.filter((q) => self[q.id] === undefined).length} left)`
+              `Mark the remaining written answers yourself (${needMark.length} left)`
             )}
           </span>
         )}
@@ -186,9 +214,9 @@ export default function MockClient() {
             <p className="font-bold">Instructions</p>
             <ul className="mt-1 list-disc space-y-1 pl-5">
               <li>Answer all questions in the spaces provided.</li>
-              <li>In all calculations, show clearly how you work out your answer.</li>
+              <li>In all calculations, show clearly how you work out your answer, and give your final answer in the form the question asks for.</li>
               <li>The marks for questions are shown in brackets.</li>
-              <li>Have a calculator and ruler ready. When you finish, press &quot;Finish and mark&quot; and mark your written answers against the mark scheme.</li>
+              <li>Have a calculator and ruler ready. When you finish, press &quot;Finish and mark&quot;. Every answer is marked strictly, like the real exam.</li>
             </ul>
           </div>
         </div>
@@ -197,6 +225,7 @@ export default function MockClient() {
         {qs.map((q, i) => {
           const a = answers[q.id] ?? "";
           const sc = submitted ? autoScore(q) : undefined;
+          const shown = !!revealed[q.id];
           return (
             <div key={q.id} className="p-5 sm:p-6">
               <ExamQuestion
@@ -206,27 +235,31 @@ export default function MockClient() {
                 onChange={(v) => setAnswers({ ...answers, [q.id]: v })}
                 locked={submitted}
                 reveal={submitted && q.type === "mcq"}
+                revealCorrect={shown || sc === q.marks}
                 context={q.source?.title}
               />
               {submitted && (
                 <>
-                  <MarkScheme q={q} />
-                  {q.type === "short" || q.type === "extended" ? (
-                    <div className="mt-3 flex flex-wrap items-center gap-2 text-sm">
-                      <span className="font-semibold">Your mark:</span>
-                      {Array.from({ length: q.marks + 1 }, (_, k) => (
-                        <button key={k} onClick={() => setSelf({ ...self, [q.id]: k })} className={`h-8 w-8 rounded-md border ${self[q.id] === k ? "border-accent bg-accent text-white" : "border-line bg-card"}`}>
-                          {k}
-                        </button>
-                      ))}
-                    </div>
-                  ) : (
-                    <p className="mt-3">
-                      <Badge tone={sc === q.marks ? "accent" : "rose"}>
-                        {sc}/{q.marks}
-                      </Badge>
-                    </p>
+                  {written(q) && !ai[q.id] && !fallback[q.id] && self[q.id] === undefined && <p className="mt-4 animate-pulse text-sm font-semibold">Marking…</p>}
+                  {written(q) && fallback[q.id] && self[q.id] === undefined && (
+                    <StrictSelfMark q={q} message={fallback[q.id]} onConfirm={(k) => { setSelf({ ...self, [q.id]: k }); setRevealed({ ...revealed, [q.id]: true }); }} />
                   )}
+                  {sc !== undefined && (
+                    <ScoreBanner
+                      score={sc}
+                      max={q.marks}
+                      note={sc === q.marks ? undefined : q.type === "numeric" ? markNumeric(q, a).reason : q.type === "mcq" ? (a === "" ? "No box ticked." : "That isn't the right box.") : undefined}
+                    />
+                  )}
+                  {ai[q.id] && <AiFeedback mark={ai[q.id]} revealed={shown} />}
+                  {sc !== undefined && !shown && (
+                    <div className="mt-3">
+                      <Button variant="ghost" onClick={() => setRevealed({ ...revealed, [q.id]: true })}>
+                        {sc === q.marks ? "See the mark scheme" : "Show me the answer"}
+                      </Button>
+                    </div>
+                  )}
+                  {shown && <MarkScheme q={q} />}
                 </>
               )}
             </div>
@@ -235,7 +268,7 @@ export default function MockClient() {
       </div>
       {!submitted && (
         <div className="flex justify-end">
-          <Button onClick={() => { setSubmitted(true); window.scrollTo({ top: 0 }); }}>Finish and mark</Button>
+          <Button onClick={submitPaper}>Finish and mark</Button>
         </div>
       )}
     </div>

@@ -29,4 +29,13 @@ for (const f of fs.readdirSync(path.join(root, "content/spec"))) {
   index.push({ science: spec.science, name: spec.name, questions: questions.length, cards: cards.length });
   console.log(`${spec.science}: ${questions.length} questions, ${cards.length} flashcards`);
 }
+// Practical questions, for the marking server
+const prDir = path.join(root, "content/practicals");
+const prQuestions = [];
+for (const f of fs.existsSync(prDir) ? fs.readdirSync(prDir) : []) {
+  const p = JSON.parse(fs.readFileSync(path.join(prDir, f), "utf8"));
+  for (const q of p.questions) prQuestions.push({ ...q, source: { science: p.science, topicId: p.topicId, slug: p.subtopic, title: p.title, higherOnly: false, separateOnly: !p.combined } });
+}
+fs.writeFileSync(path.join(out, "practicals.json"), JSON.stringify({ questions: prQuestions }));
+console.log(`practicals: ${prQuestions.length} questions`);
 fs.writeFileSync(path.join(out, "index.json"), JSON.stringify(index));

@@ -1,9 +1,11 @@
 "use client";
 import { useState } from "react";
 import type { Question } from "@/lib/types";
-import { markNumeric, suggestShort, formatNumber } from "@/lib/marking";
+import { markNumeric, formatNumber } from "@/lib/marking";
+import { aiMark, FALLBACK_MESSAGE, type AiMark } from "@/lib/examiner";
 import { recordAttempt, toggleBookmark, useStore, latest } from "@/lib/store";
 import ExamQuestion, { isMoney } from "./ExamQuestion";
+import { AiFeedback, ScoreBanner, StrictSelfMark } from "./MarkResult";
 import { Badge, Button, Text } from "./ui";
 
 const DIFF = { 1: "Grade 1 to 3", 2: "Grade 4 to 6", 3: "Grade 7 to 9" } as const;
@@ -13,6 +15,12 @@ export interface Result {
   max: number;
 }
 
+export function formatAnswer(q: Question) {
+  if (q.numericAnswer === undefined) return "";
+  const n = formatNumber(q.numericAnswer);
+  return isMoney(q.unit) ? `${q.unit}${n}` : `${n}${q.unit ? " " + q.unit : ""}`;
+}
+
 export function MarkScheme({ q }: { q: Question }) {
   return (
     <div className="mt-4 space-y-3 rounded-lg border border-line bg-bg p-4 text-sm">
@@ -20,7 +28,13 @@ export function MarkScheme({ q }: { q: Question }) {
         <p>
           <span className="font-semibold">Answer: </span>
           {q.answerLabel ? `${q.answerLabel} = ` : ""}
-          {isMoney(q.unit) ? `${q.unit}${formatNumber(q.numericAnswer)}` : `${formatNumber(q.numericAnswer)} ${q.unit ?? ""}`}
+          {formatAnswer(q)}
+        </p>
+      )}
+      {q.type === "mcq" && q.options && q.answer !== undefined && (
+        <p>
+          <span className="font-semibold">Answer: </span>
+          {"ABCD"[q.answer]}, {q.options[q.answer]}
         </p>
       )}
       <div>
@@ -43,6 +57,8 @@ export function MarkScheme({ q }: { q: Question }) {
   );
 }
 
+type Phase = "answering" | "marking" | "marked" | "selfmark";
+
 export default function QuestionCard({
   q,
   index,
@@ -56,42 +72,66 @@ export default function QuestionCard({
 }) {
   const s = useStore();
   const [value, setValue] = useState("");
-  const [checked, setChecked] = useState(false);
-  const [score, setScore] = useState<number | null>(null);
-  const [showScheme, setShowScheme] = useState(false);
+  const [phase, setPhase] = useState<Phase>("answering");
+  const [score, setScore] = useState(0);
+  const [reason, setReason] = useState("");
+  const [ai, setAi] = useState<AiMark | null>(null);
+  const [fallbackMsg, setFallbackMsg] = useState("");
+  const [revealed, setRevealed] = useState(false);
+  const [recorded, setRecorded] = useState(false);
+  const [retrying, setRetrying] = useState(false);
   const bookmarked = s.bookmarks.includes(q.id);
   const prev = latest(s, q.id);
-  const auto = q.type === "mcq" || q.type === "numeric";
+  const written = q.type === "short" || q.type === "extended";
 
-  function check() {
-    if (auto) {
-      const ok = q.type === "mcq" ? value === String(q.answer) : markNumeric(q, value).correct;
-      const sc = ok ? q.marks : 0;
-      setScore(sc);
+  // Only the first marked attempt counts, like a real exam.
+  function finish(sc: number) {
+    setScore(sc);
+    setPhase("marked");
+    if (!recorded) {
       recordAttempt(q.id, sc, q.marks);
       onDone?.({ score: sc, max: q.marks });
+      setRecorded(true);
     }
-    setShowScheme(!auto);
-    setChecked(true);
   }
 
-  function confirmSelf(sc: number) {
-    setScore(sc);
-    recordAttempt(q.id, sc, q.marks);
-    onDone?.({ score: sc, max: q.marks });
+  async function submit() {
+    setRetrying(false);
+    if (q.type === "mcq") {
+      setReason(value === String(q.answer) ? "" : "That isn't the right box.");
+      return finish(value === String(q.answer) ? q.marks : 0);
+    }
+    if (q.type === "numeric") {
+      const r = markNumeric(q, value);
+      setReason(r.reason);
+      return finish(r.correct ? q.marks : 0);
+    }
+    setPhase("marking");
+    const r = await aiMark(q.id, value);
+    if (r.ok) {
+      setAi(r.mark);
+      finish(r.mark.score);
+    } else {
+      setFallbackMsg(FALLBACK_MESSAGE[r.reason]);
+      setPhase("selfmark");
+    }
+  }
+
+  function tryAgain() {
+    setPhase("answering");
+    setRetrying(true);
+    setAi(null);
+    setReason("");
+    if (q.type !== "short" && q.type !== "extended") setValue("");
   }
 
   function reset() {
-    setValue("");
-    setChecked(false);
-    setScore(null);
-    setShowScheme(false);
+    tryAgain();
+    setRevealed(false);
   }
 
-  const done = score !== null;
-  const right = done && score === q.marks;
-  const hits = q.type === "short" && checked ? suggestShort(q, value).hits : [];
-  const suggested = q.type === "short" && checked ? suggestShort(q, value).suggested : null;
+  const locked = phase !== "answering";
+  const full = phase === "marked" && score === q.marks;
 
   return (
     <div className="paper p-5 sm:p-6">
@@ -116,58 +156,66 @@ export default function QuestionCard({
         number={(index ?? 0) + 1}
         value={value}
         onChange={setValue}
-        locked={checked}
-        reveal={checked && q.type === "mcq"}
-        onEnter={() => !checked && check()}
+        locked={locked}
+        reveal={phase === "marked" && q.type === "mcq"}
+        revealCorrect={revealed || full}
+        onEnter={() => phase === "answering" && submit()}
       />
 
-      <div className="mt-5 flex flex-wrap items-center gap-2">
-        {!checked && (
-          <Button onClick={check} disabled={q.type === "mcq" ? value === "" : q.type === "numeric" ? !value.trim() : false}>
-            {auto ? "Check answer" : "Mark my answer"}
+      {phase === "answering" && (
+        <div className="mt-5 flex flex-wrap items-center gap-3">
+          <Button onClick={submit} disabled={q.type === "mcq" ? value === "" : !value.trim()}>
+            {written ? "Submit for marking" : "Mark my answer"}
           </Button>
-        )}
-        {checked && (
-          <Button variant="ghost" onClick={reset}>
-            Try again
-          </Button>
-        )}
-        {checked && auto && !showScheme && (
-          <Button variant="ghost" onClick={() => setShowScheme(true)}>
-            Show mark scheme
-          </Button>
-        )}
-        {done && (
-          <span className={`text-sm font-semibold ${right ? "text-green-600" : "text-rose-600"}`}>
-            {right ? `Correct! ${q.marks}/${q.marks}` : score! > 0 ? `${score}/${q.marks}, partly there` : `0/${q.marks}, not quite`}
-            {q.type === "numeric" && !right && q.numericAnswer !== undefined && ` (answer: ${formatNumber(q.numericAnswer)}${q.unit ? " " + q.unit : ""})`}
-          </span>
-        )}
-      </div>
-
-      {checked && !auto && !done && (
-        <div className="mt-4 rounded-lg border border-accent bg-accent-soft p-4 text-sm">
-          <p className="mb-2 font-semibold">Mark your answer against the mark scheme below, like an examiner. How many marks did you get?</p>
-          {hits.length > 0 && <p className="mb-2 text-muted">We spotted these key points in your answer: {hits.join(", ")}.</p>}
-          <div className="flex flex-wrap gap-2">
-            {Array.from({ length: q.marks + 1 }, (_, i) => (
-              <button
-                key={i}
-                onClick={() => confirmSelf(i)}
-                className={`h-9 w-9 rounded-lg border font-semibold ${suggested === i ? "border-accent" : "border-line"} bg-card`}
-              >
-                {i}
-              </button>
-            ))}
-          </div>
+          {retrying && <span className="text-xs text-muted">Second attempt: practice only. Your first mark is the one recorded.</span>}
+          {!retrying && written && <span className="text-xs text-muted">Marked strictly, like the real exam.</span>}
         </div>
       )}
 
-      {showScheme && <MarkScheme q={q} />}
-      {checked && auto && !showScheme && (
-        <p className="mt-3 text-sm text-muted">
-          <Text>{q.explanation}</Text>
-        </p>
+      {phase === "marking" && <p className="mt-5 animate-pulse text-sm font-semibold">The examiner is marking your answer…</p>}
+
+      {phase === "selfmark" && (
+        <StrictSelfMark
+          q={q}
+          message={fallbackMsg}
+          onConfirm={(sc) => {
+            setRevealed(true);
+            finish(sc);
+          }}
+        />
+      )}
+
+      {phase === "marked" && (
+        <>
+          <ScoreBanner
+            score={score}
+            max={q.marks}
+            note={
+              full
+                ? undefined
+                : ai
+                  ? "Read the examiner's notes below. Can you see what went wrong? Try to fix it before you look at the mark scheme."
+                  : `${reason} Can you spot your mistake? Have another go before you look at the answer.`
+            }
+          />
+          {ai && <AiFeedback mark={ai} revealed={revealed} />}
+          <div className="mt-4 flex flex-wrap gap-2">
+            {!full && !revealed && (
+              <Button onClick={tryAgain}>{written ? "Improve my answer" : "Have another go"}</Button>
+            )}
+            {!revealed && (
+              <Button variant="ghost" onClick={() => setRevealed(true)}>
+                {full ? "See the mark scheme" : "Show me the answer"}
+              </Button>
+            )}
+            {revealed && (
+              <Button variant="ghost" onClick={reset}>
+                Start this question again
+              </Button>
+            )}
+          </div>
+          {revealed && <MarkScheme q={q} />}
+        </>
       )}
     </div>
   );

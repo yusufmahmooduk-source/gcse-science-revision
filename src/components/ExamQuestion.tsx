@@ -84,6 +84,7 @@ export default function ExamQuestion({
   reveal,
   onEnter,
   context,
+  revealCorrect = true,
 }: {
   q: Question;
   number: number;
@@ -93,6 +94,8 @@ export default function ExamQuestion({
   reveal: boolean;
   onEnter?: () => void;
   context?: string;
+  /** When false, a wrong choice is marked but the correct box is not shown yet. */
+  revealCorrect?: boolean;
 }) {
   const lines = linesFor(q);
   return (
@@ -111,7 +114,7 @@ export default function ExamQuestion({
               <div className="mt-2 space-y-2">
                 {q.options!.map((o, i) => {
                   const chosen = value === String(i);
-                  const right = reveal && i === q.answer;
+                  const right = reveal && revealCorrect && i === q.answer;
                   const wrong = reveal && chosen && i !== q.answer;
                   return (
                     <button
