@@ -809,6 +809,16 @@
                 "mutat*",
                 "resist*|strain*|variation|gene*|dna|allele*"
               ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "antibiotic*",
+                  "cause*|make*|force*|trigger*|lead*",
+                  "mutat*"
+                ],
+                "ordered": true
+              }
             ]
           },
           {
@@ -855,6 +865,10 @@
           },
           {
             "answer": "The resistant bacteria are killed by the antibiotic.",
+            "expect": 0
+          },
+          {
+            "answer": "The antibiotic causes the bacteria to mutate so they become resistant.",
             "expect": 0
           }
         ]
@@ -1392,6 +1406,16 @@
                 "mutat*",
                 "resist*|strain*|new|gene*|dna"
               ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "antibiotic*",
+                  "cause*|make*|force*|trigger*|lead*",
+                  "mutat*"
+                ],
+                "ordered": true
+              }
             ]
           },
           {
