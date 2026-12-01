@@ -3,20 +3,24 @@
 //
 // Rubric shape (on each short/extended question):
 // {
-//   points: [{ text, hint, any: [["term", "term"], ...], reject?: [[...]], marks?: 1 }],
-//   bands?: [{ points: 4, mark: 6, link: true }, ...],   // levels-of-response questions
+//   points: [{ text, hint, any: [["term", "term"], ...], reject?: [[...]], marks?: 1, ordered?: false }],
+//   bands?: [{ points: 4, mark: 6, link: true, requires?: [1, 3] }, ...],   // levels-of-response
+//   firstN?: 2,          // "Give two..." questions: only the first N answers given are marked
+//   method?: true,       // method questions: top band may skip linked reasoning
 //   modelAnswer: "a full-mark answer",
 //   tests: [{ answer: "...", expect: 6 }, { answer: "...", expect: 0 }]
 // }
+// Patterns can be written as a plain list of terms, or as { "terms": [...], "ordered": true }
+// to require the terms in that order ("from dilute ... to concentrated").
 // A pattern (one inner array) matches when every term in it appears in the SAME sentence.
 // A term may list alternatives with "|", and end with "*" to match any word ending
 // ("diffus*" matches diffuse, diffusion, diffuses). Multi-word terms ("partially permeable")
 // must appear as a phrase. Plurals of plain words are accepted automatically.
-// Harsh rules: a sentence containing a negation (not, no, never, cannot, n't ...) only
-// matches a pattern that itself contains a negation term; any "reject" pattern found
-// anywhere in the answer cancels that point (contradiction).
+// Harsh rules: a term preceded closely (within 3 words) by a negation (not, no, never,
+// cannot, n't ...) doesn't count, unless the pattern itself contains a negation term;
+// any "reject" pattern found anywhere in the answer cancels that point (contradiction).
 
-const NEGATIONS = ["not", "no", "never", "cannot", "cant", "dont", "doesnt", "isnt", "arent", "wont", "wasnt", "werent", "didnt", "neither", "nor", "without"];
+const NEGATIONS = ["not", "no", "never", "cannot", "cant", "dont", "doesnt", "isnt", "arent", "wont", "wasnt", "werent", "didnt", "couldnt", "wouldnt", "shouldnt", "hasnt", "havent", "hadnt", "neither", "nor", "without", "unable", "none"];
 const LINKS = /\b(because|so|therefore|thus|hence|this means|which means|meaning|as a result|due to|leads? to|causes?|so that|resulting in|this is why)\b/;
 
 export function normalise(text) {
@@ -42,8 +46,7 @@ const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 function wordRegex(word) {
   if (word.endsWith("*")) return `${esc(word.slice(0, -1))}[a-z0-9]*`;
-  // plain word: allow simple plurals / verb -s
-  return `${esc(word)}(?:s|es)?`;
+  return `${esc(word)}(?:s|es)?`; // plain word: allow simple plurals / verb -s
 }
 
 const cache = new Map();
@@ -51,20 +54,49 @@ function termRegex(term) {
   if (cache.has(term)) return cache.get(term);
   const alts = term
     .split("|")
-    .map((a) => normalise(a.trim()).replace(/[.]/g, (m) => m))
-    .filter(Boolean)
-    .map((a) => a.split(" ").map(wordRegex).join("\\s+"));
-  const re = new RegExp(`(?:^|[^a-z0-9])(?:${alts.join("|")})(?![a-z0-9])`);
+    .map((a) => {
+      const star = a.trim().endsWith("*");
+      const n = normalise(a.trim().replace(/\*$/, ""));
+      return n ? n.split(" ").map((w, i, arr) => wordRegex(i === arr.length - 1 && star ? w + "*" : w)).join("\\s+") : "";
+    })
+    .filter(Boolean);
+  const re = new RegExp(`(?:^|[^a-z0-9])(${alts.join("|")})(?![a-z0-9])`, "g");
   cache.set(term, re);
   return re;
 }
 
-const hasNegation = (s) => NEGATIONS.some((n) => new RegExp(`(?:^|\\s)${n}(?:\\s|$)`).test(s));
-const patternNegates = (pattern) => pattern.some((t) => t.split("|").some((a) => NEGATIONS.includes(normalise(a))));
+const isNegationTerm = (t) => t.split("|").some((a) => NEGATIONS.includes(normalise(a)));
+const NEG_BEFORE = new RegExp(`(?:^|\\s)(?:${NEGATIONS.join("|")})(?:\\s+\\S+){0,3}\\s*$`);
+
+/** All positions where a term occurs in a sentence and is not negated just before it. */
+function termHits(term, s, allowNegated) {
+  const re = termRegex(term);
+  re.lastIndex = 0;
+  const hits = [];
+  let m;
+  while ((m = re.exec(s))) {
+    const start = m.index + m[0].length - m[1].length;
+    if (allowNegated || !NEG_BEFORE.test(s.slice(0, start))) hits.push(start);
+    re.lastIndex = m.index + 1;
+  }
+  return hits;
+}
 
 function patternInSentence(pattern, s) {
-  if (hasNegation(s) && !patternNegates(pattern)) return false;
-  return pattern.every((t) => termRegex(t).test(s));
+  const terms = Array.isArray(pattern) ? pattern : pattern.terms;
+  const ordered = !Array.isArray(pattern) && pattern.ordered;
+  const allowNegated = terms.some(isNegationTerm);
+  let last = -1;
+  for (const t of terms) {
+    const hits = termHits(t, s, allowNegated || isNegationTerm(t));
+    if (!hits.length) return false;
+    if (ordered) {
+      const next = hits.find((h) => h > last);
+      if (next === undefined) return false;
+      last = next;
+    }
+  }
+  return true;
 }
 
 function findPattern(patterns, sents) {
@@ -72,11 +104,21 @@ function findPattern(patterns, sents) {
   return null;
 }
 
+/** For "Give two..." questions: keep only the first N answers the student listed. */
+function firstAnswers(answer, n) {
+  const items = String(answer)
+    .split(/\n+|;|,|\.\s|\s+and\s+|\s+also\s+|\b\d+[.)]\s+/)
+    .map((x) => x.trim())
+    .filter((x) => x.length > 1);
+  return items.slice(0, n).join(". ");
+}
+
 /**
  * Marks an answer. Returns { score, max, level, points: [{ markingPoint, awarded, evidence, hint }], summary, linked }.
  */
 export function markWithRubric(rubric, maxMarks, answer) {
-  const sents = sentences(answer);
+  const marked = rubric.firstN ? firstAnswers(answer, rubric.firstN) : answer;
+  const sents = sentences(marked);
   const linked = LINKS.test(normalise(answer));
   const points = rubric.points.map((p) => {
     const hit = findPattern(p.any, sents);
@@ -95,7 +137,8 @@ export function markWithRubric(rubric, maxMarks, answer) {
   let level = "";
   if (rubric.bands?.length) {
     const n = got.length;
-    const ok = [...rubric.bands].sort((a, b) => b.mark - a.mark).find((b) => n >= b.points && (!b.link || linked));
+    const has = (i) => points[i - 1]?.awarded;
+    const ok = [...rubric.bands].sort((a, b) => b.mark - a.mark).find((b) => n >= b.points && (!b.link || linked) && (b.requires ?? []).every(has));
     score = ok ? ok.mark : 0;
     level = score === 0 ? "Level 0" : `Level ${Math.ceil((score / maxMarks) * 3)}`;
   } else {
@@ -106,6 +149,8 @@ export function markWithRubric(rubric, maxMarks, answer) {
   let summary;
   if (!words) summary = "You didn't write an answer, so no marks. In the exam, always write something: a sensible attempt can earn marks.";
   else if (score === maxMarks) summary = "Every marking point is clearly made. That's a full-mark answer.";
+  else if (rubric.firstN && normalise(answer).split(/,|;| and |\n/).length > rubric.firstN && score < maxMarks)
+    summary = `Only your first ${rubric.firstN} answers are marked, as in the real exam. Give exactly ${rubric.firstN}, and make each one count.`;
   else if (rubric.bands?.length && got.length >= (rubric.bands.find((b) => b.link)?.points ?? 99) && !linked)
     summary = "You've got the right ideas, but they're listed rather than linked. Top marks need a logical chain: use 'because', 'so' and 'therefore' to connect each step.";
   else if (score === 0) summary = "None of the marking points is clearly made. Use precise scientific words, and say exactly what happens and why.";

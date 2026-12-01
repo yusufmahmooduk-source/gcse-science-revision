@@ -258,3 +258,21 @@ least one vague or wrong answer that scores 0 (e.g. "it gets bigger", or the com
 misconception). Add a contradiction test where the question has an obvious one.
 The checker (`node scripts/validate.mjs <file>`) runs every test and rejects the
 file if any test fails or the model answer is not full marks.
+
+### Marker features (use them; they make strict marking accurate)
+- Negation is checked only just before each term (within 3 words): "does not need
+  energy" blocks "energy" but not other terms in the sentence. To credit a negative
+  point, include the negation in the pattern.
+- `{ "terms": ["dilute", "concentrated"], "ordered": true }` requires the terms in that
+  order. Use it for every directional point (from X to Y, high to low, A then B)
+  instead of long reject lists.
+- Bands can require specific points: `{"points":6,"mark":6,"link":true,"requires":[7]}`
+  (point numbers start at 1). Use this when the mark scheme's top level needs a
+  particular element (e.g. results processing in a method, both sides of a comparison).
+- `"method": true` on a rubric lets the top band of a method/plan question skip
+  `link: true` (AQA wants a logical sequence there, not "because").
+- `"firstN": 2` on "Give two..." / "Name three..." questions: only the first N items
+  the student lists are marked (AQA list principle). Add a test where a wrong first
+  item costs the mark.
+- Wildcards: `diffus*` matches diffuse, diffusion, diffusing. Prefer wildcards to
+  listing every word form.
