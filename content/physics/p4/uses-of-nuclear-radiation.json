@@ -507,7 +507,49 @@
         "1 mark: exploration of internal organs (tracers)",
         "1 mark: control or destruction of unwanted tissue (radiotherapy)"
       ],
-      "explanation": "These are the two uses named in the specification."
+      "explanation": "These are the two uses named in the specification.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "exploration of internal organs (tracers)",
+            "hint": "Think about finding out what is happening inside the body.",
+            "any": [
+              [
+                "tracer*|explor*|internal organ*|diagnos*|imag*|scan*"
+              ]
+            ]
+          },
+          {
+            "text": "control or destruction of unwanted tissue (radiotherapy)",
+            "hint": "Think about treating a disease.",
+            "any": [
+              [
+                "radiotherap*|cancer*|tumour*|tumor*|destroy*|kill*|unwanted tissue"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Exploring internal organs using tracers. Destroying unwanted tissue such as cancer using radiotherapy.",
+        "tests": [
+          {
+            "answer": "tracers, radiotherapy",
+            "expect": 2
+          },
+          {
+            "answer": "Exploring internal organs using tracers. Destroying unwanted tissue such as cancer using radiotherapy.",
+            "expect": 2
+          },
+          {
+            "answer": "sterilising equipment, killing cancer cells, tracers",
+            "expect": 1
+          },
+          {
+            "answer": "making medicines and cleaning",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-uses-of-nuclear-radiation-q16",
@@ -525,6 +567,34 @@
       "explanation": "A gamma camera builds up an image from gamma rays leaving the body.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 470 230\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"70\" y=\"150\" width=\"320\" height=\"20\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"100\" y1=\"170\" x2=\"100\" y2=\"215\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"360\" y1=\"170\" x2=\"360\" y2=\"215\" stroke=\"currentColor\" stroke-width=\"1\"/><ellipse cx=\"230\" cy=\"135\" rx=\"140\" ry=\"16\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"currentColor\"/><rect x=\"160\" y=\"30\" width=\"140\" height=\"50\" fill=\"#e5e7eb\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"230\" y=\"22\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">X</text><line x1=\"300\" y1=\"55\" x2=\"370\" y2=\"55\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"370\" y=\"30\" width=\"80\" height=\"55\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"410\" y=\"102\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">computer</text><line x1=\"110\" y1=\"130\" x2=\"60\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"56\" y=\"96\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">patient</text><text x=\"230\" y=\"198\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">bed</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "gamma camera",
+            "hint": "Name the device that detects gamma rays to form an image.",
+            "any": [
+              [
+                "gamma camera"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A gamma camera",
+        "tests": [
+          {
+            "answer": "gamma camera",
+            "expect": 1
+          },
+          {
+            "answer": "Geiger counter",
+            "expect": 0
+          },
+          {
+            "answer": "X-ray machine",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -544,7 +614,59 @@
         "1 mark: its activity falls quickly after the scan",
         "1 mark: so the patient receives a smaller dose / less damage to healthy cells"
       ],
-      "explanation": "Long half-life tracers would keep irradiating the patient after the test."
+      "explanation": "Long half-life tracers would keep irradiating the patient after the test.",
+      "rubric": {
+        "points": [
+          {
+            "text": "its activity falls quickly after the scan",
+            "hint": "Think about what happens to the activity after the scan.",
+            "any": [
+              {
+                "terms": [
+                  "activity|it|decay*|radioactivity|tracer",
+                  "quick*|fast*|rapid*|soon|short time"
+                ],
+                "ordered": true
+              },
+              [
+                "not|no|never|cannot|cant|unable|doesnt|dont|wont|wouldnt|couldnt|isnt",
+                "last*|stay*|remain*",
+                "long|radioactive|in the body"
+              ]
+            ]
+          },
+          {
+            "text": "so the patient receives a smaller dose / less damage to healthy cells",
+            "hint": "Think about the effect on the patient.",
+            "any": [
+              [
+                "less|lower|smaller|small|reduc*|minimi*",
+                "dose|damage|harm|exposure|risk"
+              ],
+              [
+                "not|no|never|cannot|cant|unable|doesnt|dont|wont|wouldnt|couldnt|isnt",
+                "exposed|irradiat*",
+                "long|after"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Its activity falls quickly after the scan, so the patient receives a smaller dose and there is less damage to healthy cells.",
+        "tests": [
+          {
+            "answer": "Its activity falls quickly after the scan, so the patient receives a smaller dose and there is less damage to healthy cells.",
+            "expect": 2
+          },
+          {
+            "answer": "So the patient gets a lower dose.",
+            "expect": 1
+          },
+          {
+            "answer": "So it works better.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-uses-of-nuclear-radiation-q18",
@@ -562,7 +684,55 @@
         "1 mark: it would decay before it reached the organ / before the scan is complete",
         "1 mark: so the activity would be too low to detect / produce an image"
       ],
-      "explanation": "The tracer has to last long enough for the procedure."
+      "explanation": "The tracer has to last long enough for the procedure.",
+      "rubric": {
+        "points": [
+          {
+            "text": "it would decay before it reached the organ / before the scan is complete",
+            "hint": "Think about timing.",
+            "any": [
+              [
+                "decay*",
+                "before|too quick*|too fast|too soon"
+              ],
+              [
+                "not|no|never|cannot|cant|unable|doesnt|dont|wont|wouldnt|couldnt|isnt",
+                "enough time|long enough|time to|reach*"
+              ]
+            ]
+          },
+          {
+            "text": "so the activity would be too low to detect / produce an image",
+            "hint": "Think about what the gamma camera would detect.",
+            "any": [
+              [
+                "activity|count*|radiation|it",
+                "too low|too small|too little|low|weak",
+                "detect*|image|picture|scan|measur*"
+              ],
+              [
+                "not|no|never|cannot|cant|unable|doesnt|dont|wont|wouldnt|couldnt|isnt",
+                "detect*|image|picture|see|measur*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It would decay before it reached the organ and before the scan was complete. So the activity would be too low to detect and produce an image.",
+        "tests": [
+          {
+            "answer": "It would decay before it reached the organ and before the scan was complete. So the activity would be too low to detect and produce an image.",
+            "expect": 2
+          },
+          {
+            "answer": "It would decay before the scan is finished.",
+            "expect": 1
+          },
+          {
+            "answer": "It would be too dangerous.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-uses-of-nuclear-radiation-q19",
@@ -581,7 +751,45 @@
         "1 mark: radiation can damage (kill) healthy cells as well as cancer cells",
         "1 mark: may cause side effects such as radiation sickness / increased risk of another cancer later"
       ],
-      "explanation": "The aim is to make the benefit greater than these risks."
+      "explanation": "The aim is to make the benefit greater than these risks.",
+      "rubric": {
+        "points": [
+          {
+            "text": "radiation can damage (kill) healthy cells as well as cancer cells",
+            "hint": "Think about cells near the tumour.",
+            "any": [
+              [
+                "damag*|kill*|harm*|destroy*|mutat*",
+                "healthy|normal|good|other"
+              ]
+            ]
+          },
+          {
+            "text": "may cause side effects such as radiation sickness / increased risk of another cancer later",
+            "hint": "Think about side effects or long-term risks.",
+            "any": [
+              [
+                "sick*|nausea|vomit*|hair loss|lose hair|losing hair|tired*|fatigue|side effect*|burn*|another cancer|new cancer|cause cancer|causes cancer|risk of cancer|cancer risk|second cancer|future cancer|cancer later"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The radiation can damage and kill healthy cells as well as cancer cells. It may cause side effects such as radiation sickness, and it increases the risk of another cancer later.",
+        "tests": [
+          {
+            "answer": "The radiation can damage and kill healthy cells as well as cancer cells. It may cause side effects such as radiation sickness, and it increases the risk of another cancer later.",
+            "expect": 2
+          },
+          {
+            "answer": "It can kill healthy cells.",
+            "expect": 1
+          },
+          {
+            "answer": "It kills the cancer cells.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-uses-of-nuclear-radiation-q20",
@@ -621,6 +829,58 @@
             "1 in 20 000"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "compare the dose with background radiation (about 2.7 mSv per year, so about 1.5 years' worth)",
+            "hint": "Compare the scan dose with something familiar in the table.",
+            "any": [
+              [
+                "background",
+                "compar*|year*|1.5|similar|same|about|than|2.7|times"
+              ]
+            ]
+          },
+          {
+            "text": "the extra risk of harm is very small (e.g. 1 in 5000)",
+            "hint": "Use the risk data to work out the extra risk.",
+            "any": [
+              [
+                "5000|5 000|5,000"
+              ],
+              [
+                "small|tiny|low",
+                "risk|chance"
+              ]
+            ]
+          },
+          {
+            "text": "the benefit of diagnosing the illness is greater than the small risk",
+            "hint": "Weigh up benefit against risk.",
+            "any": [
+              [
+                "benefit*|diagnos*|find* out|treat*",
+                "outweigh*|greater than|more important|worth|bigger than|larger than|more than"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The doctor could compare the scan dose of 4 mSv with the average background dose of 2.7 mSv per year, so the scan is about 1.5 years' worth of background. The extra risk of cancer is very small, about 4 × 1 in 20 000 = 1 in 5000. The benefit of diagnosing the illness is much greater than this small risk.",
+        "tests": [
+          {
+            "answer": "The doctor could compare the scan dose of 4 mSv with the average background dose of 2.7 mSv per year, so the scan is about 1.5 years' worth of background. The extra risk of cancer is very small, about 1 in 5000. The benefit of diagnosing the illness is much greater than this small risk.",
+            "expect": 3
+          },
+          {
+            "answer": "The risk is only 1 in 5000.",
+            "expect": 1
+          },
+          {
+            "answer": "Tell them radiation is completely safe.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -640,7 +900,46 @@
         "1 mark: the patient emits gamma radiation, which can irradiate people nearby",
         "1 mark: a developing baby's cells are especially sensitive to radiation damage (and after a day or two the tracer has decayed)"
       ],
-      "explanation": "The short half-life means the advice is only needed briefly."
+      "explanation": "The short half-life means the advice is only needed briefly.",
+      "rubric": {
+        "points": [
+          {
+            "text": "the patient emits gamma radiation, which can irradiate people nearby",
+            "hint": "Think about what leaves the patient's body.",
+            "any": [
+              [
+                "emit*|give* off|giving off|gives out|giving out|irradiat*|pass* out|leav*|escape*|expos*",
+                "gamma|radiation"
+              ]
+            ]
+          },
+          {
+            "text": "a developing baby's cells are especially sensitive to radiation damage (and after a day or two the tracer has decayed)",
+            "hint": "Think about who is most at risk.",
+            "any": [
+              [
+                "baby|babies|fetus|foetus|unborn|embryo",
+                "sensitive|vulnerable|damag*|harm*|dividing|developing|growing|mutat*|defect*|risk*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The patient emits gamma radiation, which can irradiate people nearby. A developing baby's cells are especially sensitive to radiation damage, and after a day or two the tracer has decayed.",
+        "tests": [
+          {
+            "answer": "The patient emits gamma radiation, which can irradiate people nearby. A developing baby's cells are especially sensitive to radiation damage, and after a day or two the tracer has decayed.",
+            "expect": 2
+          },
+          {
+            "answer": "The unborn baby could be harmed.",
+            "expect": 1
+          },
+          {
+            "answer": "Because they might be contagious.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-uses-of-nuclear-radiation-q22",
@@ -696,7 +995,36 @@
       "markScheme": [
         "1 mark: ionising radiation damages (kills) cells / damages their DNA"
       ],
-      "explanation": "The same property that makes radiation hazardous is used to kill unwanted cells."
+      "explanation": "The same property that makes radiation hazardous is used to kill unwanted cells.",
+      "rubric": {
+        "points": [
+          {
+            "text": "ionising radiation damages (kills) cells / damages their DNA",
+            "hint": "Think about what ionising radiation does to cells.",
+            "any": [
+              [
+                "damag*|kill*|destroy*|ionis*|ioniz*|mutat*",
+                "cell*|dna"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Ionising radiation damages and kills cells by damaging their DNA.",
+        "tests": [
+          {
+            "answer": "It damages the DNA in cells.",
+            "expect": 1
+          },
+          {
+            "answer": "It kills cells.",
+            "expect": 1
+          },
+          {
+            "answer": "It is radioactive.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-uses-of-nuclear-radiation-q25",
@@ -711,7 +1039,126 @@
         "Level 1 (1 to 2 marks): basic description or one property given.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Both properties (gamma and short half-life) need a reason."
+      "explanation": "Both properties (gamma and short half-life) need a reason.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Tracer is injected, swallowed or inhaled",
+            "hint": "Say how the tracer gets into the body.",
+            "any": [
+              [
+                "inject*|swallow*|inhal*|breath*|drink*|eat*|ingest*"
+              ]
+            ]
+          },
+          {
+            "text": "Carried to and collects in the organ",
+            "hint": "Say where the tracer goes.",
+            "any": [
+              [
+                "collect*|absorbed|taken up|travel*|carried|accumulat*|build*|concentrat*|goes to|reach*",
+                "organ|thyroid|kidney*|area|tissue"
+              ]
+            ]
+          },
+          {
+            "text": "Gamma camera outside body detects radiation and forms image",
+            "hint": "Say how the radiation is detected.",
+            "any": [
+              [
+                "gamma camera"
+              ],
+              [
+                "camera|detector",
+                "detect*|image|picture|outside"
+              ]
+            ]
+          },
+          {
+            "text": "Shows how organ is working or blockages",
+            "hint": "Say what the image shows.",
+            "any": [
+              [
+                "working|function*|blockage*|blocked|problem*"
+              ]
+            ]
+          },
+          {
+            "text": "Should emit gamma so radiation passes out of the body and is weakly ionising",
+            "hint": "Explain the type of radiation the tracer should emit.",
+            "any": [
+              [
+                "gamma",
+                "pass*|leav*|out of the body|penetrat*|escape*|weakly|less ionis*|least ionis*|get* out"
+              ]
+            ]
+          },
+          {
+            "text": "Short half-life (hours) so dose is low but long enough for the test",
+            "hint": "Explain the half-life the tracer should have.",
+            "any": [
+              [
+                "short",
+                "half-life|half life",
+                "dose|harm|damag*|safe|less|low|quick*|long enough|exposure"
+              ],
+              [
+                "half-life|half life",
+                "hours",
+                "long enough|enough time|dose|safe"
+              ]
+            ]
+          },
+          {
+            "text": "e.g. technetium-99m",
+            "hint": "Give an example.",
+            "any": [
+              [
+                "technetium|tc-99|99m"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              5,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The tracer is injected into, swallowed by or inhaled by the patient. It is carried to the organ and collects there. A gamma camera outside the body detects the radiation and forms an image, which shows how well the organ is working or whether there is a blockage. The tracer should emit gamma, because gamma passes out of the body to the camera and is weakly ionising, so it causes little damage. It should have a short half-life of a few hours, so the patient's dose is low, but long enough for the test to be done. An example is technetium-99m.",
+        "tests": [
+          {
+            "answer": "The tracer is injected into, swallowed by or inhaled by the patient. It is carried to the organ and collects there. A gamma camera outside the body detects the radiation and forms an image, which shows how well the organ is working or whether there is a blockage. The tracer should emit gamma, because gamma passes out of the body to the camera and is weakly ionising, so it causes little damage. It should have a short half-life of a few hours, so the patient's dose is low, but long enough for the test to be done. An example is technetium-99m.",
+            "expect": 4
+          },
+          {
+            "answer": "The tracer is injected and a gamma camera takes a picture.",
+            "expect": 2
+          },
+          {
+            "answer": "The doctor uses an X-ray to look inside.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p4-uses-of-nuclear-radiation-q26",
@@ -727,7 +1174,148 @@
         "Level 1 (1 to 2 marks): simple statements about one or both uses.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Compare like with like: radiation type, half-life, dose and purpose. Finish with a judgement about benefits versus risks."
+      "explanation": "Compare like with like: radiation type, half-life, dose and purpose. Finish with a judgement about benefits versus risks.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Tracers: gamma emitter so it leaves body",
+            "hint": "Give the radiation type for tracers and why.",
+            "any": [
+              [
+                "tracer*|diagnos*|explor*|scan*",
+                "gamma"
+              ]
+            ]
+          },
+          {
+            "text": "Tracers: short half-life (hours)",
+            "hint": "Give the half-life for tracers.",
+            "any": [
+              [
+                "tracer*|diagnos*|explor*|scan*",
+                "short|hours"
+              ]
+            ]
+          },
+          {
+            "text": "Tracers: low dose; benefit is diagnosis; risk small",
+            "hint": "Describe the dose and risk for tracers.",
+            "any": [
+              [
+                "tracer*|diagnos*|explor*|scan*",
+                "low|small|little|less",
+                "dose|risk"
+              ]
+            ]
+          },
+          {
+            "text": "Radiotherapy: external gamma beams from several directions overlap at tumour, or internal beta sources placed in/near tumour, e.g. iodine-131",
+            "hint": "Describe the radiation used in radiotherapy.",
+            "any": [
+              [
+                "radiotherap*|treat*|tumour*|tumor*|cancer",
+                "beam*|direction*|beta|implant*|internal|inside|iodine"
+              ]
+            ]
+          },
+          {
+            "text": "High dose deliberately to kill cells",
+            "hint": "Describe the dose used in radiotherapy.",
+            "any": [
+              [
+                "high|large|big|higher|larger|much more",
+                "dose"
+              ]
+            ]
+          },
+          {
+            "text": "Risk of damage to healthy tissue, side effects, radiation sickness, later cancers",
+            "hint": "Describe the risks of radiotherapy.",
+            "any": [
+              [
+                "damag*|kill*|harm*",
+                "healthy|normal|surrounding"
+              ],
+              [
+                "side effect*|sickness|nausea|hair loss|another cancer|later cancer*"
+              ]
+            ]
+          },
+          {
+            "text": "Evaluation: benefits normally outweigh risks",
+            "hint": "Weigh up benefits and risks.",
+            "any": [
+              [
+                "benefit*|diagnos*|find* out|treat*",
+                "outweigh*|greater than|more important|worth|bigger than|larger than|more than"
+              ]
+            ]
+          },
+          {
+            "text": "Use of data such as dose in mSv; precautions for staff and patients",
+            "hint": "Mention data or precautions.",
+            "any": [
+              [
+                "msv|sievert*|precaution*|shield*|monitor*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              4,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Tracers used to explore organs emit gamma, so the radiation leaves the body and can be detected outside. Tracers have a short half-life of a few hours, so the tracer dose is low and the extra risk of cancer is small. The benefit of a tracer is that it allows a diagnosis. In radiotherapy, the tumour is treated with gamma beams from several directions that overlap at the tumour, or with a beta source placed inside or near the tumour, such as iodine-131 for the thyroid. Radiotherapy uses a high dose deliberately, to kill the cancer cells. This means radiotherapy has more risks: it can damage healthy tissue and cause side effects such as radiation sickness, and it may cause another cancer later. However, the benefit of treating a life-threatening disease is greater than these risks. Doctors can use data such as the dose in mSv to judge this, and precautions such as shielding protect staff. So for both uses the benefits normally outweigh the risks.",
+        "tests": [
+          {
+            "answer": "Tracers used to explore organs emit gamma, so the radiation leaves the body and can be detected outside. Tracers have a short half-life of a few hours, so the tracer dose is low and the extra risk of cancer is small. The benefit of a tracer is that it allows a diagnosis. In radiotherapy, the tumour is treated with gamma beams from several directions that overlap at the tumour, or with a beta source placed inside or near the tumour, such as iodine-131 for the thyroid. Radiotherapy uses a high dose deliberately, to kill the cancer cells. This means radiotherapy has more risks: it can damage healthy tissue and cause side effects such as radiation sickness, and it may cause another cancer later. However, the benefit of treating a life-threatening disease is greater than these risks. Doctors can use data such as the dose in mSv to judge this, and precautions such as shielding protect staff. So for both uses the benefits normally outweigh the risks.",
+            "expect": 6
+          },
+          {
+            "answer": "Tracers use gamma and have a short half-life. Radiotherapy uses a high dose to kill cancer cells.",
+            "expect": 3
+          },
+          {
+            "answer": "Both uses are dangerous and should be avoided.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

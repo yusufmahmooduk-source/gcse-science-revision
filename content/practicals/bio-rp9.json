@@ -319,7 +319,62 @@
         "1 mark: lay two tape measures at right angles to make a grid (axes)",
         "1 mark: use a random number generator to give coordinates and place the quadrat there"
       ],
-      "explanation": "Using random coordinates means every point in the field has an equal chance of being sampled. Throwing the quadrat over your shoulder is not truly random and could be dangerous."
+      "explanation": "Using random coordinates means every point in the field has an equal chance of being sampled. Throwing the quadrat over your shoulder is not truly random and could be dangerous.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Lay two tape measures at right angles to make a grid (axes)",
+            "hint": "How do you set up the area so that positions can be given?",
+            "any": [
+              [
+                "tape*",
+                "right angle*|perpendicular|90|grid|axes"
+              ],
+              [
+                "grid|axes",
+                "field|area|lay*|make|set up|mark*"
+              ]
+            ]
+          },
+          {
+            "text": "Use a random number generator to give coordinates and place the quadrat there",
+            "hint": "How do you choose each position fairly?",
+            "any": [
+              [
+                "random number*|random coordinate*"
+              ],
+              [
+                "random*",
+                "coordinate*|number*|generat*|table"
+              ]
+            ],
+            "reject": [
+              [
+                "throw*|toss*|over* shoulder"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Lay two tape measures at right angles to each other to make a grid. Use a random number generator to give coordinates and place the quadrat at each one.",
+        "tests": [
+          {
+            "answer": "Lay two tape measures at right angles to each other to make a grid. Use a random number generator to give coordinates and place the quadrat at each one.",
+            "expect": 2
+          },
+          {
+            "answer": "Use a random number generator to pick coordinates.",
+            "expect": 1
+          },
+          {
+            "answer": "Use random numbers or throw the quadrat over your shoulder.",
+            "expect": 0
+          },
+          {
+            "answer": "Throw the quadrat over your shoulder.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp9-q07",
@@ -338,7 +393,48 @@
         "1 mark: abiotic factor, for example light intensity, temperature, soil moisture, soil pH",
         "1 mark: matching equipment: light meter, thermometer, moisture meter, pH meter or universal indicator"
       ],
-      "explanation": "Abiotic factors are non-living features of the environment. Measuring them along a transect allows you to look for a correlation with the distribution of organisms."
+      "explanation": "Abiotic factors are non-living features of the environment. Measuring them along a transect allows you to look for a correlation with the distribution of organisms.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Abiotic factor, for example light intensity, temperature, soil moisture, soil pH",
+            "hint": "Name a non-living feature of the environment.",
+            "any": [
+              [
+                "light|temperature|moisture|water content|ph|wind|humidity|mineral*|nutrient*|carbon dioxide|oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "Matching equipment: light meter, thermometer, moisture meter, pH meter or universal indicator",
+            "hint": "Name the instrument that measures your factor.",
+            "any": [
+              [
+                "light meter|thermometer|moisture meter|ph meter|indicator|ph probe|probe|sensor|anemometer|data logger|hygrometer"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Light intensity. It is measured with a light meter.",
+        "tests": [
+          {
+            "answer": "Light intensity. It is measured with a light meter.",
+            "expect": 2
+          },
+          {
+            "answer": "Soil pH, using a pH meter.",
+            "expect": 2
+          },
+          {
+            "answer": "Light intensity.",
+            "expect": 1
+          },
+          {
+            "answer": "Number of daisies, counted with a quadrat.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp9-q08",
@@ -417,7 +513,61 @@
         "1 mark: the plants are not evenly distributed (counts vary between quadrats)",
         "1 mark: so a small sample may not be representative of the whole field; more quadrats are needed"
       ],
-      "explanation": "With so few samples, one unusual quadrat could have a big effect on the mean. The more quadrats sampled, the closer the mean is likely to be to the true value."
+      "explanation": "With so few samples, one unusual quadrat could have a big effect on the mean. The more quadrats sampled, the closer the mean is likely to be to the true value.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The plants are not evenly distributed (counts vary between quadrats)",
+            "hint": "Are the daisies spread out evenly over the field?",
+            "any": [
+              [
+                "not|uneven*",
+                "evenly|even|spread|distributed|distribution|uniform*"
+              ],
+              [
+                "vary|varies|variation|different|differ*",
+                "quadrat*|count*|number*|area*|part*"
+              ],
+              [
+                "clump*|patch*|cluster*"
+              ]
+            ]
+          },
+          {
+            "text": "So a small sample may not be representative of the whole field; more quadrats are needed",
+            "hint": "Is three quadrats enough for a large field?",
+            "any": [
+              [
+                "more|larger|bigger|increase*",
+                "quadrat*|sample*"
+              ],
+              [
+                "not|isnt|unrepresentative",
+                "representative"
+              ],
+              [
+                "small|few|only three|only 3|too few",
+                "sample*|quadrat*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The daisies are not evenly distributed, so the counts vary between quadrats. Three quadrats is a small sample that may not be representative of the whole field, so more quadrats are needed.",
+        "tests": [
+          {
+            "answer": "The daisies are not evenly distributed, so the counts vary between quadrats. Three quadrats is a small sample that may not be representative of the whole field, so more quadrats are needed.",
+            "expect": 2
+          },
+          {
+            "answer": "The sample is too small.",
+            "expect": 1
+          },
+          {
+            "answer": "The student might have counted wrong.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp9-q11",
@@ -454,7 +604,46 @@
         "1 mark: estimate the percentage cover (the percentage of the quadrat area covered by grass)",
         "1 mark: for example, use a quadrat divided into 100 small squares and count the squares more than half covered by grass"
       ],
-      "explanation": "Percentage cover is used for plants that grow in mats or clumps. A gridded quadrat makes the estimate more objective and repeatable."
+      "explanation": "Percentage cover is used for plants that grow in mats or clumps. A gridded quadrat makes the estimate more objective and repeatable.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Estimate the percentage cover (the percentage of the quadrat area covered by grass)",
+            "hint": "What can be estimated instead of counting individual plants?",
+            "any": [
+              [
+                "percentage|percent|%",
+                "cover*|area"
+              ]
+            ]
+          },
+          {
+            "text": "For example, use a quadrat divided into 100 small squares and count the squares more than half covered by grass",
+            "hint": "How could the estimate be made more objective?",
+            "any": [
+              [
+                "square*|grid*",
+                "count*|100|half|divided"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Estimate the percentage cover of grass in the quadrat. Use a quadrat divided into 100 small squares and count the squares that are more than half covered by grass.",
+        "tests": [
+          {
+            "answer": "Estimate the percentage cover of grass in the quadrat. Use a quadrat divided into 100 small squares and count the squares that are more than half covered by grass.",
+            "expect": 2
+          },
+          {
+            "answer": "Estimate percentage cover.",
+            "expect": 1
+          },
+          {
+            "answer": "Count every blade of grass.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp9-q13",
@@ -515,7 +704,71 @@
         "1 mark: other factors also change with distance from the tree, such as soil moisture, competition with tree roots for water and minerals, or leaf litter",
         "1 mark: so the correlation does not prove that light is the cause"
       ],
-      "explanation": "A good answer gives a biological explanation and then recognises that a correlation in a field study cannot rule out other variables, because they cannot be controlled."
+      "explanation": "A good answer gives a biological explanation and then recognises that a correlation in a field study cannot rule out other variables, because they cannot be controlled.",
+      "rubric": {
+        "points": [
+          {
+            "text": "More light means more photosynthesis, so more glucose for growth (daisies grow better)",
+            "hint": "Why would daisies grow better in more light?",
+            "any": [
+              [
+                "more|increas*|higher|greater",
+                "light|photosynthes*",
+                "photosynthes*|glucose|grow*"
+              ]
+            ]
+          },
+          {
+            "text": "Other factors also change with distance from the tree, such as soil moisture, competition with tree roots for water and minerals, or leaf litter",
+            "hint": "What else is different near the tree?",
+            "any": [
+              [
+                "moisture|water|competition|compet*|leaf litter|nutrient*|mineral*|temperature|ph|roots",
+                "tree|change*|differ*|vary|also|affect*"
+              ],
+              [
+                "other|another",
+                "factor*|variable*"
+              ]
+            ]
+          },
+          {
+            "text": "So the correlation does not prove that light is the cause",
+            "hint": "What can a correlation in a field study not show?",
+            "any": [
+              [
+                "correlation|link|relationship|pattern",
+                "not|doesnt|dont|cannot|cant|no",
+                "prove*|cause*|show*|mean*"
+              ],
+              [
+                "cannot|cant|not|unable",
+                "control*",
+                "variable*|factor*|field|everything"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "More light means more photosynthesis, so the daisies make more glucose for growth. Other factors also change with distance from the tree, such as soil moisture and competition with tree roots for water and minerals. So the correlation does not prove that light intensity is the cause.",
+        "tests": [
+          {
+            "answer": "More light means more photosynthesis, so the daisies make more glucose for growth. Other factors also change with distance from the tree, such as soil moisture and competition with tree roots for water and minerals. So the correlation does not prove that light intensity is the cause.",
+            "expect": 3
+          },
+          {
+            "answer": "More light so more photosynthesis. The amount of water in the soil could also change.",
+            "expect": 2
+          },
+          {
+            "answer": "More light so more photosynthesis.",
+            "expect": 1
+          },
+          {
+            "answer": "Daisies like the sun.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp9-q14",
@@ -531,7 +784,182 @@
         "Level 1 (1 to 2 marks): simple statements such as putting quadrats down and counting daisies, with little detail.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The key features are a genuinely random method, enough repeats, the same quadrat size and number in each field, and a clear way of comparing results, such as means or population estimates."
+      "explanation": "The key features are a genuinely random method, enough repeats, the same quadrat size and number in each field, and a clear way of comparing results, such as means or population estimates.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Lay out two tape measures at right angles to make a grid",
+            "hint": "How do you set up the sampling area?",
+            "any": [
+              [
+                "tape*",
+                "right angle*|perpendicular|90|grid|axes"
+              ],
+              [
+                "grid|axes",
+                "field|area|lay*|make|set up|mark*"
+              ]
+            ]
+          },
+          {
+            "text": "Use a random number generator to produce coordinates and place the quadrat there",
+            "hint": "How is randomness achieved?",
+            "any": [
+              [
+                "random number*|random coordinate*"
+              ],
+              [
+                "random*",
+                "coordinate*|number*|generat*|table"
+              ]
+            ],
+            "reject": [
+              [
+                "throw*|toss*|over* shoulder"
+              ]
+            ]
+          },
+          {
+            "text": "Count daisies in each quadrat (with a rule for those on the edge)",
+            "hint": "What do you record in each quadrat?",
+            "any": [
+              [
+                "count*|record*",
+                "daisies|daisy|plants|number"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat for at least 10 quadrats",
+            "hint": "How many quadrats?",
+            "any": [
+              [
+                "10|ten|several|many|at least|20|15",
+                "quadrat*"
+              ],
+              [
+                "repeat*",
+                "quadrat*|times|10|ten"
+              ]
+            ]
+          },
+          {
+            "text": "Use the same size quadrat and the same number of quadrats in the second field",
+            "hint": "How do you make the comparison fair?",
+            "any": [
+              [
+                "same",
+                "size|number|quadrat*|method"
+              ]
+            ]
+          },
+          {
+            "text": "Calculate mean number per quadrat for each field",
+            "hint": "How do you process the counts?",
+            "any": [
+              [
+                "mean|average"
+              ]
+            ]
+          },
+          {
+            "text": "Estimate population = mean per quadrat × total area ÷ quadrat area",
+            "hint": "How do you scale up to the whole field?",
+            "any": [
+              [
+                "area",
+                "field|total|times|divided by"
+              ],
+              [
+                "population|estimate*",
+                "times|multipl*|scale*"
+              ]
+            ]
+          },
+          {
+            "text": "Compare means or estimated populations; sample on the same day",
+            "hint": "How do you compare the two fields?",
+            "any": [
+              [
+                "compar*",
+                "mean*|average*|population*|field*|result*|estimate*"
+              ],
+              [
+                "same",
+                "day|time|weather"
+              ]
+            ]
+          },
+          {
+            "text": "Sample both the sunny and the shaded field",
+            "hint": "Which fields are sampled?",
+            "any": [
+              [
+                "sunny|shaded|both|second|other|each",
+                "field*",
+                "quadrat*|count*|sampl*|same|repeat*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "requires": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "In the sunny field, lay out two tape measures at right angles to make a grid. Use a random number generator to produce coordinates and place a quadrat at each one. Count the number of daisies in the quadrat, only counting daisies on the edge if more than half is inside. Repeat this for at least 10 quadrats. Repeat the same method in the shaded field, using the same size of quadrat and the same number of quadrats. Calculate the mean number of daisies per quadrat for each field. Measure the area of each field and estimate the population as mean per quadrat × total area ÷ quadrat area. Compare the mean numbers or estimated populations of the two fields. Sample both fields on the same day.",
+        "tests": [
+          {
+            "answer": "In the sunny field, lay out two tape measures at right angles to make a grid. Use a random number generator to produce coordinates and place a quadrat at each one. Count the number of daisies in the quadrat, only counting daisies on the edge if more than half is inside. Repeat this for at least 10 quadrats. Repeat the same method in the shaded field, using the same size of quadrat and the same number of quadrats. Calculate the mean number of daisies per quadrat for each field. Measure the area of each field and estimate the population as mean per quadrat × total area ÷ quadrat area. Compare the mean numbers or estimated populations of the two fields. Sample both fields on the same day.",
+            "expect": 6
+          },
+          {
+            "answer": "In the sunny field, lay out two tape measures at right angles to make a grid. Place quadrats around the field. Count the number of daisies in the quadrat, only counting daisies on the edge if more than half is inside. Repeat this for at least 10 quadrats. Repeat the same method in the shaded field, using the same size of quadrat and the same number of quadrats. Calculate the mean number of daisies per quadrat for each field. Measure the area of each field and estimate the population as mean per quadrat × total area ÷ quadrat area. Compare the mean numbers or estimated populations of the two fields. Sample both fields on the same day.",
+            "expect": 5
+          },
+          {
+            "answer": "Put quadrats randomly in each field and count the daisies. Work out the mean for each field.",
+            "expect": 3
+          },
+          {
+            "answer": "Look at both fields and see which has more daisies.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "bio-rp9-q15",
@@ -546,7 +974,140 @@
         "Level 1 (1 to 2 marks): simple statements such as putting quadrats along a line and counting daisies, without measuring light or giving intervals.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Unlike random sampling, a transect places quadrats systematically at regular intervals so that changes across the habitat can be linked to an abiotic factor measured at the same points."
+      "explanation": "Unlike random sampling, a transect places quadrats systematically at regular intervals so that changes across the habitat can be linked to an abiotic factor measured at the same points.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Lay a tape measure in a straight line from the base of the tree into the open field",
+            "hint": "How do you set up the transect?",
+            "any": [
+              [
+                "tape*|line|rope|string",
+                "tree|straight|field|transect"
+              ]
+            ]
+          },
+          {
+            "text": "Place a quadrat at regular intervals along the tape (for example every 2 m or 4 m)",
+            "hint": "Where along the line do the quadrats go?",
+            "any": [
+              [
+                "regular|equal|every|fixed|set",
+                "interval*|2|4|metre*|distance*"
+              ],
+              [
+                "interval*",
+                "quadrat*"
+              ]
+            ]
+          },
+          {
+            "text": "Count the daisies in each quadrat",
+            "hint": "What do you record in each quadrat?",
+            "any": [
+              [
+                "count*|record*",
+                "daisies|daisy|number"
+              ]
+            ]
+          },
+          {
+            "text": "Measure light intensity with a light meter at each quadrat at ground level",
+            "hint": "How do you measure the abiotic factor?",
+            "any": [
+              [
+                "light meter|light sensor|lux meter"
+              ],
+              [
+                "measur*|record*",
+                "light intensity"
+              ]
+            ]
+          },
+          {
+            "text": "Take light readings at the same time or quickly to reduce the effect of changing cloud",
+            "hint": "Why might light readings change during the investigation?",
+            "any": [
+              [
+                "same time|quickly|cloud*|same day|at once|together"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat the transect in other places and calculate means",
+            "hint": "How do you make the results more reliable?",
+            "any": [
+              [
+                "repeat*|several|more|other|different",
+                "transect*|line*"
+              ],
+              [
+                "mean|average"
+              ]
+            ]
+          },
+          {
+            "text": "Plot number of daisies and light intensity against distance; look for a correlation",
+            "hint": "How do you present and analyse the results?",
+            "any": [
+              [
+                "plot*|graph",
+                "distance|light|daisies|number"
+              ],
+              [
+                "correlat*|relationship|pattern|trend"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "requires": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Lay a tape measure in a straight line from the base of the tree out into the open field. Place a quadrat at regular intervals along the tape, for example every 2 m. Count the number of daisies in each quadrat. Measure the light intensity at ground level at each quadrat using a light meter. Take all the light readings at about the same time, so changing cloud cover has less effect. Repeat the transect in other places and calculate means. Plot the number of daisies and the light intensity against distance from the tree, and look for a correlation.",
+        "tests": [
+          {
+            "answer": "Lay a tape measure in a straight line from the base of the tree out into the open field. Place a quadrat at regular intervals along the tape, for example every 2 m. Count the number of daisies in each quadrat. Measure the light intensity at ground level at each quadrat using a light meter. Take all the light readings at about the same time, so changing cloud cover has less effect. Repeat the transect in other places and calculate means. Plot the number of daisies and the light intensity against distance from the tree, and look for a correlation.",
+            "expect": 4
+          },
+          {
+            "answer": "Lay a tape from the tree into the field. Put a quadrat every 2 m and count the daisies. Measure light with a light meter.",
+            "expect": 3
+          },
+          {
+            "answer": "Put quadrats along a line from the tree and count the daisies.",
+            "expect": 2
+          },
+          {
+            "answer": "Look at where the daisies grow.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

@@ -149,7 +149,7 @@ function findPattern(patterns, sents) {
 /** For "Give two..." questions: keep only the first N answers the student listed. */
 function firstAnswers(answer, n) {
   const clean = (arr) => arr.map((x) => x.trim()).filter((x) => x.length > 0);
-  const items = clean(String(answer).split(/\n+|;|,|\.\s|\b\d+[.)]\s+/)).flatMap((item) => {
+  const items = clean(String(answer).replace(/(^|\n|[.;,]\s+)\s*\d+[.)]\s+/g, "$1").split(/\n+|;|,|\.\s/)).flatMap((item) => {
     // "vomiting and diarrhoea" is two answers; "keep raw and cooked food separate" is one
     const parts = item.split(/\s+(?:and|also|or)\s+/);
     const words = (p) => p.trim().split(/\s+/).filter((w) => !/^(a|an|the|some)$/i.test(w)).length;
