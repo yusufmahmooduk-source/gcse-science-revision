@@ -1347,7 +1347,10 @@
                   "capital|upper case|uppercase|upper-case|big letter|capitalised|capitalized|capitalise*|capitalize*"
                 ],
                 "ordered": true
-              }
+              },
+              [
+                "=Panthera"
+              ]
             ],
             "reject": [
               [
@@ -1373,7 +1376,11 @@
                   "capital|upper case|uppercase|upper-case|big letter|capitalised|capitalized|capitalise*|capitalize*"
                 ],
                 "ordered": true
-              }
+              },
+              [
+                "=tigris",
+                "should|correct*|be|written|is|like"
+              ]
             ],
             "reject": [
               [
@@ -1398,6 +1405,14 @@
           },
           {
             "answer": "It is spelt wrong.",
+            "expect": 0
+          },
+          {
+            "answer": "It should be written Panthera tigris.",
+            "expect": 2
+          },
+          {
+            "answer": "It should be written panthera Tigris.",
             "expect": 0
           }
         ]

@@ -788,10 +788,19 @@
             "any": [
               [
                 "child|person 4|4|they",
-                "ff|homozygous recessive|two recessive|two copies|both recessive"
+                "=ff"
               ],
               [
-                "recessive|f|faulty|cf|allele",
+                "child|person 4|4|they",
+                "homozygous recessive|two recessive|two copies|both recessive"
+              ],
+              [
+                "recessive|faulty|cf|allele",
+                "each|both|one from each",
+                "parent*|1 and 2|person 1"
+              ],
+              [
+                "=f",
                 "each|both|one from each",
                 "parent*|1 and 2|person 1"
               ]
@@ -807,7 +816,7 @@
               ],
               [
                 "parent*|both|1 and 2|persons",
-                "ff"
+                "=Ff|fF"
               ]
             ],
             "reject": [
@@ -847,6 +856,10 @@
           },
           {
             "answer": "The parents have the gene.",
+            "expect": 0
+          },
+          {
+            "answer": "Person 4 is FF. Both parents are ff.",
             "expect": 0
           }
         ]

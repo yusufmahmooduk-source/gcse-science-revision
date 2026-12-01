@@ -515,10 +515,14 @@
                 ],
                 "ordered": true
               },
+              [
+                "homozygous",
+                "=BB|bb"
+              ],
               {
                 "terms": [
                   "homozygous",
-                  "bb|two dominant|two recessive|both dominant|both recessive"
+                  "two dominant|two recessive|both dominant|both recessive"
                 ],
                 "ordered": true
               }
@@ -540,13 +544,10 @@
                 ],
                 "ordered": true
               },
-              {
-                "terms": [
-                  "heterozygous",
-                  "bb"
-                ],
-                "ordered": true
-              },
+              [
+                "heterozygous",
+                "=Bb|bB"
+              ],
               {
                 "terms": [
                   "heterozygous",
@@ -582,6 +583,10 @@
           {
             "answer": "They are types of genes.",
             "expect": 0
+          },
+          {
+            "answer": "Homozygous is bb. Heterozygous is BB.",
+            "expect": 1
           }
         ]
       }
@@ -683,12 +688,15 @@
             "hint": "Write the genotype using the letters given.",
             "any": [
               [
-                "tt|homozygous recessive|two recessive|two short|two little t|two lower case|both recessive"
+                "=tt"
+              ],
+              [
+                "homozygous recessive|two recessive|two short|two little t|two lower case|both recessive"
               ]
             ],
             "reject": [
               [
-                "heterozygous|tt or tt"
+                "heterozygous"
               ]
             ]
           },
@@ -723,6 +731,14 @@
           },
           {
             "answer": "It is heterozygous Tt.",
+            "expect": 0
+          },
+          {
+            "answer": "Tt",
+            "expect": 0
+          },
+          {
+            "answer": "TT",
             "expect": 0
           },
           {
@@ -909,7 +925,11 @@
             "any": [
               [
                 "breed*|bred|cross*|mate*|mating|reproduc*",
-                "brown|bb|homozygous recessive|recessive"
+                "brown|homozygous recessive|recessive"
+              ],
+              [
+                "breed*|bred|cross*|mate*|mating|reproduc*",
+                "=bb"
               ]
             ],
             "reject": [
@@ -925,7 +945,12 @@
               [
                 "any|some|one|a|if",
                 "brown",
-                "heterozygous|carrier|bb|carries"
+                "heterozygous|carrier|carries"
+              ],
+              [
+                "any|some|one|a|if",
+                "brown",
+                "=Bb|bB"
               ]
             ]
           },
@@ -936,7 +961,12 @@
               [
                 "all|every|only|no brown|none",
                 "black|brown",
-                "homozygous|bb|pure"
+                "homozygous|pure"
+              ],
+              [
+                "all|every|only|no brown|none",
+                "black|brown",
+                "=BB"
               ]
             ]
           }
@@ -957,6 +987,10 @@
           },
           {
             "answer": "Look at its fur.",
+            "expect": 0
+          },
+          {
+            "answer": "Breed it with a BB mouse. If any babies are brown it is bb. If all are black it is bB.",
             "expect": 0
           }
         ]
@@ -1106,12 +1140,12 @@
             "hint": "Write the genotypes of both parents.",
             "any": [
               [
-                "bb",
-                "bb|brown|black|parent*|cross*|x|times"
+                "=Bb|bB",
+                "=bb"
               ],
               [
                 "heterozygous",
-                "homozygous|recessive|bb"
+                "homozygous recessive|recessive|brown"
               ]
             ]
           },
@@ -1120,12 +1154,9 @@
             "hint": "Write the gametes each parent can produce.",
             "any": [
               [
-                "gamete*",
-                "b"
-              ],
-              [
-                "black|heterozygous",
-                "b and b|b or b|b b"
+                "gamete*|black parent|heterozygous parent|black mouse",
+                "=B",
+                "=b"
               ]
             ]
           },
@@ -1134,10 +1165,9 @@
             "hint": "Fill in the four boxes of the square.",
             "any": [
               [
-                "bb bb bb bb|bb, bb, bb, bb|bb bb and bb bb|two bb and two bb|2 bb and 2 bb|bb x 2|half bb|2 bb"
-              ],
-              [
-                "punnett|square|grid|boxes"
+                "punnett|square|grid|boxes|offspring|gives|give|2|two|half",
+                "=Bb|bB",
+                "=bb"
               ]
             ]
           },
@@ -1148,7 +1178,12 @@
               [
                 "black",
                 "brown",
-                "bb|offspring|phenotype*|half|2"
+                "=Bb|bb|bB"
+              ],
+              [
+                "black",
+                "brown",
+                "offspring|phenotype*|half|2"
               ]
             ]
           },
@@ -1220,6 +1255,10 @@
           {
             "answer": "Some will be black and some brown.",
             "expect": 0
+          },
+          {
+            "answer": "BB x bb. Offspring bb, bb, BB, BB.",
+            "expect": 0
           }
         ]
       }
@@ -1247,10 +1286,19 @@
             "any": [
               [
                 "smooth|offspring|it",
-                "rr|two recessive|homozygous recessive|both recessive"
+                "=rr"
               ],
               [
-                "recessive|smooth allele|r allele|lower case",
+                "smooth|offspring|it",
+                "two recessive|homozygous recessive|both recessive"
+              ],
+              [
+                "recessive|smooth allele|lower case",
+                "each|both|one from each|from both",
+                "parent*"
+              ],
+              [
+                "=r",
                 "each|both|one from each|from both",
                 "parent*"
               ]
@@ -1262,7 +1310,11 @@
             "any": [
               [
                 "rough|parents|both|each",
-                "dominant|at least one|one big|capital|one r"
+                "dominant|at least one|one big|capital"
+              ],
+              [
+                "rough|parents|both|each",
+                "=R"
               ]
             ]
           },
@@ -1274,8 +1326,8 @@
                 "heterozygous|carrier*"
               ],
               [
-                "both|each|parents",
-                "rr x rr|rr and rr|are rr|must be rr|rr"
+                "both|each|parent*",
+                "=Rr|rR"
               ]
             ],
             "reject": [
@@ -1290,13 +1342,13 @@
             "any": [
               [
                 "gamete*",
-                "r"
+                "=R",
+                "=r"
               ],
               [
-                "punnett|square|grid"
-              ],
-              [
-                "rr rr rr rr|rr, rr, rr, rr|rr, 2rr, rr|rr 2rr rr|1 rr 2 rr 1 rr|rr rr and rr rr"
+                "=RR",
+                "=Rr|rR",
+                "=rr"
               ]
             ]
           },
@@ -1402,6 +1454,10 @@
           {
             "answer": "The parents have rough coats.",
             "expect": 0
+          },
+          {
+            "answer": "The smooth one is RR. Both parents are rr.",
+            "expect": 0
           }
         ]
       }
@@ -1429,6 +1485,9 @@
             "any": [
               [
                 "capital|upper case|uppercase|upper-case|big letter|capitalised|capitalized|capitalise*|capitalize*"
+              ],
+              [
+                "=B|T|R|F|D|G"
               ]
             ],
             "reject": [
@@ -1454,6 +1513,14 @@
           },
           {
             "answer": "A small letter",
+            "expect": 0
+          },
+          {
+            "answer": "B",
+            "expect": 1
+          },
+          {
+            "answer": "b",
             "expect": 0
           }
         ]
@@ -1489,8 +1556,7 @@
                 "dominant|show*|phenotype|characteristic|express*"
               ],
               [
-                "all|every|100%",
-                "aa|heterozygous",
+                "=Aa|aA",
                 "dominant"
               ]
             ]
@@ -1500,7 +1566,12 @@
             "hint": "Say which allele each parent can pass on.",
             "any": [
               [
-                "one|each|first|aa|homozygous dominant",
+                "one|each|first|homozygous dominant",
+                "only|can only|must|always",
+                "give*|pass*|gamete*|allele*|donate*|contribut*|produce*|make*"
+              ],
+              [
+                "=AA|aa",
                 "only|can only|must|always",
                 "give*|pass*|gamete*|allele*|donate*|contribut*|produce*|make*"
               ],
@@ -1524,6 +1595,10 @@
           },
           {
             "answer": "Half are AA and half are aa.",
+            "expect": 0
+          },
+          {
+            "answer": "All the children are AA so they show the dominant phenotype.",
             "expect": 0
           }
         ]

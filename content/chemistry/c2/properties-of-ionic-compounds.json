@@ -547,7 +547,95 @@
       "markScheme": [
         "1 mark each, any two: high melting point; high boiling point; conduct electricity when molten or dissolved; do not conduct when solid; solid at room temperature"
       ],
-      "explanation": "These properties all come from the giant lattice of strongly attracted ions."
+      "explanation": "These properties all come from the giant lattice of strongly attracted ions.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "High melting point",
+            "hint": "Think about what happens when you heat an ionic compound.",
+            "any": [
+              [
+                "high*",
+                "melting"
+              ]
+            ],
+            "reject": [
+              [
+                "low*"
+              ]
+            ]
+          },
+          {
+            "text": "High boiling point",
+            "hint": "Think about boiling.",
+            "any": [
+              [
+                "high*",
+                "boiling"
+              ],
+              [
+                "boiling point*"
+              ]
+            ],
+            "reject": [
+              [
+                "low*"
+              ]
+            ]
+          },
+          {
+            "text": "Conduct electricity when molten or dissolved",
+            "hint": "Think about electrical conductivity in different states.",
+            "any": [
+              [
+                "conduct*",
+                "molten|melted|dissolv*|solution|aqueous|liquid"
+              ]
+            ]
+          },
+          {
+            "text": "Do not conduct when solid",
+            "hint": "Think about conductivity in the solid state.",
+            "any": [
+              [
+                "not|dont|doesnt|cannot|cant|no|unable",
+                "conduct*",
+                "solid"
+              ]
+            ]
+          },
+          {
+            "text": "Solid at room temperature",
+            "hint": "Think about their state at room temperature.",
+            "any": [
+              [
+                "solid",
+                "room temperature"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "They have high melting points. They conduct electricity when molten or dissolved in water.",
+        "tests": [
+          {
+            "answer": "High melting point, conduct when dissolved",
+            "expect": 2
+          },
+          {
+            "answer": "high melting and boiling points",
+            "expect": 2
+          },
+          {
+            "answer": "Conduct electricity when solid, high melting point",
+            "expect": 1
+          },
+          {
+            "answer": "Low melting point, soft",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-properties-of-ionic-compounds-q16",
@@ -564,7 +652,48 @@
       "markScheme": [
         "1 mark: charged particles (ions or electrons)"
       ],
-      "explanation": "Electric current is a flow of charge, which needs mobile charged particles."
+      "explanation": "Electric current is a flow of charge, which needs mobile charged particles.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Charged particles (ions or electrons)",
+            "hint": "What must move for a current to flow?",
+            "any": [
+              [
+                "charge*"
+              ],
+              [
+                "ion*",
+                "electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "molecule*|atoms|neutron*|proton*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Charged particles, such as ions or electrons, must be able to move.",
+        "tests": [
+          {
+            "answer": "Charged particles",
+            "expect": 1
+          },
+          {
+            "answer": "Ions or electrons",
+            "expect": 1
+          },
+          {
+            "answer": "Particles",
+            "expect": 0
+          },
+          {
+            "answer": "Atoms",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-properties-of-ionic-compounds-q17",
@@ -585,7 +714,73 @@
         "1 mark: strong electrostatic forces of attraction between oppositely charged ions",
         "1 mark: (many bonds so) large amount of energy needed to overcome them"
       ],
-      "explanation": "Three separate ideas earn the three marks: structure, strong forces and energy."
+      "explanation": "Three separate ideas earn the three marks: structure, strong forces and energy.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Giant (ionic) lattice / structure",
+            "hint": "Describe the structure of magnesium chloride.",
+            "any": [
+              [
+                "giant|lattice"
+              ]
+            ],
+            "reject": [
+              [
+                "small molecule*|simple molecule*"
+              ]
+            ]
+          },
+          {
+            "text": "Strong electrostatic forces of attraction between oppositely charged ions",
+            "hint": "What holds the ions together, and how strong is it?",
+            "any": [
+              [
+                "strong*",
+                "electrostatic|attract*|ionic bond*"
+              ]
+            ],
+            "reject": [
+              [
+                "intermolecular|covalent|between molecules"
+              ]
+            ]
+          },
+          {
+            "text": "(Many bonds so) large amount of energy needed to overcome them",
+            "hint": "Link the forces to the energy needed to melt it.",
+            "any": [
+              [
+                "lot of energy|lots of energy|large amount of energy|large amounts of energy|much energy|more energy|high energy|great deal of energy|huge amount of energy|a lot of heat|lots of heat|lot of thermal energy|large amount of thermal energy"
+              ]
+            ],
+            "reject": [
+              [
+                "intermolecular|covalent|between molecules"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Magnesium chloride has a giant ionic lattice. There are strong electrostatic forces of attraction between the oppositely charged ions, so a large amount of energy is needed to overcome them.",
+        "tests": [
+          {
+            "answer": "It is a giant lattice with strong electrostatic attraction between the oppositely charged ions, so it takes a lot of energy to overcome.",
+            "expect": 3
+          },
+          {
+            "answer": "It has strong ionic bonds that need lots of energy to break.",
+            "expect": 2
+          },
+          {
+            "answer": "The bonds are strong.",
+            "expect": 0
+          },
+          {
+            "answer": "It is a giant lattice with strong intermolecular forces which need a lot of energy to overcome.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c2-properties-of-ionic-compounds-q18",
@@ -603,7 +798,61 @@
         "1 mark: the ions are free to move (when dissolved)",
         "1 mark: so they can carry charge / charge can flow"
       ],
-      "explanation": "In solution the lattice has broken up and the ions move through the water."
+      "explanation": "In solution the lattice has broken up and the ions move through the water.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The ions are free to move (when dissolved)",
+            "hint": "Which particles can move in the solution?",
+            "any": [
+              [
+                "ion*|they",
+                "free|freely|can|able",
+                "mov*"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons are free|electrons can move|electrons move|electrons carry|electrons flow|delocalised electrons|free electrons carry|free electrons move|electrons are able to move|electrons to move"
+              ]
+            ]
+          },
+          {
+            "text": "So they can carry charge / charge can flow",
+            "hint": "What do the moving particles do?",
+            "any": [
+              [
+                "carry|carries|carrying|flow*|transfer*|move",
+                "charge*|current"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons are free|electrons can move|electrons move|electrons carry|electrons flow|delocalised electrons|free electrons carry|free electrons move|electrons are able to move|electrons to move"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "When sodium chloride dissolves, the ions are free to move, so they can carry charge through the solution.",
+        "tests": [
+          {
+            "answer": "The ions are free to move and carry charge.",
+            "expect": 2
+          },
+          {
+            "answer": "The ions can move.",
+            "expect": 1
+          },
+          {
+            "answer": "It has delocalised electrons that are free to move and carry charge.",
+            "expect": 0
+          },
+          {
+            "answer": "Because it is a solution.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-properties-of-ionic-compounds-q19",
@@ -624,7 +873,96 @@
         "1 mark: positive K⁺ ions move to the negative electrode",
         "1 mark: negative I⁻ ions move to the positive electrode"
       ],
-      "explanation": "Opposite charges attract, so each ion moves towards the oppositely charged electrode, carrying charge."
+      "explanation": "Opposite charges attract, so each ion moves towards the oppositely charged electrode, carrying charge.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Positive K⁺ ions move to the negative electrode",
+            "hint": "Where do the potassium ions go?",
+            "any": [
+              {
+                "terms": [
+                  "k⁺|k+|potassium|positive ion*",
+                  "negative electrode|cathode|negative terminal"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "k⁺|k+|potassium|positive ion*",
+                  "positive electrode|anode|positive terminal",
+                  "i⁻|i-|iodide|negative ion*",
+                  "negative electrode|cathode|negative terminal"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "i⁻|i-|iodide|negative ion*",
+                  "negative electrode|cathode|negative terminal",
+                  "k⁺|k+|potassium|positive ion*",
+                  "positive electrode|anode|positive terminal"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Negative I⁻ ions move to the positive electrode",
+            "hint": "Where do the iodide ions go?",
+            "any": [
+              {
+                "terms": [
+                  "i⁻|i-|iodide|negative ion*",
+                  "positive electrode|anode|positive terminal"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "k⁺|k+|potassium|positive ion*",
+                  "positive electrode|anode|positive terminal",
+                  "i⁻|i-|iodide|negative ion*",
+                  "negative electrode|cathode|negative terminal"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "i⁻|i-|iodide|negative ion*",
+                  "negative electrode|cathode|negative terminal",
+                  "k⁺|k+|potassium|positive ion*",
+                  "positive electrode|anode|positive terminal"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The positive K⁺ ions move to the negative electrode and the negative I⁻ ions move to the positive electrode.",
+        "tests": [
+          {
+            "answer": "Potassium ions move to the cathode and iodide ions move to the anode.",
+            "expect": 2
+          },
+          {
+            "answer": "The K+ ions go to the negative electrode.",
+            "expect": 1
+          },
+          {
+            "answer": "K+ ions move to the positive electrode and I- ions move to the negative electrode.",
+            "expect": 0
+          },
+          {
+            "answer": "The ions move.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-properties-of-ionic-compounds-q20",
@@ -659,7 +997,54 @@
         "1 mark: dissolve it in water (or melt it) and test whether it conducts",
         "1 mark: it would conduct electricity"
       ],
-      "explanation": "Conducting only when molten or dissolved, together with a high melting point, is good evidence of ionic bonding."
+      "explanation": "Conducting only when molten or dissolved, together with a high melting point, is good evidence of ionic bonding.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Dissolve it in water (or melt it) and test whether it conducts",
+            "hint": "Describe a test of a property that only ionic compounds have.",
+            "any": [
+              [
+                "dissolv*|melt*|molten|solution|water",
+                "conduct*|current|electricity|circuit|bulb|lamp"
+              ]
+            ]
+          },
+          {
+            "text": "It would conduct electricity",
+            "hint": "Give the result you would expect.",
+            "any": [
+              [
+                "would conduct|will conduct|should conduct|it would|it will|bulb* light*|lamp* light*|current flow*|current would flow|bulb would light|lamp would light"
+              ]
+            ],
+            "reject": [
+              [
+                "would not conduct|wont conduct|will not conduct|wouldnt conduct|would not light|wont light"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Dissolve the solid in water and test whether the solution conducts electricity. It would conduct electricity.",
+        "tests": [
+          {
+            "answer": "Melt it and see if it conducts. It will conduct.",
+            "expect": 2
+          },
+          {
+            "answer": "Dissolve it in water and test the conductivity.",
+            "expect": 1
+          },
+          {
+            "answer": "Dissolve it in water and test the conductivity. It would not conduct.",
+            "expect": 1
+          },
+          {
+            "answer": "Heat it to see if it melts.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-properties-of-ionic-compounds-q21",
@@ -677,7 +1062,65 @@
         "1 mark: in the solid the ions are in fixed positions / can only vibrate",
         "1 mark: when molten the ions are free to move and carry charge"
       ],
-      "explanation": "Both states contain ions; the difference is whether the ions can move."
+      "explanation": "Both states contain ions; the difference is whether the ions can move.",
+      "rubric": {
+        "points": [
+          {
+            "text": "In the solid the ions are in fixed positions / can only vibrate",
+            "hint": "What can the ions do in the solid?",
+            "any": [
+              [
+                "solid|lattice",
+                "fixed|vibrat*|held in place|cannot move|cant move|not free|locked|unable to move|not able to move|dont move|do not move|cannot travel"
+              ],
+              [
+                "ion*",
+                "fixed|vibrat*"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons are free|electrons can move|electrons move|electrons carry|electrons flow|delocalised electrons|free electrons carry|free electrons move|electrons are able to move|electrons to move"
+              ]
+            ]
+          },
+          {
+            "text": "When molten the ions are free to move and carry charge",
+            "hint": "What changes for the ions when it melts?",
+            "any": [
+              [
+                "molten|melted|liquid|melt*",
+                "free|freely|can|able",
+                "mov*"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons are free|electrons can move|electrons move|electrons carry|electrons flow|delocalised electrons|free electrons carry|free electrons move|electrons are able to move|electrons to move"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In the solid, the ions are in fixed positions and can only vibrate, so they cannot carry charge. When molten, the ions are free to move and carry charge.",
+        "tests": [
+          {
+            "answer": "In the solid the ions are fixed, but when molten the ions are free to move and carry charge.",
+            "expect": 2
+          },
+          {
+            "answer": "When it is molten the ions can move.",
+            "expect": 1
+          },
+          {
+            "answer": "When it is molten the electrons are free to move.",
+            "expect": 0
+          },
+          {
+            "answer": "Solids don't conduct.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-properties-of-ionic-compounds-q22",
@@ -712,7 +1155,67 @@
         "1 mark: fluoride ions are smaller than chloride ions, so the ions are closer together",
         "1 mark: stronger electrostatic attraction, so more energy is needed to overcome it"
       ],
-      "explanation": "The charges are the same, so the difference must come from ion size: smaller ions can get closer, increasing the attraction."
+      "explanation": "The charges are the same, so the difference must come from ion size: smaller ions can get closer, increasing the attraction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Fluoride ions are smaller than chloride ions, so the ions are closer together",
+            "hint": "The charges are the same, so compare the sizes of the ions.",
+            "any": [
+              [
+                "fluori*|f⁻|f-",
+                "smaller"
+              ],
+              [
+                "closer|nearer|shorter distance"
+              ]
+            ],
+            "reject": [
+              [
+                "fluoride is bigger|fluoride ions are bigger|fluoride is larger|fluoride ions are larger|chloride is smaller|chloride ions are smaller|chloride ion is smaller|fluoride ion is larger|fluoride ion is bigger"
+              ]
+            ]
+          },
+          {
+            "text": "Stronger electrostatic attraction, so more energy is needed to overcome it",
+            "hint": "Link ion size to the strength of the attraction and the energy needed.",
+            "any": [
+              [
+                "stronger|greater|more",
+                "attract*|electrostatic|force*|bond*"
+              ],
+              [
+                "more|greater|lot of|lots of",
+                "energy"
+              ]
+            ],
+            "reject": [
+              [
+                "intermolecular|covalent"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Fluoride ions are smaller than chloride ions, so the ions in sodium fluoride are closer together. This gives stronger electrostatic attraction, so more energy is needed to overcome it.",
+        "tests": [
+          {
+            "answer": "Fluoride ions are smaller so the ions are closer, which means the electrostatic attraction is stronger and more energy is needed.",
+            "expect": 2
+          },
+          {
+            "answer": "The attraction between the ions is stronger.",
+            "expect": 1
+          },
+          {
+            "answer": "Fluorine is more reactive than chlorine.",
+            "expect": 0
+          },
+          {
+            "answer": "Fluoride ions are larger so the attraction is stronger.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "c2-properties-of-ionic-compounds-q23",
@@ -749,7 +1252,63 @@
         "1 mark: strong electrostatic forces between (oppositely charged) ions",
         "1 mark: so they have high melting points, well above room temperature / a lot of energy is needed to melt them"
       ],
-      "explanation": "Room temperature (about 20 °C) does not supply nearly enough energy to overcome the many strong ionic bonds."
+      "explanation": "Room temperature (about 20 °C) does not supply nearly enough energy to overcome the many strong ionic bonds.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Strong electrostatic forces between (oppositely charged) ions",
+            "hint": "What holds the ions together?",
+            "any": [
+              [
+                "strong*",
+                "electrostatic|attract*|ionic bond*|force*"
+              ]
+            ],
+            "reject": [
+              [
+                "intermolecular|between molecules|covalent"
+              ]
+            ]
+          },
+          {
+            "text": "So they have high melting points, well above room temperature / a lot of energy is needed to melt them",
+            "hint": "Link the forces to the melting point.",
+            "any": [
+              [
+                "high*",
+                "melting|boiling"
+              ],
+              [
+                "lot of energy|lots of energy|large amount of energy|large amounts of energy|much energy|more energy|high energy|great deal of energy|huge amount of energy|a lot of heat|lots of heat|lot of thermal energy|large amount of thermal energy"
+              ]
+            ],
+            "reject": [
+              [
+                "low melting|low boiling"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "There are strong electrostatic forces between the oppositely charged ions, so a lot of energy is needed to melt them and their melting points are well above room temperature.",
+        "tests": [
+          {
+            "answer": "They have strong electrostatic forces between ions so they have high melting points.",
+            "expect": 2
+          },
+          {
+            "answer": "They have high melting points.",
+            "expect": 1
+          },
+          {
+            "answer": "They are hard.",
+            "expect": 0
+          },
+          {
+            "answer": "They have strong intermolecular forces.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-properties-of-ionic-compounds-q25",
@@ -767,7 +1326,70 @@
         "1 mark: in the solid the ions cannot move / are in fixed positions",
         "1 mark: when molten the ions are free to move to the electrodes (and carry charge)"
       ],
-      "explanation": "Electrolysis needs the ions to move to the electrodes, which only happens once the lattice has broken down."
+      "explanation": "Electrolysis needs the ions to move to the electrodes, which only happens once the lattice has broken down.",
+      "rubric": {
+        "points": [
+          {
+            "text": "In the solid the ions cannot move / are in fixed positions",
+            "hint": "What can the ions do in the solid?",
+            "any": [
+              [
+                "solid|lattice",
+                "fixed|vibrat*|held in place|cannot move|cant move|not free|locked|unable to move|not able to move|dont move|do not move|cannot travel"
+              ],
+              [
+                "ion*",
+                "fixed|vibrat*"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons are free|electrons can move|electrons move|electrons carry|electrons flow|delocalised electrons|free electrons carry|free electrons move|electrons are able to move|electrons to move"
+              ]
+            ]
+          },
+          {
+            "text": "When molten the ions are free to move to the electrodes (and carry charge)",
+            "hint": "What can the ions do when it is molten?",
+            "any": [
+              [
+                "molten|melted|liquid|melt*",
+                "free|freely|can|able",
+                "mov*"
+              ],
+              [
+                "ion*",
+                "mov*|travel*",
+                "electrode*|cathode|anode"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons are free|electrons can move|electrons move|electrons carry|electrons flow|delocalised electrons|free electrons carry|free electrons move|electrons are able to move|electrons to move"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In the solid, the ions are in fixed positions and cannot move. When molten, the ions are free to move to the electrodes and carry charge.",
+        "tests": [
+          {
+            "answer": "In a solid the ions can't move, but when molten they are free to move to the electrodes.",
+            "expect": 2
+          },
+          {
+            "answer": "The ions need to move to the electrodes.",
+            "expect": 1
+          },
+          {
+            "answer": "So that the electrons can flow.",
+            "expect": 0
+          },
+          {
+            "answer": "Because it needs to be hot.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-properties-of-ionic-compounds-q26",
@@ -781,7 +1403,163 @@
         "Level 2 (3 to 4 marks): all three states correctly explained in terms of whether the ions can move and carry charge",
         "Level 1 (1 to 2 marks): correct statements about which states conduct, with limited explanation"
       ],
-      "explanation": "The deciding factor is mobility of ions: fixed in the solid, free to move when molten or dissolved."
+      "explanation": "The deciding factor is mobility of ions: fixed in the solid, free to move when molten or dissolved.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Solid: ions held in fixed positions in the lattice; cannot move",
+            "hint": "What can the ions do in the solid?",
+            "any": [
+              [
+                "solid|lattice",
+                "fixed|vibrat*|held in place|cannot move|cant move|not free|locked|unable to move|not able to move|dont move|do not move|cannot travel"
+              ],
+              [
+                "ion*",
+                "fixed|vibrat*"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons are free|electrons can move|electrons move|electrons carry|electrons flow|delocalised electrons|free electrons carry|free electrons move|electrons are able to move|electrons to move"
+              ]
+            ]
+          },
+          {
+            "text": "Solid: does not conduct",
+            "hint": "Does the solid conduct?",
+            "any": [
+              [
+                "solid",
+                "not|doesnt|dont|cannot|cant|no|unable",
+                "conduct*"
+              ],
+              [
+                "solid",
+                "insulator"
+              ]
+            ]
+          },
+          {
+            "text": "Molten: lattice broken down; ions free to move",
+            "hint": "What happens to the ions when it melts?",
+            "any": [
+              [
+                "molten|melted|liquid|melt*",
+                "free|freely|can|able",
+                "mov*"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons are free|electrons can move|electrons move|electrons carry|electrons flow|delocalised electrons|free electrons carry|free electrons move|electrons are able to move|electrons to move"
+              ]
+            ]
+          },
+          {
+            "text": "Dissolved: ions separate and are free to move in the solution",
+            "hint": "What happens to the ions when it dissolves?",
+            "any": [
+              [
+                "dissolv*|solution|aqueous|water",
+                "free|freely|can|able",
+                "mov*"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons are free|electrons can move|electrons move|electrons carry|electrons flow|delocalised electrons|free electrons carry|free electrons move|electrons are able to move|electrons to move"
+              ]
+            ]
+          },
+          {
+            "text": "Moving ions carry charge",
+            "hint": "What do the moving ions do?",
+            "any": [
+              [
+                "carry|carries|carrying|flow*|transfer*",
+                "charge*|current"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons are free|electrons can move|electrons move|electrons carry|electrons flow|delocalised electrons|free electrons carry|free electrons move|electrons are able to move|electrons to move"
+              ]
+            ]
+          },
+          {
+            "text": "Molten and dissolved sodium chloride conduct",
+            "hint": "Which states conduct?",
+            "any": [
+              [
+                "molten|melted|liquid|dissolv*|solution",
+                "conduct*"
+              ]
+            ]
+          },
+          {
+            "text": "No delocalised electrons in an ionic compound; current is carried by ions",
+            "hint": "Which charged particles carry the current here?",
+            "any": [
+              [
+                "no|not|dont|doesnt|without|none",
+                "delocali*|free electron*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Solid sodium chloride does not conduct, because the ions are held in fixed positions in the lattice and cannot move. When it is molten, the lattice breaks down, so the ions are free to move and carry charge, and it conducts. When it is dissolved in water, the ions separate and are free to move through the solution, so it also conducts. There are no delocalised electrons, so the current is carried by the ions.",
+        "tests": [
+          {
+            "answer": "As a solid it doesn't conduct because the ions are fixed. When molten the ions are free to move so it conducts. When dissolved the ions are free to move and carry charge.",
+            "expect": 4
+          },
+          {
+            "answer": "Solid does not conduct because the ions are fixed in place. Molten conducts.",
+            "expect": 3
+          },
+          {
+            "answer": "It conducts when molten or dissolved but not when solid.",
+            "expect": 2
+          },
+          {
+            "answer": "When it is molten the electrons are free to move, so it conducts.",
+            "expect": 1
+          },
+          {
+            "answer": "Sodium chloride is a good conductor.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-properties-of-ionic-compounds-q27",
@@ -828,7 +1606,192 @@
         "Level 2 (3 to 4 marks): R correctly identified with an explanation of at least one property, and some reasoning about P or Q",
         "Level 1 (1 to 2 marks): R identified with little or no explanation, or some correct statements about properties"
       ],
-      "explanation": "Conducting only when molten or dissolved is the decisive test for an ionic compound. A substance that conducts as a solid is a metal (or graphite); one with a low melting point that never conducts is molecular."
+      "explanation": "Conducting only when molten or dissolved is the decisive test for an ionic compound. A substance that conducts as a solid is a metal (or graphite); one with a low melting point that never conducts is molecular.",
+      "rubric": {
+        "points": [
+          {
+            "text": "R is ionic",
+            "hint": "Use the conductivity results to pick the ionic compound.",
+            "any": [
+              [
+                "r",
+                "ionic"
+              ]
+            ],
+            "reject": [
+              [
+                "p is ionic|q is ionic|p is the ionic|q is the ionic|r is a metal|r is metallic"
+              ]
+            ]
+          },
+          {
+            "text": "High melting point because giant ionic lattice",
+            "hint": "Describe the structure of the ionic compound.",
+            "any": [
+              [
+                "giant|lattice"
+              ]
+            ]
+          },
+          {
+            "text": "Many strong electrostatic forces between oppositely charged ions in all directions",
+            "hint": "What holds the ions together?",
+            "any": [
+              [
+                "strong*",
+                "electrostatic|attract*|ionic bond*"
+              ]
+            ]
+          },
+          {
+            "text": "Large amount of energy needed to overcome them",
+            "hint": "Link the forces to the melting point.",
+            "any": [
+              [
+                "lot of energy|lots of energy|large amount of energy|large amounts of energy|much energy|more energy|high energy|great deal of energy|huge amount of energy|a lot of heat|lots of heat|lot of thermal energy|large amount of thermal energy"
+              ]
+            ]
+          },
+          {
+            "text": "Does not conduct as a solid because ions are in fixed positions",
+            "hint": "Explain why the solid does not conduct.",
+            "any": [
+              [
+                "solid|lattice",
+                "fixed|vibrat*|held in place|cannot move|cant move|not free|locked|unable to move|not able to move|dont move|do not move|cannot travel"
+              ],
+              [
+                "ion*",
+                "fixed|vibrat*"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons are free|electrons can move|electrons move|electrons carry|electrons flow|free electrons carry|free electrons move|electrons are able to move|electrons to move"
+              ]
+            ]
+          },
+          {
+            "text": "Conducts when molten or dissolved because ions are free to move and carry charge",
+            "hint": "Explain why it conducts when molten or dissolved.",
+            "any": [
+              [
+                "molten|melted|liquid|melt*|dissolv*|solution",
+                "free|freely|can|able",
+                "mov*"
+              ]
+            ],
+            "reject": [
+              [
+                "electrons are free|electrons can move|electrons move|electrons carry|electrons flow|free electrons carry|free electrons move|electrons are able to move|electrons to move"
+              ]
+            ]
+          },
+          {
+            "text": "P: low melting point and never conducts, so small molecules with weak intermolecular forces",
+            "hint": "Explain why P is not ionic.",
+            "any": [
+              [
+                "p",
+                "small molecule*|simple molecule*|molecular|intermolecular"
+              ],
+              [
+                "weak",
+                "intermolecular|forces between molecules"
+              ]
+            ]
+          },
+          {
+            "text": "P has no charged particles",
+            "hint": "Why does P never conduct?",
+            "any": [
+              [
+                "no|without|none|not have|dont have|doesnt have|does not have|do not have",
+                "charged particle*|ions|charge*|free electron*|delocali*"
+              ]
+            ]
+          },
+          {
+            "text": "Q conducts as a solid, which ionic compounds cannot do; consistent with a metal with delocalised electrons",
+            "hint": "Explain why Q is not ionic.",
+            "any": [
+              [
+                "q",
+                "metal*|delocali*"
+              ],
+              [
+                "q",
+                "conduct*",
+                "solid"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              5,
+              6,
+              7,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "R is the ionic compound. It has a high melting point because it has a giant ionic lattice with many strong electrostatic forces between oppositely charged ions in all directions, so a large amount of energy is needed to overcome them. R does not conduct as a solid because the ions are in fixed positions. It conducts when molten or dissolved because the ions are free to move and carry charge. P is not ionic: it has a low melting point and never conducts, so it is made of small molecules with weak intermolecular forces, and it has no charged particles that can move. Q is not ionic because it conducts as a solid, which an ionic compound cannot do, so Q is a metal with delocalised electrons.",
+        "tests": [
+          {
+            "answer": "R is ionic. It is a giant lattice with strong electrostatic forces, so it has a high melting point. As a solid the ions are fixed, but when molten the ions are free to move, so it conducts. P is small molecules because it has a low melting point. Q conducts when solid so it is a metal.",
+            "expect": 6
+          },
+          {
+            "answer": "R is ionic because it has a high melting point. It has strong electrostatic attraction between ions. When dissolved the ions can move, so it conducts.",
+            "expect": 3
+          },
+          {
+            "answer": "R is ionic.",
+            "expect": 1
+          },
+          {
+            "answer": "Q is ionic because it conducts.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }
