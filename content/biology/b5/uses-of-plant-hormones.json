@@ -449,7 +449,59 @@
       "markScheme": [
         "1 mark each, any two: as (selective) weed killers; as rooting powders; for promoting growth in tissue culture"
       ],
-      "explanation": "These are the three uses listed in the specification."
+      "explanation": "These are the three uses listed in the specification.",
+      "rubric": {
+        "points": [
+          {
+            "text": "As (selective) weed killers",
+            "hint": "A use of auxins.",
+            "any": [
+              [
+                "weed*|herbicide*"
+              ]
+            ]
+          },
+          {
+            "text": "As rooting powders",
+            "hint": "A use of auxins.",
+            "any": [
+              [
+                "rooting|root*",
+                "powder*|cutting*|grow*"
+              ]
+            ]
+          },
+          {
+            "text": "For promoting growth in tissue culture",
+            "hint": "A use of auxins.",
+            "any": [
+              [
+                "tissue culture|tissue|micropropagation"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "As selective weed killers and as rooting powders.",
+        "tests": [
+          {
+            "answer": "As selective weed killers and as rooting powders.",
+            "expect": 2
+          },
+          {
+            "answer": "weed killers, rooting powder",
+            "expect": 2
+          },
+          {
+            "answer": "ripening fruit, weed killers",
+            "expect": 1
+          },
+          {
+            "answer": "making plants grow and making fruit",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-uses-of-plant-hormones-q14",
@@ -468,7 +520,64 @@
         "1 mark: to promote flowering",
         "1 mark: to increase fruit size"
       ],
-      "explanation": "These are the three uses of gibberellins listed in the specification."
+      "explanation": "These are the three uses of gibberellins listed in the specification.",
+      "rubric": {
+        "points": [
+          {
+            "text": "To end seed dormancy",
+            "hint": "A use of gibberellins.",
+            "any": [
+              [
+                "dormancy|dormant|germinat*"
+              ]
+            ]
+          },
+          {
+            "text": "To promote flowering",
+            "hint": "A use of gibberellins.",
+            "any": [
+              [
+                "flower*"
+              ]
+            ]
+          },
+          {
+            "text": "To increase fruit size",
+            "hint": "A use of gibberellins.",
+            "any": [
+              [
+                "fruit*|grape*",
+                "size|bigger|larger|increas*|heavier"
+              ]
+            ],
+            "reject": [
+              [
+                "ripen*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 3,
+        "modelAnswer": "To end seed dormancy, to promote flowering and to increase fruit size.",
+        "tests": [
+          {
+            "answer": "To end seed dormancy, to promote flowering and to increase fruit size.",
+            "expect": 3
+          },
+          {
+            "answer": "end seed dormancy, promote flowering, increase fruit size",
+            "expect": 3
+          },
+          {
+            "answer": "ripen fruit, promote flowering, weed killer",
+            "expect": 1
+          },
+          {
+            "answer": "make plants grow taller, kill weeds, make roots",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-uses-of-plant-hormones-q15",
@@ -488,7 +597,63 @@
         "1 mark: kills (broad-leaved) weeds but not the crop",
         "1 mark: so there is less competition for light, water and mineral ions, so the crop grows better"
       ],
-      "explanation": "Weeds compete with crop plants for the same resources. Removing them gives more resources to the crop."
+      "explanation": "Weeds compete with crop plants for the same resources. Removing them gives more resources to the crop.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Kills (broad-leaved) weeds but not the crop",
+            "hint": "What does a selective weed killer kill, and what does it leave?",
+            "any": [
+              [
+                "kill*|destroy*|affect*",
+                "weed*",
+                "not|only|without|survive*|unharmed|unaffected"
+              ],
+              [
+                "broad*",
+                "weed*|leav*"
+              ],
+              [
+                "only",
+                "weed*"
+              ]
+            ]
+          },
+          {
+            "text": "So there is less competition for light, water and mineral ions, so the crop grows better",
+            "hint": "What do the weeds and the crop compete for?",
+            "any": [
+              [
+                "less|reduc*|no|lower|decreas*|fewer|without|remov*",
+                "compet*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The selective weed killer kills the broad-leaved weeds but not the crop. So there is less competition for light, water and mineral ions, and the crop grows better, giving a higher yield.",
+        "tests": [
+          {
+            "answer": "The selective weed killer kills the broad-leaved weeds but not the crop. So there is less competition for light, water and mineral ions, and the crop grows better, giving a higher yield.",
+            "expect": 2
+          },
+          {
+            "answer": "It kills the weeds but not the crop.",
+            "expect": 1
+          },
+          {
+            "answer": "It only kills the weeds, so there is less competition for light and water.",
+            "expect": 2
+          },
+          {
+            "answer": "It kills the weeds.",
+            "expect": 0
+          },
+          {
+            "answer": "It makes the crop grow faster.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-uses-of-plant-hormones-q16",
@@ -507,7 +672,50 @@
         "1 mark: rooting powder contains auxin, which makes roots grow (quickly)",
         "1 mark: so more cuttings survive / the gardener gets many identical plants quickly"
       ],
-      "explanation": "Without roots, a cutting cannot absorb water and dies. Rapid root growth increases survival."
+      "explanation": "Without roots, a cutting cannot absorb water and dies. Rapid root growth increases survival.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Rooting powder contains auxin, which makes roots grow (quickly)",
+            "hint": "Which hormone is in the powder, and what does it make grow?",
+            "any": [
+              [
+                "auxin*",
+                "root*",
+                "grow*|develop*|form*|produc*|stimulat*|promot*"
+              ]
+            ]
+          },
+          {
+            "text": "So more cuttings survive / the gardener gets many identical plants quickly",
+            "hint": "What is the benefit to the gardener?",
+            "any": [
+              [
+                "surviv*|alive|die|dies|clone*|identical|many plants|lots of plants|more plants|absorb water|absorbs water|absorbes water|absorbed water|absorbing water|absorbe water|absorbd water|take up water|takes up water|takees up water|takeed up water|takeing up water|takee up water|taked up water"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Rooting powder contains auxin, which makes roots grow quickly from the cut end. So more cuttings survive, and the gardener gets many identical plants quickly.",
+        "tests": [
+          {
+            "answer": "Rooting powder contains auxin, which makes roots grow quickly from the cut end. So more cuttings survive, and the gardener gets many identical plants quickly.",
+            "expect": 2
+          },
+          {
+            "answer": "It contains auxin which makes roots grow.",
+            "expect": 1
+          },
+          {
+            "answer": "The auxin makes roots grow quickly, so the cutting can absorb water and survive.",
+            "expect": 2
+          },
+          {
+            "answer": "To help the plant.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-uses-of-plant-hormones-q17",
@@ -530,7 +738,66 @@
         "1 mark: ripening is slowed during storage and transport (cool, low ethene)",
         "1 mark: ethene is added to ripen the fruit just before sale, so it is ripe when needed and less is wasted"
       ],
-      "explanation": "Each mark requires a 'how' and a 'why'. Ethene is the key hormone."
+      "explanation": "Each mark requires a 'how' and a 'why'. Ethene is the key hormone.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Fruit is picked unripe because it is firm and less easily damaged in transport",
+            "hint": "When is the fruit picked, and why?",
+            "any": [
+              [
+                "unripe|green|before ripe|before they are ripe|before it is ripe|before they ripen|not ripe|not yet ripe",
+                "firm|hard|damage*|bruis*|transport*|squash*"
+              ],
+              [
+                "unripe|green|before ripe|before they are ripe|before it is ripe|before they ripen|not ripe|not yet ripe",
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable",
+                "damage*|bruis*|squash*"
+              ]
+            ]
+          },
+          {
+            "text": "Ripening is slowed during storage and transport (cool, low ethene)",
+            "hint": "How is ripening controlled during the journey?",
+            "any": [
+              [
+                "slow*|delay*|prevent*|stop*|reduc*|cool*|cold|low ethene|refrigerat*|chill*",
+                "ripen*|storage|stor*|transport*|ship*|journey"
+              ]
+            ]
+          },
+          {
+            "text": "Ethene is added to ripen the fruit just before sale, so it is ripe when needed and less is wasted",
+            "hint": "Which hormone is used, and when?",
+            "any": [
+              [
+                "ethene|ethylene",
+                "add*|spray*|expos*|ripening room|gas|pump*|treat*|use*|used|given|release*|with",
+                "ripe*|ripen*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Bananas are picked unripe because they are firm and less easily damaged in transport. Ripening is slowed during storage and transport by keeping them cool with low ethene. Ethene gas is then added to ripen the fruit just before sale, so it is ripe when needed and less is wasted.",
+        "tests": [
+          {
+            "answer": "Bananas are picked unripe because they are firm and less easily damaged in transport. Ripening is slowed during storage and transport by keeping them cool with low ethene. Ethene gas is then added to ripen the fruit just before sale, so it is ripe when needed and less is wasted.",
+            "expect": 3
+          },
+          {
+            "answer": "They are picked when they are unripe so they don't get damaged.",
+            "expect": 1
+          },
+          {
+            "answer": "They pick them unripe so they are firm in transport, then add ethene to ripen them before they are sold.",
+            "expect": 2
+          },
+          {
+            "answer": "They use hormones to make them grow.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-uses-of-plant-hormones-q18",
@@ -548,7 +815,58 @@
         "1 mark: gibberellins increase fruit size",
         "1 mark: larger grapes are more attractive to customers / sell for more / increase yield"
       ],
-      "explanation": "Gibberellins increase fruit size. Bigger fruit gives higher yield and value."
+      "explanation": "Gibberellins increase fruit size. Bigger fruit gives higher yield and value.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Gibberellins increase fruit size",
+            "hint": "What do gibberellins do to the grapes?",
+            "any": [
+              [
+                "bigger|larger|size|heavier|swell*",
+                "fruit*|grape*|them|it"
+              ],
+              [
+                "increas*",
+                "size|mass"
+              ]
+            ],
+            "reject": [
+              [
+                "ripen*"
+              ]
+            ]
+          },
+          {
+            "text": "Larger grapes are more attractive to customers / sell for more / increase yield",
+            "hint": "Why is this good for the grower?",
+            "any": [
+              [
+                "sell*|sold|price|money|profit*|value|attractive|customer*|consumer*|yield|valuable|income"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Gibberellins increase fruit size. Larger grapes are more attractive to customers, so they sell for more and increase the yield.",
+        "tests": [
+          {
+            "answer": "Gibberellins increase fruit size. Larger grapes are more attractive to customers, so they sell for more and increase the yield.",
+            "expect": 2
+          },
+          {
+            "answer": "To make the grapes bigger.",
+            "expect": 1
+          },
+          {
+            "answer": "It makes the grapes bigger so they sell for more money.",
+            "expect": 2
+          },
+          {
+            "answer": "To make them ripen.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-uses-of-plant-hormones-q19",
@@ -569,7 +887,52 @@
         "1 mark: may kill non-target plants such as wild flowers (e.g. by spray drift)",
         "1 mark: reducing biodiversity / food sources for insects and other animals (or: cost of chemicals)"
       ],
-      "explanation": "Weed killers cannot distinguish between a weed and a wild flower if both are broad-leaved, so wildlife habitats can be affected."
+      "explanation": "Weed killers cannot distinguish between a weed and a wild flower if both are broad-leaved, so wildlife habitats can be affected.",
+      "rubric": {
+        "points": [
+          {
+            "text": "May kill non-target plants such as wild flowers (e.g. by spray drift)",
+            "hint": "What else might the weed killer kill?",
+            "any": [
+              [
+                "kill*|harm*|damage*|affect*|destroy*",
+                "wild flower*|wildflower*|other plant*|non-target|native|hedge*|nearby|neighbouring|plants that are not weeds|useful plants|crop*|garden*"
+              ],
+              [
+                "drift*"
+              ]
+            ]
+          },
+          {
+            "text": "Reducing biodiversity / food sources for insects and other animals (or: cost of chemicals)",
+            "hint": "What is the knock-on effect, or what is the cost?",
+            "any": [
+              [
+                "biodiversity|insect*|bee*|pollinator*|animal*|habitat*|food source*|food chain*|wildlife|cost*|expensive|bird*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The spray may drift and kill non-target plants such as wild flowers, reducing biodiversity and the food sources for insects and other animals.",
+        "tests": [
+          {
+            "answer": "The spray may drift and kill non-target plants such as wild flowers, reducing biodiversity and the food sources for insects and other animals.",
+            "expect": 2
+          },
+          {
+            "answer": "It could kill wild flowers.",
+            "expect": 1
+          },
+          {
+            "answer": "It may kill other plants like wild flowers, so insects lose their food source.",
+            "expect": 2
+          },
+          {
+            "answer": "It is bad for the environment.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-uses-of-plant-hormones-q20",
@@ -604,7 +967,57 @@
         "1 mark: the ripe banana releases ethene (gas)",
         "1 mark: the bag traps the ethene, which causes the unripe bananas to ripen"
       ],
-      "explanation": "Table 1 shows the banana ripened in 3 days instead of 7 when it was in a bag with a ripe banana. Ripe fruit releases ethene gas, the hormone that controls ripening. The paper bag traps the ethene around the unripe banana, so it ripens faster. This is the same idea used in commercial ripening rooms."
+      "explanation": "Table 1 shows the banana ripened in 3 days instead of 7 when it was in a bag with a ripe banana. Ripe fruit releases ethene gas, the hormone that controls ripening. The paper bag traps the ethene around the unripe banana, so it ripens faster. This is the same idea used in commercial ripening rooms.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The ripe banana releases ethene (gas)",
+            "hint": "What does a ripe banana give off?",
+            "any": [
+              [
+                "ripe",
+                "ethene|ethylene",
+                "releas*|produc*|give off|gives off|givees off|giveed off|giveing off|givee off|gived off|emit*|make*|making"
+              ]
+            ]
+          },
+          {
+            "text": "The bag traps the ethene, which causes the unripe bananas to ripen",
+            "hint": "What does the bag do, and what is the effect?",
+            "any": [
+              [
+                "bag",
+                "trap*|keep*|contain*|concentrat*|build*|hold*|escap*",
+                "ethene|ethylene|gas"
+              ],
+              [
+                "ethene|ethylene|gas",
+                "unripe|other banana|green|second banana",
+                "ripen*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The ripe banana releases ethene gas. The bag traps the ethene around the unripe banana, which causes it to ripen faster.",
+        "tests": [
+          {
+            "answer": "The ripe banana releases ethene gas. The bag traps the ethene around the unripe banana, which causes it to ripen faster.",
+            "expect": 2
+          },
+          {
+            "answer": "The ripe banana gives off ethene.",
+            "expect": 1
+          },
+          {
+            "answer": "The ripe banana releases ethene and the bag traps the ethene, so the unripe banana ripens faster.",
+            "expect": 2
+          },
+          {
+            "answer": "The bag keeps the banana warm.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-uses-of-plant-hormones-q21",
@@ -767,7 +1180,123 @@
         "Level 1 (1 to 2 marks): uses listed with little description.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Name each use and add a 'so that' benefit: higher yield, quick rooting, many clones."
+      "explanation": "Name each use and add a 'so that' benefit: higher yield, quick rooting, many clones.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Synthetic auxins are used as selective weed killers",
+            "hint": "Name the first use.",
+            "any": [
+              [
+                "weed*|herbicide*"
+              ]
+            ]
+          },
+          {
+            "text": "They kill broad-leaved weeds by causing rapid, uncontrolled growth",
+            "hint": "How do they kill the weeds?",
+            "any": [
+              [
+                "broad*|uncontrol*|rapid growth|rapids growth|rapides growth|rapided growth|rapiding growth|rapide growth|rapidd growth|too fast|grow too|grows too|growing too"
+              ]
+            ]
+          },
+          {
+            "text": "Narrow-leaved crops (cereals) are unaffected",
+            "hint": "What about the crop?",
+            "any": [
+              [
+                "narrow*|cereal*|wheat|grass*|crop*",
+                "unaffected|not affected|not killed|survive*|not harm*|isnt affected|arent affected|doesnt affect|dont affect|safe|unharmed"
+              ]
+            ]
+          },
+          {
+            "text": "Less competition so higher yield",
+            "hint": "What is the benefit of killing weeds?",
+            "any": [
+              [
+                "compet*|yield"
+              ]
+            ]
+          },
+          {
+            "text": "Rooting powders contain auxin; cuttings dipped in rooting powder grow roots quickly",
+            "hint": "Name the second use.",
+            "any": [
+              [
+                "rooting powder|cutting*"
+              ]
+            ]
+          },
+          {
+            "text": "Produces many clones of a desirable plant",
+            "hint": "What is the benefit of rooting powder?",
+            "any": [
+              [
+                "clone*|identical|desirable|many plants|lots of plants|many new plants|large number*"
+              ]
+            ]
+          },
+          {
+            "text": "Auxins promote growth in tissue culture",
+            "hint": "Name the third use.",
+            "any": [
+              [
+                "tissue culture|tissue|micropropagation"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "requires": [
+              1,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Synthetic auxins are used as selective weed killers. They kill broad-leaved weeds by causing rapid, uncontrolled growth, but narrow-leaved cereal crops are unaffected. This means there is less competition, so the crop yield is higher. Auxins are also used in rooting powders: cuttings dipped in rooting powder grow roots quickly, so many clones of a desirable plant can be produced. Auxins also promote growth in tissue culture, so many identical plants can be grown from small pieces of tissue.",
+        "tests": [
+          {
+            "answer": "Synthetic auxins are used as selective weed killers. They kill broad-leaved weeds by causing rapid, uncontrolled growth, but narrow-leaved cereal crops are unaffected. This means there is less competition, so the crop yield is higher. Auxins are also used in rooting powders: cuttings dipped in rooting powder grow roots quickly, so many clones of a desirable plant can be produced. Auxins also promote growth in tissue culture, so many identical plants can be grown from small pieces of tissue.",
+            "expect": 4
+          },
+          {
+            "answer": "Weed killers, rooting powder and tissue culture.",
+            "expect": 2
+          },
+          {
+            "answer": "Auxins are used as weed killers, which reduces competition so the yield is higher. Rooting powder makes cuttings grow roots, so you get clones. They are also used in tissue culture.",
+            "expect": 4
+          },
+          {
+            "answer": "They make plants grow.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-uses-of-plant-hormones-q27",
@@ -785,7 +1314,160 @@
         "Level 1 (1 to 2 marks): some uses named with no explanation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Two parts: describe (what) and explain (why it helps). Many answers list uses but miss the benefits, limiting them to Level 2."
+      "explanation": "Two parts: describe (what) and explain (why it helps). Many answers list uses but miss the benefits, limiting them to Level 2.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Auxins: selective weed killers",
+            "hint": "Give a use of auxins.",
+            "any": [
+              [
+                "weed*|herbicide*"
+              ]
+            ]
+          },
+          {
+            "text": "Weed killers reduce competition for light, water and mineral ions, so yield increases",
+            "hint": "What is the benefit of using weed killers?",
+            "any": [
+              [
+                "compet*|yield"
+              ]
+            ]
+          },
+          {
+            "text": "Auxins: rooting powders make cuttings root quickly",
+            "hint": "Give another use of auxins.",
+            "any": [
+              [
+                "rooting powder|cutting*"
+              ]
+            ]
+          },
+          {
+            "text": "Auxins promote growth in tissue culture",
+            "hint": "Give a third use of auxins.",
+            "any": [
+              [
+                "tissue culture|micropropagation"
+              ]
+            ]
+          },
+          {
+            "text": "Producing many clones / identical plants quickly",
+            "hint": "What is the benefit of rooting powder or tissue culture?",
+            "any": [
+              [
+                "clone*|identical|quick*|large number*|lots of plants|many plants|many new plants"
+              ]
+            ]
+          },
+          {
+            "text": "Ethene controls ripening of fruit in storage and transport",
+            "hint": "Give a use of ethene.",
+            "any": [
+              [
+                "ethene|ethylene",
+                "ripen*|ripe"
+              ]
+            ]
+          },
+          {
+            "text": "Fruit picked unripe and firm so less damage; ripened when needed, so less waste",
+            "hint": "What is the benefit of controlling ripening?",
+            "any": [
+              [
+                "firm|damage*|bruis*|waste*|when needed|on time|ready|just before|shelf"
+              ]
+            ]
+          },
+          {
+            "text": "Gibberellins end seed dormancy (seeds germinate together)",
+            "hint": "Give a use of gibberellins.",
+            "any": [
+              [
+                "dormancy|dormant|germinat*"
+              ]
+            ]
+          },
+          {
+            "text": "Gibberellins promote flowering / increase fruit size",
+            "hint": "Give another use of gibberellins.",
+            "any": [
+              [
+                "flower*|fruit size|bigger fruit*|larger fruit*|seedless|bigger grape*|larger grape*|fruit bigger|fruits bigger|fruit larger|grapes bigger|grapes larger"
+              ]
+            ]
+          },
+          {
+            "text": "Benefit: seeds germinate together / higher yield and value of fruit",
+            "hint": "What is the benefit of using gibberellins?",
+            "any": [
+              [
+                "together|same time|at once|malting|value|valuable|sell*|profit*|price"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 8,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              1,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Auxins are used as selective weed killers, which reduce competition for light, water and mineral ions, so the crop yield increases. Rooting powders containing auxin make cuttings grow roots quickly, and auxins promote growth in tissue culture, so many identical clones of a good plant are produced quickly. Ethene is used to control the ripening of fruit. Fruit is picked unripe and firm so it is less damaged in transport, then ethene is added so it is ripe when needed, which means less waste. Gibberellins end seed dormancy, so seeds germinate together, for example in malting barley. They also promote flowering and increase fruit size, for example in seedless grapes, so the fruit sells for a higher price.",
+        "tests": [
+          {
+            "answer": "Auxins are used as selective weed killers, which reduce competition for light, water and mineral ions, so the crop yield increases. Rooting powders containing auxin make cuttings grow roots quickly, and auxins promote growth in tissue culture, so many identical clones of a good plant are produced quickly. Ethene is used to control the ripening of fruit. Fruit is picked unripe and firm so it is less damaged in transport, then ethene is added so it is ripe when needed, which means less waste. Gibberellins end seed dormancy, so seeds germinate together, for example in malting barley. They also promote flowering and increase fruit size, for example in seedless grapes, so the fruit sells for a higher price.",
+            "expect": 6
+          },
+          {
+            "answer": "Auxins are weed killers. Ethene ripens fruit. Gibberellins make fruit bigger.",
+            "expect": 3
+          },
+          {
+            "answer": "Ethene is used to ripen bananas so they are ready when needed.",
+            "expect": 2
+          },
+          {
+            "answer": "Hormones help farmers grow food.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-uses-of-plant-hormones-q28",
@@ -802,7 +1484,161 @@
         "Level 1 (1 to 2 marks): one or two correct uses named.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Applying knowledge to a new context is typical of grade 7 to 9 questions. Match each stage to the correct hormone: auxins for producing plants, ethene for ripening."
+      "explanation": "Applying knowledge to a new context is typical of grade 7 to 9 questions. Match each stage to the correct hormone: auxins for producing plants, ethene for ripening.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(a) Small pieces of tissue from a parent plant are grown by tissue culture",
+            "hint": "How can new plants be grown from tiny pieces?",
+            "any": [
+              [
+                "tissue culture|tissue|micropropagation"
+              ]
+            ]
+          },
+          {
+            "text": "(a) Auxins promote growth of the tissue (or rooting powder makes cuttings root)",
+            "hint": "Which hormone helps the new plants grow?",
+            "any": [
+              [
+                "auxin*",
+                "grow*|root*|develop*|divid*"
+              ]
+            ]
+          },
+          {
+            "text": "(a) Cuttings treated with rooting powder grow roots quickly",
+            "hint": "How else can new plants be grown?",
+            "any": [
+              [
+                "rooting powder|cutting*"
+              ]
+            ]
+          },
+          {
+            "text": "(a) New plants are clones, all with the desirable features",
+            "hint": "What is special about the new plants?",
+            "any": [
+              [
+                "clone*|identical|same feature*|desirable|same characteristic*|same genes|same gene*"
+              ]
+            ]
+          },
+          {
+            "text": "(a) Large numbers produced quickly",
+            "hint": "How many, and how fast?",
+            "any": [
+              [
+                "quick*|fast*|rapid*|large number*|lots of|many|mass"
+              ]
+            ]
+          },
+          {
+            "text": "(b) Bananas picked unripe and green",
+            "hint": "When are the bananas picked?",
+            "any": [
+              [
+                "unripe|green|before ripe|before they are ripe|before it is ripe|before they ripen|not ripe|not yet ripe"
+              ]
+            ]
+          },
+          {
+            "text": "(b) Firm, so less damaged during transport",
+            "hint": "Why are they picked then?",
+            "any": [
+              [
+                "firm|hard|damage*|bruis*|squash*"
+              ]
+            ]
+          },
+          {
+            "text": "(b) Kept cool with low ethene to slow ripening during shipping and storage",
+            "hint": "How is ripening slowed on the journey?",
+            "any": [
+              [
+                "slow*|delay*|prevent*|stop*|reduc*|cool*|cold|low ethene|refrigerat*|chill*",
+                "ripen*|storage|stor*|transport*|ship*|journey"
+              ]
+            ]
+          },
+          {
+            "text": "(b) Ethene gas is added in a ripening room",
+            "hint": "Which hormone ripens them, and when?",
+            "any": [
+              [
+                "ethene|ethylene",
+                "add*|spray*|expos*|ripening room|gas|pump*|treat*|use*|used|given|release*|with",
+                "ripe*|ripen*"
+              ]
+            ]
+          },
+          {
+            "text": "(b) Bananas ripen just before they are needed in shops, reducing waste",
+            "hint": "What is the benefit for the company?",
+            "any": [
+              [
+                "when needed|just before|on time|ready|waste*|all year|year round|shelf|when they are needed|when it is needed|right time"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              2,
+              9
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "(a) Small pieces of tissue from a parent banana plant with desirable features are grown by tissue culture, and auxins promote the growth of the tissue into new plants. Cuttings could also be dipped in rooting powder containing auxin so they grow roots quickly. The new plants are clones, so they all have the desirable features, and large numbers can be produced quickly. (b) The bananas are picked unripe and green, because they are firm and less damaged during transport. They are kept cool with low ethene to slow ripening during shipping and storage. Ethene gas is then added in a ripening room, so the bananas ripen just before they are needed in the shops, which reduces waste.",
+        "tests": [
+          {
+            "answer": "(a) Small pieces of tissue from a parent banana plant with desirable features are grown by tissue culture, and auxins promote the growth of the tissue into new plants. Cuttings could also be dipped in rooting powder containing auxin so they grow roots quickly. The new plants are clones, so they all have the desirable features, and large numbers can be produced quickly. (b) The bananas are picked unripe and green, because they are firm and less damaged during transport. They are kept cool with low ethene to slow ripening during shipping and storage. Ethene gas is then added in a ripening room, so the bananas ripen just before they are needed in the shops, which reduces waste.",
+            "expect": 6
+          },
+          {
+            "answer": "Use tissue culture to make clones. Pick the bananas green and add ethene to ripen them.",
+            "expect": 3
+          },
+          {
+            "answer": "Bananas are ripened with ethene.",
+            "expect": 1
+          },
+          {
+            "answer": "Grow more banana trees and pick them when ripe.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

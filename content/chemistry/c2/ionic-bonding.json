@@ -502,7 +502,111 @@
         "1 mark: (outer shell) electrons are transferred / metal loses electrons",
         "1 mark: from the metal atom to the non-metal atom / non-metal gains electrons"
       ],
-      "explanation": "This is the core of ionic bonding: electrons in the metal's outer shell move to the non-metal."
+      "explanation": "This is the core of ionic bonding: electrons in the metal's outer shell move to the non-metal.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(Outer shell) electrons are transferred / the metal loses electrons",
+            "hint": "Say what happens to the electrons: are they shared, or do they move?",
+            "any": [
+              [
+                "electron*",
+                "transfer*"
+              ],
+              {
+                "terms": [
+                  "metal*",
+                  "los*|lost|give*|gave|donat*",
+                  "electron*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "non-metal* los*|non-metal* give*|non-metal* gave|non-metal atom loses"
+              ],
+              [
+                "shar*",
+                "electron*"
+              ],
+              {
+                "terms": [
+                  "from",
+                  "non-metal*|nonmetal*|non metal*",
+                  "to"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "From the metal atom to the non-metal atom / the non-metal gains electrons",
+            "hint": "Say which atom the electrons move from and which they move to.",
+            "any": [
+              {
+                "terms": [
+                  "from",
+                  "metal*",
+                  "to",
+                  "non-metal*|nonmetal*|non metal*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "non-metal*|nonmetal*|non metal*",
+                  "gain*|accept*|receiv*|take*|took",
+                  "electron*|them"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "metal*",
+                  "give*|gave|transfer*|donat*|los*",
+                  "electron*",
+                  "to",
+                  "non-metal*|nonmetal*|non metal*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "from",
+                  "non-metal*|nonmetal*|non metal*",
+                  "to"
+                ],
+                "ordered": true
+              },
+              [
+                "non-metal* los*|non-metal* give*|non-metal* gave|non-metal atom loses"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Outer shell electrons are transferred from the metal atom to the non-metal atom. The metal loses electrons and the non-metal gains electrons.",
+        "tests": [
+          {
+            "answer": "The metal atom loses electrons and the non-metal atom gains them.",
+            "expect": 2
+          },
+          {
+            "answer": "Electrons are transferred.",
+            "expect": 1
+          },
+          {
+            "answer": "The electrons are shared between the atoms.",
+            "expect": 0
+          },
+          {
+            "answer": "Electrons are transferred from the non-metal to the metal.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-ionic-bonding-q16",
@@ -535,7 +639,62 @@
         "1 mark: (a) 2+ / Ca²⁺",
         "1 mark: (b) 2− / O²⁻"
       ],
-      "explanation": "Calcium loses its 2 outer electrons (2+). Oxygen gains 2 electrons to fill its outer shell (2−)."
+      "explanation": "Calcium loses its 2 outer electrons (2+). Oxygen gains 2 electrons to fill its outer shell (2−).",
+      "rubric": {
+        "points": [
+          {
+            "text": "(a) 2+ / Ca²⁺",
+            "hint": "How many electrons does a Group 2 atom lose, and what charge does that give?",
+            "any": [
+              [
+                "a 2+|a +2|a is 2+|a is +2|ca²⁺|ca2+|ca 2+|calcium 2+|calcium is 2+|calcium +2|calcium is +2|calcium ion is 2+|a 2 positive|calcium 2 positive"
+              ],
+              {
+                "terms": [
+                  "2+|+2",
+                  "2-|-2|2⁻"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "(b) 2− / O²⁻",
+            "hint": "How many electrons does a Group 6 atom gain, and what charge does that give?",
+            "any": [
+              [
+                "b 2-|b -2|b is 2-|b is -2|o²⁻|o2-|o 2-|oxygen 2-|oxygen is 2-|oxygen -2|oxygen is -2|oxide 2-|oxide is 2-|oxide ion is 2-|b 2 negative|oxygen 2 negative"
+              ],
+              {
+                "terms": [
+                  "2+|+2",
+                  "2-|-2|2⁻"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "(a) Calcium forms Ca²⁺, a 2+ ion. (b) Oxygen forms O²⁻, a 2- ion.",
+        "tests": [
+          {
+            "answer": "(a) 2+ (b) 2-",
+            "expect": 2
+          },
+          {
+            "answer": "(a) 2+ (b) 6-",
+            "expect": 1
+          },
+          {
+            "answer": "(a) 2- (b) 6+",
+            "expect": 0
+          },
+          {
+            "answer": "(a) positive (b) negative",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-ionic-bonding-q17",
@@ -551,7 +710,64 @@
       "markScheme": [
         "1 mark: it has gained an electron so it has more electrons than protons"
       ],
-      "explanation": "Chlorine (17 protons) gains one electron to have 18 electrons; the extra negative charge makes the ion 1−."
+      "explanation": "Chlorine (17 protons) gains one electron to have 18 electrons; the extra negative charge makes the ion 1−.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It has gained an electron so it has more electrons than protons",
+            "hint": "Compare the numbers of electrons and protons, and say how this happened.",
+            "any": [
+              [
+                "gain*|accept*|receiv*|take*|took",
+                "electron*"
+              ],
+              {
+                "terms": [
+                  "more",
+                  "electron*",
+                  "than",
+                  "proton*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "more",
+                  "proton*",
+                  "than",
+                  "electron*"
+                ],
+                "ordered": true
+              },
+              [
+                "los*|lost",
+                "electron*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A chlorine atom gains an electron, so the chloride ion has more electrons than protons.",
+        "tests": [
+          {
+            "answer": "It has gained an electron.",
+            "expect": 1
+          },
+          {
+            "answer": "It has more electrons than protons.",
+            "expect": 1
+          },
+          {
+            "answer": "Chlorine is a non-metal.",
+            "expect": 0
+          },
+          {
+            "answer": "It has lost an electron.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-ionic-bonding-q18",
@@ -568,7 +784,61 @@
         "1 mark: Mg atom 2,8,2",
         "1 mark: Mg²⁺ ion 2,8"
       ],
-      "explanation": "Magnesium has 12 electrons (2,8,2). Losing the 2 outer electrons gives 2,8, the same as neon."
+      "explanation": "Magnesium has 12 electrons (2,8,2). Losing the 2 outer electrons gives 2,8, the same as neon.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Mg atom 2,8,2",
+            "hint": "Magnesium has 12 electrons. How are they arranged in the atom?",
+            "any": [
+              [
+                "2,8,2|2.8.2|2 8 2"
+              ]
+            ]
+          },
+          {
+            "text": "Mg²⁺ ion 2,8",
+            "hint": "How many electrons does the magnesium ion have, and how are they arranged?",
+            "any": [
+              {
+                "terms": [
+                  "ion*|mg²⁺|mg2+|mg 2+",
+                  "2,8|2.8|2 8"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "ion*|mg²⁺|mg2+|mg 2+",
+                  "2,8,2|2.8.2|2 8 2|2,8,4|2,8,8|2,8,1|2.8.4|2.8.8|2.8.1|2 8 4|2 8 8|2 8 1"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "A magnesium atom is 2,8,2. A magnesium ion, Mg²⁺, is 2,8.",
+        "tests": [
+          {
+            "answer": "Atom: 2,8,2. Ion: 2,8",
+            "expect": 2
+          },
+          {
+            "answer": "Atom 2.8.2, ion 2.8.4",
+            "expect": 1
+          },
+          {
+            "answer": "Atom 2,8,2, ion 2,8,2",
+            "expect": 1
+          },
+          {
+            "answer": "Both have 12 electrons.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-ionic-bonding-q19",
@@ -593,7 +863,97 @@
         "1 mark: show the Li electron transferred to F (arrow)",
         "1 mark: product [Li]⁺ and [F]⁻ in square brackets, F⁻ with 8 outer electrons (7 dots and 1 cross)"
       ],
-      "explanation": "The diagram should show where the transferred electron came from (a cross among the dots of fluoride), with brackets and charges on each ion."
+      "explanation": "The diagram should show where the transferred electron came from (a cross among the dots of fluoride), with brackets and charges on each ion.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Li atom with 1 outer electron (×) and F atom with 7 outer electrons (•)",
+            "hint": "Describe the outer shells of the two atoms before they react.",
+            "any": [
+              [
+                "1|one",
+                "7|seven",
+                "electron*|dot*|cross*"
+              ]
+            ]
+          },
+          {
+            "text": "Show the Li electron transferred to F (arrow)",
+            "hint": "How does the diagram show what happens to the lithium electron?",
+            "any": [
+              {
+                "terms": [
+                  "lithium|li",
+                  "transfer*|mov*|give*|gave|pass*|los*|donat*",
+                  "electron*|cross"
+                ],
+                "ordered": true
+              },
+              [
+                "arrow*"
+              ],
+              {
+                "terms": [
+                  "electron*|cross",
+                  "transfer*|mov*|pass*|given|goes|go",
+                  "to",
+                  "fluorine|f"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "fluorine|f",
+                  "give*|gave|los*|lost|transfer*|donat*",
+                  "electron*",
+                  "to",
+                  "lithium|li"
+                ],
+                "ordered": true
+              },
+              [
+                "shar*"
+              ]
+            ]
+          },
+          {
+            "text": "Product [Li]⁺ and [F]⁻ in square brackets, F⁻ with 8 outer electrons (7 dots and 1 cross)",
+            "hint": "Describe how the two ions are drawn after the reaction.",
+            "any": [
+              [
+                "bracket*",
+                "charge*|li⁺|li+|f⁻|f-|positive|negative|8|eight"
+              ],
+              [
+                "li⁺|li+",
+                "f⁻|f-"
+              ],
+              [
+                "8|eight",
+                "dot*|electron*",
+                "fluori*|f⁻|f-"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Draw a lithium atom with 1 outer electron shown as a cross and a fluorine atom with 7 outer electrons shown as dots. Draw an arrow to show the lithium electron being transferred to the fluorine atom. Then draw the products in square brackets with their charges: [Li]⁺ with an empty outer shell, and [F]⁻ with 8 outer electrons, 7 dots and 1 cross.",
+        "tests": [
+          {
+            "answer": "Lithium has one cross and fluorine has seven dots. An arrow shows the electron moving to fluorine. Then Li+ and F- are drawn in square brackets, with F- having 8 electrons.",
+            "expect": 3
+          },
+          {
+            "answer": "Show the electron transferring from lithium to fluorine with an arrow.",
+            "expect": 1
+          },
+          {
+            "answer": "Draw lithium and fluorine sharing a pair of electrons.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-ionic-bonding-q20",
@@ -614,7 +974,61 @@
         "1 mark: both ions have a full outer shell (of 8 electrons)",
         "1 mark: Na⁺ (2,8) like neon and Cl⁻ (2,8,8) like argon"
       ],
-      "explanation": "Noble gases have full outer shells. The ions have the same arrangement of electrons, although they are not noble gases because their proton numbers are different."
+      "explanation": "Noble gases have full outer shells. The ions have the same arrangement of electrons, although they are not noble gases because their proton numbers are different.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both ions have a full outer shell (of 8 electrons)",
+            "hint": "What do noble gas atoms have that these ions also have?",
+            "any": [
+              [
+                "full|complete",
+                "outer shell*|shell*|outer|energy level*"
+              ],
+              [
+                "8|eight",
+                "outer*"
+              ]
+            ]
+          },
+          {
+            "text": "Na⁺ (2,8) like neon and Cl⁻ (2,8,8) like argon",
+            "hint": "Name the noble gas that each ion matches.",
+            "any": [
+              [
+                "neon|ne",
+                "argon|ar"
+              ],
+              [
+                "na⁺|na+|sodium",
+                "2,8|2.8|2 8",
+                "cl⁻|cl-|chloride",
+                "2,8,8|2.8.8|2 8 8"
+              ]
+            ],
+            "reject": [
+              [
+                "sodium is like argon|na+ is like argon|na⁺ is like argon|chloride is like neon|cl- is like neon|cl⁻ is like neon"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Both ions have a full outer shell of 8 electrons, like a noble gas. Na⁺ is 2,8, the same as neon, and Cl⁻ is 2,8,8, the same as argon.",
+        "tests": [
+          {
+            "answer": "They both have full outer shells. Na+ is 2,8 like neon and Cl- is 2,8,8 like argon.",
+            "expect": 2
+          },
+          {
+            "answer": "Both ions have a full outer shell.",
+            "expect": 1
+          },
+          {
+            "answer": "Because they are unreactive gases.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-ionic-bonding-q21",
@@ -633,7 +1047,56 @@
         "1 mark: ions K⁺ and O²⁻",
         "1 mark: K₂O (two K⁺ balance one O²⁻)"
       ],
-      "explanation": "Each potassium atom loses 1 electron; one oxygen atom needs 2. Two potassium ions give a total charge of 2+ to balance O²⁻."
+      "explanation": "Each potassium atom loses 1 electron; one oxygen atom needs 2. Two potassium ions give a total charge of 2+ to balance O²⁻.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Ions K⁺ and O²⁻",
+            "hint": "Work out the charge on each ion from the group numbers.",
+            "any": [
+              [
+                "k⁺|k+",
+                "o²⁻|o2-|o 2-"
+              ],
+              [
+                "potassium",
+                "1+|+1|one electron|1 electron",
+                "oxygen|oxide",
+                "2-|-2|two electrons|2 electrons"
+              ]
+            ]
+          },
+          {
+            "text": "K₂O (two K⁺ balance one O²⁻)",
+            "hint": "How many of each ion are needed for the charges to balance? Give the formula.",
+            "any": [
+              [
+                "k2o|k₂o"
+              ]
+            ],
+            "reject": [
+              [
+                "ko2|ko₂|k2o2|k₂o₂"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Potassium forms K⁺ ions because it loses 1 electron. Oxygen forms O²⁻ ions because it gains 2 electrons. Two K⁺ ions are needed to balance one O²⁻ ion, so the formula is K₂O.",
+        "tests": [
+          {
+            "answer": "K+ and O2- so you need two K+ to balance one O2-. K2O",
+            "expect": 2
+          },
+          {
+            "answer": "K2O",
+            "expect": 1
+          },
+          {
+            "answer": "KO",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-ionic-bonding-q22",
@@ -655,7 +1118,69 @@
         "1 mark: there should be two chloride ions / two chlorine atoms each gain one electron",
         "1 mark: MgCl₂"
       ],
-      "explanation": "Magnesium loses two electrons but each chlorine only needs one, so two chlorine atoms react with one magnesium atom."
+      "explanation": "Magnesium loses two electrons but each chlorine only needs one, so two chlorine atoms react with one magnesium atom.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Magnesium ion should be 2+ (Mg²⁺) because it is in Group 2 / loses 2 electrons",
+            "hint": "Check the charge on the magnesium ion.",
+            "any": [
+              [
+                "mg²⁺|mg2+|mg 2+|2+|+2"
+              ],
+              {
+                "terms": [
+                  "magnesium|mg",
+                  "los*|lost|give*|gave",
+                  "2|two",
+                  "electron*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "There should be two chloride ions / two chlorine atoms each gain one electron",
+            "hint": "Check how many chloride ions are needed.",
+            "any": [
+              [
+                "two|2",
+                "chloride ion*|chlorine atom*|chlorides|chlorines|cl⁻|cl-|cl ions"
+              ],
+              [
+                "each",
+                "chlorine|chloride",
+                "one|1|only",
+                "electron*"
+              ]
+            ]
+          },
+          {
+            "text": "MgCl₂",
+            "hint": "Give the correct formula.",
+            "any": [
+              [
+                "mgcl2|mgcl₂"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The magnesium ion should have a 2+ charge, Mg²⁺, because magnesium is in Group 2 and loses 2 electrons. There should be two chloride ions, because each chlorine atom only gains one electron. The formula is MgCl₂.",
+        "tests": [
+          {
+            "answer": "Mg should be Mg2+. There should be two Cl- ions. MgCl2",
+            "expect": 3
+          },
+          {
+            "answer": "The formula is MgCl2.",
+            "expect": 1
+          },
+          {
+            "answer": "The electrons are drawn wrong. MgCl",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-ionic-bonding-q23",
@@ -673,7 +1198,60 @@
         "1 mark: losing one electron leaves a full (outer) shell below",
         "1 mark: it is much easier to lose 1 electron than to gain 7"
       ],
-      "explanation": "The outer electron is lost to leave the full shell underneath, giving a noble gas structure with far less energy needed than gaining seven electrons."
+      "explanation": "The outer electron is lost to leave the full shell underneath, giving a noble gas structure with far less energy needed than gaining seven electrons.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Losing one electron leaves a full (outer) shell below",
+            "hint": "What is left after the outer electron is lost?",
+            "any": [
+              [
+                "los*|lost|lose|losing|removing|remov*",
+                "full|complete|stable|noble gas"
+              ]
+            ]
+          },
+          {
+            "text": "It is much easier to lose 1 electron than to gain 7",
+            "hint": "Compare losing one electron with gaining seven.",
+            "any": [
+              [
+                "easier|less energy|easy|simpler|more likely|quicker",
+                "los*|lose|losing|1|one"
+              ],
+              [
+                "gain*",
+                "7|seven",
+                "hard*|difficult|more energy|too much|lot of energy|unlikely|harder|too many"
+              ]
+            ],
+            "reject": [
+              [
+                "easier to gain|easier gaining"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Losing one electron leaves the full shell underneath as the outer shell. It is much easier to lose 1 electron than to gain 7 electrons.",
+        "tests": [
+          {
+            "answer": "Losing the 1 outer electron leaves a full outer shell, and it is much easier to lose 1 electron than gain 7.",
+            "expect": 2
+          },
+          {
+            "answer": "It is easier to lose one electron.",
+            "expect": 1
+          },
+          {
+            "answer": "Because they are metals.",
+            "expect": 0
+          },
+          {
+            "answer": "It is easier to gain 7 electrons.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-ionic-bonding-q24",
@@ -692,7 +1270,53 @@
         "1 mark: calcium forms Ca²⁺ (loses 2 electrons) and sulfur forms S²⁻ (gains 2 electrons)",
         "1 mark: charges are equal and opposite / electrons lost equal electrons gained, so one of each"
       ],
-      "explanation": "Ca (Group 2) and S (Group 6) both move 2 electrons, so one calcium atom gives exactly what one sulfur atom needs."
+      "explanation": "Ca (Group 2) and S (Group 6) both move 2 electrons, so one calcium atom gives exactly what one sulfur atom needs.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Calcium forms Ca²⁺ (loses 2 electrons) and sulfur forms S²⁻ (gains 2 electrons)",
+            "hint": "Work out the charge on each ion.",
+            "any": [
+              [
+                "ca²⁺|ca2+|ca 2+|2+",
+                "s²⁻|s2-|s 2-|2-"
+              ],
+              [
+                "calcium|ca",
+                "2|two",
+                "sulfur|sulphur|s",
+                "2|two",
+                "electron*"
+              ]
+            ]
+          },
+          {
+            "text": "Charges are equal and opposite / electrons lost equal electrons gained, so one of each",
+            "hint": "Why is only one of each ion needed?",
+            "any": [
+              [
+                "equal|same|cancel*|balance*|neutral",
+                "charge*|opposite|out|electron*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Calcium loses 2 electrons to form Ca²⁺ and sulfur gains 2 electrons to form S²⁻. The charges are equal and opposite, so they cancel out with one of each ion.",
+        "tests": [
+          {
+            "answer": "Ca2+ and S2- have equal and opposite charges which cancel.",
+            "expect": 2
+          },
+          {
+            "answer": "The charges cancel out.",
+            "expect": 1
+          },
+          {
+            "answer": "Because there is one of each atom in the formula.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-ionic-bonding-q25",
@@ -706,7 +1330,168 @@
         "Level 2 (3 to 4 marks): transfer of two electrons from magnesium to oxygen clearly described, with correct ions, charges and electronic structures",
         "Level 1 (1 to 2 marks): some correct statements, for example electrons lost by magnesium, or one correct ion, but incomplete or unclear direction"
       ],
-      "explanation": "Full answers state the number of electrons, the direction of transfer, the ion charges and the 2,8 structures, then link to attraction between opposite charges."
+      "explanation": "Full answers state the number of electrons, the direction of transfer, the ion charges and the 2,8 structures, then link to attraction between opposite charges.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Magnesium atom (2,8,2) loses two outer shell electrons",
+            "hint": "What happens to the magnesium atom's outer electrons? Give a number.",
+            "any": [
+              {
+                "terms": [
+                  "magnesium|mg",
+                  "los*|lost|give*|gave|transfer*|donat*",
+                  "2|two",
+                  "electron*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "shar*"
+              ]
+            ]
+          },
+          {
+            "text": "Transferred to an oxygen atom (2,6); oxygen gains two electrons",
+            "hint": "Where do the electrons go, and how many does oxygen gain?",
+            "any": [
+              {
+                "terms": [
+                  "oxygen|o",
+                  "gain*|accept*|receiv*|take*|took",
+                  "electron*|them"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "electron*",
+                  "to",
+                  "oxygen|o"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "magnesium|mg",
+                  "los*|lost|give*|gave|transfer*|donat*",
+                  "electron*",
+                  "to",
+                  "oxygen|o"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "oxygen|o",
+                  "los*|lost|give*|gave|donat*",
+                  "electron*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Mg²⁺ ion and O²⁻ ion formed",
+            "hint": "Give the charges of the ions formed.",
+            "any": [
+              [
+                "mg²⁺|mg2+|mg 2+",
+                "o²⁻|o2-|o 2-"
+              ],
+              [
+                "2+",
+                "2-"
+              ]
+            ]
+          },
+          {
+            "text": "Both ions are 2,8 / neon structure",
+            "hint": "Give the electronic structures of the ions.",
+            "any": [
+              [
+                "ion*|mg²⁺|mg2+|o²⁻|o2-|both",
+                "2,8|2.8|2 8|neon"
+              ]
+            ],
+            "reject": [
+              [
+                "ion 2,8,2|ion is 2,8,2|ion 2,6|ion is 2,6"
+              ]
+            ]
+          },
+          {
+            "text": "Both ions have a full outer shell",
+            "hint": "What do both ions now have in common?",
+            "any": [
+              [
+                "full|complete|stable|noble gas",
+                "shell*|outer|structure"
+              ]
+            ]
+          },
+          {
+            "text": "Oppositely charged ions attract strongly (ionic bond)",
+            "hint": "What holds the ions together?",
+            "any": [
+              [
+                "attract*|electrostatic"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Magnesium is 2,8,2 and oxygen is 2,6. The magnesium atom loses its two outer shell electrons, which are transferred to the oxygen atom, so oxygen gains two electrons. This forms an Mg²⁺ ion and an O²⁻ ion. Both ions are 2,8, so both have a full outer shell like neon. The oppositely charged ions attract strongly, which is the ionic bond.",
+        "tests": [
+          {
+            "answer": "Magnesium loses 2 electrons to oxygen, forming Mg2+ and O2- ions. Both ions are 2,8 so they have full outer shells.",
+            "expect": 4
+          },
+          {
+            "answer": "Magnesium loses two electrons and becomes Mg2+. Oxygen gains them and becomes O2-.",
+            "expect": 2
+          },
+          {
+            "answer": "Magnesium loses two electrons so it becomes Mg2+ and oxygen becomes O2-, which attract.",
+            "expect": 3
+          },
+          {
+            "answer": "Magnesium and oxygen share electrons.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-ionic-bonding-q26",
@@ -740,7 +1525,208 @@
         "Level 2 (3 to 4 marks): correct description of electron transfer and ion charges with some electronic structures; the ratio or the diagram description may be incomplete",
         "Level 1 (1 to 2 marks): basic statements, for example potassium loses an electron or sulfur gains electrons, with little detail"
       ],
-      "explanation": "The key step is recognising that one sulfur atom needs two electrons but each potassium atom only provides one, so the formula is K₂S. Both ions end with 18 electrons (2,8,8)."
+      "explanation": "The key step is recognising that one sulfur atom needs two electrons but each potassium atom only provides one, so the formula is K₂S. Both ions end with 18 electrons (2,8,8).",
+      "rubric": {
+        "points": [
+          {
+            "text": "K is 2,8,8,1",
+            "hint": "Give the electronic structure of a potassium atom.",
+            "any": [
+              [
+                "2,8,8,1|2.8.8.1|2 8 8 1"
+              ]
+            ]
+          },
+          {
+            "text": "S is 2,8,6",
+            "hint": "Give the electronic structure of a sulfur atom.",
+            "any": [
+              [
+                "2,8,6|2.8.6|2 8 6"
+              ]
+            ]
+          },
+          {
+            "text": "Each potassium atom loses its one outer electron",
+            "hint": "What happens to each potassium atom?",
+            "any": [
+              {
+                "terms": [
+                  "potassium|k",
+                  "los*|lost|give*|gave|transfer*|donat*",
+                  "1|one|its|outer|an|single",
+                  "electron*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "shar*"
+              ]
+            ]
+          },
+          {
+            "text": "Sulfur needs to gain two electrons to fill its outer shell",
+            "hint": "What does the sulfur atom need?",
+            "any": [
+              [
+                "sulfur|sulphur|s",
+                "gain*|need*|accept*|receiv*|take*",
+                "2|two",
+                "electron*"
+              ]
+            ]
+          },
+          {
+            "text": "So two potassium atoms each transfer one electron to one sulfur atom (2 : 1 ratio)",
+            "hint": "How many potassium atoms are needed for each sulfur atom?",
+            "any": [
+              [
+                "two|2",
+                "potassium*|k",
+                "one|1|each|a",
+                "sulfur|sulphur|s"
+              ],
+              [
+                "2:1|2 to 1|ratio"
+              ]
+            ]
+          },
+          {
+            "text": "Ions K⁺ and S²⁻",
+            "hint": "Give the charges of the ions.",
+            "any": [
+              [
+                "k⁺|k+",
+                "s²⁻|s2-|s 2-"
+              ],
+              [
+                "k⁺|k+|s²⁻|s2-|s 2-",
+                "form*|become*|ion*|make*|produc*"
+              ]
+            ],
+            "reject": [
+              [
+                "k⁻|k-|k2+|k²⁺|s⁺|s+|s2+|s²⁺"
+              ]
+            ]
+          },
+          {
+            "text": "Both ions are 2,8,8 (argon electronic structure)",
+            "hint": "Give the electronic structures of the ions.",
+            "any": [
+              [
+                "argon"
+              ],
+              [
+                "ion*|k⁺|k+|s²⁻|s2-|both",
+                "2,8,8|2.8.8|2 8 8"
+              ]
+            ],
+            "reject": [
+              [
+                "ion 2,8,8,1|ion is 2,8,8,1|ion 2,8,6|ion is 2,8,6"
+              ]
+            ]
+          },
+          {
+            "text": "Dot and cross: two K each with one ×, S with six •, arrows; products [K]⁺ twice and [S]²⁻ in square brackets with charges",
+            "hint": "Describe how the dot and cross diagram is drawn.",
+            "any": [
+              [
+                "bracket*"
+              ],
+              [
+                "cross*",
+                "dot*"
+              ],
+              [
+                "arrow*"
+              ]
+            ]
+          },
+          {
+            "text": "Formula K₂S",
+            "hint": "Give the formula of potassium sulfide.",
+            "any": [
+              [
+                "k2s|k₂s"
+              ]
+            ],
+            "reject": [
+              [
+                "ks2|ks₂"
+              ]
+            ]
+          },
+          {
+            "text": "Oppositely charged ions attract by strong electrostatic forces",
+            "hint": "What holds the ions together?",
+            "any": [
+              [
+                "attract*|electrostatic"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5,
+              8,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              9
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Potassium is 2,8,8,1 and sulfur is 2,8,6. Each potassium atom loses its one outer electron, but sulfur needs to gain two electrons to fill its outer shell. So two potassium atoms each transfer one electron to one sulfur atom. This forms two K⁺ ions and one S²⁻ ion. Both ions are 2,8,8, the same electronic structure as argon. In the dot and cross diagram, each potassium atom is drawn with one cross and the sulfur atom with six dots, with arrows showing the transfer. The products are drawn as [K]⁺ twice and [S]²⁻, in square brackets with their charges, with the sulfide ion showing six dots and two crosses. The formula is K₂S. The oppositely charged ions attract each other by strong electrostatic forces.",
+        "tests": [
+          {
+            "answer": "K is 2,8,8,1 and S is 2,8,6. Each potassium loses one electron and sulfur needs to gain two electrons, so two potassium atoms give one electron each to one sulfur atom. This makes K+ and S2- ions, which are drawn in square brackets with their charges. The formula is K2S.",
+            "expect": 6
+          },
+          {
+            "answer": "Potassium loses one electron to form K+. Sulfur gains two electrons to form S2-. So the formula is K2S.",
+            "expect": 4
+          },
+          {
+            "answer": "Potassium loses an electron and sulfur gains electrons.",
+            "expect": 1
+          },
+          {
+            "answer": "Potassium and sulfur share electrons to make a molecule.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c2-ionic-bonding-q27",
@@ -754,7 +1740,167 @@
         "Level 2 (3 to 4 marks): clear comparison of both atoms, including unchanged protons, the change in electrons and the resulting charges",
         "Level 1 (1 to 2 marks): simple statements that sodium loses and chlorine gains an electron, with limited detail"
       ],
-      "explanation": "A strong comparison links each change in electrons to the resulting charge, and notes that the proton numbers stay the same."
+      "explanation": "A strong comparison links each change in electrons to the resulting charge, and notes that the proton numbers stay the same.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Sodium atom loses 1 electron",
+            "hint": "What happens to the sodium atom's electrons?",
+            "any": [
+              {
+                "terms": [
+                  "sodium|na",
+                  "los*|lost|give*|gave|transfer*|donat*",
+                  "1|one|an|its|single|outer",
+                  "electron*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Na⁺ has 11 protons and 10 electrons",
+            "hint": "Give the numbers of protons and electrons in the sodium ion.",
+            "any": [
+              [
+                "11|eleven",
+                "10|ten"
+              ]
+            ]
+          },
+          {
+            "text": "Sodium ion has a positive charge",
+            "hint": "What charge does the sodium ion have?",
+            "any": [
+              [
+                "sodium|na",
+                "positive|1+|+1"
+              ],
+              [
+                "na⁺|na+"
+              ]
+            ],
+            "reject": [
+              [
+                "sodium is negative|sodium ion is negative|sodium becomes negative"
+              ]
+            ]
+          },
+          {
+            "text": "Chlorine atom gains 1 electron",
+            "hint": "What happens to the chlorine atom's electrons?",
+            "any": [
+              {
+                "terms": [
+                  "chlorine|cl",
+                  "gain*|accept*|receiv*|take*|took",
+                  "1|one|an|single|the|that",
+                  "electron*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Cl⁻ has 17 protons and 18 electrons",
+            "hint": "Give the numbers of protons and electrons in the chloride ion.",
+            "any": [
+              [
+                "17|seventeen",
+                "18|eighteen"
+              ]
+            ]
+          },
+          {
+            "text": "Chloride ion has a negative charge",
+            "hint": "What charge does the chloride ion have?",
+            "any": [
+              [
+                "chlori*|cl",
+                "negative|1-|-1"
+              ],
+              [
+                "cl⁻|cl-"
+              ]
+            ],
+            "reject": [
+              [
+                "chloride is positive|chloride ion is positive|chlorine becomes positive"
+              ]
+            ]
+          },
+          {
+            "text": "The number of protons is unchanged in both",
+            "hint": "What happens to the number of protons in each atom?",
+            "any": [
+              [
+                "proton*",
+                "same|unchanged|stay*|remain*|constant"
+              ],
+              [
+                "proton*",
+                "not|dont|doesnt|never|no",
+                "chang*"
+              ]
+            ]
+          },
+          {
+            "text": "Both end with full outer shells (2,8 and 2,8,8)",
+            "hint": "What electronic structure do both ions end with?",
+            "any": [
+              [
+                "full|complete|noble gas|stable",
+                "shell*|outer|structure"
+              ],
+              [
+                "2,8,8|2.8.8|argon"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "A sodium atom has 11 protons and 11 electrons. It loses 1 electron, so the Na⁺ ion has 11 protons and 10 electrons, which gives it a positive charge. A chlorine atom has 17 protons and 17 electrons. It gains 1 electron, so the Cl⁻ ion has 17 protons and 18 electrons, which gives it a negative charge. In both cases the number of protons stays the same. Both ions end with full outer shells, 2,8 and 2,8,8.",
+        "tests": [
+          {
+            "answer": "Sodium loses one electron so it has 11 protons and 10 electrons and is positive. Chlorine gains one electron so it has 17 protons and 18 electrons and is negative. The number of protons stays the same.",
+            "expect": 4
+          },
+          {
+            "answer": "Sodium loses an electron so it becomes positive and chlorine gains an electron so it becomes negative.",
+            "expect": 3
+          },
+          {
+            "answer": "Sodium loses an electron and chlorine gains an electron.",
+            "expect": 2
+          },
+          {
+            "answer": "Sodium loses a proton and chlorine gains a proton.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

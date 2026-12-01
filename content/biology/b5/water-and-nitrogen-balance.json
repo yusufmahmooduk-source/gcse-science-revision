@@ -476,7 +476,48 @@
         "1 mark: from the lungs in exhaled air / breathing out",
         "1 mark: from the skin in sweat"
       ],
-      "explanation": "Water evaporates into the air in the lungs and is breathed out, and sweat glands release sweat containing water, ions and urea. Neither route is controlled for water balance."
+      "explanation": "Water evaporates into the air in the lungs and is breathed out, and sweat glands release sweat containing water, ions and urea. Neither route is controlled for water balance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "From the lungs in exhaled air / breathing out",
+            "hint": "Think about breathing.",
+            "any": [
+              [
+                "lung*|exhal*|breath*|expir*"
+              ]
+            ]
+          },
+          {
+            "text": "From the skin in sweat",
+            "hint": "Think about the skin.",
+            "any": [
+              [
+                "sweat*|perspir*|skin"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Water leaves the lungs in exhaled air, and leaves the skin in sweat.",
+        "tests": [
+          {
+            "answer": "Water leaves the lungs in exhaled air, and leaves the skin in sweat.",
+            "expect": 2
+          },
+          {
+            "answer": "sweating",
+            "expect": 1
+          },
+          {
+            "answer": "In sweat from the skin and in breathing out from the lungs.",
+            "expect": 2
+          },
+          {
+            "answer": "In faeces and blood.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-water-and-nitrogen-balance-q14",
@@ -493,7 +534,57 @@
       "markScheme": [
         "1 mark: ammonia is toxic (urea is less toxic)"
       ],
-      "explanation": "Ammonia is toxic even at low concentrations, so it is converted straight away to urea, which is much less toxic and can be carried safely in the blood to the kidneys."
+      "explanation": "Ammonia is toxic even at low concentrations, so it is converted straight away to urea, which is much less toxic and can be carried safely in the blood to the kidneys.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Ammonia is toxic (urea is less toxic)",
+            "hint": "What is the problem with ammonia?",
+            "any": [
+              [
+                "ammonia",
+                "toxic|poison*|harmful|dangerous"
+              ],
+              [
+                "urea",
+                "less toxic|less poison*|not toxic|not as toxic|safer|less harmful|non-toxic|non toxic"
+              ]
+            ],
+            "reject": [
+              [
+                "urea",
+                "more toxic|more poison*|more harmful"
+              ],
+              {
+                "terms": [
+                  "ammonia",
+                  "is less toxic|is not toxic|is safer|isnt toxic"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Ammonia is toxic, so it is converted into urea, which is much less toxic.",
+        "tests": [
+          {
+            "answer": "Ammonia is toxic, so it is converted into urea, which is much less toxic.",
+            "expect": 1
+          },
+          {
+            "answer": "Ammonia is poisonous.",
+            "expect": 1
+          },
+          {
+            "answer": "So it can be excreted.",
+            "expect": 0
+          },
+          {
+            "answer": "Urea is more toxic than ammonia.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-water-and-nitrogen-balance-q15",
@@ -515,7 +606,78 @@
         "1 mark: excess amino acids are deaminated in the liver, forming ammonia",
         "1 mark: ammonia is converted into urea (in the liver)"
       ],
-      "explanation": "The body cannot store excess amino acids. Deamination in the liver removes the amino group as ammonia, which is converted to urea for excretion by the kidneys."
+      "explanation": "The body cannot store excess amino acids. Deamination in the liver removes the amino group as ammonia, which is converted to urea for excretion by the kidneys.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Protein is digested into amino acids",
+            "hint": "What is protein broken down into?",
+            "any": [
+              [
+                "protein*|digest*|broken down|protease*",
+                "amino acid*"
+              ]
+            ]
+          },
+          {
+            "text": "Excess amino acids are deaminated in the liver, forming ammonia",
+            "hint": "What happens to excess amino acids, and where?",
+            "any": [
+              [
+                "deaminat*"
+              ],
+              [
+                "amino acid*",
+                "liver",
+                "ammonia"
+              ]
+            ]
+          },
+          {
+            "text": "Ammonia is converted into urea (in the liver)",
+            "hint": "What is the ammonia converted into?",
+            "any": [
+              {
+                "terms": [
+                  "ammonia",
+                  "convert*|turn*|changed|made into|forms|form|into",
+                  "urea"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "urea",
+                  "convert*|turn*|changed",
+                  "ammonia"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Protein is digested into amino acids. Excess amino acids are deaminated in the liver, forming ammonia. The ammonia is converted into urea in the liver.",
+        "tests": [
+          {
+            "answer": "Protein is digested into amino acids. Excess amino acids are deaminated in the liver, forming ammonia. The ammonia is converted into urea in the liver.",
+            "expect": 3
+          },
+          {
+            "answer": "Protein is digested into amino acids, and ammonia is converted into urea.",
+            "expect": 2
+          },
+          {
+            "answer": "Protein is broken down in the kidneys into urea.",
+            "expect": 0
+          },
+          {
+            "answer": "Excess amino acids are deaminated in the liver.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b5-water-and-nitrogen-balance-q16",
@@ -562,7 +724,50 @@
         "1 mark: glucose is small enough to be filtered out",
         "1 mark: all of the glucose is (selectively) reabsorbed back into the blood"
       ],
-      "explanation": "Table 1 shows glucose at the same concentration in the filtrate as in the plasma, so it is filtered out (it is a small molecule). Filtration is not selective by usefulness, only by size. Selective reabsorption then returns all of the glucose to the blood, so its concentration in urine is 0. Protein is too large to be filtered at all."
+      "explanation": "Table 1 shows glucose at the same concentration in the filtrate as in the plasma, so it is filtered out (it is a small molecule). Filtration is not selective by usefulness, only by size. Selective reabsorption then returns all of the glucose to the blood, so its concentration in urine is 0. Protein is too large to be filtered at all.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Glucose is small enough to be filtered out",
+            "hint": "Why does glucose get into the filtrate?",
+            "any": [
+              [
+                "small|tiny|size|little",
+                "filter*|pass*|through|out"
+              ]
+            ]
+          },
+          {
+            "text": "All of the glucose is (selectively) reabsorbed back into the blood",
+            "hint": "What happens to the glucose later in the tubule?",
+            "any": [
+              [
+                "all|selective*|completely|every",
+                "reabsor*|absorbed back|taken back|back into the blood|returned to the blood"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Glucose molecules are small enough to be filtered out of the blood. Then all of the glucose is selectively reabsorbed back into the blood.",
+        "tests": [
+          {
+            "answer": "Glucose molecules are small enough to be filtered out of the blood. Then all of the glucose is selectively reabsorbed back into the blood.",
+            "expect": 2
+          },
+          {
+            "answer": "All the glucose is reabsorbed.",
+            "expect": 1
+          },
+          {
+            "answer": "Glucose is a small molecule so it is filtered, but then all of it is reabsorbed into the blood.",
+            "expect": 2
+          },
+          {
+            "answer": "Glucose is used up by the kidney.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-water-and-nitrogen-balance-q17",
@@ -584,7 +789,84 @@
         "1 mark: creates a concentration gradient (higher urea in blood than fluid)",
         "1 mark: so urea diffuses out of the blood into the dialysis fluid (across the membrane)"
       ],
-      "explanation": "Diffusion needs a concentration gradient. With no urea in the fluid, urea always moves from the blood (high concentration) into the fluid (low concentration)."
+      "explanation": "Diffusion needs a concentration gradient. With no urea in the fluid, urea always moves from the blood (high concentration) into the fluid (low concentration).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Creates a concentration gradient (higher urea in blood than fluid)",
+            "hint": "What does having no urea in the fluid set up?",
+            "any": [
+              [
+                "concentration gradient|gradient"
+              ],
+              {
+                "terms": [
+                  "higher|more|high",
+                  "urea",
+                  "blood",
+                  "than|fluid"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "urea",
+                  "higher|more|high",
+                  "blood",
+                  "than|fluid"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "So urea diffuses out of the blood into the dialysis fluid (across the membrane)",
+            "hint": "Which way does urea move, and by what process?",
+            "any": [
+              {
+                "terms": [
+                  "diffus*",
+                  "out of the blood|from the blood|from blood|out of blood|into the fluid|into the dialysis fluid|into dialysis fluid"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "urea",
+                  "diffus*",
+                  "into the blood"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Having no urea in the dialysis fluid creates a concentration gradient, with a higher concentration of urea in the blood than in the fluid. So urea diffuses out of the blood into the dialysis fluid across the membrane.",
+        "tests": [
+          {
+            "answer": "Having no urea in the dialysis fluid creates a concentration gradient, with a higher concentration of urea in the blood than in the fluid. So urea diffuses out of the blood into the dialysis fluid across the membrane.",
+            "expect": 2
+          },
+          {
+            "answer": "There is a concentration gradient.",
+            "expect": 1
+          },
+          {
+            "answer": "It makes a concentration gradient so urea diffuses out of the blood into the fluid.",
+            "expect": 2
+          },
+          {
+            "answer": "So the blood is cleaned.",
+            "expect": 0
+          },
+          {
+            "answer": "Urea diffuses into the blood.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-water-and-nitrogen-balance-q18",
@@ -604,7 +886,76 @@
       "markScheme": [
         "1 mark each, any two: risk of rejection; must take immunosuppressant drugs for life; immunosuppressants increase risk of infection; shortage of donor kidneys / long wait; risks of major surgery"
       ],
-      "explanation": "A transplant can restore normal kidney function, but the immune system may attack the donor organ, the drugs that prevent this weaken defence against pathogens, and few kidneys are available."
+      "explanation": "A transplant can restore normal kidney function, but the immune system may attack the donor organ, the drugs that prevent this weaken defence against pathogens, and few kidneys are available.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Risk of rejection",
+            "hint": "A disadvantage.",
+            "any": [
+              [
+                "reject*"
+              ]
+            ]
+          },
+          {
+            "text": "Must take immunosuppressant drugs for life",
+            "hint": "A disadvantage.",
+            "any": [
+              [
+                "immunosuppress*|drugs|medication|medicine*|tablets"
+              ]
+            ]
+          },
+          {
+            "text": "Immunosuppressants increase risk of infection",
+            "hint": "A disadvantage.",
+            "any": [
+              [
+                "infect*"
+              ]
+            ]
+          },
+          {
+            "text": "Shortage of donor kidneys / long wait",
+            "hint": "A disadvantage.",
+            "any": [
+              [
+                "shortage|wait*|not enough donor*|few donor*|lack of donor*|donor*|match*"
+              ]
+            ]
+          },
+          {
+            "text": "Risks of major surgery",
+            "hint": "A disadvantage.",
+            "any": [
+              [
+                "surgery|operation"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "The kidney may be rejected, and there is a shortage of donor kidneys.",
+        "tests": [
+          {
+            "answer": "The kidney may be rejected, and there is a shortage of donor kidneys.",
+            "expect": 2
+          },
+          {
+            "answer": "rejection, long waiting list",
+            "expect": 2
+          },
+          {
+            "answer": "it is painful, rejection",
+            "expect": 1
+          },
+          {
+            "answer": "it is expensive and it takes time",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-water-and-nitrogen-balance-q19",
@@ -630,7 +981,81 @@
         "1 mark: kidney tubules become less permeable, so less water is reabsorbed into the blood",
         "1 mark: so a large volume of dilute urine is produced"
       ],
-      "explanation": "Figure 1 shows the volume of urine rising to a peak at about 60 minutes after drinking. The extra water makes the blood too dilute, so the pituitary gland releases less ADH. The kidney tubules become less permeable, so less water is reabsorbed and a large volume of dilute urine is produced. This is negative feedback: the rise in blood water level causes a response that lowers it again. Saying 'no ADH' is not quite right; secretion falls."
+      "explanation": "Figure 1 shows the volume of urine rising to a peak at about 60 minutes after drinking. The extra water makes the blood too dilute, so the pituitary gland releases less ADH. The kidney tubules become less permeable, so less water is reabsorbed and a large volume of dilute urine is produced. This is negative feedback: the rise in blood water level causes a response that lowers it again. Saying 'no ADH' is not quite right; secretion falls.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Blood becomes too dilute (water level too high), so the pituitary releases less ADH",
+            "hint": "What happens to ADH release?",
+            "any": [
+              {
+                "terms": [
+                  "less|lower|reduc*|decreas*",
+                  "adh"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "adh",
+                  "decreas*|reduc*|falls|fall|less|lower|drops"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "more adh|increase in adh|adh increases|increases adh|releases more adh|more of the hormone adh"
+              ]
+            ]
+          },
+          {
+            "text": "Kidney tubules become less permeable, so less water is reabsorbed into the blood",
+            "hint": "What happens to water reabsorption in the tubules?",
+            "any": [
+              [
+                "less|reduc*|decreas*|lower",
+                "reabsor*|absorbed back|taken back|back into the blood|returned to the blood|permeab*"
+              ]
+            ],
+            "reject": [
+              [
+                "more water is reabsorbed|more water reabsorbed|reabsorb more water|reabsorbs more water|more permeable"
+              ]
+            ]
+          },
+          {
+            "text": "So a large volume of dilute urine is produced",
+            "hint": "Describe the urine produced.",
+            "any": [
+              [
+                "urine",
+                "dilute|watery|pale|less concentrated|lower concentration",
+                "large*|more|lot*|increas*|high|greater|bigger"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Drinking the water makes the blood too dilute, so the pituitary gland releases less ADH. The kidney tubules become less permeable, so less water is reabsorbed into the blood. So a large volume of dilute urine is produced.",
+        "tests": [
+          {
+            "answer": "Drinking the water makes the blood too dilute, so the pituitary gland releases less ADH. The kidney tubules become less permeable, so less water is reabsorbed into the blood. So a large volume of dilute urine is produced.",
+            "expect": 3
+          },
+          {
+            "answer": "The pituitary releases less ADH so less water is reabsorbed.",
+            "expect": 2
+          },
+          {
+            "answer": "More ADH is released so more urine is made.",
+            "expect": 0
+          },
+          {
+            "answer": "They drank lots of water so they made more urine.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-water-and-nitrogen-balance-q20",
@@ -652,7 +1077,55 @@
         "1 mark: a concentration gradient (of urea) is maintained along the whole length of the membrane",
         "1 mark: so more urea (and excess ions) diffuses out of the blood"
       ],
-      "explanation": "As blood loses urea it meets fresher fluid with even less urea, so diffusion continues all the way along. If both flowed the same way, the concentrations could become equal and diffusion would stop."
+      "explanation": "As blood loses urea it meets fresher fluid with even less urea, so diffusion continues all the way along. If both flowed the same way, the concentrations could become equal and diffusion would stop.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A concentration gradient (of urea) is maintained along the whole length of the membrane",
+            "hint": "What stays the same all along the membrane?",
+            "any": [
+              [
+                "gradient",
+                "maintain*|kept|keep*|along|whole|entire|all the way|always|constant*|throughout|steep*"
+              ]
+            ]
+          },
+          {
+            "text": "So more urea (and excess ions) diffuses out of the blood",
+            "hint": "What is the result for urea removal?",
+            "any": [
+              [
+                "more|faster|greater|maximi*|most|higher rate",
+                "diffus*"
+              ],
+              [
+                "more",
+                "urea",
+                "remov*|out"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A concentration gradient of urea is maintained along the whole length of the membrane. So more urea and excess ions diffuse out of the blood into the dialysis fluid.",
+        "tests": [
+          {
+            "answer": "A concentration gradient of urea is maintained along the whole length of the membrane. So more urea and excess ions diffuse out of the blood into the dialysis fluid.",
+            "expect": 2
+          },
+          {
+            "answer": "The concentration gradient is kept along the whole membrane.",
+            "expect": 1
+          },
+          {
+            "answer": "A concentration gradient is maintained along the whole length, so more urea diffuses out of the blood.",
+            "expect": 2
+          },
+          {
+            "answer": "So it is cleaned faster.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-water-and-nitrogen-balance-q21",
@@ -673,7 +1146,87 @@
         "1 mark: so water moves into the cells by osmosis",
         "1 mark: cells swell and may burst / do not function efficiently"
       ],
-      "explanation": "Osmosis moves water from the dilute solution to the more concentrated one through the partially permeable cell membrane. Animal cells have no cell wall to resist swelling."
+      "explanation": "Osmosis moves water from the dilute solution to the more concentrated one through the partially permeable cell membrane. Animal cells have no cell wall to resist swelling.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The cytoplasm is more concentrated than the plasma / tissue fluid",
+            "hint": "Compare the concentration inside and outside the cells.",
+            "any": [
+              [
+                "cytoplasm|cell*|inside",
+                "more concentrated|higher concentration|concentrated"
+              ],
+              [
+                "plasma|blood|outside|tissue fluid",
+                "more dilute|lower concentration|less concentrated|higher water concentration|more water",
+                "than|cell*"
+              ]
+            ]
+          },
+          {
+            "text": "So water moves into the cells by osmosis",
+            "hint": "Which way does water move, and by what process?",
+            "any": [
+              [
+                "water",
+                "osmosis",
+                "into|enter*|in"
+              ],
+              {
+                "terms": [
+                  "osmosis",
+                  "into the cell*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "water",
+                "out of the cell*|leaves the cell*|leave the cell*|move out|moves out|movees out|moveed out|moveing out|movee out|moved out"
+              ]
+            ]
+          },
+          {
+            "text": "Cells swell and may burst / do not function efficiently",
+            "hint": "What happens to the cells?",
+            "any": [
+              [
+                "swell*|burst*|lyse|lysis|expand*|swollen"
+              ],
+              [
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable",
+                "function*|work*"
+              ]
+            ],
+            "reject": [
+              [
+                "shrink*|shrivel*|shrank"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The cytoplasm is more concentrated than the plasma, so water moves into the cells by osmosis. The cells swell and may burst, so they do not function efficiently.",
+        "tests": [
+          {
+            "answer": "The cytoplasm is more concentrated than the plasma, so water moves into the cells by osmosis. The cells swell and may burst, so they do not function efficiently.",
+            "expect": 3
+          },
+          {
+            "answer": "Water moves into the cells by osmosis and they burst.",
+            "expect": 2
+          },
+          {
+            "answer": "Water moves out of the cells by osmosis and they shrink.",
+            "expect": 0
+          },
+          {
+            "answer": "The cells get damaged.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-water-and-nitrogen-balance-q22",
@@ -829,7 +1382,146 @@
         "Level 1 (1 to 2 marks): simple statements, e.g. kidneys filter blood or urine contains urea, without a clear sequence.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Top answers name both stages and are precise about 'all' glucose versus 'some' ions and water, and explain why protein is absent."
+      "explanation": "Top answers name both stages and are precise about 'all' glucose versus 'some' ions and water, and explain why protein is absent.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Blood is filtered in the kidney",
+            "hint": "What is the first stage?",
+            "any": [
+              [
+                "filter*|filtrat*"
+              ]
+            ]
+          },
+          {
+            "text": "Small molecules (water, glucose, ions, urea) pass into the tubule",
+            "hint": "Which substances are filtered out?",
+            "any": [
+              [
+                "small|smaller",
+                "molecule*|substance*|particle*"
+              ],
+              [
+                "glucose|urea|water|ion*",
+                "filter*|pass into|passs into|passes into|passed into|passing into|passe into|passd into|into the tubule"
+              ]
+            ]
+          },
+          {
+            "text": "Large molecules such as proteins and blood cells stay in the blood",
+            "hint": "What is not filtered out?",
+            "any": [
+              [
+                "protein*|blood cell*|large|big",
+                "stay|remain*|too big|too large|kept|cannot|cant|not"
+              ]
+            ]
+          },
+          {
+            "text": "All glucose is selectively reabsorbed",
+            "hint": "What happens to glucose?",
+            "any": [
+              [
+                "glucose",
+                "reabsor*|absorbed back|taken back|back into the blood|returned to the blood",
+                "all|selective*|completely"
+              ]
+            ]
+          },
+          {
+            "text": "Some ions are reabsorbed",
+            "hint": "What happens to ions?",
+            "any": [
+              [
+                "ion*|salt*",
+                "reabsor*|absorbed back|taken back|back into the blood|returned to the blood"
+              ]
+            ]
+          },
+          {
+            "text": "Water is reabsorbed according to the body's needs",
+            "hint": "What decides how much water is reabsorbed?",
+            "any": [
+              [
+                "water",
+                "reabsor*|absorbed back|taken back|back into the blood|returned to the blood",
+                "need*|adh|depend*|required|some|as much as"
+              ]
+            ]
+          },
+          {
+            "text": "Urea is not reabsorbed (stays in the tubule)",
+            "hint": "What happens to urea?",
+            "any": [
+              [
+                "urea",
+                "no|not|without|nothing|cannot|cant|isnt|doesnt|dont|arent|none|never|unable|stays|remain*|left",
+                "reabsor*|tubule|urine"
+              ]
+            ]
+          },
+          {
+            "text": "Urine contains urea, excess water and excess ions; stored in the bladder",
+            "hint": "What is in urine, and where does it go?",
+            "any": [
+              [
+                "bladder"
+              ],
+              [
+                "urine",
+                "urea|excess"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Blood is filtered in the kidney, so small molecules such as water, glucose, ions and urea pass into the tubule. Large molecules such as proteins and blood cells are too big, so they stay in the blood. Then all of the glucose is selectively reabsorbed, and some ions are reabsorbed. Water is reabsorbed according to the body's needs. Urea is not reabsorbed, so urine contains urea, excess water and excess ions, and is stored in the bladder.",
+        "tests": [
+          {
+            "answer": "Blood is filtered in the kidney, so small molecules such as water, glucose, ions and urea pass into the tubule. Large molecules such as proteins and blood cells are too big, so they stay in the blood. Then all of the glucose is selectively reabsorbed, and some ions are reabsorbed. Water is reabsorbed according to the body's needs. Urea is not reabsorbed, so urine contains urea, excess water and excess ions, and is stored in the bladder.",
+            "expect": 4
+          },
+          {
+            "answer": "The kidneys filter the blood. Urine contains urea.",
+            "expect": 2
+          },
+          {
+            "answer": "The blood is filtered so small molecules go into the tubule. All the glucose is reabsorbed and some water is reabsorbed depending on the body's needs.",
+            "expect": 4
+          },
+          {
+            "answer": "The kidneys make urine.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-water-and-nitrogen-balance-q28",
@@ -847,7 +1539,160 @@
         "Level 1 (1 to 2 marks): simple points about one or both treatments.",
         "0 marks: no relevant content."
       ],
-      "explanation": "'Evaluate' needs both sides and a conclusion. Linking points to the patient (time, diet, infection risk) scores higher than lists."
+      "explanation": "'Evaluate' needs both sides and a conclusion. Linking points to the patient (time, diet, infection risk) scores higher than lists.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Dialysis is available without waiting for a donor",
+            "hint": "What is an advantage of dialysis about availability?",
+            "any": [
+              [
+                "dialysis",
+                "no wait*|available|immediately|straight away|without waiting|no donor|without a donor|dont need a donor|while waiting|need a donor"
+              ]
+            ]
+          },
+          {
+            "text": "Dialysis has no risk of rejection and needs no immunosuppressants",
+            "hint": "What does dialysis avoid?",
+            "any": [
+              [
+                "no|not|without|cannot|cant",
+                "reject*|immunosuppress*"
+              ]
+            ]
+          },
+          {
+            "text": "Dialysis takes several hours, several times a week, with strict diet and fluid limits",
+            "hint": "What is the effect of dialysis on the patient's life?",
+            "any": [
+              [
+                "hours|sessions|times a week|time consuming|time-consuming|regular*|several times|diet|fluid intake|hospital|three times|3 times|inconvenient"
+              ]
+            ]
+          },
+          {
+            "text": "Dialysis risks infection or blood clots, is expensive over many years and does not cure the problem",
+            "hint": "Give another disadvantage of dialysis.",
+            "any": [
+              [
+                "clot*|not cure|doesnt cure|not a cure|expensive|cost*"
+              ]
+            ]
+          },
+          {
+            "text": "A transplant gives a permanent working kidney, freedom from dialysis and is cheaper in the long term",
+            "hint": "What is the main advantage of a transplant?",
+            "any": [
+              [
+                "permanent*|long term|long-term|freedom|free from|normal life|no more dialysis|no dialysis|cure*|cheaper|quality of life"
+              ]
+            ]
+          },
+          {
+            "text": "Shortage of donors and long waiting lists",
+            "hint": "What is a problem with getting a transplant?",
+            "any": [
+              [
+                "shortage|waiting list|not enough donor*|few donor*|lack of donor*|wait*"
+              ]
+            ]
+          },
+          {
+            "text": "Tissue type must match; risk of rejection",
+            "hint": "What can the immune system do to a donor kidney?",
+            "any": [
+              [
+                "reject*|tissue type|match*"
+              ]
+            ]
+          },
+          {
+            "text": "Lifelong immunosuppressants increase infection risk",
+            "hint": "What drugs are needed, and what is the risk?",
+            "any": [
+              [
+                "immunosuppress*",
+                "infect*|immune|lifelong|life|forever|disease*"
+              ]
+            ]
+          },
+          {
+            "text": "Risks of major surgery; donor kidney may fail eventually",
+            "hint": "Give another risk of a transplant.",
+            "any": [
+              [
+                "surgery|operation|may fail|could fail|might fail|fail eventually|stop working|stops working"
+              ]
+            ]
+          },
+          {
+            "text": "A justified conclusion, e.g. a transplant is better for quality of life if a matched kidney is available, while dialysis keeps patients alive while waiting",
+            "hint": "Weigh up the two treatments and reach a judgement.",
+            "any": [
+              [
+                "outweigh*|better|overall|conclusion|on balance|i think|recommend*|best|justified|depend*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              7,
+              10
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              10
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Dialysis is available without waiting for a donor, and there is no risk of rejection, so no immunosuppressant drugs are needed. However, the patient needs sessions of several hours, several times a week, and must follow a strict diet. Dialysis is expensive over many years and does not cure the problem. A transplant gives a permanent working kidney, so the patient is free from dialysis and diet limits, and it is cheaper in the long term. However, there is a shortage of donors, so waiting lists are long. The tissue type must match, and there is a risk of rejection. The patient must take immunosuppressant drugs for life, which increases the risk of infection, and there are the risks of major surgery. Overall, a transplant is better for quality of life if a matched kidney is available, while dialysis keeps the patient alive while they wait.",
+        "tests": [
+          {
+            "answer": "Dialysis is available without waiting for a donor, and there is no risk of rejection, so no immunosuppressant drugs are needed. However, the patient needs sessions of several hours, several times a week, and must follow a strict diet. Dialysis is expensive over many years and does not cure the problem. A transplant gives a permanent working kidney, so the patient is free from dialysis and diet limits, and it is cheaper in the long term. However, there is a shortage of donors, so waiting lists are long. The tissue type must match, and there is a risk of rejection. The patient must take immunosuppressant drugs for life, which increases the risk of infection, and there are the risks of major surgery. Overall, a transplant is better for quality of life if a matched kidney is available, while dialysis keeps the patient alive while they wait.",
+            "expect": 6
+          },
+          {
+            "answer": "Dialysis takes hours each week. A transplant might be rejected.",
+            "expect": 2
+          },
+          {
+            "answer": "Dialysis takes several hours three times a week. A transplant is permanent but the kidney could be rejected, so the patient must take immunosuppressants which increase infection risk. Overall a transplant is better.",
+            "expect": 4
+          },
+          {
+            "answer": "Both treatments help people with kidney failure.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-water-and-nitrogen-balance-q29",
@@ -863,7 +1708,188 @@
         "Level 1 (1 to 2 marks): isolated points, e.g. more ADH or less urine.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A good answer reads like a chain of cause and effect. Many students lose marks by saying ADH 'makes less urine' without explaining increased water reabsorption by the tubules."
+      "explanation": "A good answer reads like a chain of cause and effect. Many students lose marks by saying ADH 'makes less urine' without explaining increased water reabsorption by the tubules.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Water is lost in sweat (and from the lungs) with no control",
+            "hint": "How does the runner lose water?",
+            "any": [
+              [
+                "sweat*",
+                "water|lose|lost|loss|losing"
+              ]
+            ]
+          },
+          {
+            "text": "Blood becomes too concentrated",
+            "hint": "What happens to the blood's water content?",
+            "any": [
+              [
+                "blood",
+                "concentrated|less water|too little water|low water|dehydrat*|water content fall*|water level fall*|water levels fall*|water leveles fall*|water leveled fall*|water leveling fall*|water levele fall*|water leveld fall*|lower water|water content drop*"
+              ]
+            ],
+            "reject": [
+              [
+                "blood",
+                "too dilute|more dilute|becomes dilute"
+              ]
+            ]
+          },
+          {
+            "text": "This is detected by receptors in the brain",
+            "hint": "What detects the change?",
+            "any": [
+              [
+                "receptor*|detect*|hypothalamus"
+              ]
+            ]
+          },
+          {
+            "text": "The pituitary gland releases more ADH into the blood",
+            "hint": "How does the pituitary respond?",
+            "any": [
+              {
+                "terms": [
+                  "more|increas*|higher|extra",
+                  "adh"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "adh",
+                  "increas*|rises|higher"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "ADH travels in the blood to the kidneys",
+            "hint": "Where does ADH go?",
+            "any": [
+              [
+                "adh",
+                "kidney*"
+              ]
+            ]
+          },
+          {
+            "text": "ADH makes the kidney tubules more permeable to water",
+            "hint": "What does ADH do to the tubules?",
+            "any": [
+              [
+                "permeab*",
+                "more|increas*"
+              ]
+            ],
+            "reject": [
+              [
+                "less permeable"
+              ]
+            ]
+          },
+          {
+            "text": "More water is reabsorbed back into the blood",
+            "hint": "What happens to water in the tubules?",
+            "any": [
+              [
+                "more|increas*",
+                "water",
+                "reabsor*|absorbed back|taken back|back into the blood|returned to the blood"
+              ]
+            ],
+            "reject": [
+              [
+                "less water is reabsorbed|less water reabsorbed|reabsorb less water|reabsorbs less water"
+              ]
+            ]
+          },
+          {
+            "text": "A small volume of concentrated urine is produced",
+            "hint": "Describe the urine produced.",
+            "any": [
+              [
+                "urine",
+                "concentrated|dark*",
+                "small|less|low|little|reduc*"
+              ]
+            ]
+          },
+          {
+            "text": "Blood water concentration returns to normal; ADH release then falls (negative feedback)",
+            "hint": "What happens once the water level is back to normal?",
+            "any": [
+              [
+                "negative feedback"
+              ],
+              [
+                "back|return*|restor*",
+                "normal"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Water is lost in sweat, so the blood becomes too concentrated. This is detected by receptors in the brain, so the pituitary gland releases more ADH into the blood. ADH travels in the blood to the kidneys, where it makes the kidney tubules more permeable to water. So more water is reabsorbed back into the blood, and a small volume of concentrated urine is produced. The water content of the blood returns to normal, and then less ADH is released. This is negative feedback.",
+        "tests": [
+          {
+            "answer": "Water is lost in sweat, so the blood becomes too concentrated. This is detected by receptors in the brain, so the pituitary gland releases more ADH into the blood. ADH travels in the blood to the kidneys, where it makes the kidney tubules more permeable to water. So more water is reabsorbed back into the blood, and a small volume of concentrated urine is produced. The water content of the blood returns to normal, and then less ADH is released. This is negative feedback.",
+            "expect": 6
+          },
+          {
+            "answer": "The blood becomes too concentrated so more ADH is released. This makes the tubules more permeable so more water is reabsorbed.",
+            "expect": 4
+          },
+          {
+            "answer": "ADH is released so less urine is made.",
+            "expect": 0
+          },
+          {
+            "answer": "The runner sweats and loses water, so the brain releases more ADH.",
+            "expect": 2
+          }
+        ]
+      }
     }
   ]
 }
