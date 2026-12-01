@@ -563,7 +563,44 @@
       "markScheme": [
         "1 mark: XX"
       ],
-      "explanation": "Females have two of the same sex chromosome, XX."
+      "explanation": "Females have two of the same sex chromosome, XX.",
+      "rubric": {
+        "points": [
+          {
+            "text": "XX",
+            "hint": "Think about whether the two sex chromosomes in a female are the same or different.",
+            "any": [
+              [
+                "xx|x x|two x|2 x|x and x|x and an x|x-x|x , x"
+              ]
+            ],
+            "reject": [
+              [
+                "xy|x and y|x y"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "XX",
+        "tests": [
+          {
+            "answer": "XX",
+            "expect": 1
+          },
+          {
+            "answer": "two X chromosomes",
+            "expect": 1
+          },
+          {
+            "answer": "XY",
+            "expect": 0
+          },
+          {
+            "answer": "X",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sex-determination-q19",
@@ -580,7 +617,35 @@
       "markScheme": [
         "1 mark: Punnett square (allow genetic diagram or genetic cross)"
       ],
-      "explanation": "A Punnett square is a grid with one parent's gametes across the top and the other parent's down the side; the boxes show the possible offspring."
+      "explanation": "A Punnett square is a grid with one parent's gametes across the top and the other parent's down the side; the boxes show the possible offspring.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Punnett square (allow genetic diagram or genetic cross)",
+            "hint": "Name the grid diagram used for genetic crosses.",
+            "any": [
+              [
+                "punnett*|punnet*|genetic diagram*|genetic cross*|cross diagram*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A Punnett square",
+        "tests": [
+          {
+            "answer": "A Punnett square",
+            "expect": 1
+          },
+          {
+            "answer": "genetic diagram",
+            "expect": 1
+          },
+          {
+            "answer": "A family tree",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sex-determination-q20",
@@ -597,7 +662,44 @@
       "markScheme": [
         "1 mark: characteristics (other than sex) only"
       ],
-      "explanation": "The 22 non-sex pairs carry genes that control characteristics only. Only the 23rd pair carries the genes that determine sex."
+      "explanation": "The 22 non-sex pairs carry genes that control characteristics only. Only the 23rd pair carries the genes that determine sex.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Characteristics (other than sex) only",
+            "hint": "Think about what the genes on these chromosomes control.",
+            "any": [
+              [
+                "characteristic*|trait*|features|other than sex|not sex|everything else|appearance|eye colour|eye color"
+              ]
+            ],
+            "reject": [
+              [
+                "genes for sex|determine sex|determines sex|sex determination|gender"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Characteristics only, not sex.",
+        "tests": [
+          {
+            "answer": "Characteristics only, not sex.",
+            "expect": 1
+          },
+          {
+            "answer": "Other characteristics",
+            "expect": 1
+          },
+          {
+            "answer": "They determine sex",
+            "expect": 0
+          },
+          {
+            "answer": "Proteins and DNA",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sex-determination-q21",
@@ -616,7 +718,51 @@
         "1 mark: (mother is XX so) all eggs carry an X chromosome",
         "1 mark: (father is XY so) sperm carry either an X or a Y chromosome (half each)"
       ],
-      "explanation": "The egg always contributes an X, so it cannot change the outcome. Whether the zygote is XX or XY depends on whether the sperm carries X or Y."
+      "explanation": "The egg always contributes an X, so it cannot change the outcome. Whether the zygote is XX or XY depends on whether the sperm carries X or Y.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(Mother is XX so) all eggs carry an X chromosome",
+            "hint": "Think about which sex chromosome every egg contains.",
+            "any": [
+              [
+                "egg*|ova|ovum|mother|she|woman|female",
+                "always|all|only|every|can only|must|both|each",
+                "x"
+              ]
+            ]
+          },
+          {
+            "text": "(Father is XY so) sperm carry either an X or a Y chromosome (half each)",
+            "hint": "Think about which sex chromosomes the sperm can contain.",
+            "any": [
+              [
+                "sperm|father|male|man|he|his",
+                "y|either"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The mother is XX, so all eggs carry an X chromosome. The father is XY, so half the sperm carry an X chromosome and half carry a Y chromosome.",
+        "tests": [
+          {
+            "answer": "The mother is XX, so all eggs carry an X chromosome. The father is XY, so half the sperm carry an X chromosome and half carry a Y chromosome.",
+            "expect": 2
+          },
+          {
+            "answer": "Sperm can carry X or Y.",
+            "expect": 1
+          },
+          {
+            "answer": "The mother is XX and the father is XY.",
+            "expect": 0
+          },
+          {
+            "answer": "Because the father is stronger.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sex-determination-q22",
@@ -639,6 +785,79 @@
       "explanation": "Separate each parent's pair into single gametes, then combine every egg with every sperm. Half of the offspring are XX (girls) and half are XY (boys).",
       "figure": {
         "svg": "<svg viewBox=\"0 0 380 200\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><text x=\"230\" y=\"24\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Gametes from father</text><text x=\"120\" y=\"120\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" transform=\"rotate(-90 120 120)\">Gametes from mother</text><text x=\"200\" y=\"50\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\"></text><text x=\"260\" y=\"50\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\"></text><text x=\"154\" y=\"96\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\"></text><text x=\"154\" y=\"156\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\"></text><rect x=\"170\" y=\"60\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"230\" y=\"60\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"170\" y=\"120\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"230\" y=\"120\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Woman's gametes X and X",
+            "hint": "Give the sex chromosome in each of the woman's gametes.",
+            "any": [
+              [
+                "woman|womans|mother|female|egg*|her",
+                "x"
+              ]
+            ]
+          },
+          {
+            "text": "Man's gametes X and Y",
+            "hint": "Give the sex chromosome in each of the man's gametes.",
+            "any": [
+              [
+                "man|mans|father|male|sperm|his",
+                "x",
+                "y"
+              ]
+            ]
+          },
+          {
+            "text": "Offspring XX, XX, XY, XY (or XX and XY in equal numbers)",
+            "hint": "Give the four possible offspring.",
+            "any": [
+              [
+                "xx",
+                "xy",
+                "offspring|children|child|babies|baby|girl*|boy*|half|50%|two|2|equal|1 1|each|ratio|could be|possible"
+              ],
+              {
+                "terms": [
+                  "xx",
+                  "xx",
+                  "xy",
+                  "xy"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "xx",
+                  "xy",
+                  "xx",
+                  "xy"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The woman's gametes are X and X. The man's gametes are X and Y. The offspring are XX, XX, XY and XY.",
+        "tests": [
+          {
+            "answer": "The woman's gametes are X and X. The man's gametes are X and Y. The offspring are XX, XX, XY and XY.",
+            "expect": 3
+          },
+          {
+            "answer": "Eggs: X, X. Sperm: X, Y. Children: half XX and half XY.",
+            "expect": 3
+          },
+          {
+            "answer": "Offspring XX XX XY XY",
+            "expect": 1
+          },
+          {
+            "answer": "Woman XX, man XY.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -658,7 +877,57 @@
         "1 mark: each fertilisation / pregnancy is independent (previous children have no effect)",
         "1 mark: the chance of a girl is still 50% (0.5, 1 in 2)"
       ],
-      "explanation": "Which sperm fertilises the egg is down to chance each time. Half the sperm carry X and half carry Y, so the probability is always 1/2."
+      "explanation": "Which sperm fertilises the egg is down to chance each time. Half the sperm carry X and half carry Y, so the probability is always 1/2.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Each fertilisation / pregnancy is independent (previous children have no effect)",
+            "hint": "Think about whether earlier children affect the next one.",
+            "any": [
+              [
+                "independent*|each time|every time|each pregnancy|each fertilisation|each fertilization|every pregnancy|each child|every child|each baby|every baby|no effect|not affect*|doesnt affect*|dont affect*|wont affect*|nothing to do with|not depend*|doesnt depend*|dont depend*|no influence|not influence*|no memory"
+              ]
+            ]
+          },
+          {
+            "text": "The chance of a girl is still 50% (0.5, 1 in 2)",
+            "hint": "Give the probability of having a girl.",
+            "any": [
+              [
+                "1 1|one to one|1 to 1|50%|50 %|50 percent|50 per cent|0.5|1 in 2|one in two|50 divided by 50|50 50|1 divided by 2|evens|equal chance|even chance|same chance|equal number*|equal proportion*|half boys|half girls|half the children|half of the children|half of the offspring|half the offspring|half the babies|half of the babies"
+              ],
+              [
+                "half|50",
+                "chance|probability|likely"
+              ]
+            ],
+            "reject": [
+              [
+                "more likely to be a girl|girl is more likely|higher chance of a girl|100%|certain"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Each fertilisation is independent, so the previous children have no effect. The chance of a girl is still 50%.",
+        "tests": [
+          {
+            "answer": "Each fertilisation is independent, so the previous children have no effect. The chance of a girl is still 50%.",
+            "expect": 2
+          },
+          {
+            "answer": "There is always a 1 in 2 chance.",
+            "expect": 1
+          },
+          {
+            "answer": "They are right because they have had lots of boys.",
+            "expect": 0
+          },
+          {
+            "answer": "A girl is more likely now, but it is not certain.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sex-determination-q24",
@@ -677,7 +946,98 @@
         "1 mark: females have two X chromosomes (XX), which are the same",
         "1 mark: males have one X and one Y (XY), which are different"
       ],
-      "explanation": "In females both sex chromosomes are X. In males they are different: one X and one (smaller) Y."
+      "explanation": "In females both sex chromosomes are X. In males they are different: one X and one (smaller) Y.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Females have two X chromosomes (XX), which are the same",
+            "hint": "Describe the sex chromosomes of a female.",
+            "any": [
+              [
+                "female*|girl*|women|woman|daughter*|she",
+                "xx|x x|two x|2 x|x and x|x and an x|x-x|x , x"
+              ],
+              [
+                "female*|women|woman",
+                "same|identical|both x"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "female*|women|woman|girl*",
+                  "xy",
+                  "male|males|men|man|boy*",
+                  "xx"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "male|males|men|man|boy*",
+                  "xx",
+                  "female*|women|woman|girl*",
+                  "xy"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Males have one X and one Y (XY), which are different",
+            "hint": "Describe the sex chromosomes of a male.",
+            "any": [
+              [
+                "male|males|boy*|men|man|son|sons|he",
+                "xy|x y|x and y|x and a y|x and one y|an x and a y|one x and one y|x-y|x , y|y"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "female*|women|woman|girl*",
+                  "xy",
+                  "male|males|men|man|boy*",
+                  "xx"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "male|males|men|man|boy*",
+                  "xx",
+                  "female*|women|woman|girl*",
+                  "xy"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Females have two X chromosomes (XX), which are the same. Males have one X and one Y chromosome (XY), which are different.",
+        "tests": [
+          {
+            "answer": "Females have two X chromosomes (XX), which are the same. Males have one X and one Y chromosome (XY), which are different.",
+            "expect": 2
+          },
+          {
+            "answer": "Females are XX whereas males are XY.",
+            "expect": 2
+          },
+          {
+            "answer": "Males have a Y chromosome.",
+            "expect": 1
+          },
+          {
+            "answer": "Females are XY and males are XX.",
+            "expect": 0
+          },
+          {
+            "answer": "Males are bigger.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sex-determination-q25",
@@ -699,7 +1059,67 @@
         "1 mark: four children is far too small a sample; chance variation is large",
         "1 mark: conclusion: the claim is not supported; data from a large number of births is needed (which shows close to 1 : 1)"
       ],
-      "explanation": "Predicted ratios are probabilities. In small families, outcomes such as 3 : 1 occur by chance quite often. Only large samples give results close to the expected 1 : 1."
+      "explanation": "Predicted ratios are probabilities. In small families, outcomes such as 3 : 1 occur by chance quite often. Only large samples give results close to the expected 1 : 1.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The expected ratio from XX × XY is 1 : 1 (probability 0.5 each)",
+            "hint": "Give the expected ratio of boys to girls.",
+            "any": [
+              [
+                "1 1|one to one|1 to 1|50%|50 %|50 percent|50 per cent|0.5|1 in 2|one in two|50 divided by 50|50 50|1 divided by 2|evens|equal chance|even chance|same chance|equal number*|equal proportion*|half boys|half girls|half the children|half of the children|half of the offspring|half the offspring|half the babies|half of the babies|equal|half",
+                "chance|probability|ratio|expected|expect|likely|each|boy*|girl*|sex"
+              ]
+            ]
+          },
+          {
+            "text": "Four children is far too small a sample; chance variation is large",
+            "hint": "Think about how much data the student has.",
+            "any": [
+              [
+                "small|four|4|few|not enough|too little|tiny|only",
+                "sample|family|families|children|number*|data|result*"
+              ],
+              [
+                "by chance|due to chance|just chance|down to chance|luck|lucky|coincidence|random variation|chance variation"
+              ]
+            ]
+          },
+          {
+            "text": "Conclusion: the claim is not supported; data from a large number of births is needed (which shows close to 1 : 1)",
+            "hint": "Give your judgement and say what data would be needed.",
+            "any": [
+              [
+                "large|larger|bigger|many|lots|whole|population|more",
+                "sample|data|families|births|children|number*|population|people"
+              ],
+              [
+                "not|isnt|doesnt|wrong|incorrect|unsupported|invalid|disagree|cannot|cant|no",
+                "prove*|support*|valid|true|right|correct|evidence|conclude|claim"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The expected ratio from XX × XY is 1 : 1, so the probability of each sex is 0.5. Four children is far too small a sample, so the result could easily be due to chance. The claim is not supported; data from a large number of births would be needed, and this shows close to 1 : 1.",
+        "tests": [
+          {
+            "answer": "The expected ratio from XX × XY is 1 : 1, so the probability of each sex is 0.5. Four children is far too small a sample, so the result could easily be due to chance. The claim is not supported; data from a large number of births would be needed, and this shows close to 1 : 1.",
+            "expect": 3
+          },
+          {
+            "answer": "The sample is too small.",
+            "expect": 1
+          },
+          {
+            "answer": "There is a 50% chance of a girl. One family is too small a sample.",
+            "expect": 2
+          },
+          {
+            "answer": "The student is right because there are more girls.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sex-determination-q26",
@@ -718,7 +1138,50 @@
         "1 mark: each person inherits one sex chromosome from each parent",
         "1 mark: the mother (XX) can only pass on an X, so everyone has at least one X"
       ],
-      "explanation": "One sex chromosome comes from the egg and one from the sperm. All eggs carry X, so the zygote always has at least one X: it can only be XX or XY."
+      "explanation": "One sex chromosome comes from the egg and one from the sperm. All eggs carry X, so the zygote always has at least one X: it can only be XX or XY.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Each person inherits one sex chromosome from each parent",
+            "hint": "Think about where a person's two sex chromosomes come from.",
+            "any": [
+              [
+                "one|1|single",
+                "each parent|both parents|from each|from the mother|from the father|from the egg|from the sperm|egg and one|sperm and one|each gamete|mother and one|father and one"
+              ]
+            ]
+          },
+          {
+            "text": "The mother (XX) can only pass on an X, so everyone has at least one X",
+            "hint": "Think about which sex chromosome the mother can pass on.",
+            "any": [
+              [
+                "mother*|egg*|female*|woman|women|ova|ovum|she",
+                "only|all|always|every|must|can only|cannot|cant|never|no",
+                "x|y"
+              ],
+              [
+                "at least one x|always have an x|always has an x|always an x|always one x"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Each person inherits one sex chromosome from each parent. The mother is XX so she can only pass on an X, so everyone has at least one X.",
+        "tests": [
+          {
+            "answer": "Each person inherits one sex chromosome from each parent. The mother is XX so she can only pass on an X, so everyone has at least one X.",
+            "expect": 2
+          },
+          {
+            "answer": "All eggs contain an X chromosome.",
+            "expect": 1
+          },
+          {
+            "answer": "Because Y chromosomes are too small.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sex-determination-q27",
@@ -732,7 +1195,216 @@
         "Level 2 (3 to 4 marks): a correct genetic cross with gametes and offspring, linked to the 1 : 1 ratio and the idea that large numbers make the actual result close to the prediction.",
         "Level 1 (1 to 2 marks): states the parents' or offspring sex chromosomes or the 50% chance, with limited explanation."
       ],
-      "explanation": "The key steps are parents (XX × XY), gametes (X, X and X, Y), offspring (2 XX : 2 XY) and the 1 : 1 conclusion. Mentioning that a large sample is needed for the real result to match the prediction lifts the answer."
+      "explanation": "The key steps are parents (XX × XY), gametes (X, X and X, Y), offspring (2 XX : 2 XY) and the 1 : 1 conclusion. Mentioning that a large sample is needed for the real result to match the prediction lifts the answer.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Mother is XX and father is XY",
+            "hint": "Give the sex chromosomes of each parent.",
+            "any": [
+              [
+                "mother|female|woman|women|she|parent*",
+                "xx|x x|two x|2 x|x and x|x and an x|x-x|x , x"
+              ],
+              [
+                "father|male|man|men|he|parent*",
+                "xy|x y|x and y|x and a y|x and one y|an x and a y|one x and one y|x-y|x , y"
+              ]
+            ]
+          },
+          {
+            "text": "Gametes are made by meiosis so each has one sex chromosome",
+            "hint": "Say how many sex chromosomes each gamete has.",
+            "any": [
+              [
+                "meiosis"
+              ],
+              [
+                "gamete*|sperm|egg*",
+                "one|single|only one",
+                "sex chromosome*|chromosome*"
+              ]
+            ]
+          },
+          {
+            "text": "All eggs carry X",
+            "hint": "Say which sex chromosome the eggs carry.",
+            "any": [
+              [
+                "egg*|ova|ovum|mother|she|woman|female",
+                "always|all|only|every|can only|must|both|each",
+                "x"
+              ]
+            ]
+          },
+          {
+            "text": "Half of sperm carry X and half carry Y",
+            "hint": "Say which sex chromosomes the sperm carry.",
+            "any": [
+              [
+                "sperm",
+                "half|50%|x or y|x or a y|either|equal"
+              ]
+            ]
+          },
+          {
+            "text": "Punnett square shows XX, XX, XY, XY",
+            "hint": "Give the offspring from the cross.",
+            "any": [
+              [
+                "xx",
+                "xy",
+                "offspring|children|child|babies|baby|girl*|boy*|half|50%|two|2|equal|1 1|each|ratio|could be|possible"
+              ],
+              {
+                "terms": [
+                  "xx",
+                  "xx",
+                  "xy",
+                  "xy"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "xx",
+                  "xy",
+                  "xx",
+                  "xy"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "XX is female and XY is male",
+            "hint": "Say which offspring are boys and which are girls.",
+            "any": [
+              {
+                "terms": [
+                  "xx",
+                  "female*|girl*|women|woman|daughter*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "xy",
+                  "male|males|boy*|men|man|son|sons"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "female*|girl*|women|woman|daughter*",
+                  "xx"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "male|males|boy*|men|man|son|sons",
+                  "xy"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "female*|women|woman|girl*",
+                  "xy",
+                  "male|males|men|man|boy*",
+                  "xx"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "male|males|men|man|boy*",
+                  "xx",
+                  "female*|women|woman|girl*",
+                  "xy"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Ratio 1 : 1 or probability 0.5",
+            "hint": "Give the ratio or probability.",
+            "any": [
+              [
+                "1 1|one to one|1 to 1|50%|50 %|50 percent|50 per cent|0.5|1 in 2|one in two|50 divided by 50|50 50|1 divided by 2|evens|equal chance|even chance|same chance|equal number*|equal proportion*|half boys|half girls|half the children|half of the children|half of the offspring|half the offspring|half the babies|half of the babies"
+              ]
+            ]
+          },
+          {
+            "text": "Each fertilisation is random / independent; in large numbers the actual ratio is close to the expected ratio",
+            "hint": "Say why a large population matches the prediction.",
+            "any": [
+              [
+                "large|big|many|lots|more",
+                "number*|population|sample|births",
+                "close|near|approximate*|roughly|similar|match*|equal|average*|even* out"
+              ],
+              [
+                "random*|independent*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The mother is XX and the father is XY. Gametes are made by meiosis, so each has one sex chromosome. All eggs carry X, while half of the sperm carry X and half carry Y. The Punnett square gives offspring XX, XX, XY and XY. XX is a girl and XY is a boy, so the ratio is 1 : 1 and the probability of each is 0.5. Each fertilisation is random, so in a large population the actual numbers are close to the expected 1 : 1 ratio.",
+        "tests": [
+          {
+            "answer": "The mother is XX and the father is XY. Gametes are made by meiosis, so each has one sex chromosome. All eggs carry X, while half of the sperm carry X and half carry Y. The Punnett square gives offspring XX, XX, XY and XY. XX is a girl and XY is a boy, so the ratio is 1 : 1 and the probability of each is 0.5. Each fertilisation is random, so in a large population the actual numbers are close to the expected 1 : 1 ratio.",
+            "expect": 4
+          },
+          {
+            "answer": "Mother XX and father XY. The children are XX, XX, XY, XY.",
+            "expect": 2
+          },
+          {
+            "answer": "Mother XX and father XY. Eggs are all X but sperm are X or Y. The children are XX, XX, XY, XY, so it is 1:1.",
+            "expect": 3
+          },
+          {
+            "answer": "There is a 50% chance of a boy.",
+            "expect": 1
+          },
+          {
+            "answer": "Boys and girls are equally important.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sex-determination-q28",
@@ -747,7 +1419,186 @@
         "Level 2 (3 to 4 marks): describes XX/XY and some gamete or fertilisation detail, with a ratio or probability, but with gaps in the sequence.",
         "Level 1 (1 to 2 marks): simple statements such as 'females are XX and males are XY' with little explanation."
       ],
-      "explanation": "Top answers move logically from body cells (23 pairs, XX or XY) to gametes (eggs X; sperm X or Y), to fertilisation (XX or XY), to the probability (0.5 each, 1 : 1), and point out that the sperm decides."
+      "explanation": "Top answers move logically from body cells (23 pairs, XX or XY) to gametes (eggs X; sperm X or Y), to fertilisation (XX or XY), to the probability (0.5 each, 1 : 1), and point out that the sperm decides.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Human body cells have 23 pairs of chromosomes (46)",
+            "hint": "Give the number of chromosomes in body cells.",
+            "any": [
+              [
+                "23 pairs|46|twenty three pairs|forty six|twenty-three pairs|forty-six"
+              ]
+            ]
+          },
+          {
+            "text": "22 pairs control characteristics only; one pair is the sex chromosomes",
+            "hint": "Say what the different pairs of chromosomes do.",
+            "any": [
+              [
+                "22|twenty two|twenty-two|one pair|1 pair|23rd|last pair",
+                "characteristic*|sex chromosome*|sex|determin*"
+              ]
+            ]
+          },
+          {
+            "text": "Females are XX and males are XY",
+            "hint": "Give the sex chromosomes of each sex.",
+            "any": [
+              [
+                "female*|girl*|women|woman|daughter*",
+                "xx|x x|two x|2 x|x and x|x and an x|x-x|x , x"
+              ],
+              [
+                "male|males|boy*|men|man|son|sons",
+                "xy|x y|x and y|x and a y|x and one y|an x and a y|one x and one y|x-y|x , y"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "female*|women|woman|girl*",
+                  "xy",
+                  "male|males|men|man|boy*",
+                  "xx"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "male|males|men|man|boy*",
+                  "xx",
+                  "female*|women|woman|girl*",
+                  "xy"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Gametes are made by meiosis and contain 23 chromosomes, one from each pair",
+            "hint": "Say how many chromosomes are in gametes.",
+            "any": [
+              [
+                "gamete*|sperm|egg*|meiosis",
+                "23|one of each pair|one from each pair|single set|half|one sex chromosome|haploid"
+              ]
+            ]
+          },
+          {
+            "text": "Eggs all contain X",
+            "hint": "Say which sex chromosome the eggs carry.",
+            "any": [
+              [
+                "egg*|ova|ovum|mother|she|woman|female",
+                "always|all|only|every|can only|must|both|each",
+                "x"
+              ]
+            ]
+          },
+          {
+            "text": "Sperm contain X or Y in equal numbers",
+            "hint": "Say which sex chromosomes the sperm carry.",
+            "any": [
+              [
+                "sperm",
+                "x or y|x or a y|either|half|50%|equal|y"
+              ]
+            ]
+          },
+          {
+            "text": "At fertilisation an X sperm gives XX (girl) and a Y sperm gives XY (boy), so sperm determines sex",
+            "hint": "Say what happens at fertilisation with each type of sperm.",
+            "any": [
+              [
+                "y",
+                "sperm",
+                "xy|boy*|male"
+              ],
+              [
+                "x",
+                "sperm",
+                "xx|girl*|female"
+              ],
+              [
+                "sperm|father",
+                "determin*|decid*|control*"
+              ]
+            ]
+          },
+          {
+            "text": "Ratio 1 : 1, probability 0.5 or 50%; each fertilisation is independent",
+            "hint": "Give the probability of each sex.",
+            "any": [
+              [
+                "1 1|one to one|1 to 1|50%|50 %|50 percent|50 per cent|0.5|1 in 2|one in two|50 divided by 50|50 50|1 divided by 2|evens|equal chance|even chance|same chance|equal number*|equal proportion*|half boys|half girls|half the children|half of the children|half of the offspring|half the offspring|half the babies|half of the babies"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              4,
+              8
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              8
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "requires": [
+              3,
+              8
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Human body cells have 23 pairs of chromosomes, which is 46 in total. 22 pairs carry genes for characteristics only and one pair is the sex chromosomes. Females are XX and males are XY. Gametes are made by meiosis, so they contain 23 chromosomes, one from each pair. All eggs contain an X chromosome, but half the sperm contain X and half contain Y. At fertilisation, if an X sperm fertilises the egg the baby is XX, a girl, but if a Y sperm fertilises the egg the baby is XY, a boy, so the sperm determines the sex. The ratio is 1 : 1, so the probability of each sex is 0.5, and each fertilisation is independent.",
+        "tests": [
+          {
+            "answer": "Human body cells have 23 pairs of chromosomes, which is 46 in total. 22 pairs carry genes for characteristics only and one pair is the sex chromosomes. Females are XX and males are XY. Gametes are made by meiosis, so they contain 23 chromosomes, one from each pair. All eggs contain an X chromosome, but half the sperm contain X and half contain Y. At fertilisation, if an X sperm fertilises the egg the baby is XX, a girl, but if a Y sperm fertilises the egg the baby is XY, a boy, so the sperm determines the sex. The ratio is 1 : 1, so the probability of each sex is 0.5, and each fertilisation is independent.",
+            "expect": 6
+          },
+          {
+            "answer": "Females are XX and males are XY. Eggs always carry X and sperm carry X or Y. There is a 50% chance of each sex.",
+            "expect": 4
+          },
+          {
+            "answer": "Females are XX and males are XY.",
+            "expect": 1
+          },
+          {
+            "answer": "The baby's sex depends on what the mother eats.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

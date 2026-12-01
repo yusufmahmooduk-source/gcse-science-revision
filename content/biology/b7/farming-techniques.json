@@ -547,7 +547,52 @@
         "1 mark: limit their movement (e.g. keep in small pens)",
         "1 mark: control the temperature of their surroundings (e.g. heated sheds)"
       ],
-      "explanation": "These are the two methods in the specification for reducing energy transfer to the environment."
+      "explanation": "These are the two methods in the specification for reducing energy transfer to the environment.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Limit their movement (e.g. keep in small pens)",
+            "hint": "Think about how much the animals can move.",
+            "any": [
+              [
+                "movement|move*|moving",
+                "limit*|restrict*|reduc*|less|prevent*|stop*|cannot|cant|not"
+              ],
+              [
+                "pen*|cage*|crate*|indoor*|inside|confin*"
+              ]
+            ]
+          },
+          {
+            "text": "Control the temperature of their surroundings (e.g. heated sheds)",
+            "hint": "Think about how warm the animals are kept.",
+            "any": [
+              [
+                "temperature|heat*|warm*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Limit their movement by keeping them in small pens, and control the temperature of their surroundings using heated sheds.",
+        "tests": [
+          {
+            "answer": "Limit their movement by keeping them in small pens, and control the temperature of their surroundings using heated sheds.",
+            "expect": 2
+          },
+          {
+            "answer": "Keep them in pens.",
+            "expect": 1
+          },
+          {
+            "answer": "Feed them more food.",
+            "expect": 0
+          },
+          {
+            "answer": "Keep them in heated sheds and stop them moving around.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-farming-techniques-q17",
@@ -564,7 +609,39 @@
       "markScheme": [
         "1 mark: to increase growth"
       ],
-      "explanation": "Protein provides amino acids for building new tissue, increasing growth."
+      "explanation": "Protein provides amino acids for building new tissue, increasing growth.",
+      "rubric": {
+        "points": [
+          {
+            "text": "To increase growth",
+            "hint": "Say what protein does for the animal's body.",
+            "any": [
+              [
+                "grow*|growth|muscle*|tissue*|bigger|mass|weight|fatten*|heavier"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "To increase their growth.",
+        "tests": [
+          {
+            "answer": "To increase their growth.",
+            "expect": 1
+          },
+          {
+            "answer": "So they build muscle faster",
+            "expect": 1
+          },
+          {
+            "answer": "To keep them healthy",
+            "expect": 0
+          },
+          {
+            "answer": "Protein gives them energy",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-farming-techniques-q18",
@@ -582,7 +659,57 @@
         "1 mark: animals move less, so less energy from respiration is used for movement",
         "1 mark: so more energy / biomass from food is used for growth"
       ],
-      "explanation": "Link the method to respiration and then to growth for both marks."
+      "explanation": "Link the method to respiration and then to growth for both marks.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Animals move less, so less energy from respiration is used for movement",
+            "hint": "Link reduced movement to the process that releases energy.",
+            "any": [
+              [
+                "less|reduc*|lower|not|fewer",
+                "energy|respir*|glucose",
+                "move*|movement|exercise|moving"
+              ],
+              [
+                "move*|movement|moving|exercise",
+                "less|reduc*|limit*|restrict*|cannot|cant|not|little",
+                "energy|respir*|glucose"
+              ]
+            ]
+          },
+          {
+            "text": "So more energy / biomass from food is used for growth",
+            "hint": "Say where the energy goes instead.",
+            "any": [
+              [
+                "more",
+                "energy|biomass|food|glucose",
+                "grow*|growth|muscle|meat|mass"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The animals move less, so less energy from respiration is used for movement. So more of the energy from their food is used for growth.",
+        "tests": [
+          {
+            "answer": "The animals move less, so less energy from respiration is used for movement. So more of the energy from their food is used for growth.",
+            "expect": 2
+          },
+          {
+            "answer": "They move less so they use less energy.",
+            "expect": 1
+          },
+          {
+            "answer": "They can't run away.",
+            "expect": 0
+          },
+          {
+            "answer": "Less energy is used for movement so more energy goes into growth.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-farming-techniques-q19",
@@ -601,7 +728,56 @@
         "1 mark: less energy is transferred to the surroundings / less energy is used to keep warm (less glucose respired)",
         "1 mark: so more energy / biomass from food is used for growth"
       ],
-      "explanation": "Warm surroundings reduce the animal's heat loss, so it needs to respire less glucose to keep its body temperature steady."
+      "explanation": "Warm surroundings reduce the animal's heat loss, so it needs to respire less glucose to keep its body temperature steady.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Less energy is transferred to the surroundings / less energy is used to keep warm (less glucose respired)",
+            "hint": "Say what happens to the energy the animal would lose as heat.",
+            "any": [
+              [
+                "less|reduc*|lower|not|fewer",
+                "energy|heat|glucose|respir*",
+                "surroundings|environment|lost|transfer*|keep* warm|keeping warm|body temperature|warm*"
+              ],
+              [
+                "less|reduc*",
+                "respir*"
+              ]
+            ]
+          },
+          {
+            "text": "So more energy / biomass from food is used for growth",
+            "hint": "Say where the energy goes instead.",
+            "any": [
+              [
+                "more",
+                "energy|biomass|food|glucose",
+                "grow*|growth|muscle|meat|mass"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In warm surroundings less energy is transferred from the animal to the surroundings, so less glucose is respired to keep warm. So more of the energy from food is used for growth.",
+        "tests": [
+          {
+            "answer": "In warm surroundings less energy is transferred from the animal to the surroundings, so less glucose is respired to keep warm. So more of the energy from food is used for growth.",
+            "expect": 2
+          },
+          {
+            "answer": "Less energy is used to keep warm.",
+            "expect": 1
+          },
+          {
+            "answer": "Animals like being warm.",
+            "expect": 0
+          },
+          {
+            "answer": "Less energy is lost to the surroundings so more energy is used for growth.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-farming-techniques-q20",
@@ -621,7 +797,75 @@
       "markScheme": [
         "1 mark each for any two: animals cannot move freely / kept in small spaces; animals cannot behave naturally; it is cruel / causes stress or suffering; poor animal welfare"
       ],
-      "explanation": "Ethical objections concern animal welfare and whether it is morally right to keep animals in these conditions."
+      "explanation": "Ethical objections concern animal welfare and whether it is morally right to keep animals in these conditions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Animals cannot move freely / kept in small spaces",
+            "hint": "Think about the animals' space.",
+            "any": [
+              [
+                "not|cannot|cant|unable|no|little|limited|restrict*|small|lack*",
+                "move*|movement|space|room|freely"
+              ],
+              [
+                "cramped|crowded|overcrowd*"
+              ]
+            ]
+          },
+          {
+            "text": "Animals cannot behave naturally",
+            "hint": "Think about the animals' normal behaviour.",
+            "any": [
+              [
+                "not|cannot|cant|unable|no|lack*",
+                "natural*|normal*"
+              ],
+              [
+                "unnatural*"
+              ]
+            ]
+          },
+          {
+            "text": "It is cruel / causes stress or suffering",
+            "hint": "Think about how the animals feel.",
+            "any": [
+              [
+                "cruel*|stress*|suffer*|pain|unhappy|distress*|inhumane|frustrat*"
+              ]
+            ]
+          },
+          {
+            "text": "Poor animal welfare",
+            "hint": "Think about the general wellbeing of the animals.",
+            "any": [
+              [
+                "welfare|rights"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "The animals cannot move freely, and they cannot behave naturally.",
+        "tests": [
+          {
+            "answer": "The animals cannot move freely, and they cannot behave naturally.",
+            "expect": 2
+          },
+          {
+            "answer": "It is cruel, and the animals live in cramped conditions",
+            "expect": 2
+          },
+          {
+            "answer": "It is expensive, it causes suffering",
+            "expect": 1
+          },
+          {
+            "answer": "It uses antibiotics, it costs money",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-farming-techniques-q21",
@@ -640,7 +884,67 @@
       "markScheme": [
         "1 mark each for any two: diseases spread easily in crowded conditions; heating sheds uses energy / is expensive; regular use of antibiotics may be needed; large amounts of waste can pollute water"
       ],
-      "explanation": "These are practical and environmental problems rather than moral ones, which is what the question asks for."
+      "explanation": "These are practical and environmental problems rather than moral ones, which is what the question asks for.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Diseases spread easily in crowded conditions",
+            "hint": "Think about infections.",
+            "any": [
+              [
+                "disease*|infection*|pathogen*|illness*|infect*"
+              ]
+            ]
+          },
+          {
+            "text": "Heating sheds uses energy / is expensive",
+            "hint": "Think about the cost of running the sheds.",
+            "any": [
+              [
+                "heat*|energy|electric*|expens*|cost*|fuel"
+              ]
+            ]
+          },
+          {
+            "text": "Regular use of antibiotics may be needed",
+            "hint": "Think about medicines.",
+            "any": [
+              [
+                "antibiotic*"
+              ]
+            ]
+          },
+          {
+            "text": "Large amounts of waste can pollute water",
+            "hint": "Think about what the animals produce.",
+            "any": [
+              [
+                "waste|pollut*|manure|slurry|faeces|feces"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Diseases spread easily in crowded conditions, and heating the sheds is expensive.",
+        "tests": [
+          {
+            "answer": "Diseases spread easily in crowded conditions, and heating the sheds is expensive.",
+            "expect": 2
+          },
+          {
+            "answer": "Antibiotics are needed, waste pollutes rivers",
+            "expect": 2
+          },
+          {
+            "answer": "It is cruel, waste pollutes rivers",
+            "expect": 1
+          },
+          {
+            "answer": "Animals are unhappy, it is cruel",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-farming-techniques-q22",
@@ -658,7 +962,43 @@
       "markScheme": [
         "1 mark: keeping (many) animals indoors with limited movement / controlled conditions to increase the efficiency of food production"
       ],
-      "explanation": "Intensive farming controls conditions so that as much food as possible goes into growth."
+      "explanation": "Intensive farming controls conditions so that as much food as possible goes into growth.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Keeping (many) animals indoors with limited movement / controlled conditions to increase efficiency",
+            "hint": "Describe the conditions the animals are kept in.",
+            "any": [
+              [
+                "indoor*|inside|pen*|cage*|shed*|crate*|confin*|small space*|crowded|control* condition*|controlled environment*|control* temperature|controlled temperature*"
+              ],
+              [
+                "movement|move*",
+                "limit*|restrict*|reduc*|cannot|cant|not|little"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Keeping many animals indoors with limited movement and a controlled temperature, to increase the efficiency of food production.",
+        "tests": [
+          {
+            "answer": "Keeping many animals indoors with limited movement and a controlled temperature, to increase the efficiency of food production.",
+            "expect": 1
+          },
+          {
+            "answer": "Keeping animals in small pens so they can't move much.",
+            "expect": 1
+          },
+          {
+            "answer": "Farming lots of animals.",
+            "expect": 0
+          },
+          {
+            "answer": "Working the animals very hard.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-farming-techniques-q23",
@@ -677,7 +1017,59 @@
         "1 mark: more of the energy / biomass in animal feed becomes meat or eggs (higher efficiency)",
         "1 mark: so more food is produced from the same resources / food is cheaper and more people can afford it"
       ],
-      "explanation": "Food security means having enough food for a population. Producing more food per kilogram of feed helps feed more people."
+      "explanation": "Food security means having enough food for a population. Producing more food per kilogram of feed helps feed more people.",
+      "rubric": {
+        "points": [
+          {
+            "text": "More of the energy / biomass in animal feed becomes meat or eggs (higher efficiency)",
+            "hint": "Say what happens to the energy in the animals' food.",
+            "any": [
+              [
+                "efficien*",
+                "more|higher|increas*|greater|improv*"
+              ],
+              [
+                "more",
+                "energy|biomass",
+                "meat|egg*|growth|grow*|food"
+              ]
+            ]
+          },
+          {
+            "text": "So more food is produced from the same resources / food is cheaper and more people can afford it",
+            "hint": "Say what this means for the people who need food.",
+            "any": [
+              [
+                "more",
+                "food|meat|egg*",
+                "same|less|cheap*|people|population|feed"
+              ],
+              [
+                "cheap*|afford*|lower price*|less expensive"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "More of the energy and biomass in the animal feed becomes meat or eggs, so production is more efficient. So more food is produced from the same resources, and food is cheaper so more people can afford it.",
+        "tests": [
+          {
+            "answer": "More of the energy and biomass in the animal feed becomes meat or eggs, so production is more efficient. So more food is produced from the same resources, and food is cheaper so more people can afford it.",
+            "expect": 2
+          },
+          {
+            "answer": "It is more efficient.",
+            "expect": 1
+          },
+          {
+            "answer": "Farms are bigger.",
+            "expect": 0
+          },
+          {
+            "answer": "More energy goes into meat, so meat is cheaper.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-farming-techniques-q24",
@@ -693,7 +1085,44 @@
       "markScheme": [
         "1 mark: respiration"
       ],
-      "explanation": "Respiration releases energy from glucose. Less movement means less energy needed, so less glucose is respired."
+      "explanation": "Respiration releases energy from glucose. Less movement means less energy needed, so less glucose is respired.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Respiration",
+            "hint": "Name the process that releases energy from glucose.",
+            "any": [
+              [
+                "respir*"
+              ]
+            ],
+            "reject": [
+              [
+                "photosynth*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Respiration",
+        "tests": [
+          {
+            "answer": "Respiration",
+            "expect": 1
+          },
+          {
+            "answer": "Aerobic respiration",
+            "expect": 1
+          },
+          {
+            "answer": "Digestion",
+            "expect": 0
+          },
+          {
+            "answer": "Photosynthesis",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-farming-techniques-q25",
@@ -713,7 +1142,53 @@
         "1 mark: protein provides amino acids to build new tissue / muscle",
         "1 mark: so growth increases and cattle reach selling mass more quickly"
       ],
-      "explanation": "High protein feed increases growth, so the animals reach the required mass in less time."
+      "explanation": "High protein feed increases growth, so the animals reach the required mass in less time.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Protein provides amino acids to build new tissue / muscle",
+            "hint": "Say what protein is broken down into and what it is used for.",
+            "any": [
+              [
+                "amino acid*"
+              ],
+              [
+                "build*|make*|new|form*|synthes*|grow*",
+                "muscle*|tissue*|cell*"
+              ]
+            ]
+          },
+          {
+            "text": "So growth increases and cattle reach selling mass more quickly",
+            "hint": "Say how this affects when the cattle can be sold.",
+            "any": [
+              [
+                "grow*|growth|mass|weight|bigger|heavier",
+                "faster|quick*|increas*|more|sooner|less time|reach*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Protein provides amino acids, which are used to build new muscle tissue. So growth increases and the cattle reach selling mass more quickly.",
+        "tests": [
+          {
+            "answer": "Protein provides amino acids, which are used to build new muscle tissue. So growth increases and the cattle reach selling mass more quickly.",
+            "expect": 2
+          },
+          {
+            "answer": "They grow faster.",
+            "expect": 1
+          },
+          {
+            "answer": "Because cows like protein.",
+            "expect": 0
+          },
+          {
+            "answer": "Protein gives amino acids to build muscle, so they reach selling weight sooner.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b7-farming-techniques-q26",
@@ -764,7 +1239,179 @@
         "Level 1 (1 to 2 marks): simple statements of advantages or disadvantages only.",
         "0 marks: no relevant content."
       ],
-      "explanation": "An evaluation must weigh both sides. The scientific explanation of the advantage (less energy transferred to the environment, so more for growth) is what lifts an answer into the top level."
+      "explanation": "An evaluation must weigh both sides. The scientific explanation of the advantage (less energy transferred to the environment, so more for growth) is what lifts an answer into the top level.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Limited movement means less energy used in respiration for movement",
+            "hint": "Explain the advantage of limiting movement using respiration.",
+            "any": [
+              [
+                "less|reduc*|lower|not|fewer",
+                "energy|respir*|glucose",
+                "move*|movement|exercise|moving"
+              ],
+              [
+                "move*|movement|moving|exercise",
+                "less|reduc*|limit*|restrict*|cannot|cant|not|little",
+                "energy|respir*|glucose"
+              ]
+            ]
+          },
+          {
+            "text": "Heated sheds mean less energy transferred to surroundings / used to keep warm",
+            "hint": "Explain the advantage of heated sheds.",
+            "any": [
+              [
+                "less|reduc*|lower|not|fewer",
+                "energy|heat|glucose|respir*",
+                "surroundings|environment|lost|transfer*|keep* warm|keeping warm|body temperature|warm*"
+              ],
+              [
+                "less|reduc*",
+                "respir*"
+              ]
+            ]
+          },
+          {
+            "text": "So more energy and biomass from food used for growth: higher efficiency",
+            "hint": "Say where the saved energy goes.",
+            "any": [
+              [
+                "more",
+                "energy|biomass|food|glucose",
+                "grow*|growth|muscle|meat|mass"
+              ],
+              [
+                "efficien*"
+              ]
+            ]
+          },
+          {
+            "text": "High protein food increases growth",
+            "hint": "Explain why protein is fed.",
+            "any": [
+              [
+                "protein",
+                "grow*|muscle*|amino|mass|faster"
+              ]
+            ]
+          },
+          {
+            "text": "Chickens reach selling mass faster; more meat per kilogram of feed",
+            "hint": "Give a practical advantage for the farmer.",
+            "any": [
+              [
+                "sell*|market|slaughter*|sooner|per kilogram|per kg|less feed|same feed|less food"
+              ]
+            ]
+          },
+          {
+            "text": "Cheaper meat; helps food security",
+            "hint": "Give an advantage for consumers.",
+            "any": [
+              [
+                "cheap*|afford*|food security|price|lower cost"
+              ]
+            ]
+          },
+          {
+            "text": "Ethical objections: cannot move freely or behave naturally, poor welfare, stress",
+            "hint": "Give an ethical disadvantage.",
+            "any": [
+              [
+                "ethic*|cruel*|welfare|natural*|stress*|suffer*|move freely|cramped|unhappy|inhumane"
+              ]
+            ]
+          },
+          {
+            "text": "Disease spreads quickly in crowded sheds",
+            "hint": "Give a health disadvantage.",
+            "any": [
+              [
+                "disease*|infect*|pathogen*|antibiotic*"
+              ]
+            ]
+          },
+          {
+            "text": "Heating uses energy and costs money",
+            "hint": "Give a cost disadvantage.",
+            "any": [
+              [
+                "heating|heat*|shed*",
+                "cost*|expens*|money|fossil fuel*|uses energy|use energy|uses a lot of energy|bills"
+              ]
+            ]
+          },
+          {
+            "text": "Justified conclusion",
+            "hint": "Finish with a judgement and a reason.",
+            "any": [
+              [
+                "overall|outweigh*|conclusion|conclude|on balance|i think|in my opinion|worth it|not worth"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              7,
+              10
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3,
+              7,
+              10
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Intensive farming limits the chickens' movement, so less energy from respiration is used for movement. The heated sheds mean less energy is transferred to the surroundings, so less glucose is respired to keep warm. This means more of the energy and biomass from food is used for growth, so it is more efficient. The high protein food also increases growth, so the chickens reach selling mass sooner, and meat is cheaper, which helps food security. However, there are ethical objections because the birds cannot move freely or behave naturally, so their welfare is poor. Disease also spreads quickly in the crowded sheds, and heating the sheds costs money. Overall, I think intensive farming is more efficient but at a cost to animal welfare, so it is only acceptable if welfare standards are improved.",
+        "tests": [
+          {
+            "answer": "Intensive farming limits the chickens' movement, so less energy from respiration is used for movement. The heated sheds mean less energy is transferred to the surroundings, so less glucose is respired to keep warm. This means more of the energy and biomass from food is used for growth, so it is more efficient. The high protein food also increases growth, so the chickens reach selling mass sooner, and meat is cheaper, which helps food security. However, there are ethical objections because the birds cannot move freely or behave naturally, so their welfare is poor. Disease also spreads quickly in the crowded sheds, and heating the sheds costs money. Overall, I think intensive farming is more efficient but at a cost to animal welfare, so it is only acceptable if welfare standards are improved.",
+            "expect": 6
+          },
+          {
+            "answer": "It is cheaper but it is cruel.",
+            "expect": 2
+          },
+          {
+            "answer": "The chickens move less so less energy is used for movement and more energy goes to growth. But it is cruel because they cannot behave naturally, and disease spreads easily.",
+            "expect": 4
+          },
+          {
+            "answer": "Chickens are tasty.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b7-farming-techniques-q27",
@@ -785,7 +1432,130 @@
         "Level 1 (1 to 2 marks): methods named with little or no explanation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Each method should be followed by its reason, linking back to more energy or biomass being available for growth."
+      "explanation": "Each method should be followed by its reason, linking back to more energy or biomass being available for growth.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Limit movement (pens, cages, indoors)",
+            "hint": "Name a method to do with movement.",
+            "any": [
+              [
+                "movement|move*|moving",
+                "limit*|restrict*|reduc*|less|cannot|cant|not|little"
+              ],
+              [
+                "pen*|cage*|crate*|indoor*|inside|confin*"
+              ]
+            ]
+          },
+          {
+            "text": "So less energy from respiration used for movement",
+            "hint": "Explain the method using respiration.",
+            "any": [
+              [
+                "less|reduc*|lower|not|fewer",
+                "energy|respir*|glucose",
+                "move*|movement|exercise|moving"
+              ],
+              [
+                "move*|movement|moving|exercise",
+                "less|reduc*|limit*|restrict*|cannot|cant|not|little",
+                "energy|respir*|glucose"
+              ]
+            ]
+          },
+          {
+            "text": "Control temperature of surroundings (heated sheds)",
+            "hint": "Name a method to do with temperature.",
+            "any": [
+              [
+                "temperature|heat*|warm*"
+              ]
+            ]
+          },
+          {
+            "text": "So less energy transferred to surroundings / used to keep warm",
+            "hint": "Explain the method using energy transfer.",
+            "any": [
+              [
+                "less|reduc*|lower|not|fewer",
+                "energy|heat|glucose|respir*",
+                "surroundings|environment|lost|transfer*|keep* warm|keeping warm|body temperature|warm*"
+              ],
+              [
+                "less|reduc*",
+                "respir*"
+              ]
+            ]
+          },
+          {
+            "text": "More of the energy and biomass from food used for growth",
+            "hint": "Say where the saved energy goes.",
+            "any": [
+              [
+                "more",
+                "energy|biomass|food|glucose",
+                "grow*|growth|muscle|meat|mass"
+              ]
+            ]
+          },
+          {
+            "text": "Feed high protein food to increase growth",
+            "hint": "Name a method to do with food.",
+            "any": [
+              [
+                "protein"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Farmers can limit the animals' movement by keeping them in pens, so less energy from respiration is used for movement. They can control the temperature of the surroundings using heated sheds, so less energy is transferred to the surroundings to keep warm. This means more of the energy and biomass from food is used for growth. They can also feed high protein food to increase growth.",
+        "tests": [
+          {
+            "answer": "Farmers can limit the animals' movement by keeping them in pens, so less energy from respiration is used for movement. They can control the temperature of the surroundings using heated sheds, so less energy is transferred to the surroundings to keep warm. This means more of the energy and biomass from food is used for growth. They can also feed high protein food to increase growth.",
+            "expect": 4
+          },
+          {
+            "answer": "Keep them in pens and heated sheds.",
+            "expect": 2
+          },
+          {
+            "answer": "Keep them in pens so less energy is used for movement, and in heated sheds so less energy is lost to the surroundings.",
+            "expect": 4
+          },
+          {
+            "answer": "Give them lots of space to roam.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

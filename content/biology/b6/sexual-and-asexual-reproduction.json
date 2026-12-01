@@ -388,7 +388,172 @@
       "markScheme": [
         "1 mark each, any two (must be comparative or clearly about both types): sexual needs two parents, asexual one; sexual involves fusion of gametes, asexual does not; sexual mixes genetic information, asexual does not; sexual gives varied offspring, asexual gives clones; sexual involves meiosis to make gametes, asexual uses only mitosis"
       ],
-      "explanation": "A difference must describe both types, for example 'sexual reproduction involves two parents but asexual involves one'."
+      "explanation": "A difference must describe both types, for example 'sexual reproduction involves two parents but asexual involves one'.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Sexual needs two parents, asexual one",
+            "hint": "Compare the number of parents.",
+            "any": [
+              {
+                "terms": [
+                  "sexual*",
+                  "two|2|both parents",
+                  "asexual*",
+                  "one|1|single"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "asexual*",
+                  "one|1|single",
+                  "sexual*",
+                  "two|2|both parents"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Sexual involves fusion of gametes, asexual does not",
+            "hint": "Compare whether gametes are involved.",
+            "any": [
+              {
+                "terms": [
+                  "sexual*",
+                  "fus*|fertilis*|fertiliz*|join*|gamete*|sperm|egg*",
+                  "asexual*",
+                  "no|not|without|doesnt|dont|none|isnt|never"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "asexual*",
+                  "no|not|without|doesnt|dont|none|isnt|never",
+                  "sexual*",
+                  "fus*|fertilis*|fertiliz*|join*|gamete*|sperm|egg*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "sexual*",
+                  "gamete*|sperm and egg|fus*|fertilis*",
+                  "asexual*",
+                  "no|not|without|doesnt|dont|none|isnt|never|only mitosis|just mitosis"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "asexual*",
+                  "no|not|without|doesnt|dont|none|isnt|never|only mitosis|just mitosis",
+                  "sexual*",
+                  "gamete*|sperm and egg|fus*|fertilis*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Sexual mixes genetic information, asexual does not",
+            "hint": "Compare what happens to the genetic information.",
+            "any": [
+              {
+                "terms": [
+                  "sexual*",
+                  "mix*|combin*",
+                  "asexual*",
+                  "no|not|without|doesnt|dont|none|isnt|never"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "asexual*",
+                  "no|not|without|doesnt|dont|none|isnt|never",
+                  "sexual*",
+                  "mix*|combin*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Sexual gives varied offspring, asexual gives clones",
+            "hint": "Compare the offspring.",
+            "any": [
+              {
+                "terms": [
+                  "sexual*",
+                  "vari*|different|unique|not identical|non identical",
+                  "asexual*",
+                  "identical|clone*|same|no variation|not varied|no vari*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "asexual*",
+                  "identical|clone*|same|no variation|not varied|no vari*",
+                  "sexual*",
+                  "vari*|different|unique|not identical|non identical"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Sexual involves meiosis to make gametes, asexual uses only mitosis",
+            "hint": "Compare the type of cell division.",
+            "any": [
+              {
+                "terms": [
+                  "sexual*",
+                  "meiosis",
+                  "asexual*",
+                  "mitosis"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "asexual*",
+                  "mitosis",
+                  "sexual*",
+                  "meiosis"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Sexual reproduction needs two parents but asexual reproduction needs only one. Sexual reproduction produces varied offspring, whereas asexual reproduction produces clones.",
+        "tests": [
+          {
+            "answer": "Sexual reproduction needs two parents but asexual reproduction needs only one. Sexual reproduction produces varied offspring, whereas asexual reproduction produces clones.",
+            "expect": 2
+          },
+          {
+            "answer": "Sexual involves meiosis but asexual only involves mitosis. Sexual involves fusion of gametes but asexual does not.",
+            "expect": 2
+          },
+          {
+            "answer": "Sexual needs two parents, asexual needs one.",
+            "expect": 1
+          },
+          {
+            "answer": "Sexual reproduction is slower. Asexual reproduction makes clones.",
+            "expect": 0
+          },
+          {
+            "answer": "Sexual reproduction needs one parent and asexual reproduction needs two.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sexual-and-asexual-reproduction-q11",
@@ -405,7 +570,40 @@
       "markScheme": [
         "1 mark: the fusion (joining) of a male gamete and a female gamete (or sperm and egg nuclei)"
       ],
-      "explanation": "Fertilisation is the joining of the male and female gametes, which restores the full set of chromosomes in the new cell."
+      "explanation": "Fertilisation is the joining of the male and female gametes, which restores the full set of chromosomes in the new cell.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The fusion (joining) of a male gamete and a female gamete (or sperm and egg nuclei)",
+            "hint": "Say what joins together at fertilisation.",
+            "any": [
+              [
+                "fus*|join*|combin*|unit*|meet*|merg*",
+                "gamete*|sperm|egg*|nucle*|sex cell*|pollen|ovum|ova"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The fusion of a male gamete and a female gamete.",
+        "tests": [
+          {
+            "answer": "The fusion of a male gamete and a female gamete.",
+            "expect": 1
+          },
+          {
+            "answer": "When a sperm joins with an egg.",
+            "expect": 1
+          },
+          {
+            "answer": "Making a baby.",
+            "expect": 0
+          },
+          {
+            "answer": "When a cell divides by meiosis.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sexual-and-asexual-reproduction-q12",
@@ -425,7 +623,57 @@
         "1 mark: only one parent / no fusion of gametes so no mixing of genetic information",
         "1 mark: new cells are produced by mitosis, which makes genetically identical copies"
       ],
-      "explanation": "There is only one source of genes and mitosis copies the DNA exactly, so all the offspring receive the same genetic information as the parent."
+      "explanation": "There is only one source of genes and mitosis copies the DNA exactly, so all the offspring receive the same genetic information as the parent.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Only one parent / no fusion of gametes so no mixing of genetic information",
+            "hint": "Think about where the offspring's genetic information comes from.",
+            "any": [
+              [
+                "one parent|single parent|only one|1 parent"
+              ],
+              [
+                "no|not|without|doesnt|dont|isnt",
+                "fus*|mix*|gamete*|fertilis*|another parent|second parent|other parent"
+              ]
+            ]
+          },
+          {
+            "text": "New cells are produced by mitosis, which makes genetically identical copies",
+            "hint": "Name the type of cell division involved.",
+            "any": [
+              [
+                "mitosis"
+              ]
+            ],
+            "reject": [
+              [
+                "by meiosis|meiosis is used|uses meiosis|through meiosis|meiosis makes"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "There is only one parent and no fusion of gametes, so there is no mixing of genetic information. The new cells are produced by mitosis, which makes genetically identical copies.",
+        "tests": [
+          {
+            "answer": "There is only one parent and no fusion of gametes, so there is no mixing of genetic information. The new cells are produced by mitosis, which makes genetically identical copies.",
+            "expect": 2
+          },
+          {
+            "answer": "They are made by mitosis.",
+            "expect": 1
+          },
+          {
+            "answer": "Because they are clones.",
+            "expect": 0
+          },
+          {
+            "answer": "Only one parent is involved and the cells divide by meiosis.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b6-sexual-and-asexual-reproduction-q13",
@@ -445,7 +693,58 @@
         "1 mark: genetic information from two parents is mixed (when gametes fuse)",
         "1 mark: each gamete is genetically different / it is random which gametes fuse"
       ],
-      "explanation": "Offspring inherit half their genes from each parent. Because meiosis makes gametes that are all different and fertilisation is random, each offspring has a new combination of alleles."
+      "explanation": "Offspring inherit half their genes from each parent. Because meiosis makes gametes that are all different and fertilisation is random, each offspring has a new combination of alleles.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Genetic information from two parents is mixed (when gametes fuse)",
+            "hint": "Think about where the offspring's genetic information comes from.",
+            "any": [
+              [
+                "two parents|both parents|each parent|2 parents",
+                "gene*|genetic*|allele*|dna|chromosome*|inherit*"
+              ],
+              [
+                "mix*|combin*",
+                "genetic*|gene*|allele*|dna|chromosome*"
+              ]
+            ]
+          },
+          {
+            "text": "Each gamete is genetically different / it is random which gametes fuse",
+            "hint": "Think about the gametes and which ones meet.",
+            "any": [
+              [
+                "gamete*|sperm|egg*|sex cell*",
+                "genetically|different|unique|vary|varied"
+              ],
+              [
+                "random*",
+                "fertilis*|fertiliz*|fus*|gamete*|sperm|egg*|join*|which"
+              ],
+              [
+                "meiosis",
+                "different|vari*|unique"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Genetic information from two parents is mixed when the gametes fuse. Each gamete is genetically different and it is random which gametes fuse.",
+        "tests": [
+          {
+            "answer": "Genetic information from two parents is mixed when the gametes fuse. Each gamete is genetically different and it is random which gametes fuse.",
+            "expect": 2
+          },
+          {
+            "answer": "The offspring get genes from both parents.",
+            "expect": 1
+          },
+          {
+            "answer": "Because they have two parents.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sexual-and-asexual-reproduction-q14",
@@ -464,7 +763,48 @@
         "1 mark: male gamete in pollen (pollen nucleus)",
         "1 mark: female gamete is the egg cell (in the ovary / ovule)"
       ],
-      "explanation": "In flowering plants the pollen grain carries the male gamete and the egg cell inside the ovule in the ovary is the female gamete."
+      "explanation": "In flowering plants the pollen grain carries the male gamete and the egg cell inside the ovule in the ovary is the female gamete.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Male gamete in pollen (pollen nucleus)",
+            "hint": "Think about what is transferred during pollination.",
+            "any": [
+              [
+                "pollen"
+              ]
+            ]
+          },
+          {
+            "text": "Female gamete is the egg cell (in the ovary / ovule)",
+            "hint": "Think about what is inside the ovule.",
+            "any": [
+              [
+                "egg*|ovule*|ovum|ova"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The male gamete is in the pollen and the female gamete is the egg cell.",
+        "tests": [
+          {
+            "answer": "The male gamete is in the pollen and the female gamete is the egg cell.",
+            "expect": 2
+          },
+          {
+            "answer": "Pollen and ovule",
+            "expect": 2
+          },
+          {
+            "answer": "Sperm and egg",
+            "expect": 1
+          },
+          {
+            "answer": "Stamen and stigma",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sexual-and-asexual-reproduction-q15",
@@ -485,7 +825,44 @@
         "1 mark: asexual reproduction (for example cuttings, runners or bulbs)",
         "1 mark: offspring are clones / genetically identical so they will have the same alleles for flower colour"
       ],
-      "explanation": "Asexual reproduction produces clones by mitosis, so the new plants carry exactly the same genes as the prize plant. Sexual reproduction would mix in genes from another parent."
+      "explanation": "Asexual reproduction produces clones by mitosis, so the new plants carry exactly the same genes as the prize plant. Sexual reproduction would mix in genes from another parent.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Asexual reproduction (for example cuttings, runners or bulbs)",
+            "hint": "Name the type of reproduction.",
+            "any": [
+              [
+                "asexual*|cutting*|runner*|bulb*|tissue culture|micropropagation|cloning"
+              ]
+            ]
+          },
+          {
+            "text": "Offspring are clones / genetically identical so they will have the same alleles for flower colour",
+            "hint": "Explain why this type gives the same flower colour.",
+            "any": [
+              [
+                "clone*|identical|same gene*|same allele*|same genetic*|exact copies|exact copy|same dna"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Asexual reproduction, for example by taking cuttings. The offspring are clones, genetically identical to the prize plant, so they will have the same alleles for flower colour.",
+        "tests": [
+          {
+            "answer": "Asexual reproduction, for example by taking cuttings. The offspring are clones, genetically identical to the prize plant, so they will have the same alleles for flower colour.",
+            "expect": 2
+          },
+          {
+            "answer": "Asexual reproduction.",
+            "expect": 1
+          },
+          {
+            "answer": "Sexual reproduction, because it gives variation.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sexual-and-asexual-reproduction-q16",
@@ -512,6 +889,109 @@
       "explanation": "Budding is asexual: one parent and mitosis only, so clones. Producing sperm and eggs is sexual: meiosis makes genetically different gametes, which fuse at fertilisation and mix genetic information.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 480 300\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><path d=\"M0 290H480\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M150 290C140 230 138 150 145 90L195 90C202 150 200 230 190 290Z\" fill=\"#86efac\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M150 92C130 60 110 40 95 30M160 90C155 60 150 35 148 15M180 90C185 60 190 35 192 15M190 92C210 60 230 40 245 30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M197 200C220 190 240 170 255 150L270 160C260 185 240 205 199 225\" fill=\"#86efac\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M256 150C258 130 262 118 268 108M262 154C275 140 285 132 296 128M268 160C285 158 296 160 306 166\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"200\" x2=\"70\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"64\" y=\"204\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">Parent</text><line x1=\"270\" y1=\"170\" x2=\"330\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"336\" y=\"204\" font-size=\"12\" fill=\"currentColor\">Bud</text><line x1=\"240\" y1=\"32\" x2=\"300\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"306\" y=\"44\" font-size=\"12\" fill=\"currentColor\">Tentacles</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Offspring from buds are genetically identical to the parent (clones) because only mitosis is involved",
+            "hint": "Describe the offspring from budding.",
+            "any": [
+              [
+                "bud*|asexual*",
+                "identical|clone*|same gene*|same genetic*|copy|copies"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "bud*|asexual*",
+                  "different|vari*",
+                  "sperm|egg*|sexual*",
+                  "identical|clone*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "sperm|egg*|sexual*",
+                  "identical|clone*",
+                  "bud*|asexual*",
+                  "different|vari*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Offspring from sperm and eggs are genetically varied / different from each other and the parents",
+            "hint": "Describe the offspring from sperm and eggs.",
+            "any": [
+              [
+                "sperm|egg*|sexual*|gamete*|fertilis*",
+                "vari*|different|unique|not identical"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "bud*|asexual*",
+                  "different|vari*",
+                  "sperm|egg*|sexual*",
+                  "identical|clone*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "sperm|egg*|sexual*",
+                  "identical|clone*",
+                  "bud*|asexual*",
+                  "different|vari*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Because gametes (made by meiosis) fuse, mixing genetic information from two parents",
+            "hint": "Explain why the sperm and egg method gives this result.",
+            "any": [
+              [
+                "mix*|combin*",
+                "genetic*|gene*|allele*|dna|chromosome*"
+              ],
+              [
+                "meiosis"
+              ],
+              [
+                "two parents|both parents|2 parents"
+              ],
+              [
+                "fus*|fertilis*|join*",
+                "gamete*|sperm|egg*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Offspring from buds are genetically identical to the parent, because only mitosis is involved. Offspring from sperm and eggs are genetically varied. This is because gametes made by meiosis fuse, mixing genetic information from two parents.",
+        "tests": [
+          {
+            "answer": "Offspring from buds are genetically identical to the parent, because only mitosis is involved. Offspring from sperm and eggs are genetically varied. This is because gametes made by meiosis fuse, mixing genetic information from two parents.",
+            "expect": 3
+          },
+          {
+            "answer": "The buds are clones. The sperm and egg offspring show variation.",
+            "expect": 2
+          },
+          {
+            "answer": "The bud offspring are smaller.",
+            "expect": 0
+          },
+          {
+            "answer": "The bud offspring are different but the sperm and egg offspring are identical.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -534,6 +1014,58 @@
       "explanation": "The variation of sexual reproduction comes from different gametes meeting. Identical twins come from a single fertilisation event, and after that all cell division is by mitosis, which copies genes exactly.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 480 260\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\"><rect x=\"20\" y=\"20\" width=\"100\" height=\"34\" rx=\"6\" fill=\"#c4b5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70\" y=\"42\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Sperm cell</text><rect x=\"20\" y=\"90\" width=\"100\" height=\"34\" rx=\"6\" fill=\"#c4b5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70\" y=\"112\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Egg cell</text><rect x=\"170\" y=\"55\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#c4b5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"235\" y=\"77\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Fertilised egg</text><rect x=\"170\" y=\"150\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#c4b5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"235\" y=\"172\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Ball of cells</text><rect x=\"345\" y=\"120\" width=\"115\" height=\"34\" rx=\"6\" fill=\"#c4b5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"402.5\" y=\"142\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Embryo 1</text><rect x=\"345\" y=\"190\" width=\"115\" height=\"34\" rx=\"6\" fill=\"#c4b5fd\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"402.5\" y=\"212\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Embryo 2</text><line x1=\"122\" y1=\"37\" x2=\"168\" y2=\"64\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M168 64L160.07 62.96L163.22 57.58Z\" fill=\"currentColor\"/><line x1=\"122\" y1=\"107\" x2=\"168\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M168 82L163.01 88.26L160.04 82.78Z\" fill=\"currentColor\"/><line x1=\"235\" y1=\"91\" x2=\"235\" y2=\"148\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M235 148L231.88 140.63L238.12 140.63Z\" fill=\"currentColor\"/><text x=\"245\" y=\"124\" font-size=\"12\" fill=\"currentColor\">Mitosis</text><line x1=\"302\" y1=\"160\" x2=\"343\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M343 140L337.74 146.03L335.01 140.43Z\" fill=\"currentColor\"/><line x1=\"302\" y1=\"176\" x2=\"343\" y2=\"202\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M343 202L335.11 200.68L338.45 195.42Z\" fill=\"currentColor\"/><text x=\"318\" y=\"248\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Ball of cells splits in two</text></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Both develop from the same fertilised egg (one sperm and one egg)",
+            "hint": "Think about how many fertilised eggs the twins come from.",
+            "any": [
+              [
+                "same|one|single|1",
+                "fertilised egg|fertilized egg|zygote|egg|embryo|sperm|fertilisation|fertilization"
+              ]
+            ],
+            "reject": [
+              [
+                "two eggs|two different eggs|two sperm|different sperm|different eggs|2 eggs"
+              ]
+            ]
+          },
+          {
+            "text": "The embryo cells divide by mitosis, which produces genetically identical cells",
+            "hint": "Name the type of cell division after fertilisation.",
+            "any": [
+              [
+                "mitosis"
+              ]
+            ],
+            "reject": [
+              [
+                "by meiosis|through meiosis|meiosis makes|meiosis produces"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Both twins develop from the same fertilised egg, made from one sperm and one egg. The embryo cells then divide by mitosis, which produces genetically identical cells.",
+        "tests": [
+          {
+            "answer": "Both twins develop from the same fertilised egg, made from one sperm and one egg. The embryo cells then divide by mitosis, which produces genetically identical cells.",
+            "expect": 2
+          },
+          {
+            "answer": "They come from the same zygote.",
+            "expect": 1
+          },
+          {
+            "answer": "They come from two eggs fertilised by two sperm.",
+            "expect": 0
+          },
+          {
+            "answer": "They have the same parents.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -552,7 +1084,59 @@
         "1 mark: meiosis produces gametes",
         "1 mark: gametes have half the number of chromosomes / are genetically different"
       ],
-      "explanation": "Meiosis happens in the reproductive organs. It halves the chromosome number so that fertilisation restores the full number, and makes gametes that are genetically different."
+      "explanation": "Meiosis happens in the reproductive organs. It halves the chromosome number so that fertilisation restores the full number, and makes gametes that are genetically different.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Meiosis produces gametes",
+            "hint": "Say what meiosis makes.",
+            "any": [
+              [
+                "gamete*|sperm|egg*|sex cell*|pollen",
+                "produc*|make*|making|form*|creat*|made"
+              ]
+            ]
+          },
+          {
+            "text": "Gametes have half the number of chromosomes / are genetically different",
+            "hint": "Describe the gametes that are made.",
+            "any": [
+              [
+                "half|halve*|halving|one set|single set|23|haploid|one of each pair|one from each pair",
+                "chromosome*|number|genetic*|set"
+              ],
+              [
+                "single set|one set|haploid"
+              ],
+              [
+                "genetically|genetic",
+                "different|unique|vary|varied"
+              ]
+            ],
+            "reject": [
+              [
+                "gamete*|cells",
+                "genetically identical|clones"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Meiosis produces gametes. The gametes have half the number of chromosomes and are genetically different.",
+        "tests": [
+          {
+            "answer": "Meiosis produces gametes. The gametes have half the number of chromosomes and are genetically different.",
+            "expect": 2
+          },
+          {
+            "answer": "It makes sperm and eggs.",
+            "expect": 1
+          },
+          {
+            "answer": "It helps the baby grow.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sexual-and-asexual-reproduction-q19",
@@ -707,7 +1291,134 @@
         "Level 1 (1 to 2 marks): simple statements, for example that a sperm joins an egg, with little detail or sequence.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A complete answer follows the sequence: meiosis in testes and ovaries makes sperm and eggs with half the chromosome number, the gametes fuse at fertilisation mixing genetic information from both parents, and the fertilised egg then grows by mitosis."
+      "explanation": "A complete answer follows the sequence: meiosis in testes and ovaries makes sperm and eggs with half the chromosome number, the gametes fuse at fertilisation mixing genetic information from both parents, and the fertilised egg then grows by mitosis.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Two parents; reproductive organs (testes and ovaries) make gametes",
+            "hint": "Start with the parents and where gametes are made.",
+            "any": [
+              [
+                "testes|testis|testicle*|ovary|ovaries|reproductive organ*|sex organ*"
+              ],
+              [
+                "two parents|2 parents|male and female parent*|mother and father|a male and a female"
+              ]
+            ]
+          },
+          {
+            "text": "Gametes (sperm and egg) are made by meiosis",
+            "hint": "Name the cell division that makes the gametes.",
+            "any": [
+              [
+                "meiosis",
+                "gamete*|sperm|egg*|sex cell*|make*|produc*|made"
+              ]
+            ]
+          },
+          {
+            "text": "Gametes have half the chromosome number / one set of chromosomes",
+            "hint": "Describe the chromosomes in the gametes.",
+            "any": [
+              [
+                "half|halve*|halving|one set|single set|23|haploid|one of each pair|one from each pair",
+                "chromosome*|set|number|gamete*|sperm|egg*"
+              ]
+            ]
+          },
+          {
+            "text": "Fertilisation is fusion of sperm and egg",
+            "hint": "Say what happens at fertilisation.",
+            "any": [
+              [
+                "fus*|join*|combin*|unit*|meet*|merg*|fertilis*|fertiliz*",
+                "sperm|egg*|gamete*|nucle*"
+              ]
+            ]
+          },
+          {
+            "text": "Genetic information from both parents is mixed; the full chromosome number is restored",
+            "hint": "Say what fertilisation does to the genetic information.",
+            "any": [
+              [
+                "mix*|combin*",
+                "genetic*|gene*|allele*|dna|chromosome*"
+              ],
+              [
+                "full|restor*|46|normal number|complete set|diploid|23 pairs|two sets"
+              ]
+            ]
+          },
+          {
+            "text": "The fertilised egg divides by mitosis to form an embryo",
+            "hint": "Say how the fertilised egg develops.",
+            "any": [
+              [
+                "mitosis"
+              ],
+              [
+                "embryo",
+                "divid*|grow*|develop*|form*"
+              ]
+            ]
+          },
+          {
+            "text": "Offspring are genetically different from the parents",
+            "hint": "Describe the genetic make-up of the offspring.",
+            "any": [
+              [
+                "offspring|baby|child|individual",
+                "genetically|vari*|unique|different from"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "requires": [
+              2,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "There are two parents, a male and a female. Their reproductive organs, the testes and ovaries, make gametes by meiosis: sperm in the testes and eggs in the ovaries. Each gamete has half the chromosome number, one set of chromosomes. At fertilisation a sperm fuses with an egg, so genetic information from both parents is mixed and the full chromosome number is restored. The fertilised egg then divides by mitosis to form an embryo. The offspring is genetically different from both parents.",
+        "tests": [
+          {
+            "answer": "There are two parents, a male and a female. Their reproductive organs, the testes and ovaries, make gametes by meiosis: sperm in the testes and eggs in the ovaries. Each gamete has half the chromosome number, one set of chromosomes. At fertilisation a sperm fuses with an egg, so genetic information from both parents is mixed and the full chromosome number is restored. The fertilised egg then divides by mitosis to form an embryo. The offspring is genetically different from both parents.",
+            "expect": 4
+          },
+          {
+            "answer": "Meiosis makes sperm and eggs with half the chromosomes. The sperm joins with the egg.",
+            "expect": 3
+          },
+          {
+            "answer": "The sperm joins with the egg.",
+            "expect": 1
+          },
+          {
+            "answer": "The parents look after the baby.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sexual-and-asexual-reproduction-q26",
@@ -723,7 +1434,253 @@
         "Level 1 (1 to 2 marks): simple separate statements about one or both types with little comparison.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The best answers compare point by point, for example 'sexual reproduction uses meiosis to make gametes, whereas asexual reproduction involves only mitosis', and link the cell division to whether the offspring vary."
+      "explanation": "The best answers compare point by point, for example 'sexual reproduction uses meiosis to make gametes, whereas asexual reproduction involves only mitosis', and link the cell division to whether the offspring vary.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Parents: sexual involves two parents, asexual one",
+            "hint": "Compare the number of parents.",
+            "any": [
+              {
+                "terms": [
+                  "sexual*",
+                  "two|2|both parents",
+                  "asexual*",
+                  "one|1|single"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "asexual*",
+                  "one|1|single",
+                  "sexual*",
+                  "two|2|both parents"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Gametes: sexual involves male and female gametes that fuse (fertilisation), asexual has no gametes",
+            "hint": "Compare whether gametes are involved.",
+            "any": [
+              {
+                "terms": [
+                  "sexual*",
+                  "fus*|fertilis*|fertiliz*|join*|gamete*|sperm|egg*",
+                  "asexual*",
+                  "no|not|without|doesnt|dont|none|isnt|never"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "asexual*",
+                  "no|not|without|doesnt|dont|none|isnt|never",
+                  "sexual*",
+                  "fus*|fertilis*|fertiliz*|join*|gamete*|sperm|egg*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "sexual*",
+                  "gamete*|sperm and egg|fus*|fertilis*",
+                  "asexual*",
+                  "no|not|without|doesnt|dont|none|isnt|never|only mitosis|just mitosis"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "asexual*",
+                  "no|not|without|doesnt|dont|none|isnt|never|only mitosis|just mitosis",
+                  "sexual*",
+                  "gamete*|sperm and egg|fus*|fertilis*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Cell division: gametes made by meiosis, asexual involves only mitosis",
+            "hint": "Compare the type of cell division.",
+            "any": [
+              {
+                "terms": [
+                  "sexual*",
+                  "meiosis",
+                  "asexual*",
+                  "mitosis"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "asexual*",
+                  "mitosis",
+                  "sexual*",
+                  "meiosis"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Sexual mixes genetic information from two parents, asexual has no mixing",
+            "hint": "Compare what happens to the genetic information.",
+            "any": [
+              {
+                "terms": [
+                  "sexual*",
+                  "mix*|combin*",
+                  "asexual*",
+                  "no|not|without|doesnt|dont|none|isnt|never"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "asexual*",
+                  "no|not|without|doesnt|dont|none|isnt|never",
+                  "sexual*",
+                  "mix*|combin*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Sexual offspring genetically varied, asexual offspring genetically identical clones",
+            "hint": "Compare the genetic make-up of the offspring.",
+            "any": [
+              {
+                "terms": [
+                  "sexual*",
+                  "vari*|different|unique|not identical|non identical",
+                  "asexual*",
+                  "identical|clone*|same|no variation|not varied|no vari*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "asexual*",
+                  "identical|clone*|same|no variation|not varied|no vari*",
+                  "sexual*",
+                  "vari*|different|unique|not identical|non identical"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Example of sexual reproduction (e.g. humans, flowering plants)",
+            "hint": "Give an example of an organism that reproduces sexually.",
+            "any": [
+              {
+                "terms": [
+                  "sexual*",
+                  "human*|animal*|mammal*|flowering plant*|people|dog*|cat*|cow*|bird*|fish|pea*|frog*|horse*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "human*|animal*|mammal*|flowering plant*|people|dog*|cat*|cow*|bird*|fish|pea*|frog*|horse*",
+                  "sexual*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Example of asexual reproduction (e.g. bacteria by binary fission, strawberry runners, daffodil bulbs, yeast budding)",
+            "hint": "Give an example of an organism that reproduces asexually.",
+            "any": [
+              [
+                "bacteri*|binary fission|strawberr*|runner*|daffodil*|bulb*|yeast*|budding|potato*|tuber*|hydra|cutting*|spider plant*|aphid*"
+              ]
+            ]
+          },
+          {
+            "text": "Any differences in clones are environmental",
+            "hint": "Say what could cause differences between clones.",
+            "any": [
+              [
+                "clone*|identical",
+                "environment*"
+              ]
+            ]
+          },
+          {
+            "text": "Correct statements about one or both types (level 1)",
+            "hint": "Give at least one correct fact about either type of reproduction.",
+            "any": [
+              [
+                "sexual*",
+                "two parents|gamete*|meiosis|vari*|fus*|mix*|sperm|egg*"
+              ],
+              [
+                "asexual*",
+                "one parent|mitosis|clone*|identical|single parent"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              6,
+              7
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 5,
+            "mark": 4
+          },
+          {
+            "points": 4,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Sexual reproduction involves two parents, whereas asexual reproduction involves only one parent. Sexual reproduction involves the fusion of male and female gametes at fertilisation, but asexual reproduction has no gametes. In sexual reproduction the gametes are made by meiosis, whereas asexual reproduction involves only mitosis. Sexual reproduction mixes genetic information from two parents, but asexual reproduction has no mixing. So sexual reproduction gives genetically varied offspring, whereas asexual reproduction gives genetically identical clones, and any differences between clones are due to the environment. For example, humans and flowering plants reproduce sexually, while bacteria reproduce asexually by binary fission and strawberries by runners.",
+        "tests": [
+          {
+            "answer": "Sexual reproduction involves two parents, whereas asexual reproduction involves only one parent. Sexual reproduction involves the fusion of male and female gametes at fertilisation, but asexual reproduction has no gametes. In sexual reproduction the gametes are made by meiosis, whereas asexual reproduction involves only mitosis. Sexual reproduction mixes genetic information from two parents, but asexual reproduction has no mixing. So sexual reproduction gives genetically varied offspring, whereas asexual reproduction gives genetically identical clones, and any differences between clones are due to the environment. For example, humans and flowering plants reproduce sexually, while bacteria reproduce asexually by binary fission and strawberries by runners.",
+            "expect": 6
+          },
+          {
+            "answer": "Sexual reproduction has two parents but asexual has one. Sexual uses meiosis but asexual uses mitosis. Sexual gives variation but asexual gives clones.",
+            "expect": 3
+          },
+          {
+            "answer": "Sexual reproduction uses sperm and eggs. Asexual makes clones.",
+            "expect": 1
+          },
+          {
+            "answer": "Reproduction makes new organisms.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sexual-and-asexual-reproduction-q27",
@@ -757,7 +1714,40 @@
       "markScheme": [
         "1 mark: meiosis"
       ],
-      "explanation": "Gametes are made by meiosis in the reproductive organs. Mitosis is used for growth, repair and asexual reproduction."
+      "explanation": "Gametes are made by meiosis in the reproductive organs. Mitosis is used for growth, repair and asexual reproduction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Meiosis",
+            "hint": "Name the type of cell division that halves the chromosome number.",
+            "any": [
+              [
+                "meiosis"
+              ]
+            ],
+            "reject": [
+              [
+                "mitosis"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Meiosis",
+        "tests": [
+          {
+            "answer": "Meiosis",
+            "expect": 1
+          },
+          {
+            "answer": "Mitosis",
+            "expect": 0
+          },
+          {
+            "answer": "Fertilisation",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-sexual-and-asexual-reproduction-q29",

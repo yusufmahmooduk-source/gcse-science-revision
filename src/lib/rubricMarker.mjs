@@ -48,8 +48,13 @@ function sentences(text) {
   return String(text)
     .replace(/\b([a-zA-Z])\.([a-zA-Z])\.?(?![a-zA-Z])/g, "$1$2")
     .split(/(?<=[.!?;\n])\s+|\n+/)
-    .map((s) => normalise(s).replace(/[.!?;]+$/g, "").trim())
-    .filter(Boolean);
+    .map((raw) => {
+      const n = normalise(raw).replace(/[.!?;]+$/g, "").trim();
+      const out = new String(n); // normalised text, with the original kept for case-sensitive terms
+      out.raw = raw.replace(/[.!?;]+\s*$/g, "");
+      return out;
+    })
+    .filter((x) => x.length);
 }
 
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -102,8 +107,19 @@ function termHits(term, s, allowNegated) {
   return hits;
 }
 
-function patternInSentence(pattern, s) {
-  const terms = Array.isArray(pattern) ? pattern : pattern.terms;
+/** "=Tt" style term: exact, case-sensitive match against what the student typed. */
+function exactHit(term, raw) {
+  return term
+    .slice(1)
+    .split("|")
+    .some((a) => new RegExp(`(?:^|[^A-Za-z0-9])${esc(a.trim())}(?![A-Za-z0-9])`).test(raw ?? ""));
+}
+
+function patternInSentence(pattern, sentence) {
+  const s = String(sentence);
+  const all = Array.isArray(pattern) ? pattern : pattern.terms;
+  if (!all.filter((t) => t.startsWith("=")).every((t) => exactHit(t, sentence.raw))) return false;
+  const terms = all.filter((t) => !t.startsWith("="));
   const ordered = !Array.isArray(pattern) && pattern.ordered;
   const allowNegated = terms.some(isNegationTerm);
   let last = -1;
@@ -120,7 +136,7 @@ function patternInSentence(pattern, s) {
 }
 
 function findPattern(patterns, sents) {
-  for (const p of patterns ?? []) for (const s of sents) if (patternInSentence(p, s)) return { pattern: p, sentence: s };
+  for (const p of patterns ?? []) for (const s of sents) if (patternInSentence(p, s)) return { pattern: p, sentence: String(s) };
   return null;
 }
 

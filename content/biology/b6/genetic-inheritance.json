@@ -501,7 +501,90 @@
         "1 mark: homozygous: two alleles the same (for example BB or bb)",
         "1 mark: heterozygous: two alleles different (for example Bb)"
       ],
-      "explanation": "The prefixes help: homo means same, hetero means different."
+      "explanation": "The prefixes help: homo means same, hetero means different.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Homozygous: two alleles the same (e.g. BB or bb)",
+            "hint": "Say what is true of the two alleles in a homozygous individual.",
+            "any": [
+              {
+                "terms": [
+                  "homozygous",
+                  "same|identical|alike|matching|similar|both the same|the same|both dominant|both recessive"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "homozygous",
+                  "bb|two dominant|two recessive|both dominant|both recessive"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "homozygous means different|homozygous is different|homozygous has different|homozygous different|homozygous means two different|homozygous is two different|homozygous has two different|homozygous means one dominant"
+              ]
+            ]
+          },
+          {
+            "text": "Heterozygous: two alleles different (e.g. Bb)",
+            "hint": "Say what is true of the two alleles in a heterozygous individual.",
+            "any": [
+              {
+                "terms": [
+                  "heterozygous",
+                  "different|differ*|one dominant and one recessive|one of each|not the same|mixed|one dominant|one recessive"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "heterozygous",
+                  "bb"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "heterozygous",
+                  "one",
+                  "dominant|recessive",
+                  "one|other",
+                  "recessive|dominant"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "heterozygous means the same|heterozygous is the same|heterozygous has the same|heterozygous same|heterozygous means two identical|heterozygous is two identical|heterozygous has two identical|heterozygous means identical"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Homozygous means the two alleles are the same, for example BB or bb. Heterozygous means the two alleles are different, for example Bb.",
+        "tests": [
+          {
+            "answer": "Homozygous means the two alleles are the same, for example BB or bb. Heterozygous means the two alleles are different, for example Bb.",
+            "expect": 2
+          },
+          {
+            "answer": "Homozygous has two identical alleles.",
+            "expect": 1
+          },
+          {
+            "answer": "Homozygous means different alleles and heterozygous means the same alleles.",
+            "expect": 0
+          },
+          {
+            "answer": "They are types of genes.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-genetic-inheritance-q13",
@@ -518,7 +601,62 @@
         "1 mark: genotype: the alleles present (combination of alleles)",
         "1 mark: phenotype: the characteristic that is expressed / physical appearance"
       ],
-      "explanation": "Genotype is written as letters (for example Bb); phenotype is described in words (for example black fur)."
+      "explanation": "Genotype is written as letters (for example Bb); phenotype is described in words (for example black fur).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Genotype: the alleles present (combination of alleles)",
+            "hint": "Say what genotype describes.",
+            "any": [
+              {
+                "terms": [
+                  "genotype",
+                  "allele*|genes|genetic make up|genetic makeup|letters|combination"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "genotype is the characteristic|genotype is what it looks like|genotype is the appearance|genotype is the physical"
+              ]
+            ]
+          },
+          {
+            "text": "Phenotype: the characteristic that is expressed / physical appearance",
+            "hint": "Say what phenotype describes.",
+            "any": [
+              {
+                "terms": [
+                  "phenotype",
+                  "characteristic*|express*|appearance|look*|physical|observ*|visible|trait*|feature*|seen"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "phenotype is the allele*|phenotype is the gene*|phenotype is the combination of allele*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Genotype is the combination of alleles an organism has. Phenotype is the characteristic that is expressed, such as its physical appearance.",
+        "tests": [
+          {
+            "answer": "Genotype is the combination of alleles an organism has. Phenotype is the characteristic that is expressed, such as its physical appearance.",
+            "expect": 2
+          },
+          {
+            "answer": "Phenotype is what it looks like.",
+            "expect": 1
+          },
+          {
+            "answer": "Genotype is the characteristic shown and phenotype is the alleles.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-genetic-inheritance-q14",
@@ -537,7 +675,62 @@
         "1 mark: tt",
         "1 mark: short is the recessive phenotype, which is only expressed if two recessive alleles are present (no dominant allele)"
       ],
-      "explanation": "A tall plant could be TT or Tt, but a short plant must be tt."
+      "explanation": "A tall plant could be TT or Tt, but a short plant must be tt.",
+      "rubric": {
+        "points": [
+          {
+            "text": "tt",
+            "hint": "Write the genotype using the letters given.",
+            "any": [
+              [
+                "tt|homozygous recessive|two recessive|two short|two little t|two lower case|both recessive"
+              ]
+            ],
+            "reject": [
+              [
+                "heterozygous|tt or tt"
+              ]
+            ]
+          },
+          {
+            "text": "Short is the recessive phenotype, only expressed if two recessive alleles are present (no dominant allele)",
+            "hint": "Explain why only one genotype gives this phenotype.",
+            "any": [
+              [
+                "two|both|2",
+                "recessive|short allele*|lower case"
+              ],
+              [
+                "no|not|without|doesnt|does not|lack*|absent|isnt",
+                "dominant|tall allele|big t|capital"
+              ],
+              [
+                "recessive",
+                "only|must|needs|both|expressed|show*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Its genotype is tt. Short is the recessive phenotype, which is only expressed if two recessive alleles are present, so there is no dominant allele.",
+        "tests": [
+          {
+            "answer": "Its genotype is tt. Short is the recessive phenotype, which is only expressed if two recessive alleles are present, so there is no dominant allele.",
+            "expect": 2
+          },
+          {
+            "answer": "tt",
+            "expect": 1
+          },
+          {
+            "answer": "It is heterozygous Tt.",
+            "expect": 0
+          },
+          {
+            "answer": "It is short.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-genetic-inheritance-q15",
@@ -555,7 +748,52 @@
         "1 mark: most characteristics are the result of multiple genes interacting",
         "1 mark: so they cannot be predicted by a single gene cross / height is also affected by the environment (for example diet)"
       ],
-      "explanation": "Single gene characteristics such as red-green colour blindness are the exception, not the rule."
+      "explanation": "Single gene characteristics such as red-green colour blindness are the exception, not the rule.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Most characteristics are the result of multiple genes interacting",
+            "hint": "Say how many genes usually control a characteristic.",
+            "any": [
+              [
+                "multiple|many|several|lots of|more than one|a number of|different|range of|group of",
+                "genes|alleles"
+              ],
+              [
+                "polygenic"
+              ]
+            ]
+          },
+          {
+            "text": "So they cannot be predicted by a single gene cross / height is also affected by the environment (e.g. diet)",
+            "hint": "Think about another factor that affects height.",
+            "any": [
+              [
+                "environment*|diet|food|nutrition|exercise|lifestyle|health|illness"
+              ],
+              [
+                "cannot|cant|not|unable",
+                "predict*|punnett|cross|single gene"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Most characteristics, such as height, are the result of multiple genes interacting. Height is also affected by the environment, for example diet, so it cannot be predicted from a single gene.",
+        "tests": [
+          {
+            "answer": "Most characteristics, such as height, are the result of multiple genes interacting. Height is also affected by the environment, for example diet, so it cannot be predicted from a single gene.",
+            "expect": 2
+          },
+          {
+            "answer": "Height is controlled by many genes.",
+            "expect": 1
+          },
+          {
+            "answer": "Height is controlled by one dominant gene.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-genetic-inheritance-q16",
@@ -578,7 +816,71 @@
         "1 mark: neither parent has the condition but they passed the allele to their child",
         "1 mark: so both parents must carry the allele without expressing it, which is only possible if it is recessive (parents heterozygous)"
       ],
-      "explanation": "If the allele were dominant, any parent carrying it would be affected. Unaffected parents with an affected child must both be heterozygous carriers of a recessive allele."
+      "explanation": "If the allele were dominant, any parent carrying it would be affected. Unaffected parents with an affected child must both be heterozygous carriers of a recessive allele.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Neither parent has the condition but they passed the allele to their child",
+            "hint": "Compare the parents with person 4.",
+            "any": [
+              [
+                "neither",
+                "parent*|1|2|of them",
+                "condition|disorder|affected|have it|disease"
+              ],
+              [
+                "both|parent*|1 and 2|person 1|person 2",
+                "not|dont|do not|unaffected|without|healthy|normal|nt",
+                "condition|disorder|affected|have it|disease"
+              ],
+              [
+                "parent*|1 and 2",
+                "pass*|gave|give|inherit*",
+                "allele*|gene*|child|4|condition"
+              ]
+            ]
+          },
+          {
+            "text": "So both parents must carry the allele without expressing it, which is only possible if it is recessive (parents heterozygous)",
+            "hint": "Explain what the parents' genotypes must be.",
+            "any": [
+              [
+                "carrier*|heterozygous"
+              ],
+              [
+                "carry|carries|carried|have",
+                "allele*|gene*|recessive",
+                "not|without|but|hidden|masked|dominant"
+              ],
+              [
+                "recessive",
+                "hidden|masked|not show*|not expressed|not express|dominant allele|both",
+                "parent*|1 and 2|each|both|carr*|heterozygous"
+              ]
+            ],
+            "reject": [
+              [
+                "parents are homozygous|parents are both homozygous|the condition is dominant|dominant allele causes"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Neither parent has the condition, but they passed the allele to their child, person 4. So both parents must carry the allele without expressing it, which is only possible if it is recessive, so both parents are heterozygous carriers.",
+        "tests": [
+          {
+            "answer": "Neither parent has the condition, but they passed the allele to their child, person 4. So both parents must carry the allele without expressing it, which is only possible if it is recessive, so both parents are heterozygous carriers.",
+            "expect": 2
+          },
+          {
+            "answer": "The parents must both be carriers.",
+            "expect": 1
+          },
+          {
+            "answer": "Person 4 has the condition.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-genetic-inheritance-q17",
@@ -598,7 +900,67 @@
         "1 mark: if any offspring are brown, the black mouse is heterozygous (Bb)",
         "1 mark: if all (a large number of) offspring are black, it is likely to be homozygous (BB)"
       ],
-      "explanation": "A bb partner can only give b. Brown offspring (bb) need a b from the black parent too, which proves it is Bb. Many offspring are needed before concluding it is BB."
+      "explanation": "A bb partner can only give b. Brown offspring (bb) need a b from the black parent too, which proves it is Bb. Many offspring are needed before concluding it is BB.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Cross the black mouse with a brown (bb) mouse",
+            "hint": "Say what kind of mouse to breed it with.",
+            "any": [
+              [
+                "breed*|bred|cross*|mate*|mating|reproduc*",
+                "brown|bb|homozygous recessive|recessive"
+              ]
+            ],
+            "reject": [
+              [
+                "cross it with a black|breed it with a black|mate it with a black|with another black"
+              ]
+            ]
+          },
+          {
+            "text": "If any offspring are brown, the black mouse is heterozygous (Bb)",
+            "hint": "Say what result shows it is heterozygous.",
+            "any": [
+              [
+                "any|some|one|a|if",
+                "brown",
+                "heterozygous|carrier|bb|carries"
+              ]
+            ]
+          },
+          {
+            "text": "If all (a large number of) offspring are black, it is likely to be homozygous (BB)",
+            "hint": "Say what result suggests it is homozygous.",
+            "any": [
+              [
+                "all|every|only|no brown|none",
+                "black|brown",
+                "homozygous|bb|pure"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "She should cross the black mouse with a brown (bb) mouse. If any of the offspring are brown, the black mouse is heterozygous (Bb). If all of a large number of offspring are black, it is likely to be homozygous (BB).",
+        "tests": [
+          {
+            "answer": "She should cross the black mouse with a brown (bb) mouse. If any of the offspring are brown, the black mouse is heterozygous (Bb). If all of a large number of offspring are black, it is likely to be homozygous (BB).",
+            "expect": 3
+          },
+          {
+            "answer": "Breed it with a brown mouse and see what colour the babies are.",
+            "expect": 1
+          },
+          {
+            "answer": "Breed it with another black mouse.",
+            "expect": 0
+          },
+          {
+            "answer": "Look at its fur.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-genetic-inheritance-q18",
@@ -736,7 +1098,131 @@
         "Level 1 (1 to 2 marks): some correct elements, for example correct parental genotypes or a partly correct square, but incomplete or incorrect ratio.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Set out the cross step by step. The brown parent must be bb because brown is recessive; the black parent is Bb as stated. Half of the boxes are bb, so the ratio is 1 : 1."
+      "explanation": "Set out the cross step by step. The brown parent must be bb because brown is recessive; the black parent is Bb as stated. Half of the boxes are bb, so the ratio is 1 : 1.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Parental genotypes Bb and bb",
+            "hint": "Write the genotypes of both parents.",
+            "any": [
+              [
+                "bb",
+                "bb|brown|black|parent*|cross*|x|times"
+              ],
+              [
+                "heterozygous",
+                "homozygous|recessive|bb"
+              ]
+            ]
+          },
+          {
+            "text": "Gametes B and b from the black parent, b and b from the brown parent",
+            "hint": "Write the gametes each parent can produce.",
+            "any": [
+              [
+                "gamete*",
+                "b"
+              ],
+              [
+                "black|heterozygous",
+                "b and b|b or b|b b"
+              ]
+            ]
+          },
+          {
+            "text": "Punnett square with Bb, Bb, bb, bb",
+            "hint": "Fill in the four boxes of the square.",
+            "any": [
+              [
+                "bb bb bb bb|bb, bb, bb, bb|bb bb and bb bb|two bb and two bb|2 bb and 2 bb|bb x 2|half bb|2 bb"
+              ],
+              [
+                "punnett|square|grid|boxes"
+              ]
+            ]
+          },
+          {
+            "text": "Phenotypes: black (Bb) and brown (bb)",
+            "hint": "Say which genotype gives which colour.",
+            "any": [
+              [
+                "black",
+                "brown",
+                "bb|offspring|phenotype*|half|2"
+              ]
+            ]
+          },
+          {
+            "text": "Ratio 1 black : 1 brown (50% brown, probability 0.5)",
+            "hint": "Give the expected ratio of black to brown.",
+            "any": [
+              [
+                "1 1|1 to 1|one to one|50 50|50%|50 percent|fifty percent|0.5|half|1 in 2|1 divided by 2|2 2|2 to 2|equal number*|equal numbers|equal amount*|evens"
+              ],
+              {
+                "terms": [
+                  "1|one|2|two",
+                  "black",
+                  "1|one|2|two",
+                  "brown"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "3 1|3 to 1|75%|1 2 1|1 3"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "method": true,
+        "modelAnswer": "The parents are Bb (black) and bb (brown), so the cross is Bb x bb. The gametes from the black parent are B and b, and from the brown parent are b and b. The Punnett square gives Bb, Bb, bb, bb. So half the offspring are Bb and black, and half are bb and brown. The expected ratio is 1 black : 1 brown.",
+        "tests": [
+          {
+            "answer": "The parents are Bb (black) and bb (brown), so the cross is Bb x bb. The gametes from the black parent are B and b, and from the brown parent are b and b. The Punnett square gives Bb, Bb, bb, bb. So half the offspring are Bb and black, and half are bb and brown. The expected ratio is 1 black : 1 brown.",
+            "expect": 4
+          },
+          {
+            "answer": "Bb x bb. The ratio is 1:1.",
+            "expect": 2
+          },
+          {
+            "answer": "The ratio is 3:1 black to brown.",
+            "expect": 0
+          },
+          {
+            "answer": "Some will be black and some brown.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-genetic-inheritance-q25",
@@ -752,7 +1238,173 @@
         "Level 1 (1 to 2 marks): some correct genetic terms or a partly correct cross with little explanation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The key deduction: an rr offspring must receive r from both parents, and the parents show the dominant phenotype, so they must be Rr. The cross then predicts 3/4 rough-coated offspring, but every fertilisation is an independent chance event."
+      "explanation": "The key deduction: an rr offspring must receive r from both parents, and the parents show the dominant phenotype, so they must be Rr. The cross then predicts 3/4 rough-coated offspring, but every fertilisation is an independent chance event.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The smooth offspring is rr; it received an r allele from each parent",
+            "hint": "Say what the smooth offspring's genotype must be and where its alleles came from.",
+            "any": [
+              [
+                "smooth|offspring|it",
+                "rr|two recessive|homozygous recessive|both recessive"
+              ],
+              [
+                "recessive|smooth allele|r allele|lower case",
+                "each|both|one from each|from both",
+                "parent*"
+              ]
+            ]
+          },
+          {
+            "text": "Both parents have rough coats so each has at least one R",
+            "hint": "Use the parents' phenotype.",
+            "any": [
+              [
+                "rough|parents|both|each",
+                "dominant|at least one|one big|capital|one r"
+              ]
+            ]
+          },
+          {
+            "text": "So both parents are Rr (heterozygous)",
+            "hint": "State the parents' genotype.",
+            "any": [
+              [
+                "heterozygous|carrier*"
+              ],
+              [
+                "both|each|parents",
+                "rr x rr|rr and rr|are rr|must be rr|rr"
+              ]
+            ],
+            "reject": [
+              [
+                "parents are homozygous|homozygous dominant|both homozygous"
+              ]
+            ]
+          },
+          {
+            "text": "Gametes R and r from each parent; Punnett square RR, Rr, Rr, rr",
+            "hint": "Show the full cross.",
+            "any": [
+              [
+                "gamete*",
+                "r"
+              ],
+              [
+                "punnett|square|grid"
+              ],
+              [
+                "rr rr rr rr|rr, rr, rr, rr|rr, 2rr, rr|rr 2rr rr|1 rr 2 rr 1 rr|rr rr and rr rr"
+              ]
+            ]
+          },
+          {
+            "text": "3 rough : 1 smooth; probability next offspring is rough = 3/4 = 0.75 = 75%",
+            "hint": "Give the probability of a rough coat.",
+            "any": [
+              [
+                "3 1|3 to 1|three to one|75%|75 percent|0.75|3 in 4|3 divided by 4|three quarters|3 quarters|3 out of 4|three out of four"
+              ]
+            ],
+            "reject": [
+              [
+                "1 in 4 rough|25% rough|0.25 rough|1 3 rough|probability of rough is 0.25|probability of rough is 25|chance of rough is 25"
+              ]
+            ]
+          },
+          {
+            "text": "Each fertilisation is random and independent; previous offspring do not affect the probability",
+            "hint": "Explain why each offspring is a separate chance event.",
+            "any": [
+              [
+                "random|chance|independent|probability",
+                "fertilis*|fertiliz*|each|every|gamete*|offspring|time|pregnan*|which"
+              ],
+              [
+                "previous|first|earlier|last",
+                "offspring|baby|babies|pup*|litter",
+                "not|doesnt|does not|dont|no effect|independent|affect*"
+              ]
+            ]
+          },
+          {
+            "text": "Small numbers of offspring mean actual numbers may differ; the ratio is only reliable with large numbers",
+            "hint": "Say why the predicted ratio might not be seen.",
+            "any": [
+              [
+                "small|few|low",
+                "number*|sample*|offspring|litter*"
+              ],
+              [
+                "large",
+                "number*|sample*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              5,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The smooth offspring must be rr, so it received an r allele from each parent. Both parents have rough coats, so each has at least one dominant R allele. So both parents must be heterozygous, Rr. The gametes from each parent are R and r. The Punnett square gives RR, Rr, Rr, rr. This is a ratio of 3 rough : 1 smooth, so the probability that the next offspring has a rough coat is 3/4, or 75%. However, each fertilisation is random and independent, so the first offspring does not affect the next. With only a small number of offspring, the actual numbers may differ from the predicted ratio, because the ratio is only reliable with large numbers.",
+        "tests": [
+          {
+            "answer": "The smooth offspring must be rr, so it received an r allele from each parent. Both parents have rough coats, so each has at least one dominant R allele. So both parents must be heterozygous, Rr. The gametes from each parent are R and r. The Punnett square gives RR, Rr, Rr, rr. This is a ratio of 3 rough : 1 smooth, so the probability that the next offspring has a rough coat is 3/4, or 75%. However, each fertilisation is random and independent, so the first offspring does not affect the next. With only a small number of offspring, the actual numbers may differ from the predicted ratio, because the ratio is only reliable with large numbers.",
+            "expect": 6
+          },
+          {
+            "answer": "Both parents are heterozygous, so the probability of rough is 75%. They only had a few offspring.",
+            "expect": 3
+          },
+          {
+            "answer": "Both parents are heterozygous.",
+            "expect": 1
+          },
+          {
+            "answer": "The parents have rough coats.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-genetic-inheritance-q26",
@@ -768,7 +1420,44 @@
       "markScheme": [
         "1 mark: a capital (upper case) letter"
       ],
-      "explanation": "Dominant alleles are shown with a capital letter (B) and recessive alleles with the lower case of the same letter (b)."
+      "explanation": "Dominant alleles are shown with a capital letter (B) and recessive alleles with the lower case of the same letter (b).",
+      "rubric": {
+        "points": [
+          {
+            "text": "A capital (upper case) letter",
+            "hint": "Think about how B and b differ.",
+            "any": [
+              [
+                "capital|upper case|uppercase|upper-case|big letter|capitalised|capitalized|capitalise*|capitalize*"
+              ]
+            ],
+            "reject": [
+              [
+                "lower case|lowercase|lower-case|small letter"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A capital letter.",
+        "tests": [
+          {
+            "answer": "A capital letter.",
+            "expect": 1
+          },
+          {
+            "answer": "upper case",
+            "expect": 1
+          },
+          {
+            "answer": "lower case",
+            "expect": 0
+          },
+          {
+            "answer": "A small letter",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-genetic-inheritance-q27",
@@ -788,7 +1477,57 @@
         "1 mark: all children Aa (heterozygous) with the dominant phenotype",
         "1 mark: one parent can only give A and the other can only give a"
       ],
-      "explanation": "The Punnett square has Aa in every box, so the probability of the recessive phenotype is 0."
+      "explanation": "The Punnett square has Aa in every box, so the probability of the recessive phenotype is 0.",
+      "rubric": {
+        "points": [
+          {
+            "text": "All children Aa (heterozygous) with the dominant phenotype",
+            "hint": "Give the children's genotype and phenotype.",
+            "any": [
+              [
+                "heterozygous",
+                "dominant|show*|phenotype|characteristic|express*"
+              ],
+              [
+                "all|every|100%",
+                "aa|heterozygous",
+                "dominant"
+              ]
+            ]
+          },
+          {
+            "text": "One parent can only give A and the other can only give a",
+            "hint": "Say which allele each parent can pass on.",
+            "any": [
+              [
+                "one|each|first|aa|homozygous dominant",
+                "only|can only|must|always",
+                "give*|pass*|gamete*|allele*|donate*|contribut*|produce*|make*"
+              ],
+              [
+                "dominant",
+                "recessive",
+                "from|each|one|other|parent*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "All the children are Aa, which is heterozygous, so they all show the dominant phenotype. This is because the AA parent can only give an A allele and the aa parent can only give an a allele.",
+        "tests": [
+          {
+            "answer": "All the children are Aa, which is heterozygous, so they all show the dominant phenotype. This is because the AA parent can only give an A allele and the aa parent can only give an a allele.",
+            "expect": 2
+          },
+          {
+            "answer": "They are all heterozygous and show the dominant characteristic.",
+            "expect": 1
+          },
+          {
+            "answer": "Half are AA and half are aa.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b6-genetic-inheritance-q28",

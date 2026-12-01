@@ -289,3 +289,4 @@ file if any test fails or the model answer is not full marks.
   cooked food separate" is one.
 - Symbols are read as words: ½ "half", ρ "rho", λ "lambda", Δ "delta", θ "theta", Ω "ohm", μ "micro", √ "root". Write them in patterns as symbols or words, e.g. `["half|½", "m", "v²|v2|v squared"]`.
 - Minus signs (− and -) and superscript digits are kept ("electron −1", "Cl⁻", "¹⁴C"); write charges as "cl⁻|cl-". "non-metal"/"non metal" are read as one word "nonmetal", so "metal" never matches inside it; to credit non-metals write "nonmetal*|non-metal*".
+- Case-sensitive terms: start a term with `=` to match exactly what the student typed, capitals included: `["=Tt", "parent*|genotype"]` matches "Tt" but not "tt" or "TT". Alternatives work: `"=Bb|bB"`. Use this for allele letters, genotypes, and anywhere capitals carry meaning (genus capitalised, species lower case).
