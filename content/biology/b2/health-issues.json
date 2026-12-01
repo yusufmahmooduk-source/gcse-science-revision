@@ -607,7 +607,57 @@
       "markScheme": [
         "1 mark: a disease that cannot be passed from one person to another / not caused by a pathogen"
       ],
-      "explanation": "Examples include coronary heart disease and most cancers."
+      "explanation": "Examples include coronary heart disease and most cancers.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A disease that cannot be passed from one person to another / not caused by a pathogen",
+            "hint": "Say whether the disease can spread between people, or what does not cause it.",
+            "any": [
+              [
+                "cannot|cant|not|unable|isnt|doesnt|arent|wont",
+                "pass*|spread*|transmit*|transfer*|caught|catch",
+                "person|people|another|others|someone|other"
+              ],
+              [
+                "not|isnt|arent|doesnt|no",
+                "caused|cause|from",
+                "pathogen*|microorganism*|microbe*|bacteri*|virus*|germ*"
+              ],
+              [
+                "non-infectious|noninfectious|non-contagious|noncontagious|non infectious|non contagious"
+              ],
+              [
+                "not|isnt|arent",
+                "infectious|contagious"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A disease that cannot be passed from one person to another, because it is not caused by a pathogen.",
+        "tests": [
+          {
+            "answer": "A disease that cannot be passed from one person to another, because it is not caused by a pathogen.",
+            "expect": 1
+          },
+          {
+            "answer": "A disease not caused by a pathogen.",
+            "expect": 1
+          },
+          {
+            "answer": "A disease caused by a pathogen.",
+            "expect": 0
+          },
+          {
+            "answer": "A disease you can catch from other people.",
+            "expect": 0
+          },
+          {
+            "answer": "A serious disease.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-health-issues-q17",
@@ -628,7 +678,85 @@
       "markScheme": [
         "1 mark each for any two: income / poverty; where a person lives; access to healthcare or medicines; access to clean water or sanitation; housing; education"
       ],
-      "explanation": "Life situations are circumstances that affect diet, exposure to pathogens and access to treatment."
+      "explanation": "Life situations are circumstances that affect diet, exposure to pathogens and access to treatment.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Income / poverty",
+            "hint": "Think about how much money a person has.",
+            "any": [
+              [
+                "income|poverty|poor|money|wealth*|rich|salary|wage*|afford*|financ*"
+              ]
+            ]
+          },
+          {
+            "text": "Where a person lives",
+            "hint": "Think about location.",
+            "any": [
+              [
+                "where|area|location|country|countries|region|neighbourhood|neighborhood|city|town|rural|urban|developing"
+              ]
+            ]
+          },
+          {
+            "text": "Access to healthcare or medicines",
+            "hint": "Think about getting treatment.",
+            "any": [
+              [
+                "healthcare|health care|doctor*|hospital*|medicine*|medical|treatment*|nhs|gp"
+              ]
+            ]
+          },
+          {
+            "text": "Access to clean water or sanitation",
+            "hint": "Think about water and waste.",
+            "any": [
+              [
+                "water|sanitation|sewage|sewer*|toilet*|hygiene"
+              ]
+            ]
+          },
+          {
+            "text": "Housing",
+            "hint": "Think about the home.",
+            "any": [
+              [
+                "housing|house*|home*|accommodation|overcrowd*|damp"
+              ]
+            ]
+          },
+          {
+            "text": "Education",
+            "hint": "Think about schooling.",
+            "any": [
+              [
+                "education|school*|educated"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Income and access to healthcare.",
+        "tests": [
+          {
+            "answer": "Income and access to healthcare.",
+            "expect": 2
+          },
+          {
+            "answer": "Where you live, smoking",
+            "expect": 1
+          },
+          {
+            "answer": "Smoking and diet",
+            "expect": 0
+          },
+          {
+            "answer": "Being healthy",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-health-issues-q18",
@@ -647,7 +775,51 @@
         "1 mark: HIV damages the immune system / reduces white blood cells",
         "1 mark: so pathogens such as the TB bacterium are not destroyed, making infection more likely"
       ],
-      "explanation": "This is an example of an immune system defect increasing the risk of infectious disease."
+      "explanation": "This is an example of an immune system defect increasing the risk of infectious disease.",
+      "rubric": {
+        "points": [
+          {
+            "text": "HIV damages the immune system / reduces white blood cells",
+            "hint": "Say what HIV does to the body's defences.",
+            "any": [
+              [
+                "immune system|immune|white blood cell*|white cell*|lymphocyte*|immunity|defence*|defense*",
+                "damag*|weak*|reduc*|fewer|less|destroy*|kill*|lower*|attack*|suppress*|lost|lose*|decreas*"
+              ]
+            ]
+          },
+          {
+            "text": "So pathogens such as the TB bacterium are not destroyed, making infection more likely",
+            "hint": "Say what then happens to the TB pathogen when it enters the body.",
+            "any": [
+              [
+                "pathogen*|microorganism*|micro organism*|microbe*|bacteri*|virus*|viral|infection*|infect*|disease*|tb|tuberculosis",
+                "not|cannot|cant|less|fewer|unable|harder|fail*|survive*|multiply|reproduce|easi*",
+                "destroy*|kill*|fight*|defen*|attack*|engulf*|survive*|multiply|reproduce|stopped|stop"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "HIV damages the immune system by destroying white blood cells. So pathogens such as the TB bacterium are not destroyed, which makes infection with tuberculosis more likely.",
+        "tests": [
+          {
+            "answer": "HIV damages the immune system by destroying white blood cells. So pathogens such as the TB bacterium are not destroyed, which makes infection with tuberculosis more likely.",
+            "expect": 2
+          },
+          {
+            "answer": "HIV damages the immune system.",
+            "expect": 1
+          },
+          {
+            "answer": "Because HIV and TB are both viruses.",
+            "expect": 0
+          },
+          {
+            "answer": "HIV turns into TB.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-health-issues-q19",
@@ -668,7 +840,68 @@
         "1 mark: a named example, such as HPV (a virus) leading to cervical cancer / immune reaction to a pathogen triggering asthma",
         "1 mark: explanation, such as a virus living in cells can trigger the cell changes that cause cancer"
       ],
-      "explanation": "Viruses that live inside cells can cause changes that lead to cancer; immune reactions can trigger allergies."
+      "explanation": "Viruses that live inside cells can cause changes that lead to cancer; immune reactions can trigger allergies.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A named example, such as HPV leading to cervical cancer / immune reaction to a pathogen triggering asthma",
+            "hint": "Give a specific named example of one disease leading to another.",
+            "any": [
+              [
+                "hpv|papilloma*",
+                "cervi*|cancer*"
+              ],
+              [
+                "asthma|rash*|allerg*|eczema",
+                "pathogen*|infection*|bacteri*|virus*|immune"
+              ],
+              [
+                "hepatitis",
+                "liver cancer|cancer"
+              ],
+              [
+                "helicobacter|h pylori|h. pylori",
+                "stomach|cancer"
+              ]
+            ]
+          },
+          {
+            "text": "Explanation, such as a virus living in cells can trigger the cell changes that cause cancer",
+            "hint": "Explain how the pathogen causes the non-communicable disease.",
+            "any": [
+              [
+                "virus*|viral|hpv|pathogen*",
+                "cell*",
+                "change*|mutat*|trigger*|damag*|uncontroll*|divi*|dna|cancerous"
+              ],
+              [
+                "immune",
+                "react*|respon*|overreact*",
+                "trigger*|cause*|lead*|allerg*|asthma|rash*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "For example, HPV is a virus that can lead to cervical cancer. The virus lives inside cervical cells and can trigger changes in the cells that cause uncontrolled cell division.",
+        "tests": [
+          {
+            "answer": "For example, HPV is a virus that can lead to cervical cancer. The virus lives inside cervical cells and can trigger changes in the cells that cause uncontrolled cell division.",
+            "expect": 2
+          },
+          {
+            "answer": "HPV can cause cervical cancer.",
+            "expect": 1
+          },
+          {
+            "answer": "You can catch cancer from other people.",
+            "expect": 0
+          },
+          {
+            "answer": "A virus can make you ill.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-health-issues-q20",
@@ -689,7 +922,62 @@
         "1 mark: chosen randomly / avoids bias",
         "1 mark: representative of the population (range of ages, sexes, backgrounds)"
       ],
-      "explanation": "These features make it more likely that conclusions apply to the whole population."
+      "explanation": "These features make it more likely that conclusions apply to the whole population.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Large sample size",
+            "hint": "Think about how many people are in the sample.",
+            "any": [
+              [
+                "large|big|lots of people|many people|lot of people|large number|thousands|plenty"
+              ]
+            ],
+            "reject": [
+              [
+                "small sample|small number|few people"
+              ]
+            ]
+          },
+          {
+            "text": "Chosen randomly / avoids bias",
+            "hint": "Think about how the people are chosen.",
+            "any": [
+              [
+                "random*|unbiased|avoid bias|avoids bias|avoides bias|avoide bias|avoided bias|avoidd bias|avoiding bias|avoidy bias|avoidies bias|not biased|no bias|without bias|reduce bias|reduces bias|reducees bias|reducee bias|reduceed bias|reduced bias|reduceing bias|reducey bias|reduceies bias|reducing bias|prevent bias|prevents bias|preventes bias|prevente bias|prevented bias|preventd bias|preventing bias|preventy bias|preventies bias"
+              ]
+            ]
+          },
+          {
+            "text": "Representative of the population (range of ages, sexes, backgrounds)",
+            "hint": "Think about how well the sample matches the whole population.",
+            "any": [
+              [
+                "representative|range of ages|different ages|all ages|both sexes|male and female|males and females|men and women|different backgrounds|range of backgrounds|range of people|variety of people|mix of people|different ethnic*|whole population|wide range"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The sample should be large. The people should be chosen randomly to avoid bias. The sample should be representative of the population, with a range of ages, both sexes and different backgrounds.",
+        "tests": [
+          {
+            "answer": "The sample should be large. The people should be chosen randomly to avoid bias. The sample should be representative of the population, with a range of ages, both sexes and different backgrounds.",
+            "expect": 3
+          },
+          {
+            "answer": "It should be large and random.",
+            "expect": 2
+          },
+          {
+            "answer": "Ask some people.",
+            "expect": 0
+          },
+          {
+            "answer": "A small sample of people chosen carefully.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-health-issues-q21",
@@ -725,7 +1013,68 @@
         "1 mark: so more cases would be expected even if the risk is the same",
         "1 mark: need population sizes to calculate a rate (per 100 000 or percentage) to compare"
       ],
-      "explanation": "Raw numbers of cases cannot be compared unless the populations are the same size."
+      "explanation": "Raw numbers of cases cannot be compared unless the populations are the same size.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Town P may have a larger population",
+            "hint": "Think about how many people live in each town.",
+            "any": [
+              [
+                "larger|bigger|greater|higher|more|different",
+                "population*"
+              ],
+              [
+                "more people",
+                "live*|town p|in p"
+              ]
+            ]
+          },
+          {
+            "text": "So more cases would be expected even if the risk is the same",
+            "hint": "Think about what a bigger town would mean for the number of cases.",
+            "any": [
+              [
+                "more cases|more people|higher number|more ill|more infected|more would",
+                "expect*|even if|same risk|same rate|same proportion|naturally|anyway|automatically"
+              ],
+              [
+                "same|equal|similar",
+                "risk|rate|proportion|percentage|chance"
+              ]
+            ]
+          },
+          {
+            "text": "Need population sizes to calculate a rate (per 100 000 or percentage) to compare",
+            "hint": "Say what extra data you need and what you would calculate with it.",
+            "any": [
+              [
+                "rate*|per 100 000|per 100000|per 1000|per thousand|percentage|proportion|per capita|per head|%|population*|how many people",
+                "need*|know|find out|calculate*|work out|information|data|compare*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Town P may have a larger population than town Q, so more cases would be expected even if the risk is the same. We need to know the population of each town so we can calculate the number of cases per 100 000 people and compare the rates.",
+        "tests": [
+          {
+            "answer": "Town P may have a larger population than town Q, so more cases would be expected even if the risk is the same. We need to know the population of each town so we can calculate the number of cases per 100 000 people and compare the rates.",
+            "expect": 3
+          },
+          {
+            "answer": "Town P might have more people living there.",
+            "expect": 1
+          },
+          {
+            "answer": "Town P could have a bigger population. You need to know the population of each town.",
+            "expect": 2
+          },
+          {
+            "answer": "The data might be wrong.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-health-issues-q22",
@@ -745,7 +1094,53 @@
         "1 mark: physical illness can cause long-term pain / stress / inability to work or socialise",
         "1 mark: which affects mental wellbeing and can lead to depression"
       ],
-      "explanation": "The specification states that severe physical ill health can lead to depression and other mental illness; the reasons relate to stress and life situation."
+      "explanation": "The specification states that severe physical ill health can lead to depression and other mental illness; the reasons relate to stress and life situation.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Physical illness can cause long-term pain / stress / inability to work or socialise",
+            "hint": "Think about how a long illness changes someone's daily life or how they feel physically.",
+            "any": [
+              [
+                "pain|stress*|worr*|anxi*|isolat*|lonel*|frustrat*|unemploy*|restrict*|bedridden|housebound"
+              ],
+              [
+                "cannot|cant|not|unable|stop*|prevent*",
+                "work*|socialis*|socializ*|go out|see friends|exercise|hobb*|activit*|job"
+              ]
+            ]
+          },
+          {
+            "text": "Which affects mental wellbeing and can lead to depression",
+            "hint": "Link this to the person's mental health.",
+            "any": [
+              [
+                "lead*|cause*|trigger*|result*|make*|affect*|so|feel|damag*|harm*",
+                "depress*|mental*|wellbeing|well-being|mood|unhappy|sad*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A long-term physical illness can cause constant pain and stop people working or socialising. This affects their mental wellbeing and can lead to depression.",
+        "tests": [
+          {
+            "answer": "A long-term physical illness can cause constant pain and stop people working or socialising. This affects their mental wellbeing and can lead to depression.",
+            "expect": 2
+          },
+          {
+            "answer": "They might be in pain.",
+            "expect": 1
+          },
+          {
+            "answer": "Depression is a disease.",
+            "expect": 0
+          },
+          {
+            "answer": "Because they are ill.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-health-issues-q23",
@@ -762,7 +1157,39 @@
       "markScheme": [
         "1 mark: asthma / skin rashes"
       ],
-      "explanation": "These are the examples given in the specification."
+      "explanation": "These are the examples given in the specification.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Asthma / skin rashes",
+            "hint": "Name an allergic condition from the specification.",
+            "any": [
+              [
+                "asthma|skin rash*|rash*|eczema|hives"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Asthma",
+        "tests": [
+          {
+            "answer": "Asthma",
+            "expect": 1
+          },
+          {
+            "answer": "Skin rashes",
+            "expect": 1
+          },
+          {
+            "answer": "Cancer",
+            "expect": 0
+          },
+          {
+            "answer": "Measles",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-health-issues-q24",
@@ -815,7 +1242,118 @@
         "Level 1 (1 to 2 marks): one or two interactions given, with limited detail.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The four interactions in the specification are the expected content."
+      "explanation": "The four interactions in the specification are the expected content.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Defects in the immune system make a person more likely to suffer from infectious diseases",
+            "hint": "Describe how a problem with the body's defences affects infections.",
+            "any": [
+              [
+                "immune|white blood cell*",
+                "defect*|damag*|weak*|problem*|fault*|suppress*|reduc*|less|fewer|destroy*|attack*"
+              ]
+            ]
+          },
+          {
+            "text": "Example: HIV leading to tuberculosis",
+            "hint": "Give a named example of an immune defect leading to infection.",
+            "any": [
+              [
+                "hiv|aids",
+                "tb|tuberculosis|infect*|communicab*|pathogen*"
+              ]
+            ]
+          },
+          {
+            "text": "Viruses living in cells can trigger cancers",
+            "hint": "Describe how some viruses lead to non-communicable disease.",
+            "any": [
+              [
+                "virus*|viral|hpv",
+                "cancer*"
+              ]
+            ]
+          },
+          {
+            "text": "Example: HPV and cervical cancer",
+            "hint": "Give a named example of a virus causing cancer.",
+            "any": [
+              [
+                "hpv|papilloma*",
+                "cervi*"
+              ]
+            ]
+          },
+          {
+            "text": "Immune reactions initially caused by a pathogen can trigger allergies",
+            "hint": "Describe how an immune reaction can lead to another disease.",
+            "any": [
+              [
+                "immune|pathogen*|infection*",
+                "allerg*|asthma|rash*|eczema"
+              ]
+            ]
+          },
+          {
+            "text": "Examples: skin rashes and asthma",
+            "hint": "Name an allergy that can be triggered this way.",
+            "any": [
+              [
+                "asthma|rash*|eczema"
+              ]
+            ]
+          },
+          {
+            "text": "Severe physical ill health can lead to depression and other mental illness",
+            "hint": "Describe a link between physical and mental health.",
+            "any": [
+              [
+                "depress*|mental illness|mental health|mental ill*",
+                "physical|illness|ill|ill health|lead*|cause*|trigger*|make*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Defects in the immune system mean a person is more likely to suffer from infectious diseases. For example, HIV damages the immune system, so people with HIV are more likely to get tuberculosis. Viruses living in cells can trigger cancers, for example HPV can cause cervical cancer. Immune reactions first caused by a pathogen can trigger allergies such as skin rashes and asthma. Severe physical ill health can also lead to depression and other mental illness.",
+        "tests": [
+          {
+            "answer": "Defects in the immune system mean a person is more likely to suffer from infectious diseases. For example, HIV damages the immune system, so people with HIV are more likely to get tuberculosis. Viruses living in cells can trigger cancers, for example HPV can cause cervical cancer. Immune reactions first caused by a pathogen can trigger allergies such as skin rashes and asthma. Severe physical ill health can also lead to depression and other mental illness.",
+            "expect": 4
+          },
+          {
+            "answer": "HIV damages the immune system so people get TB. HPV causes cervical cancer.",
+            "expect": 3
+          },
+          {
+            "answer": "Being ill can make you depressed.",
+            "expect": 1
+          },
+          {
+            "answer": "Diseases can make you ill.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-health-issues-q27",
@@ -831,7 +1369,145 @@
         "Level 1 (1 to 2 marks): simple points such as 'ask lots of people' or 'draw a graph'.",
         "0 marks: no relevant content."
       ],
-      "explanation": "High-level answers explain why rates are needed, why sample features matter, and how other variables could affect the conclusion."
+      "explanation": "High-level answers explain why rates are needed, why sample features matter, and how other variables could affect the conclusion.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Choose a large sample",
+            "hint": "Say how many people should be studied.",
+            "any": [
+              [
+                "large|big|lots of people|many people|lot of people|thousands|large number"
+              ]
+            ],
+            "reject": [
+              [
+                "small sample|small number|few people"
+              ]
+            ]
+          },
+          {
+            "text": "Random selection to avoid bias",
+            "hint": "Say how the people should be chosen.",
+            "any": [
+              [
+                "random*|bias*"
+              ]
+            ]
+          },
+          {
+            "text": "Representative of the population (both sexes, range of backgrounds, regions)",
+            "hint": "Say how well the sample should match the whole population.",
+            "any": [
+              [
+                "representative|both sexes|male and female|males and females|men and women|different backgrounds|range of backgrounds|different regions|different areas|ethnic*|range of people"
+              ]
+            ]
+          },
+          {
+            "text": "Group people by age into classes",
+            "hint": "Say how the people should be organised for this question.",
+            "any": [
+              [
+                "group*|categor*|class*|band*|range*|divide*|split|sort*",
+                "age*"
+              ]
+            ]
+          },
+          {
+            "text": "Record the number of people with the disease in each group",
+            "hint": "Say what data is collected.",
+            "any": [
+              [
+                "record*|count*|number|tally|how many|collect*|survey*|questionnaire*|medical record*",
+                "disease|ill|have it|cases|condition"
+              ]
+            ]
+          },
+          {
+            "text": "Calculate the rate per 100 000 or percentage in each age group, because groups differ in size",
+            "hint": "Say how the raw numbers should be processed before comparing groups.",
+            "any": [
+              [
+                "rate*|per 100 000|per 100000|per 1000|percentage*|proportion*|%|per person"
+              ]
+            ]
+          },
+          {
+            "text": "Present the data in a histogram or bar chart, with a frequency table",
+            "hint": "Say how the results should be presented.",
+            "any": [
+              [
+                "histogram*|bar chart*|bar graph*|frequency table*|table*|graph*|chart*"
+              ]
+            ]
+          },
+          {
+            "text": "Control or account for other factors (smoking, diet); repeat or compare with other studies; correlation does not prove causation",
+            "hint": "Say what else could affect the conclusion and how to deal with it.",
+            "any": [
+              [
+                "other factor*|other variable*|smok*|diet|lifestyle|control variable*|confounding|correlation|repeat*|other studies|another study|peer review*|reproducib*|exercise"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The scientists should choose a large sample, so that the results are reliable. People should be selected at random to avoid bias, and the sample should be representative of the population, with both sexes and a range of backgrounds and regions. They should group the people by age, for example into 10-year classes, and record the number of people with the disease in each age group. Because the age groups contain different numbers of people, they should calculate the rate per 100 000 or the percentage with the disease in each group. They should present the results in a frequency table and a bar chart or histogram, and look for a trend. To make the conclusion valid they should account for other factors such as smoking and diet, and compare with other studies, because a correlation does not prove that age causes the disease.",
+        "tests": [
+          {
+            "answer": "The scientists should choose a large sample, so that the results are reliable. People should be selected at random to avoid bias, and the sample should be representative of the population, with both sexes and a range of backgrounds and regions. They should group the people by age, for example into 10-year classes, and record the number of people with the disease in each age group. Because the age groups contain different numbers of people, they should calculate the rate per 100 000 or the percentage with the disease in each group. They should present the results in a frequency table and a bar chart or histogram, and look for a trend. To make the conclusion valid they should account for other factors such as smoking and diet, and compare with other studies, because a correlation does not prove that age causes the disease.",
+            "expect": 6
+          },
+          {
+            "answer": "Choose a large random sample. Group the people by age and record how many have the disease. Draw a bar chart.",
+            "expect": 4
+          },
+          {
+            "answer": "Ask lots of people and draw a graph.",
+            "expect": 2
+          },
+          {
+            "answer": "They should do an experiment.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

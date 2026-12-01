@@ -592,7 +592,71 @@
         "1 mark: one mole of magnesium reacts with two moles of hydrochloric acid",
         "1 mark: to produce one mole of magnesium chloride and one mole of hydrogen"
       ],
-      "explanation": "Read the coefficients as numbers of moles. A missing coefficient means 1."
+      "explanation": "Read the coefficients as numbers of moles. A missing coefficient means 1.",
+      "rubric": {
+        "points": [
+          {
+            "text": "One mole of magnesium reacts with two moles of hydrochloric acid",
+            "hint": "Use the numbers in front of the reactants.",
+            "any": [
+              {
+                "terms": [
+                  "1|one",
+                  "mol*",
+                  "magnesium|mg",
+                  "2|two",
+                  "mol*",
+                  "hydrochloric|hcl"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "to produce one mole of magnesium chloride and one mole of hydrogen",
+            "hint": "Use the numbers in front of the products.",
+            "any": [
+              {
+                "terms": [
+                  "1|one",
+                  "mol*",
+                  "magnesium chloride|mgcl2|mgcl₂",
+                  "1|one|and",
+                  "hydrogen|h2|h₂"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "1 mol each|one mole each|one mol each|1 mole each",
+                  "magnesium chloride|mgcl2|mgcl₂",
+                  "hydrogen|h2|h₂"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "One mole of magnesium reacts with two moles of hydrochloric acid to produce one mole of magnesium chloride and one mole of hydrogen.",
+        "tests": [
+          {
+            "answer": "1 mol Mg reacts with 2 mol HCl to make 1 mol MgCl₂ and 1 mol H₂.",
+            "expect": 2
+          },
+          {
+            "answer": "One mole of magnesium reacts with two moles of hydrochloric acid.",
+            "expect": 1
+          },
+          {
+            "answer": "Magnesium reacts with acid to make a salt and hydrogen.",
+            "expect": 0
+          },
+          {
+            "answer": "2 g of hydrochloric acid reacts with 1 g of magnesium.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-amounts-in-equations-q20",
@@ -608,7 +672,40 @@
       "markScheme": [
         "1 mark: 2 mol"
       ],
-      "explanation": "Ratio H₂ : O₂ = 2 : 1, so half as many moles of oxygen are needed: 2 mol."
+      "explanation": "Ratio H₂ : O₂ = 2 : 1, so half as many moles of oxygen are needed: 2 mol.",
+      "rubric": {
+        "points": [
+          {
+            "text": "2 mol",
+            "hint": "Use the ratio of hydrogen to oxygen in the equation.",
+            "any": [
+              [
+                "2|two mol*|2mol"
+              ]
+            ],
+            "reject": [
+              [
+                "8 mol|8 moles|1 mol|1 mole|0.5 mol|4 mol of oxygen|8"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "2 mol of oxygen (the ratio H₂ : O₂ is 2 : 1).",
+        "tests": [
+          {
+            "answer": "2 mol",
+            "expect": 1
+          },
+          {
+            "answer": "8 mol",
+            "expect": 0
+          },
+          {
+            "answer": "1 mol",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-amounts-in-equations-q21",
@@ -626,7 +723,78 @@
         "1 mark: the coefficients show the ratio of moles (particles), not masses",
         "1 mark: magnesium atoms and oxygen molecules have different masses (Ar 24, Mr 32), so the mass ratio is 48 : 32"
       ],
-      "explanation": "2 mol of Mg (48 g) react with 1 mol of O₂ (32 g), so the mass ratio is 3 : 2, not 2 : 1."
+      "explanation": "2 mol of Mg (48 g) react with 1 mol of O₂ (32 g), so the mass ratio is 3 : 2, not 2 : 1.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The coefficients show the ratio of moles (particles), not masses",
+            "hint": "What do the numbers in a balanced equation actually tell you?",
+            "any": [
+              [
+                "mole*|mol|particle*|atom*|molecule*",
+                "not|rather than|instead of",
+                "mass*|gram*|g"
+              ],
+              [
+                "coefficient*|balancing number*|big number*|numbers in front|numbers in the equation|equation shows|equation tells",
+                "mole*|mol|particle*|atom*|molecule*"
+              ],
+              [
+                "mole ratio|ratio of moles|ratio of particles"
+              ]
+            ]
+          },
+          {
+            "text": "Magnesium atoms and oxygen molecules have different masses (Ar 24, Mr 32), so the mass ratio is 48 : 32",
+            "hint": "Compare the masses of the particles that react.",
+            "any": [
+              [
+                "magnesium|mg|oxygen|o2|o₂|atom*|molecule*|particle*",
+                "different|heavier|lighter",
+                "mass*|mr|ar|weigh*"
+              ],
+              [
+                "magnesium|mg|oxygen|o2|o₂|atom*|molecule*|particle*",
+                "not|dont|doesnt|arent",
+                "same",
+                "mass*|mr|ar|weigh*"
+              ],
+              {
+                "terms": [
+                  "48",
+                  "32"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "24",
+                  "32"
+                ],
+                "ordered": true
+              },
+              [
+                "3 2|3:2|3 to 2"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The numbers in the equation show the ratio of moles (numbers of particles), not the ratio of masses. Magnesium atoms and oxygen molecules have different masses (Ar of Mg = 24, Mr of O₂ = 32), so 2 mol of Mg (48 g) reacts with 1 mol of O₂ (32 g). The mass ratio is 48 : 32, not 2 : 1.",
+        "tests": [
+          {
+            "answer": "The equation shows moles not grams. Mg and O₂ have different masses, 48 g reacts with 32 g.",
+            "expect": 2
+          },
+          {
+            "answer": "The equation shows the ratio of moles, not masses.",
+            "expect": 1
+          },
+          {
+            "answer": "The student did not balance the equation.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-amounts-in-equations-q22",
@@ -644,7 +812,61 @@
         "1 mark: reactants: (2 × 24) + 32 = 80",
         "1 mark: products: 2 × 40 = 80, so equal"
       ],
-      "explanation": "Multiplying each Mr by its coefficient gives the mass in grams for the moles shown. Both sides total 80 g."
+      "explanation": "Multiplying each Mr by its coefficient gives the mass in grams for the moles shown. Both sides total 80 g.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Reactants: (2 × 24) + 32 = 80",
+            "hint": "Work out the total Mr of the reactants, including the coefficients.",
+            "any": [
+              {
+                "terms": [
+                  "48|2 24",
+                  "32",
+                  "80"
+                ],
+                "ordered": true
+              },
+              [
+                "reactant*",
+                "80"
+              ]
+            ]
+          },
+          {
+            "text": "Products: 2 × 40 = 80, so equal",
+            "hint": "Work out the total Mr of the products and compare.",
+            "any": [
+              {
+                "terms": [
+                  "40",
+                  "80"
+                ],
+                "ordered": true
+              },
+              [
+                "product*",
+                "80"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Reactants: (2 × 24) + 32 = 48 + 32 = 80. Products: 2 × (24 + 16) = 2 × 40 = 80. Both sides total 80, so mass is conserved.",
+        "tests": [
+          {
+            "answer": "Reactants: 48 + 32 = 80. Products: 2 × 40 = 80. They are equal.",
+            "expect": 2
+          },
+          {
+            "answer": "48 + 32 = 80",
+            "expect": 1
+          },
+          {
+            "answer": "The atoms are the same on both sides so mass is conserved.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-amounts-in-equations-q23",
@@ -682,7 +904,69 @@
         "1 mark: they used the coefficient in the Mr step and again in the ratio step",
         "1 mark: it only worked because the two coefficients (2 and 2) cancelled; with a different ratio it would give the wrong answer"
       ],
-      "explanation": "The safe method is moles = 12 ÷ 24 = 0.5 mol of Mg, ratio 1 : 1, so 0.5 mol of MgO = 20 g."
+      "explanation": "The safe method is moles = 12 ÷ 24 = 0.5 mol of Mg, ratio 1 : 1, so 0.5 mol of MgO = 20 g.",
+      "rubric": {
+        "points": [
+          {
+            "text": "They used the coefficient in the Mr step and again in the ratio step",
+            "hint": "Look at where the 2 from the equation is used in the working.",
+            "any": [
+              [
+                "coefficient*|2|two|the 2|big number*|balancing number*",
+                "twice|two times|again|both step*|in both"
+              ],
+              [
+                "48|2 24",
+                "instead of|should|rather than|not",
+                "24"
+              ],
+              [
+                "multipl*|times",
+                "2|two",
+                "ratio",
+                "1 1|1:1|one to one|same|equal"
+              ],
+              [
+                "mr|ar|mass",
+                "one|single",
+                "atom|formula unit"
+              ]
+            ]
+          },
+          {
+            "text": "It only worked because the two coefficients (2 and 2) cancelled; with a different ratio it would give the wrong answer",
+            "hint": "Why did the method happen to give the right answer here?",
+            "any": [
+              [
+                "cancel*|coincidence|luck*|by chance"
+              ],
+              [
+                "different|unequal|other",
+                "ratio|coefficient*|numbers in front|balancing number*"
+              ],
+              [
+                "same|equal|both",
+                "coefficient*|2s|balancing number*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The student used the coefficient 2 twice: once when working out the mass (2 × 24) and again in the ratio step (× 2). It only gave the right answer because the two coefficients, 2 and 2, cancelled out. In a reaction with a different ratio, such as 2 : 1, the method would give the wrong answer.",
+        "tests": [
+          {
+            "answer": "They used the 2 twice, in step 1 and step 2. It only worked because the 2s cancelled out, so with a different ratio it would be wrong.",
+            "expect": 2
+          },
+          {
+            "answer": "It only worked because the 2s cancelled out.",
+            "expect": 1
+          },
+          {
+            "answer": "The student did the maths wrong.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-amounts-in-equations-q24",
@@ -724,7 +1008,64 @@
         "1 mark: moles K₂SO₄ = 0.10 mol (ratio 2 : 1)",
         "1 mark: mass = 0.10 × 174 = 17.4 g"
       ],
-      "explanation": "Mr of KOH = 56 and Mr of K₂SO₄ = 78 + 32 + 64 = 174. Two KOH make one K₂SO₄, so halve the moles."
+      "explanation": "Mr of KOH = 56 and Mr of K₂SO₄ = 78 + 32 + 64 = 174. Two KOH make one K₂SO₄, so halve the moles.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Moles KOH = 11.2 ÷ 56 = 0.20 mol",
+            "hint": "Convert the mass of KOH to moles.",
+            "any": [
+              {
+                "terms": [
+                  "11.2",
+                  "56",
+                  "0.2|0.20"
+                ],
+                "ordered": true
+              },
+              [
+                "17.4"
+              ]
+            ]
+          },
+          {
+            "text": "Moles K₂SO₄ = 0.10 mol (ratio 2 : 1)",
+            "hint": "Use the equation to find the moles of potassium sulfate.",
+            "any": [
+              [
+                "0.1|0.10"
+              ],
+              [
+                "17.4"
+              ]
+            ]
+          },
+          {
+            "text": "Mass = 0.10 × 174 = 17.4 g",
+            "hint": "Convert moles of potassium sulfate to mass.",
+            "any": [
+              [
+                "17.4"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Mr of KOH = 39 + 16 + 1 = 56, so moles of KOH = 11.2 ÷ 56 = 0.20 mol. The ratio KOH : K₂SO₄ is 2 : 1, so moles of K₂SO₄ = 0.10 mol. Mr of K₂SO₄ = 174, so mass = 0.10 × 174 = 17.4 g.",
+        "tests": [
+          {
+            "answer": "17.4 g",
+            "expect": 3
+          },
+          {
+            "answer": "11.2 ÷ 56 = 0.2 mol, 0.2 × 174 = 34.8 g",
+            "expect": 1
+          },
+          {
+            "answer": "11.2 g, because mass is conserved.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-amounts-in-equations-q25",
@@ -741,7 +1082,63 @@
         "1 mark: ratio O₂ : CO₂ = 5 : 3",
         "1 mark: 0.40 × 3 ÷ 5 = 0.24 mol"
       ],
-      "explanation": "Use the ratio of the two substances in the question, not the ratio to propane: 0.40 ÷ 5 × 3 = 0.24 mol."
+      "explanation": "Use the ratio of the two substances in the question, not the ratio to propane: 0.40 ÷ 5 × 3 = 0.24 mol.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Ratio O₂ : CO₂ = 5 : 3",
+            "hint": "Find the ratio of oxygen to carbon dioxide in the equation.",
+            "any": [
+              [
+                "5 3|5:3|5 to 3"
+              ],
+              {
+                "terms": [
+                  "5",
+                  "3",
+                  "ratio"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "ratio",
+                  "5",
+                  "3"
+                ],
+                "ordered": true
+              },
+              [
+                "0.24"
+              ]
+            ]
+          },
+          {
+            "text": "0.40 × 3 ÷ 5 = 0.24 mol",
+            "hint": "Use the ratio to work out the moles of CO₂.",
+            "any": [
+              [
+                "0.24"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The ratio O₂ : CO₂ is 5 : 3. So moles of CO₂ = 0.40 × 3 ÷ 5 = 0.24 mol.",
+        "tests": [
+          {
+            "answer": "0.24 mol",
+            "expect": 2
+          },
+          {
+            "answer": "The ratio is 5 : 3 so 0.40 × 5 ÷ 3 = 0.67 mol",
+            "expect": 1
+          },
+          {
+            "answer": "1.2 mol",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-amounts-in-equations-q26",
@@ -755,7 +1152,138 @@
         "Level 2 (3 to 4 marks): correct answer of 3.2 g with each step shown and the use of the mole ratio explained.",
         "Level 1 (1 to 2 marks): Mr or moles of H₂O₂ correct but ratio not used correctly."
       ],
-      "explanation": "Two moles of hydrogen peroxide give one mole of oxygen, so halve the moles: 0.10 mol O₂ = 3.2 g."
+      "explanation": "Two moles of hydrogen peroxide give one mole of oxygen, so halve the moles: 0.10 mol O₂ = 3.2 g.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Mr H₂O₂ = 34",
+            "hint": "Work out Mr of hydrogen peroxide.",
+            "any": [
+              [
+                "34"
+              ]
+            ]
+          },
+          {
+            "text": "Moles H₂O₂ = 6.8 ÷ 34 = 0.20 mol",
+            "hint": "Convert the mass of hydrogen peroxide to moles.",
+            "any": [
+              {
+                "terms": [
+                  "6.8",
+                  "34",
+                  "0.2|0.20"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Ratio H₂O₂ : O₂ = 2 : 1",
+            "hint": "Use the equation to find the mole ratio.",
+            "any": [
+              [
+                "2 1|2:1|2 to 1|half|halve*|divide by 2|divided by 2"
+              ],
+              {
+                "terms": [
+                  "2|two",
+                  "mol*",
+                  "1|one",
+                  "mol*",
+                  "oxygen|o2|o₂"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Moles O₂ = 0.10 mol",
+            "hint": "Work out the moles of oxygen.",
+            "any": [
+              [
+                "0.1|0.10",
+                "oxygen|o2|o₂|mol*"
+              ]
+            ]
+          },
+          {
+            "text": "Mass O₂ = 0.10 × 32 = 3.2 g",
+            "hint": "Convert moles of oxygen to mass.",
+            "any": [
+              [
+                "3.2"
+              ]
+            ]
+          },
+          {
+            "text": "The coefficients give the mole ratio",
+            "hint": "Explain how the equation is used.",
+            "any": [
+              [
+                "coefficient*|balancing number*|big number*|numbers in front|numbers in the equation|equation shows|equation tells",
+                "mole*|mol|ratio"
+              ]
+            ]
+          },
+          {
+            "text": "Check: water 0.20 × 18 = 3.6 g, and 3.6 + 3.2 = 6.8 g, so mass is conserved",
+            "hint": "Check your answer using conservation of mass.",
+            "any": [
+              {
+                "terms": [
+                  "3.6",
+                  "3.2",
+                  "6.8"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Mr of H₂O₂ = (2 × 1) + (2 × 16) = 34. Moles of H₂O₂ = 6.8 ÷ 34 = 0.20 mol. The coefficients in the equation give the mole ratio, H₂O₂ : O₂ = 2 : 1, so moles of O₂ = 0.20 ÷ 2 = 0.10 mol. Mr of O₂ = 32, so mass of O₂ = 0.10 × 32 = 3.2 g.",
+        "tests": [
+          {
+            "answer": "Mr = 34. 6.8 ÷ 34 = 0.2 mol.",
+            "expect": 2
+          },
+          {
+            "answer": "Mr = 34, so 6.8 ÷ 34 = 0.2 mol. 0.2 × 32 = 6.4 g of oxygen.",
+            "expect": 2
+          },
+          {
+            "answer": "Mr = 34 so 6.8 ÷ 34 = 0.2 mol. The ratio is 2 : 1 so 0.1 mol of O₂. 0.1 × 32 = 3.2 g",
+            "expect": 4
+          },
+          {
+            "answer": "It all turns into oxygen so 6.8 g.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-amounts-in-equations-q27",
@@ -790,7 +1318,133 @@
         "Level 2 (3 to 4 marks): moles of titanium and at least one other mass correct, with mostly clear working.",
         "Level 1 (1 to 2 marks): some correct Mr or moles but little correct use of the ratio."
       ],
-      "explanation": "Work from titanium (the product whose mass is known): 200 mol. Use ratios 1 : 1 for TiCl₄ and 1 : 4 for Na and NaCl. Both sides total 56.4 kg."
+      "explanation": "Work from titanium (the product whose mass is known): 200 mol. Use ratios 1 : 1 for TiCl₄ and 1 : 4 for Na and NaCl. Both sides total 56.4 kg.",
+      "rubric": {
+        "points": [
+          {
+            "text": "9.6 kg = 9600 g; moles Ti = 9600 ÷ 48 = 200 mol",
+            "hint": "Convert the mass of titanium to moles (watch the units).",
+            "any": [
+              [
+                "200"
+              ],
+              {
+                "terms": [
+                  "9.6",
+                  "48",
+                  "0.2|0.20"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Mr TiCl₄ = 48 + 142 = 190",
+            "hint": "Work out Mr of titanium(IV) chloride.",
+            "any": [
+              [
+                "190"
+              ]
+            ]
+          },
+          {
+            "text": "Mass TiCl₄ = 200 × 190 = 38 000 g = 38 kg",
+            "hint": "Work out the mass of TiCl₄ needed.",
+            "any": [
+              [
+                "38 kg|38kg|38 000|38000|38.0 kg|38 000 g"
+              ]
+            ]
+          },
+          {
+            "text": "Moles Na = moles NaCl = 4 × 200 = 800 mol",
+            "hint": "Use the 1 : 4 ratio.",
+            "any": [
+              [
+                "800"
+              ],
+              [
+                "0.8|0.80",
+                "mol*|kmol"
+              ]
+            ]
+          },
+          {
+            "text": "Mass Na = 800 × 23 = 18 400 g = 18.4 kg",
+            "hint": "Work out the mass of sodium needed.",
+            "any": [
+              [
+                "18.4|18 400|18400"
+              ]
+            ]
+          },
+          {
+            "text": "Mass NaCl = 800 × 58.5 = 46 800 g = 46.8 kg",
+            "hint": "Work out the mass of sodium chloride produced.",
+            "any": [
+              [
+                "46.8|46 800|46800"
+              ]
+            ]
+          },
+          {
+            "text": "Reactants 38 + 18.4 = 56.4 kg; products 9.6 + 46.8 = 56.4 kg; equal, so mass is conserved",
+            "hint": "Compare the total masses on each side.",
+            "any": [
+              [
+                "56.4|56 400|56400"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "requires": [
+              3,
+              5,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "9.6 kg = 9600 g, so moles of Ti = 9600 ÷ 48 = 200 mol. The ratio TiCl₄ : Ti is 1 : 1, so 200 mol of TiCl₄ is needed. Mr of TiCl₄ = 48 + (4 × 35.5) = 190, so mass of TiCl₄ = 200 × 190 = 38 000 g = 38 kg. The ratio Na : Ti is 4 : 1, so moles of Na = 800 mol, and mass of Na = 800 × 23 = 18 400 g = 18.4 kg. Moles of NaCl = 800 mol, so mass of NaCl = 800 × 58.5 = 46 800 g = 46.8 kg. Reactants: 38 + 18.4 = 56.4 kg. Products: 9.6 + 46.8 = 56.4 kg. The totals are equal, so mass is conserved.",
+        "tests": [
+          {
+            "answer": "9600 ÷ 48 = 200 mol of Ti. Mr of TiCl₄ = 190 so 200 × 190 = 38 000 g.",
+            "expect": 3
+          },
+          {
+            "answer": "Moles of Ti = 200 mol.",
+            "expect": 1
+          },
+          {
+            "answer": "You need more sodium than titanium chloride because there are 4 Na.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

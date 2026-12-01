@@ -555,7 +555,67 @@
         "1 mark each for any two from: cell membrane; cytoplasm; cell wall; ribosomes",
         "Do not accept: nucleus, chloroplast, mitochondria, vacuole"
       ],
-      "explanation": "Both bacterial and plant cells have a cell membrane, cytoplasm, a cell wall and ribosomes. Bacteria do not have a nucleus, chloroplasts, mitochondria or a permanent vacuole."
+      "explanation": "Both bacterial and plant cells have a cell membrane, cytoplasm, a cell wall and ribosomes. Bacteria do not have a nucleus, chloroplasts, mitochondria or a permanent vacuole.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Cell membrane",
+            "hint": "Think about the structure that controls what enters.",
+            "any": [
+              [
+                "membrane"
+              ]
+            ]
+          },
+          {
+            "text": "Cytoplasm",
+            "hint": "Think about where reactions happen.",
+            "any": [
+              [
+                "cytoplasm"
+              ]
+            ]
+          },
+          {
+            "text": "Cell wall",
+            "hint": "Think about the outer layer.",
+            "any": [
+              [
+                "wall"
+              ]
+            ]
+          },
+          {
+            "text": "Ribosomes",
+            "hint": "Think about where proteins are made.",
+            "any": [
+              [
+                "ribosome*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Cell membrane and cytoplasm.",
+        "tests": [
+          {
+            "answer": "Cell membrane and cytoplasm.",
+            "expect": 2
+          },
+          {
+            "answer": "Ribosomes, cell wall",
+            "expect": 2
+          },
+          {
+            "answer": "Nucleus, cytoplasm",
+            "expect": 1
+          },
+          {
+            "answer": "Plasmid and nucleus",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-eukaryotes-and-prokaryotes-q18",
@@ -572,7 +632,45 @@
       "markScheme": [
         "1 mark: a small ring / loop of DNA (found in bacterial cells)"
       ],
-      "explanation": "A plasmid is a small, extra ring of DNA found in the cytoplasm of many bacteria, separate from the main DNA loop."
+      "explanation": "A plasmid is a small, extra ring of DNA found in the cytoplasm of many bacteria, separate from the main DNA loop.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A small ring / loop of DNA (found in bacterial cells)",
+            "hint": "Describe its shape and what it is made of.",
+            "any": [
+              [
+                "ring|loop|circle|circular",
+                "dna|genetic"
+              ]
+            ],
+            "reject": [
+              [
+                "in the nucleus|inside the nucleus|in a nucleus"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A small ring of DNA found in bacterial cells.",
+        "tests": [
+          {
+            "answer": "A small ring of DNA found in bacterial cells.",
+            "expect": 1
+          },
+          {
+            "answer": "a little loop of genetic material",
+            "expect": 1
+          },
+          {
+            "answer": "Part of a bacterium.",
+            "expect": 0
+          },
+          {
+            "answer": "A small loop of DNA in the nucleus.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-eukaryotes-and-prokaryotes-q19",
@@ -591,7 +689,58 @@
         "1 mark: in a prokaryotic cell the genetic material is not enclosed in a nucleus (in eukaryotic cells it is)",
         "1 mark: it is a single loop of DNA / it may also include plasmids"
       ],
-      "explanation": "In eukaryotic cells the DNA is inside a nucleus. In prokaryotic cells it is a single loop of DNA free in the cytoplasm, and there may also be plasmids."
+      "explanation": "In eukaryotic cells the DNA is inside a nucleus. In prokaryotic cells it is a single loop of DNA free in the cytoplasm, and there may also be plasmids.",
+      "rubric": {
+        "points": [
+          {
+            "text": "In a prokaryotic cell the genetic material is not enclosed in a nucleus (in eukaryotic cells it is)",
+            "hint": "Where is the genetic material kept in each type of cell?",
+            "any": [
+              [
+                "nucleus",
+                "not|no|isnt|without|lack*|doesnt|dont|outside"
+              ],
+              [
+                "free|loose",
+                "cytoplasm"
+              ]
+            ],
+            "reject": [
+              [
+                "prokaryotic cells have a nucleus|prokaryotes have a nucleus|prokaryotic dna is in a nucleus|prokaryotic dna is in the nucleus|bacteria have a nucleus|bacterial cells have a nucleus|prokaryotic cell has a nucleus"
+              ]
+            ]
+          },
+          {
+            "text": "It is a single loop of DNA / it may also include plasmids",
+            "hint": "Describe the shape of the DNA in a prokaryotic cell.",
+            "any": [
+              [
+                "loop|ring|circular|circle|plasmid*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In a prokaryotic cell the genetic material is not enclosed in a nucleus, but in a eukaryotic cell it is. It is a single loop of DNA, and there may also be plasmids.",
+        "tests": [
+          {
+            "answer": "In a prokaryotic cell the genetic material is not enclosed in a nucleus, but in a eukaryotic cell it is. It is a single loop of DNA, and there may also be plasmids.",
+            "expect": 2
+          },
+          {
+            "answer": "Prokaryotes have plasmids.",
+            "expect": 1
+          },
+          {
+            "answer": "Prokaryotic cells have a nucleus but it is smaller, and they have plasmids.",
+            "expect": 1
+          },
+          {
+            "answer": "It is smaller.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-eukaryotes-and-prokaryotes-q20",
@@ -617,7 +766,90 @@
         "bacterial cell has a single loop of DNA",
         "bacterial cell has no chloroplasts / no permanent vacuole / no mitochondria"
       ],
-      "explanation": "The key difference is the lack of a nucleus. Bacteria are also much smaller and may contain plasmids, and they lack chloroplasts, mitochondria and a permanent vacuole. Both have a cell wall, so 'cell wall' is not a difference."
+      "explanation": "The key difference is the lack of a nucleus. Bacteria are also much smaller and may contain plasmids, and they lack chloroplasts, mitochondria and a permanent vacuole. Both have a cell wall, so 'cell wall' is not a difference.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Bacterial cell has no nucleus / genetic material not in a nucleus",
+            "hint": "Think about where the DNA is.",
+            "any": [
+              [
+                "nucleus",
+                "no|not|without|lack*|doesnt|dont|isnt"
+              ]
+            ],
+            "reject": [
+              [
+                "prokaryotic cells have a nucleus|prokaryotes have a nucleus|prokaryotic dna is in a nucleus|prokaryotic dna is in the nucleus|bacteria have a nucleus|bacterial cells have a nucleus|prokaryotic cell has a nucleus"
+              ]
+            ]
+          },
+          {
+            "text": "Bacterial cell is much smaller",
+            "hint": "Think about size.",
+            "any": [
+              [
+                "small*|tiny"
+              ],
+              [
+                "big*|larg*",
+                "plant"
+              ]
+            ]
+          },
+          {
+            "text": "Bacterial cell may have plasmids",
+            "hint": "Think about extra DNA.",
+            "any": [
+              [
+                "plasmid*"
+              ]
+            ]
+          },
+          {
+            "text": "Bacterial cell has a single loop of DNA",
+            "hint": "Think about the shape of the DNA.",
+            "any": [
+              [
+                "loop|ring|circular"
+              ]
+            ]
+          },
+          {
+            "text": "Bacterial cell has no chloroplasts / no permanent vacuole / no mitochondria",
+            "hint": "Think about structures only the plant cell has.",
+            "any": [
+              [
+                "chloroplast*|vacuole|mitochondri*",
+                "no|not|without|lack*|doesnt|dont|isnt"
+              ],
+              [
+                "plant*",
+                "chloroplast*|vacuole|mitochondri*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A bacterial cell has no nucleus. A bacterial cell is much smaller than a plant cell.",
+        "tests": [
+          {
+            "answer": "A bacterial cell has no nucleus. A bacterial cell is much smaller than a plant cell.",
+            "expect": 2
+          },
+          {
+            "answer": "Bacteria have plasmids. Plant cells have chloroplasts.",
+            "expect": 2
+          },
+          {
+            "answer": "Bacteria have a cell wall. Bacteria have no nucleus.",
+            "expect": 1
+          },
+          {
+            "answer": "Plant cells have a cell wall and bacteria have a nucleus.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-eukaryotes-and-prokaryotes-q21",
@@ -667,7 +899,49 @@
         "1 mark: eukaryotic",
         "1 mark: because it has a nucleus / its genetic material is enclosed in a nucleus"
       ],
-      "explanation": "The deciding feature is the nucleus. A cell wall does not show it is a prokaryote because plant and algal cells also have cell walls. This could be a plant cell."
+      "explanation": "The deciding feature is the nucleus. A cell wall does not show it is a prokaryote because plant and algal cells also have cell walls. This could be a plant cell.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Eukaryotic",
+            "hint": "Prokaryotic or eukaryotic?",
+            "any": [
+              [
+                "eukaryot*"
+              ]
+            ],
+            "reject": [
+              [
+                "it is prokaryotic|its prokaryotic|cell is prokaryotic|is a prokaryote|is a prokaryotic"
+              ]
+            ]
+          },
+          {
+            "text": "Because it has a nucleus / its genetic material is enclosed in a nucleus",
+            "hint": "Which structure in the table decides it?",
+            "any": [
+              [
+                "nucleus"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Eukaryotic, because it has a nucleus.",
+        "tests": [
+          {
+            "answer": "Eukaryotic, because it has a nucleus.",
+            "expect": 2
+          },
+          {
+            "answer": "Eukaryotic because it has a cell wall.",
+            "expect": 1
+          },
+          {
+            "answer": "It is prokaryotic because it has a cell wall.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-eukaryotes-and-prokaryotes-q22",
@@ -706,7 +980,50 @@
         "1 mark: animal cell is 10 times / 1 order of magnitude larger than the bacterium",
         "1 mark: plant cell is 50 times larger, about 2 orders of magnitude larger than the bacterium"
       ],
-      "explanation": "2 × 10⁻⁵ ÷ 2 × 10⁻⁶ = 10, one order of magnitude. 1 × 10⁻⁴ ÷ 2 × 10⁻⁶ = 50; 50 is closer to 100 than 10 on a powers-of-ten scale (log₁₀ 50 ≈ 1.7), so it is about two orders of magnitude. Both eukaryotic cells are much bigger than the prokaryote."
+      "explanation": "2 × 10⁻⁵ ÷ 2 × 10⁻⁶ = 10, one order of magnitude. 1 × 10⁻⁴ ÷ 2 × 10⁻⁶ = 50; 50 is closer to 100 than 10 on a powers-of-ten scale (log₁₀ 50 ≈ 1.7), so it is about two orders of magnitude. Both eukaryotic cells are much bigger than the prokaryote.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Animal cell is 10 times / 1 order of magnitude larger than the bacterium",
+            "hint": "Divide the animal cell size by the bacterium size.",
+            "any": [
+              [
+                "animal",
+                "10 times|ten times|one order|1 order|10x|x10|10 bigger|10 larger|factor of 10"
+              ]
+            ]
+          },
+          {
+            "text": "Plant cell is 50 times larger, about 2 orders of magnitude larger than the bacterium",
+            "hint": "Divide the plant cell size by the bacterium size.",
+            "any": [
+              [
+                "plant",
+                "50|fifty|two orders|2 orders"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The animal cell is 10 times, or one order of magnitude, larger than the bacterium. The plant cell is 50 times larger than the bacterium, which is about two orders of magnitude.",
+        "tests": [
+          {
+            "answer": "The animal cell is 10 times, or one order of magnitude, larger than the bacterium. The plant cell is 50 times larger than the bacterium, which is about two orders of magnitude.",
+            "expect": 2
+          },
+          {
+            "answer": "The animal cell is one order of magnitude bigger.",
+            "expect": 1
+          },
+          {
+            "answer": "The animal cell is 2 × 10⁻⁵ m and the bacterium is 2 × 10⁻⁶ m.",
+            "expect": 0
+          },
+          {
+            "answer": "The bacterium is the smallest.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-eukaryotes-and-prokaryotes-q23",
@@ -740,7 +1057,67 @@
         "1 mark: 0.05 mm = 50 μm (or 40 μm = 0.04 mm)",
         "1 mark: cell X is longer"
       ],
-      "explanation": "0.05 × 1000 = 50 μm, which is larger than 40 μm, so cell X is longer. Comparing 0.05 with 40 without converting units would wrongly suggest cell Y is longer."
+      "explanation": "0.05 × 1000 = 50 μm, which is larger than 40 μm, so cell X is longer. Comparing 0.05 with 40 without converting units would wrongly suggest cell Y is longer.",
+      "rubric": {
+        "points": [
+          {
+            "text": "0.05 mm = 50 μm (or 40 μm = 0.04 mm)",
+            "hint": "Convert both lengths into the same unit.",
+            "any": [
+              [
+                "50"
+              ],
+              [
+                "0.04"
+              ]
+            ]
+          },
+          {
+            "text": "Cell X is longer",
+            "hint": "Now compare the two lengths.",
+            "any": [
+              [
+                "x"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "y",
+                  "is longer|is bigger|is larger|is the longest|is the longer"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "x",
+                  "is shorter|is smaller"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "0.05 mm × 1000 = 50 μm, which is more than 40 μm, so cell X is longer.",
+        "tests": [
+          {
+            "answer": "0.05 mm × 1000 = 50 μm, which is more than 40 μm, so cell X is longer.",
+            "expect": 2
+          },
+          {
+            "answer": "Cell X",
+            "expect": 1
+          },
+          {
+            "answer": "40 μm = 0.04 mm so Y is longer.",
+            "expect": 1
+          },
+          {
+            "answer": "Y is longer because 40 is bigger than 0.05.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-eukaryotes-and-prokaryotes-q24",
@@ -757,7 +1134,40 @@
       "markScheme": [
         "1 mark: prokaryotic / prokaryotes"
       ],
-      "explanation": "Prokaryotic cells have no nucleus. Eukaryotic cells, such as plant and animal cells, do have a nucleus."
+      "explanation": "Prokaryotic cells have no nucleus. Eukaryotic cells, such as plant and animal cells, do have a nucleus.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Prokaryotic / prokaryotes",
+            "hint": "Give the name for cells with no nucleus.",
+            "any": [
+              [
+                "prokaryot*"
+              ]
+            ],
+            "reject": [
+              [
+                "eukaryot*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Prokaryotic",
+        "tests": [
+          {
+            "answer": "Prokaryotic",
+            "expect": 1
+          },
+          {
+            "answer": "prokaryote",
+            "expect": 1
+          },
+          {
+            "answer": "Eukaryotic",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-eukaryotes-and-prokaryotes-q25",
@@ -778,7 +1188,62 @@
         "1 mark: it is a single loop of DNA free in the cytoplasm (not enclosed in a nucleus)",
         "1 mark: there may also be plasmids / small rings of DNA"
       ],
-      "explanation": "All cells need genetic material to control their activities. In bacteria the DNA is simply not enclosed in a nucleus: it forms a single loop in the cytoplasm, and there may also be plasmids."
+      "explanation": "All cells need genetic material to control their activities. In bacteria the DNA is simply not enclosed in a nucleus: it forms a single loop in the cytoplasm, and there may also be plasmids.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Bacteria do have DNA / genetic material",
+            "hint": "Do bacteria have DNA?",
+            "any": [
+              [
+                "have|has|contain*|do|does|carry|carries|is",
+                "dna|genetic material"
+              ]
+            ]
+          },
+          {
+            "text": "It is a single loop of DNA free in the cytoplasm (not enclosed in a nucleus)",
+            "hint": "Where is the DNA in a bacterial cell?",
+            "any": [
+              [
+                "loop|circular|single|cytoplasm|chromosome"
+              ]
+            ]
+          },
+          {
+            "text": "There may also be plasmids / small rings of DNA",
+            "hint": "What extra DNA might a bacterium have?",
+            "any": [
+              [
+                "plasmid*"
+              ],
+              [
+                "small",
+                "ring*|loop*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Bacteria do have DNA. It is not enclosed in a nucleus: it is a single loop of DNA free in the cytoplasm. There may also be plasmids, which are small rings of DNA.",
+        "tests": [
+          {
+            "answer": "Bacteria do have DNA. It is not enclosed in a nucleus: it is a single loop of DNA free in the cytoplasm. There may also be plasmids, which are small rings of DNA.",
+            "expect": 3
+          },
+          {
+            "answer": "Bacteria do have DNA, it is in the cytoplasm.",
+            "expect": 2
+          },
+          {
+            "answer": "The DNA is in plasmids.",
+            "expect": 2
+          },
+          {
+            "answer": "The student is wrong because bacteria are alive.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-eukaryotes-and-prokaryotes-q26",
@@ -805,7 +1270,199 @@
         "Level 1 (1 to 2 marks): simple statements about one or two structures, with little comparison.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A strong answer is a genuine comparison: it states what all three share (membrane, cytoplasm, ribosomes), what bacteria lack (nucleus, mitochondria, chloroplasts, vacuole), what bacteria have that eukaryotes do not (plasmids, single DNA loop) and where bacteria match plant cells (cell wall). It also comments on the large size difference."
+      "explanation": "A strong answer is a genuine comparison: it states what all three share (membrane, cytoplasm, ribosomes), what bacteria lack (nucleus, mitochondria, chloroplasts, vacuole), what bacteria have that eukaryotes do not (plasmids, single DNA loop) and where bacteria match plant cells (cell wall). It also comments on the large size difference.",
+      "rubric": {
+        "points": [
+          {
+            "text": "All three have a cell membrane and cytoplasm",
+            "hint": "Which structures do all three cells share?",
+            "any": [
+              [
+                "membrane|cytoplasm",
+                "all|both|three|every|also|same|common"
+              ]
+            ]
+          },
+          {
+            "text": "All three contain ribosomes",
+            "hint": "Which small structures for protein synthesis do they all have?",
+            "any": [
+              [
+                "ribosome*"
+              ]
+            ]
+          },
+          {
+            "text": "Animal and plant cells are eukaryotic: genetic material enclosed in a nucleus",
+            "hint": "Where is the DNA in animal and plant cells?",
+            "any": [
+              [
+                "eukaryot*"
+              ],
+              [
+                "animal|plant",
+                "nucleus"
+              ]
+            ],
+            "reject": [
+              [
+                "prokaryotic cells have a nucleus|prokaryotes have a nucleus|prokaryotic dna is in a nucleus|prokaryotic dna is in the nucleus|bacteria have a nucleus|bacterial cells have a nucleus|prokaryotic cell has a nucleus"
+              ]
+            ]
+          },
+          {
+            "text": "Bacterial cells are prokaryotic: no nucleus",
+            "hint": "What do bacteria lack?",
+            "any": [
+              [
+                "bacteri*|prokaryot*",
+                "no|not|without|lack*|doesnt|dont|isnt",
+                "nucleus"
+              ]
+            ],
+            "reject": [
+              [
+                "prokaryotic cells have a nucleus|prokaryotes have a nucleus|prokaryotic dna is in a nucleus|prokaryotic dna is in the nucleus|bacteria have a nucleus|bacterial cells have a nucleus|prokaryotic cell has a nucleus"
+              ]
+            ]
+          },
+          {
+            "text": "Bacterial DNA is a single loop free in the cytoplasm",
+            "hint": "How is bacterial DNA arranged?",
+            "any": [
+              [
+                "loop|circular|single",
+                "dna|genetic|chromosome"
+              ],
+              [
+                "dna|genetic",
+                "cytoplasm"
+              ]
+            ]
+          },
+          {
+            "text": "Bacteria may have plasmids; animal and plant cells do not",
+            "hint": "What extra DNA can bacteria have?",
+            "any": [
+              [
+                "plasmid*"
+              ]
+            ]
+          },
+          {
+            "text": "Bacteria and plant cells both have a cell wall; animal cells do not",
+            "hint": "Which cells have a cell wall?",
+            "any": [
+              [
+                "wall"
+              ]
+            ]
+          },
+          {
+            "text": "Plant cell wall is made of cellulose",
+            "hint": "What is the plant cell wall made of?",
+            "any": [
+              [
+                "cellulose"
+              ]
+            ]
+          },
+          {
+            "text": "Animal and plant cells have mitochondria; bacteria do not",
+            "hint": "Which cells have mitochondria?",
+            "any": [
+              [
+                "mitochondri*"
+              ]
+            ]
+          },
+          {
+            "text": "Plant cells have chloroplasts and a permanent vacuole; bacteria and animal cells do not",
+            "hint": "Which structures are found only in plant cells?",
+            "any": [
+              [
+                "chloroplast*|vacuole"
+              ]
+            ]
+          },
+          {
+            "text": "Bacterial cells are much smaller (about 1 to 5 μm) than animal or plant cells (about 10 to 100 μm)",
+            "hint": "Compare the sizes.",
+            "any": [
+              [
+                "bacteri*|prokaryot*",
+                "small*|tiny|size|times"
+              ],
+              [
+                "animal|plant|eukaryot*",
+                "big*|larg*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 8,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              11
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4,
+              11
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "All three cells have a cell membrane and cytoplasm, and all three contain ribosomes. Animal and plant cells are eukaryotic, so their genetic material is enclosed in a nucleus. Bacterial cells are prokaryotic, so they have no nucleus. Instead, their DNA is a single loop free in the cytoplasm, and they may also have plasmids, which animal and plant cells do not have. Bacteria and plant cells both have a cell wall, but animal cells do not, and the plant cell wall is made of cellulose. Animal and plant cells have mitochondria, but bacteria do not. Plant cells also have chloroplasts and a permanent vacuole. Bacterial cells are much smaller, about 1 to 5 μm, than animal or plant cells, which are about 10 to 100 μm.",
+        "tests": [
+          {
+            "answer": "All three cells have a cell membrane and cytoplasm, and all three contain ribosomes. Animal and plant cells are eukaryotic, so their genetic material is enclosed in a nucleus. Bacterial cells are prokaryotic, so they have no nucleus. Instead, their DNA is a single loop free in the cytoplasm, and they may also have plasmids, which animal and plant cells do not have. Bacteria and plant cells both have a cell wall, but animal cells do not, and the plant cell wall is made of cellulose. Animal and plant cells have mitochondria, but bacteria do not. Plant cells also have chloroplasts and a permanent vacuole. Bacterial cells are much smaller, about 1 to 5 μm, than animal or plant cells, which are about 10 to 100 μm.",
+            "expect": 6
+          },
+          {
+            "answer": "Bacteria have no nucleus, so their DNA is a loop. They have plasmids and a cell wall like plant cells. They all have ribosomes.",
+            "expect": 4
+          },
+          {
+            "answer": "Bacteria have plasmids. Plant cells have chloroplasts.",
+            "expect": 2
+          },
+          {
+            "answer": "They are all cells but they look different.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-eukaryotes-and-prokaryotes-q27",
@@ -849,7 +1506,113 @@
         "Level 1 (1 to 2 marks): simple statement that bacteria are smaller, with no or incorrect calculation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The palisade cell is 100 times (two orders of magnitude) longer than the bacterium. The cheek cell is about 83 times bigger, which is also roughly two orders of magnitude. This shows prokaryotic cells are much smaller than eukaryotic cells, while sub-cellular structures such as ribosomes are smaller still."
+      "explanation": "The palisade cell is 100 times (two orders of magnitude) longer than the bacterium. The cheek cell is about 83 times bigger, which is also roughly two orders of magnitude. This shows prokaryotic cells are much smaller than eukaryotic cells, while sub-cellular structures such as ribosomes are smaller still.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The eukaryotic cells (palisade and cheek) are similar in size to each other",
+            "hint": "Compare the two eukaryotic cells.",
+            "any": [
+              [
+                "similar|same|close|comparable",
+                "palisade|cheek|eukaryot*|size"
+              ]
+            ]
+          },
+          {
+            "text": "The bacterium is much smaller than both eukaryotic cells",
+            "hint": "Compare the prokaryote with the eukaryotes.",
+            "any": [
+              [
+                "bacteri*|prokaryot*",
+                "small*|tiny"
+              ],
+              [
+                "eukaryot*|palisade|cheek",
+                "big*|larg*",
+                "bacteri*|prokaryot*"
+              ]
+            ]
+          },
+          {
+            "text": "Palisade cell ÷ bacterium = 60 ÷ 0.6 = 100 (cheek ÷ bacterium ≈ 83)",
+            "hint": "Divide a eukaryotic cell size by the bacterium size.",
+            "any": [
+              [
+                "100|hundred|83"
+              ]
+            ]
+          },
+          {
+            "text": "About 2 orders of magnitude",
+            "hint": "Express the difference in orders of magnitude.",
+            "any": [
+              [
+                "two orders|2 orders|order* of magnitude"
+              ]
+            ]
+          },
+          {
+            "text": "The ribosome is much smaller than the bacterium: 0.6 ÷ 0.025 = 24 times",
+            "hint": "Compare the ribosome with the bacterium.",
+            "any": [
+              [
+                "24"
+              ],
+              [
+                "ribosome*",
+                "small*|tiny"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              3
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 3,
+            "requires": [
+              2,
+              3
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The palisade cell and the cheek cell are similar in size to each other. The bacterium is much smaller than both eukaryotic cells. The palisade cell is 60 ÷ 0.6 = 100 times longer than the bacterium, and the cheek cell is 50 ÷ 0.6 = about 83 times longer, so both are about two orders of magnitude bigger. The ribosome is smaller still: the bacterium is 0.6 ÷ 0.025 = 24 times longer than a ribosome.",
+        "tests": [
+          {
+            "answer": "The palisade cell and the cheek cell are similar in size to each other. The bacterium is much smaller than both eukaryotic cells. The palisade cell is 60 ÷ 0.6 = 100 times longer than the bacterium, and the cheek cell is 50 ÷ 0.6 = about 83 times longer, so both are about two orders of magnitude bigger. The ribosome is smaller still: the bacterium is 0.6 ÷ 0.025 = 24 times longer than a ribosome.",
+            "expect": 4
+          },
+          {
+            "answer": "The bacterium is much smaller. 60 ÷ 0.6 = 100 times.",
+            "expect": 3
+          },
+          {
+            "answer": "The bacterium is much smaller than the other cells.",
+            "expect": 1
+          },
+          {
+            "answer": "The palisade cell is the biggest at 60.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

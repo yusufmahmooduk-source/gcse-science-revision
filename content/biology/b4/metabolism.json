@@ -493,7 +493,40 @@
       "markScheme": [
         "1 mark: the sum of all the reactions in a cell or the body"
       ],
-      "explanation": "The key word is 'all'. Metabolism is not just digestion or respiration but every reaction in a cell or the body."
+      "explanation": "The key word is 'all'. Metabolism is not just digestion or respiration but every reaction in a cell or the body.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The sum of all the reactions in a cell or the body",
+            "hint": "A definition needs to say how many of the reactions are included.",
+            "any": [
+              [
+                "sum|all|total|every",
+                "reaction*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Metabolism is the sum of all the reactions in a cell or the body.",
+        "tests": [
+          {
+            "answer": "Metabolism is the sum of all the reactions in a cell or the body.",
+            "expect": 1
+          },
+          {
+            "answer": "Reactions in the body.",
+            "expect": 0
+          },
+          {
+            "answer": "Breaking down food to release energy.",
+            "expect": 0
+          },
+          {
+            "answer": "All the chemical reactions that happen in the body.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b4-metabolism-q16",
@@ -514,7 +547,104 @@
         "1 mark: X = glycerol",
         "1 mark: Y = fatty acid(s)"
       ],
-      "explanation": "A lipid molecule is made from one glycerol molecule (X) joined to three fatty acids (Y). Glucose makes carbohydrates and amino acids make proteins, so they are not parts of a lipid."
+      "explanation": "A lipid molecule is made from one glycerol molecule (X) joined to three fatty acids (Y). Glucose makes carbohydrates and amino acids make proteins, so they are not parts of a lipid.",
+      "rubric": {
+        "points": [
+          {
+            "text": "X = glycerol",
+            "hint": "Name the molecule each lipid has one of.",
+            "any": [
+              {
+                "terms": [
+                  "x",
+                  "glycerol"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "glycerol",
+                  "fatty acid*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "y",
+                  "glycerol"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "x",
+                  "fatty acid*",
+                  "y"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Y = fatty acid(s)",
+            "hint": "Name the molecules each lipid has three of.",
+            "any": [
+              {
+                "terms": [
+                  "y",
+                  "fatty acid*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "glycerol",
+                  "fatty acid*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "y",
+                  "glycerol"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "x",
+                  "fatty acid*",
+                  "y"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "X is glycerol and Y is fatty acids.",
+        "tests": [
+          {
+            "answer": "X is glycerol and Y is fatty acids.",
+            "expect": 2
+          },
+          {
+            "answer": "X is glycerol and Y is glucose.",
+            "expect": 1
+          },
+          {
+            "answer": "X is fatty acids and Y is glycerol.",
+            "expect": 0
+          },
+          {
+            "answer": "amino acids",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-metabolism-q17",
@@ -532,7 +662,44 @@
       "markScheme": [
         "1 mark: urea"
       ],
-      "explanation": "Urea is made from excess proteins (amino acids) and excreted in urine. Do not confuse it with urine itself or with uric acid."
+      "explanation": "Urea is made from excess proteins (amino acids) and excreted in urine. Do not confuse it with urine itself or with uric acid.",
+      "rubric": {
+        "points": [
+          {
+            "text": "urea",
+            "hint": "Name the waste substance made from excess amino acids.",
+            "any": [
+              [
+                "urea"
+              ]
+            ],
+            "reject": [
+              [
+                "uric"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Urea",
+        "tests": [
+          {
+            "answer": "Urea",
+            "expect": 1
+          },
+          {
+            "answer": "urine",
+            "expect": 0
+          },
+          {
+            "answer": "uric acid",
+            "expect": 0
+          },
+          {
+            "answer": "urea",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b4-metabolism-q18",
@@ -551,7 +718,61 @@
         "1 mark: respiration transfers energy",
         "1 mark: which is used for (enzyme-controlled) reactions that synthesise new / larger molecules"
       ],
-      "explanation": "Synthesis reactions such as making proteins or glycogen need energy. Respiration supplies that energy, and it is a metabolic reaction itself."
+      "explanation": "Synthesis reactions such as making proteins or glycogen need energy. Respiration supplies that energy, and it is a metabolic reaction itself.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Respiration transfers energy",
+            "hint": "What does respiration provide? Use the correct verb.",
+            "any": [
+              [
+                "respir*",
+                "transfer*|release*|provide*|suppl*|give*",
+                "energy"
+              ]
+            ],
+            "reject": [
+              [
+                "make energy|makes energy|making energy|make more energy|makes more energy|produce energy|produces energy|producing energy|produce more energy|produces more energy|create energy|creates energy|energy is made|energy is produced|energy is created|made energy|produced energy"
+              ]
+            ]
+          },
+          {
+            "text": "Which is used for (enzyme-controlled) reactions that synthesise new / larger molecules",
+            "hint": "What is that energy used for in metabolism?",
+            "any": [
+              [
+                "energy",
+                "build*|synthes*|make*|making|join*|form*",
+                "molecule*|protein*|lipid*|starch|glycogen|cellulose|polymer*|larger"
+              ],
+              [
+                "energy",
+                "synthesis|synthesising|synthesizing"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Respiration transfers energy, which is used for the enzyme-controlled reactions that synthesise new, larger molecules such as proteins and glycogen.",
+        "tests": [
+          {
+            "answer": "Respiration transfers energy, which is used for the enzyme-controlled reactions that synthesise new, larger molecules such as proteins and glycogen.",
+            "expect": 2
+          },
+          {
+            "answer": "Respiration releases energy.",
+            "expect": 1
+          },
+          {
+            "answer": "Respiration makes energy.",
+            "expect": 0
+          },
+          {
+            "answer": "It keeps you alive.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-metabolism-q19",
@@ -570,7 +791,75 @@
         "1 mark: cellulose, made by plants",
         "1 mark: glycogen, made by animals"
       ],
-      "explanation": "Starch and glycogen are energy stores in plants and animals respectively. Cellulose strengthens plant cell walls."
+      "explanation": "Starch and glycogen are energy stores in plants and animals respectively. Cellulose strengthens plant cell walls.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Starch, made by plants",
+            "hint": "Name a storage carbohydrate and the organism that makes it.",
+            "any": [
+              [
+                "starch",
+                "plant*"
+              ]
+            ],
+            "reject": [
+              [
+                "starch animal*|starch - animal*|starch by animal*|starch in animal*|starch is made by animal*|starch is made in animal*|starch made by animal*|animal* make starch|animal* store starch|animal* produce starch|starch and cellulose are made by animal*|starch and cellulose animal*"
+              ]
+            ]
+          },
+          {
+            "text": "Cellulose, made by plants",
+            "hint": "Name the carbohydrate in cell walls and the organism that makes it.",
+            "any": [
+              [
+                "cellulose",
+                "plant*"
+              ]
+            ],
+            "reject": [
+              [
+                "cellulose animal*|cellulose - animal*|cellulose by animal*|cellulose in animal*|cellulose is made by animal*|cellulose is made in animal*|cellulose made by animal*|animal* make cellulose|animal* produce cellulose|starch and cellulose are made by animal*|starch and cellulose animal*"
+              ]
+            ]
+          },
+          {
+            "text": "Glycogen, made by animals",
+            "hint": "Name the storage carbohydrate in animals.",
+            "any": [
+              [
+                "glycogen",
+                "animal*|human*|liver|muscle*"
+              ]
+            ],
+            "reject": [
+              [
+                "glycogen plant*|glycogen - plant*|glycogen by plant*|glycogen in plant*|glycogen is made by plant*|glycogen is made in plant*|glycogen made by plant*|plant* make glycogen|plant* store glycogen|plant* produce glycogen"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Starch is made by plants. Cellulose is made by plants. Glycogen is made by animals.",
+        "tests": [
+          {
+            "answer": "Starch is made by plants. Cellulose is made by plants. Glycogen is made by animals.",
+            "expect": 3
+          },
+          {
+            "answer": "Starch - plants, cellulose - plants, glycogen - plants",
+            "expect": 2
+          },
+          {
+            "answer": "Starch, glycogen and cellulose.",
+            "expect": 0
+          },
+          {
+            "answer": "Glycogen is made by plants. Starch is made by animals. Cellulose is made by animals.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-metabolism-q20",
@@ -589,7 +878,52 @@
         "1 mark: glucose and nitrate ions are used to form amino acids",
         "1 mark: amino acids are joined together to synthesise proteins"
       ],
-      "explanation": "Nitrate ions provide the nitrogen that glucose lacks. The amino acids are the building blocks; proteins are long chains of them."
+      "explanation": "Nitrate ions provide the nitrogen that glucose lacks. The amino acids are the building blocks; proteins are long chains of them.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Glucose and nitrate ions are used to form amino acids",
+            "hint": "What two substances does a plant use to make amino acids?",
+            "any": [
+              [
+                "glucose|sugar*",
+                "nitrate*",
+                "amino acid*"
+              ]
+            ]
+          },
+          {
+            "text": "Amino acids are joined together to synthesise proteins",
+            "hint": "How are amino acids turned into proteins?",
+            "any": [
+              [
+                "amino acid*",
+                "join*|link*|bond*|combin*|chain*|together|assembl*",
+                "protein*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Plants combine glucose with nitrate ions absorbed from the soil to form amino acids. The amino acids are then joined together to synthesise proteins.",
+        "tests": [
+          {
+            "answer": "Plants combine glucose with nitrate ions absorbed from the soil to form amino acids. The amino acids are then joined together to synthesise proteins.",
+            "expect": 2
+          },
+          {
+            "answer": "Amino acids are joined together to make proteins.",
+            "expect": 1
+          },
+          {
+            "answer": "Plants absorb proteins from the soil.",
+            "expect": 0
+          },
+          {
+            "answer": "By photosynthesis.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-metabolism-q21",
@@ -609,7 +943,73 @@
         "1 mark: when proteins are broken down (e.g. digested), amino acids are released / can be reused to build new proteins",
         "1 mark: excess amino acids are broken down to form urea, which is excreted"
       ],
-      "explanation": "Amino acids are both the building blocks and the breakdown products of proteins. Food proteins are digested to amino acids, rebuilt into human proteins, and any excess ends up as urea."
+      "explanation": "Amino acids are both the building blocks and the breakdown products of proteins. Food proteins are digested to amino acids, rebuilt into human proteins, and any excess ends up as urea.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Proteins are synthesised by joining amino acids together",
+            "hint": "How are proteins built?",
+            "any": [
+              {
+                "terms": [
+                  "amino acid*",
+                  "join*|link*|bond*|combin*|chain*|together|assembl*|build*|make*",
+                  "protein*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "protein*",
+                  "made|built|synthes*|from",
+                  "amino acid*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "When proteins are broken down (digested), amino acids are released / reused to build new proteins",
+            "hint": "What happens when proteins are broken down?",
+            "any": [
+              [
+                "protein*",
+                "digest*|broken down|break*|breakdown",
+                "amino acid*"
+              ]
+            ]
+          },
+          {
+            "text": "Excess amino acids are broken down to form urea, which is excreted",
+            "hint": "What happens to amino acids the body does not need?",
+            "any": [
+              [
+                "excess|extra|surplus|too many|not needed|spare|unneeded|unwanted",
+                "urea"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Proteins are synthesised by joining amino acids together. When proteins are broken down, for example in digestion, amino acids are released, and these can be reused to build new proteins. Excess amino acids are broken down to form urea, which is excreted.",
+        "tests": [
+          {
+            "answer": "Proteins are synthesised by joining amino acids together. When proteins are broken down, for example in digestion, amino acids are released, and these can be reused to build new proteins. Excess amino acids are broken down to form urea, which is excreted.",
+            "expect": 3
+          },
+          {
+            "answer": "Proteins are made by joining amino acids. Excess amino acids are turned into urea.",
+            "expect": 2
+          },
+          {
+            "answer": "Amino acids are important for growth.",
+            "expect": 0
+          },
+          {
+            "answer": "Proteins make amino acids.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-metabolism-q22",
@@ -645,7 +1045,59 @@
         "1 mark: more protein / amino acids than the body needs, and these cannot be stored",
         "1 mark: so the excess is broken down to form urea, which is excreted in urine"
       ],
-      "explanation": "The body only uses as many amino acids as it needs for protein synthesis. The rest are broken down, producing more urea for excretion."
+      "explanation": "The body only uses as many amino acids as it needs for protein synthesis. The rest are broken down, producing more urea for excretion.",
+      "rubric": {
+        "points": [
+          {
+            "text": "More protein / amino acids than the body needs, and these cannot be stored",
+            "hint": "Compare the protein eaten with what the body needs.",
+            "any": [
+              [
+                "excess|extra|surplus|more than|too much|too many|not needed|spare|unneeded",
+                "protein*|amino acid*"
+              ],
+              [
+                "more",
+                "protein*|amino acid*",
+                "than"
+              ],
+              [
+                "cannot|cant|not|unable",
+                "be stored|store*"
+              ]
+            ]
+          },
+          {
+            "text": "So the excess is broken down to form urea, which is excreted in urine",
+            "hint": "What happens to the extra amino acids?",
+            "any": [
+              [
+                "urea",
+                "broken down|break*|breakdown|deaminat*|form*|made|turned|convert*|produc*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "On the high-protein diet the person takes in more protein than the body needs, and the extra amino acids cannot be stored. So the excess amino acids are broken down to form urea, which is excreted in the urine.",
+        "tests": [
+          {
+            "answer": "On the high-protein diet the person takes in more protein than the body needs, and the extra amino acids cannot be stored. So the excess amino acids are broken down to form urea, which is excreted in the urine.",
+            "expect": 2
+          },
+          {
+            "answer": "There is more protein than the body needs.",
+            "expect": 1
+          },
+          {
+            "answer": "Because protein makes urine.",
+            "expect": 0
+          },
+          {
+            "answer": "They ate more food.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-metabolism-q23",
@@ -667,7 +1119,93 @@
         "1 mark: build-up example, e.g. glucose → starch / glycogen / cellulose; glycerol + fatty acids → lipid; amino acids → proteins",
         "1 mark: breakdown example, e.g. respiration; excess proteins → urea"
       ],
-      "explanation": "Building up (synthesis) joins small molecules together; breaking down splits large molecules into smaller ones."
+      "explanation": "Building up (synthesis) joins small molecules together; breaking down splits large molecules into smaller ones.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Build-up example, e.g. glucose → starch / glycogen / cellulose; glycerol + fatty acids → lipid; amino acids → proteins",
+            "hint": "Give a reaction that joins small molecules into a larger one.",
+            "any": [
+              {
+                "terms": [
+                  "glucose|sugar*",
+                  "starch|glycogen|cellulose"
+                ],
+                "ordered": true
+              },
+              [
+                "glycerol",
+                "fatty acid*"
+              ],
+              {
+                "terms": [
+                  "amino acid*",
+                  "protein*"
+                ],
+                "ordered": true
+              },
+              [
+                "nitrate*",
+                "amino acid*"
+              ],
+              {
+                "terms": [
+                  "starch|glycogen|cellulose|lipid*|protein*",
+                  "made|built|synthes*|from",
+                  "glucose|sugar*|glycerol|fatty acid*|amino acid*"
+                ],
+                "ordered": true
+              },
+              [
+                "protein synthesis|photosynthesis"
+              ]
+            ]
+          },
+          {
+            "text": "Breakdown example, e.g. respiration; excess proteins → urea",
+            "hint": "Give a reaction that breaks a large molecule down.",
+            "any": [
+              [
+                "respir*"
+              ],
+              {
+                "terms": [
+                  "protein*|amino acid*",
+                  "urea"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "starch|glycogen|lipid*|protein*|fats|fat",
+                  "broken down|break*|digest*|into",
+                  "glucose|sugar*|amino acid*|fatty acid*|glycerol"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Build-up: glucose molecules are joined together to make starch in plants. Breakdown: respiration breaks glucose down to carbon dioxide and water.",
+        "tests": [
+          {
+            "answer": "Build-up: glucose molecules are joined together to make starch in plants. Breakdown: respiration breaks glucose down to carbon dioxide and water.",
+            "expect": 2
+          },
+          {
+            "answer": "Glucose is converted to glycogen.",
+            "expect": 1
+          },
+          {
+            "answer": "Eating and sleeping.",
+            "expect": 0
+          },
+          {
+            "answer": "Growing and moving.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-metabolism-q24",
@@ -686,7 +1224,56 @@
         "1 mark: lipids are synthesised from one glycerol and three fatty acids",
         "1 mark: when lipids are broken down (e.g. in digestion), fatty acids and glycerol are released and can be used to build new lipids (or used for energy)"
       ],
-      "explanation": "Fatty acids and glycerol are the building blocks of lipids. Breaking a lipid down releases them, and they can be reassembled into the body's own lipids."
+      "explanation": "Fatty acids and glycerol are the building blocks of lipids. Breaking a lipid down releases them, and they can be reassembled into the body's own lipids.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Lipids are synthesised from one glycerol and three fatty acids",
+            "hint": "Which small molecules join to make a lipid?",
+            "any": [
+              [
+                "glycerol",
+                "fatty acid*",
+                "join*|synthes*|combin*|build*|built|bond*|made from|made of|make*|together"
+              ],
+              [
+                "three fatty acid*|3 fatty acid*",
+                "glycerol"
+              ]
+            ]
+          },
+          {
+            "text": "When lipids are broken down, fatty acids and glycerol are released and can be used to build new lipids (or for energy)",
+            "hint": "What happens to a lipid when it is broken down?",
+            "any": [
+              [
+                "lipid*|fats|fat",
+                "broken down|break*|digest*|breakdown",
+                "fatty acid*|glycerol"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Lipids are synthesised by joining one glycerol molecule to three fatty acids. When lipids are broken down, for example in digestion, fatty acids and glycerol are released, and these can be used to build new lipids or used for energy.",
+        "tests": [
+          {
+            "answer": "Lipids are synthesised by joining one glycerol molecule to three fatty acids. When lipids are broken down, for example in digestion, fatty acids and glycerol are released, and these can be used to build new lipids or used for energy.",
+            "expect": 2
+          },
+          {
+            "answer": "Lipids are made from glycerol and fatty acids.",
+            "expect": 1
+          },
+          {
+            "answer": "They give you energy.",
+            "expect": 0
+          },
+          {
+            "answer": "Fatty acids and glycerol are found in food.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-metabolism-q25",
@@ -725,7 +1312,74 @@
         "1 mark: starch / glycogen are large, insoluble molecules",
         "1 mark: so they do not affect the movement of water by osmosis / do not move out of the cells"
       ],
-      "explanation": "Lots of dissolved glucose would cause water to move into cells by osmosis. Large insoluble storage molecules avoid this and can be broken back down to glucose when needed."
+      "explanation": "Lots of dissolved glucose would cause water to move into cells by osmosis. Large insoluble storage molecules avoid this and can be broken back down to glucose when needed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Starch / glycogen are large, insoluble molecules",
+            "hint": "Use the properties in the table: think about solubility.",
+            "any": [
+              [
+                "insoluble|not soluble|doesnt dissolve|does not dissolve|cannot dissolve|wont dissolve"
+              ],
+              [
+                "large|big",
+                "molecule*"
+              ],
+              [
+                "compact"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "starch",
+                  "is|are",
+                  "soluble"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "So they do not affect the movement of water by osmosis / do not move out of the cells",
+            "hint": "What would lots of dissolved glucose do to water movement?",
+            "any": [
+              [
+                "osmo*"
+              ],
+              [
+                "cannot|cant|not|doesnt|dont|wont|unable",
+                "move|leave|diffuse|escape|pass",
+                "out|cell*"
+              ],
+              [
+                "stay*|remain*|kept|keep*",
+                "cell*|in place"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Starch is a large, insoluble molecule, so it does not affect the movement of water into or out of the cells by osmosis, and it stays in the cell.",
+        "tests": [
+          {
+            "answer": "Starch is a large, insoluble molecule, so it does not affect the movement of water into or out of the cells by osmosis, and it stays in the cell.",
+            "expect": 2
+          },
+          {
+            "answer": "Starch is insoluble.",
+            "expect": 1
+          },
+          {
+            "answer": "Starch is better for storage.",
+            "expect": 0
+          },
+          {
+            "answer": "Starch is soluble so it is easy to store.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-metabolism-q26",
@@ -740,7 +1394,139 @@
         "Level 1 (1 to 2 marks): gives one or two examples, or only one type of reaction.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Cover both sides of metabolism. Naming the building blocks (glucose, glycerol and fatty acids, amino acids) and the products shows a secure understanding."
+      "explanation": "Cover both sides of metabolism. Naming the building blocks (glucose, glycerol and fatty acids, amino acids) and the products shows a secure understanding.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Metabolism is the sum of all reactions in a cell or body",
+            "hint": "Define metabolism.",
+            "any": [
+              [
+                "sum|all|total|every",
+                "reaction*"
+              ]
+            ]
+          },
+          {
+            "text": "Reactions are enzyme-controlled",
+            "hint": "What controls the reactions?",
+            "any": [
+              [
+                "enzyme*"
+              ]
+            ]
+          },
+          {
+            "text": "Glucose → starch and cellulose in plants, glucose → glycogen in animals",
+            "hint": "Give a carbohydrate made from glucose.",
+            "any": [
+              [
+                "glucose|sugar*",
+                "starch|cellulose|glycogen"
+              ]
+            ]
+          },
+          {
+            "text": "One glycerol + three fatty acids → lipid",
+            "hint": "Give the building blocks of lipids.",
+            "any": [
+              [
+                "glycerol",
+                "fatty acid*"
+              ]
+            ]
+          },
+          {
+            "text": "Glucose + nitrate ions → amino acids (plants)",
+            "hint": "How do plants make amino acids?",
+            "any": [
+              [
+                "nitrate*",
+                "amino acid*"
+              ]
+            ]
+          },
+          {
+            "text": "Amino acids → proteins",
+            "hint": "Give the building blocks of proteins.",
+            "any": [
+              [
+                "amino acid*",
+                "protein*"
+              ]
+            ]
+          },
+          {
+            "text": "Breakdown: respiration (glucose → carbon dioxide + water) or excess proteins → urea",
+            "hint": "Give an example of a breakdown reaction.",
+            "any": [
+              [
+                "respir*",
+                "glucose|energy|carbon dioxide|co2|co₂|break*"
+              ],
+              [
+                "urea",
+                "protein*|amino acid*|excess"
+              ]
+            ]
+          },
+          {
+            "text": "Energy from respiration is used for synthesis",
+            "hint": "Link the breakdown reactions to the building reactions.",
+            "any": [
+              [
+                "energy",
+                "synthes*|build*|making|make|join*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              7
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Metabolism is the sum of all the reactions in a cell or the body, and the reactions are controlled by enzymes. Building reactions include joining glucose to make starch and cellulose in plants, or glycogen in animals. One glycerol and three fatty acids join to form a lipid. Plants combine glucose with nitrate ions to make amino acids, which are joined to make proteins. Breakdown reactions include respiration, which breaks glucose down to carbon dioxide and water and transfers energy, so this energy can be used for synthesis. Excess proteins are broken down to form urea, which is excreted.",
+        "tests": [
+          {
+            "answer": "Metabolism is the sum of all the reactions in a cell or the body, and the reactions are controlled by enzymes. Building reactions include joining glucose to make starch and cellulose in plants, or glycogen in animals. One glycerol and three fatty acids join to form a lipid. Plants combine glucose with nitrate ions to make amino acids, which are joined to make proteins. Breakdown reactions include respiration, which breaks glucose down to carbon dioxide and water and transfers energy, so this energy can be used for synthesis. Excess proteins are broken down to form urea, which is excreted.",
+            "expect": 4
+          },
+          {
+            "answer": "Glucose is made into starch. Amino acids are made into proteins.",
+            "expect": 2
+          },
+          {
+            "answer": "Glucose is joined to make starch. Amino acids join to make proteins. Respiration breaks down glucose, so energy is transferred.",
+            "expect": 3
+          },
+          {
+            "answer": "Metabolism is how fast you use energy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-metabolism-q27",
@@ -756,7 +1542,212 @@
         "Level 1 (1 to 2 marks): simple statements linking one or more small molecules to the large molecule they make.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Organise the answer by molecule type: carbohydrates (sugars), proteins (amino acids), lipids (glycerol and fatty acids). For each, describe how it is built and what it breaks down into. Mentioning energy from respiration and the fate of excess amino acids lifts the answer to Level 3."
+      "explanation": "Organise the answer by molecule type: carbohydrates (sugars), proteins (amino acids), lipids (glycerol and fatty acids). For each, describe how it is built and what it breaks down into. Mentioning energy from respiration and the fate of excess amino acids lifts the answer to Level 3.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Sugars (glucose) are joined to make carbohydrates: starch and cellulose in plants, glycogen in animals",
+            "hint": "How are carbohydrates built?",
+            "any": [
+              {
+                "terms": [
+                  "glucose|sugar*",
+                  "join*|make*|form*|build*|synthes*|convert*|into|bond*|link*",
+                  "starch|cellulose|glycogen|carbohydrate*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "starch|cellulose|glycogen|carbohydrate*",
+                  "made|built|synthes*|from",
+                  "glucose|sugar*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Carbohydrates are broken down to sugars, which can be used in respiration",
+            "hint": "What do carbohydrates break down into?",
+            "any": [
+              {
+                "terms": [
+                  "starch|glycogen|carbohydrate*",
+                  "broken down|break*|digest*|convert*|back",
+                  "glucose|sugar*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Amino acids are joined to synthesise proteins",
+            "hint": "How are proteins built?",
+            "any": [
+              {
+                "terms": [
+                  "amino acid*",
+                  "join*|make*|form*|build*|synthes*|bond*|link*|combin*",
+                  "protein*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "protein*",
+                  "made|built|synthes*|from",
+                  "amino acid*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Plants make amino acids from glucose and nitrate ions",
+            "hint": "Where do plants get amino acids from?",
+            "any": [
+              [
+                "nitrate*",
+                "amino acid*"
+              ]
+            ]
+          },
+          {
+            "text": "Proteins are broken down (digested) to amino acids, which can be rebuilt into new proteins",
+            "hint": "What do proteins break down into?",
+            "any": [
+              {
+                "terms": [
+                  "protein*",
+                  "broken down|break*|digest*",
+                  "amino acid*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Excess amino acids are broken down to urea and excreted",
+            "hint": "What happens to excess amino acids?",
+            "any": [
+              [
+                "urea"
+              ]
+            ]
+          },
+          {
+            "text": "One glycerol and three fatty acids form a lipid",
+            "hint": "How are lipids built?",
+            "any": [
+              {
+                "terms": [
+                  "glycerol|fatty acid*",
+                  "join*|make*|form*|build*|synthes*|bond*|combin*",
+                  "lipid*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "lipid*",
+                  "made|built|synthes*|from",
+                  "glycerol|fatty acid*"
+                ],
+                "ordered": true
+              },
+              [
+                "three fatty acid*|3 fatty acid*"
+              ]
+            ]
+          },
+          {
+            "text": "Lipids are broken down to fatty acids and glycerol",
+            "hint": "What do lipids break down into?",
+            "any": [
+              {
+                "terms": [
+                  "lipid*|fats|fat",
+                  "broken down|break*|digest*",
+                  "fatty acid*|glycerol"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Synthesis reactions are enzyme-controlled and need energy from respiration",
+            "hint": "What do the building reactions need?",
+            "any": [
+              [
+                "energy",
+                "respir*"
+              ],
+              [
+                "enzyme*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Sugars such as glucose are joined together to make carbohydrates: starch and cellulose in plants, and glycogen in animals. Starch and glycogen can be broken down back to glucose, which is used in respiration. Amino acids are joined together to make proteins such as enzymes, and plants make amino acids from glucose and nitrate ions. In digestion, proteins are broken down to amino acids, which can be rebuilt into new proteins, and excess amino acids are broken down to urea, which is excreted. One glycerol and three fatty acids join to make a lipid, and lipids are broken down to fatty acids and glycerol. These synthesis reactions are controlled by enzymes and need energy from respiration. So these small molecules are both the building blocks and the breakdown products, which means materials can be stored, transported and reused.",
+        "tests": [
+          {
+            "answer": "Sugars such as glucose are joined together to make carbohydrates: starch and cellulose in plants, and glycogen in animals. Starch and glycogen can be broken down back to glucose, which is used in respiration. Amino acids are joined together to make proteins such as enzymes, and plants make amino acids from glucose and nitrate ions. In digestion, proteins are broken down to amino acids, which can be rebuilt into new proteins, and excess amino acids are broken down to urea, which is excreted. One glycerol and three fatty acids join to make a lipid, and lipids are broken down to fatty acids and glycerol. These synthesis reactions are controlled by enzymes and need energy from respiration. So these small molecules are both the building blocks and the breakdown products, which means materials can be stored, transported and reused.",
+            "expect": 6
+          },
+          {
+            "answer": "Glucose is joined to make starch. Amino acids join to make proteins. Glycerol and fatty acids join to make lipids.",
+            "expect": 3
+          },
+          {
+            "answer": "Glucose is joined to make starch, and starch is broken down to glucose. Amino acids join to make proteins, so proteins are broken down to amino acids. Glycerol and fatty acids join to make lipids.",
+            "expect": 4
+          },
+          {
+            "answer": "They are all nutrients that give you energy.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

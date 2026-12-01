@@ -553,7 +553,49 @@
       "acceptedAnswers": [
         "rate of flow of charge",
         "flow of charge"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The rate of flow of (electrical) charge",
+            "hint": "Current is not just a flow: say what it measures about that flow.",
+            "any": [
+              [
+                "rate",
+                "flow*|mov*|pass*",
+                "charge*"
+              ],
+              [
+                "charge*|coulomb*",
+                "flow*|mov*|pass*",
+                "per second|each second|every second|per unit time|per s|in one second|in 1 second"
+              ],
+              [
+                "coulomb per second|coulombs per second|coulombe per second|coulombes per second|coulombed per second|coulombd per second|coulombing per second|coulomber per second|coulombest per second|coulombion per second|coulombions per second|charge per second|charge per unit time"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Electric current is the rate of flow of electrical charge.",
+        "tests": [
+          {
+            "answer": "Electric current is the rate of flow of electrical charge.",
+            "expect": 1
+          },
+          {
+            "answer": "Current is the amount of charge passing a point each second.",
+            "expect": 1
+          },
+          {
+            "answer": "The flow of charge.",
+            "expect": 0
+          },
+          {
+            "answer": "It is how much electricity is in the wire.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-charge-and-current-q19",
@@ -573,7 +615,58 @@
         "source of potential difference",
         "cell",
         "battery"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The circuit must be closed / complete",
+            "hint": "Think about the shape of the path the charge must follow.",
+            "any": [
+              [
+                "closed|complete|unbroken|full|continuous",
+                "circuit|loop|path"
+              ],
+              [
+                "no|without",
+                "gap*|break*"
+              ]
+            ]
+          },
+          {
+            "text": "There must be a source of potential difference (cell / battery / power supply)",
+            "hint": "What makes the charge move in the first place?",
+            "any": [
+              [
+                "potential difference|pd|p.d|voltage|cell|battery|batteries|power supply|power pack|emf"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "The circuit must be closed (complete), and there must be a source of potential difference such as a cell or battery.",
+        "tests": [
+          {
+            "answer": "The circuit must be closed (complete), and there must be a source of potential difference such as a cell or battery.",
+            "expect": 2
+          },
+          {
+            "answer": "A complete circuit and a battery.",
+            "expect": 2
+          },
+          {
+            "answer": "The circuit must be complete.",
+            "expect": 1
+          },
+          {
+            "answer": "A switch, a lamp and a complete circuit.",
+            "expect": 0
+          },
+          {
+            "answer": "Wires and electricity.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-charge-and-current-q20",
@@ -591,7 +684,108 @@
         "ampere",
         "amp",
         "coulomb"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Current: ampere (A)",
+            "hint": "Give the unit of current.",
+            "any": [
+              [
+                "current",
+                "amp*"
+              ],
+              {
+                "terms": [
+                  "amp*",
+                  "coulomb*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "current",
+                  "coulomb*",
+                  "charge"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "charge",
+                  "amp*",
+                  "current"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Charge: coulomb (C)",
+            "hint": "Give the unit of charge.",
+            "any": [
+              [
+                "charge",
+                "coulomb*"
+              ],
+              {
+                "terms": [
+                  "amp*",
+                  "coulomb*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "current",
+                  "coulomb*",
+                  "charge"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "charge",
+                  "amp*",
+                  "current"
+                ],
+                "ordered": true
+              },
+              [
+                "charge",
+                "volt*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Current is measured in amperes (A) and charge is measured in coulombs (C).",
+        "tests": [
+          {
+            "answer": "Current is measured in amperes (A) and charge is measured in coulombs (C).",
+            "expect": 2
+          },
+          {
+            "answer": "Current is in amps and charge is in coulombs.",
+            "expect": 2
+          },
+          {
+            "answer": "Current is measured in amps. Charge is measured in volts.",
+            "expect": 1
+          },
+          {
+            "answer": "Current is in coulombs and charge is in amps.",
+            "expect": 0
+          },
+          {
+            "answer": "Volts and watts.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-charge-and-current-q21",
@@ -611,6 +805,83 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><line x1=\"40\" y1=\"40\" x2=\"194\" y2=\"40\"/><line x1=\"206\" y1=\"40\" x2=\"360\" y2=\"40\"/><g transform=\"translate(200 40)\"><line x1=\"-6\" y1=\"-16\" x2=\"-6\" y2=\"16\"/><line x1=\"6\" y1=\"-8\" x2=\"6\" y2=\"8\" stroke-width=\"5\"/></g><line x1=\"40\" y1=\"40\" x2=\"40\" y2=\"107\"/><line x1=\"40\" y1=\"133\" x2=\"40\" y2=\"200\"/><g transform=\"translate(40 120) rotate(90)\"><circle r=\"13\"/></g><text x=\"40\" y=\"125\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"16\" y=\"125\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">X</text><line x1=\"360\" y1=\"40\" x2=\"360\" y2=\"107\"/><line x1=\"360\" y1=\"133\" x2=\"360\" y2=\"200\"/><g transform=\"translate(360 120) rotate(90)\"><circle r=\"13\"/></g><text x=\"360\" y=\"125\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"380\" y=\"125\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">Z</text><line x1=\"40\" y1=\"200\" x2=\"82\" y2=\"200\"/><line x1=\"108\" y1=\"200\" x2=\"150\" y2=\"200\"/><g transform=\"translate(95 200)\"><circle r=\"13\"/><line x1=\"-9.2\" y1=\"-9.2\" x2=\"9.2\" y2=\"9.2\"/><line x1=\"-9.2\" y1=\"9.2\" x2=\"9.2\" y2=\"-9.2\"/></g><line x1=\"150\" y1=\"200\" x2=\"187\" y2=\"200\"/><line x1=\"213\" y1=\"200\" x2=\"250\" y2=\"200\"/><g transform=\"translate(200 200)\"><circle r=\"13\"/></g><text x=\"200\" y=\"205\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"200\" y=\"232\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Y</text><line x1=\"250\" y1=\"200\" x2=\"292\" y2=\"200\"/><line x1=\"318\" y1=\"200\" x2=\"360\" y2=\"200\"/><g transform=\"translate(305 200)\"><circle r=\"13\"/><line x1=\"-9.2\" y1=\"-9.2\" x2=\"9.2\" y2=\"9.2\"/><line x1=\"-9.2\" y1=\"9.2\" x2=\"9.2\" y2=\"-9.2\"/></g></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "There is only one path / loop for the charge to flow",
+            "hint": "Describe how many routes the charge can take in this circuit.",
+            "any": [
+              [
+                "one|single|only",
+                "path|loop|route|way round|branch"
+              ],
+              [
+                "no",
+                "junction*|branch*"
+              ]
+            ]
+          },
+          {
+            "text": "Charge is not used up, so the rate of flow is the same at every point",
+            "hint": "Say what happens to the charge as it goes round, and what that means for the rate of flow.",
+            "any": [
+              [
+                "charge*|electron*|current",
+                "not|isnt|arent|never",
+                "used up|lost|destroyed|consumed|run out|absorbed"
+              ],
+              [
+                "charge*|electron*",
+                "conserved"
+              ],
+              [
+                "same",
+                "rate",
+                "charge*|electron*|flow"
+              ],
+              [
+                "same",
+                "charge*|electron*",
+                "pass*|flow*",
+                "each second|per second|every second"
+              ]
+            ],
+            "reject": [
+              [
+                "current|charge*|electron*",
+                "used up|get used|gets used|gete used|getes used|geted used|getd used|geting used|geter used|getest used|getion used|getions used|absorbed by"
+              ],
+              [
+                "current",
+                "decreas*|less|smaller|drops"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In a series circuit there is only one loop for the charge to flow round. The charge is not used up by the components, so the same amount of charge passes every point each second and the current is the same everywhere.",
+        "tests": [
+          {
+            "answer": "In a series circuit there is only one loop for the charge to flow round. The charge is not used up by the components, so the same amount of charge passes every point each second and the current is the same everywhere.",
+            "expect": 2
+          },
+          {
+            "answer": "There is only one path, and the charge is conserved, so the same current flows through each ammeter.",
+            "expect": 2
+          },
+          {
+            "answer": "It is a single loop so the current is the same.",
+            "expect": 1
+          },
+          {
+            "answer": "Because they are in series.",
+            "expect": 0
+          },
+          {
+            "answer": "There is only one path but the lamps use up some of the current.",
+            "expect": 1
+          }
+        ]
       }
     },
     {
@@ -631,6 +902,83 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 400 220\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><line x1=\"40\" y1=\"40\" x2=\"114\" y2=\"40\"/><line x1=\"126\" y1=\"40\" x2=\"200\" y2=\"40\"/><g transform=\"translate(120 40)\"><line x1=\"-6\" y1=\"-16\" x2=\"-6\" y2=\"16\"/><line x1=\"6\" y1=\"-8\" x2=\"6\" y2=\"8\" stroke-width=\"5\"/></g><line x1=\"200\" y1=\"40\" x2=\"264\" y2=\"40\"/><line x1=\"296\" y1=\"40\" x2=\"360\" y2=\"40\"/><g transform=\"translate(280 40)\"><circle cx=\"-14\" r=\"2.5\" fill=\"currentColor\"/><circle cx=\"14\" r=\"2.5\" fill=\"currentColor\"/><line x1=\"-14\" y1=\"0\" x2=\"14\" y2=\"0\"/></g><text x=\"280\" y=\"18\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">switch</text><line x1=\"40\" y1=\"40\" x2=\"40\" y2=\"180\"/><line x1=\"360\" y1=\"40\" x2=\"360\" y2=\"180\"/><line x1=\"40\" y1=\"180\" x2=\"107\" y2=\"180\"/><line x1=\"133\" y1=\"180\" x2=\"200\" y2=\"180\"/><g transform=\"translate(120 180)\"><circle r=\"13\"/><line x1=\"-9.2\" y1=\"-9.2\" x2=\"9.2\" y2=\"9.2\"/><line x1=\"-9.2\" y1=\"9.2\" x2=\"9.2\" y2=\"-9.2\"/></g><text x=\"120\" y=\"212\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">lamp</text><line x1=\"200\" y1=\"180\" x2=\"267\" y2=\"180\"/><line x1=\"293\" y1=\"180\" x2=\"360\" y2=\"180\"/><g transform=\"translate(280 180)\"><circle r=\"13\"/><line x1=\"-9.2\" y1=\"-9.2\" x2=\"9.2\" y2=\"9.2\"/><line x1=\"-9.2\" y1=\"9.2\" x2=\"9.2\" y2=\"-9.2\"/></g><text x=\"280\" y=\"212\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">lamp</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "The circuit is no longer closed / complete",
+            "hint": "What does opening the switch do to the loop?",
+            "any": [
+              [
+                "circuit|loop|path",
+                "open|broken|incomplete|break*|gap"
+              ],
+              [
+                "circuit|loop",
+                "not|no longer|isnt",
+                "complete|closed"
+              ],
+              [
+                "break*|gap",
+                "circuit|loop"
+              ]
+            ]
+          },
+          {
+            "text": "So the current becomes zero everywhere in the loop (at the same time)",
+            "hint": "Say what the current becomes, and where.",
+            "any": [
+              [
+                "current|charge",
+                "zero|stop*|0|none|ceases",
+                "everywhere|all points|every point|every part|all parts|throughout|any point|each point|all the way round|all around|all round|all three|each ammeter|every ammeter|all the ammeters|all ammeters|anywhere|whole circuit|entire circuit|every component|both lamps|all of the circuit"
+              ],
+              [
+                "no",
+                "current|charge",
+                "everywhere|all points|every point|every part|all parts|throughout|any point|each point|all the way round|all around|all round|all three|each ammeter|every ammeter|all the ammeters|all ammeters|anywhere|whole circuit|entire circuit|any part|both lamps"
+              ]
+            ],
+            "reject": [
+              [
+                "only|just",
+                "near|next to|at|after|beside",
+                "switch"
+              ],
+              [
+                "one lamp",
+                "still"
+              ],
+              [
+                "current",
+                "decreas*|smaller|reduc*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Opening the switch breaks the circuit, so it is no longer a complete loop. Charge cannot flow round, so the current becomes zero everywhere in the circuit at the same time.",
+        "tests": [
+          {
+            "answer": "Opening the switch breaks the circuit, so it is no longer a complete loop. Charge cannot flow round, so the current becomes zero everywhere in the circuit at the same time.",
+            "expect": 2
+          },
+          {
+            "answer": "The circuit is now incomplete so the current stops everywhere.",
+            "expect": 2
+          },
+          {
+            "answer": "The circuit is broken.",
+            "expect": 1
+          },
+          {
+            "answer": "The lamps go off.",
+            "expect": 0
+          },
+          {
+            "answer": "There is a gap in the circuit so the current stops only next to the switch.",
+            "expect": 1
+          }
+        ]
       }
     },
     {
@@ -650,7 +998,97 @@
         "charge already in wires",
         "battery provides potential difference",
         "energy store runs down"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The charge (free electrons) is already in the wires / components",
+            "hint": "Where is the charge before the battery is connected?",
+            "any": [
+              [
+                "charge*|electron*",
+                "already",
+                "wire*|circuit|component*|metal*|everywhere"
+              ],
+              [
+                "wire*|metal*|component*",
+                "contain*|have|has|full of|made of",
+                "free electron*|charge*|delocali electron*|delocalis electron*|delocalie electron*|delocalies electron*|delocalied electron*|delocalid electron*|delocaliing electron*|delocalier electron*|delocaliest electron*|delocaliion electron*|delocaliions electron*"
+              ],
+              [
+                "free electron*|delocali electron*|delocalis electron*|delocalie electron*|delocalies electron*|delocalied electron*|delocalid electron*|delocaliing electron*|delocalier electron*|delocaliest electron*|delocaliion electron*|delocaliions electron*",
+                "in",
+                "wire*|metal*"
+              ]
+            ]
+          },
+          {
+            "text": "The battery provides a potential difference that makes the charge move",
+            "hint": "What does the battery actually supply to the circuit?",
+            "any": [
+              [
+                "battery|cell",
+                "provide*|give*|supply|supplies|create*|produce*|sets up|set up",
+                "potential difference|pd|p.d|voltage"
+              ],
+              [
+                "potential difference|pd|p.d|voltage",
+                "make*|cause*|force*|push*|drive*",
+                "charge*|electron*"
+              ]
+            ]
+          },
+          {
+            "text": "What runs out is the battery's (chemical) energy store, not the charge",
+            "hint": "Think about what actually gets used up as the battery goes flat.",
+            "any": [
+              [
+                "energy",
+                "run out|runs out|rune out|runes out|runed out|rund out|runing out|runer out|runest out|runion out|runions out|run down|runs down|rune down|runes down|runed down|rund down|runing down|runer down|runest down|runion down|runions down|used up|decreas*|empt*|deplet*|goes down|transferred"
+              ],
+              [
+                "chemical",
+                "store|energy",
+                "run*|used|decreas*|empt*|deplet*"
+              ]
+            ],
+            "reject": [
+              [
+                "battery|cell",
+                "store*",
+                "charge"
+              ],
+              [
+                "charge*|electron*",
+                "used up|run out|runs out|rune out|runes out|runed out|rund out|runing out|runer out|runest out|runion out|runions out"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The charge, in the form of free electrons, is already in the wires and components; the battery does not store it. The battery provides a potential difference that makes the charge move round the circuit. What runs out is the battery's chemical energy store, not the charge, which is not used up.",
+        "tests": [
+          {
+            "answer": "The charge, in the form of free electrons, is already in the wires and components; the battery does not store it. The battery provides a potential difference that makes the charge move round the circuit. What runs out is the battery's chemical energy store, not the charge, which is not used up.",
+            "expect": 3
+          },
+          {
+            "answer": "The free electrons are already in the wires. The battery gives a potential difference that pushes them round. The battery's energy store runs down.",
+            "expect": 3
+          },
+          {
+            "answer": "Electrons are already in the metal wires. The battery provides a voltage.",
+            "expect": 2
+          },
+          {
+            "answer": "The battery doesn't store charge.",
+            "expect": 0
+          },
+          {
+            "answer": "The battery runs out of charge because the electrons are used up.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-charge-and-current-q24",
@@ -669,6 +1107,68 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><line x1=\"40\" y1=\"40\" x2=\"154\" y2=\"40\"/><line x1=\"166\" y1=\"40\" x2=\"280\" y2=\"40\"/><g transform=\"translate(160 40)\"><line x1=\"-6\" y1=\"-16\" x2=\"-6\" y2=\"16\"/><line x1=\"6\" y1=\"-8\" x2=\"6\" y2=\"8\" stroke-width=\"5\"/></g><text x=\"160\" y=\"20\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">cell</text><line x1=\"40\" y1=\"40\" x2=\"40\" y2=\"160\"/><line x1=\"280\" y1=\"40\" x2=\"280\" y2=\"160\"/><line x1=\"40\" y1=\"160\" x2=\"147\" y2=\"160\"/><line x1=\"173\" y1=\"160\" x2=\"280\" y2=\"160\"/><g transform=\"translate(160 160)\"><circle r=\"13\"/><line x1=\"-9.2\" y1=\"-9.2\" x2=\"9.2\" y2=\"9.2\"/><line x1=\"-9.2\" y1=\"9.2\" x2=\"9.2\" y2=\"-9.2\"/></g><text x=\"160\" y=\"192\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">lamp</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Use an ammeter",
+            "hint": "Name the meter that measures current.",
+            "any": [
+              [
+                "ammeter"
+              ]
+            ]
+          },
+          {
+            "text": "Connected in series with the lamp",
+            "hint": "Say how the meter is placed relative to the lamp.",
+            "any": [
+              [
+                "series"
+              ],
+              [
+                "same",
+                "loop",
+                "lamp"
+              ]
+            ],
+            "reject": [
+              [
+                "parallel|across the lamp"
+              ],
+              [
+                "voltmeter"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Use an ammeter, connected in series with the lamp so that the same current flows through the ammeter and the lamp.",
+        "tests": [
+          {
+            "answer": "Use an ammeter, connected in series with the lamp so that the same current flows through the ammeter and the lamp.",
+            "expect": 2
+          },
+          {
+            "answer": "An ammeter in series with the lamp.",
+            "expect": 2
+          },
+          {
+            "answer": "Use an ammeter.",
+            "expect": 1
+          },
+          {
+            "answer": "Connect an ammeter in parallel with the lamp.",
+            "expect": 1
+          },
+          {
+            "answer": "Connect a voltmeter in series.",
+            "expect": 0
+          },
+          {
+            "answer": "Put a meter next to it.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -683,7 +1183,151 @@
         "Level 2 (3 to 4 marks): correct use of Q = I t with a correct worked example showing doubling, and a conclusion that notes the time must be constant.",
         "Level 1 (1 to 2 marks): states the equation or makes a correct conclusion with limited support."
       ],
-      "explanation": "Because Q = I t, with t fixed, Q is proportional to I. A worked pair of values makes the evaluation convincing."
+      "explanation": "Because Q = I t, with t fixed, Q is proportional to I. A worked pair of values makes the evaluation convincing.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Q = I t",
+            "hint": "State the equation linking charge, current and time.",
+            "any": [
+              [
+                "q i t|q it|q i x t|charge current time|charge flow current time|charge current x time|charge flow current x time|charge equals current times time|charge flow equals current times time|charge current multiplied by time|charge flow current multiplied by time|charge current times time|charge flow current times time"
+              ]
+            ]
+          },
+          {
+            "text": "One minute = 60 s",
+            "hint": "Convert the time into the right unit.",
+            "any": [
+              [
+                "60 s|60 seconds|60s|sixty seconds"
+              ],
+              [
+                "60",
+                "seconds|s"
+              ]
+            ]
+          },
+          {
+            "text": "The time must stay the same (constant)",
+            "hint": "Say what must not change for the statement to hold.",
+            "any": [
+              [
+                "time",
+                "same|constant|fixed|unchanged|does not change|doesnt change|stay*|kept"
+              ]
+            ]
+          },
+          {
+            "text": "Q is directly proportional to I when t is constant",
+            "hint": "Describe the relationship between charge and current.",
+            "any": [
+              [
+                "proportional"
+              ]
+            ],
+            "reject": [
+              [
+                "inversely proportional"
+              ]
+            ]
+          },
+          {
+            "text": "Worked example showing doubling, e.g. 0.5 A gives 30 C and 1.0 A gives 60 C",
+            "hint": "Put some numbers in: two currents and the charges they give.",
+            "any": [
+              [
+                "60",
+                "c|coulomb*"
+              ],
+              [
+                "a|amp*",
+                "c|coulomb*",
+                "doubl*|twice|2 times|two times"
+              ]
+            ]
+          },
+          {
+            "text": "So the statement is correct",
+            "hint": "Reach a conclusion about the student's statement.",
+            "any": [
+              [
+                "yes|correct|right|true|valid|agree*"
+              ]
+            ],
+            "reject": [
+              [
+                "incorrect|wrong|false|not correct|not true|disagree"
+              ]
+            ]
+          },
+          {
+            "text": "Current is the rate of flow of charge, so twice the current means twice as many coulombs per second",
+            "hint": "Link the idea to what current is.",
+            "any": [
+              [
+                "rate",
+                "flow",
+                "charge"
+              ],
+              [
+                "coulomb*|charge",
+                "per second|each second|every second"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The equation is Q = I t. One minute is 60 s, so for a current of 0.5 A, Q = 0.5 × 60 = 30 C, and for a current of 1.0 A, Q = 1.0 × 60 = 60 C, which is double. So the charge is directly proportional to the current when the time is constant, and the statement is correct. Current is the rate of flow of charge, so twice the current means twice as many coulombs pass each second. However, this is only true because the time stays the same at one minute.",
+        "tests": [
+          {
+            "answer": "The equation is Q = I t. One minute is 60 s, so for a current of 0.5 A, Q = 0.5 × 60 = 30 C, and for a current of 1.0 A, Q = 1.0 × 60 = 60 C, which is double. So the charge is directly proportional to the current when the time is constant, and the statement is correct. Current is the rate of flow of charge, so twice the current means twice as many coulombs pass each second. However, this is only true because the time stays the same at one minute.",
+            "expect": 4
+          },
+          {
+            "answer": "Q = I t. Using 60 seconds, 2 A gives 120 C and 4 A gives 240 C, which is double. So the student is correct, as long as the time stays the same.",
+            "expect": 4
+          },
+          {
+            "answer": "Q = I t, so the charge is proportional to the current and the statement is correct.",
+            "expect": 2
+          },
+          {
+            "answer": "Yes because more current means more charge.",
+            "expect": 1
+          },
+          {
+            "answer": "The statement is wrong because current is used up.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-charge-and-current-q26",
@@ -698,7 +1342,174 @@
         "Level 2 (3 to 4 marks): some correct explanation of current and the conditions needed, with the equation or the idea that current is the same in a loop.",
         "Level 1 (1 to 2 marks): simple statements, such as 'current is a flow of charge' or 'you need a battery'."
       ],
-      "explanation": "Top answers link all three parts: what current is (rate of flow of charge), why it needs a closed loop and a potential difference, and why it is constant in a single loop (charge is conserved)."
+      "explanation": "Top answers link all three parts: what current is (rate of flow of charge), why it needs a closed loop and a potential difference, and why it is constant in a single loop (charge is conserved).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Current is a flow of electrical charge (free electrons in metals)",
+            "hint": "Say what an electric current is made of.",
+            "any": [
+              [
+                "flow*|mov*",
+                "charge*|electron*"
+              ]
+            ]
+          },
+          {
+            "text": "The size of the current is the rate of flow of charge; 1 A = 1 C per second",
+            "hint": "Say how the size of the current is measured.",
+            "any": [
+              [
+                "rate",
+                "flow*",
+                "charge*"
+              ],
+              [
+                "coulomb*|charge",
+                "per second|each second|every second"
+              ]
+            ]
+          },
+          {
+            "text": "Q = I t",
+            "hint": "Give the equation linking charge, current and time.",
+            "any": [
+              [
+                "q i t|q it|q i x t|charge current time|charge flow current time|charge current x time|charge flow current x time|charge equals current times time|charge flow equals current times time|charge current multiplied by time|charge flow current multiplied by time|charge current times time|charge flow current times time"
+              ]
+            ]
+          },
+          {
+            "text": "Q in coulombs, I in amperes, t in seconds",
+            "hint": "Give the unit of each quantity.",
+            "any": [
+              [
+                "coulomb*",
+                "amp*"
+              ],
+              [
+                "coulomb*",
+                "second*"
+              ]
+            ]
+          },
+          {
+            "text": "A closed / complete circuit is needed",
+            "hint": "What must the circuit be like for charge to flow?",
+            "any": [
+              [
+                "closed|complete|unbroken|full|continuous",
+                "circuit|loop"
+              ]
+            ]
+          },
+          {
+            "text": "A source of potential difference (cell / battery) is needed",
+            "hint": "What makes the charge move?",
+            "any": [
+              [
+                "potential difference|pd|p.d|voltage|cell|battery|power supply"
+              ]
+            ]
+          },
+          {
+            "text": "In a single closed loop the current is the same at all points",
+            "hint": "Describe the current at different points in one loop.",
+            "any": [
+              [
+                "current",
+                "same",
+                "everywhere|all points|every point|every part|all parts|throughout|any point|each point|all the way round|all around|all round|all three|each ammeter|every ammeter|all the ammeters|all ammeters"
+              ]
+            ]
+          },
+          {
+            "text": "Charge is not used up (energy is transferred); opening a switch stops the current everywhere",
+            "hint": "Explain why the current doesn't change around the loop.",
+            "any": [
+              [
+                "charge*|electron*|current",
+                "not|isnt|arent|never",
+                "used up|lost|destroyed|consumed"
+              ],
+              [
+                "charge*",
+                "conserved"
+              ],
+              [
+                "switch",
+                "stop*|zero",
+                "everywhere"
+              ]
+            ],
+            "reject": [
+              [
+                "current|charge*|electron*",
+                "used up|get used|gets used|gete used|getes used|geted used|getd used|geting used|geter used|getest used|getion used|getions used"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "An electric current is a flow of electrical charge; in metal wires the charge is carried by free electrons. The size of the current is the rate of flow of charge, so 1 A means 1 coulomb of charge passing a point per second. The equation is Q = I t, where Q is charge in coulombs, I is current in amperes and t is time in seconds. For a current to flow there must be a closed circuit and a source of potential difference, such as a cell or battery, to make the charge move. In a single closed loop the current is the same at every point, because charge is not used up; the components only transfer energy. This means opening a switch anywhere stops the current everywhere.",
+        "tests": [
+          {
+            "answer": "An electric current is a flow of electrical charge; in metal wires the charge is carried by free electrons. The size of the current is the rate of flow of charge, so 1 A means 1 coulomb of charge passing a point per second. The equation is Q = I t, where Q is charge in coulombs, I is current in amperes and t is time in seconds. For a current to flow there must be a closed circuit and a source of potential difference, such as a cell or battery, to make the charge move. In a single closed loop the current is the same at every point, because charge is not used up; the components only transfer energy. This means opening a switch anywhere stops the current everywhere.",
+            "expect": 6
+          },
+          {
+            "answer": "Current is the rate of flow of charge, carried by electrons. Q = I t with charge in coulombs, current in amps and time in seconds. You need a complete circuit and a battery to give a potential difference. The current is the same everywhere in a loop because charge is not used up.",
+            "expect": 6
+          },
+          {
+            "answer": "Current is a flow of charge. You need a complete circuit and a battery.",
+            "expect": 3
+          },
+          {
+            "answer": "Current is electricity. You need a battery.",
+            "expect": 1
+          },
+          {
+            "answer": "Electricity flows round and the bulbs use it up.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-charge-and-current-q27",
@@ -735,7 +1546,57 @@
         "Q = I t",
         "I = Q ÷ t",
         "charge = current × time"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Q = I t (charge flow = current × time)",
+            "hint": "Write the equation with charge as the subject.",
+            "any": [
+              [
+                "q i t|q it|q i x t|charge current time|charge flow current time|charge current x time|charge flow current x time|charge equals current times time|charge flow equals current times time|charge current multiplied by time|charge flow current multiplied by time|charge current times time|charge flow current times time"
+              ]
+            ]
+          },
+          {
+            "text": "I = Q ÷ t",
+            "hint": "Rearrange so current is the subject.",
+            "any": [
+              [
+                "i q t|i q divided by t|i q over t|current charge time|current charge flow time|current charge divided by time|current charge flow divided by time|current equals charge divided by time|current equals charge flow divided by time"
+              ]
+            ],
+            "reject": [
+              [
+                "i q x t|current charge x time|current charge times time|current charge flow times time|current charge multiplied|current charge flow multiplied|i t q|current time charge"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Q = I t (charge flow = current × time), so I = Q ÷ t.",
+        "tests": [
+          {
+            "answer": "Q = I t (charge flow = current × time), so I = Q ÷ t.",
+            "expect": 2
+          },
+          {
+            "answer": "Charge flow = current × time. Current = charge flow / time.",
+            "expect": 2
+          },
+          {
+            "answer": "Q = I t",
+            "expect": 1
+          },
+          {
+            "answer": "Q = I t, so I = Q x t",
+            "expect": 1
+          },
+          {
+            "answer": "V = I R",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

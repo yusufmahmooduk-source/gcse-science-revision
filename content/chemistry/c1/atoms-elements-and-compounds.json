@@ -489,7 +489,46 @@
       "markScheme": [
         "1 mark: a substance made of only one type of atom"
       ],
-      "explanation": "An element contains only one type of atom. It cannot be broken down into simpler substances by chemical reactions."
+      "explanation": "An element contains only one type of atom. It cannot be broken down into simpler substances by chemical reactions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A substance made of only one type of atom",
+            "hint": "Say what the atoms in an element are like.",
+            "any": [
+              [
+                "one|single|same|1",
+                "type|kind|sort",
+                "atom*"
+              ],
+              [
+                "atom*",
+                "same",
+                "number of protons|atomic number"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "An element is a substance made of only one type of atom.",
+        "tests": [
+          {
+            "answer": "An element is a substance made of only one type of atom.",
+            "expect": 1
+          },
+          {
+            "answer": "A substance that contains atoms that all have the same number of protons.",
+            "expect": 1
+          },
+          {
+            "answer": "Something made of one atom.",
+            "expect": 0
+          },
+          {
+            "answer": "A substance with two or more types of atom chemically combined.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-atoms-elements-and-compounds-q16",
@@ -508,7 +547,55 @@
         "1 mark: two or more different elements",
         "1 mark: chemically combined (bonded) in fixed proportions"
       ],
-      "explanation": "Both parts are needed: more than one element, and chemical bonding in a fixed ratio. A mixture also has more than one substance but they are not chemically combined."
+      "explanation": "Both parts are needed: more than one element, and chemical bonding in a fixed ratio. A mixture also has more than one substance but they are not chemically combined.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Two or more different elements",
+            "hint": "Say how many elements a compound contains.",
+            "any": [
+              [
+                "two|2|more than one|different|several|multiple",
+                "element*"
+              ]
+            ]
+          },
+          {
+            "text": "Chemically combined (bonded) in fixed proportions",
+            "hint": "Say how the elements are held together.",
+            "any": [
+              [
+                "chemical*",
+                "combin*|bond*|join*"
+              ],
+              [
+                "element*",
+                "bonded|joined",
+                "together"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A compound is a substance made of two or more different elements chemically combined in fixed proportions.",
+        "tests": [
+          {
+            "answer": "A compound is a substance made of two or more different elements chemically combined in fixed proportions.",
+            "expect": 2
+          },
+          {
+            "answer": "Two or more elements mixed together.",
+            "expect": 1
+          },
+          {
+            "answer": "A substance where atoms are chemically bonded.",
+            "expect": 1
+          },
+          {
+            "answer": "A mixture of different things.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-atoms-elements-and-compounds-q17",
@@ -529,7 +616,63 @@
         "1 mark: one or more new substances are formed",
         "1 mark: there is a (detectable) energy change, such as a temperature change"
       ],
-      "explanation": "Chemical reactions always form new substances, and they often involve an energy change that can be detected, for example as heating or cooling."
+      "explanation": "Chemical reactions always form new substances, and they often involve an energy change that can be detected, for example as heating or cooling.",
+      "rubric": {
+        "points": [
+          {
+            "text": "One or more new substances are formed",
+            "hint": "Think about what is made in every chemical reaction.",
+            "any": [
+              [
+                "new",
+                "substance*|product*|compound*|chemical*|material*"
+              ]
+            ]
+          },
+          {
+            "text": "There is a (detectable) energy change, such as a temperature change",
+            "hint": "Think about energy.",
+            "any": [
+              [
+                "energy",
+                "chang*|transfer*|releas*|absorb*|given out|taken in"
+              ],
+              [
+                "temperature|thermal",
+                "chang*|ris*|fall*|increase*|decrease*|drop*|goes up|goes down"
+              ],
+              [
+                "get*|becom*|turn*|feel*",
+                "hot*|cold*|warm*|cool*"
+              ],
+              [
+                "heat*|light",
+                "given out|taken in|releas*|absorb*|produc*|emit*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "A new substance is formed, and there is an energy change, such as a temperature change.",
+        "tests": [
+          {
+            "answer": "A new substance is formed, and there is an energy change, such as a temperature change.",
+            "expect": 2
+          },
+          {
+            "answer": "A new product is made.",
+            "expect": 1
+          },
+          {
+            "answer": "Colour change, temperature change, new substance formed.",
+            "expect": 1
+          },
+          {
+            "answer": "It fizzes and changes colour.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-atoms-elements-and-compounds-q18",
@@ -544,7 +687,55 @@
       "markScheme": [
         "1 mark: magnesium + oxygen → magnesium oxide"
       ],
-      "explanation": "Reactants go on the left and products on the right, joined by an arrow. Word equations use names, not formulae."
+      "explanation": "Reactants go on the left and products on the right, joined by an arrow. Word equations use names, not formulae.",
+      "rubric": {
+        "points": [
+          {
+            "text": "magnesium + oxygen → magnesium oxide",
+            "hint": "Put the reactant names on the left and the product name on the right.",
+            "any": [
+              {
+                "terms": [
+                  "magnesium",
+                  "oxygen",
+                  "magnesium oxide"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "magnesium oxide",
+                  "→|-|gives|forms|makes|produces",
+                  "magnesium",
+                  "oxygen"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "magnesium + oxygen → magnesium oxide",
+        "tests": [
+          {
+            "answer": "magnesium + oxygen → magnesium oxide",
+            "expect": 1
+          },
+          {
+            "answer": "Magnesium + oxygen -> magnesium oxide",
+            "expect": 1
+          },
+          {
+            "answer": "magnesium oxide → magnesium + oxygen",
+            "expect": 0
+          },
+          {
+            "answer": "Magnesium burns with a bright white flame.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-atoms-elements-and-compounds-q19",
@@ -560,7 +751,48 @@
       "markScheme": [
         "1 mark: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)"
       ],
-      "explanation": "MgCl₂ has 2 chlorine atoms and H₂ has 2 hydrogen atoms, so 2HCl is needed on the left. Everything else is already balanced."
+      "explanation": "MgCl₂ has 2 chlorine atoms and H₂ has 2 hydrogen atoms, so 2HCl is needed on the left. Everything else is already balanced.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)",
+            "hint": "Count the chlorine and hydrogen atoms on each side.",
+            "any": [
+              [
+                "2hcl"
+              ]
+            ],
+            "reject": [
+              [
+                "hcl2|hcl₂|2mgcl2|2mgcl₂|2h2|2h₂|2mg"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)",
+        "tests": [
+          {
+            "answer": "Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)",
+            "expect": 1
+          },
+          {
+            "answer": "Mg + 2HCl → MgCl2 + H2",
+            "expect": 1
+          },
+          {
+            "answer": "Mg + HCl2 → MgCl2 + H2",
+            "expect": 0
+          },
+          {
+            "answer": "2Mg + 2HCl → 2MgCl2 + H2",
+            "expect": 0
+          },
+          {
+            "answer": "Add more acid.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-atoms-elements-and-compounds-q20",
@@ -596,7 +828,44 @@
         "1 mark: (a) potassium bromide",
         "1 mark: (b) calcium carbonate"
       ],
-      "explanation": "KBr contains a metal and one non-metal, so it ends in -ide. CO₃ is the carbonate group, so CaCO₃ is calcium carbonate."
+      "explanation": "KBr contains a metal and one non-metal, so it ends in -ide. CO₃ is the carbonate group, so CaCO₃ is calcium carbonate.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(a) potassium bromide",
+            "hint": "Name compound (a): metal first, then the non-metal ending in -ide.",
+            "any": [
+              [
+                "potassium bromide"
+              ]
+            ]
+          },
+          {
+            "text": "(b) calcium carbonate",
+            "hint": "Name compound (b): think about what CO₃ is called.",
+            "any": [
+              [
+                "calcium carbonate"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "(a) potassium bromide (b) calcium carbonate",
+        "tests": [
+          {
+            "answer": "(a) potassium bromide (b) calcium carbonate",
+            "expect": 2
+          },
+          {
+            "answer": "(a) potassium bromine (b) calcium carbonate",
+            "expect": 1
+          },
+          {
+            "answer": "(a) potassium bromine (b) calcium carbon oxide",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-atoms-elements-and-compounds-q21",
@@ -619,7 +888,75 @@
         "1 mark: changing the subscript (small number) in a formula changes the substance / H₂O₂ is a different substance (hydrogen peroxide)",
         "1 mark: balance by putting numbers in front of formulae: 2H₂ + O₂ → 2H₂O"
       ],
-      "explanation": "The formula of a compound is fixed, because elements combine in fixed proportions. H₂O₂ is hydrogen peroxide, not water. The correct balanced equation is 2H₂ + O₂ → 2H₂O."
+      "explanation": "The formula of a compound is fixed, because elements combine in fixed proportions. H₂O₂ is hydrogen peroxide, not water. The correct balanced equation is 2H₂ + O₂ → 2H₂O.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Changing the subscript (small number) changes the substance / H₂O₂ is a different substance (hydrogen peroxide)",
+            "hint": "Think about what H₂O₂ actually is.",
+            "any": [
+              [
+                "chang*|different|new|another",
+                "substance|compound|chemical|molecule|product"
+              ],
+              [
+                "hydrogen peroxide"
+              ],
+              [
+                "h2o2|h₂o₂",
+                "not|isnt",
+                "water"
+              ],
+              [
+                "cannot|cant|not allowed|must not|mustnt|should not|shouldnt|never",
+                "chang*|alter*",
+                "subscript*|small number*|formula*"
+              ]
+            ]
+          },
+          {
+            "text": "Balance by putting numbers in front of formulae: 2H₂ + O₂ → 2H₂O",
+            "hint": "Say how equations should be balanced instead.",
+            "any": [
+              [
+                "number*|coefficient*",
+                "in front|before"
+              ],
+              [
+                "big|large|larger|bigger",
+                "number*"
+              ],
+              {
+                "terms": [
+                  "2h2|2h₂",
+                  "o2|o₂",
+                  "2h2o|2h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Changing the small number in a formula changes the substance: H₂O₂ is hydrogen peroxide, not water. You must balance by putting numbers in front of the formulae instead: 2H₂ + O₂ → 2H₂O.",
+        "tests": [
+          {
+            "answer": "Changing the small number in a formula changes the substance: H₂O₂ is hydrogen peroxide, not water. You must balance by putting numbers in front of the formulae instead: 2H₂ + O₂ → 2H₂O.",
+            "expect": 2
+          },
+          {
+            "answer": "H2O2 is hydrogen peroxide, which is a different substance.",
+            "expect": 1
+          },
+          {
+            "answer": "The correct equation is 2H2 + O2 → 2H2O.",
+            "expect": 1
+          },
+          {
+            "answer": "The equation still isn't balanced.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-atoms-elements-and-compounds-q22",
@@ -662,7 +999,70 @@
         "1 mark: iron sulfide is a compound / a new substance has formed",
         "1 mark: a compound has different properties from the elements it contains / the iron is chemically combined so no longer behaves as iron"
       ],
-      "explanation": "In the reaction the iron atoms bond with sulfur atoms to make a new substance with its own properties. The iron is no longer present as the element, so the product is not magnetic."
+      "explanation": "In the reaction the iron atoms bond with sulfur atoms to make a new substance with its own properties. The iron is no longer present as the element, so the product is not magnetic.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Iron sulfide is a compound / a new substance has formed",
+            "hint": "Say what type of substance iron sulfide is.",
+            "any": [
+              [
+                "compound"
+              ],
+              [
+                "new",
+                "substance|product|chemical"
+              ]
+            ],
+            "reject": [
+              [
+                "is a mixture|is still a mixture"
+              ]
+            ]
+          },
+          {
+            "text": "A compound has different properties from its elements / the iron is chemically combined so no longer behaves as iron",
+            "hint": "Explain why the iron no longer acts like iron.",
+            "any": [
+              [
+                "different|new|own",
+                "propert*"
+              ],
+              [
+                "chemical*",
+                "bond*|combin*|join*"
+              ],
+              [
+                "bond*|combin*|join*",
+                "sulfur|sulphur"
+              ],
+              [
+                "no longer|not|isnt",
+                "element|free|pure|behav*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Iron sulfide is a compound, a new substance. The iron atoms are chemically bonded to sulfur atoms, so it has different properties from iron and is not magnetic.",
+        "tests": [
+          {
+            "answer": "Iron sulfide is a compound, a new substance. The iron atoms are chemically bonded to sulfur atoms, so it has different properties from iron and is not magnetic.",
+            "expect": 2
+          },
+          {
+            "answer": "Iron sulfide is a compound.",
+            "expect": 1
+          },
+          {
+            "answer": "Because the iron has changed.",
+            "expect": 0
+          },
+          {
+            "answer": "Iron sulfide is a mixture so the iron is hidden by the sulfur.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-atoms-elements-and-compounds-q23",
@@ -681,7 +1081,66 @@
         "1 mark: 2 in front of Fe",
         "1 mark: 3 in front of both CO and CO₂: Fe₂O₃(s) + 3CO(g) → 2Fe(l) + 3CO₂(g)"
       ],
-      "explanation": "Balance iron first: 2Fe. Each CO takes one O atom from Fe₂O₃ to make CO₂, and Fe₂O₃ has 3 O atoms, so 3CO and 3CO₂ are needed. Check oxygen: 3 + 3 = 6 on the left, 3 × 2 = 6 on the right."
+      "explanation": "Balance iron first: 2Fe. Each CO takes one O atom from Fe₂O₃ to make CO₂, and Fe₂O₃ has 3 O atoms, so 3CO and 3CO₂ are needed. Check oxygen: 3 + 3 = 6 on the left, 3 × 2 = 6 on the right.",
+      "rubric": {
+        "points": [
+          {
+            "text": "2 in front of Fe",
+            "hint": "Count the iron atoms on each side.",
+            "any": [
+              [
+                "2fe"
+              ]
+            ],
+            "reject": [
+              [
+                "2fe2o3|2fe₂o₃"
+              ]
+            ]
+          },
+          {
+            "text": "3 in front of both CO and CO₂",
+            "hint": "Balance the oxygen atoms using CO and CO₂.",
+            "any": [
+              {
+                "terms": [
+                  "3co",
+                  "3co2|3co₂"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "2fe2o3|2fe₂o₃"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Fe₂O₃(s) + 3CO(g) → 2Fe(l) + 3CO₂(g)",
+        "tests": [
+          {
+            "answer": "Fe₂O₃(s) + 3CO(g) → 2Fe(l) + 3CO₂(g)",
+            "expect": 2
+          },
+          {
+            "answer": "Fe2O3 + 3CO → 2Fe + 3CO2",
+            "expect": 2
+          },
+          {
+            "answer": "Fe2O3 + CO → 2Fe + CO2",
+            "expect": 1
+          },
+          {
+            "answer": "Fe2O3 + 3CO → Fe + 3CO2",
+            "expect": 1
+          },
+          {
+            "answer": "Fe2O3 + CO2 → Fe + CO",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-atoms-elements-and-compounds-q24",
@@ -698,7 +1157,66 @@
         "1 mark: Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)",
         "1 mark: sulfate ion (SO₄²⁻) is the spectator ion"
       ],
-      "explanation": "The sulfate ion is in solution on both sides and does not change, so it is left out. Zinc atoms become zinc ions and copper ions become copper atoms."
+      "explanation": "The sulfate ion is in solution on both sides and does not change, so it is left out. Zinc atoms become zinc ions and copper ions become copper atoms.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)",
+            "hint": "Leave out the ion that does not change and write the ions with their charges.",
+            "any": [
+              {
+                "terms": [
+                  "zn",
+                  "cu²⁺|cu2+|cu 2+|cu+2",
+                  "zn²⁺|zn2+|zn 2+|zn+2",
+                  "cu"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "so4|so₄",
+                "zn²⁺|zn2+|zn 2+|zn+2"
+              ]
+            ]
+          },
+          {
+            "text": "Sulfate ion (SO₄²⁻) is the spectator ion",
+            "hint": "Name the ion that is the same on both sides.",
+            "any": [
+              [
+                "sulfate|sulphate|so4|so₄",
+                "spectator"
+              ]
+            ],
+            "reject": [
+              [
+                "spectator ion is zinc|spectator ion is copper|spectator ion is the zinc|spectator ion is the copper|zinc is the spectator|copper is the spectator|zinc ion is the spectator|copper ion is the spectator"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s). The spectator ion is the sulfate ion, SO₄²⁻.",
+        "tests": [
+          {
+            "answer": "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s). The spectator ion is the sulfate ion, SO₄²⁻.",
+            "expect": 2
+          },
+          {
+            "answer": "Zn + Cu2+ → Zn2+ + Cu. The spectator ion is sulfate.",
+            "expect": 2
+          },
+          {
+            "answer": "Zn + CuSO4 → ZnSO4 + Cu. Sulfate is the spectator ion.",
+            "expect": 1
+          },
+          {
+            "answer": "Zn2+ + Cu → Zn + Cu2+. The spectator ion is copper.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-atoms-elements-and-compounds-q25",
@@ -714,7 +1232,56 @@
       "markScheme": [
         "1 mark: Mg → Mg²⁺ + 2e⁻"
       ],
-      "explanation": "A magnesium atom loses two electrons to form a 2+ ion. The charge is 0 on the left and (2+) + (2−) = 0 on the right, so it balances. Writing Mg + 2e⁻ → Mg²⁺ is wrong because adding electrons would make a negative ion."
+      "explanation": "A magnesium atom loses two electrons to form a 2+ ion. The charge is 0 on the left and (2+) + (2−) = 0 on the right, so it balances. Writing Mg + 2e⁻ → Mg²⁺ is wrong because adding electrons would make a negative ion.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Mg → Mg²⁺ + 2e⁻",
+            "hint": "Show the electrons on the correct side of the equation.",
+            "any": [
+              {
+                "terms": [
+                  "mg",
+                  "mg²⁺|mg2+|mg 2+|mg+2",
+                  "2e|2 e|2 electron*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "mg",
+                  "+",
+                  "2e|2 e|2 electron*",
+                  "→|-|gives|forms|makes|produces",
+                  "mg²⁺|mg2+|mg 2+|mg+2"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Mg → Mg²⁺ + 2e⁻",
+        "tests": [
+          {
+            "answer": "Mg → Mg²⁺ + 2e⁻",
+            "expect": 1
+          },
+          {
+            "answer": "Mg -> Mg2+ + 2e-",
+            "expect": 1
+          },
+          {
+            "answer": "Mg + 2e⁻ → Mg²⁺",
+            "expect": 0
+          },
+          {
+            "answer": "Mg → Mg²⁺ + e⁻",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-atoms-elements-and-compounds-q26",
@@ -733,7 +1300,111 @@
         "1 mark: correctly balanced with suitable state symbols (H₂O may be (g) or (l))",
         "1 mark: CH₄ is a compound containing 1 carbon atom and 4 hydrogen atoms (fixed ratio)"
       ],
-      "explanation": "Balance carbon (1 each side), then hydrogen (4 needs 2H₂O), then oxygen (2 in CO₂ + 2 in 2H₂O = 4, so 2O₂)."
+      "explanation": "Balance carbon (1 each side), then hydrogen (4 needs 2H₂O), then oxygen (2 in CO₂ + 2 in 2H₂O = 4, so 2O₂).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Correct word equation: methane + oxygen → carbon dioxide + water",
+            "hint": "Write the word equation with names.",
+            "any": [
+              {
+                "terms": [
+                  "methane",
+                  "oxygen",
+                  "carbon dioxide",
+                  "water"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Correct formulae: CH₄, O₂, CO₂, H₂O",
+            "hint": "Use the correct formula for each substance.",
+            "any": [
+              {
+                "terms": [
+                  "ch4|ch₄|2ch4|2ch₄|3ch4|3ch₄|4ch4|4ch₄|5ch4|5ch₄|6ch4|6ch₄|8ch4|8ch₄|10ch4|10ch₄|12ch4|12ch₄",
+                  "o2|o₂|2o2|2o₂|3o2|3o₂|4o2|4o₂|5o2|5o₂|6o2|6o₂|8o2|8o₂|10o2|10o₂|12o2|12o₂",
+                  "co2|co₂|2co2|2co₂|3co2|3co₂|4co2|4co₂|5co2|5co₂|6co2|6co₂|8co2|8co₂|10co2|10co₂|12co2|12co₂",
+                  "h2o|h₂o|2h2o|2h₂o|3h2o|3h₂o|4h2o|4h₂o|5h2o|5h₂o|6h2o|6h₂o|8h2o|8h₂o|10h2o|10h₂o|12h2o|12h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Correctly balanced with suitable state symbols: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)",
+            "hint": "Balance the equation and add state symbols.",
+            "any": [
+              {
+                "terms": [
+                  "ch4|ch₄ g",
+                  "2o2|2o₂ g",
+                  "co2|co₂ g",
+                  "2h2o l|2h2o g|2h₂o l|2h₂o g"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "CH₄ shows a compound of carbon and hydrogen: 1 carbon atom and 4 hydrogen atoms (fixed ratio)",
+            "hint": "Say what the formula tells you about the atoms in each molecule.",
+            "any": [
+              [
+                "1|one|a single",
+                "carbon",
+                "4|four",
+                "hydrogen*"
+              ],
+              [
+                "carbon",
+                "hydrogen",
+                "1 4|1 to 4|one to four"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Word equation: methane + oxygen → carbon dioxide + water. Symbol equation: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l). The formula CH₄ shows that methane is a compound of carbon and hydrogen, so each molecule contains 1 carbon atom and 4 hydrogen atoms, in a fixed 1 : 4 ratio.",
+        "tests": [
+          {
+            "answer": "Word equation: methane + oxygen → carbon dioxide + water. Symbol equation: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l). The formula CH₄ shows that methane is a compound of carbon and hydrogen, so each molecule contains 1 carbon atom and 4 hydrogen atoms, in a fixed 1 : 4 ratio.",
+            "expect": 4
+          },
+          {
+            "answer": "methane + oxygen → carbon dioxide + water. CH4 + O2 → CO2 + H2O",
+            "expect": 2
+          },
+          {
+            "answer": "methane + oxygen → carbon dioxide + water. CH4 + 2O2 → CO2 + 2H2O. CH4 has one carbon atom and four hydrogen atoms.",
+            "expect": 3
+          },
+          {
+            "answer": "Methane burns to give out energy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-atoms-elements-and-compounds-q27",
@@ -751,7 +1422,185 @@
         "Level 2 (3 to 4 marks): describes the mixture and the compound with some explanation, and gives at least one piece of evidence for a reaction.",
         "Level 1 (1 to 2 marks): simple statements, for example that a new substance forms or that iron is magnetic, with little explanation."
       ],
-      "explanation": "The key contrast is that the elements in a mixture are not bonded and keep their properties, while the compound formed is a new substance with fixed composition and new properties. The magnet test, colour change and energy given out are evidence of a chemical reaction."
+      "explanation": "The key contrast is that the elements in a mixture are not bonded and keep their properties, while the compound formed is a new substance with fixed composition and new properties. The magnet test, colour change and energy given out are evidence of a chemical reaction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Before heating: two elements, iron and sulfur, each made of one type of atom",
+            "hint": "Say what type of substances iron and sulfur are.",
+            "any": [
+              [
+                "two|both|2",
+                "element*"
+              ],
+              [
+                "iron",
+                "sulfur|sulphur",
+                "element*"
+              ]
+            ]
+          },
+          {
+            "text": "They are mixed, not chemically combined",
+            "hint": "Say how the iron and sulfur are held together before heating.",
+            "any": [
+              [
+                "not|no|isnt|arent",
+                "chemical*|bond*|combin*|join*"
+              ],
+              [
+                "mixture",
+                "physical*"
+              ]
+            ]
+          },
+          {
+            "text": "Each keeps its own properties and can be separated physically, e.g. with a magnet",
+            "hint": "Say what happens to the properties of the elements in the mixture and how they could be separated.",
+            "any": [
+              [
+                "keep*|retain*|still have|own|same",
+                "propert*"
+              ],
+              [
+                "separat*|remov*",
+                "physical*|magnet*"
+              ]
+            ]
+          },
+          {
+            "text": "After heating a new substance, the compound iron sulfide (FeS), has formed",
+            "hint": "Name what forms after heating and say what type of substance it is.",
+            "any": [
+              [
+                "iron sulfide|iron sulphide|fes",
+                "compound|new substance|form*|made|produc*"
+              ],
+              [
+                "compound|new substance",
+                "form*|made|mak*|produc*"
+              ]
+            ]
+          },
+          {
+            "text": "Iron and sulfur atoms are chemically bonded in fixed proportions",
+            "hint": "Describe how the atoms are held together in the product.",
+            "any": [
+              [
+                "fixed|definite|set",
+                "proportion*|ratio"
+              ],
+              [
+                "chemical*",
+                "bond*|combin*|join*"
+              ],
+              [
+                "atoms",
+                "bonded|combined|joined"
+              ]
+            ]
+          },
+          {
+            "text": "The compound has different properties (black, not attracted to a magnet)",
+            "hint": "Compare the properties of the product with those of the elements.",
+            "any": [
+              [
+                "different|new",
+                "propert*"
+              ],
+              [
+                "not|isnt|no longer|cannot",
+                "magnetic|attract*"
+              ]
+            ]
+          },
+          {
+            "text": "It can only be separated by a chemical reaction",
+            "hint": "Say how the compound could be split up.",
+            "any": [
+              [
+                "only|cannot|cant|not",
+                "separat*|split",
+                "chemical*"
+              ]
+            ]
+          },
+          {
+            "text": "Evidence of a reaction: magnet test, colour change, glow (energy change)",
+            "hint": "Suggest a test or observation that shows a reaction has happened.",
+            "any": [
+              [
+                "magnet",
+                "test|use|hold|check|bring|put|near"
+              ],
+              [
+                "colour|color",
+                "chang*"
+              ],
+              [
+                "energy",
+                "chang*|releas*|given out|transfer*"
+              ],
+              [
+                "glow*",
+                "shows|evidence|energy|react*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5,
+              8
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Before heating there are two elements, iron and sulfur, each made of only one type of atom. They form a mixture, so they are not chemically combined and can be in any proportion. Each element keeps its own properties, so the iron is still magnetic and the two could be separated physically using a magnet. After heating, a new substance, iron sulfide (FeS), has formed. It is a compound because the iron and sulfur atoms are chemically bonded in fixed proportions of 1 : 1. The compound has different properties: it is black and is not attracted to a magnet, and it can only be separated by a chemical reaction. The student could hold a magnet near the product: if it is not attracted, a reaction has happened. The colour change from grey and yellow to black and the red glow, which shows an energy change, are also evidence of a chemical reaction.",
+        "tests": [
+          {
+            "answer": "Before heating there are two elements, iron and sulfur, each made of only one type of atom. They form a mixture, so they are not chemically combined and can be in any proportion. Each element keeps its own properties, so the iron is still magnetic and the two could be separated physically using a magnet. After heating, a new substance, iron sulfide (FeS), has formed. It is a compound because the iron and sulfur atoms are chemically bonded in fixed proportions of 1 : 1. The compound has different properties: it is black and is not attracted to a magnet, and it can only be separated by a chemical reaction. The student could hold a magnet near the product: if it is not attracted, a reaction has happened. The colour change from grey and yellow to black and the red glow, which shows an energy change, are also evidence of a chemical reaction.",
+            "expect": 6
+          },
+          {
+            "answer": "Before heating it is a mixture of two elements which are not chemically combined. After heating a compound called iron sulfide is formed, so it has different properties.",
+            "expect": 4
+          },
+          {
+            "answer": "A new substance forms when it is heated.",
+            "expect": 1
+          },
+          {
+            "answer": "The iron melts into the sulfur and they mix.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

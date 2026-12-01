@@ -554,7 +554,58 @@
         "1 mark: efficacy",
         "1 mark: dose"
       ],
-      "explanation": "Drugs are checked to see if they are harmful (toxicity), if they work (efficacy) and how much should be given (dose)."
+      "explanation": "Drugs are checked to see if they are harmful (toxicity), if they work (efficacy) and how much should be given (dose).",
+      "rubric": {
+        "firstN": 3,
+        "points": [
+          {
+            "text": "Toxicity",
+            "hint": "Think about whether the drug is harmful.",
+            "any": [
+              [
+                "toxic*|safe*|harm*|side effect*"
+              ]
+            ]
+          },
+          {
+            "text": "Efficacy",
+            "hint": "Think about whether the drug works.",
+            "any": [
+              [
+                "efficacy|effective*|works|whether it work*|if it work*"
+              ]
+            ]
+          },
+          {
+            "text": "Dose",
+            "hint": "Think about how much of the drug to give.",
+            "any": [
+              [
+                "dose*|dosage*|how much"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Toxicity, efficacy and dose.",
+        "tests": [
+          {
+            "answer": "Toxicity, efficacy and dose.",
+            "expect": 3
+          },
+          {
+            "answer": "Whether it is safe, whether it works, the dosage",
+            "expect": 3
+          },
+          {
+            "answer": "Toxicity, price, colour",
+            "expect": 1
+          },
+          {
+            "answer": "Taste, price, colour",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-discovery-and-development-of-drugs-q16",
@@ -572,7 +623,44 @@
       "markScheme": [
         "1 mark: Penicillium (mould)"
       ],
-      "explanation": "Fleming noticed that Penicillium mould killed bacteria growing near it on an agar plate."
+      "explanation": "Fleming noticed that Penicillium mould killed bacteria growing near it on an agar plate.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Penicillium (mould)",
+            "hint": "Name the organism that Fleming found.",
+            "any": [
+              [
+                "penicillium|mould*|mold*|fung*"
+              ]
+            ],
+            "reject": [
+              [
+                "bacteri*|bacterium"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Penicillium mould.",
+        "tests": [
+          {
+            "answer": "Penicillium mould.",
+            "expect": 1
+          },
+          {
+            "answer": "A fungus",
+            "expect": 1
+          },
+          {
+            "answer": "Bacteria",
+            "expect": 0
+          },
+          {
+            "answer": "Foxgloves",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-discovery-and-development-of-drugs-q17",
@@ -589,7 +677,53 @@
         "1 mark: healthy volunteers",
         "1 mark: patients (people with the disease)"
       ],
-      "explanation": "Healthy volunteers are given very low doses first to test safety; patients are then used to test whether the drug works and to find the optimum dose."
+      "explanation": "Healthy volunteers are given very low doses first to test safety; patients are then used to test whether the drug works and to find the optimum dose.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Healthy volunteers",
+            "hint": "Who is tested first, before people who are ill?",
+            "any": [
+              [
+                "healthy",
+                "volunteer*|people|person|individual*|humans|adults"
+              ],
+              [
+                "healthy volunteer*"
+              ]
+            ]
+          },
+          {
+            "text": "Patients (people with the disease)",
+            "hint": "Who is the drug designed for?",
+            "any": [
+              [
+                "patient*|people with|ill people|sick people|people who have|those with|sufferers|ill|sick"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Healthy volunteers and patients with the disease.",
+        "tests": [
+          {
+            "answer": "Healthy volunteers and patients with the disease.",
+            "expect": 2
+          },
+          {
+            "answer": "Patients",
+            "expect": 1
+          },
+          {
+            "answer": "Animals, patients",
+            "expect": 1
+          },
+          {
+            "answer": "Doctors and scientists",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-discovery-and-development-of-drugs-q18",
@@ -608,7 +742,56 @@
         "1 mark: to act as a control / for comparison with the drug group",
         "1 mark: to show whether any improvement is due to the drug and not the placebo effect (patients feeling better because they think they are being treated)"
       ],
-      "explanation": "Some patients improve just because they believe they are being treated. Comparing with a placebo group shows the real effect of the drug."
+      "explanation": "Some patients improve just because they believe they are being treated. Comparing with a placebo group shows the real effect of the drug.",
+      "rubric": {
+        "points": [
+          {
+            "text": "To act as a control / for comparison with the drug group",
+            "hint": "What is the placebo group used for?",
+            "any": [
+              [
+                "control|compar*"
+              ]
+            ]
+          },
+          {
+            "text": "To show whether any improvement is due to the drug and not the placebo effect (patients feeling better because they think they are being treated)",
+            "hint": "Some patients feel better just because of what they believe. How does a placebo deal with this?",
+            "any": [
+              [
+                "placebo effect"
+              ],
+              [
+                "due to|because of|caused by|effect of|from",
+                "drug|medicine"
+              ],
+              [
+                "think*|believe*|expect*|psycholog*|mind|thought",
+                "better|treat*|work*|improv*|given|taking"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The placebo group acts as a control for comparison with the drug group. This shows whether any improvement is due to the drug and not the placebo effect, where patients feel better because they think they are being treated.",
+        "tests": [
+          {
+            "answer": "The placebo group acts as a control for comparison with the drug group. This shows whether any improvement is due to the drug and not the placebo effect, where patients feel better because they think they are being treated.",
+            "expect": 2
+          },
+          {
+            "answer": "So the results can be compared.",
+            "expect": 1
+          },
+          {
+            "answer": "Some people feel better just because they think they are taking a medicine.",
+            "expect": 1
+          },
+          {
+            "answer": "To make the trial fair.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-discovery-and-development-of-drugs-q19",
@@ -627,7 +810,51 @@
         "1 mark: the starting point for a new drug may be a chemical extracted from a plant",
         "1 mark: chemists can then modify/synthesise it in the laboratory (e.g. aspirin from willow)"
       ],
-      "explanation": "Even though most drugs are synthesised, many are based on chemicals first found in plants."
+      "explanation": "Even though most drugs are synthesised, many are based on chemicals first found in plants.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The starting point for a new drug may be a chemical extracted from a plant",
+            "hint": "Where might the chemical that a drug is based on come from?",
+            "any": [
+              [
+                "chemical*|substance*|compound*|drug*|medicine*",
+                "extract*|from plants|from a plant|by plants|plants make|plants produce|found in plants|come from|came from|derived|in plants"
+              ],
+              [
+                "starting point|start*|based on|first found|first discovered|origin*"
+              ],
+              [
+                "willow|foxglove*"
+              ]
+            ]
+          },
+          {
+            "text": "Chemists can then modify / synthesise it in the laboratory (e.g. aspirin from willow)",
+            "hint": "What do chemists do with the plant chemical?",
+            "any": [
+              [
+                "modif*|synthes*|alter*|copy|copies|copied|mass produc*|make more|improv*|recreat*|replicat*|imitat*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The starting point for many new drugs is a chemical extracted from a plant. Chemists can then modify or synthesise it in the laboratory, for example aspirin was developed from a chemical in willow.",
+        "tests": [
+          {
+            "answer": "The starting point for many new drugs is a chemical extracted from a plant. Chemists can then modify or synthesise it in the laboratory, for example aspirin was developed from a chemical in willow.",
+            "expect": 2
+          },
+          {
+            "answer": "Many drugs are based on chemicals found in plants.",
+            "expect": 1
+          },
+          {
+            "answer": "Plants are natural so they are healthier.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-discovery-and-development-of-drugs-q20",
@@ -646,7 +873,54 @@
         "1 mark: cells and tissues do not show the effect on a whole organism",
         "1 mark: animals show how the drug affects different organs/body systems and possible side effects"
       ],
-      "explanation": "A drug may be safe for isolated cells but harm an organ such as the liver or kidneys in a whole body."
+      "explanation": "A drug may be safe for isolated cells but harm an organ such as the liver or kidneys in a whole body.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Cells and tissues do not show the effect on a whole organism",
+            "hint": "What can a live animal show that a dish of cells cannot?",
+            "any": [
+              [
+                "whole|entire|complete|living",
+                "organism*|body|bodies|animal*|system*"
+              ],
+              [
+                "cells|tissue*",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none",
+                "show*|tell*|same|represent*|react*|act*|behave*"
+              ]
+            ]
+          },
+          {
+            "text": "Animals show how the drug affects different organs / body systems and possible side effects",
+            "hint": "Think about the parts of the body that could be affected.",
+            "any": [
+              [
+                "organs|organ|liver|kidney*|heart|brain|side effect*|body systems|systems|interact*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Cells and tissues do not show the effect of the drug on a whole organism. Live animals show how the drug affects different organs and body systems, and any side effects.",
+        "tests": [
+          {
+            "answer": "Cells and tissues do not show the effect of the drug on a whole organism. Live animals show how the drug affects different organs and body systems, and any side effects.",
+            "expect": 2
+          },
+          {
+            "answer": "To see if there are side effects.",
+            "expect": 1
+          },
+          {
+            "answer": "To test it on a whole body.",
+            "expect": 1
+          },
+          {
+            "answer": "Animals are similar to humans.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-discovery-and-development-of-drugs-q21",
@@ -666,7 +940,53 @@
         "1 mark: results are checked by other (independent) scientists/experts before publication",
         "1 mark: to check the method and conclusions are valid / prevent false or biased claims"
       ],
-      "explanation": "Results of drug trials are published only after scrutiny by peer review, which helps ensure they can be trusted."
+      "explanation": "Results of drug trials are published only after scrutiny by peer review, which helps ensure they can be trusted.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Results are checked by other (independent) scientists / experts before publication",
+            "hint": "Say who checks the results, and when.",
+            "any": [
+              [
+                "other|independent|different|outside|fellow|external",
+                "scientist*|expert*|researcher*|specialist*"
+              ],
+              [
+                "check*|review*|evaluat*|scrutin*|assess*|read|look* at",
+                "scientist*|expert*|researcher*|specialist*|peers"
+              ]
+            ]
+          },
+          {
+            "text": "To check the method and conclusions are valid / prevent false or biased claims",
+            "hint": "Why does it matter that someone checks the results?",
+            "any": [
+              [
+                "valid|reliab*|accura*|false|bias*|fraud*|mistake*|error*|trust*|correct|fake|exaggerat*|flaw*|true"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Peer review is when results are checked by other independent scientists before they are published. It is used to check that the method and conclusions are valid and to prevent false or biased claims.",
+        "tests": [
+          {
+            "answer": "Peer review is when results are checked by other independent scientists before they are published. It is used to check that the method and conclusions are valid and to prevent false or biased claims.",
+            "expect": 2
+          },
+          {
+            "answer": "Other scientists look at your work.",
+            "expect": 1
+          },
+          {
+            "answer": "To make sure the results are accurate.",
+            "expect": 1
+          },
+          {
+            "answer": "When patients review the drug.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-discovery-and-development-of-drugs-q22",
@@ -687,7 +1007,64 @@
         "1 mark: doctors who know might treat patients differently or interpret/record symptoms in a biased way",
         "1 mark: so in a double blind trial any difference between the groups is due to the drug only"
       ],
-      "explanation": "Removing knowledge from both sides removes two sources of bias, so the results measure only the effect of the drug."
+      "explanation": "Removing knowledge from both sides removes two sources of bias, so the results measure only the effect of the drug.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Patients who know they have the drug may feel better because of their expectations (placebo effect)",
+            "hint": "Think about how a patient's beliefs can affect how they feel.",
+            "any": [
+              [
+                "patient*|people",
+                "expect*|think*|believe*|feel better|psycholog*|placebo"
+              ],
+              [
+                "placebo effect"
+              ]
+            ]
+          },
+          {
+            "text": "Doctors who know might treat patients differently or interpret / record symptoms in a biased way",
+            "hint": "Think about how the doctors' knowledge could affect the results.",
+            "any": [
+              [
+                "doctor*|researcher*|scientist*",
+                "bias*|differently|record*|interpret*|influenc*|subconscious*|unconscious*|hint*|give away|behav*|treat* them"
+              ]
+            ]
+          },
+          {
+            "text": "So in a double blind trial any difference between the groups is due to the drug only",
+            "hint": "What can you then say causes any difference between the groups?",
+            "any": [
+              [
+                "difference*|improvement*|change*|result*|effect*|recover*",
+                "due to|because of|caused by|only|result of|from",
+                "drug|medicine"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Patients who know they have the drug may feel better because of their expectations, which is the placebo effect. Doctors who know might treat patients differently or record symptoms in a biased way. So in a double blind trial any difference between the groups is due only to the drug.",
+        "tests": [
+          {
+            "answer": "Patients who know they have the drug may feel better because of their expectations, which is the placebo effect. Doctors who know might treat patients differently or record symptoms in a biased way. So in a double blind trial any difference between the groups is due only to the drug.",
+            "expect": 3
+          },
+          {
+            "answer": "The doctors could be biased when they record the results.",
+            "expect": 1
+          },
+          {
+            "answer": "Doctors might treat them differently, so the results are not only caused by the drug.",
+            "expect": 1
+          },
+          {
+            "answer": "It is fairer and more people are used.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-discovery-and-development-of-drugs-q23",
@@ -707,7 +1084,56 @@
         "1 mark: it would be unethical because patients on the placebo would be denied treatment and could become worse/die",
         "1 mark: the new drug is compared with the existing best treatment instead"
       ],
-      "explanation": "Withholding treatment from a seriously ill patient is not acceptable, so the comparison group receives the current standard drug."
+      "explanation": "Withholding treatment from a seriously ill patient is not acceptable, so the comparison group receives the current standard drug.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It would be unethical because patients on the placebo would be denied treatment and could become worse / die",
+            "hint": "Think about what would happen to seriously ill patients given a placebo.",
+            "any": [
+              [
+                "unethical|not ethical|wrong|unfair|immoral|cruel"
+              ],
+              [
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none|denied|deny*|withh*|miss* out",
+                "treat*|medicine|drug|help|cure*"
+              ],
+              [
+                "worse|die|died|death|dying|deteriorat*"
+              ]
+            ]
+          },
+          {
+            "text": "The new drug is compared with the existing best treatment instead",
+            "hint": "What could the comparison group be given instead?",
+            "any": [
+              [
+                "existing|current|standard|old*|best|known|available|already|usual",
+                "treatment*|drug*|medicine*|therap*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It would be unethical, because patients given the placebo would be denied treatment and could get worse or die. Instead, the new drug is compared with the existing best treatment.",
+        "tests": [
+          {
+            "answer": "It would be unethical, because patients given the placebo would be denied treatment and could get worse or die. Instead, the new drug is compared with the existing best treatment.",
+            "expect": 2
+          },
+          {
+            "answer": "They could die without treatment.",
+            "expect": 1
+          },
+          {
+            "answer": "Use the current drug instead.",
+            "expect": 1
+          },
+          {
+            "answer": "Placebos are too expensive.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-discovery-and-development-of-drugs-q24",
@@ -726,7 +1152,52 @@
         "1 mark: animal bodies are not identical to human bodies",
         "1 mark: so a drug may be broken down / act differently in humans and cause effects not seen in animals"
       ],
-      "explanation": "This is why clinical trials start with very low doses: animal results do not guarantee safety in humans."
+      "explanation": "This is why clinical trials start with very low doses: animal results do not guarantee safety in humans.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Animal bodies are not identical to human bodies",
+            "hint": "Compare the bodies of the test animals with humans.",
+            "any": [
+              [
+                "animal*|human*|people",
+                "different|differ*|not the same|not identical|unlike|not like|arent the same|isnt the same"
+              ]
+            ]
+          },
+          {
+            "text": "So a drug may be broken down / act differently in humans and cause effects not seen in animals",
+            "hint": "What does this mean for how the drug behaves in a human?",
+            "any": [
+              [
+                "drug|it|medicine",
+                "act*|work*|react*|affect*|broken down|break* down|metabolis*|respond*|effect*|behave*",
+                "differently|different"
+              ],
+              [
+                "human*|people|volunteer*|body|bodies",
+                "react*|respond*|metabolis*|break* down|broke down",
+                "differently|different"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Animal bodies are not identical to human bodies, so the drug may be broken down or act differently in humans and cause side effects not seen in the animals.",
+        "tests": [
+          {
+            "answer": "Animal bodies are not identical to human bodies, so the drug may be broken down or act differently in humans and cause side effects not seen in the animals.",
+            "expect": 2
+          },
+          {
+            "answer": "Animals are different from humans.",
+            "expect": 1
+          },
+          {
+            "answer": "The volunteers were allergic to it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-discovery-and-development-of-drugs-q25",
@@ -743,7 +1214,35 @@
       "markScheme": [
         "1 mark: a heart drug"
       ],
-      "explanation": "Digitalis, from foxgloves, is used to treat heart conditions."
+      "explanation": "Digitalis, from foxgloves, is used to treat heart conditions.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A heart drug",
+            "hint": "Which organ does digitalis act on?",
+            "any": [
+              [
+                "heart|cardiac"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A heart drug, used to treat heart conditions.",
+        "tests": [
+          {
+            "answer": "A heart drug, used to treat heart conditions.",
+            "expect": 1
+          },
+          {
+            "answer": "heart",
+            "expect": 1
+          },
+          {
+            "answer": "An antibiotic.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-discovery-and-development-of-drugs-q26",
@@ -758,7 +1257,129 @@
         "Level 1 (1 to 2 marks): simple statements, e.g. some get the drug and some do not.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The two defining features are the placebo comparison group and that neither doctors nor patients know who has which."
+      "explanation": "The two defining features are the placebo comparison group and that neither doctors nor patients know who has which.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Patients with the disease are used",
+            "hint": "Who takes part?",
+            "any": [
+              [
+                "patient*|people with|ill people|sick people|sufferers"
+              ]
+            ]
+          },
+          {
+            "text": "Randomly divided into two groups",
+            "hint": "How are the people split up?",
+            "any": [
+              [
+                "random*"
+              ],
+              [
+                "two|2|split*|divid*|separat*",
+                "group*"
+              ]
+            ]
+          },
+          {
+            "text": "One group given the drug",
+            "hint": "What does one group get?",
+            "any": [
+              [
+                "group|some|half|one",
+                "given|get*|receive*|take*|have",
+                "drug|medicine"
+              ]
+            ]
+          },
+          {
+            "text": "Other group given a placebo that looks the same but contains no drug",
+            "hint": "What does the other group get?",
+            "any": [
+              [
+                "placebo|dummy|sugar pill|fake"
+              ]
+            ]
+          },
+          {
+            "text": "Neither patients nor doctors know who has which until the trial is complete",
+            "hint": "Who knows which group each patient is in?",
+            "any": [
+              [
+                "neither|nor|not|dont|doesnt|didnt|both|no one|nobody|without",
+                "doctor*|scientist*|researcher*",
+                "know*|aware|told"
+              ]
+            ]
+          },
+          {
+            "text": "Similar numbers / ages / sex in each group",
+            "hint": "How should the groups compare with each other?",
+            "any": [
+              [
+                "similar|same|matched|equal",
+                "age*|sex|gender|number*|size*|severity"
+              ]
+            ]
+          },
+          {
+            "text": "Results of the groups compared at the end",
+            "hint": "What happens to the results?",
+            "any": [
+              [
+                "compar*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              4,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Patients with the disease are randomly divided into two groups with similar ages and sex. One group is given the drug and the other group is given a placebo that looks the same but contains no drug. Neither the patients nor the doctors know who has which until the trial is complete, so there is no bias. At the end the results of the two groups are compared.",
+        "tests": [
+          {
+            "answer": "Patients with the disease are randomly divided into two groups with similar ages and sex. One group is given the drug and the other group is given a placebo that looks the same but contains no drug. Neither the patients nor the doctors know who has which until the trial is complete, so there is no bias. At the end the results of the two groups are compared.",
+            "expect": 4
+          },
+          {
+            "answer": "Some patients get the drug and some get a placebo, so the results can be compared.",
+            "expect": 3
+          },
+          {
+            "answer": "Some people are given the drug and some are not.",
+            "expect": 1
+          },
+          {
+            "answer": "The drug is tested on animals.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-discovery-and-development-of-drugs-q27",
@@ -774,7 +1395,157 @@
         "Level 1 (1 to 2 marks): simple statements, e.g. 'it is tested on animals then people'.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The best answers give the stages in order and add the detail of each stage: what is tested, who or what it is tested on, and how bias is avoided."
+      "explanation": "The best answers give the stages in order and add the detail of each stage: what is tested, who or what it is tested on, and how bias is avoided.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Possible drug extracted from a plant / microorganism or synthesised by chemists in the pharmaceutical industry",
+            "hint": "Where does a possible new drug come from?",
+            "any": [
+              [
+                "plant*|microorganism*|mould*|fung*|chemist*|synthes*|pharmaceutical",
+                "extract*|synthes*|made|make*|discover*|found|come*|from|design*"
+              ]
+            ]
+          },
+          {
+            "text": "Tested for toxicity, efficacy and dose",
+            "hint": "What three things are tested?",
+            "any": [
+              [
+                "toxic*|efficacy"
+              ]
+            ]
+          },
+          {
+            "text": "Preclinical testing in a laboratory on cells and tissues",
+            "hint": "What is the drug first tested on?",
+            "any": [
+              [
+                "cells|tissue*"
+              ]
+            ]
+          },
+          {
+            "text": "Then on live animals",
+            "hint": "What is it tested on next, before people?",
+            "any": [
+              [
+                "animal*"
+              ]
+            ]
+          },
+          {
+            "text": "Clinical trials on healthy volunteers with very low doses to check safety / side effects",
+            "hint": "Who are the first people to try the drug, and how much do they get?",
+            "any": [
+              [
+                "healthy|volunteer*",
+                "low|small|safe*|side effect*|toxic*"
+              ]
+            ]
+          },
+          {
+            "text": "Then trials on patients to check it works and find the optimum dose",
+            "hint": "Who is the drug tested on next, and what is found out?",
+            "any": [
+              [
+                "patient*|people with|ill people|sick people",
+                "optimum|best|right|correct|work*|effective|efficacy|dose"
+              ]
+            ]
+          },
+          {
+            "text": "Double blind trials with a placebo",
+            "hint": "What type of trial avoids bias?",
+            "any": [
+              [
+                "double blind|double-blind|placebo"
+              ]
+            ]
+          },
+          {
+            "text": "Neither doctors nor patients know who has the drug",
+            "hint": "Who knows which patients have the drug?",
+            "any": [
+              [
+                "neither|nor|not|dont|doesnt|didnt|both|no one|nobody|without",
+                "doctor*|scientist*|researcher*",
+                "know*|aware|told"
+              ]
+            ]
+          },
+          {
+            "text": "Results peer reviewed before publication",
+            "hint": "What happens to the results before they are published?",
+            "any": [
+              [
+                "peer*"
+              ]
+            ]
+          },
+          {
+            "text": "Then the drug can be licensed and prescribed",
+            "hint": "What happens at the very end?",
+            "any": [
+              [
+                "licen*|approv*|prescrib*|sold|market*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "requires": [
+              3,
+              4,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "A possible drug is extracted from a plant or microorganism, or synthesised by chemists in the pharmaceutical industry. It is tested for toxicity, efficacy and dose. First, preclinical testing is done in a laboratory on cells and tissues, and then on live animals. Next, clinical trials are carried out on healthy volunteers with very low doses to check for side effects. If it is safe, it is tested on patients to check it works and to find the optimum dose. These are double blind trials with a placebo, so neither the doctors nor the patients know who has the drug. The results are peer reviewed before publication. Then the drug can be licensed and prescribed by doctors.",
+        "tests": [
+          {
+            "answer": "A possible drug is extracted from a plant or microorganism, or synthesised by chemists in the pharmaceutical industry. It is tested for toxicity, efficacy and dose. First, preclinical testing is done in a laboratory on cells and tissues, and then on live animals. Next, clinical trials are carried out on healthy volunteers with very low doses to check for side effects. If it is safe, it is tested on patients to check it works and to find the optimum dose. These are double blind trials with a placebo, so neither the doctors nor the patients know who has the drug. The results are peer reviewed before publication. Then the drug can be licensed and prescribed by doctors.",
+            "expect": 6
+          },
+          {
+            "answer": "It is tested on cells and tissues, then on animals. Then it is given to healthy volunteers in low doses. Then patients are given it to find the best dose, in a double blind trial with a placebo.",
+            "expect": 4
+          },
+          {
+            "answer": "It is tested on animals then people. It is checked for toxicity.",
+            "expect": 2
+          },
+          {
+            "answer": "Doctors make the medicine and give it to people.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-discovery-and-development-of-drugs-q28",
@@ -811,7 +1582,152 @@
         "Level 1 (1 to 2 marks): simple statement that the drug works or a single comment on design.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Evaluate questions need a judgement backed by data (75% vs 30%) and comments on both strengths and weaknesses of the method."
+      "explanation": "Evaluate questions need a judgement backed by data (75% vs 30%) and comments on both strengths and weaknesses of the method.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Uses the data: drug group 75% improved, placebo group 30% improved",
+            "hint": "Quote the figures from the table.",
+            "any": [
+              [
+                "75|seventy five|seventy-five",
+                "30|thirty"
+              ],
+              [
+                "45|forty five|forty-five"
+              ],
+              [
+                "2.5"
+              ]
+            ]
+          },
+          {
+            "text": "Drug group improved much more, so the drug appears effective",
+            "hint": "Make a judgement on whether the drug works.",
+            "any": [
+              [
+                "drug|it|painkiller",
+                "effective|works|work|improv*|better|reduc*"
+              ]
+            ]
+          },
+          {
+            "text": "Some placebo improvement shows the placebo effect, so comparison was needed",
+            "hint": "What does the improvement in the placebo group show?",
+            "any": [
+              [
+                "placebo effect"
+              ],
+              [
+                "placebo",
+                "improv*|better|some|less pain"
+              ]
+            ]
+          },
+          {
+            "text": "Large, equal group sizes increase confidence",
+            "hint": "Comment on the size of the groups.",
+            "any": [
+              [
+                "large|big|equal|same|many|lots|enough|small",
+                "group*|sample*|patients|number*|size*"
+              ]
+            ]
+          },
+          {
+            "text": "Should be double blind and randomised",
+            "hint": "What type of trial would remove bias?",
+            "any": [
+              [
+                "double blind|double-blind|blind*|random*"
+              ]
+            ]
+          },
+          {
+            "text": "Groups should be matched (age, sex, severity)",
+            "hint": "How should the people in the two groups compare?",
+            "any": [
+              [
+                "match*|similar|same",
+                "age*|sex|gender|severity|ill*|condition*"
+              ]
+            ]
+          },
+          {
+            "text": "'Reported less pain' is subjective, so blinding is especially important",
+            "hint": "Think about how the pain was measured.",
+            "any": [
+              [
+                "subjective|opinion|self report*|self-report*|bias*|measure* pain|how they feel|feelings"
+              ]
+            ]
+          },
+          {
+            "text": "Should be repeated / peer reviewed",
+            "hint": "How could confidence in the results be increased?",
+            "any": [
+              [
+                "repeat*|peer*|replicat*"
+              ]
+            ]
+          },
+          {
+            "text": "Data say nothing about side effects or toxicity",
+            "hint": "What important information is missing from the table?",
+            "any": [
+              [
+                "side effect*|toxic*|safe*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              2
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "In the drug group 75% improved compared with 30% in the placebo group, so the drug appears effective. Some placebo patients improved, which shows the placebo effect, so the comparison was needed. The groups were large and equal in size, which increases confidence. However, we do not know if the trial was double blind and randomised, which matters because 'less pain' is subjective. The data also say nothing about side effects, and the trial should be repeated.",
+        "tests": [
+          {
+            "answer": "In the drug group 75% improved compared with 30% in the placebo group, so the drug appears effective. Some placebo patients improved, which shows the placebo effect, so the comparison was needed. The groups were large and equal in size, which increases confidence. However, we do not know if the trial was double blind and randomised, which matters because 'less pain' is subjective. The data also say nothing about side effects, and the trial should be repeated.",
+            "expect": 4
+          },
+          {
+            "answer": "75% improved with the drug but only 30% with the placebo, so the drug works.",
+            "expect": 3
+          },
+          {
+            "answer": "The drug works. It should be repeated.",
+            "expect": 2
+          },
+          {
+            "answer": "It was a good trial.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

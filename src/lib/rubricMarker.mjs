@@ -28,6 +28,8 @@ export function normalise(text) {
     .toLowerCase()
     .replace(/[’‘`]/g, "'")
     .replace(/n't\b/g, "nt")
+    .replace(/÷|\bdivided by\b|(?<=[a-z0-9)\]]\s*)\/(?=\s*[a-z0-9(])/g, " divided by ")
+    .replace(/×|\bmultiplied by\b/g, " times ")
     .replace(/'/g, "")
     .replace(/[“”"]/g, " ")
     .replace(/[^a-z0-9.%°\s→⁺⁻₀-₉²³+-]/g, " ")

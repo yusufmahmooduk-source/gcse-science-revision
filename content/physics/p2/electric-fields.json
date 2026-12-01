@@ -407,7 +407,50 @@
       "acceptedAnswers": [
         "region",
         "charged object experiences a force"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "A region (around a charged object)",
+            "hint": "What kind of thing is a field: where is it?",
+            "any": [
+              [
+                "region|area|space|zone|volume"
+              ]
+            ]
+          },
+          {
+            "text": "In which another charged object experiences a force",
+            "hint": "What happens to a charge placed in that region?",
+            "any": [
+              [
+                "charge*",
+                "experienc*|feel*|act*|exert*|has|feels",
+                "force"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "An electric field is the region around a charged object in which another charged object experiences a force.",
+        "tests": [
+          {
+            "answer": "An electric field is the region around a charged object in which another charged object experiences a force.",
+            "expect": 2
+          },
+          {
+            "answer": "The space around a charge where another charge feels a force.",
+            "expect": 2
+          },
+          {
+            "answer": "The area around a charged object.",
+            "expect": 1
+          },
+          {
+            "answer": "Where electricity is.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-electric-fields-q12",
@@ -424,7 +467,72 @@
       "acceptedAnswers": [
         "strongest close",
         "weaker further away"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Strongest close to the sphere",
+            "hint": "Where is the field strongest?",
+            "any": [
+              [
+                "strong*",
+                "close*|near*|next to|surface|less distance|shorter distance|smaller distance"
+              ]
+            ],
+            "reject": [
+              [
+                "weaker close|weakest close|weaker near|weakest near|weak near|weak close|weaker next to|stronger further|strongest further|stronger far|strongest far"
+              ]
+            ]
+          },
+          {
+            "text": "Gets weaker as the distance increases",
+            "hint": "What happens to the field as you move away?",
+            "any": [
+              [
+                "weak*|less strong|decreas*",
+                "further|farther|far|distance|away"
+              ],
+              {
+                "terms": [
+                  "distance",
+                  "increas*",
+                  "weak*|decreas*|less"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "weak close|weaks close|weake close|weakes close|weaked close|weakd close|weaking close|weaker close|weakest close|weakion close|weakions close|weak near|weaks near|weake near|weakes near|weaked near|weakd near|weaking near|weaker near|weakest near|weakion near|weakions near|strong further away|strongs further away|stronge further away|stronges further away|stronged further away|strongd further away|stronging further away|stronger further away|strongest further away|strongion further away|strongions further away|strong far away|strongs far away|stronge far away|stronges far away|stronged far away|strongd far away|stronging far away|stronger far away|strongest far away|strongion far away|strongions far away|stronger as the distance increases|increases with distance"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The field is strongest close to the sphere and gets weaker as the distance from the sphere increases.",
+        "tests": [
+          {
+            "answer": "The field is strongest close to the sphere and gets weaker as the distance from the sphere increases.",
+            "expect": 2
+          },
+          {
+            "answer": "It is strong near the sphere and weaker further away.",
+            "expect": 2
+          },
+          {
+            "answer": "It gets weaker further away.",
+            "expect": 1
+          },
+          {
+            "answer": "It is weaker near the sphere and stronger further away.",
+            "expect": 0
+          },
+          {
+            "answer": "It changes.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-electric-fields-q13",
@@ -443,7 +551,58 @@
         "straight lines",
         "outwards",
         "evenly spaced"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Straight lines radiating from the sphere (radial), evenly spaced",
+            "hint": "Describe the shape and arrangement of the field lines.",
+            "any": [
+              [
+                "radial|radiat*|spokes"
+              ],
+              [
+                "straight",
+                "line*"
+              ]
+            ]
+          },
+          {
+            "text": "Arrows pointing outwards / away from the sphere",
+            "hint": "Which way do the arrows point for a positive sphere?",
+            "any": [
+              [
+                "arrow*|line*|point*|direct*",
+                "outward*|out|away"
+              ]
+            ],
+            "reject": [
+              [
+                "inward*|toward the sphere|towards the sphere|towarde the sphere|towardes the sphere|towarded the sphere|towardd the sphere|towarding the sphere|towarder the sphere|towardest the sphere|towardion the sphere|towardions the sphere|towards it|into the sphere|point in|pointing in|points in|toward the centre|towards the centre|towarde the centre|towardes the centre|towarded the centre|towardd the centre|towarding the centre|towarder the centre|towardest the centre|towardion the centre|towardions the centre|toward the center|towards the center|towarde the center|towardes the center|towarded the center|towardd the center|towarding the center|towarder the center|towardest the center|towardion the center|towardions the center|in towards|into it|toward the charge|towards the charge|towarde the charge|towardes the charge|towarded the charge|towardd the charge|towarding the charge|towarder the charge|towardest the charge|towardion the charge|towardions the charge"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The field lines are straight lines radiating out from the sphere (radial) and evenly spaced, with arrows pointing outwards, away from the sphere.",
+        "tests": [
+          {
+            "answer": "The field lines are straight lines radiating out from the sphere (radial) and evenly spaced, with arrows pointing outwards, away from the sphere.",
+            "expect": 2
+          },
+          {
+            "answer": "Straight radial lines with arrows pointing away from the sphere.",
+            "expect": 2
+          },
+          {
+            "answer": "The lines point outwards.",
+            "expect": 1
+          },
+          {
+            "answer": "Circles around the sphere with arrows pointing in towards the sphere.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-electric-fields-q14",
@@ -461,7 +620,55 @@
         "each balloon in the other's field",
         "force on a charge in a field",
         "non-contact"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Each charged balloon creates an electric field around it",
+            "hint": "What does each charged balloon have around it?",
+            "any": [
+              [
+                "creat*|produc*|has|have|around|surround*|set up|sets up|sete up|setes up|seted up|setd up|seting up|seter up|setest up|setion up|setions up|make*",
+                "field"
+              ]
+            ]
+          },
+          {
+            "text": "The other balloon is in this field, so it experiences a force (attraction, as charges are unlike)",
+            "hint": "What happens to a charged object inside that field?",
+            "any": [
+              [
+                "field",
+                "force|attract*|pull*"
+              ]
+            ],
+            "reject": [
+              [
+                "repel*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Each charged balloon creates an electric field around it. The other balloon is inside this field, so it experiences a force; because the charges are unlike, the force is attractive, so no contact is needed.",
+        "tests": [
+          {
+            "answer": "Each charged balloon creates an electric field around it. The other balloon is inside this field, so it experiences a force; because the charges are unlike, the force is attractive, so no contact is needed.",
+            "expect": 2
+          },
+          {
+            "answer": "Each balloon has an electric field around it. The other balloon is in that field so it feels an attractive force.",
+            "expect": 2
+          },
+          {
+            "answer": "Each balloon has an electric field around it.",
+            "expect": 1
+          },
+          {
+            "answer": "Opposites attract.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-electric-fields-q15",
@@ -478,7 +685,63 @@
       "acceptedAnswers": [
         "field stronger closer",
         "field lines closer together"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The electric field is stronger closer to the charged object",
+            "hint": "How does the field change as you get closer?",
+            "any": [
+              [
+                "field",
+                "strong*",
+                "close*|near*|next to|surface|less distance|shorter distance|smaller distance"
+              ]
+            ],
+            "reject": [
+              [
+                "field",
+                "weak*",
+                "close*|near*"
+              ]
+            ]
+          },
+          {
+            "text": "So the force on a charge placed there is larger",
+            "hint": "Link the field to the force on the charge.",
+            "any": [
+              [
+                "field",
+                "force"
+              ],
+              [
+                "so|therefore|this means|hence|which means|meaning|as a result",
+                "force",
+                "larger|bigger|greater|stronger|increas*|more|higher"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The electric field is stronger closer to the charged object, so the force on a charge placed there is larger.",
+        "tests": [
+          {
+            "answer": "The electric field is stronger closer to the charged object, so the force on a charge placed there is larger.",
+            "expect": 2
+          },
+          {
+            "answer": "The field is stronger near the object. This means the force on the charge is bigger.",
+            "expect": 2
+          },
+          {
+            "answer": "The field is stronger near the object.",
+            "expect": 1
+          },
+          {
+            "answer": "The force increases because it is closer.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-electric-fields-q16",
@@ -501,6 +764,63 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 380 270\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><circle cx=\"110\" cy=\"80\" r=\"55\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><rect x=\"95\" y=\"135\" width=\"30\" height=\"110\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><rect x=\"60\" y=\"245\" width=\"100\" height=\"14\"/><circle cx=\"290\" cy=\"90\" r=\"25\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><line x1=\"290\" y1=\"115\" x2=\"290\" y2=\"200\"/><line x1=\"290\" y1=\"200\" x2=\"290\" y2=\"210\"/><line x1=\"276\" y1=\"210\" x2=\"304\" y2=\"210\"/><line x1=\"281\" y1=\"216\" x2=\"299\" y2=\"216\"/><line x1=\"286\" y1=\"222\" x2=\"294\" y2=\"222\"/><text x=\"110\" y=\"85\" font-size=\"16\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" font-weight=\"bold\">+ + +</text><text x=\"110\" y=\"35\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\"></text><text x=\"110\" y=\"16\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">charged dome</text><text x=\"290\" y=\"52\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">earthed sphere</text><text x=\"212\" y=\"150\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">air gap</text><line x1=\"170\" y1=\"135\" x2=\"262\" y2=\"135\" stroke-width=\"1\"/><path d=\"M170 135L176.3 132L176.3 138Z\" fill=\"currentColor\"/><path d=\"M262 135L255.7 138L255.7 132Z\" fill=\"currentColor\"/></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "A large charge on the dome produces a very strong electric field near it",
+            "hint": "What does a lot of charge on the dome produce?",
+            "any": [
+              [
+                "strong|large|high|big|intense|powerful",
+                "field"
+              ]
+            ]
+          },
+          {
+            "text": "The field ionises the air (removes electrons from air molecules)",
+            "hint": "What does the strong field do to the air?",
+            "any": [
+              [
+                "ionis*|ioniz*|remov electron*|removs electron*|remove electron*|removes electron*|removed electron*|removd electron*|removing electron*|remover electron*|removest electron*|removion electron*|removions electron*|strip electron*|strips electron*|stripe electron*|stripes electron*|striped electron*|stripd electron*|striping electron*|striper electron*|stripest electron*|stripion electron*|stripions electron*|ions"
+              ]
+            ]
+          },
+          {
+            "text": "The ionised air conducts so charge flows across the gap as a spark",
+            "hint": "What can the air do after that, and what then crosses the gap?",
+            "any": [
+              [
+                "air|it|ionised|ionized",
+                "conduct*|conductor"
+              ],
+              [
+                "charge*|electron*|current",
+                "flow*|jump*|cross*|travel*|mov*",
+                "gap|air|sphere|earth"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The large charge on the dome produces a very strong electric field near it. The strong field ionises the air by removing electrons from air molecules. The ionised air conducts, so charge flows across the gap to the earthed sphere as a spark.",
+        "tests": [
+          {
+            "answer": "The large charge on the dome produces a very strong electric field near it. The strong field ionises the air by removing electrons from air molecules. The ionised air conducts, so charge flows across the gap to the earthed sphere as a spark.",
+            "expect": 3
+          },
+          {
+            "answer": "The dome has a strong electric field which ionises the air, so the air conducts and electrons jump across the gap.",
+            "expect": 3
+          },
+          {
+            "answer": "The air gets ionised so it can conduct.",
+            "expect": 2
+          },
+          {
+            "answer": "The dome has a lot of charge so it sparks.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -518,7 +838,61 @@
       "acceptedAnswers": [
         "field stronger",
         "force larger"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The electric field becomes stronger (at every point)",
+            "hint": "What does more charge do to the field?",
+            "any": [
+              [
+                "field",
+                "strong*|increas*|bigger|larger|greater"
+              ]
+            ],
+            "reject": [
+              [
+                "field",
+                "weak*|decreas*|smaller|less"
+              ]
+            ]
+          },
+          {
+            "text": "So the force on the nearby charged object increases",
+            "hint": "What happens to the force on the other object?",
+            "any": [
+              [
+                "force",
+                "larger|bigger|greater|stronger|increas*|more|higher"
+              ]
+            ],
+            "reject": [
+              [
+                "force decreas*|smaller force|force is smaller|force gets smaller|less force|weaker force|force is weaker"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The electric field becomes stronger at every point, so the force on the nearby charged object increases.",
+        "tests": [
+          {
+            "answer": "The electric field becomes stronger at every point, so the force on the nearby charged object increases.",
+            "expect": 2
+          },
+          {
+            "answer": "The field gets stronger so the force gets bigger.",
+            "expect": 2
+          },
+          {
+            "answer": "The force increases.",
+            "expect": 1
+          },
+          {
+            "answer": "The field gets weaker and the force gets smaller.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-electric-fields-q18",
@@ -533,7 +907,43 @@
       "explanation": "That is what an electric field does: it exerts a force on any charge in it.",
       "acceptedAnswers": [
         "experiences a force"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "It experiences a (non-contact) force",
+            "hint": "What does a field do to a charge in it?",
+            "any": [
+              [
+                "experienc*|feel*|act*|exert*|has|push*|pull*|feels",
+                "force"
+              ],
+              [
+                "attract*|repel*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It experiences a non-contact force.",
+        "tests": [
+          {
+            "answer": "It experiences a non-contact force.",
+            "expect": 1
+          },
+          {
+            "answer": "It feels a force.",
+            "expect": 1
+          },
+          {
+            "answer": "It gets charged.",
+            "expect": 0
+          },
+          {
+            "answer": "Nothing happens.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-electric-fields-q19",
@@ -548,7 +958,178 @@
         "Level 2 (3 to 4 marks): correct description of the field with some explanation of either forces or sparking.",
         "Level 1 (1 to 2 marks): simple statements such as 'charges have a field around them' or 'the field causes a force'."
       ],
-      "explanation": "The best answers connect field strength (strong near the object) to both the size of the force and the ionisation of air that leads to a spark."
+      "explanation": "The best answers connect field strength (strong near the object) to both the size of the force and the ionisation of air that leads to a spark.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A charged object creates an electric field around itself: the region where another charge experiences a force",
+            "hint": "Say what an electric field is.",
+            "any": [
+              [
+                "field",
+                "around|region|surround*|creat*|produc*|area|space"
+              ]
+            ]
+          },
+          {
+            "text": "Another charged object in the field experiences a force",
+            "hint": "What happens to a second charge in the field?",
+            "any": [
+              [
+                "charge*|object",
+                "experienc*|feel*|exert*|act*",
+                "force"
+              ]
+            ]
+          },
+          {
+            "text": "Field lines show the direction of the force on a positive charge: outwards from positive, inwards to negative",
+            "hint": "Describe what the field lines show.",
+            "any": [
+              [
+                "out*|away",
+                "positive"
+              ],
+              [
+                "inward*|toward*",
+                "negative"
+              ],
+              [
+                "line*",
+                "direction"
+              ]
+            ]
+          },
+          {
+            "text": "Field is strongest close to the object (lines closer) and weaker further away",
+            "hint": "How does the field strength change with distance?",
+            "any": [
+              [
+                "strong*",
+                "close*|near*|next to|surface|less distance|shorter distance|smaller distance"
+              ],
+              [
+                "weak*",
+                "further|farther|far|distance|away"
+              ]
+            ]
+          },
+          {
+            "text": "The force is stronger when the objects are closer",
+            "hint": "How does the force change with distance?",
+            "any": [
+              [
+                "force",
+                "larger|bigger|greater|stronger|increas*|more|higher",
+                "close*|near*"
+              ],
+              [
+                "force",
+                "weak*|smaller|less|decreas*",
+                "further|farther|far|distance|away"
+              ]
+            ]
+          },
+          {
+            "text": "Explains non-contact forces: like charges repel, unlike charges attract, because each object is in the other's field",
+            "hint": "How does the field explain attraction and repulsion without touching?",
+            "any": [
+              [
+                "like|same",
+                "repel*"
+              ],
+              [
+                "unlike|opposite|different",
+                "attract*"
+              ],
+              [
+                "non contact|non-contact|noncontact|without touching|not touching|no contact"
+              ]
+            ]
+          },
+          {
+            "text": "A large build-up of charge gives a very strong field which ionises the air (removes electrons from air molecules)",
+            "hint": "What does a very strong field do to the air?",
+            "any": [
+              [
+                "ionis*|ioniz*|remov electron*|removs electron*|remove electron*|removes electron*|removed electron*|removd electron*|removing electron*|remover electron*|removest electron*|removion electron*|removions electron*|strip electron*|strips electron*|stripe electron*|stripes electron*|striped electron*|stripd electron*|striping electron*|striper electron*|stripest electron*|stripion electron*|stripions electron*"
+              ]
+            ]
+          },
+          {
+            "text": "Ionised air conducts, so charge flows to earth / another object as a spark",
+            "hint": "What happens once the air is ionised?",
+            "any": [
+              [
+                "air|it|ionised|ionized",
+                "conduct*|conductor"
+              ],
+              [
+                "charge*|electron*|current",
+                "flow*|jump*|cross*|travel*|mov*",
+                "spark|earth|gap|air"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              7,
+              8
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "A charged object creates an electric field around itself, which is the region where another charged object experiences a force. Field lines show the direction of the force on a small positive charge, pointing outwards from a positive charge and inwards towards a negative charge. The field is strongest close to the object, where the lines are closest together, and weaker further away. So when a second charged object is placed in the field it experiences a force, and this force is stronger when the objects are closer. This explains non-contact forces: each object is in the other's field, so unlike charges attract and like charges repel. Sparking happens when a large build-up of charge produces a very strong field, which ionises the air by removing electrons from air molecules. The ionised air conducts, so charge flows across to earth or another object as a spark.",
+        "tests": [
+          {
+            "answer": "A charged object creates an electric field around itself, which is the region where another charged object experiences a force. Field lines show the direction of the force on a small positive charge, pointing outwards from a positive charge and inwards towards a negative charge. The field is strongest close to the object, where the lines are closest together, and weaker further away. So when a second charged object is placed in the field it experiences a force, and this force is stronger when the objects are closer. This explains non-contact forces: each object is in the other's field, so unlike charges attract and like charges repel. Sparking happens when a large build-up of charge produces a very strong field, which ionises the air by removing electrons from air molecules. The ionised air conducts, so charge flows across to earth or another object as a spark.",
+            "expect": 6
+          },
+          {
+            "answer": "A charge has an electric field around it. Another charge in the field feels a force. The field is strongest near the charge and weaker further away, so the force is bigger when they are closer. A very strong field ionises the air so the air conducts and charge jumps across as a spark.",
+            "expect": 6
+          },
+          {
+            "answer": "A charge has a field around it. Like charges repel and unlike charges attract. The field is stronger close to the charge.",
+            "expect": 3
+          },
+          {
+            "answer": "Charges have a field around them.",
+            "expect": 1
+          },
+          {
+            "answer": "Sparks happen when there is electricity.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-electric-fields-q20",
@@ -562,7 +1143,149 @@
         "Level 2 (3 to 4 marks): correct field pattern with inward arrows and a correct explanation that the attractive force increases as the ball gets closer because the field is stronger.",
         "Level 1 (1 to 2 marks): partly correct pattern or a correct statement about the force."
       ],
-      "explanation": "The diagram earns marks for radial lines and inward arrows; the explanation for linking stronger field near the sphere to a larger force."
+      "explanation": "The diagram earns marks for radial lines and inward arrows; the explanation for linking stronger field near the sphere to a larger force.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Straight radial field lines evenly spaced around the sphere",
+            "hint": "Describe the shape of the field lines.",
+            "any": [
+              [
+                "radial|radiat*|spokes"
+              ],
+              [
+                "straight",
+                "line*"
+              ]
+            ]
+          },
+          {
+            "text": "Arrows pointing inwards towards the sphere",
+            "hint": "Which way do the arrows point for a negative sphere?",
+            "any": [
+              [
+                "arrow*|line*|point*|direct*",
+                "inward*|toward the sphere|towards the sphere|towarde the sphere|towardes the sphere|towarded the sphere|towardd the sphere|towarding the sphere|towarder the sphere|towardest the sphere|towardion the sphere|towardions the sphere|towards it|into the sphere|point in|pointing in|points in|toward the centre|towards the centre|towarde the centre|towardes the centre|towarded the centre|towardd the centre|towarding the centre|towarder the centre|towardest the centre|towardion the centre|towardions the centre|toward the center|towards the center|towarde the center|towardes the center|towarded the center|towardd the center|towarding the center|towarder the center|towardest the center|towardion the center|towardions the center|in towards|into it|toward the charge|towards the charge|towarde the charge|towardes the charge|towarded the charge|towardd the charge|towarding the charge|towarder the charge|towardest the charge|towardion the charge|towardions the charge"
+              ]
+            ],
+            "reject": [
+              [
+                "arrow point out*|arrow points out*|arrow pointe out*|arrow pointes out*|arrow pointed out*|arrow pointd out*|arrow pointing out*|arrow pointer out*|arrow pointest out*|arrow pointion out*|arrow pointions out*|arrows point out*|arrows points out*|arrows pointe out*|arrows pointes out*|arrows pointed out*|arrows pointd out*|arrows pointing out*|arrows pointer out*|arrows pointest out*|arrows pointion out*|arrows pointions out*|arrowe point out*|arrowe points out*|arrowe pointe out*|arrowe pointes out*|arrowe pointed out*|arrowe pointd out*|arrowe pointing out*|arrowe pointer out*|arrowe pointest out*|arrowe pointion out*|arrowe pointions out*|arrowes point out*|arrowes points out*|arrowes pointe out*|arrowes pointes out*|arrowes pointed out*|arrowes pointd out*|arrowes pointing out*|arrowes pointer out*|arrowes pointest out*|arrowes pointion out*|arrowes pointions out*|arrowed point out*|arrowed points out*|arrowed pointe out*|arrowed pointes out*|arrowed pointed out*|arrowed pointd out*|arrowed pointing out*|arrowed pointer out*|arrowed pointest out*|arrowed pointion out*|arrowed pointions out*|arrowd point out*|arrowd points out*|arrowd pointe out*|arrowd pointes out*|arrowd pointed out*|arrowd pointd out*|arrowd pointing out*|arrowd pointer out*|arrowd pointest out*|arrowd pointion out*|arrowd pointions out*|arrowing point out*|arrowing points out*|arrowing pointe out*|arrowing pointes out*|arrowing pointed out*|arrowing pointd out*|arrowing pointing out*|arrowing pointer out*|arrowing pointest out*|arrowing pointion out*|arrowing pointions out*|arrower point out*|arrower points out*|arrower pointe out*|arrower pointes out*|arrower pointed out*|arrower pointd out*|arrower pointing out*|arrower pointer out*|arrower pointest out*|arrower pointion out*|arrower pointions out*|arrowest point out*|arrowest points out*|arrowest pointe out*|arrowest pointes out*|arrowest pointed out*|arrowest pointd out*|arrowest pointing out*|arrowest pointer out*|arrowest pointest out*|arrowest pointion out*|arrowest pointions out*|arrowion point out*|arrowion points out*|arrowion pointe out*|arrowion pointes out*|arrowion pointed out*|arrowion pointd out*|arrowion pointing out*|arrowion pointer out*|arrowion pointest out*|arrowion pointion out*|arrowion pointions out*|arrowions point out*|arrowions points out*|arrowions pointe out*|arrowions pointes out*|arrowions pointed out*|arrowions pointd out*|arrowions pointing out*|arrowions pointer out*|arrowions pointest out*|arrowions pointion out*|arrowions pointions out*|arrow point away|arrow points away|arrow pointe away|arrow pointes away|arrow pointed away|arrow pointd away|arrow pointing away|arrow pointer away|arrow pointest away|arrow pointion away|arrow pointions away|arrows point away|arrows points away|arrows pointe away|arrows pointes away|arrows pointed away|arrows pointd away|arrows pointing away|arrows pointer away|arrows pointest away|arrows pointion away|arrows pointions away|arrowe point away|arrowe points away|arrowe pointe away|arrowe pointes away|arrowe pointed away|arrowe pointd away|arrowe pointing away|arrowe pointer away|arrowe pointest away|arrowe pointion away|arrowe pointions away|arrowes point away|arrowes points away|arrowes pointe away|arrowes pointes away|arrowes pointed away|arrowes pointd away|arrowes pointing away|arrowes pointer away|arrowes pointest away|arrowes pointion away|arrowes pointions away|arrowed point away|arrowed points away|arrowed pointe away|arrowed pointes away|arrowed pointed away|arrowed pointd away|arrowed pointing away|arrowed pointer away|arrowed pointest away|arrowed pointion away|arrowed pointions away|arrowd point away|arrowd points away|arrowd pointe away|arrowd pointes away|arrowd pointed away|arrowd pointd away|arrowd pointing away|arrowd pointer away|arrowd pointest away|arrowd pointion away|arrowd pointions away|arrowing point away|arrowing points away|arrowing pointe away|arrowing pointes away|arrowing pointed away|arrowing pointd away|arrowing pointing away|arrowing pointer away|arrowing pointest away|arrowing pointion away|arrowing pointions away|arrower point away|arrower points away|arrower pointe away|arrower pointes away|arrower pointed away|arrower pointd away|arrower pointing away|arrower pointer away|arrower pointest away|arrower pointion away|arrower pointions away|arrowest point away|arrowest points away|arrowest pointe away|arrowest pointes away|arrowest pointed away|arrowest pointd away|arrowest pointing away|arrowest pointer away|arrowest pointest away|arrowest pointion away|arrowest pointions away|arrowion point away|arrowion points away|arrowion pointe away|arrowion pointes away|arrowion pointed away|arrowion pointd away|arrowion pointing away|arrowion pointer away|arrowion pointest away|arrowion pointion away|arrowion pointions away|arrowions point away|arrowions points away|arrowions pointe away|arrowions pointes away|arrowions pointed away|arrowions pointd away|arrowions pointing away|arrowions pointer away|arrowions pointest away|arrowions pointion away|arrowions pointions away|lines point out*|lines points out*|lines pointe out*|lines pointes out*|lines pointed out*|lines pointd out*|lines pointing out*|lines pointer out*|lines pointest out*|lines pointion out*|lines pointions out*|lines point away|lines points away|lines pointe away|lines pointes away|lines pointed away|lines pointd away|lines pointing away|lines pointer away|lines pointest away|lines pointion away|lines pointions away|arrows outward*"
+              ]
+            ]
+          },
+          {
+            "text": "Lines closer together near the sphere, showing a stronger field",
+            "hint": "How does the spacing of lines show field strength?",
+            "any": [
+              [
+                "closer|close together|dense*|concentrated",
+                "near*|sphere|surface"
+              ],
+              [
+                "field",
+                "strong*",
+                "close*|near*|next to|surface|less distance|shorter distance|smaller distance"
+              ]
+            ]
+          },
+          {
+            "text": "Positive ball is attracted towards the sphere (unlike charges)",
+            "hint": "Which way is the force on the positive ball?",
+            "any": [
+              [
+                "ball|it|positive",
+                "attract*|pulled|pull*"
+              ]
+            ],
+            "reject": [
+              [
+                "ball|it",
+                "repel*|pushed away"
+              ]
+            ]
+          },
+          {
+            "text": "As the ball moves closer the field is stronger, so the force increases",
+            "hint": "How does the force change as the ball gets closer?",
+            "any": [
+              [
+                "force",
+                "larger|bigger|greater|stronger|increas*|more|higher",
+                "close*|near*"
+              ]
+            ]
+          },
+          {
+            "text": "Far away the force is small",
+            "hint": "What is the force like when the ball is far away?",
+            "any": [
+              [
+                "force",
+                "small|weak*|less|smaller|tiny",
+                "further|farther|far|distance|away"
+              ]
+            ]
+          },
+          {
+            "text": "Lines meet the surface at right angles and do not cross",
+            "hint": "Give another rule for drawing field lines.",
+            "any": [
+              [
+                "right angle*|perpendicular|90"
+              ],
+              [
+                "lines",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without",
+                "cross*|touch*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The field lines are straight, radial lines, evenly spaced around the sphere and meeting its surface at right angles, with arrows pointing inwards towards the sphere. The lines are closer together near the sphere, showing the field is stronger there. The positive ball is attracted towards the negative sphere because they have unlike charges. Far away from the sphere the force on the ball is small. As the ball moves closer the field is stronger, so the force on it increases.",
+        "tests": [
+          {
+            "answer": "The field lines are straight, radial lines, evenly spaced around the sphere and meeting its surface at right angles, with arrows pointing inwards towards the sphere. The lines are closer together near the sphere, showing the field is stronger there. The positive ball is attracted towards the negative sphere because they have unlike charges. Far away from the sphere the force on the ball is small. As the ball moves closer the field is stronger, so the force on it increases.",
+            "expect": 4
+          },
+          {
+            "answer": "Straight lines pointing inwards towards the sphere. The positive ball is attracted to the sphere, and as it gets closer the field is stronger so the force gets bigger.",
+            "expect": 4
+          },
+          {
+            "answer": "The lines point inwards. The ball is attracted.",
+            "expect": 2
+          },
+          {
+            "answer": "The lines point outwards and the ball is repelled.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-electric-fields-q21",
@@ -601,6 +1324,55 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 300 300\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><circle cx=\"150\" cy=\"150\" r=\"30\" fill=\"#93c5fd\" fill-opacity=\"0.5\"/><line x1=\"180\" y1=\"150\" x2=\"290\" y2=\"150\" stroke-width=\"1.6\"/><path d=\"M248.2 150L240.1 153.9L240.1 146.1Z\" fill=\"currentColor\"/><line x1=\"177.7\" y1=\"161.5\" x2=\"279.3\" y2=\"203.6\" stroke-width=\"1.6\"/><path d=\"M240.7 187.6L231.7 188.1L234.7 180.9Z\" fill=\"currentColor\"/><line x1=\"171.2\" y1=\"171.2\" x2=\"249\" y2=\"249\" stroke-width=\"1.6\"/><path d=\"M219.4 219.4L210.9 216.5L216.5 210.9Z\" fill=\"currentColor\"/><line x1=\"161.5\" y1=\"177.7\" x2=\"203.6\" y2=\"279.3\" stroke-width=\"1.6\"/><path d=\"M187.6 240.7L180.9 234.7L188.1 231.7Z\" fill=\"currentColor\"/><line x1=\"150\" y1=\"180\" x2=\"150\" y2=\"290\" stroke-width=\"1.6\"/><path d=\"M150 248.2L146.1 240.1L153.9 240.1Z\" fill=\"currentColor\"/><line x1=\"138.5\" y1=\"177.7\" x2=\"96.4\" y2=\"279.3\" stroke-width=\"1.6\"/><path d=\"M112.4 240.7L111.9 231.7L119.1 234.7Z\" fill=\"currentColor\"/><line x1=\"128.8\" y1=\"171.2\" x2=\"51\" y2=\"249\" stroke-width=\"1.6\"/><path d=\"M80.6 219.4L83.5 210.9L89.1 216.5Z\" fill=\"currentColor\"/><line x1=\"122.3\" y1=\"161.5\" x2=\"20.7\" y2=\"203.6\" stroke-width=\"1.6\"/><path d=\"M59.3 187.6L65.3 180.9L68.3 188.1Z\" fill=\"currentColor\"/><line x1=\"120\" y1=\"150\" x2=\"10\" y2=\"150\" stroke-width=\"1.6\"/><path d=\"M51.8 150L59.9 146.1L59.9 153.9Z\" fill=\"currentColor\"/><line x1=\"122.3\" y1=\"138.5\" x2=\"20.7\" y2=\"96.4\" stroke-width=\"1.6\"/><path d=\"M59.3 112.4L68.3 111.9L65.3 119.1Z\" fill=\"currentColor\"/><line x1=\"128.8\" y1=\"128.8\" x2=\"51\" y2=\"51\" stroke-width=\"1.6\"/><path d=\"M80.6 80.6L89.1 83.5L83.5 89.1Z\" fill=\"currentColor\"/><line x1=\"138.5\" y1=\"122.3\" x2=\"96.4\" y2=\"20.7\" stroke-width=\"1.6\"/><path d=\"M112.4 59.3L119.1 65.3L111.9 68.3Z\" fill=\"currentColor\"/><line x1=\"150\" y1=\"120\" x2=\"150\" y2=\"10\" stroke-width=\"1.6\"/><path d=\"M150 51.8L153.9 59.9L146.1 59.9Z\" fill=\"currentColor\"/><line x1=\"161.5\" y1=\"122.3\" x2=\"203.6\" y2=\"20.7\" stroke-width=\"1.6\"/><path d=\"M187.6 59.3L188.1 68.3L180.9 65.3Z\" fill=\"currentColor\"/><line x1=\"171.2\" y1=\"128.8\" x2=\"249\" y2=\"51\" stroke-width=\"1.6\"/><path d=\"M219.4 80.6L216.5 89.1L210.9 83.5Z\" fill=\"currentColor\"/><line x1=\"177.7\" y1=\"138.5\" x2=\"279.3\" y2=\"96.4\" stroke-width=\"1.6\"/><path d=\"M240.7 112.4L234.7 119.1L231.7 111.9Z\" fill=\"currentColor\"/><text x=\"150\" y=\"158\" font-size=\"24\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" font-weight=\"bold\">+</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "The field is stronger near the sphere",
+            "hint": "Where is the field strongest?",
+            "any": [
+              [
+                "field",
+                "strong*",
+                "near*|close*|sphere|surface"
+              ]
+            ],
+            "reject": [
+              [
+                "field is weaker near|field weaker near|weaker near the sphere"
+              ]
+            ]
+          },
+          {
+            "text": "Closer spacing of lines represents a stronger field",
+            "hint": "What does the spacing of field lines tell you?",
+            "any": [
+              [
+                "closer|close together|dense*|more lines|spacing|concentrat*|density",
+                "strong*|strength"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The field is stronger near the sphere, and closer spacing of field lines represents a stronger field.",
+        "tests": [
+          {
+            "answer": "The field is stronger near the sphere, and closer spacing of field lines represents a stronger field.",
+            "expect": 2
+          },
+          {
+            "answer": "Lines that are close together show a strong field, and the field is strongest near the sphere.",
+            "expect": 2
+          },
+          {
+            "answer": "The field is stronger near the sphere.",
+            "expect": 1
+          },
+          {
+            "answer": "Because there are more lines.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -655,7 +1427,44 @@
       "acceptedAnswers": [
         "non-contact force",
         "electrostatic force"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Non-contact (electrostatic) force",
+            "hint": "Is it a contact or non-contact force?",
+            "any": [
+              [
+                "non contact|non-contact|noncontact|electrostatic|electric force|electrical force"
+              ]
+            ],
+            "reject": [
+              [
+                "magnet*|gravit*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A non-contact (electrostatic) force.",
+        "tests": [
+          {
+            "answer": "A non-contact (electrostatic) force.",
+            "expect": 1
+          },
+          {
+            "answer": "Electrostatic force.",
+            "expect": 1
+          },
+          {
+            "answer": "Magnetic force.",
+            "expect": 0
+          },
+          {
+            "answer": "Friction.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-electric-fields-q26",
@@ -697,6 +1506,54 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 300 300\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><circle cx=\"150\" cy=\"150\" r=\"32\" fill=\"#fca5a5\" fill-opacity=\"0.5\"/><line x1=\"182\" y1=\"150\" x2=\"285\" y2=\"150\" stroke-width=\"1.6\"/><path d=\"M245.9 150L237.8 153.9L237.8 146.1Z\" fill=\"currentColor\"/><line x1=\"177.7\" y1=\"166\" x2=\"266.9\" y2=\"217.5\" stroke-width=\"1.6\"/><path d=\"M233 197.9L224 197.3L228 190.5Z\" fill=\"currentColor\"/><line x1=\"166\" y1=\"177.7\" x2=\"217.5\" y2=\"266.9\" stroke-width=\"1.6\"/><path d=\"M197.9 233L190.5 228L197.3 224Z\" fill=\"currentColor\"/><line x1=\"150\" y1=\"182\" x2=\"150\" y2=\"285\" stroke-width=\"1.6\"/><path d=\"M150 245.9L146.1 237.8L153.9 237.8Z\" fill=\"currentColor\"/><line x1=\"134\" y1=\"177.7\" x2=\"82.5\" y2=\"266.9\" stroke-width=\"1.6\"/><path d=\"M102.1 233L102.7 224L109.5 228Z\" fill=\"currentColor\"/><line x1=\"122.3\" y1=\"166\" x2=\"33.1\" y2=\"217.5\" stroke-width=\"1.6\"/><path d=\"M67 197.9L72 190.5L76 197.3Z\" fill=\"currentColor\"/><line x1=\"118\" y1=\"150\" x2=\"15\" y2=\"150\" stroke-width=\"1.6\"/><path d=\"M54.1 150L62.2 146.1L62.2 153.9Z\" fill=\"currentColor\"/><line x1=\"122.3\" y1=\"134\" x2=\"33.1\" y2=\"82.5\" stroke-width=\"1.6\"/><path d=\"M67 102.1L76 102.7L72 109.5Z\" fill=\"currentColor\"/><line x1=\"134\" y1=\"122.3\" x2=\"82.5\" y2=\"33.1\" stroke-width=\"1.6\"/><path d=\"M102.1 67L109.5 72L102.7 76Z\" fill=\"currentColor\"/><line x1=\"150\" y1=\"118\" x2=\"150\" y2=\"15\" stroke-width=\"1.6\"/><path d=\"M150 54.1L153.9 62.2L146.1 62.2Z\" fill=\"currentColor\"/><line x1=\"166\" y1=\"122.3\" x2=\"217.5\" y2=\"33.1\" stroke-width=\"1.6\"/><path d=\"M197.9 67L197.3 76L190.5 72Z\" fill=\"currentColor\"/><line x1=\"177.7\" y1=\"134\" x2=\"266.9\" y2=\"82.5\" stroke-width=\"1.6\"/><path d=\"M233 102.1L228 109.5L224 102.7Z\" fill=\"currentColor\"/><text x=\"150\" y=\"156\" font-size=\"24\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" font-weight=\"bold\">−</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "The arrows should point inwards (towards the sphere)",
+            "hint": "Which way should the arrows point?",
+            "any": [
+              [
+                "arrow*|line*|point*|direct*|should",
+                "inward*|toward the sphere|towards the sphere|towarde the sphere|towardes the sphere|towarded the sphere|towardd the sphere|towarding the sphere|towarder the sphere|towardest the sphere|towardion the sphere|towardions the sphere|towards it|into the sphere|point in|pointing in|points in|toward the centre|towards the centre|towarde the centre|towardes the centre|towarded the centre|towardd the centre|towarding the centre|towarder the centre|towardest the centre|towardion the centre|towardions the centre|toward the center|towards the center|towarde the center|towardes the center|towarded the center|towardd the center|towarding the center|towarder the center|towardest the center|towardion the center|towardions the center|in towards|into it|toward the charge|towards the charge|towarde the charge|towardes the charge|towarded the charge|towardd the charge|towarding the charge|towarder the charge|towardest the charge|towardion the charge|towardions the charge"
+              ]
+            ],
+            "reject": [
+              [
+                "should point out*|should point away"
+              ]
+            ]
+          },
+          {
+            "text": "Because field lines show the force on a positive charge, which is attracted to the negative sphere",
+            "hint": "What do field-line arrows show the direction of?",
+            "any": [
+              [
+                "positive",
+                "attract*|pulled|force|move*|toward*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The arrows should point inwards, towards the sphere. This is because field lines show the direction of the force on a positive charge, and a positive charge is attracted towards the negative sphere.",
+        "tests": [
+          {
+            "answer": "The arrows should point inwards, towards the sphere. This is because field lines show the direction of the force on a positive charge, and a positive charge is attracted towards the negative sphere.",
+            "expect": 2
+          },
+          {
+            "answer": "The arrows should point in, because a positive charge would be attracted to the negative sphere.",
+            "expect": 2
+          },
+          {
+            "answer": "The arrows should point towards the sphere.",
+            "expect": 1
+          },
+          {
+            "answer": "The lines are wrong.",
+            "expect": 0
+          }
+        ]
       }
     }
   ]

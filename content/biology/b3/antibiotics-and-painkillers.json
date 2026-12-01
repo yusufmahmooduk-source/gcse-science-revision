@@ -529,7 +529,54 @@
       "markScheme": [
         "1 mark: kills (infective) bacteria"
       ],
-      "explanation": "Antibiotics kill bacteria inside the body, which cures the bacterial disease. 'Kills germs' or 'kills viruses' would not gain the mark."
+      "explanation": "Antibiotics kill bacteria inside the body, which cures the bacterial disease. 'Kills germs' or 'kills viruses' would not gain the mark.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Kills (infective) bacteria",
+            "hint": "Say exactly what antibiotics do, and to which type of pathogen.",
+            "any": [
+              [
+                "kill*|destroy*|get rid of|gets rid of|eliminat*|wipe* out",
+                "bacteri*|bacterium"
+              ]
+            ],
+            "reject": [
+              [
+                "kill*|destroy*|get rid of|gets rid of|eliminat*|wipe* out",
+                "virus*|viral"
+              ],
+              [
+                "kill*|destroy*",
+                "virus*|viral"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Antibiotics kill infective bacteria inside the body.",
+        "tests": [
+          {
+            "answer": "Antibiotics kill infective bacteria inside the body.",
+            "expect": 1
+          },
+          {
+            "answer": "They destroy bacterial pathogens.",
+            "expect": 1
+          },
+          {
+            "answer": "They kill bacteria but they do not kill viruses.",
+            "expect": 1
+          },
+          {
+            "answer": "They kill germs.",
+            "expect": 0
+          },
+          {
+            "answer": "They kill bacteria and viruses.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-antibiotics-and-painkillers-q16",
@@ -546,7 +593,58 @@
       "markScheme": [
         "1 mark: colds are caused by viruses and antibiotics cannot kill viruses"
       ],
-      "explanation": "The common cold is viral. Antibiotics only kill bacteria, so they would have no effect."
+      "explanation": "The common cold is viral. Antibiotics only kill bacteria, so they would have no effect.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Colds are caused by viruses and antibiotics cannot kill viruses",
+            "hint": "Think about what type of pathogen causes a cold, and what antibiotics can kill.",
+            "any": [
+              [
+                "caus*|is a|is viral|due to|from|by a",
+                "virus*|viral"
+              ],
+              [
+                "antibiotic*|penicillin|they",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none|only",
+                "kill*|work*|affect*|effect*|treat*|destroy*",
+                "virus*|viral|bacteri*|bacterium"
+              ]
+            ],
+            "reject": [
+              [
+                "cold*|it",
+                "caus*|is a|due to",
+                "bacteri*|bacterium"
+              ],
+              [
+                "antibiotic*|penicillin",
+                "kill*|destroy*|work on",
+                "virus*|viral"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The common cold is caused by a virus, and antibiotics cannot kill viruses.",
+        "tests": [
+          {
+            "answer": "The common cold is caused by a virus, and antibiotics cannot kill viruses.",
+            "expect": 1
+          },
+          {
+            "answer": "Antibiotics only kill bacteria.",
+            "expect": 1
+          },
+          {
+            "answer": "Because the cold is not serious enough.",
+            "expect": 0
+          },
+          {
+            "answer": "A cold is caused by bacteria so antibiotics would not work.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-antibiotics-and-painkillers-q17",
@@ -564,7 +662,76 @@
       "markScheme": [
         "1 mark each for any two from: aspirin, paracetamol, ibuprofen, codeine"
       ],
-      "explanation": "Aspirin, paracetamol and ibuprofen are common painkillers. Penicillin is not a painkiller; it is an antibiotic."
+      "explanation": "Aspirin, paracetamol and ibuprofen are common painkillers. Penicillin is not a painkiller; it is an antibiotic.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Aspirin",
+            "hint": "Name a medicine that relieves pain.",
+            "any": [
+              [
+                "aspirin"
+              ]
+            ]
+          },
+          {
+            "text": "Paracetamol",
+            "hint": "Name a medicine that relieves pain.",
+            "any": [
+              [
+                "paracetamol|acetaminophen"
+              ]
+            ]
+          },
+          {
+            "text": "Ibuprofen",
+            "hint": "Name a medicine that relieves pain.",
+            "any": [
+              [
+                "ibuprofen"
+              ]
+            ]
+          },
+          {
+            "text": "Codeine",
+            "hint": "Name a medicine that relieves pain.",
+            "any": [
+              [
+                "codeine"
+              ]
+            ]
+          },
+          {
+            "text": "(Also accept other named painkillers, e.g. morphine)",
+            "hint": "Name a medicine that relieves pain.",
+            "any": [
+              [
+                "morphine|naproxen"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Aspirin and paracetamol.",
+        "tests": [
+          {
+            "answer": "Aspirin and paracetamol.",
+            "expect": 2
+          },
+          {
+            "answer": "Ibuprofen, codeine",
+            "expect": 2
+          },
+          {
+            "answer": "Penicillin and aspirin.",
+            "expect": 1
+          },
+          {
+            "answer": "Penicillin and antibiotics.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-antibiotics-and-painkillers-q18",
@@ -584,7 +751,69 @@
         "1 mark: paracetamol is a painkiller that only treats/relieves symptoms",
         "1 mark: it does not kill the (flu) virus; the immune system destroyed the virus"
       ],
-      "explanation": "Painkillers make you feel better but do not kill pathogens. The student recovered because their white blood cells destroyed the flu virus."
+      "explanation": "Painkillers make you feel better but do not kill pathogens. The student recovered because their white blood cells destroyed the flu virus.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Paracetamol is a painkiller that only treats / relieves symptoms",
+            "hint": "Say what type of medicine paracetamol is and what it actually does.",
+            "any": [
+              [
+                "symptom*",
+                "treat*|reliev*|eas*|reduc*|help*|mask*|only|hide*|lessen*"
+              ],
+              [
+                "painkiller*|pain killer*|analgesic*|pain relief|pain reliever*"
+              ]
+            ]
+          },
+          {
+            "text": "It does not kill the (flu) virus; the immune system destroyed the virus",
+            "hint": "Think about what actually got rid of the pathogen.",
+            "any": [
+              [
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none",
+                "kill*|destroy*|get rid*|attack*",
+                "virus*|pathogen*|flu|germ*"
+              ],
+              [
+                "white blood cell*|white cell*|lymphocyte*|phagocyte*|leucocyte*|leukocyte*|immune system|antibod*|body|immune",
+                "kill*|destroy*|fought|fight*|got rid*|deal* with|dealt with|cured|attack*"
+              ]
+            ],
+            "reject": [
+              [
+                "paracetamol|painkiller*|it",
+                "kills|killed|destroys|destroyed",
+                "virus*|pathogen*|flu"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Paracetamol is a painkiller, so it only relieves the symptoms. It does not kill the flu virus; the student's immune system destroyed the virus.",
+        "tests": [
+          {
+            "answer": "Paracetamol is a painkiller, so it only relieves the symptoms. It does not kill the flu virus; the student's immune system destroyed the virus.",
+            "expect": 2
+          },
+          {
+            "answer": "It only treats the symptoms like the headache.",
+            "expect": 1
+          },
+          {
+            "answer": "Their white blood cells killed the virus, not the paracetamol.",
+            "expect": 1
+          },
+          {
+            "answer": "Paracetamol is not strong enough to cure flu.",
+            "expect": 0
+          },
+          {
+            "answer": "Flu is a virus so you need antibiotics.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-antibiotics-and-painkillers-q19",
@@ -603,7 +832,60 @@
         "1 mark: viruses live and reproduce inside the body's cells",
         "1 mark: so drugs that kill the virus are likely to damage the body's cells/tissues too"
       ],
-      "explanation": "Because viruses use the host's cells to reproduce, it is hard to target the virus without also harming the cells it is in."
+      "explanation": "Because viruses use the host's cells to reproduce, it is hard to target the virus without also harming the cells it is in.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Viruses live and reproduce inside the body's cells",
+            "hint": "Think about where viruses are found when they reproduce.",
+            "any": [
+              [
+                "live*|reproduc*|replicat*|multipl*|hide*|found|are|grow*|exist*|stay*",
+                "inside|within|in",
+                "cell*"
+              ],
+              [
+                "use|uses|using|hijack*|take* over|takes over|invade*",
+                "cell*"
+              ]
+            ]
+          },
+          {
+            "text": "So drugs that kill the virus are likely to damage the body's cells / tissues too",
+            "hint": "Think about what else a drug would affect if it attacked the virus.",
+            "any": [
+              [
+                "damag*|harm*|toxic|poison*|hurt*",
+                "cell*|tissue*|body|host|patient|person|organ*"
+              ],
+              [
+                "kill*|destroy*",
+                "cell*|tissue*|host",
+                "too|also|as well|own|healthy|normal|body"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Viruses live and reproduce inside the body's cells, so drugs that kill the virus are likely to damage the body's tissues too.",
+        "tests": [
+          {
+            "answer": "Viruses live and reproduce inside the body's cells, so drugs that kill the virus are likely to damage the body's tissues too.",
+            "expect": 2
+          },
+          {
+            "answer": "Viruses reproduce inside cells.",
+            "expect": 1
+          },
+          {
+            "answer": "The drug would harm the body's own cells.",
+            "expect": 1
+          },
+          {
+            "answer": "Viruses are very small and keep changing.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-antibiotics-and-painkillers-q20",
@@ -624,7 +906,70 @@
         "1 mark: deaths have been greatly reduced",
         "1 mark: from bacterial diseases"
       ],
-      "explanation": "Antibiotics have greatly reduced deaths from infectious bacterial diseases. They have not reduced deaths from viral diseases directly."
+      "explanation": "Antibiotics have greatly reduced deaths from infectious bacterial diseases. They have not reduced deaths from viral diseases directly.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Deaths have been greatly reduced",
+            "hint": "Describe what happened to the number of deaths after the 1940s.",
+            "any": [
+              [
+                "death*|died|dying|mortality",
+                "decreas*|reduc*|fell|fall*|lower*|drop*|less|fewer|declin*|went down|goes down|go down"
+              ],
+              [
+                "fewer|less",
+                "people",
+                "die|died|dying"
+              ]
+            ],
+            "reject": [
+              [
+                "death*|death rate|mortality",
+                "increas*|rise|rose|went up"
+              ]
+            ]
+          },
+          {
+            "text": "From bacterial diseases",
+            "hint": "Name the type of infectious disease affected.",
+            "any": [
+              [
+                "bacteri*|bacterium"
+              ]
+            ],
+            "reject": [
+              [
+                "reduc*|decreas*|fewer|less|fell",
+                "virus*|viral"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Antibiotics have greatly reduced the number of deaths from bacterial diseases.",
+        "tests": [
+          {
+            "answer": "Antibiotics have greatly reduced the number of deaths from bacterial diseases.",
+            "expect": 2
+          },
+          {
+            "answer": "The death rate fell a lot after the 1940s.",
+            "expect": 1
+          },
+          {
+            "answer": "Fewer people died from viral diseases.",
+            "expect": 1
+          },
+          {
+            "answer": "It changed the diseases.",
+            "expect": 0
+          },
+          {
+            "answer": "Deaths from bacteria increased.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b3-antibiotics-and-painkillers-q21",
@@ -643,7 +988,63 @@
         "1 mark: to identify the type of bacterium causing the infection",
         "1 mark: so that an antibiotic effective against that specific bacterium (that it is not resistant to) can be chosen"
       ],
-      "explanation": "Specific bacteria must be treated with specific antibiotics. Testing also shows if the bacteria are resistant to some antibiotics."
+      "explanation": "Specific bacteria must be treated with specific antibiotics. Testing also shows if the bacteria are resistant to some antibiotics.",
+      "rubric": {
+        "points": [
+          {
+            "text": "To identify the type of bacterium causing the infection",
+            "hint": "Think about what the lab needs to find out about the pathogen.",
+            "any": [
+              {
+                "terms": [
+                  "identif*|find out|finds out|determine|work out|discover*|know|check|see",
+                  "type|kind|species|strain|which bacteri*|what bacteri*|which pathogen*|what pathogen*|which microorganism*|what is caus*|what caus*|which microbe*|what microbe*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "identif*",
+                  "bacteri*|bacterium|pathogen*|microbe*|microorganism*|cause"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "So that an antibiotic effective against that specific bacterium (that it is not resistant to) can be chosen",
+            "hint": "Think about how the result helps the doctor choose the medicine.",
+            "any": [
+              [
+                "antibiotic*|penicillin|drug*|medicine*",
+                "effective|works|work|kill*|best|right|correct|suitable|specific|appropriate|match*"
+              ],
+              [
+                "resistan*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "To identify the type of bacterium causing the infection, so that the doctor can choose a specific antibiotic that kills it and that it is not resistant to.",
+        "tests": [
+          {
+            "answer": "To identify the type of bacterium causing the infection, so that the doctor can choose a specific antibiotic that kills it and that it is not resistant to.",
+            "expect": 2
+          },
+          {
+            "answer": "To find out which bacteria is causing it.",
+            "expect": 1
+          },
+          {
+            "answer": "To check whether the bacteria are resistant to any antibiotics.",
+            "expect": 1
+          },
+          {
+            "answer": "To see what is wrong with the patient.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-antibiotics-and-painkillers-q22",
@@ -665,7 +1066,76 @@
         "1 mark: so infections are difficult or impossible to treat/cure",
         "1 mark: so the infection can spread (e.g. in hospitals) and people may die from infections that used to be curable"
       ],
-      "explanation": "If antibiotics stop working, bacterial infections become as dangerous as they were before antibiotics, and very few new antibiotics are being discovered."
+      "explanation": "If antibiotics stop working, bacterial infections become as dangerous as they were before antibiotics, and very few new antibiotics are being discovered.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Resistant bacteria are not killed by the antibiotic",
+            "hint": "Say what the antibiotic can no longer do.",
+            "any": [
+              [
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none|no longer",
+                "kill*|affect*|work*|destroy*|effective"
+              ],
+              [
+                "surviv*",
+                "antibiotic*|penicillin"
+              ],
+              [
+                "ineffective|useless|stop working|stops working|stopped working"
+              ]
+            ]
+          },
+          {
+            "text": "So infections are difficult or impossible to treat / cure",
+            "hint": "Think about what this means for treating the patient.",
+            "any": [
+              [
+                "difficult|hard|harder|impossible|cannot|cant|unable|not|no longer",
+                "treat*|cure*|curable|get rid"
+              ],
+              [
+                "untreatable|incurable"
+              ]
+            ]
+          },
+          {
+            "text": "So the infection can spread (e.g. in hospitals) and people may die from infections that used to be curable",
+            "hint": "Think about the wider consequences for other people and for the patient.",
+            "any": [
+              [
+                "spread*|transmit*|pass* to other*|pass* on to|epidemic|outbreak|infect* other*"
+              ],
+              [
+                "people|patient*|person|humans|someone|you",
+                "die|died|death*|dying"
+              ],
+              [
+                "fatal|deadly|life threatening|lethal"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Resistant bacteria such as MRSA are not killed by antibiotics. This means infections are very difficult or impossible to treat. The infection can spread, for example in hospitals, and people may die from infections that used to be curable.",
+        "tests": [
+          {
+            "answer": "Resistant bacteria such as MRSA are not killed by antibiotics. This means infections are very difficult or impossible to treat. The infection can spread, for example in hospitals, and people may die from infections that used to be curable.",
+            "expect": 3
+          },
+          {
+            "answer": "The antibiotics don't work on them so the infection can't be cured.",
+            "expect": 2
+          },
+          {
+            "answer": "MRSA spreads easily in hospitals.",
+            "expect": 1
+          },
+          {
+            "answer": "Because the bacteria are dangerous and bad.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-antibiotics-and-painkillers-q23",
@@ -686,7 +1156,65 @@
         "1 mark: resistant bacteria survive",
         "1 mark: and reproduce, passing on resistance, so the resistant strain becomes more common"
       ],
-      "explanation": "The antibiotic removes the bacteria that it can kill, leaving the resistant ones to multiply with less competition."
+      "explanation": "The antibiotic removes the bacteria that it can kill, leaving the resistant ones to multiply with less competition.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The antibiotic kills the non-resistant bacteria",
+            "hint": "Say which bacteria are killed by the antibiotic.",
+            "any": [
+              [
+                "kill*|destroy*|get rid of|gets rid of|eliminat*|wipe* out|die|dies",
+                "non-resistant|non resistant|nonresistant|susceptible|sensitive|most bacteria|most of the bacteria|other bacteria|normal bacteria|weaker"
+              ],
+              [
+                "kill*|destroy*|get rid of|gets rid of|eliminat*|wipe* out|die|dies",
+                "not|arent|isnt|dont|lack",
+                "resistan*"
+              ]
+            ]
+          },
+          {
+            "text": "Resistant bacteria survive",
+            "hint": "Say what happens to the bacteria the antibiotic cannot kill.",
+            "any": [
+              [
+                "resistant|resistance|mutation*|mutated|mutant*",
+                "surviv*|live|left|remain*|not killed|arent killed|unaffected|left behind"
+              ]
+            ]
+          },
+          {
+            "text": "And reproduce, passing on resistance, so the resistant strain becomes more common",
+            "hint": "Think about what the surviving bacteria do next and what they pass on.",
+            "any": [
+              [
+                "reproduc*|multipl*|divid*|breed*|replicat*",
+                "resistan*|gene*|allele*|more common|increase*|offspring|pass*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The antibiotic kills the non-resistant bacteria. The resistant bacteria survive and reproduce, passing on the resistance gene, so the resistant strain becomes more common.",
+        "tests": [
+          {
+            "answer": "The antibiotic kills the non-resistant bacteria. The resistant bacteria survive and reproduce, passing on the resistance gene, so the resistant strain becomes more common.",
+            "expect": 3
+          },
+          {
+            "answer": "The bacteria that are not resistant are killed, but resistant ones survive.",
+            "expect": 2
+          },
+          {
+            "answer": "Some bacteria have a mutation and survive.",
+            "expect": 1
+          },
+          {
+            "answer": "The bacteria get used to the antibiotic and become immune to it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-antibiotics-and-painkillers-q24",
@@ -708,7 +1236,77 @@
         "1 mark: the bacteria are resistant to C / C does not kill this type of bacterium",
         "1 mark: D kills these bacteria so D should be prescribed"
       ],
-      "explanation": "No clear zone means no bacteria were killed by C. The large clear zone shows D is effective against this specific bacterium."
+      "explanation": "No clear zone means no bacteria were killed by C. The large clear zone shows D is effective against this specific bacterium.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The bacteria are resistant to C / C does not kill this type of bacterium",
+            "hint": "Look at the area around disc C: what does it tell you?",
+            "any": [
+              [
+                "resistant|resistance|immune",
+                "c"
+              ],
+              [
+                "c",
+                "not|doesnt|dont|didnt|no|isnt|wasnt|cannot|never",
+                "kill*|work*|effective|affect*|clear*|zone"
+              ],
+              [
+                "c",
+                "ineffective|useless|no effect"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "c",
+                  "is effective|kills|killed|works|worked|is the best"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "D kills these bacteria, so D should be prescribed",
+            "hint": "Look at the area around disc D: what should the doctor do?",
+            "any": [
+              [
+                "d",
+                "kill*|effective|work*|best|prescrib*|use|used|give|given|clear zone|not resistant|susceptible|sensitive"
+              ]
+            ],
+            "reject": [
+              [
+                "resistant to d|resistant to both|resistant to c and d|d is not effective|d does not work"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The bacteria are resistant to antibiotic C, because there is no clear zone around it. Antibiotic D kills these bacteria, so D should be prescribed.",
+        "tests": [
+          {
+            "answer": "The bacteria are resistant to antibiotic C, because there is no clear zone around it. Antibiotic D kills these bacteria, so D should be prescribed.",
+            "expect": 2
+          },
+          {
+            "answer": "C does not kill the bacteria.",
+            "expect": 1
+          },
+          {
+            "answer": "The doctor should prescribe D.",
+            "expect": 1
+          },
+          {
+            "answer": "The bacteria grew on the plate.",
+            "expect": 0
+          },
+          {
+            "answer": "C is effective. The bacteria are resistant to D.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-antibiotics-and-painkillers-q25",
@@ -723,7 +1321,154 @@
         "Level 1 (1 to 2 marks): simple statements about one or both medicines with little direct comparison.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A good answer uses comparative words (whereas, but, both) and makes the key contrast: antibiotics kill bacteria and cure the disease, painkillers only relieve symptoms."
+      "explanation": "A good answer uses comparative words (whereas, but, both) and makes the key contrast: antibiotics kill bacteria and cure the disease, painkillers only relieve symptoms.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Antibiotics kill bacteria inside the body",
+            "hint": "Say what antibiotics act on.",
+            "any": [
+              [
+                "antibiotic*|penicillin|they",
+                "kill*|destroy*|get rid of|gets rid of|eliminat*|wipe* out",
+                "bacteri*|bacterium"
+              ]
+            ]
+          },
+          {
+            "text": "Painkillers treat / relieve symptoms such as pain but do not kill pathogens",
+            "hint": "Say what painkillers actually do, and what they cannot do.",
+            "any": [
+              [
+                "painkiller*|pain killer*|pain relief|pain reliever*|analgesic*|paracetamol|aspirin|ibuprofen|codeine",
+                "symptom*|pain|fever|headache*|ache*"
+              ],
+              [
+                "painkiller*|pain killer*|pain relief|pain reliever*|analgesic*|paracetamol|aspirin|ibuprofen|codeine",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none",
+                "kill*|cure*|destroy*|attack*",
+                "pathogen*|bacteri*|virus*|viral|microorganism*|microbe*|germ*|fung*|protist*|disease|cause|infection"
+              ]
+            ]
+          },
+          {
+            "text": "Antibiotics cure bacterial disease",
+            "hint": "Say whether antibiotics get rid of the disease.",
+            "any": [
+              [
+                "antibiotic*|penicillin|they",
+                "cure*|curing|treat* the cause|remov* the cause"
+              ]
+            ]
+          },
+          {
+            "text": "Antibiotics do not work on viruses",
+            "hint": "Think about which pathogens antibiotics cannot affect.",
+            "any": [
+              [
+                "antibiotic*|penicillin|they",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none|only",
+                "kill*|work*|affect*|effect*|treat*",
+                "virus*|viral"
+              ],
+              [
+                "virus*|viral",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none",
+                "antibiotic*|penicillin"
+              ]
+            ]
+          },
+          {
+            "text": "Painkillers can be used for both viral and bacterial infections",
+            "hint": "Think about which infections painkillers can be used for.",
+            "any": [
+              [
+                "painkiller*|pain killer*|pain relief|pain reliever*|analgesic*|paracetamol|aspirin|ibuprofen|codeine|they",
+                "viral and bacterial|virus* and bacteri*|bacteri* and virus*|any infection*|any type of infection|any disease*|all infections|both types|either type"
+              ]
+            ]
+          },
+          {
+            "text": "Specific antibiotics are needed for specific bacteria",
+            "hint": "Can one antibiotic be used for every bacterial infection?",
+            "any": [
+              [
+                "specific|particular|different|right|correct",
+                "antibiotic*|penicillin|bacteri*"
+              ]
+            ]
+          },
+          {
+            "text": "Antibiotic use can lead to resistant strains",
+            "hint": "Think about a problem caused by using antibiotics a lot.",
+            "any": [
+              [
+                "resistan*|resistant|mrsa"
+              ]
+            ]
+          },
+          {
+            "text": "Named examples, e.g. penicillin vs aspirin / paracetamol",
+            "hint": "Give an example of each type of medicine.",
+            "any": [
+              [
+                "penicillin"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              2
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              1,
+              2
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Antibiotics, such as penicillin, kill bacteria inside the body, so they cure bacterial diseases. Painkillers, such as paracetamol, only relieve symptoms such as pain; they do not kill pathogens. Antibiotics do not work on viruses, whereas painkillers can be used for both viral and bacterial infections. Specific antibiotics are needed for specific bacteria, and using antibiotics can lead to resistant strains.",
+        "tests": [
+          {
+            "answer": "Antibiotics, such as penicillin, kill bacteria inside the body, so they cure bacterial diseases. Painkillers, such as paracetamol, only relieve symptoms such as pain; they do not kill pathogens. Antibiotics do not work on viruses, whereas painkillers can be used for both viral and bacterial infections. Specific antibiotics are needed for specific bacteria, and using antibiotics can lead to resistant strains.",
+            "expect": 4
+          },
+          {
+            "answer": "Antibiotics kill bacteria so they cure the disease. Painkillers relieve pain.",
+            "expect": 3
+          },
+          {
+            "answer": "Antibiotics kill bacteria. Antibiotics cure the disease. Painkillers relieve pain. Antibiotics do not work on viruses.",
+            "expect": 2
+          },
+          {
+            "answer": "Antibiotics kill bacteria.",
+            "expect": 1
+          },
+          {
+            "answer": "They are both medicines that make you better.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-antibiotics-and-painkillers-q26",
@@ -738,7 +1483,122 @@
         "Level 1 (1 to 2 marks): simple statements, e.g. 'give antibiotics' or 'give painkillers', with limited reasoning.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The key idea is that the treatment depends on the pathogen: antibiotics only for bacterial infections, and the specific antibiotic must match the bacterium."
+      "explanation": "The key idea is that the treatment depends on the pathogen: antibiotics only for bacterial infections, and the specific antibiotic must match the bacterium.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Find out the cause (bacterium or virus), e.g. by taking a throat swab for lab testing",
+            "hint": "What must the doctor find out first, and how?",
+            "any": [
+              [
+                "find out|identify|test*|check*|determine|work out|swab*|sample",
+                "bacteri*|bacterium|virus*|viral|pathogen*|cause"
+              ],
+              [
+                "swab*"
+              ]
+            ]
+          },
+          {
+            "text": "If viral, no antibiotics because they cannot kill viruses",
+            "hint": "What should the doctor not give if a virus is the cause, and why?",
+            "any": [
+              [
+                "virus*|viral",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none|only|shouldnt|useless|pointless",
+                "antibiotic*|penicillin"
+              ]
+            ]
+          },
+          {
+            "text": "Recommend painkillers / rest to relieve symptoms",
+            "hint": "How could the patient feel better while they recover?",
+            "any": [
+              [
+                "painkiller*|pain killer*|pain relief|pain reliever*|analgesic*|paracetamol|aspirin|ibuprofen|codeine|rest|fluids|drink*|cough medicine",
+                "symptom*|pain|fever|temperature|feel better|reliev*|eas*|sore throat|reduc*"
+              ]
+            ]
+          },
+          {
+            "text": "While the immune system destroys the virus",
+            "hint": "What actually gets rid of a viral infection?",
+            "any": [
+              [
+                "white blood cell*|white cell*|lymphocyte*|phagocyte*|leucocyte*|leukocyte*|immune system|antibod*|body",
+                "fight*|destroy*|kill*|deal*|get rid|gets rid|fought|attack*"
+              ]
+            ]
+          },
+          {
+            "text": "If bacterial, identify the bacterium and test which antibiotics kill it (clear zones)",
+            "hint": "How could the lab find the best antibiotic?",
+            "any": [
+              [
+                "antibiotic*|penicillin",
+                "test*|which|clear zone*|zone* of inhibition|agar|plate*|lab*|grow*|disc*"
+              ]
+            ]
+          },
+          {
+            "text": "Prescribe a specific antibiotic that the bacterium is not resistant to",
+            "hint": "What should be prescribed for a bacterial infection, and which one?",
+            "any": [
+              [
+                "specific|particular|right|correct|effective|suitable|best|appropriate",
+                "antibiotic*|penicillin"
+              ],
+              [
+                "antibiotic*|penicillin",
+                "not resistant|isnt resistant|no resistance"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The doctor should take a throat swab and send it to a lab to find out whether the cause is a bacterium or a virus. If it is viral, antibiotics should not be given because they cannot kill viruses. Instead the patient can take painkillers to relieve the symptoms such as the fever, while the immune system destroys the virus. If it is bacterial, the lab tests which antibiotics kill the bacterium by looking at the clear zones on an agar plate. The doctor then prescribes the specific antibiotic that the bacterium is not resistant to.",
+        "tests": [
+          {
+            "answer": "The doctor should take a throat swab and send it to a lab to find out whether the cause is a bacterium or a virus. If it is viral, antibiotics should not be given because they cannot kill viruses. Instead the patient can take painkillers to relieve the symptoms such as the fever, while the immune system destroys the virus. If it is bacterial, the lab tests which antibiotics kill the bacterium by looking at the clear zones on an agar plate. The doctor then prescribes the specific antibiotic that the bacterium is not resistant to.",
+            "expect": 4
+          },
+          {
+            "answer": "Take a swab to find out if it is a virus or bacteria. Painkillers can reduce the fever because they treat symptoms. The white blood cells will fight it.",
+            "expect": 3
+          },
+          {
+            "answer": "Do a test for bacteria. Give paracetamol for the pain.",
+            "expect": 2
+          },
+          {
+            "answer": "Give them some medicine and tell them to go home.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-antibiotics-and-painkillers-q27",
@@ -754,7 +1614,204 @@
         "Level 1 (1 to 2 marks): simple relevant statements with little explanation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Top answers link each point to a reason: antibiotics cure because they kill bacteria; they fail on viruses because viruses are inside cells; control is needed because overuse selects resistant strains."
+      "explanation": "Top answers link each point to a reason: antibiotics cure because they kill bacteria; they fail on viruses because viruses are inside cells; control is needed because overuse selects resistant strains.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Antibiotics (e.g. penicillin) kill infective bacteria inside the body",
+            "hint": "Say what antibiotics act on.",
+            "any": [
+              [
+                "antibiotic*|penicillin|they",
+                "kill*|destroy*|get rid of|gets rid of|eliminat*|wipe* out",
+                "bacteri*|bacterium"
+              ]
+            ]
+          },
+          {
+            "text": "Antibiotics cure bacterial disease and have greatly reduced deaths from bacterial disease",
+            "hint": "What effect have antibiotics had on bacterial disease?",
+            "any": [
+              [
+                "antibiotic*|penicillin|they",
+                "cure*|curing|saved|save* lives|save* millions"
+              ],
+              [
+                "death*|died|dying|mortality",
+                "decreas*|reduc*|fell|fall*|lower*|drop*|less|fewer|declin*|went down|goes down|go down"
+              ]
+            ]
+          },
+          {
+            "text": "Specific bacteria need specific antibiotics",
+            "hint": "Can any antibiotic be used for any bacterium?",
+            "any": [
+              [
+                "specific|particular|different|right|correct",
+                "antibiotic*|penicillin|bacteri*"
+              ]
+            ]
+          },
+          {
+            "text": "Antibiotics cannot kill viruses",
+            "hint": "Which infections do antibiotics not work on?",
+            "any": [
+              [
+                "antibiotic*|penicillin|they",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none|only",
+                "kill*|work*|affect*|effect*|treat*",
+                "virus*|viral"
+              ],
+              [
+                "virus*|viral",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none",
+                "antibiotic*|penicillin"
+              ]
+            ]
+          },
+          {
+            "text": "Viruses reproduce inside body cells, so it is hard to develop antiviral drugs that do not damage tissues",
+            "hint": "Why is it hard to make drugs that kill viruses?",
+            "any": [
+              [
+                "live*|reproduc*|replicat*|multipl*|hide*|found|are|exist*",
+                "inside|within",
+                "cell*"
+              ],
+              [
+                "damag*|harm*|toxic|kill*",
+                "cell*|tissue*"
+              ]
+            ]
+          },
+          {
+            "text": "Painkillers and other medicines treat symptoms but do not kill pathogens; the immune system must destroy viruses",
+            "hint": "What do painkillers and other medicines actually do?",
+            "any": [
+              [
+                "painkiller*|pain killer*|pain relief|pain reliever*|analgesic*|paracetamol|aspirin|ibuprofen|codeine|cough medicine*|other medicine*",
+                "symptom*|pain|fever|headache*"
+              ],
+              [
+                "painkiller*|pain killer*|pain relief|pain reliever*|analgesic*|paracetamol|aspirin|ibuprofen|codeine|cough medicine*|other medicine*",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none",
+                "kill*|cure*|destroy*",
+                "pathogen*|bacteri*|virus*|viral|microorganism*|microbe*|germ*|fung*|protist*|disease|cause"
+              ],
+              [
+                "white blood cell*|white cell*|lymphocyte*|phagocyte*|leucocyte*|leukocyte*|immune system|antibod*",
+                "destroy*|kill*|fight*|get rid"
+              ]
+            ]
+          },
+          {
+            "text": "Overuse kills non-resistant bacteria, leaving resistant strains to survive and reproduce",
+            "hint": "Explain how overuse leads to more resistant bacteria.",
+            "any": [
+              [
+                "resistant|resistance",
+                "surviv*|reproduc*|multipl*|left|select*|spread*|more common"
+              ],
+              [
+                "kill*|destroy*|get rid of|gets rid of|eliminat*|wipe* out",
+                "non-resistant|non resistant|susceptible|sensitive"
+              ]
+            ]
+          },
+          {
+            "text": "Resistant strains such as MRSA are a great concern because infections become untreatable",
+            "hint": "Why is resistance such a worry?",
+            "any": [
+              [
+                "mrsa|untreatable|incurable|superbug*"
+              ],
+              [
+                "difficult|hard|impossible|cannot|cant|unable|not",
+                "treat*|cure*"
+              ]
+            ]
+          },
+          {
+            "text": "So antibiotics should only be prescribed for serious bacterial infections and the right one chosen",
+            "hint": "How should the use of antibiotics be controlled?",
+            "any": [
+              [
+                "only|should",
+                "prescrib*|use*|given|giv*|take*",
+                "serious|necessary|needed|bacteri*|when"
+              ],
+              [
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none|over|less|reduc*|limit*|control*|avoid*",
+                "prescrib*|use*|overus*|given|unnecessar*|minor|mild"
+              ],
+              [
+                "finish|complete",
+                "course"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Antibiotics such as penicillin kill infective bacteria inside the body, so they cure bacterial diseases and have greatly reduced deaths. Specific bacteria need specific antibiotics. Antibiotics cannot kill viruses. This is because viruses reproduce inside body cells, so it is hard to develop drugs that kill them without damaging the body's tissues. Painkillers and other medicines such as cough medicine only treat the symptoms; they do not kill pathogens, so the immune system must destroy viruses. Antibiotic use must be controlled because overuse kills the non-resistant bacteria, leaving resistant bacteria to survive and reproduce. Resistant strains such as MRSA are a great concern because the infections are very hard to treat. So antibiotics should only be prescribed for serious bacterial infections.",
+        "tests": [
+          {
+            "answer": "Antibiotics such as penicillin kill infective bacteria inside the body, so they cure bacterial diseases and have greatly reduced deaths. Specific bacteria need specific antibiotics. Antibiotics cannot kill viruses. This is because viruses reproduce inside body cells, so it is hard to develop drugs that kill them without damaging the body's tissues. Painkillers and other medicines such as cough medicine only treat the symptoms; they do not kill pathogens, so the immune system must destroy viruses. Antibiotic use must be controlled because overuse kills the non-resistant bacteria, leaving resistant bacteria to survive and reproduce. Resistant strains such as MRSA are a great concern because the infections are very hard to treat. So antibiotics should only be prescribed for serious bacterial infections.",
+            "expect": 6
+          },
+          {
+            "answer": "Antibiotics kill bacteria so they cure the disease. Antibiotics do not work on viruses. Painkillers treat symptoms. Overuse means resistant bacteria survive and reproduce, so MRSA has appeared.",
+            "expect": 6
+          },
+          {
+            "answer": "Antibiotics kill bacteria so they cure the disease. Painkillers treat symptoms. MRSA is a superbug.",
+            "expect": 4
+          },
+          {
+            "answer": "Antibiotics kill bacteria. Painkillers treat the pain.",
+            "expect": 2
+          },
+          {
+            "answer": "Medicines make you better when you are ill.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-antibiotics-and-painkillers-q28",
@@ -773,7 +1830,35 @@
       "markScheme": [
         "1 mark: pain / headache / fever / aches"
       ],
-      "explanation": "Painkillers relieve symptoms such as pain and some, like paracetamol, also reduce fever."
+      "explanation": "Painkillers relieve symptoms such as pain and some, like paracetamol, also reduce fever.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Pain / headache / fever / aches",
+            "hint": "Name something a patient feels that a painkiller makes better.",
+            "any": [
+              [
+                "pain|headache*|fever|ache*|aching|sore throat|high temperature|temperature|toothache|migraine*|cramp*|inflammation|swelling|sore*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A headache.",
+        "tests": [
+          {
+            "answer": "A headache.",
+            "expect": 1
+          },
+          {
+            "answer": "Fever",
+            "expect": 1
+          },
+          {
+            "answer": "A bacterial infection.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

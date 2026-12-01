@@ -656,7 +656,41 @@
       "markScheme": [
         "1 mark: there are 2.0 moles of solute in every 1 dm³ of solution"
       ],
-      "explanation": "mol/dm³ is read as moles per cubic decimetre."
+      "explanation": "mol/dm³ is read as moles per cubic decimetre.",
+      "rubric": {
+        "points": [
+          {
+            "text": "There are 2.0 moles of solute in every 1 dm³ of solution",
+            "hint": "Say what amount is present in what volume.",
+            "any": [
+              {
+                "terms": [
+                  "2|2.0|two",
+                  "mol*",
+                  "per|each|every|in 1|in one|in a|in 1.0",
+                  "dm³|dm3|cubic decimet*|litre*|liter*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "There are 2.0 moles of solute in every 1 dm³ of solution.",
+        "tests": [
+          {
+            "answer": "2 moles of solute in each dm³ of solution.",
+            "expect": 1
+          },
+          {
+            "answer": "It is quite concentrated.",
+            "expect": 0
+          },
+          {
+            "answer": "There are 2 g of solute in each dm³.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-concentrations-in-mol-per-dm3-q20",
@@ -672,7 +706,43 @@
       "markScheme": [
         "1 mark: titres that are within 0.10 cm³ of each other"
       ],
-      "explanation": "Only concordant titres are used to calculate the mean."
+      "explanation": "Only concordant titres are used to calculate the mean.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Titres that are within 0.10 cm³ of each other",
+            "hint": "How close must the titres be?",
+            "any": [
+              [
+                "within|less than|no more than|differ by|up to|range of",
+                "0.1|0.10"
+              ],
+              [
+                "very close|close together|close to each other|agree closely"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Concordant titres are titres that are within 0.10 cm³ of each other.",
+        "tests": [
+          {
+            "answer": "Titres within 0.10 cm³ of each other.",
+            "expect": 1
+          },
+          {
+            "answer": "Titres that are close together.",
+            "expect": 1
+          },
+          {
+            "answer": "The mean titre.",
+            "expect": 0
+          },
+          {
+            "answer": "Titres that are accurate.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-concentrations-in-mol-per-dm3-q21",
@@ -690,7 +760,59 @@
         "1 mark: the number of moles of solute stays the same",
         "1 mark: but it is in a larger volume, so there are fewer moles per dm³ (concentration decreases)"
       ],
-      "explanation": "Concentration = moles ÷ volume; for fixed moles, a larger volume gives a smaller concentration."
+      "explanation": "Concentration = moles ÷ volume; for fixed moles, a larger volume gives a smaller concentration.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The number of moles of solute stays the same",
+            "hint": "What happens to the amount of solute?",
+            "any": [
+              [
+                "mole*|amount|number of particles|mol",
+                "same|unchanged|constant|not change|doesnt change|dont change|stays|stay|no change"
+              ]
+            ]
+          },
+          {
+            "text": "But it is in a larger volume, so there are fewer moles per dm³ (concentration decreases)",
+            "hint": "What happens to the moles in each dm³?",
+            "any": [
+              [
+                "concentration",
+                "decreas*|lower|less|smaller|goes down|falls|reduc*"
+              ],
+              [
+                "fewer|less",
+                "mole*|mol|particles",
+                "per|each|every|dm³|dm3"
+              ],
+              [
+                "more dilute"
+              ]
+            ],
+            "reject": [
+              [
+                "concentration increases|concentration goes up|concentration is higher"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The number of moles of solute stays the same, but it is spread through a larger volume. So there are fewer moles in each dm³ and the concentration decreases.",
+        "tests": [
+          {
+            "answer": "The moles stay the same but the volume is bigger, so the concentration decreases.",
+            "expect": 2
+          },
+          {
+            "answer": "The concentration goes down.",
+            "expect": 1
+          },
+          {
+            "answer": "The concentration increases because there is more solution.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-concentrations-in-mol-per-dm3-q22",
@@ -727,7 +849,69 @@
         "1 mark: (24.10 + 24.00 + 24.05) ÷ 3",
         "1 mark: 24.05 cm³"
       ],
-      "explanation": "72.15 ÷ 3 = 24.05 cm³."
+      "explanation": "72.15 ÷ 3 = 24.05 cm³.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(24.10 + 24.00 + 24.05) ÷ 3",
+            "hint": "Add the concordant titres and divide by how many there are.",
+            "any": [
+              {
+                "terms": [
+                  "24.1|24.10",
+                  "24.0|24.00|24",
+                  "24.05"
+                ],
+                "ordered": true
+              },
+              [
+                "72.15"
+              ],
+              {
+                "terms": [
+                  "3|72.15|mean|average|is|equals",
+                  "24.05"
+                ],
+                "ordered": true
+              },
+              [
+                "24.05 cm*"
+              ]
+            ]
+          },
+          {
+            "text": "24.05 cm³",
+            "hint": "Give the mean.",
+            "any": [
+              {
+                "terms": [
+                  "3|72.15|mean|average|is|equals",
+                  "24.05"
+                ],
+                "ordered": true
+              },
+              [
+                "24.05 cm*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Mean titre = (24.10 + 24.00 + 24.05) ÷ 3 = 72.15 ÷ 3 = 24.05 cm³",
+        "tests": [
+          {
+            "answer": "The mean is 24.05 cm³",
+            "expect": 2
+          },
+          {
+            "answer": "24.10 + 24.00 + 24.05 ÷ 3 = 24.10",
+            "expect": 1
+          },
+          {
+            "answer": "About 24 cm³.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-concentrations-in-mol-per-dm3-q23",
@@ -745,7 +929,64 @@
         "1 mark: 0.10 ÷ 0.500 = 0.20 mol/dm³",
         "1 mark: 9.8 ÷ 0.500 = 19.6 g/dm³ (or 0.20 × 98)"
       ],
-      "explanation": "You can find g/dm³ either directly from mass ÷ volume or by multiplying mol/dm³ by Mr."
+      "explanation": "You can find g/dm³ either directly from mass ÷ volume or by multiplying mol/dm³ by Mr.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Moles = 9.8 ÷ 98 = 0.10 mol",
+            "hint": "Convert the mass of acid to moles.",
+            "any": [
+              {
+                "terms": [
+                  "9.8",
+                  "98",
+                  "0.1|0.10"
+                ],
+                "ordered": true
+              },
+              [
+                "0.1 mol|0.10 mol|0.1mol"
+              ],
+              [
+                "0.2 mol*|0.20 mol*"
+              ]
+            ]
+          },
+          {
+            "text": "0.10 ÷ 0.500 = 0.20 mol/dm³",
+            "hint": "Divide moles by volume in dm³.",
+            "any": [
+              [
+                "0.2|0.20"
+              ]
+            ]
+          },
+          {
+            "text": "9.8 ÷ 0.500 = 19.6 g/dm³ (or 0.20 × 98)",
+            "hint": "Work out the concentration in g/dm³.",
+            "any": [
+              [
+                "19.6"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Mr of H₂SO₄ = 2 + 32 + 64 = 98, so moles = 9.8 ÷ 98 = 0.10 mol. Volume = 500 ÷ 1000 = 0.500 dm³. Concentration = 0.10 ÷ 0.500 = 0.20 mol/dm³. In g/dm³: 9.8 ÷ 0.500 = 19.6 g/dm³.",
+        "tests": [
+          {
+            "answer": "0.20 mol/dm³ and 19.6 g/dm³",
+            "expect": 3
+          },
+          {
+            "answer": "9.8 ÷ 98 = 0.1 mol. 0.1 ÷ 500 = 0.0002 mol/dm³",
+            "expect": 1
+          },
+          {
+            "answer": "9.8 ÷ 500 = 0.0196",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-concentrations-in-mol-per-dm3-q24",
@@ -766,7 +1007,52 @@
         "1 mark: reading at eye level avoids parallax error",
         "1 mark: the scale is designed to be read at the bottom of the meniscus, so the volume is accurate"
       ],
-      "explanation": "Reading from above or below makes the level appear in the wrong place on the scale."
+      "explanation": "Reading from above or below makes the level appear in the wrong place on the scale.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Reading at eye level avoids parallax error",
+            "hint": "Why does the position of your eye matter?",
+            "any": [
+              [
+                "parallax"
+              ],
+              [
+                "above|below|angle",
+                "wrong|incorrect|different|higher|lower|inaccurate|error|misread"
+              ]
+            ]
+          },
+          {
+            "text": "The scale is designed to be read at the bottom of the meniscus, so the volume is accurate",
+            "hint": "Why the bottom of the meniscus?",
+            "any": [
+              [
+                "scale|calibrat*|graduat*|designed|marked|lines",
+                "bottom|meniscus"
+              ],
+              [
+                "consistent*|same way|same point|every time|same place"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Reading at eye level avoids parallax error, because looking from above or below makes the level appear in the wrong place. The scale is designed to be read at the bottom of the meniscus, so reading there gives the correct volume.",
+        "tests": [
+          {
+            "answer": "To avoid parallax error. The scale is calibrated to the bottom of the meniscus.",
+            "expect": 2
+          },
+          {
+            "answer": "To avoid parallax error.",
+            "expect": 1
+          },
+          {
+            "answer": "So you can see it properly.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-concentrations-in-mol-per-dm3-q25",
@@ -804,7 +1090,59 @@
         "1 mark: moles HCl = 2 × 0.0010 = 0.0020 mol",
         "1 mark: 0.0020 ÷ 0.0250 = 0.080 mol/dm³"
       ],
-      "explanation": "Calcium hydroxide has two hydroxide ions, so each mole needs 2 mol of HCl."
+      "explanation": "Calcium hydroxide has two hydroxide ions, so each mole needs 2 mol of HCl.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Moles Ca(OH)₂ = 0.050 × 0.0200 = 0.0010 mol",
+            "hint": "Work out the moles of calcium hydroxide (volume in dm³).",
+            "any": [
+              [
+                "0.001|0.0010"
+              ],
+              [
+                "0.08|0.080"
+              ]
+            ]
+          },
+          {
+            "text": "Moles HCl = 2 × 0.0010 = 0.0020 mol",
+            "hint": "Use the ratio in the equation.",
+            "any": [
+              [
+                "0.002|0.0020"
+              ],
+              [
+                "0.08|0.080"
+              ]
+            ]
+          },
+          {
+            "text": "0.0020 ÷ 0.0250 = 0.080 mol/dm³",
+            "hint": "Divide moles of acid by its volume in dm³.",
+            "any": [
+              [
+                "0.08|0.080"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Moles of Ca(OH)₂ = 0.050 × (20.0 ÷ 1000) = 0.0010 mol. The ratio Ca(OH)₂ : HCl is 1 : 2, so moles of HCl = 0.0020 mol. Concentration of HCl = 0.0020 ÷ 0.0250 = 0.080 mol/dm³.",
+        "tests": [
+          {
+            "answer": "0.080 mol/dm³",
+            "expect": 3
+          },
+          {
+            "answer": "0.050 × 0.0200 = 0.0010 mol. 0.0010 ÷ 0.0250 = 0.040 mol/dm³",
+            "expect": 1
+          },
+          {
+            "answer": "0.050 mol/dm³",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-concentrations-in-mol-per-dm3-q26",
@@ -818,7 +1156,145 @@
         "Level 2 (3 to 4 marks): a clear, logically ordered method that would give accurate and repeatable results.",
         "Level 1 (1 to 2 marks): some correct steps but missing key details, such as the indicator, dropwise addition or repeats."
       ],
-      "explanation": "Accuracy comes from the pipette, burette, dropwise addition near the end point and repeats to concordant titres."
+      "explanation": "Accuracy comes from the pipette, burette, dropwise addition near the end point and repeats to concordant titres.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Use a pipette and pipette filler to measure 25.0 cm³ of NaOH into a conical flask",
+            "hint": "How is the alkali measured out?",
+            "any": [
+              [
+                "pipette"
+              ]
+            ]
+          },
+          {
+            "text": "Add a few drops of indicator (for example phenolphthalein or methyl orange)",
+            "hint": "How will you see the end point?",
+            "any": [
+              [
+                "indicator|phenolphthalein|methyl orange"
+              ]
+            ],
+            "reject": [
+              [
+                "litmus|universal indicator"
+              ]
+            ]
+          },
+          {
+            "text": "Fill the burette with acid and record the starting reading at eye level",
+            "hint": "How is the acid added and measured?",
+            "any": [
+              [
+                "burette"
+              ]
+            ]
+          },
+          {
+            "text": "Place the flask on a white tile and swirl while adding acid",
+            "hint": "How do you see the colour change clearly and mix?",
+            "any": [
+              [
+                "white tile|white paper|swirl*"
+              ]
+            ]
+          },
+          {
+            "text": "Add acid dropwise near the end point",
+            "hint": "How do you avoid overshooting?",
+            "any": [
+              [
+                "dropwise|drop by drop|drop at a time|drops at a time"
+              ],
+              [
+                "drop*",
+                "end|near|close|colour|color|slow*"
+              ]
+            ]
+          },
+          {
+            "text": "Stop when the indicator just changes colour permanently",
+            "hint": "When do you stop adding acid?",
+            "any": [
+              [
+                "stop|until|when",
+                "colour|color",
+                "chang*"
+              ]
+            ]
+          },
+          {
+            "text": "Record the final reading; titre = final − initial",
+            "hint": "How is the titre worked out?",
+            "any": [
+              [
+                "final|start|initial",
+                "reading|volume|titre"
+              ],
+              [
+                "titre|volume",
+                "subtract|minus|difference"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat until concordant results (within 0.10 cm³) and calculate the mean of concordant titres",
+            "hint": "How do you make the result repeatable?",
+            "any": [
+              [
+                "concordant|within 0.1|within 0.10"
+              ],
+              [
+                "repeat*",
+                "mean|average|until"
+              ]
+            ]
+          }
+        ],
+        "method": true,
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "requires": [
+              2,
+              8
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Use a pipette and pipette filler to measure 25.0 cm³ of sodium hydroxide solution into a conical flask. Add a few drops of phenolphthalein indicator. Fill the burette with hydrochloric acid and record the starting reading at eye level. Place the flask on a white tile. Add the acid while swirling the flask, then add it dropwise near the end point. Stop when the indicator just changes colour permanently and record the final reading. The titre is the final reading minus the initial reading. Repeat until you have concordant titres within 0.10 cm³ of each other, and calculate the mean of the concordant titres.",
+        "tests": [
+          {
+            "answer": "Put 25 cm³ of NaOH in a flask with a pipette. Add indicator. Add acid from a burette until it changes colour. Repeat and take a mean.",
+            "expect": 4
+          },
+          {
+            "answer": "Add acid from a burette until the indicator changes colour.",
+            "expect": 2
+          },
+          {
+            "answer": "Mix the acid and alkali and see what happens.",
+            "expect": 0
+          },
+          {
+            "answer": "Use a pipette to add the sodium hydroxide, add universal indicator and add acid from a burette.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "c3-concentrations-in-mol-per-dm3-q27",
@@ -851,7 +1327,146 @@
         "Level 2 (3 to 4 marks): mostly correct working with one error, for example using the rough titre or omitting the 1 : 2 ratio.",
         "Level 1 (1 to 2 marks): some correct steps, for example moles of acid, with little further progress."
       ],
-      "explanation": "Mean titre 24.75 cm³, so 0.002475 mol of acid reacts with 0.004950 mol of NaOH. 0.004950 ÷ 0.0250 = 0.198 mol/dm³, and × 40 = 7.92 g/dm³."
+      "explanation": "Mean titre 24.75 cm³, so 0.002475 mol of acid reacts with 0.004950 mol of NaOH. 0.004950 ÷ 0.0250 = 0.198 mol/dm³, and × 40 = 7.92 g/dm³.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Ignore the rough titre (25.30 cm³) because it is not concordant",
+            "hint": "Which titres should be used, and why?",
+            "any": [
+              [
+                "rough|25.3|25.30",
+                "ignore*|not|leave|left out|exclude*|discard*|anomal*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "use|include",
+                  "rough|25.3|25.30",
+                  "mean"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Mean of 24.70, 24.80 and 24.75 = 24.75 cm³",
+            "hint": "Calculate the mean of the concordant titres.",
+            "any": [
+              {
+                "terms": [
+                  "mean|average|3|74.25|is",
+                  "24.75"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Moles H₂SO₄ = 0.100 × 0.02475 = 0.002475 mol",
+            "hint": "Work out the moles of acid.",
+            "any": [
+              [
+                "0.002475|2.475|0.00248|0.0025"
+              ]
+            ]
+          },
+          {
+            "text": "Volume converted to dm³ (24.75 cm³ = 0.02475 dm³)",
+            "hint": "Change the volume to dm³ before using it.",
+            "any": [
+              [
+                "0.02475|1000"
+              ]
+            ]
+          },
+          {
+            "text": "Ratio 1 : 2 so moles NaOH = 0.004950 mol",
+            "hint": "Use the equation to find moles of NaOH.",
+            "any": [
+              [
+                "1 2|1:2|1 to 2|double*|twice|times 2|x 2|multiply by 2|multiplied by 2|ratio"
+              ]
+            ]
+          },
+          {
+            "text": "Moles NaOH = 0.004950 mol",
+            "hint": "Work out the moles of NaOH.",
+            "any": [
+              [
+                "0.00495|0.004950|4.95"
+              ]
+            ]
+          },
+          {
+            "text": "Concentration = 0.004950 ÷ 0.0250 = 0.198 mol/dm³",
+            "hint": "Divide by the volume of NaOH in dm³.",
+            "any": [
+              [
+                "0.198"
+              ]
+            ]
+          },
+          {
+            "text": "In g/dm³ = 0.198 × 40 = 7.92 g/dm³",
+            "hint": "Convert mol/dm³ to g/dm³ using Mr.",
+            "any": [
+              [
+                "7.92|7.9"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              7,
+              8
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Ignore the rough titre (25.30 cm³) because it is not concordant with the others. The mean of 24.70, 24.80 and 24.75 is 74.25 ÷ 3 = 24.75 cm³, which is 0.02475 dm³. Moles of H₂SO₄ = 0.100 × 0.02475 = 0.002475 mol. The ratio H₂SO₄ : NaOH is 1 : 2, so moles of NaOH = 2 × 0.002475 = 0.004950 mol. Concentration of NaOH = 0.004950 ÷ 0.0250 = 0.198 mol/dm³. In g/dm³, 0.198 × 40 = 7.92 g/dm³.",
+        "tests": [
+          {
+            "answer": "Mean = 24.75 cm³. Moles of acid = 0.100 × 0.02475 = 0.002475. Concentration = 0.002475 ÷ 0.025 = 0.099 mol/dm³.",
+            "expect": 3
+          },
+          {
+            "answer": "Mean = 24.75 cm³.",
+            "expect": 1
+          },
+          {
+            "answer": "The sodium hydroxide is about the same as the acid.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

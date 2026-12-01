@@ -651,7 +651,58 @@
       "markScheme": [
         "1 mark each for any two from: temperature; carbon dioxide concentration; amount of chlorophyll"
       ],
-      "explanation": "The four factors in the specification are temperature, light intensity, carbon dioxide concentration and amount of chlorophyll. Water is a reactant, but it is rarely limiting and is not one of the four factors you need."
+      "explanation": "The four factors in the specification are temperature, light intensity, carbon dioxide concentration and amount of chlorophyll. Water is a reactant, but it is rarely limiting and is not one of the four factors you need.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Temperature",
+            "hint": "Think about what affects enzyme activity.",
+            "any": [
+              [
+                "temperature|temp|warmth|heat"
+              ]
+            ]
+          },
+          {
+            "text": "Carbon dioxide concentration",
+            "hint": "Think about the reactants.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "Amount of chlorophyll",
+            "hint": "Think about what absorbs the light.",
+            "any": [
+              [
+                "chlorophyll"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Temperature and carbon dioxide concentration.",
+        "tests": [
+          {
+            "answer": "Temperature and carbon dioxide concentration.",
+            "expect": 2
+          },
+          {
+            "answer": "water and temperature",
+            "expect": 1
+          },
+          {
+            "answer": "light and water",
+            "expect": 0
+          },
+          {
+            "answer": "oxygen and soil",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-rate-of-photosynthesis-q20",
@@ -670,7 +721,76 @@
         "1 mark: light transfers the energy needed for photosynthesis",
         "1 mark: more light means more energy is absorbed by chlorophyll, so more glucose / oxygen is made per minute"
       ],
-      "explanation": "Photosynthesis is endothermic, so it needs energy from light. Brighter light means more energy is available each second, so the reaction goes faster until another factor becomes limiting."
+      "explanation": "Photosynthesis is endothermic, so it needs energy from light. Brighter light means more energy is available each second, so the reaction goes faster until another factor becomes limiting.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Light transfers the energy needed for photosynthesis",
+            "hint": "What does light supply to the reaction?",
+            "any": [
+              [
+                "light",
+                "transfer*|provide*|suppl*|give*|source|absorb*",
+                "energy"
+              ]
+            ],
+            "reject": [
+              [
+                "energy",
+                "is made|is created"
+              ],
+              {
+                "terms": [
+                  "light",
+                  "make*|produc*|creat*",
+                  "energy"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "More light means more energy is absorbed by chlorophyll, so more glucose / oxygen is made per minute",
+            "hint": "What happens to the amount of energy absorbed, and to the products?",
+            "any": [
+              [
+                "more",
+                "energy",
+                "absorb*|chlorophyll|available"
+              ],
+              [
+                "chlorophyll",
+                "absorb*",
+                "more"
+              ],
+              [
+                "more",
+                "glucose|oxygen|sugar*",
+                "made|produc*|form*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Light transfers the energy needed for photosynthesis. More light means more energy is absorbed by chlorophyll, so more glucose and oxygen are made per minute.",
+        "tests": [
+          {
+            "answer": "Light transfers the energy needed for photosynthesis. More light means more energy is absorbed by chlorophyll, so more glucose and oxygen are made per minute.",
+            "expect": 2
+          },
+          {
+            "answer": "Light provides energy for photosynthesis.",
+            "expect": 1
+          },
+          {
+            "answer": "Light makes plants grow faster.",
+            "expect": 0
+          },
+          {
+            "answer": "Light makes energy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-rate-of-photosynthesis-q21",
@@ -690,7 +810,68 @@
       "markScheme": [
         "1 mark each for any two from: temperature of the water; carbon dioxide (sodium hydrogencarbonate) concentration; same type / length / piece of pondweed; same time period for counting"
       ],
-      "explanation": "Temperature and carbon dioxide concentration also affect the rate, so they must be kept the same. Otherwise you could not tell whether a change in rate was caused by light intensity."
+      "explanation": "Temperature and carbon dioxide concentration also affect the rate, so they must be kept the same. Otherwise you could not tell whether a change in rate was caused by light intensity.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Temperature of the water",
+            "hint": "Which other factor affects enzymes?",
+            "any": [
+              [
+                "temperature|temp"
+              ]
+            ]
+          },
+          {
+            "text": "Carbon dioxide (sodium hydrogencarbonate) concentration",
+            "hint": "Which reactant could change?",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂|sodium hydrogencarbonate|sodium hydrogen carbonate|sodium bicarbonate|hydrogencarbonate|bicarbonate"
+              ]
+            ]
+          },
+          {
+            "text": "Same type / length / piece of pondweed",
+            "hint": "Think about the plant itself.",
+            "any": [
+              [
+                "pondweed|plant|weed|elodea",
+                "same|type|length|size|mass|species|piece|amount"
+              ]
+            ]
+          },
+          {
+            "text": "Same time period for counting",
+            "hint": "Think about how long you count for.",
+            "any": [
+              [
+                "time|duration|minute*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "The temperature of the water and the concentration of sodium hydrogencarbonate.",
+        "tests": [
+          {
+            "answer": "The temperature of the water and the concentration of sodium hydrogencarbonate.",
+            "expect": 2
+          },
+          {
+            "answer": "light intensity and temperature",
+            "expect": 1
+          },
+          {
+            "answer": "the light and the water",
+            "expect": 0
+          },
+          {
+            "answer": "the distance of the lamp and the number of bubbles",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-rate-of-photosynthesis-q22",
@@ -710,7 +891,70 @@
         "1 mark: bubbles are different sizes / bubbles may be released too fast to count",
         "1 mark: collect the gas and measure its volume, e.g. with a gas syringe or upturned measuring cylinder"
       ],
-      "explanation": "Each bubble may contain a different volume of gas. Measuring the total volume of gas collected in a set time gives a more accurate measure of oxygen produced."
+      "explanation": "Each bubble may contain a different volume of gas. Measuring the total volume of gas collected in a set time gives a more accurate measure of oxygen produced.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Bubbles are different sizes / may be released too fast to count",
+            "hint": "Why might counting give a misleading result?",
+            "any": [
+              [
+                "bubble*",
+                "different|vary|varies|varying|differ*|uneven|unequal",
+                "size*|volume*|big*|small*"
+              ],
+              [
+                "bubble*",
+                "not",
+                "same size|same volume|equal"
+              ],
+              [
+                "bubble*|they",
+                "too fast|too quickly|hard to count|difficult to count|too many|too quick"
+              ],
+              [
+                "bubble*",
+                "miss*|merge*|join*|stick*"
+              ]
+            ]
+          },
+          {
+            "text": "Collect the gas and measure its volume, e.g. with a gas syringe or upturned measuring cylinder",
+            "hint": "What could you measure instead of a count?",
+            "any": [
+              [
+                "gas syringe|syringe"
+              ],
+              [
+                "measuring cylinder|burette|capillary"
+              ],
+              [
+                "volume",
+                "gas|oxygen|collect*|measur*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The bubbles may be different sizes, so a count does not show the volume of oxygen produced. A better method is to collect the gas in a gas syringe and measure its volume.",
+        "tests": [
+          {
+            "answer": "The bubbles may be different sizes, so a count does not show the volume of oxygen produced. A better method is to collect the gas in a gas syringe and measure its volume.",
+            "expect": 2
+          },
+          {
+            "answer": "The bubbles are different sizes.",
+            "expect": 1
+          },
+          {
+            "answer": "Count for longer.",
+            "expect": 0
+          },
+          {
+            "answer": "Use a better counter.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-rate-of-photosynthesis-q23",
@@ -733,7 +977,92 @@
         "1 mark: at high light intensity, carbon dioxide becomes the limiting factor (for 0.04%)",
         "1 mark: with more carbon dioxide (0.10%), more can be used, so the rate rises higher before levelling off"
       ],
-      "explanation": "Only the factor in shortest supply affects the rate. When light is very low, extra carbon dioxide makes no difference. Once light is plentiful, carbon dioxide limits the rate, so the higher concentration gives a higher plateau."
+      "explanation": "Only the factor in shortest supply affects the rate. When light is very low, extra carbon dioxide makes no difference. Once light is plentiful, carbon dioxide limits the rate, so the higher concentration gives a higher plateau.",
+      "rubric": {
+        "points": [
+          {
+            "text": "At low light intensity, light is the limiting factor, so extra carbon dioxide has no effect / lines are the same",
+            "hint": "What limits the rate when light is dim?",
+            "any": [
+              [
+                "low|dim|weak",
+                "light",
+                "limit*"
+              ],
+              [
+                "low|dim|weak",
+                "light",
+                "same|no effect|no difference|overlap*|identical"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "low|dim",
+                  "light",
+                  "carbon dioxide|co2|co₂",
+                  "limit*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "At high light intensity, carbon dioxide becomes the limiting factor (for 0.04%)",
+            "hint": "What limits the rate when light is bright?",
+            "any": [
+              [
+                "high|bright|higher|more",
+                "light",
+                "carbon dioxide|co2|co₂",
+                "limit*"
+              ],
+              [
+                "carbon dioxide|co2|co₂",
+                "limit*",
+                "0.04"
+              ]
+            ]
+          },
+          {
+            "text": "With more carbon dioxide (0.10%), more can be used, so the rate rises higher before levelling off",
+            "hint": "What difference does the higher concentration make?",
+            "any": [
+              {
+                "terms": [
+                  "0.10|0.1|more|higher|extra|increas*",
+                  "carbon dioxide|co2|co₂",
+                  "higher|faster|greater|plateau*|level*|more photosynthesis"
+                ],
+                "ordered": true
+              },
+              [
+                "0.10|0.1",
+                "higher|faster|greater|plateau*|level*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "At low light intensity, light is the limiting factor, so extra carbon dioxide has no effect and the two lines are the same. At high light intensity, carbon dioxide becomes the limiting factor for 0.04%. With 0.10% carbon dioxide, more carbon dioxide can be used, so the rate rises higher before levelling off.",
+        "tests": [
+          {
+            "answer": "At low light intensity, light is the limiting factor, so extra carbon dioxide has no effect and the two lines are the same. At high light intensity, carbon dioxide becomes the limiting factor for 0.04%. With 0.10% carbon dioxide, more carbon dioxide can be used, so the rate rises higher before levelling off.",
+            "expect": 3
+          },
+          {
+            "answer": "At low light intensity light is the limiting factor.",
+            "expect": 1
+          },
+          {
+            "answer": "As light increases the rate goes up then levels off.",
+            "expect": 0
+          },
+          {
+            "answer": "At low light intensity carbon dioxide is the limiting factor.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-rate-of-photosynthesis-q24",
@@ -752,7 +1081,69 @@
         "1 mark: the rate decreases (quickly)",
         "1 mark: because enzymes are denatured / active site changes shape so substrate no longer fits"
       ],
-      "explanation": "Photosynthesis is enzyme-controlled. Above the optimum, bonds holding the enzyme's shape break, the active site changes shape and fewer enzyme-substrate complexes form."
+      "explanation": "Photosynthesis is enzyme-controlled. Above the optimum, bonds holding the enzyme's shape break, the active site changes shape and fewer enzyme-substrate complexes form.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The rate decreases (quickly)",
+            "hint": "Describe what happens to the rate.",
+            "any": [
+              [
+                "rate|photosynthesis|it",
+                "decrease*|fall*|drop*|slow*|lower|reduce*|stop*|declin*|goes down|go down"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "rate",
+                  "increase*|rise*|goes up"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Because enzymes are denatured / active site changes shape so substrate no longer fits",
+            "hint": "What happens to the enzymes?",
+            "any": [
+              [
+                "enzyme*",
+                "denatur*"
+              ],
+              [
+                "active site*",
+                "shape|change*|deform*"
+              ]
+            ],
+            "reject": [
+              [
+                "enzyme*",
+                "die*|dead|kill*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Above the optimum the rate decreases quickly, because the enzymes are denatured: the active site changes shape so the substrate no longer fits.",
+        "tests": [
+          {
+            "answer": "Above the optimum the rate decreases quickly, because the enzymes are denatured: the active site changes shape so the substrate no longer fits.",
+            "expect": 2
+          },
+          {
+            "answer": "The rate decreases.",
+            "expect": 1
+          },
+          {
+            "answer": "The enzymes are killed so the rate decreases.",
+            "expect": 1
+          },
+          {
+            "answer": "The rate goes up.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-rate-of-photosynthesis-q25",
@@ -798,7 +1189,102 @@
         "1 mark: carbon dioxide gives a further 12 kg = £24, which is less than its extra £30 cost (£40 − £10) (£6 loss)",
         "1 mark: conclusion: add heating but not carbon dioxide (at these prices)"
       ],
-      "explanation": "Extra inputs are only cost-effective if the value of the extra crop is greater than the cost. Heating increases income by £16 for £10. Carbon dioxide increases income by £24 but costs £30, so it reduces profit."
+      "explanation": "Extra inputs are only cost-effective if the value of the extra crop is greater than the cost. Heating increases income by £16 for £10. Carbon dioxide increases income by £24 but costs £30, so it reduces profit.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Heating gives 8 kg extra = £16, which is more than £10, so heating is worth adding (£6 profit)",
+            "hint": "Compare the value of the extra crop from heating with its cost.",
+            "any": [
+              [
+                "heat*",
+                "16",
+                "10|worth|profit*|more than|cost-effective|cost effective|gain"
+              ],
+              [
+                "heat*",
+                "6",
+                "profit|gain"
+              ]
+            ]
+          },
+          {
+            "text": "Carbon dioxide gives a further 12 kg = £24, which is less than its extra £30 cost (£6 loss)",
+            "hint": "Compare the value of the extra crop from carbon dioxide with its extra cost.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "24",
+                "30|loss|lose*|less than|not worth"
+              ],
+              [
+                "carbon dioxide|co2|co₂",
+                "6",
+                "loss|lose*"
+              ]
+            ]
+          },
+          {
+            "text": "Conclusion: add heating but not carbon dioxide (at these prices)",
+            "hint": "Give a clear overall recommendation.",
+            "any": [
+              {
+                "terms": [
+                  "heat*",
+                  "not|no|shouldnt|dont|without",
+                  "carbon dioxide|co2|co₂"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "not|no|shouldnt|dont|without",
+                  "carbon dioxide|co2|co₂",
+                  "heat*"
+                ],
+                "ordered": true
+              },
+              [
+                "only|just",
+                "heat*"
+              ]
+            ],
+            "reject": [
+              [
+                "add|use",
+                "both"
+              ],
+              {
+                "terms": [
+                  "should|worth",
+                  "add*",
+                  "carbon dioxide|co2|co₂"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Heating gives 8 kg extra tomatoes, worth £16, which is more than its £10 cost, so heating is worth adding and makes £6 profit. Adding carbon dioxide gives a further 12 kg, worth £24, which is less than its extra cost of £30, so it loses £6. So the grower should add heating but not carbon dioxide.",
+        "tests": [
+          {
+            "answer": "Heating gives 8 kg extra tomatoes, worth £16, which is more than its £10 cost, so heating is worth adding and makes £6 profit. Adding carbon dioxide gives a further 12 kg, worth £24, which is less than its extra cost of £30, so it loses £6. So the grower should add heating but not carbon dioxide.",
+            "expect": 3
+          },
+          {
+            "answer": "Heating gives £16 for £10 so it is worth it.",
+            "expect": 1
+          },
+          {
+            "answer": "Carbon dioxide gives £24 extra but costs £30 so it loses £6.",
+            "expect": 1
+          },
+          {
+            "answer": "They should add both because they get more tomatoes.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-rate-of-photosynthesis-q26",
@@ -816,7 +1302,49 @@
       "markScheme": [
         "1 mark: the number of oxygen bubbles (or volume of oxygen/gas) produced in a set time"
       ],
-      "explanation": "Oxygen is a product, so the faster it is produced, the faster photosynthesis is happening. It must be measured over a fixed time to give a rate."
+      "explanation": "Oxygen is a product, so the faster it is produced, the faster photosynthesis is happening. It must be measured over a fixed time to give a rate.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The number of oxygen bubbles (or volume of oxygen/gas) produced in a set time",
+            "hint": "What product can you see and measure?",
+            "any": [
+              [
+                "bubble*",
+                "number|count*|how many"
+              ],
+              [
+                "volume|amount",
+                "gas|oxygen"
+              ]
+            ],
+            "reject": [
+              [
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The number of oxygen bubbles produced in a set time, for example one minute.",
+        "tests": [
+          {
+            "answer": "The number of oxygen bubbles produced in a set time, for example one minute.",
+            "expect": 1
+          },
+          {
+            "answer": "how fast the plant grows",
+            "expect": 0
+          },
+          {
+            "answer": "the volume of carbon dioxide",
+            "expect": 0
+          },
+          {
+            "answer": "The volume of gas collected per minute.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b4-rate-of-photosynthesis-q27",
@@ -835,7 +1363,60 @@
         "1 mark: less chlorophyll so less light is absorbed / less photosynthesis",
         "1 mark: so less glucose is made for growth"
       ],
-      "explanation": "Less chlorophyll reduces the rate of photosynthesis, so less glucose is available to make new cells (such as cellulose and proteins), and growth is stunted."
+      "explanation": "Less chlorophyll reduces the rate of photosynthesis, so less glucose is available to make new cells (such as cellulose and proteins), and growth is stunted.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Less chlorophyll so less light is absorbed / less photosynthesis",
+            "hint": "What does losing chlorophyll do to photosynthesis?",
+            "any": [
+              [
+                "less|reduce*|lower|decreas*|slower",
+                "light",
+                "absorb*|trap*|capture*"
+              ],
+              [
+                "less|reduce*|lower|decreas*|slower|slows",
+                "photosynthes*"
+              ]
+            ]
+          },
+          {
+            "text": "So less glucose is made for growth",
+            "hint": "What product is there less of for growth?",
+            "any": [
+              [
+                "less|fewer|reduc*|lower",
+                "glucose|sugar*"
+              ],
+              [
+                "not",
+                "as much|enough",
+                "glucose|sugar*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The pale patches have less chlorophyll, so less light is absorbed and there is less photosynthesis. So less glucose is made, and less is available for growth.",
+        "tests": [
+          {
+            "answer": "The pale patches have less chlorophyll, so less light is absorbed and there is less photosynthesis. So less glucose is made, and less is available for growth.",
+            "expect": 2
+          },
+          {
+            "answer": "There is less photosynthesis.",
+            "expect": 1
+          },
+          {
+            "answer": "The virus kills the plant.",
+            "expect": 0
+          },
+          {
+            "answer": "The leaves change colour.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-rate-of-photosynthesis-q28",
@@ -851,7 +1432,186 @@
         "Level 1 (1 to 2 marks): some relevant steps but not in a logical order, or the method would not give valid results.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The method must change only light intensity (distance), measure oxygen production over a fixed time, repeat for reliability, and control temperature and carbon dioxide. Mentioning the darkened room and heat shield shows you understand validity."
+      "explanation": "The method must change only light intensity (distance), measure oxygen production over a fixed time, repeat for reliability, and control temperature and carbon dioxide. Mentioning the darkened room and heat shield shows you understand validity.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Place pondweed in a boiling tube of water with sodium hydrogencarbonate (excess carbon dioxide)",
+            "hint": "How is the pondweed set up?",
+            "any": [
+              [
+                "sodium hydrogencarbonate|sodium hydrogen carbonate|sodium bicarbonate|hydrogencarbonate|bicarbonate"
+              ],
+              [
+                "pondweed|elodea|plant",
+                "boiling tube|test tube|tube"
+              ]
+            ]
+          },
+          {
+            "text": "Place a lamp a set distance away, e.g. 10 cm, measured with a metre rule",
+            "hint": "How do you set the light intensity?",
+            "any": [
+              [
+                "lamp|light",
+                "distance|cm|ruler|metre rule|meter rule"
+              ]
+            ]
+          },
+          {
+            "text": "Leave for a few minutes to acclimatise",
+            "hint": "What do you do before you start counting?",
+            "any": [
+              [
+                "acclimati*|acclimatize|adjust*|settle*|equilibrat*"
+              ],
+              [
+                "leave|wait",
+                "few minutes|five minutes|5 minutes|2 minutes|two minutes|before counting|before you start"
+              ]
+            ]
+          },
+          {
+            "text": "Count bubbles (or collect gas) for a set time, e.g. 1 minute",
+            "hint": "How do you measure the rate?",
+            "any": [
+              [
+                "count*|collect*|measur*|record*",
+                "bubble*|gas|oxygen|volume",
+                "minute*|time|second*|per"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat at different distances, e.g. 10, 20, 30, 40, 50 cm",
+            "hint": "How do you change the independent variable?",
+            "any": [
+              [
+                "different|change*|vary|varying|move*|range",
+                "distance*"
+              ],
+              [
+                "10",
+                "20",
+                "30"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat each distance three times and calculate a mean",
+            "hint": "How do you make the results repeatable?",
+            "any": [
+              [
+                "mean|average"
+              ],
+              [
+                "three times|3 times|repeat each|repeat the experiment|repeat readings"
+              ]
+            ]
+          },
+          {
+            "text": "Control temperature using an LED bulb or a beaker of water as a heat shield, checked with a thermometer",
+            "hint": "How do you stop the lamp changing another variable?",
+            "any": [
+              [
+                "temperature",
+                "same|constant|control*|monitor*|thermometer|water bath"
+              ],
+              [
+                "led|heat shield|beaker of water|thermometer|water bath"
+              ]
+            ]
+          },
+          {
+            "text": "Keep carbon dioxide concentration and pondweed the same; work in a darkened room",
+            "hint": "Which other variables must be controlled?",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂|sodium hydrogencarbonate|sodium hydrogen carbonate|sodium bicarbonate|hydrogencarbonate|bicarbonate|pondweed|plant",
+                "same|constant|control*|equal"
+              ],
+              [
+                "dark*",
+                "room|lights off|other light*"
+              ]
+            ]
+          },
+          {
+            "text": "Calculate rate = bubbles ÷ time and plot rate against distance or light intensity",
+            "hint": "How do you process the results?",
+            "any": [
+              [
+                "rate",
+                "bubble*|volume",
+                "time|minute*|divid*|per"
+              ],
+              [
+                "graph|plot*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "requires": [
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "requires": [
+              4,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "method": true,
+        "modelAnswer": "Place a piece of pondweed in a boiling tube of water containing sodium hydrogencarbonate, so carbon dioxide is in excess. Place a lamp 10 cm away, measured with a metre rule, and work in a darkened room so the lamp is the only light source. Leave the pondweed for a few minutes to acclimatise. Count the bubbles of oxygen given off in one minute. Repeat at different distances, such as 10, 20, 30, 40 and 50 cm. Repeat each distance three times and calculate a mean. Keep the temperature constant by using an LED bulb and checking with a thermometer, and use the same piece of pondweed and the same concentration of sodium hydrogencarbonate throughout. Calculate the rate as bubbles per minute and plot a graph of rate against distance.",
+        "tests": [
+          {
+            "answer": "Place a piece of pondweed in a boiling tube of water containing sodium hydrogencarbonate, so carbon dioxide is in excess. Place a lamp 10 cm away, measured with a metre rule, and work in a darkened room so the lamp is the only light source. Leave the pondweed for a few minutes to acclimatise. Count the bubbles of oxygen given off in one minute. Repeat at different distances, such as 10, 20, 30, 40 and 50 cm. Repeat each distance three times and calculate a mean. Keep the temperature constant by using an LED bulb and checking with a thermometer, and use the same piece of pondweed and the same concentration of sodium hydrogencarbonate throughout. Calculate the rate as bubbles per minute and plot a graph of rate against distance.",
+            "expect": 6
+          },
+          {
+            "answer": "Put pondweed in a tube. Put a lamp at different distances. Count the bubbles in one minute.",
+            "expect": 4
+          },
+          {
+            "answer": "Put pondweed in a boiling tube. Put a lamp 10 cm away. Count the bubbles for one minute.",
+            "expect": 3
+          },
+          {
+            "answer": "Put pondweed in a test tube with sodium hydrogencarbonate. Put a lamp 10 cm away and count the bubbles in one minute. Move the lamp to different distances. Repeat each distance three times and calculate a mean. Keep the temperature the same using an LED.",
+            "expect": 5
+          },
+          {
+            "answer": "Shine a light on a plant and see if it grows.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-rate-of-photosynthesis-q29",
@@ -869,7 +1629,135 @@
         "Level 1 (1 to 2 marks): identifies at least one limiting factor correctly or describes the trends with limited explanation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Compare pairs of lines that differ in only one factor. A and B differ only in carbon dioxide, so CO₂ limited A. B and C differ only in temperature, so temperature limited B. At low light, light is limiting for all three."
+      "explanation": "Compare pairs of lines that differ in only one factor. A and B differ only in carbon dioxide, so CO₂ limited A. B and C differ only in temperature, so temperature limited B. At low light, light is limiting for all three.",
+      "rubric": {
+        "points": [
+          {
+            "text": "At low light intensity all lines are the same, so light is the limiting factor",
+            "hint": "What limits the rate at low light?",
+            "any": [
+              [
+                "low|dim|weak",
+                "light",
+                "limit*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "low|dim",
+                  "light",
+                  "carbon dioxide|co2|co₂|temperature",
+                  "limit*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "For line A, the plateau is caused by carbon dioxide being limiting",
+            "hint": "What limits line A at high light?",
+            "any": [
+              [
+                "line a|for a|graph a|curve a|in a|a levels|a plateaus|a is",
+                "carbon dioxide|co2|co₂",
+                "limit*"
+              ]
+            ]
+          },
+          {
+            "text": "Evidence: B (more CO₂) levels off higher than A",
+            "hint": "Which lines show that carbon dioxide limits A?",
+            "any": [
+              [
+                "line b|b",
+                "more carbon dioxide|more co2|more co₂|0.10|0.1|extra carbon dioxide|higher carbon dioxide",
+                "higher|greater|faster|above|increase*|more photosynthesis"
+              ]
+            ]
+          },
+          {
+            "text": "For line B, the plateau is caused by temperature being limiting",
+            "hint": "What limits line B at high light?",
+            "any": [
+              [
+                "line b|for b|graph b|curve b|in b|b levels|b plateaus|b is",
+                "temperature",
+                "limit*"
+              ]
+            ]
+          },
+          {
+            "text": "Evidence: C (higher temperature) levels off higher than B",
+            "hint": "Which lines show that temperature limits B?",
+            "any": [
+              [
+                "line c|c",
+                "30|higher temperature|warmer|temperature",
+                "higher|greater|faster|above|increase*|more photosynthesis"
+              ]
+            ]
+          },
+          {
+            "text": "The factor in shortest supply limits the rate; for the highest rate all factors must be increased together",
+            "hint": "State the general idea of a limiting factor.",
+            "any": [
+              [
+                "shortest supply|least supply|lowest supply|short supply"
+              ],
+              [
+                "all|every|each",
+                "factor*",
+                "increas*|together|optimum|optimal"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "At low light intensity all three lines are the same, so light is the limiting factor. For line A, the plateau is caused by carbon dioxide being limiting, because line B, with more carbon dioxide, levels off higher. For line B, the plateau is caused by temperature being limiting, because line C, at a higher temperature of 30 °C, levels off higher. The factor in shortest supply limits the rate, so to get the highest rate all the factors must be increased together.",
+        "tests": [
+          {
+            "answer": "At low light intensity all three lines are the same, so light is the limiting factor. For line A, the plateau is caused by carbon dioxide being limiting, because line B, with more carbon dioxide, levels off higher. For line B, the plateau is caused by temperature being limiting, because line C, at a higher temperature of 30 °C, levels off higher. The factor in shortest supply limits the rate, so to get the highest rate all the factors must be increased together.",
+            "expect": 4
+          },
+          {
+            "answer": "At low light intensity light is the limiting factor. Line A is limited by carbon dioxide.",
+            "expect": 2
+          },
+          {
+            "answer": "At low light intensity light is limiting. For line A, carbon dioxide is limiting because B has more carbon dioxide and levels off higher.",
+            "expect": 3
+          },
+          {
+            "answer": "The rate goes up and then levels off.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

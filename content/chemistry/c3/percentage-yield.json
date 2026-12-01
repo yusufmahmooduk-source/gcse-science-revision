@@ -646,7 +646,57 @@
       "markScheme": [
         "1 mark: the mass of product actually made as a percentage of the maximum theoretical mass"
       ],
-      "explanation": "It compares what you got with what you could have got."
+      "explanation": "It compares what you got with what you could have got.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The mass of product actually made as a percentage of the maximum theoretical mass",
+            "hint": "Compare the amount you actually get with the amount you could get.",
+            "any": [
+              {
+                "terms": [
+                  "actual*|really made|obtained|made|collected",
+                  "theoretical*|maximum|expected|predicted|could be made|possible"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "theoretical*|maximum",
+                  "actual*|obtained|made",
+                  "percentage|100"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "theoretical*|maximum|expected",
+                  "divided by|÷|over",
+                  "actual*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The percentage yield is the mass of product actually made as a percentage of the maximum theoretical mass of product.",
+        "tests": [
+          {
+            "answer": "Actual yield as a percentage of the theoretical yield.",
+            "expect": 1
+          },
+          {
+            "answer": "How much product you get.",
+            "expect": 0
+          },
+          {
+            "answer": "The percentage of the reactants that become the desired product.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-percentage-yield-q20",
@@ -668,7 +718,55 @@
         "1 mark: some product may be lost when it is separated from the reaction mixture",
         "1 mark: some reactants may react in ways different from the expected reaction"
       ],
-      "explanation": "These are the three reasons named in the AQA specification."
+      "explanation": "These are the three reasons named in the AQA specification.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The reaction may not go to completion because it is reversible",
+            "hint": "Think about whether all the reactants turn into products.",
+            "any": [
+              [
+                "reversible|equilibrium|not go to completion|doesnt go to completion|not complete|incomplete|not all react*|not react completely|dont react completely|doesnt react completely"
+              ]
+            ]
+          },
+          {
+            "text": "Some product may be lost when it is separated from the reaction mixture",
+            "hint": "Think about what happens when you collect the product.",
+            "any": [
+              [
+                "lost|loss|left|spill*|stuck|remain*|stays",
+                "separat*|filter*|transfer*|purif*|container|apparatus|beaker|glassware|equipment|crystallis*|reaction mixture"
+              ]
+            ]
+          },
+          {
+            "text": "Some reactants may react in ways different from the expected reaction",
+            "hint": "Think about other reactions that could happen.",
+            "any": [
+              [
+                "side reaction*|unexpected|unwanted reaction*|other reaction*|different reaction*|different way*|ways different|different from the expected|other product*|by-product*|another reaction"
+              ]
+            ]
+          }
+        ],
+        "firstN": 3,
+        "modelAnswer": "The reaction may be reversible so it does not go to completion. Some product may be lost when it is separated from the reaction mixture. Some reactants may react in ways different from the expected reaction.",
+        "tests": [
+          {
+            "answer": "It is reversible. Product is lost when it is filtered. Side reactions happen.",
+            "expect": 3
+          },
+          {
+            "answer": "The reaction is reversible. Human error. Some product is lost when transferring.",
+            "expect": 2
+          },
+          {
+            "answer": "Human error. Bad equipment. Not enough time.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-percentage-yield-q21",
@@ -690,7 +788,66 @@
       "markScheme": [
         "1 mark each for any two: solution left in beaker or evaporating basin; solution absorbed by filter paper; crystals left on the filter paper or glass rod; spillage when transferring; some copper sulfate remains dissolved in the leftover solution"
       ],
-      "explanation": "Specific practical losses earn marks; 'human error' alone does not."
+      "explanation": "Specific practical losses earn marks; 'human error' alone does not.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Solution left in beaker or evaporating basin",
+            "hint": "Where could solution be left behind?",
+            "any": [
+              [
+                "left|remain*|stuck|stay*|residue",
+                "beaker|basin|evaporating|dish|container|glassware|apparatus|flask"
+              ]
+            ]
+          },
+          {
+            "text": "Solution absorbed by filter paper, or crystals left on the filter paper or glass rod",
+            "hint": "What could hold on to some of the product during filtering?",
+            "any": [
+              [
+                "filter paper|glass rod|funnel",
+                "absorb*|soak*|left|stuck|stay*|remain*|on"
+              ]
+            ]
+          },
+          {
+            "text": "Spillage when transferring",
+            "hint": "What could happen when pouring?",
+            "any": [
+              [
+                "spill*|splash*|spit*|drop*"
+              ]
+            ]
+          },
+          {
+            "text": "Some copper sulfate remains dissolved in the leftover solution",
+            "hint": "Does all the copper sulfate crystallise?",
+            "any": [
+              [
+                "still|remain*|stay*|some",
+                "dissolved|in solution"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Some solution is left behind in the beaker or evaporating basin. Some is absorbed by the filter paper.",
+        "tests": [
+          {
+            "answer": "Some is left in the beaker. Some soaks into the filter paper.",
+            "expect": 2
+          },
+          {
+            "answer": "Spilling it. Human error.",
+            "expect": 1
+          },
+          {
+            "answer": "Human error. It evaporates.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-percentage-yield-q22",
@@ -710,7 +867,45 @@
         "1 mark: less of the reactants (raw materials) are wasted",
         "1 mark: so costs are lower / less energy used / less waste to dispose of / more sustainable"
       ],
-      "explanation": "A higher yield means more product for the same amount of raw materials and energy."
+      "explanation": "A higher yield means more product for the same amount of raw materials and energy.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Less of the reactants (raw materials) are wasted",
+            "hint": "What happens to the raw materials?",
+            "any": [
+              [
+                "less|fewer|reduc*|not|minimi*|little",
+                "waste*|wasted|raw material*|reactant*|resource*"
+              ]
+            ]
+          },
+          {
+            "text": "So costs are lower / less energy used / less waste to dispose of / more sustainable",
+            "hint": "What is the benefit to the company or the environment?",
+            "any": [
+              [
+                "cheap*|cost*|profit*|money|econom*|energy|sustainab*|dispos*|expens*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Less of the reactants are wasted, so the costs are lower and the process is more sustainable.",
+        "tests": [
+          {
+            "answer": "Fewer raw materials are wasted, so it is cheaper.",
+            "expect": 2
+          },
+          {
+            "answer": "It is cheaper.",
+            "expect": 1
+          },
+          {
+            "answer": "So the reaction is faster.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-percentage-yield-q23",
@@ -730,7 +925,49 @@
         "1 mark: the product was not completely dry (contained water)",
         "1 mark: the product contained impurities (or an error in weighing or calculating the theoretical mass)"
       ],
-      "explanation": "Real yields cannot exceed 100% for a pure, dry product, so extra mass must come from something else."
+      "explanation": "Real yields cannot exceed 100% for a pure, dry product, so extra mass must come from something else.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The product was not completely dry (contained water)",
+            "hint": "Think about what else could add mass to the product.",
+            "any": [
+              [
+                "wet|water|not dry|damp|not dried|moist|not completely dry|solvent|not fully dry"
+              ]
+            ]
+          },
+          {
+            "text": "The product contained impurities (or an error in weighing or calculating the theoretical mass)",
+            "hint": "Think about the purity of the product or the measurements.",
+            "any": [
+              [
+                "impur*|contaminat*|unreacted|other substance*"
+              ],
+              [
+                "weigh*|calculat*|balance|measur*|mass",
+                "error|mistake|wrong|incorrect*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "The product was still wet. The product contained impurities.",
+        "tests": [
+          {
+            "answer": "It was still wet. It was impure.",
+            "expect": 2
+          },
+          {
+            "answer": "The reaction was reversible, it was wet",
+            "expect": 1
+          },
+          {
+            "answer": "Human error, the reaction was fast",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-percentage-yield-q24",
@@ -764,7 +1001,68 @@
         "1 mark: theoretical mass = 0.20 × 58.5 = 11.7 g",
         "1 mark: 9.36 ÷ 11.7 × 100 = 80%"
       ],
-      "explanation": "Sodium is limiting, so it determines the theoretical mass of 11.7 g."
+      "explanation": "Sodium is limiting, so it determines the theoretical mass of 11.7 g.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Moles Na = 0.20, so moles NaCl = 0.20",
+            "hint": "Convert the mass of sodium to moles and use the ratio.",
+            "any": [
+              {
+                "terms": [
+                  "4.6",
+                  "23",
+                  "0.2|0.20"
+                ],
+                "ordered": true
+              },
+              [
+                "0.2|0.20",
+                "mol*|nacl|na"
+              ],
+              [
+                "80|80%"
+              ]
+            ]
+          },
+          {
+            "text": "Theoretical mass = 0.20 × 58.5 = 11.7 g",
+            "hint": "Work out the maximum mass of sodium chloride.",
+            "any": [
+              [
+                "11.7"
+              ],
+              [
+                "80|80%"
+              ]
+            ]
+          },
+          {
+            "text": "9.36 ÷ 11.7 × 100 = 80%",
+            "hint": "Calculate the percentage yield.",
+            "any": [
+              [
+                "80|80%|80.0"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Moles of Na = 4.6 ÷ 23 = 0.20 mol. The ratio Na : NaCl is 2 : 2, so moles of NaCl = 0.20 mol. Theoretical mass = 0.20 × 58.5 = 11.7 g. Percentage yield = 9.36 ÷ 11.7 × 100 = 80%.",
+        "tests": [
+          {
+            "answer": "80%",
+            "expect": 3
+          },
+          {
+            "answer": "4.6 ÷ 23 = 0.2 mol. 0.2 × 58.5 = 11.7 g.",
+            "expect": 2
+          },
+          {
+            "answer": "9.36 ÷ 4.6 × 100 = 203%",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-percentage-yield-q25",
@@ -785,7 +1083,50 @@
         "1 mark: 0.80 × 0.80 × 0.80 × 100 = 51.2%",
         "1 mark: product is lost at every step, and the losses combine (multiply)"
       ],
-      "explanation": "Each step only passes on 80% of what it receives, so the yield falls quickly as the number of steps increases."
+      "explanation": "Each step only passes on 80% of what it receives, so the yield falls quickly as the number of steps increases.",
+      "rubric": {
+        "points": [
+          {
+            "text": "0.80 × 0.80 × 0.80 × 100 = 51.2%",
+            "hint": "Multiply the yields of the steps together.",
+            "any": [
+              [
+                "51.2|51|51.2%"
+              ]
+            ]
+          },
+          {
+            "text": "Product is lost at every step, and the losses combine (multiply)",
+            "hint": "Explain what happens to product at each step.",
+            "any": [
+              [
+                "lost|loss*|waste*",
+                "each|every|all",
+                "step*|stage*"
+              ],
+              [
+                "loss*|yield*|it",
+                "multipl*|compound*|combine*|add up"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Overall yield = 0.80 × 0.80 × 0.80 × 100 = 51.2%. Product is lost at every step, and the losses multiply together, so the overall yield falls with each extra step.",
+        "tests": [
+          {
+            "answer": "51.2%. Some product is lost at each step.",
+            "expect": 2
+          },
+          {
+            "answer": "51.2%",
+            "expect": 1
+          },
+          {
+            "answer": "80%, because each step is 80%.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-percentage-yield-q26",
@@ -799,7 +1140,124 @@
         "Level 2 (3 to 4 marks): correct percentage yield with at least two specific, well-explained reasons.",
         "Level 1 (1 to 2 marks): correct calculation or one reason given."
       ],
-      "explanation": "70%. In a practical like this, most losses happen during filtering, transferring and crystallising."
+      "explanation": "70%. In a practical like this, most losses happen during filtering, transferring and crystallising.",
+      "rubric": {
+        "points": [
+          {
+            "text": "3.5 ÷ 5.0 × 100 = 70%",
+            "hint": "Calculate the percentage yield.",
+            "any": [
+              [
+                "70|70%"
+              ]
+            ]
+          },
+          {
+            "text": "Some solution left in the beaker or on glassware",
+            "hint": "Where could solution be left behind?",
+            "any": [
+              [
+                "left|remain*|stuck|stay*",
+                "beaker|glassware|flask|basin|container|apparatus|glass rod"
+              ]
+            ]
+          },
+          {
+            "text": "Some lost on filter paper during filtration",
+            "hint": "What happens during filtration?",
+            "any": [
+              [
+                "filter*",
+                "lost|absorb*|soak*|stuck|left|stay*|remain*"
+              ]
+            ]
+          },
+          {
+            "text": "Some copper sulfate stays dissolved in the solution after crystallisation",
+            "hint": "Does all the copper sulfate crystallise?",
+            "any": [
+              [
+                "still|remain*|stay*|left",
+                "dissolved|in solution|in the solution"
+              ]
+            ]
+          },
+          {
+            "text": "Spillage during transfers",
+            "hint": "What could happen when pouring?",
+            "any": [
+              [
+                "spill*|splash*|spit*"
+              ]
+            ]
+          },
+          {
+            "text": "Not all the copper oxide may have reacted",
+            "hint": "Did all the reactant react?",
+            "any": [
+              [
+                "copper oxide|reactant*",
+                "not all|not react*|unreacted|didnt react|did not react|incomplete|not fully"
+              ]
+            ]
+          },
+          {
+            "text": "Atoms are not destroyed; the 'missing' product is lost, not destroyed",
+            "hint": "Is the missing mass destroyed?",
+            "any": [
+              [
+                "not|no|never|cannot|neither",
+                "atom*|mass",
+                "destroy*|made|created"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Percentage yield = 3.5 ÷ 5.0 × 100 = 70%. The yield is less than 100% because some solution is left in the beaker and on the glassware, so it is not collected. Some is lost on the filter paper during filtration. Some copper sulfate stays dissolved in the solution after crystallisation, so it does not form crystals.",
+        "tests": [
+          {
+            "answer": "70%. Some is left on the filter paper and some solution is left in the beaker, so less is collected.",
+            "expect": 4
+          },
+          {
+            "answer": "70%",
+            "expect": 1
+          },
+          {
+            "answer": "70%. Some is lost on the filter paper.",
+            "expect": 2
+          },
+          {
+            "answer": "The student did it wrong.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-percentage-yield-q27",
@@ -830,7 +1288,141 @@
         "Level 2 (3 to 4 marks): theoretical mass or percentage yield correct, with some reasons or benefits.",
         "Level 1 (1 to 2 marks): an attempt at the calculation or a simple reason or benefit."
       ],
-      "explanation": "The theoretical mass is 560 tonnes, so the yield is 90%. Improving yield reduces mining, energy use and carbon dioxide emissions per tonne of iron, as well as cost."
+      "explanation": "The theoretical mass is 560 tonnes, so the yield is 90%. Improving yield reduces mining, energy use and carbon dioxide emissions per tonne of iron, as well as cost.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Mr Fe₂O₃ = 160; 160 tonnes of Fe₂O₃ gives 112 tonnes of Fe",
+            "hint": "Work out Mr of iron(III) oxide and the mass of iron in it.",
+            "any": [
+              [
+                "160"
+              ],
+              [
+                "112"
+              ]
+            ]
+          },
+          {
+            "text": "800 tonnes gives 560 tonnes of iron (theoretical mass)",
+            "hint": "Work out the maximum mass of iron.",
+            "any": [
+              [
+                "560"
+              ]
+            ]
+          },
+          {
+            "text": "Percentage yield = 504 ÷ 560 × 100 = 90%",
+            "hint": "Calculate the percentage yield.",
+            "any": [
+              [
+                "90|90%"
+              ]
+            ]
+          },
+          {
+            "text": "Reasons: some iron oxide does not react; iron lost in slag or when tapped; side reactions; ore impure",
+            "hint": "Suggest why less iron is made.",
+            "any": [
+              [
+                "slag|tap*|side reaction*|impur*|not all|unreacted|doesnt react|does not react|reversible|lost|loss"
+              ]
+            ]
+          },
+          {
+            "text": "Less raw material mined",
+            "hint": "How does a higher yield affect the use of ore?",
+            "any": [
+              [
+                "less|fewer|reduc*|conserv*|sav*",
+                "ore|raw material*|mining|mined|resource*|iron oxide|quarr*"
+              ]
+            ]
+          },
+          {
+            "text": "Less energy and fuel used per tonne of iron",
+            "hint": "How does a higher yield affect energy use?",
+            "any": [
+              [
+                "less|fewer|reduc*|sav*|lower",
+                "energy|fuel|coke"
+              ]
+            ]
+          },
+          {
+            "text": "Less carbon dioxide emitted per tonne",
+            "hint": "How does a higher yield affect emissions?",
+            "any": [
+              [
+                "less|fewer|reduc*|lower",
+                "carbon dioxide|co2|co₂|emission*|greenhouse|pollut*|global warming|climate"
+              ]
+            ]
+          },
+          {
+            "text": "Lower cost and more profit; less waste",
+            "hint": "How does a higher yield affect the company?",
+            "any": [
+              [
+                "cost*|profit*|money|cheap*|econom*|expens*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "requires": [
+              3
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Mr of Fe₂O₃ = (2 × 56) + (3 × 16) = 160, so 160 tonnes of Fe₂O₃ contains 112 tonnes of iron. So 800 tonnes gives a theoretical mass of 560 tonnes. Percentage yield = 504 ÷ 560 × 100 = 90%. The yield is less than 100% because some iron oxide does not react and some iron is lost in the slag or when it is tapped from the furnace. Improving the yield is important to the company because it lowers costs and increases profit. It is important to the environment because less ore needs to be mined, less energy and fuel is used per tonne of iron, and so less carbon dioxide is emitted.",
+        "tests": [
+          {
+            "answer": "Theoretical mass = 560 tonnes. 504 ÷ 560 × 100 = 90%. Some iron is lost in the slag. Better yield means more profit.",
+            "expect": 4
+          },
+          {
+            "answer": "160 g gives 112 g of iron, so 800 tonnes gives 560 tonnes.",
+            "expect": 2
+          },
+          {
+            "answer": "It saves money.",
+            "expect": 1
+          },
+          {
+            "answer": "Iron is a metal.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

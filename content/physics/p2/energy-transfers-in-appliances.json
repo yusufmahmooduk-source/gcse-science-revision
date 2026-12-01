@@ -541,7 +541,49 @@
       "acceptedAnswers": [
         "power",
         "time"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The power (rating) of the appliance",
+            "hint": "Think about the appliance's rating.",
+            "any": [
+              [
+                "power|wattage"
+              ]
+            ]
+          },
+          {
+            "text": "How long it is switched on (time)",
+            "hint": "Think about how it is used.",
+            "any": [
+              [
+                "time|how long|duration|minutes|hours|seconds|long it is"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "The power rating of the appliance, and the time it is switched on for.",
+        "tests": [
+          {
+            "answer": "The power rating of the appliance, and the time it is switched on for.",
+            "expect": 2
+          },
+          {
+            "answer": "Power and time.",
+            "expect": 2
+          },
+          {
+            "answer": "Voltage, power.",
+            "expect": 1
+          },
+          {
+            "answer": "How big it is and what it is made of.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-energy-transfers-in-appliances-q18",
@@ -560,7 +602,72 @@
         "chemical store of battery",
         "electrically",
         "kinetic store of motor"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "From the chemical store of the battery",
+            "hint": "Where is the energy stored at the start?",
+            "any": [
+              [
+                "chemical"
+              ]
+            ],
+            "reject": [
+              [
+                "to the chemical|into the chemical|chemical store of the motor|chemical store of the drill"
+              ]
+            ]
+          },
+          {
+            "text": "Transferred electrically (by the current / work done by charge)",
+            "hint": "How does the energy get from the battery to the motor?",
+            "any": [
+              [
+                "electric*",
+                "transfer*|work|pathway|current|by|via|through"
+              ],
+              [
+                "current|charge",
+                "transfer*|work"
+              ]
+            ]
+          },
+          {
+            "text": "To the kinetic store of the motor / drill bit",
+            "hint": "Which store is useful in a drill?",
+            "any": [
+              [
+                "kinetic"
+              ]
+            ],
+            "reject": [
+              [
+                "from the kinetic|kinetic store of the battery"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Energy is transferred from the chemical store of the battery, electrically by the current, to the kinetic store of the motor and drill bit.",
+        "tests": [
+          {
+            "answer": "Energy is transferred from the chemical store of the battery, electrically by the current, to the kinetic store of the motor and drill bit.",
+            "expect": 3
+          },
+          {
+            "answer": "Chemical energy store in the battery is transferred electrically to the kinetic store of the drill.",
+            "expect": 3
+          },
+          {
+            "answer": "Chemical to kinetic.",
+            "expect": 2
+          },
+          {
+            "answer": "Electricity is turned into movement.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-energy-transfers-in-appliances-q19",
@@ -577,7 +684,60 @@
       "acceptedAnswers": [
         "energy transferred",
         "potential difference energy per charge"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Energy is transferred (from the supply to the component)",
+            "hint": "What does 'doing work' mean in terms of energy?",
+            "any": [
+              [
+                "energy",
+                "transfer*|given|supplied|delivered|convert*"
+              ]
+            ],
+            "reject": [
+              [
+                "energy",
+                "made|created|produced|used up"
+              ]
+            ]
+          },
+          {
+            "text": "The amount is equal to charge × potential difference (E = Q V)",
+            "hint": "Give the equation for the energy transferred by charge.",
+            "any": [
+              [
+                "e q v|e qv|e q x v|e v q|energy charge potential difference|energy charge pd|energy charge voltage|energy charge x potential difference|energy charge x voltage|energy charge times potential difference|energy charge times voltage|energy equals charge|energy transferred charge|energy charge flow"
+              ],
+              [
+                "charge",
+                "potential difference|pd|p.d|voltage",
+                "multipl*|times|x|product"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Work being done means energy is transferred from the supply to the component as the charge flows. The energy transferred is equal to charge × potential difference: E = Q V.",
+        "tests": [
+          {
+            "answer": "Work being done means energy is transferred from the supply to the component as the charge flows. The energy transferred is equal to charge × potential difference: E = Q V.",
+            "expect": 2
+          },
+          {
+            "answer": "Energy is transferred to the components. E = Q V.",
+            "expect": 2
+          },
+          {
+            "answer": "Energy is transferred.",
+            "expect": 1
+          },
+          {
+            "answer": "The charge works hard.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-energy-transfers-in-appliances-q20",
@@ -614,6 +774,62 @@
             "24 hours"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Energy depends on time as well as power (E = P t)",
+            "hint": "What else, besides power, affects the energy transferred?",
+            "any": [
+              [
+                "energy|it",
+                "depend*|affected|also",
+                "time|how long"
+              ],
+              [
+                "e p t|e pt|e p x t|energy power time|energy power x time|energy power times time|energy equals power times time|energy power multiplied by time|energy transferred power time|energy transferred power x time|energy transferred power times time"
+              ]
+            ]
+          },
+          {
+            "text": "The fridge is on for much longer (all day), so it may transfer more energy in total (e.g. 4.32 MJ vs 1.8 MJ)",
+            "hint": "Use the data to compare how long each is on and the energy each transfers.",
+            "any": [
+              [
+                "fridge",
+                "longer|24|all day|more time|whole day|more energy|4.32|4 320 000|4320000|1.2"
+              ],
+              [
+                "4.32|4 320 000|4320000|1.2 kwh",
+                "1.8|1 800 000|1800000|0.5 kwh"
+              ]
+            ],
+            "reject": [
+              [
+                "student is right|student is correct|statement is correct|statement is true|kettle always transfers more|fridge transfers less energy"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The student is wrong because the energy transferred depends on time as well as power, E = P t. The fridge is on for 24 hours but the kettle only for 10 minutes. The fridge transfers 50 × 86 400 = 4 320 000 J (4.32 MJ) each day, but the kettle transfers 3000 × 600 = 1 800 000 J (1.8 MJ), so the fridge transfers more energy in total.",
+        "tests": [
+          {
+            "answer": "The student is wrong because the energy transferred depends on time as well as power, E = P t. The fridge is on for 24 hours but the kettle only for 10 minutes. The fridge transfers 50 × 86 400 = 4 320 000 J (4.32 MJ) each day, but the kettle transfers 3000 × 600 = 1 800 000 J (1.8 MJ), so the fridge transfers more energy in total.",
+            "expect": 2
+          },
+          {
+            "answer": "E = P t, so it depends on time too. The fridge is on all day so it transfers 4.32 MJ, more than the kettle's 1.8 MJ.",
+            "expect": 2
+          },
+          {
+            "answer": "The energy also depends on how long it is on for.",
+            "expect": 1
+          },
+          {
+            "answer": "The student is right because the kettle has a higher power.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -634,6 +850,51 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 430 260\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><path d=\"M40 60H300L340 75V125L300 140H40Z\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><path d=\"M190 140L180 230H230L240 140\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><circle cx=\"95\" cy=\"100\" r=\"22\"/><line x1=\"95\" y1=\"78\" x2=\"95\" y2=\"122\"/><line x1=\"73\" y1=\"100\" x2=\"117\" y2=\"100\"/><circle cx=\"95\" cy=\"100\" r=\"5\" fill=\"currentColor\"/><path d=\"M170 85L178 115L186 85L194 115L202 85L210 115L218 85L226 115L234 85L242 115L250 85\" stroke-width=\"1.8\"/><line x1=\"5\" y1=\"100\" x2=\"35\" y2=\"100\"/><path d=\"M35 100L27.8 103.5L27.8 96.5Z\" fill=\"currentColor\"/><line x1=\"345\" y1=\"100\" x2=\"385\" y2=\"100\"/><path d=\"M385 100L377.8 103.5L377.8 96.5Z\" fill=\"currentColor\"/><text x=\"4\" y=\"88\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">air in</text><text x=\"345\" y=\"88\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">hot air out</text><line x1=\"95\" y1=\"122\" x2=\"95\" y2=\"170\"/><text x=\"95\" y=\"186\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">motor and fan</text><line x1=\"210\" y1=\"85\" x2=\"210\" y2=\"45\"/><text x=\"210\" y=\"38\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">heating element</text><text x=\"212\" y=\"250\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">switch and wires in handle</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Energy transferred electrically to the heating element / thermal store (of the air)",
+            "hint": "One useful transfer warms something: which store?",
+            "any": [
+              [
+                "thermal"
+              ],
+              [
+                "heat*",
+                "air|element"
+              ]
+            ]
+          },
+          {
+            "text": "And to the kinetic store of the motor / fan",
+            "hint": "The other useful transfer makes something move: which store?",
+            "any": [
+              [
+                "kinetic"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Energy is transferred electrically to the heating element, which increases the thermal store of the air, and to the kinetic store of the motor and fan.",
+        "tests": [
+          {
+            "answer": "Energy is transferred electrically to the heating element, which increases the thermal store of the air, and to the kinetic store of the motor and fan.",
+            "expect": 2
+          },
+          {
+            "answer": "Electrical energy goes to the thermal store of the air and the kinetic store of the fan.",
+            "expect": 2
+          },
+          {
+            "answer": "It heats the air.",
+            "expect": 1
+          },
+          {
+            "answer": "It makes sound and light.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -650,7 +911,52 @@
       "explanation": "Replacing Q with I t links the two energy equations, and also shows E = P t because P = V I.",
       "acceptedAnswers": [
         "substitute Q = I t"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Substitute Q = I t into E = Q V",
+            "hint": "Replace one quantity in E = Q V.",
+            "any": [
+              [
+                "substitut*|replac*|put*|sub|swap*|insert*|plug*",
+                "q i t|q it|i t|q with it|q for it|q by it"
+              ],
+              [
+                "e i t v|e it v|e it x v|e i t x v|e i x t x v|e i t times v"
+              ]
+            ]
+          },
+          {
+            "text": "E = (I t) × V = V I t",
+            "hint": "Rearrange into the final form.",
+            "any": [
+              [
+                "v i t|vit|v x i x t|v i x t|vi t|vi x t|v times i times t"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Substitute Q = I t into E = Q V. This gives E = (I t) × V = V I t.",
+        "tests": [
+          {
+            "answer": "Substitute Q = I t into E = Q V. This gives E = (I t) × V = V I t.",
+            "expect": 2
+          },
+          {
+            "answer": "Replace Q with I t, so E = It x V = VIt.",
+            "expect": 2
+          },
+          {
+            "answer": "Substitute Q = I t into E = Q V.",
+            "expect": 1
+          },
+          {
+            "answer": "E = P t",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-energy-transfers-in-appliances-q23",
@@ -665,7 +971,151 @@
         "Level 2 (3 to 4 marks): some correct examples and stores with a partial explanation of power.",
         "Level 1 (1 to 2 marks): simple statements about one appliance or about power."
       ],
-      "explanation": "Strong answers name the source, the useful store for each example, and use E = P t to link power to energy over a given time."
+      "explanation": "Strong answers name the source, the useful store for each example, and use E = P t to link power to energy over a given time.",
+      "rubric": {
+        "points": [
+          {
+            "text": "When charge flows, work is done and energy is transferred electrically from the supply",
+            "hint": "What happens to energy when charge flows?",
+            "any": [
+              [
+                "work done|energy transfer*|transfers energy|transfer energy|transferred electrically|work is done",
+                "charge|current|electric*|supply"
+              ]
+            ]
+          },
+          {
+            "text": "Mains comes from power stations (a.c.); batteries from their chemical store (d.c.)",
+            "hint": "Where does the energy come from for each supply?",
+            "any": [
+              [
+                "chemical"
+              ],
+              [
+                "power station*"
+              ]
+            ]
+          },
+          {
+            "text": "Heating devices (kettle, toaster, heater) transfer energy to thermal stores",
+            "hint": "Give an example of an appliance that heats, and its store.",
+            "any": [
+              [
+                "kettle|toaster|heater|iron|oven|hair dryer|cooker|hob|grill",
+                "thermal"
+              ]
+            ]
+          },
+          {
+            "text": "Devices with motors (fan, drill, washing machine, mixer) transfer energy to kinetic stores",
+            "hint": "Give an example of an appliance with a motor, and its store.",
+            "any": [
+              [
+                "fan|drill|washing machine|mixer|motor|blender|vacuum|hair dryer|food processor|toothbrush",
+                "kinetic"
+              ]
+            ]
+          },
+          {
+            "text": "Some energy is dissipated to the surroundings (sound, heating of casing)",
+            "hint": "Is all the energy transferred usefully?",
+            "any": [
+              [
+                "wast*|dissipat*|lost|surroundings"
+              ]
+            ]
+          },
+          {
+            "text": "Power rating is the energy transferred per second",
+            "hint": "Say what power means.",
+            "any": [
+              [
+                "power",
+                "energy",
+                "per second|each second|every second|rate"
+              ]
+            ]
+          },
+          {
+            "text": "E = P t",
+            "hint": "Give the equation linking energy, power and time.",
+            "any": [
+              [
+                "e p t|e pt|e p x t|energy power time|energy power x time|energy power times time|energy equals power times time|energy power multiplied by time|energy transferred power time|energy transferred power x time|energy transferred power times time"
+              ]
+            ]
+          },
+          {
+            "text": "Higher power transfers energy faster; double the power means double the energy in the same time; total energy depends on time",
+            "hint": "How does power affect the energy transferred over a given time?",
+            "any": [
+              [
+                "higher|greater|more|double*|twice|bigger|larger",
+                "power",
+                "faster|more energy|quicker|double*|twice|more quickly"
+              ],
+              [
+                "energy",
+                "depend*|also",
+                "time|how long"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              4,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "When charge flows, work is done and energy is transferred electrically from the supply. Mains electricity comes from power stations as a.c., while batteries transfer energy from their chemical store as d.c. Heating devices such as kettles and toasters transfer energy to thermal stores. Devices with motors, such as fans and drills, transfer energy to kinetic stores, and a hair dryer does both. Some energy is always dissipated to the surroundings, for example as sound. The power rating is the energy transferred per second, so E = P t. This means a higher power appliance transfers energy faster, and in the same time double the power means double the energy, but the total energy also depends on how long the appliance is on.",
+        "tests": [
+          {
+            "answer": "When charge flows, work is done and energy is transferred electrically from the supply. Mains electricity comes from power stations as a.c., while batteries transfer energy from their chemical store as d.c. Heating devices such as kettles and toasters transfer energy to thermal stores. Devices with motors, such as fans and drills, transfer energy to kinetic stores, and a hair dryer does both. Some energy is always dissipated to the surroundings, for example as sound. The power rating is the energy transferred per second, so E = P t. This means a higher power appliance transfers energy faster, and in the same time double the power means double the energy, but the total energy also depends on how long the appliance is on.",
+            "expect": 6
+          },
+          {
+            "answer": "A kettle transfers energy to the thermal store of the water. A fan transfers energy to the kinetic store. Power is the energy transferred per second, so E = P t, which means a higher power transfers more energy in the same time.",
+            "expect": 6
+          },
+          {
+            "answer": "A kettle heats water, so it goes to the thermal store. A drill has a motor which goes to a kinetic store.",
+            "expect": 2
+          },
+          {
+            "answer": "Appliances use electricity.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-energy-transfers-in-appliances-q24",
@@ -697,6 +1147,118 @@
             "1.2",
             "75"
           ]
+        ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Kettle: E = 2000 × 40 = 80 000 J",
+            "hint": "Calculate the kettle's energy, in joules.",
+            "any": [
+              [
+                "80 000|80000|80 kj|80kj"
+              ]
+            ]
+          },
+          {
+            "text": "Microwave: E = 1200 × 75 = 90 000 J",
+            "hint": "Calculate the microwave's energy, in joules.",
+            "any": [
+              [
+                "90 000|90000|90 kj|90kj"
+              ]
+            ]
+          },
+          {
+            "text": "Unit conversion: kW to W (2000 W, 1200 W) with E = P t",
+            "hint": "Convert the powers to watts and use the right equation.",
+            "any": [
+              [
+                "2000|1200|2 000|1 200"
+              ],
+              [
+                "e p t|e pt|e p x t|energy power time|energy power x time|energy power times time|energy equals power times time|energy power multiplied by time|energy transferred power time|energy transferred power x time|energy transferred power times time"
+              ]
+            ]
+          },
+          {
+            "text": "The kettle has a higher power but is on for less time (it is faster)",
+            "hint": "Compare the power and time for the kettle.",
+            "any": [
+              [
+                "kettle",
+                "less time|shorter|faster|quicker|less long|40"
+              ]
+            ]
+          },
+          {
+            "text": "The kettle transfers less energy for the same job, so it is the better (cheaper / more efficient) choice",
+            "hint": "Which is the better choice, and why?",
+            "any": [
+              [
+                "kettle",
+                "less energy|better|cheaper|more efficient|lower energy|fewer"
+              ]
+            ],
+            "reject": [
+              [
+                "microwave is the better|microwave is better|microwave is more efficient|microwave uses less energy|microwave transfers less|microwave is cheaper|kettle transfers more energy|kettle uses more energy"
+              ]
+            ]
+          },
+          {
+            "text": "Counterpoint: the microwave heats in the cup directly / the kettle may heat more water than needed",
+            "hint": "Is there anything that might favour the microwave?",
+            "any": [
+              [
+                "cup|more water than|extra water|too much water|whole kettle"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Kettle: E = P t = 2000 W × 40 s = 80 000 J. Microwave: E = 1200 W × 75 s = 90 000 J. The kettle has a higher power but is on for less time, so it transfers less energy in total for the same job. So the kettle is the better choice because it is cheaper to run and also faster. However, the microwave heats the water directly in the cup, while a kettle may heat more water than is needed.",
+        "tests": [
+          {
+            "answer": "Kettle: E = P t = 2000 W × 40 s = 80 000 J. Microwave: E = 1200 W × 75 s = 90 000 J. The kettle has a higher power but is on for less time, so it transfers less energy in total for the same job. So the kettle is the better choice because it is cheaper to run and also faster. However, the microwave heats the water directly in the cup, while a kettle may heat more water than is needed.",
+            "expect": 4
+          },
+          {
+            "answer": "Kettle = 2000 x 40 = 80 000 J. Microwave = 1200 x 75 = 90 000 J. So the kettle is better because it transfers less energy and is faster.",
+            "expect": 4
+          },
+          {
+            "answer": "Kettle = 80 000 J and microwave = 90 000 J.",
+            "expect": 2
+          },
+          {
+            "answer": "The microwave is better because it has a lower power.",
+            "expect": 0
+          }
         ]
       }
     },
@@ -770,6 +1332,63 @@
             "Car headlamp",
             "12"
           ]
+        ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Each coulomb transfers 230 J in the heater and 12 J in the headlamp",
+            "hint": "How many joules does each coulomb transfer in each appliance?",
+            "any": [
+              [
+                "230 j|230 joule*",
+                "12 j|12 joule*"
+              ]
+            ]
+          },
+          {
+            "text": "So each coulomb transfers about 19 times more energy in the mains heater (E = Q V)",
+            "hint": "Compare the two values.",
+            "any": [
+              [
+                "19|nineteen|19.2"
+              ],
+              [
+                "heater",
+                "more|greater|larger|bigger",
+                "energy|joule*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "headlamp|lamp",
+                  "more|greater|larger|bigger",
+                  "energy|joule*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Using E = Q V with Q = 1 C, each coulomb transfers 230 J in the heater and 12 J in the headlamp. So each coulomb transfers about 19 times more energy in the mains heater.",
+        "tests": [
+          {
+            "answer": "Using E = Q V with Q = 1 C, each coulomb transfers 230 J in the heater and 12 J in the headlamp. So each coulomb transfers about 19 times more energy in the mains heater.",
+            "expect": 2
+          },
+          {
+            "answer": "230 J per coulomb in the heater and 12 J per coulomb in the headlamp, so about 19 times more in the heater.",
+            "expect": 2
+          },
+          {
+            "answer": "The heater transfers more energy per coulomb.",
+            "expect": 1
+          },
+          {
+            "answer": "The headlamp transfers more energy because it is brighter.",
+            "expect": 0
+          }
         ]
       }
     }

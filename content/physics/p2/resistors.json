@@ -533,7 +533,60 @@
         "current directly proportional to potential difference",
         "constant resistance",
         "constant temperature"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Current is directly proportional to potential difference",
+            "hint": "Describe the relationship between current and potential difference.",
+            "any": [
+              [
+                "current",
+                "proportional",
+                "potential difference|pd|p.d|voltage"
+              ]
+            ],
+            "reject": [
+              [
+                "inversely proportional"
+              ]
+            ]
+          },
+          {
+            "text": "At constant temperature (so the resistance is constant)",
+            "hint": "Under what condition is this true?",
+            "any": [
+              [
+                "constant|same|fixed|steady",
+                "temperature"
+              ],
+              [
+                "resistance",
+                "constant|same|fixed|doesnt change|does not change|stays"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "An ohmic conductor is one where the current is directly proportional to the potential difference across it, at constant temperature, so its resistance is constant.",
+        "tests": [
+          {
+            "answer": "An ohmic conductor is one where the current is directly proportional to the potential difference across it, at constant temperature, so its resistance is constant.",
+            "expect": 2
+          },
+          {
+            "answer": "The current is proportional to the voltage as long as the temperature stays the same.",
+            "expect": 2
+          },
+          {
+            "answer": "Current is directly proportional to potential difference.",
+            "expect": 1
+          },
+          {
+            "answer": "A conductor that obeys the rules.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-resistors-q17",
@@ -548,7 +601,45 @@
       "explanation": "More light means lower resistance for an LDR.",
       "acceptedAnswers": [
         "decreases"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Resistance decreases",
+            "hint": "Does the resistance go up or down?",
+            "any": [
+              [
+                "resistance|it",
+                "decreas*|lower*|goes down|go down|falls|reduc*|smaller|less|drops"
+              ]
+            ],
+            "reject": [
+              [
+                "resistance increas*|resistance goes up|resistance will increase|it increases|resistance rises|it goes up"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The resistance decreases.",
+        "tests": [
+          {
+            "answer": "The resistance decreases.",
+            "expect": 1
+          },
+          {
+            "answer": "It goes down.",
+            "expect": 1
+          },
+          {
+            "answer": "It increases.",
+            "expect": 0
+          },
+          {
+            "answer": "It changes.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-resistors-q18",
@@ -566,7 +657,48 @@
         "temperature sensor",
         "thermometer",
         "fire alarm"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "E.g. thermostat / temperature sensor / digital thermometer / engine temperature gauge",
+            "hint": "Thermistors respond to temperature: name a device that needs that.",
+            "any": [
+              [
+                "temperature",
+                "sens*|detect*|measur*|control*|gauge|monitor*|probe"
+              ],
+              [
+                "thermostat*|thermometer*|fire alarm*|heat sensor*|heat detector*"
+              ]
+            ],
+            "reject": [
+              [
+                "light sensor|street lamp|streetlight|street light|dark"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A thermostat in a heating system.",
+        "tests": [
+          {
+            "answer": "A thermostat in a heating system.",
+            "expect": 1
+          },
+          {
+            "answer": "A temperature sensor in a fridge.",
+            "expect": 1
+          },
+          {
+            "answer": "A light sensor for a street lamp.",
+            "expect": 0
+          },
+          {
+            "answer": "In a circuit.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-resistors-q19",
@@ -585,7 +717,78 @@
         "temperature increases",
         "ions vibrate more",
         "more collisions"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "A larger current makes the filament hotter",
+            "hint": "What does a bigger current do to the filament?",
+            "any": [
+              [
+                "filament|it|lamp|wire|current",
+                "hot*|heat*|temperature|warm*"
+              ]
+            ],
+            "reject": [
+              [
+                "filament cools|gets colder|temperature decreas*"
+              ]
+            ]
+          },
+          {
+            "text": "Ions (atoms) in the metal vibrate more",
+            "hint": "What happens to the particles in the metal?",
+            "any": [
+              [
+                "ion*|atom*|particle*",
+                "vibrat*"
+              ]
+            ],
+            "reject": [
+              [
+                "electron vibrat*|electrons vibrat*|electrone vibrat*|electrones vibrat*|electroned vibrat*|electrond vibrat*|electroning vibrat*|electroner vibrat*|electronest vibrat*|electronion vibrat*|electronions vibrat*"
+              ]
+            ]
+          },
+          {
+            "text": "So electrons collide with them more often, increasing resistance",
+            "hint": "How does that affect the moving electrons?",
+            "any": [
+              [
+                "electron*|charge*",
+                "collid*|collision*|bump*|hit*"
+              ],
+              [
+                "more",
+                "collision*|collid*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A larger current makes the filament hotter. The ions in the metal vibrate more, so the electrons collide with them more often, which increases the resistance.",
+        "tests": [
+          {
+            "answer": "A larger current makes the filament hotter. The ions in the metal vibrate more, so the electrons collide with them more often, which increases the resistance.",
+            "expect": 3
+          },
+          {
+            "answer": "The current heats the filament, so the metal ions vibrate more and the electrons collide with them more.",
+            "expect": 3
+          },
+          {
+            "answer": "The filament gets hotter so the resistance goes up.",
+            "expect": 1
+          },
+          {
+            "answer": "The filament gets hot and the ions vibrate more.",
+            "expect": 2
+          },
+          {
+            "answer": "Because there is more current.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-resistors-q20",
@@ -606,6 +809,55 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 380 225\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><line x1=\"40\" y1=\"40\" x2=\"99\" y2=\"40\"/><line x1=\"131\" y1=\"40\" x2=\"190\" y2=\"40\"/><g transform=\"translate(115 40)\"><line x1=\"-16\" y1=\"-16\" x2=\"-16\" y2=\"16\"/><line x1=\"-6\" y1=\"-8\" x2=\"-6\" y2=\"8\" stroke-width=\"5\"/><line x1=\"-6\" y1=\"0\" x2=\"6\" y2=\"0\" stroke-dasharray=\"3 3\"/><line x1=\"6\" y1=\"-16\" x2=\"6\" y2=\"16\"/><line x1=\"16\" y1=\"-8\" x2=\"16\" y2=\"8\" stroke-width=\"5\"/></g><line x1=\"190\" y1=\"40\" x2=\"247\" y2=\"40\"/><line x1=\"283\" y1=\"40\" x2=\"340\" y2=\"40\"/><g transform=\"translate(265 40)\"><rect x=\"-18\" y=\"-7\" width=\"36\" height=\"14\"/><line x1=\"-16\" y1=\"13\" x2=\"16\" y2=\"-13\"/><path d=\"M16 -13L13.5 -7.6L10.2 -11.6Z\" fill=\"currentColor\"/></g><text x=\"265\" y=\"18\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">variable resistor</text><line x1=\"340\" y1=\"40\" x2=\"340\" y2=\"82\"/><line x1=\"340\" y1=\"108\" x2=\"340\" y2=\"150\"/><g transform=\"translate(340 95) rotate(90)\"><circle r=\"13\"/></g><text x=\"340\" y=\"100\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" font-weight=\"bold\">A</text><line x1=\"40\" y1=\"40\" x2=\"40\" y2=\"150\"/><line x1=\"40\" y1=\"150\" x2=\"130\" y2=\"150\"/><line x1=\"130\" y1=\"150\" x2=\"177\" y2=\"150\"/><line x1=\"203\" y1=\"150\" x2=\"250\" y2=\"150\"/><g transform=\"translate(190 150)\"><circle r=\"13\"/><line x1=\"-9.2\" y1=\"-9.2\" x2=\"9.2\" y2=\"9.2\"/><line x1=\"-9.2\" y1=\"9.2\" x2=\"9.2\" y2=\"-9.2\"/></g><text x=\"190\" y=\"128\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">filament lamp</text><line x1=\"250\" y1=\"150\" x2=\"340\" y2=\"150\"/><line x1=\"130\" y1=\"150\" x2=\"130\" y2=\"200\"/><line x1=\"250\" y1=\"150\" x2=\"250\" y2=\"200\"/><line x1=\"130\" y1=\"200\" x2=\"177\" y2=\"200\"/><line x1=\"203\" y1=\"200\" x2=\"250\" y2=\"200\"/><g transform=\"translate(190 200)\"><circle r=\"13\"/></g><text x=\"190\" y=\"205\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" font-weight=\"bold\">V</text><circle cx=\"130\" cy=\"150\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"250\" cy=\"150\" r=\"3.5\" fill=\"currentColor\"/></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "To get negative values of current and potential difference",
+            "hint": "What kind of readings does reversing give?",
+            "any": [
+              [
+                "negative"
+              ]
+            ]
+          },
+          {
+            "text": "So the behaviour in the reverse direction can be seen (e.g. diode conducts one way only)",
+            "hint": "Why do the readings in the other direction matter?",
+            "any": [
+              [
+                "revers*|both|opposite|other",
+                "direction*|way*"
+              ],
+              [
+                "diode",
+                "one direction|one way"
+              ],
+              [
+                "symmetr*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Reversing the connections gives negative values of current and potential difference. This shows how the component behaves when the current flows in the reverse direction, for example a lamp behaves the same both ways but a diode only conducts one way.",
+        "tests": [
+          {
+            "answer": "Reversing the connections gives negative values of current and potential difference. This shows how the component behaves when the current flows in the reverse direction, for example a lamp behaves the same both ways but a diode only conducts one way.",
+            "expect": 2
+          },
+          {
+            "answer": "To get negative readings, so you can see if it works the same in both directions.",
+            "expect": 2
+          },
+          {
+            "answer": "To get negative values.",
+            "expect": 1
+          },
+          {
+            "answer": "To make it fair.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -625,7 +877,61 @@
         "high resistance in reverse",
         "current rises steeply",
         "above 0.6 V"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "(Almost) zero current for negative potential differences / reverse direction",
+            "hint": "What happens when the potential difference is reversed?",
+            "any": [
+              [
+                "zero|no|0|very small|very little|tiny|none",
+                "current",
+                "negative|reverse|backward*|other direction|opposite"
+              ],
+              [
+                "very high|very large|infinite|high|huge",
+                "resistance",
+                "reverse|negative|backward*|other direction|opposite"
+              ]
+            ]
+          },
+          {
+            "text": "Current rises steeply in the forward direction after a small potential difference (about 0.6 V)",
+            "hint": "What happens in the forward direction?",
+            "any": [
+              [
+                "current",
+                "increas*|rise*|rises|steep*|sharp*|rapid*|quickly|flows",
+                "forward|positive|0.6|after|above|threshold"
+              ],
+              [
+                "steep*|sharp*",
+                "0.6|forward|positive"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In the reverse direction, for negative potential differences, the current is almost zero. In the forward direction, the current rises steeply after a small potential difference of about 0.6 V.",
+        "tests": [
+          {
+            "answer": "In the reverse direction, for negative potential differences, the current is almost zero. In the forward direction, the current rises steeply after a small potential difference of about 0.6 V.",
+            "expect": 2
+          },
+          {
+            "answer": "No current flows in reverse. In the forward direction the current increases steeply after about 0.6 V.",
+            "expect": 2
+          },
+          {
+            "answer": "There is no current in the reverse direction.",
+            "expect": 1
+          },
+          {
+            "answer": "It is a straight line through the origin.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-resistors-q22",
@@ -643,7 +949,58 @@
         "R = V ÷ I",
         "gradient is I ÷ V",
         "not constant on a curve"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Resistance is V ÷ I at a point (read from the graph)",
+            "hint": "How is resistance actually calculated?",
+            "any": [
+              [
+                "r v i|resistance is v i|resistance is v divided by i|resistance is v over i|resistance is potential difference divided by current|resistance is voltage divided by current|resistance is pd divided by current|resistance equals v divided by i|resistance equals potential difference divided by current|resistance equals voltage divided by current|resistance v i|resistance v divided by i|resistance v over i|r v divided by i|r v over i|r v ÷ i|resistance potential difference current|resistance pd current|resistance voltage current|resistance potential difference divided by current|resistance pd divided by current|resistance voltage divided by current|potential difference divided by current|pd divided by current|voltage divided by current|v divided by i|v over i|v i r|v ir|divid the potential difference by the current|divids the potential difference by the current|divide the potential difference by the current|divides the potential difference by the current|divided the potential difference by the current|dividd the potential difference by the current|dividing the potential difference by the current|divider the potential difference by the current|dividest the potential difference by the current|dividion the potential difference by the current|dividions the potential difference by the current|divid the pd by the current|divids the pd by the current|divide the pd by the current|divides the pd by the current|divided the pd by the current|dividd the pd by the current|dividing the pd by the current|divider the pd by the current|dividest the pd by the current|dividion the pd by the current|dividions the pd by the current|divid the voltage by the current|divids the voltage by the current|divide the voltage by the current|divides the voltage by the current|divided the voltage by the current|dividd the voltage by the current|dividing the voltage by the current|divider the voltage by the current|dividest the voltage by the current|dividion the voltage by the current|dividions the voltage by the current|divid v by i|divids v by i|divide v by i|divides v by i|divided v by i|dividd v by i|dividing v by i|divider v by i|dividest v by i|dividion v by i|dividions v by i|divid the voltmeter reading by the ammeter reading|divids the voltmeter reading by the ammeter reading|divide the voltmeter reading by the ammeter reading|divides the voltmeter reading by the ammeter reading|divided the voltmeter reading by the ammeter reading|dividd the voltmeter reading by the ammeter reading|dividing the voltmeter reading by the ammeter reading|divider the voltmeter reading by the ammeter reading|dividest the voltmeter reading by the ammeter reading|dividion the voltmeter reading by the ammeter reading|dividions the voltmeter reading by the ammeter reading"
+              ]
+            ],
+            "reject": [
+              [
+                "r v x i|r i v|r i x v|r i divided by v|resistance current voltage|resistance current potential difference|resistance current pd|current divided by voltage|current divided by potential difference|current divided by pd|i divided by v|resistance v x i|resistance voltage x current|resistance voltage times current|resistance potential difference x current|resistance potential difference times current|resistance voltage multiplied by current"
+              ]
+            ]
+          },
+          {
+            "text": "The gradient of an I–V graph is I ÷ V (the reciprocal), and for a curve it is not the same as V ÷ I at that point",
+            "hint": "What does the gradient of an I–V graph actually give?",
+            "any": [
+              [
+                "gradient is i v|gradient equals i v|gradient i v|gradient is current|gradient gives i|gradient is 1|gradient gives 1|gradient is the reciprocal|reciprocal|1 r|1 over r|one over r|inverse of the resistance|inverse of resistance|i divided by v|current divided by"
+              ],
+              [
+                "curve*|tangent|curved",
+                "not|isnt|doesnt|different",
+                "same|equal|give*|v i|resistance|constant"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Resistance is V ÷ I at a point, using values read from the graph. The gradient of an I–V graph is I ÷ V, the reciprocal of resistance, and for a curved graph the tangent does not give the same value as V ÷ I at that point.",
+        "tests": [
+          {
+            "answer": "Resistance is V ÷ I at a point, using values read from the graph. The gradient of an I–V graph is I ÷ V, the reciprocal of resistance, and for a curved graph the tangent does not give the same value as V ÷ I at that point.",
+            "expect": 2
+          },
+          {
+            "answer": "R = V / I using a point on the graph. The gradient is I / V, which is 1/R, not R.",
+            "expect": 2
+          },
+          {
+            "answer": "Resistance = V / I.",
+            "expect": 1
+          },
+          {
+            "answer": "The gradient is something else.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-resistors-q23",
@@ -663,7 +1020,74 @@
         "thermometer",
         "measure V and I",
         "R = V ÷ I"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Place the thermistor in a water bath and heat it, measuring temperature with a thermometer",
+            "hint": "How could the temperature be changed and measured?",
+            "any": [
+              [
+                "water|bath|beaker",
+                "heat*|thermometer|temperature|warm*|kettle"
+              ],
+              [
+                "thermometer"
+              ]
+            ]
+          },
+          {
+            "text": "Measure V and I (or use an ohmmeter) at each temperature",
+            "hint": "What readings are taken at each temperature?",
+            "any": [
+              [
+                "ammeter|voltmeter|ohmmeter|multimeter"
+              ],
+              [
+                "measur*|record*|read*|take*",
+                "current|potential difference|pd|p.d|voltage|v and i|i and v"
+              ]
+            ]
+          },
+          {
+            "text": "Calculate R = V ÷ I and plot R against temperature",
+            "hint": "How are the results processed?",
+            "any": [
+              [
+                "r v i|resistance is v i|resistance is v divided by i|resistance is v over i|resistance is potential difference divided by current|resistance is voltage divided by current|resistance is pd divided by current|resistance equals v divided by i|resistance equals potential difference divided by current|resistance equals voltage divided by current|resistance v i|resistance v divided by i|resistance v over i|r v divided by i|r v over i|r v ÷ i|resistance potential difference current|resistance pd current|resistance voltage current|resistance potential difference divided by current|resistance pd divided by current|resistance voltage divided by current|potential difference divided by current|pd divided by current|voltage divided by current|v divided by i|v over i|v i r|v ir|divid the potential difference by the current|divids the potential difference by the current|divide the potential difference by the current|divides the potential difference by the current|divided the potential difference by the current|dividd the potential difference by the current|dividing the potential difference by the current|divider the potential difference by the current|dividest the potential difference by the current|dividion the potential difference by the current|dividions the potential difference by the current|divid the pd by the current|divids the pd by the current|divide the pd by the current|divides the pd by the current|divided the pd by the current|dividd the pd by the current|dividing the pd by the current|divider the pd by the current|dividest the pd by the current|dividion the pd by the current|dividions the pd by the current|divid the voltage by the current|divids the voltage by the current|divide the voltage by the current|divides the voltage by the current|divided the voltage by the current|dividd the voltage by the current|dividing the voltage by the current|divider the voltage by the current|dividest the voltage by the current|dividion the voltage by the current|dividions the voltage by the current|divid v by i|divids v by i|divide v by i|divides v by i|divided v by i|dividd v by i|dividing v by i|divider v by i|dividest v by i|dividion v by i|dividions v by i|divid the voltmeter reading by the ammeter reading|divids the voltmeter reading by the ammeter reading|divide the voltmeter reading by the ammeter reading|divides the voltmeter reading by the ammeter reading|divided the voltmeter reading by the ammeter reading|dividd the voltmeter reading by the ammeter reading|dividing the voltmeter reading by the ammeter reading|divider the voltmeter reading by the ammeter reading|dividest the voltmeter reading by the ammeter reading|dividion the voltmeter reading by the ammeter reading|dividions the voltmeter reading by the ammeter reading"
+              ],
+              [
+                "plot*|graph",
+                "resistance|temperature"
+              ]
+            ],
+            "reject": [
+              [
+                "r v x i|r i v|r i x v|r i divided by v|resistance current voltage|resistance current potential difference|resistance current pd|current divided by voltage|current divided by potential difference|current divided by pd|i divided by v|resistance v x i|resistance voltage x current|resistance voltage times current|resistance potential difference x current|resistance potential difference times current|resistance voltage multiplied by current"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Put the thermistor in a beaker of water and heat it, measuring the temperature with a thermometer. At each temperature measure the potential difference with a voltmeter and the current with an ammeter. Calculate R = V ÷ I and plot a graph of resistance against temperature.",
+        "tests": [
+          {
+            "answer": "Put the thermistor in a beaker of water and heat it, measuring the temperature with a thermometer. At each temperature measure the potential difference with a voltmeter and the current with an ammeter. Calculate R = V ÷ I and plot a graph of resistance against temperature.",
+            "expect": 3
+          },
+          {
+            "answer": "Put it in a water bath with a thermometer, measure the current and potential difference at different temperatures, and work out R = V / I.",
+            "expect": 3
+          },
+          {
+            "answer": "Heat it in a water bath and measure the temperature with a thermometer.",
+            "expect": 1
+          },
+          {
+            "answer": "Heat it up and see what happens.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-resistors-q24",
@@ -678,7 +1102,169 @@
         "Level 2 (3 to 4 marks): a workable method with some detail and a partial explanation of the shape.",
         "Level 1 (1 to 2 marks): basic points about measuring V and I, or a correct sketch with no explanation."
       ],
-      "explanation": "The best answers combine a clear method (variable resistor, meters, reversing connections) with an explanation linking temperature to resistance."
+      "explanation": "The best answers combine a clear method (variable resistor, meters, reversing connections) with an explanation linking temperature to resistance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Ammeter (with power supply and variable resistor) in series with the lamp",
+            "hint": "How is the current meter connected?",
+            "any": [
+              [
+                "ammeter",
+                "series"
+              ]
+            ],
+            "reject": [
+              [
+                "ammeter in parallel|ammeter is in parallel|ammeter connected in parallel|ammeter across|ammeter is connected across|ammeter should be in parallel|ammeter placed in parallel|ammeter is placed in parallel"
+              ]
+            ]
+          },
+          {
+            "text": "Voltmeter in parallel across the lamp",
+            "hint": "How is the voltage meter connected?",
+            "any": [
+              [
+                "voltmeter",
+                "parallel|across"
+              ]
+            ],
+            "reject": [
+              [
+                "voltmeter in series|voltmeter is in series|voltmeter connected in series|voltmeter should be in series|voltmeter placed in series|voltmeter is placed in series"
+              ]
+            ]
+          },
+          {
+            "text": "Adjust the variable resistor to change the potential difference",
+            "hint": "How is the potential difference changed?",
+            "any": [
+              [
+                "variable resistor|rheostat|variable power supply|potentiometer|variable supply",
+                "change*|vary|varies|varied|adjust*|alter*|control*"
+              ]
+            ]
+          },
+          {
+            "text": "Record V and I for a range of values (e.g. every 1 V up to 6 V); switch off between readings; repeat",
+            "hint": "What readings are taken, and how many?",
+            "any": [
+              [
+                "record*|measur*|read*|note*|take*",
+                "current|potential difference|pd|p.d|voltage|v and i|i and v|reading*"
+              ]
+            ]
+          },
+          {
+            "text": "Reverse the supply connections and repeat to get negative values",
+            "hint": "How do you get the other half of the graph?",
+            "any": [
+              [
+                "revers*|swap*|switch round|switchs round|switche round|switches round|switched round|switchd round|switching round|switcher round|switchest round|switchion round|switchions round|turn round|turns round|turne round|turnes round|turned round|turnd round|turning round|turner round|turnest round|turnion round|turnions round|other way round|opposite way"
+              ],
+              [
+                "negative"
+              ]
+            ]
+          },
+          {
+            "text": "Plot current against potential difference; curve through the origin, steep at first then less steep, symmetrical",
+            "hint": "Describe the shape of the graph.",
+            "any": [
+              [
+                "curve*|curved|s shape|s-shape|less steep|levels off|flatten*|gradient decreas*|symmetr*"
+              ]
+            ]
+          },
+          {
+            "text": "Current heats the filament, ions vibrate more",
+            "hint": "Why does the filament's behaviour change at higher currents?",
+            "any": [
+              [
+                "ion*|atom*",
+                "vibrat*"
+              ],
+              [
+                "filament|it|lamp|wire|current",
+                "hot*|heat*|temperature|warm*"
+              ]
+            ]
+          },
+          {
+            "text": "More collisions with electrons, so resistance increases",
+            "hint": "What happens to the resistance as a result?",
+            "any": [
+              [
+                "resistance",
+                "increas*|higher|goes up|go up|rise*|greater|bigger|larger"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              8
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Connect a power supply, a variable resistor and an ammeter in series with the lamp, and connect a voltmeter in parallel across the lamp. Adjust the variable resistor to change the potential difference, and record V and I for a range of values, for example every 1 V up to 6 V, switching off between readings. Then reverse the supply connections and repeat to get negative values. Plot current against potential difference. The graph is a curve through the origin that is steep at first and then less steep, and it is symmetrical. This is because the current heats the filament, so the ions vibrate more and the electrons collide with them more often, which means the resistance increases.",
+        "tests": [
+          {
+            "answer": "Connect a power supply, a variable resistor and an ammeter in series with the lamp, and connect a voltmeter in parallel across the lamp. Adjust the variable resistor to change the potential difference, and record V and I for a range of values, for example every 1 V up to 6 V, switching off between readings. Then reverse the supply connections and repeat to get negative values. Plot current against potential difference. The graph is a curve through the origin that is steep at first and then less steep, and it is symmetrical. This is because the current heats the filament, so the ions vibrate more and the electrons collide with them more often, which means the resistance increases.",
+            "expect": 6
+          },
+          {
+            "answer": "Put the ammeter in series and the voltmeter in parallel with the lamp. Use a variable resistor to change the potential difference, and record the current each time. Reverse the battery to get negative values. The graph is a curve because the filament heats up, so the ions vibrate more and the resistance increases.",
+            "expect": 6
+          },
+          {
+            "answer": "Ammeter in series and voltmeter in parallel. Record the current and potential difference. The graph is a curve.",
+            "expect": 3
+          },
+          {
+            "answer": "Measure V and I and draw a graph.",
+            "expect": 1
+          },
+          {
+            "answer": "Connect the lamp to the battery and see how bright it is.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-resistors-q25",
@@ -692,7 +1278,154 @@
         "Level 2 (3 to 4 marks): correct description of all three graphs with at least one explicit comparison.",
         "Level 1 (1 to 2 marks): correct description of one or two graphs."
       ],
-      "explanation": "A comparison should say how the graphs are alike and how they differ, linked to what happens to the resistance."
+      "explanation": "A comparison should say how the graphs are alike and how they differ, linked to what happens to the resistance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Resistor: straight line through the origin",
+            "hint": "Describe the resistor's graph.",
+            "any": [
+              [
+                "resistor",
+                "straight"
+              ],
+              [
+                "straight line"
+              ]
+            ]
+          },
+          {
+            "text": "Resistor: current directly proportional to pd; constant resistance (ohmic) at constant temperature",
+            "hint": "What does the straight line tell you?",
+            "any": [
+              [
+                "proportional"
+              ],
+              [
+                "resistance",
+                "constant|same|fixed|doesnt change|does not change"
+              ],
+              [
+                "ohmic"
+              ]
+            ],
+            "reject": [
+              [
+                "inversely proportional"
+              ]
+            ]
+          },
+          {
+            "text": "Lamp: curve through the origin, gradient decreases as V increases",
+            "hint": "Describe the lamp's graph.",
+            "any": [
+              [
+                "lamp|filament",
+                "curve*|curved|less steep|levels off|s shape|s-shape|flatten*"
+              ]
+            ]
+          },
+          {
+            "text": "Lamp: resistance increases as the filament heats",
+            "hint": "Why does the lamp's graph curve?",
+            "any": [
+              [
+                "resistance",
+                "increas*|higher|goes up|go up|rise*|greater|bigger|larger",
+                "hot*|heat*|temperature|warm*"
+              ]
+            ]
+          },
+          {
+            "text": "Diode: current only in the forward direction, zero current (very high resistance) in reverse",
+            "hint": "Describe the diode's behaviour in each direction.",
+            "any": [
+              [
+                "zero|no|0|very small|tiny|none",
+                "current",
+                "reverse|negative|backward*|other direction|opposite"
+              ],
+              [
+                "diode",
+                "one direction|one way|only|forward"
+              ]
+            ]
+          },
+          {
+            "text": "Diode: current rises steeply after about 0.6 V",
+            "hint": "When does a diode start to conduct?",
+            "any": [
+              [
+                "0.6"
+              ],
+              [
+                "steep*|sharp*|rapid*",
+                "current|rise*|increas*"
+              ]
+            ]
+          },
+          {
+            "text": "Comparison: all pass through the origin; resistor and lamp behave the same in both directions",
+            "hint": "Point out how the graphs are alike or different.",
+            "any": [
+              [
+                "all|both|three|unlike|whereas|similar*|but",
+                "origin|symmetr*|straight|curve*|direction*|both ways"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              3,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The fixed resistor gives a straight line through the origin, because the current is directly proportional to the potential difference, so its resistance is constant at constant temperature. The filament lamp gives a curve through the origin whose gradient decreases as V increases, because the resistance increases as the filament heats up. The diode only lets current flow in the forward direction; in reverse the current is zero, and in the forward direction the current rises steeply after about 0.6 V. All three graphs pass through the origin, and the resistor and lamp graphs are symmetrical in both directions, whereas the diode's is not.",
+        "tests": [
+          {
+            "answer": "The fixed resistor gives a straight line through the origin, because the current is directly proportional to the potential difference, so its resistance is constant at constant temperature. The filament lamp gives a curve through the origin whose gradient decreases as V increases, because the resistance increases as the filament heats up. The diode only lets current flow in the forward direction; in reverse the current is zero, and in the forward direction the current rises steeply after about 0.6 V. All three graphs pass through the origin, and the resistor and lamp graphs are symmetrical in both directions, whereas the diode's is not.",
+            "expect": 4
+          },
+          {
+            "answer": "The resistor is a straight line because current is proportional to potential difference. The lamp is a curve because its resistance increases as it heats up. The diode only lets current through one way and there is no current in reverse. All three go through the origin.",
+            "expect": 4
+          },
+          {
+            "answer": "The resistor is a straight line and the lamp is a curve.",
+            "expect": 2
+          },
+          {
+            "answer": "They are all different shapes.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-resistors-q26",

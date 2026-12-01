@@ -556,7 +556,71 @@
       "markScheme": [
         "1 mark each for any two: smoking; obesity / poor diet; UV exposure from the Sun or sunbeds; drinking alcohol"
       ],
-      "explanation": "These are examples of lifestyle risk factors identified by scientists."
+      "explanation": "These are examples of lifestyle risk factors identified by scientists.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Smoking",
+            "hint": "Think about a habit that damages the lungs.",
+            "any": [
+              [
+                "smok*|tobacco|cigarette*"
+              ]
+            ]
+          },
+          {
+            "text": "Obesity / poor diet",
+            "hint": "Think about body mass or what someone eats.",
+            "any": [
+              [
+                "obes*|overweight|poor diet|unhealthy diet|bad diet|high fat diet|fatty diet|being fat"
+              ]
+            ]
+          },
+          {
+            "text": "UV exposure from the Sun or sunbeds",
+            "hint": "Think about radiation that damages skin.",
+            "any": [
+              [
+                "uv|ultraviolet|sunbed*|sun bed*|sunbath*|sunburn*|sun exposure|exposure to the sun|too much sun|tanning"
+              ]
+            ]
+          },
+          {
+            "text": "Drinking alcohol",
+            "hint": "Think about something people drink.",
+            "any": [
+              [
+                "alcohol*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Smoking and drinking alcohol.",
+        "tests": [
+          {
+            "answer": "Smoking and drinking alcohol.",
+            "expect": 2
+          },
+          {
+            "answer": "Obesity, using sunbeds",
+            "expect": 2
+          },
+          {
+            "answer": "Smoking and genes",
+            "expect": 1
+          },
+          {
+            "answer": "Genes, age, smoking",
+            "expect": 0
+          },
+          {
+            "answer": "Being unhealthy",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-cancer-q17",
@@ -573,7 +637,46 @@
       "markScheme": [
         "1 mark: a mass of abnormal cells (formed by uncontrolled cell division)"
       ],
-      "explanation": "Tumours can be benign or malignant."
+      "explanation": "Tumours can be benign or malignant.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A mass of abnormal cells (formed by uncontrolled cell division)",
+            "hint": "Say what a tumour is made of and how it forms.",
+            "any": [
+              [
+                "mass|lump|group|growth|clump|collection|ball|cluster",
+                "cell*",
+                "abnormal*|uncontroll*|out of control|mutated|damaged|cancer*|rapid*"
+              ],
+              [
+                "cell*",
+                "divi*|grow*|multipl*",
+                "uncontroll*|out of control|uncontrollab*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A mass of abnormal cells formed by uncontrolled cell division.",
+        "tests": [
+          {
+            "answer": "A mass of abnormal cells formed by uncontrolled cell division.",
+            "expect": 1
+          },
+          {
+            "answer": "Cells that divide uncontrollably to form a lump.",
+            "expect": 1
+          },
+          {
+            "answer": "A lump.",
+            "expect": 0
+          },
+          {
+            "answer": "A type of disease.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-cancer-q18",
@@ -594,7 +697,78 @@
         "1 mark: benign tumours are contained in one area / within a membrane, malignant tumours invade neighbouring tissue",
         "1 mark: malignant cells spread in the blood to form secondary tumours, benign do not / malignant are cancers, benign are not"
       ],
-      "explanation": "Each difference should mention both types of tumour."
+      "explanation": "Each difference should mention both types of tumour.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Benign tumours are contained in one area / within a membrane, malignant tumours invade neighbouring tissue",
+            "hint": "Compare where each type of tumour stays or goes in nearby tissue.",
+            "any": [
+              [
+                "benign",
+                "contain*|one area|one place|membrane|capsule|localised|localized|surrounded|stay in one|stays in one|stayes in one|staye in one|stayed in one|stayd in one|staying in one|stayy in one|stayies in one"
+              ],
+              [
+                "malignant",
+                "invad*|invasion|neighbouring tissue|neighboring tissue|surrounding tissue"
+              ]
+            ],
+            "reject": [
+              [
+                "benign tumours invade|benign tumors invade|benign ones invade|benign tumours are not contained|benign tumours arent contained"
+              ],
+              [
+                "malignant tumours are contained|malignant tumors are contained|malignant tumours stay in one|malignant tumours do not spread|malignant tumours dont spread|malignant tumours are not cancer*|malignant ones are contained"
+              ]
+            ]
+          },
+          {
+            "text": "Malignant cells spread in the blood to form secondary tumours, benign do not / malignant are cancers, benign are not",
+            "hint": "Compare whether each type can spread around the body, or which is a cancer.",
+            "any": [
+              [
+                "malignant|cancer*",
+                "secondary|blood|bloodstream|spread*|other parts|other organs|around the body|metasta*"
+              ],
+              [
+                "malignant",
+                "cancer*"
+              ],
+              [
+                "benign",
+                "not cancer*|non-cancer*|noncancer*|non cancer*|arent cancer*|isnt cancer*"
+              ]
+            ],
+            "reject": [
+              [
+                "benign tumours spread|benign tumors spread|benign tumours can spread|benign tumors can spread|benign tumours invade|benign tumors invade|benign tumours are cancer*|benign tumors are cancer*|benign tumours form secondary|benign cells spread|benign ones spread|benign ones invade"
+              ],
+              [
+                "malignant tumours are contained|malignant tumors are contained|malignant tumours stay in one|malignant tumours do not spread|malignant tumours dont spread|malignant tumours are not cancer*|malignant ones are contained"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Benign tumours are contained in one area within a membrane, whereas malignant tumours invade neighbouring tissues. Malignant tumour cells spread in the blood to form secondary tumours, but benign tumours do not, and only malignant tumours are cancers.",
+        "tests": [
+          {
+            "answer": "Benign tumours are contained in one area within a membrane, whereas malignant tumours invade neighbouring tissues. Malignant tumour cells spread in the blood to form secondary tumours, but benign tumours do not, and only malignant tumours are cancers.",
+            "expect": 2
+          },
+          {
+            "answer": "Benign tumours are contained in a membrane but malignant tumours invade other tissues.",
+            "expect": 1
+          },
+          {
+            "answer": "Benign tumours spread in the blood to form secondary tumours, but malignant tumours invade tissue.",
+            "expect": 1
+          },
+          {
+            "answer": "Malignant tumours are bad and benign tumours are good.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-cancer-q19",
@@ -613,7 +787,56 @@
         "1 mark: the tumour can grow large",
         "1 mark: and press on surrounding brain tissue, affecting its function"
       ],
-      "explanation": "Although benign tumours do not invade, their size can damage nearby organs."
+      "explanation": "Although benign tumours do not invade, their size can damage nearby organs.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The tumour can grow large",
+            "hint": "Think about what happens to the tumour's size over time.",
+            "any": [
+              [
+                "grow*|get*|become*|increase*|expand*|gets",
+                "large*|big*|size"
+              ]
+            ]
+          },
+          {
+            "text": "And press on surrounding brain tissue, affecting its function",
+            "hint": "Say what a growing lump does to the tissue around it in a confined space.",
+            "any": [
+              [
+                "press*|pressure|squash*|compress*|push*|squeez*",
+                "brain|tissue*|nerve*|organ*|surround*|skull|neuron*"
+              ]
+            ],
+            "reject": [
+              [
+                "spread*|invad*|secondary|metasta*",
+                "body|blood|tissue|brain|other|organ*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The tumour can grow large in the limited space inside the skull, so it presses on the surrounding brain tissue and stops it working properly.",
+        "tests": [
+          {
+            "answer": "The tumour can grow large in the limited space inside the skull, so it presses on the surrounding brain tissue and stops it working properly.",
+            "expect": 2
+          },
+          {
+            "answer": "It can get bigger.",
+            "expect": 1
+          },
+          {
+            "answer": "It can spread to other parts of the brain and invade the tissue.",
+            "expect": 0
+          },
+          {
+            "answer": "Because it is still a cancer.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-cancer-q20",
@@ -633,7 +856,56 @@
         "1 mark: tobacco smoke / tar contains carcinogens",
         "1 mark: which damage DNA in lung cells, leading to uncontrolled cell division"
       ],
-      "explanation": "Carcinogens cause the changes in cells that lead to cancer."
+      "explanation": "Carcinogens cause the changes in cells that lead to cancer.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Tobacco smoke / tar contains carcinogens",
+            "hint": "Name the type of chemical in smoke that causes cancer.",
+            "any": [
+              [
+                "carcinogen*|cancer causing|cancer-causing"
+              ]
+            ]
+          },
+          {
+            "text": "Which damage DNA in lung cells, leading to uncontrolled cell division",
+            "hint": "Say what these chemicals do inside lung cells.",
+            "any": [
+              [
+                "dna|gene*|genetic material|chromosome*",
+                "damag*|mutat*|change*|alter*"
+              ],
+              [
+                "mutation*|mutate*"
+              ],
+              [
+                "uncontroll*|out of control|uncontrollab*|rapid*",
+                "divi*|grow*|growth|mitosis|multipl*|reproduc*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Tar in tobacco smoke contains carcinogens. These damage the DNA in lung cells, causing mutations that lead to uncontrolled cell division.",
+        "tests": [
+          {
+            "answer": "Tar in tobacco smoke contains carcinogens. These damage the DNA in lung cells, causing mutations that lead to uncontrolled cell division.",
+            "expect": 2
+          },
+          {
+            "answer": "Tar contains carcinogens.",
+            "expect": 1
+          },
+          {
+            "answer": "Smoking damages your lungs.",
+            "expect": 0
+          },
+          {
+            "answer": "Smoke contains nicotine which is addictive.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-cancer-q21",
@@ -654,7 +926,64 @@
         "1 mark: cells invade neighbouring tissue and enter blood vessels",
         "1 mark: they are carried in the blood to another organ where they form a secondary tumour"
       ],
-      "explanation": "This is the sequence from primary to secondary tumour."
+      "explanation": "This is the sequence from primary to secondary tumour.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Changes in cells cause uncontrolled growth and division, forming a malignant tumour",
+            "hint": "Describe how the first tumour forms.",
+            "any": [
+              [
+                "uncontroll*|out of control|uncontrollab*|rapid*",
+                "divi*|grow*|growth|mitosis|multipl*|reproduc*"
+              ]
+            ]
+          },
+          {
+            "text": "Cells invade neighbouring tissue and enter blood vessels",
+            "hint": "Say how cancer cells get out of the first organ.",
+            "any": [
+              [
+                "invad*|invasion|break away|breaks away|breakes away|breake away|breaked away|breakd away|breaking away|breaky away|breakies away|break off|breaks off|breakes off|breake off|breaked off|breakd off|breaking off|breaky off|breakies off|broke off|detach*|enter*|get into|gets into|pass into",
+                "tissue*|blood|bloodstream|capillar*|vessel*|lymph*"
+              ]
+            ]
+          },
+          {
+            "text": "They are carried in the blood to another organ where they form a secondary tumour",
+            "hint": "Say where the cells go and what they form there.",
+            "any": [
+              [
+                "secondary"
+              ],
+              [
+                "form*|grow*|divid*|start*|develop*|make*",
+                "tumour*|tumor*|cancer*",
+                "another|other|different|new|second|elsewhere"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Changes in the DNA of a cell cause uncontrolled growth and division, forming a malignant tumour. Cells from the tumour invade neighbouring tissue and enter blood vessels. They are carried in the blood to another organ, where they divide to form a secondary tumour.",
+        "tests": [
+          {
+            "answer": "Changes in the DNA of a cell cause uncontrolled growth and division, forming a malignant tumour. Cells from the tumour invade neighbouring tissue and enter blood vessels. They are carried in the blood to another organ, where they divide to form a secondary tumour.",
+            "expect": 3
+          },
+          {
+            "answer": "The cells divide uncontrollably and form a tumour. Some cells break off and enter the bloodstream.",
+            "expect": 2
+          },
+          {
+            "answer": "The cells divide uncontrollably. They spread to other organs.",
+            "expect": 1
+          },
+          {
+            "answer": "The cancer spreads.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-cancer-q22",
@@ -673,7 +1002,55 @@
         "1 mark: genetic and lifestyle factors interact / add together to increase risk",
         "1 mark: so avoiding lifestyle risk factors reduces their overall risk even though genes cannot be changed"
       ],
-      "explanation": "Cancers usually result from a combination of factors; lifestyle factors are the ones a person can control."
+      "explanation": "Cancers usually result from a combination of factors; lifestyle factors are the ones a person can control.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Genetic and lifestyle factors interact / add together to increase risk",
+            "hint": "Think about what happens to the risk when both kinds of factor are present.",
+            "any": [
+              [
+                "combin*|together|interact*|add up|adds up|addes up|adde up|added up|addd up|adding up|addy up|addies up|add to|adds to|on top|cumulative|even more|even higher|further|multipl*|even greater",
+                "risk*|chance*|likel*|probabilit*"
+              ]
+            ]
+          },
+          {
+            "text": "So avoiding lifestyle risk factors reduces their overall risk even though genes cannot be changed",
+            "hint": "Think about which factor the person can control and what that does to the risk.",
+            "any": [
+              [
+                "reduc*|lower*|decreas*|minimi*|keep down|keeps down|keepes down|keepe down|keeped down|keepd down|keeping down|keepy down|keepies down|less",
+                "risk*|chance*|likel*|probabilit*"
+              ],
+              [
+                "cannot|cant|not|unable|no control",
+                "change*|control*|alter*|do anything",
+                "gene*|genetic|allele*|inherit*|dna"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Genetic and lifestyle risk factors add together, so having both makes cancer even more likely. Their genes cannot be changed, so avoiding lifestyle risk factors such as smoking reduces their overall risk.",
+        "tests": [
+          {
+            "answer": "Genetic and lifestyle risk factors add together, so having both makes cancer even more likely. Their genes cannot be changed, so avoiding lifestyle risk factors such as smoking reduces their overall risk.",
+            "expect": 2
+          },
+          {
+            "answer": "Genetic and lifestyle risk factors combine to make cancer even more likely.",
+            "expect": 1
+          },
+          {
+            "answer": "So they reduce their risk of getting cancer.",
+            "expect": 1
+          },
+          {
+            "answer": "Because lifestyle factors are bad for them.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-cancer-q23",
@@ -689,7 +1066,39 @@
       "markScheme": [
         "1 mark: human papillomavirus / HPV"
       ],
-      "explanation": "HPV living in cervical cells can trigger cancer."
+      "explanation": "HPV living in cervical cells can trigger cancer.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Human papillomavirus / HPV",
+            "hint": "Name the specific virus.",
+            "any": [
+              [
+                "hpv|human papillomavirus|human papilloma virus|papillomavirus|papilloma virus|papiloma*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Human papillomavirus (HPV)",
+        "tests": [
+          {
+            "answer": "Human papillomavirus (HPV)",
+            "expect": 1
+          },
+          {
+            "answer": "HPV",
+            "expect": 1
+          },
+          {
+            "answer": "HIV",
+            "expect": 0
+          },
+          {
+            "answer": "A virus",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-cancer-q24",
@@ -742,7 +1151,158 @@
         "Level 1 (1 to 2 marks): simple statements about one or both types with little direct comparison.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Use comparative language: 'whereas', 'unlike', 'both'."
+      "explanation": "Use comparative language: 'whereas', 'unlike', 'both'.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Similarity: both are masses of abnormal cells caused by uncontrolled growth and division",
+            "hint": "Give something the two types have in common.",
+            "any": [
+              [
+                "both|either|each|all|same",
+                "abnormal|uncontroll*|out of control|mass|lump|cells|divi*"
+              ]
+            ]
+          },
+          {
+            "text": "Benign tumours are contained in one area, usually within a membrane",
+            "hint": "Say where a benign tumour stays.",
+            "any": [
+              [
+                "benign",
+                "contain*|one area|one place|membrane|capsule|localised|localized|surrounded|stay in one|stays in one|stayes in one|staye in one|stayed in one|stayd in one|staying in one|stayy in one|stayies in one"
+              ]
+            ],
+            "reject": [
+              [
+                "benign tumours spread|benign tumors spread|benign tumours can spread|benign tumors can spread|benign tumours invade|benign tumors invade|benign tumours are cancer*|benign tumors are cancer*|benign tumours form secondary|benign cells spread|benign ones spread|benign ones invade"
+              ]
+            ]
+          },
+          {
+            "text": "Benign tumours do not invade other parts of the body and are not cancers",
+            "hint": "Say what benign tumours do not do.",
+            "any": [
+              [
+                "benign",
+                "not|dont|doesnt|cannot|cant|arent|isnt|never",
+                "invad*|spread*|cancer*"
+              ],
+              [
+                "benign",
+                "non-cancer*|noncancer*|non cancer*"
+              ]
+            ],
+            "reject": [
+              [
+                "benign tumours spread|benign tumors spread|benign tumours can spread|benign tumors can spread|benign tumours invade|benign tumors invade|benign tumours are cancer*|benign tumors are cancer*|benign tumours form secondary|benign cells spread|benign ones spread|benign ones invade"
+              ]
+            ]
+          },
+          {
+            "text": "Malignant tumours are cancers",
+            "hint": "Say which type counts as cancer.",
+            "any": [
+              [
+                "malignant",
+                "cancer*"
+              ]
+            ],
+            "reject": [
+              [
+                "malignant tumours are contained|malignant tumors are contained|malignant tumours stay in one|malignant tumours do not spread|malignant tumours dont spread|malignant tumours are not cancer*|malignant ones are contained"
+              ]
+            ]
+          },
+          {
+            "text": "Malignant tumour cells invade neighbouring tissues",
+            "hint": "Say what malignant tumours do to nearby tissue.",
+            "any": [
+              [
+                "malignant|they|cells",
+                "invad*|invasion"
+              ]
+            ],
+            "reject": [
+              [
+                "malignant tumours are contained|malignant tumors are contained|malignant tumours stay in one|malignant tumours do not spread|malignant tumours dont spread|malignant tumours are not cancer*|malignant ones are contained"
+              ]
+            ]
+          },
+          {
+            "text": "Malignant cells spread in the blood to form secondary tumours",
+            "hint": "Say how malignant tumours reach other organs and what forms there.",
+            "any": [
+              [
+                "secondary"
+              ],
+              [
+                "spread*|carr*|travel*",
+                "blood|bloodstream"
+              ]
+            ],
+            "reject": [
+              [
+                "benign tumours spread|benign tumors spread|benign tumours can spread|benign tumors can spread|benign tumours invade|benign tumors invade|benign tumours are cancer*|benign tumors are cancer*|benign tumours form secondary|benign cells spread|benign ones spread|benign ones invade"
+              ]
+            ]
+          },
+          {
+            "text": "Malignant tumours are usually more dangerous, though benign tumours can harm by pressing on organs",
+            "hint": "Compare how harmful each type can be.",
+            "any": [
+              [
+                "press*|pressure|squash*|compress*"
+              ],
+              [
+                "malignant",
+                "more dangerous|dangerous|harmful|life threatening|life-threatening|fatal|deadly"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Both benign and malignant tumours are masses of abnormal cells caused by uncontrolled cell division. Benign tumours are contained in one area within a membrane, so they do not invade other tissues and are not cancers. Unlike benign tumours, malignant tumours are cancers. Malignant cells invade neighbouring tissues and spread in the blood to form secondary tumours, so malignant tumours are usually more dangerous, although a benign tumour can still press on organs.",
+        "tests": [
+          {
+            "answer": "Both benign and malignant tumours are masses of abnormal cells caused by uncontrolled cell division. Benign tumours are contained in one area within a membrane, so they do not invade other tissues and are not cancers. Unlike benign tumours, malignant tumours are cancers. Malignant cells invade neighbouring tissues and spread in the blood to form secondary tumours, so malignant tumours are usually more dangerous, although a benign tumour can still press on organs.",
+            "expect": 4
+          },
+          {
+            "answer": "Benign tumours are contained in a membrane. Malignant tumours are cancer and they invade tissue.",
+            "expect": 3
+          },
+          {
+            "answer": "Malignant tumours are cancerous.",
+            "expect": 1
+          },
+          {
+            "answer": "Benign tumours are good and malignant tumours are bad.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-cancer-q27",
@@ -758,7 +1318,194 @@
         "Level 1 (1 to 2 marks): basic statements such as 'cells grow out of control' or 'smoking causes cancer'.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Link each risk factor to how it causes changes in cells, and distinguish between factors that can and cannot be changed."
+      "explanation": "Link each risk factor to how it causes changes in cells, and distinguish between factors that can and cannot be changed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Changes (mutations) in a cell's DNA cause loss of control of cell division",
+            "hint": "Say what changes inside a cell to start cancer.",
+            "any": [
+              [
+                "mutation*|mutat*|change*|damag*|alter*",
+                "dna|gene*|genetic material|chromosome*"
+              ],
+              [
+                "mutation*"
+              ]
+            ]
+          },
+          {
+            "text": "Uncontrolled growth and division forms a tumour",
+            "hint": "Describe how a tumour forms.",
+            "any": [
+              [
+                "uncontroll*|out of control|uncontrollab*|rapid*",
+                "divi*|grow*|growth|mitosis|multipl*|reproduc*"
+              ]
+            ]
+          },
+          {
+            "text": "Benign tumours are contained and do not invade",
+            "hint": "Describe benign tumours.",
+            "any": [
+              [
+                "benign",
+                "contain*|membrane|one area|one place|localised|localized"
+              ],
+              [
+                "benign",
+                "not|dont|doesnt|cannot|cant",
+                "invad*|spread*"
+              ]
+            ],
+            "reject": [
+              [
+                "benign tumours spread|benign tumors spread|benign tumours can spread|benign tumors can spread|benign tumours invade|benign tumors invade|benign tumours are cancer*|benign tumors are cancer*|benign tumours form secondary|benign cells spread|benign ones spread|benign ones invade"
+              ]
+            ]
+          },
+          {
+            "text": "Malignant tumours invade neighbouring tissue and spread in the blood to form secondary tumours",
+            "hint": "Describe how cancer spreads.",
+            "any": [
+              [
+                "secondary"
+              ],
+              [
+                "malignant",
+                "invad*|spread*"
+              ],
+              [
+                "spread*|carr*|travel*",
+                "blood|bloodstream"
+              ]
+            ],
+            "reject": [
+              [
+                "benign tumours spread|benign tumors spread|benign tumours can spread|benign tumors can spread|benign tumours invade|benign tumors invade|benign tumours are cancer*|benign tumors are cancer*|benign tumours form secondary|benign cells spread|benign ones spread|benign ones invade"
+              ]
+            ]
+          },
+          {
+            "text": "Lifestyle risk factors: smoking, obesity, UV exposure, alcohol, HPV infection, ionising radiation",
+            "hint": "Name some risk factors a person can control.",
+            "any": [
+              [
+                "smok*|tobacco|cigarette*|uv|ultraviolet|sunbed*|obes*|overweight|alcohol|ionising radiation|ionizing radiation|tar|hpv|papilloma*"
+              ]
+            ]
+          },
+          {
+            "text": "Detail linking a lifestyle factor to a cancer: carcinogens in tar (lung cancer), UV (skin cancer), HPV (cervical cancer)",
+            "hint": "Link a named risk factor to how or where it causes cancer.",
+            "any": [
+              [
+                "carcinogen*|cancer causing|cancer-causing"
+              ],
+              [
+                "smok*|tar|tobacco",
+                "lung"
+              ],
+              [
+                "uv|ultraviolet|sunbed*|sun",
+                "skin"
+              ],
+              [
+                "hpv|papilloma*",
+                "cervi*"
+              ]
+            ]
+          },
+          {
+            "text": "Genetic risk factors: inherited alleles such as BRCA increase risk of breast cancer",
+            "hint": "Describe a risk factor a person is born with.",
+            "any": [
+              [
+                "inherit*|allele*|brca|genetic risk|genetic factor*|family history|run in famil*|runs in famil*|runes in famil*|rune in famil*|runed in famil*|rund in famil*|runing in famil*|runy in famil*|runies in famil*|faulty gene*|passed on|from parents|from their parents"
+              ]
+            ]
+          },
+          {
+            "text": "Factors interact; a risk factor increases probability but does not guarantee cancer; lifestyle factors can be changed but genetic ones cannot, so screening is offered",
+            "hint": "Discuss how the risk factors work together, and which ones can be changed.",
+            "any": [
+              [
+                "interact*|combin*|together|add up|adds up|addes up|adde up|added up|addd up|adding up|addy up|addies up|on top",
+                "risk*|factor*"
+              ],
+              [
+                "cannot|cant|not|unable",
+                "change*|control*|alter*",
+                "gene*|genetic|allele*|inherit*"
+              ],
+              [
+                "not|doesnt|dont",
+                "guarantee*|definitely|certain*|always|mean"
+              ],
+              [
+                "screen*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              5,
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Cancer starts when changes (mutations) in a cell's DNA mean the cell loses control of division. The cell divides uncontrollably and forms a tumour. Benign tumours are contained in one area and do not invade. Malignant tumours invade neighbouring tissue, and cells spread in the blood to form secondary tumours in other organs. Lifestyle risk factors include smoking, obesity, UV exposure and alcohol. For example, tar in tobacco smoke contains carcinogens that cause lung cancer, and UV from sunbeds causes skin cancer. Genetic risk factors include inherited alleles such as faulty BRCA alleles, which increase the risk of breast cancer. The factors interact, so a person with a genetic risk who also smokes has an even higher risk. A risk factor increases the chance of cancer but does not guarantee it. Genes cannot be changed, so these people are offered screening, but lifestyle factors can be avoided.",
+        "tests": [
+          {
+            "answer": "Cancer starts when changes (mutations) in a cell's DNA mean the cell loses control of division. The cell divides uncontrollably and forms a tumour. Benign tumours are contained in one area and do not invade. Malignant tumours invade neighbouring tissue, and cells spread in the blood to form secondary tumours in other organs. Lifestyle risk factors include smoking, obesity, UV exposure and alcohol. For example, tar in tobacco smoke contains carcinogens that cause lung cancer, and UV from sunbeds causes skin cancer. Genetic risk factors include inherited alleles such as faulty BRCA alleles, which increase the risk of breast cancer. The factors interact, so a person with a genetic risk who also smokes has an even higher risk. A risk factor increases the chance of cancer but does not guarantee it. Genes cannot be changed, so these people are offered screening, but lifestyle factors can be avoided.",
+            "expect": 6
+          },
+          {
+            "answer": "Mutations in DNA cause cells to divide uncontrollably and form a tumour. Malignant tumours spread in the blood and form secondary tumours. Smoking increases the risk because tar contains carcinogens.",
+            "expect": 4
+          },
+          {
+            "answer": "Cells grow out of control. Smoking causes cancer.",
+            "expect": 2
+          },
+          {
+            "answer": "Cancer is a disease that is bad for you.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

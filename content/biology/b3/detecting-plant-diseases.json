@@ -536,7 +536,94 @@
       "markScheme": [
         "1 mark each for any three from: stunted growth; spots on leaves; areas of decay/rot; growths; malformed stems or leaves; discolouration; presence of pests"
       ],
-      "explanation": "These are the seven signs listed in the specification."
+      "explanation": "These are the seven signs listed in the specification.",
+      "rubric": {
+        "firstN": 3,
+        "points": [
+          {
+            "text": "Stunted growth",
+            "hint": "Think about the size of the plant.",
+            "any": [
+              [
+                "stunted|stunt*|poor growth|slow growth|grows slowly|small*|short*|less growth"
+              ]
+            ]
+          },
+          {
+            "text": "Spots on leaves",
+            "hint": "Think about marks on the leaves.",
+            "any": [
+              [
+                "spot*|patch*|lesion*|mark*"
+              ]
+            ]
+          },
+          {
+            "text": "Areas of decay / rot",
+            "hint": "Think about parts of the plant breaking down.",
+            "any": [
+              [
+                "decay*|rot|rots|rotting|rotten|dying|dead|wilt*|mould*|mold*"
+              ]
+            ]
+          },
+          {
+            "text": "Growths",
+            "hint": "Think about lumps on the plant.",
+            "any": [
+              [
+                "growths|lump*|gall*|tumour*|tumor*|swelling*"
+              ]
+            ]
+          },
+          {
+            "text": "Malformed stems or leaves",
+            "hint": "Think about the shape of stems or leaves.",
+            "any": [
+              [
+                "malform*|deform*|misshapen|curl*|twisted|abnormal|distort*"
+              ]
+            ]
+          },
+          {
+            "text": "Discolouration",
+            "hint": "Think about the colour of the leaves.",
+            "any": [
+              [
+                "discolo*|yellow*|brown*|colour change*|color change*|chlorosis|pale|mosaic|change* colour|change* color"
+              ]
+            ]
+          },
+          {
+            "text": "Presence of pests",
+            "hint": "Think about animals on the plant.",
+            "any": [
+              [
+                "pest*|aphid*|insect*|bug*|caterpillar*|slug*|snail*|mite*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Stunted growth, spots on leaves, discolouration.",
+        "tests": [
+          {
+            "answer": "Stunted growth, spots on leaves, discolouration.",
+            "expect": 3
+          },
+          {
+            "answer": "Areas of rot; growths; aphids on the leaves",
+            "expect": 3
+          },
+          {
+            "answer": "It needs watering, spots on the leaves, yellow leaves",
+            "expect": 2
+          },
+          {
+            "answer": "It looks ill, it is sad, it is unhealthy",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-detecting-plant-diseases-q16",
@@ -555,7 +642,58 @@
       "markScheme": [
         "1 mark each for any two from: refer to a gardening manual or website; take the plant to a laboratory to identify the pathogen; use a testing kit containing monoclonal antibodies"
       ],
-      "explanation": "Detection (noticing signs) comes first; identification finds the actual cause."
+      "explanation": "Detection (noticing signs) comes first; identification finds the actual cause.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Refer to a gardening manual or website",
+            "hint": "Think about where the gardener could look up the signs.",
+            "any": [
+              [
+                "manual*|website*|internet|online|book*|guide*|app|google"
+              ]
+            ]
+          },
+          {
+            "text": "Take the plant to a laboratory to identify the pathogen",
+            "hint": "Think about sending the plant to experts.",
+            "any": [
+              [
+                "lab*|laboratory|laboratories|scientist*|expert*"
+              ]
+            ]
+          },
+          {
+            "text": "Use a testing kit containing monoclonal antibodies",
+            "hint": "Think about a kit that detects the pathogen.",
+            "any": [
+              [
+                "kit*|monoclonal|antibod*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Look the signs up in a gardening manual or website, or take the plant to a laboratory.",
+        "tests": [
+          {
+            "answer": "Look the signs up in a gardening manual or website, or take the plant to a laboratory.",
+            "expect": 2
+          },
+          {
+            "answer": "Use a monoclonal antibody testing kit; send it to a lab",
+            "expect": 2
+          },
+          {
+            "answer": "Ask a friend, use a testing kit",
+            "expect": 1
+          },
+          {
+            "answer": "Look at it closely, water it",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-detecting-plant-diseases-q17",
@@ -571,7 +709,40 @@
       "markScheme": [
         "1 mark: fungus"
       ],
-      "explanation": "Black spot is a fungal disease."
+      "explanation": "Black spot is a fungal disease.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Fungus",
+            "hint": "Name the type of pathogen.",
+            "any": [
+              [
+                "fung*"
+              ]
+            ],
+            "reject": [
+              [
+                "virus*|viral|bacteri*|protist*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A fungus.",
+        "tests": [
+          {
+            "answer": "A fungus.",
+            "expect": 1
+          },
+          {
+            "answer": "Fungal",
+            "expect": 1
+          },
+          {
+            "answer": "A virus.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-detecting-plant-diseases-q18",
@@ -590,7 +761,60 @@
         "1 mark: nitrate ions are needed for protein synthesis",
         "1 mark: proteins are needed for growth (making new cells), so less growth"
       ],
-      "explanation": "Without nitrate, the plant cannot make enough protein to build new cells, so it grows less."
+      "explanation": "Without nitrate, the plant cannot make enough protein to build new cells, so it grows less.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Nitrate ions are needed for protein synthesis",
+            "hint": "Which type of molecule does the plant make using nitrate?",
+            "any": [
+              [
+                "protein*|amino acid*"
+              ]
+            ],
+            "reject": [
+              [
+                "nitrate*",
+                "chlorophyll"
+              ]
+            ]
+          },
+          {
+            "text": "Proteins are needed for growth (making new cells), so less growth",
+            "hint": "Link the molecule to how the plant grows.",
+            "any": [
+              [
+                "protein*|amino acid*",
+                "grow*|growth|new cells|cells|tissue*"
+              ],
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|no",
+                "protein*",
+                "grow*|growth|stunt*|cells"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Nitrate ions are needed for protein synthesis. Proteins are needed to make new cells for growth, so the plant grows less.",
+        "tests": [
+          {
+            "answer": "Nitrate ions are needed for protein synthesis. Proteins are needed to make new cells for growth, so the plant grows less.",
+            "expect": 2
+          },
+          {
+            "answer": "Nitrates are used to make proteins.",
+            "expect": 1
+          },
+          {
+            "answer": "It does not have enough nutrients to grow.",
+            "expect": 0
+          },
+          {
+            "answer": "Nitrate is needed to make chlorophyll, so it cannot make proteins for growth.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b3-detecting-plant-diseases-q19",
@@ -610,7 +834,69 @@
         "1 mark: less chlorophyll so leaves are yellow (chlorosis)",
         "1 mark: less light absorbed so less photosynthesis/glucose, so less growth"
       ],
-      "explanation": "The chain of reasoning is magnesium → chlorophyll → photosynthesis → glucose → growth."
+      "explanation": "The chain of reasoning is magnesium → chlorophyll → photosynthesis → glucose → growth.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Magnesium is needed to make chlorophyll",
+            "hint": "Which molecule does the plant make using magnesium?",
+            "any": [
+              [
+                "chlorophyll"
+              ]
+            ],
+            "reject": [
+              [
+                "magnesium",
+                "protein*"
+              ]
+            ]
+          },
+          {
+            "text": "Less chlorophyll, so leaves are yellow (chlorosis)",
+            "hint": "Link the missing molecule to the colour of the leaves.",
+            "any": [
+              [
+                "chlorosis"
+              ],
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|no|without",
+                "chlorophyll",
+                "yellow*|pale|colour|color"
+              ]
+            ]
+          },
+          {
+            "text": "Less light absorbed, so less photosynthesis / glucose, so less growth",
+            "hint": "Link the missing molecule to a process that provides food for growth.",
+            "any": [
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|no|slow*",
+                "photosynthes*|glucose|light|sugar*|food"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Magnesium is needed to make chlorophyll. Without enough chlorophyll the leaves are yellow, which is called chlorosis. Less light is absorbed, so there is less photosynthesis and less glucose, so the plant grows poorly.",
+        "tests": [
+          {
+            "answer": "Magnesium is needed to make chlorophyll. Without enough chlorophyll the leaves are yellow, which is called chlorosis. Less light is absorbed, so there is less photosynthesis and less glucose, so the plant grows poorly.",
+            "expect": 3
+          },
+          {
+            "answer": "Magnesium makes chlorophyll, so there is less photosynthesis.",
+            "expect": 2
+          },
+          {
+            "answer": "Magnesium is used for chlorophyll.",
+            "expect": 1
+          },
+          {
+            "answer": "The plant is not healthy and lacks nutrients.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-detecting-plant-diseases-q20",
@@ -630,7 +916,53 @@
         "1 mark: causes a mosaic pattern of discolouration on leaves, where parts lack chlorophyll",
         "1 mark: so less photosynthesis, reducing growth"
       ],
-      "explanation": "Discoloured areas have less chlorophyll, so the plant makes less glucose."
+      "explanation": "Discoloured areas have less chlorophyll, so the plant makes less glucose.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Causes a mosaic pattern of discolouration on leaves, where parts lack chlorophyll",
+            "hint": "Describe what the leaves look like.",
+            "any": [
+              [
+                "mosaic|discolo*|patch*|mottl*|yellow*|pale"
+              ],
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|no|without",
+                "chlorophyll"
+              ]
+            ]
+          },
+          {
+            "text": "So less photosynthesis, reducing growth",
+            "hint": "Link the leaf damage to a process the plant needs for growth.",
+            "any": [
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|no|slow*",
+                "photosynthes*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It causes a mosaic pattern of discolouration on the leaves, where parts of the leaf lack chlorophyll. So the plant carries out less photosynthesis, which reduces its growth.",
+        "tests": [
+          {
+            "answer": "It causes a mosaic pattern of discolouration on the leaves, where parts of the leaf lack chlorophyll. So the plant carries out less photosynthesis, which reduces its growth.",
+            "expect": 2
+          },
+          {
+            "answer": "The leaves get a mosaic pattern.",
+            "expect": 1
+          },
+          {
+            "answer": "It reduces photosynthesis.",
+            "expect": 1
+          },
+          {
+            "answer": "It kills the plant's roots.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-detecting-plant-diseases-q21",
@@ -649,7 +981,59 @@
         "1 mark: different causes can produce similar signs (e.g. yellow leaves from TMV, black spot or magnesium deficiency)",
         "1 mark: different causes need different treatments / so the correct treatment or control can be used"
       ],
-      "explanation": "A fungicide would not help a magnesium deficiency, and fertiliser would not cure a virus."
+      "explanation": "A fungicide would not help a magnesium deficiency, and fertiliser would not cure a virus.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Different causes can produce similar signs (e.g. yellow leaves from TMV, black spot or magnesium deficiency)",
+            "hint": "Think about whether one sign always means one cause.",
+            "any": [
+              [
+                "similar|same|alike|identical|look* like|several|many|different|more than one",
+                "sign*|symptom*|cause*|effect*|appearance"
+              ],
+              [
+                "could|might|may|can",
+                "caused by",
+                "different|many|several|more than one|lots of|other"
+              ]
+            ]
+          },
+          {
+            "text": "Different causes need different treatments / so the correct treatment or control can be used",
+            "hint": "Think about what the gardener or farmer does next.",
+            "any": [
+              [
+                "different|correct|right|specific|appropriate|best|effective|suitable",
+                "treatment*|treat*|control*|fungicide*|pesticide*|cure*|remedy|action"
+              ],
+              [
+                "treat*|control*|stop*|prevent*",
+                "spread*|correctly|properly|effective*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Different causes can produce similar signs, for example yellow leaves can be caused by TMV or by magnesium deficiency. Different causes need different treatments, so identifying the cause means the correct treatment can be used.",
+        "tests": [
+          {
+            "answer": "Different causes can produce similar signs, for example yellow leaves can be caused by TMV or by magnesium deficiency. Different causes need different treatments, so identifying the cause means the correct treatment can be used.",
+            "expect": 2
+          },
+          {
+            "answer": "So that they can use the right treatment.",
+            "expect": 1
+          },
+          {
+            "answer": "Many diseases have similar symptoms.",
+            "expect": 1
+          },
+          {
+            "answer": "So you know the plant is ill.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-detecting-plant-diseases-q22",
@@ -669,7 +1053,50 @@
         "1 mark: removes sugars/dissolved food from the phloem, so less is available for growth",
         "1 mark: can carry/transmit viruses (pathogens) into the plant"
       ],
-      "explanation": "Aphids are both a direct problem (removing sap) and a vector for viral diseases."
+      "explanation": "Aphids are both a direct problem (removing sap) and a vector for viral diseases.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Removes sugars / dissolved food from the phloem, so less is available for growth",
+            "hint": "Think about what the aphids take from the plant.",
+            "any": [
+              [
+                "remov*|take*|took|steal*|suck*|drink*|feed*|eat*|lose*|loss|less|drain*",
+                "sugar*|sucrose|food|nutrient*|sap|glucose|energy"
+              ]
+            ]
+          },
+          {
+            "text": "Can carry / transmit viruses (pathogens) into the plant",
+            "hint": "Think about aphids acting as vectors.",
+            "any": [
+              [
+                "carry*|carri*|transmit*|spread*|pass*|vector*|introduc*|infect*|bring*",
+                "virus*|viral|pathogen*|disease*|infection*|microorganism*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The aphids remove sugars from the phloem, so less food is available for growth. They can also carry viruses and transmit them into the plant.",
+        "tests": [
+          {
+            "answer": "The aphids remove sugars from the phloem, so less food is available for growth. They can also carry viruses and transmit them into the plant.",
+            "expect": 2
+          },
+          {
+            "answer": "They spread viruses.",
+            "expect": 1
+          },
+          {
+            "answer": "They take sugar out of the plant.",
+            "expect": 1
+          },
+          {
+            "answer": "They eat the roots and block the xylem.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-detecting-plant-diseases-q23",
@@ -691,7 +1118,62 @@
         "1 mark: send samples to a laboratory or use a monoclonal antibody kit to test for pathogens",
         "1 mark: look for other signs such as spots, rot, growths or pests that indicate a pathogen"
       ],
-      "explanation": "Stunted growth has several possible causes, so the farmer needs tests that separate them."
+      "explanation": "Stunted growth has several possible causes, so the farmer needs tests that separate them.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Test the soil for nitrate levels / add nitrate fertiliser to some plants and see if they recover",
+            "hint": "How could she check whether nitrate is the problem?",
+            "any": [
+              [
+                "test*|measur*|check*|analys*|analyz*",
+                "soil|nitrate*"
+              ],
+              [
+                "add*|give|giv*|use|apply|put",
+                "fertilis*|fertiliz*|nitrate*|manure"
+              ]
+            ]
+          },
+          {
+            "text": "Send samples to a laboratory or use a monoclonal antibody kit to test for pathogens",
+            "hint": "How could she check for a pathogen?",
+            "any": [
+              [
+                "lab*|laboratory|monoclonal|antibod*|kit*"
+              ]
+            ]
+          },
+          {
+            "text": "Look for other signs such as spots, rot, growths or pests that indicate a pathogen",
+            "hint": "What else could she look at on the plants?",
+            "any": [
+              [
+                "spot*|rot|rots|rotting|decay*|growths|pest*|aphid*|insect*|discolo*|mosaic|lesion*|other sign*|other symptom*|mould*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "She could test the soil for nitrate levels, or add nitrate fertiliser to some plants and see if they recover. She could send samples to a laboratory or use a monoclonal antibody kit to test for pathogens. She could also look for other signs, such as spots, rot or pests, which would suggest a pathogen.",
+        "tests": [
+          {
+            "answer": "She could test the soil for nitrate levels, or add nitrate fertiliser to some plants and see if they recover. She could send samples to a laboratory or use a monoclonal antibody kit to test for pathogens. She could also look for other signs, such as spots, rot or pests, which would suggest a pathogen.",
+            "expect": 3
+          },
+          {
+            "answer": "Add fertiliser and see if they grow. Send a plant to a lab.",
+            "expect": 2
+          },
+          {
+            "answer": "Look for spots on the leaves.",
+            "expect": 1
+          },
+          {
+            "answer": "Water the plants more and wait.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-detecting-plant-diseases-q24",
@@ -712,7 +1194,52 @@
         "1 mark: advantage: quicker / cheaper / easy for anyone to use",
         "1 mark: disadvantage: less reliable, because many diseases have similar signs, so it may be misidentified"
       ],
-      "explanation": "A laboratory identifies the actual pathogen, which is more reliable but slower and costs more."
+      "explanation": "A laboratory identifies the actual pathogen, which is more reliable but slower and costs more.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Advantage: quicker / cheaper / easy for anyone to use",
+            "hint": "Think about time, cost or ease.",
+            "any": [
+              [
+                "quick*|fast*|cheap*|free|less expensive|easy|easier|convenient|instant*|immediate*|no cost|costs less|any time|accessible"
+              ]
+            ]
+          },
+          {
+            "text": "Disadvantage: less reliable, because many diseases have similar signs, so it may be misidentified",
+            "hint": "Think about how accurate the identification is.",
+            "any": [
+              [
+                "less|not as|not",
+                "reliable|accurate|precise|certain|trustworthy"
+              ],
+              [
+                "unreliable|inaccurate|misidentif*|wrong|incorrect|mistake*|similar"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Advantage: it is quicker and cheaper. Disadvantage: it is less reliable, because many diseases have similar signs, so the disease may be misidentified.",
+        "tests": [
+          {
+            "answer": "Advantage: it is quicker and cheaper. Disadvantage: it is less reliable, because many diseases have similar signs, so the disease may be misidentified.",
+            "expect": 2
+          },
+          {
+            "answer": "It is free.",
+            "expect": 1
+          },
+          {
+            "answer": "You might get the wrong disease.",
+            "expect": 1
+          },
+          {
+            "answer": "It is good but bad.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-detecting-plant-diseases-q25",
@@ -727,7 +1254,122 @@
         "Level 1 (1 to 2 marks): some signs or methods listed, with only detection or only identification covered.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The question has two parts: detecting (signs) and identifying (methods). Cover both."
+      "explanation": "The question has two parts: detecting (signs) and identifying (methods). Cover both.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Sign: stunted growth",
+            "hint": "Give signs of disease.",
+            "any": [
+              [
+                "stunted|stunt*|poor growth|slow growth|grows slowly|small*|short*|less growth"
+              ]
+            ]
+          },
+          {
+            "text": "Sign: spots on leaves",
+            "hint": "Give signs of disease.",
+            "any": [
+              [
+                "spot*|patch*|lesion*|mark*"
+              ]
+            ]
+          },
+          {
+            "text": "Sign: areas of decay / rot, growths or malformed stems / leaves",
+            "hint": "Give signs of disease.",
+            "any": [
+              [
+                "decay*|rot|rots|rotting|rotten|dying|dead|wilt*|mould*|mold*"
+              ],
+              [
+                "growths|lump*|gall*|tumour*|tumor*|swelling*"
+              ],
+              [
+                "malform*|deform*|misshapen|curl*|twisted|abnormal|distort*"
+              ]
+            ]
+          },
+          {
+            "text": "Sign: discolouration or presence of pests",
+            "hint": "Give signs of disease.",
+            "any": [
+              [
+                "discolo*|yellow*|brown*|colour change*|color change*|chlorosis|pale|mosaic|change* colour|change* color"
+              ],
+              [
+                "pest*|aphid*|insect*|bug*|caterpillar*|slug*|snail*|mite*"
+              ]
+            ]
+          },
+          {
+            "text": "Identify using a gardening manual or website",
+            "hint": "Give methods of identifying the disease.",
+            "any": [
+              [
+                "manual*|website*|internet|online|book*|guide*|app|google"
+              ]
+            ]
+          },
+          {
+            "text": "Identify by taking infected plants to a laboratory to identify the pathogen",
+            "hint": "Give methods of identifying the disease.",
+            "any": [
+              [
+                "lab*|laboratory|laboratories|scientist*|expert*"
+              ]
+            ]
+          },
+          {
+            "text": "Identify using testing kits containing monoclonal antibodies",
+            "hint": "Give methods of identifying the disease.",
+            "any": [
+              [
+                "kit*|monoclonal|antibod*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Diseases are detected by looking for signs such as stunted growth, spots on the leaves, areas of rot, and discolouration or pests. The disease is then identified because the signs can be looked up in a gardening manual or website. Infected plants can be taken to a laboratory to identify the pathogen, or a testing kit containing monoclonal antibodies can be used.",
+        "tests": [
+          {
+            "answer": "Diseases are detected by looking for signs such as stunted growth, spots on the leaves, areas of rot, and discolouration or pests. The disease is then identified because the signs can be looked up in a gardening manual or website. Infected plants can be taken to a laboratory to identify the pathogen, or a testing kit containing monoclonal antibodies can be used.",
+            "expect": 4
+          },
+          {
+            "answer": "Look for spots and stunted growth. Then check a website.",
+            "expect": 2
+          },
+          {
+            "answer": "Look for yellow leaves and spots, then send it to a lab so the pathogen can be identified, or use a kit.",
+            "expect": 3
+          },
+          {
+            "answer": "The plant looks unhealthy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-detecting-plant-diseases-q26",
@@ -767,7 +1409,152 @@
         "Level 1 (1 to 2 marks): simple description of the results with little or no explanation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Top answers name chlorosis and stunted growth and explain each through the role of the ion."
+      "explanation": "Top answers name chlorosis and stunted growth and explain each through the role of the ion.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A is the control, with healthy growth",
+            "hint": "Describe group A.",
+            "any": [
+              [
+                "group a|a is|a was|a grew|a has|a had|a shows|a showed|in a|seedlings a|plants a",
+                "control|healthy|normal|tall*|green|best|all"
+              ]
+            ]
+          },
+          {
+            "text": "B (no nitrate) shows stunted growth",
+            "hint": "Describe group B.",
+            "any": [
+              [
+                "b|nitrate*",
+                "stunt*|short*|small*|least|poor*|less growth|grew less|grow less"
+              ]
+            ]
+          },
+          {
+            "text": "Nitrate ions are needed for protein synthesis",
+            "hint": "What does the plant make from nitrate?",
+            "any": [
+              [
+                "protein*|amino acid*"
+              ]
+            ]
+          },
+          {
+            "text": "Proteins are needed for growth / new cells, so without nitrate growth is stunted",
+            "hint": "Link protein to growth.",
+            "any": [
+              [
+                "protein*|amino acid*",
+                "grow*|growth|new cells|cells|stunt*"
+              ]
+            ]
+          },
+          {
+            "text": "C (no magnesium) shows chlorosis (yellow leaves)",
+            "hint": "Describe group C.",
+            "any": [
+              [
+                "c|magnesium",
+                "yellow*|chlorosis|pale"
+              ],
+              [
+                "chlorosis"
+              ]
+            ]
+          },
+          {
+            "text": "Magnesium is needed to make chlorophyll",
+            "hint": "What does the plant make from magnesium?",
+            "any": [
+              [
+                "chlorophyll"
+              ]
+            ]
+          },
+          {
+            "text": "Less chlorophyll so less light absorbed, so less photosynthesis / glucose",
+            "hint": "Link chlorophyll to food production.",
+            "any": [
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|no|slow*",
+                "photosynthes*|glucose|light"
+              ]
+            ]
+          },
+          {
+            "text": "So growth reduced (medium height); comparison with control shows effect is due to the missing ion",
+            "hint": "Link the missing ion to the height of group C, compared with the control.",
+            "any": [
+              [
+                "c|magnesium",
+                "medium|shorter|less|reduc*|smaller|between|middle"
+              ],
+              [
+                "compar*|than",
+                "control|group a"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Group A is the control and shows healthy growth with green leaves. Group B, without nitrate, shows stunted growth. This is because nitrate ions are needed for protein synthesis, and proteins are needed to make new cells for growth. Group C, without magnesium, has yellow leaves, which is chlorosis. Magnesium is needed to make chlorophyll, so with less chlorophyll less light is absorbed and there is less photosynthesis and less glucose. So group C is a medium height, shorter than the control, which shows the effect is due to the missing ion.",
+        "tests": [
+          {
+            "answer": "Group A is the control and shows healthy growth with green leaves. Group B, without nitrate, shows stunted growth. This is because nitrate ions are needed for protein synthesis, and proteins are needed to make new cells for growth. Group C, without magnesium, has yellow leaves, which is chlorosis. Magnesium is needed to make chlorophyll, so with less chlorophyll less light is absorbed and there is less photosynthesis and less glucose. So group C is a medium height, shorter than the control, which shows the effect is due to the missing ion.",
+            "expect": 6
+          },
+          {
+            "answer": "B is stunted because nitrate is needed to make protein for growth. C has yellow leaves.",
+            "expect": 4
+          },
+          {
+            "answer": "A grew best. B was stunted. C had yellow leaves.",
+            "expect": 3
+          },
+          {
+            "answer": "Some plants grew more than others.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-detecting-plant-diseases-q27",
@@ -782,7 +1569,131 @@
         "Level 1 (1 to 2 marks): simple points about one or both with little comparison.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A comparison needs both similarities and differences; the key difference is infectious pathogen versus lack of a mineral ion."
+      "explanation": "A comparison needs both similarities and differences; the key difference is infectious pathogen versus lack of a mineral ion.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both cause discolouration of leaves",
+            "hint": "How do the leaves look in both?",
+            "any": [
+              [
+                "both|similar|same",
+                "discolo*|yellow*|colour|color|pale"
+              ],
+              [
+                "discolo*|yellow*|pale"
+              ]
+            ]
+          },
+          {
+            "text": "Both reduce chlorophyll so reduce photosynthesis and growth",
+            "hint": "What effect do both have on the plant's food production?",
+            "any": [
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|no|slow*",
+                "photosynthes*|chlorophyll|growth|grow*"
+              ]
+            ]
+          },
+          {
+            "text": "TMV is caused by a pathogen (virus) and is infectious, spreading between plants",
+            "hint": "What causes TMV, and can it spread?",
+            "any": [
+              [
+                "tmv|tobacco mosaic|it",
+                "virus*|pathogen*|infectious|communicable|spread*|contagious"
+              ],
+              [
+                "infectious|communicable|contagious"
+              ]
+            ]
+          },
+          {
+            "text": "Magnesium deficiency is caused by lack of an ion in the soil and is not infectious",
+            "hint": "What causes magnesium deficiency, and can it spread?",
+            "any": [
+              [
+                "magnesium",
+                "soil|ion*|mineral*|lack*|not enough|deficien*|not infectious|non infectious|non-infectious|cannot spread|cant spread|not spread|not communicable|non-communicable"
+              ]
+            ]
+          },
+          {
+            "text": "TMV gives a mosaic pattern",
+            "hint": "Describe the pattern TMV makes.",
+            "any": [
+              [
+                "mosaic|patch*|mottl*"
+              ]
+            ]
+          },
+          {
+            "text": "Magnesium deficiency gives chlorosis (general yellowing)",
+            "hint": "Describe the yellowing in magnesium deficiency.",
+            "any": [
+              [
+                "chlorosis"
+              ],
+              [
+                "magnesium",
+                "yellow*"
+              ]
+            ]
+          },
+          {
+            "text": "Magnesium deficiency can be treated with fertiliser; TMV cannot be cured this way",
+            "hint": "How could each be treated?",
+            "any": [
+              [
+                "fertilis*|fertiliz*|add magnesium|adding magnesium|cure*|treat*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Both cause discolouration of the leaves, and both reduce chlorophyll so the plant carries out less photosynthesis and grows less. TMV is caused by a virus, so it is infectious and spreads between plants, whereas magnesium deficiency is caused by a lack of magnesium ions in the soil and is not infectious. TMV gives a mosaic pattern, but magnesium deficiency gives chlorosis. Magnesium deficiency can be treated with fertiliser, but TMV cannot.",
+        "tests": [
+          {
+            "answer": "Both cause discolouration of the leaves, and both reduce chlorophyll so the plant carries out less photosynthesis and grows less. TMV is caused by a virus, so it is infectious and spreads between plants, whereas magnesium deficiency is caused by a lack of magnesium ions in the soil and is not infectious. TMV gives a mosaic pattern, but magnesium deficiency gives chlorosis. Magnesium deficiency can be treated with fertiliser, but TMV cannot.",
+            "expect": 4
+          },
+          {
+            "answer": "Both make the leaves yellow. TMV is a virus.",
+            "expect": 2
+          },
+          {
+            "answer": "TMV is a virus so it spreads, but magnesium deficiency is due to a lack of minerals in the soil. Both make leaves yellow.",
+            "expect": 3
+          },
+          {
+            "answer": "They both make the plant ill.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-detecting-plant-diseases-q28",
@@ -798,7 +1709,40 @@
       "markScheme": [
         "1 mark: virus"
       ],
-      "explanation": "Tobacco mosaic virus (TMV) is a plant virus."
+      "explanation": "Tobacco mosaic virus (TMV) is a plant virus.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Virus",
+            "hint": "Name the type of pathogen.",
+            "any": [
+              [
+                "virus*|viral"
+              ]
+            ],
+            "reject": [
+              [
+                "fung*|bacteri*|protist*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A virus.",
+        "tests": [
+          {
+            "answer": "A virus.",
+            "expect": 1
+          },
+          {
+            "answer": "viral",
+            "expect": 1
+          },
+          {
+            "answer": "A fungus.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

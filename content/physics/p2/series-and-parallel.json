@@ -569,7 +569,44 @@
       "acceptedAnswers": [
         "the same",
         "equal"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "It is the same as (equal to) the supply potential difference",
+            "hint": "Compare the branch pd with the supply pd.",
+            "any": [
+              [
+                "same|equal*|identical"
+              ]
+            ],
+            "reject": [
+              [
+                "shared|split|divided|half|smaller|less|lower|bigger|larger|greater|higher"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The potential difference across each branch is the same as the supply potential difference.",
+        "tests": [
+          {
+            "answer": "The potential difference across each branch is the same as the supply potential difference.",
+            "expect": 1
+          },
+          {
+            "answer": "It is equal to the supply.",
+            "expect": 1
+          },
+          {
+            "answer": "It is shared between the branches.",
+            "expect": 0
+          },
+          {
+            "answer": "It is smaller.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-series-and-parallel-q19",
@@ -586,7 +623,64 @@
       "acceptedAnswers": [
         "charge passes through both",
         "more opposition"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The charge has to pass through both resistors (one after the other)",
+            "hint": "Think about the route the charge takes in a series circuit.",
+            "any": [
+              [
+                "through|pass*|flow*|go*|travel*",
+                "both|each|every|all|one after",
+                "resistor*|component*"
+              ]
+            ]
+          },
+          {
+            "text": "So there is more opposition to the flow / the current decreases for the same pd",
+            "hint": "What does that do to the flow of charge?",
+            "any": [
+              [
+                "more|greater|increas*",
+                "opposition|oppos*"
+              ],
+              [
+                "current",
+                "decreas*|smaller|less|lower|reduc*|falls|drops|goes down"
+              ],
+              [
+                "harder",
+                "flow*|charge*|current|electron*"
+              ]
+            ],
+            "reject": [
+              [
+                "current increases|more current|current gets bigger"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The charge has to pass through both resistors, one after the other. So there is more opposition to the flow of charge, and the current decreases for the same potential difference.",
+        "tests": [
+          {
+            "answer": "The charge has to pass through both resistors, one after the other. So there is more opposition to the flow of charge, and the current decreases for the same potential difference.",
+            "expect": 2
+          },
+          {
+            "answer": "The current has to flow through both resistors so it is harder for the charge to flow.",
+            "expect": 2
+          },
+          {
+            "answer": "The charge has to go through both resistors.",
+            "expect": 1
+          },
+          {
+            "answer": "Because there are more resistors.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-series-and-parallel-q20",
@@ -604,7 +698,60 @@
         "extra path",
         "more current",
         "same potential difference"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "It provides an extra path (branch) for the charge",
+            "hint": "What does a parallel resistor add to the circuit?",
+            "any": [
+              [
+                "extra|another|more|additional|second|new|two",
+                "path*|branch*|route*|way*|loop*"
+              ]
+            ]
+          },
+          {
+            "text": "So more current flows for the same potential difference, meaning lower total resistance",
+            "hint": "What happens to the total current, and what stays the same?",
+            "any": [
+              [
+                "total current|overall current|current from the supply|current from the battery",
+                "increas*|higher|goes up|go up|rise*|greater|bigger|larger|more"
+              ],
+              [
+                "increas*|higher|goes up|go up|rise*|greater|bigger|larger|more",
+                "current",
+                "same|unchanged|constant|doesnt change|does not change|stays|equal|overall|total"
+              ]
+            ],
+            "reject": [
+              [
+                "less current|current decreases|smaller current"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Adding a resistor in parallel provides an extra path for the charge. So more current flows from the supply for the same potential difference, which means the total resistance is lower.",
+        "tests": [
+          {
+            "answer": "Adding a resistor in parallel provides an extra path for the charge. So more current flows from the supply for the same potential difference, which means the total resistance is lower.",
+            "expect": 2
+          },
+          {
+            "answer": "It gives another path for the current, so the total current increases for the same voltage.",
+            "expect": 2
+          },
+          {
+            "answer": "There is an extra branch for the charge.",
+            "expect": 1
+          },
+          {
+            "answer": "Because parallel resistors cancel out.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-series-and-parallel-q21",
@@ -621,7 +768,61 @@
         "switched independently",
         "others keep working",
         "full potential difference"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Each light can be switched on / off independently",
+            "hint": "Think about controlling each light.",
+            "any": [
+              [
+                "switch*|turn*|control*",
+                "independent*|separate*|individual*|on its own|on their own|own switch|each|without"
+              ]
+            ]
+          },
+          {
+            "text": "If one light fails the others still work",
+            "hint": "Think about what happens when a bulb blows.",
+            "any": [
+              [
+                "other*|rest|still",
+                "work*|on|lit|stay*|keep*|light*|carry on"
+              ]
+            ]
+          },
+          {
+            "text": "Each light gets the full mains potential difference",
+            "hint": "Think about the potential difference each light receives.",
+            "any": [
+              [
+                "full|whole|same|230|all",
+                "potential difference|pd|p.d|voltage|mains"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Each light can be switched on or off independently. If one light fails the others still work.",
+        "tests": [
+          {
+            "answer": "Each light can be switched on or off independently. If one light fails the others still work.",
+            "expect": 2
+          },
+          {
+            "answer": "You can turn each one on separately. If one breaks the others still work.",
+            "expect": 2
+          },
+          {
+            "answer": "Cheaper, and you can switch each light on separately.",
+            "expect": 1
+          },
+          {
+            "answer": "It is cheaper and safer.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-series-and-parallel-q22",
@@ -636,7 +837,52 @@
       "explanation": "Charge is not created or destroyed, so the current splits and rejoins without loss.",
       "acceptedAnswers": [
         "total current equals sum of branch currents"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The current into the junction equals the total of the currents out / total current is the sum of the branch currents",
+            "hint": "Compare the current before a junction with the currents after it.",
+            "any": [
+              [
+                "current",
+                "sum|add up|adds up|added|total|equal*|same as",
+                "branch*|out|leaving|split|after"
+              ],
+              [
+                "current",
+                "in|into|entering|before",
+                "equal*|same|sum|add*",
+                "out|leaving|after"
+              ]
+            ],
+            "reject": [
+              [
+                "same in each branch|same in every branch|same in all branches|same everywhere|same through each"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The total current into the junction equals the sum of the currents in the branches leaving it.",
+        "tests": [
+          {
+            "answer": "The total current into the junction equals the sum of the currents in the branches leaving it.",
+            "expect": 1
+          },
+          {
+            "answer": "The current going in equals the current coming out.",
+            "expect": 1
+          },
+          {
+            "answer": "The current is the same in each branch.",
+            "expect": 0
+          },
+          {
+            "answer": "The current splits.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-series-and-parallel-q23",
@@ -656,7 +902,77 @@
         "total resistance increases",
         "current decreases",
         "less potential difference each"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The total resistance increases (so the current decreases)",
+            "hint": "What happens to the total resistance and the current when another lamp is added?",
+            "any": [
+              [
+                "total|overall|circuit",
+                "resistance",
+                "increas*|higher|goes up|go up|rise*|greater|bigger|larger|more"
+              ],
+              [
+                "current",
+                "decreas*|smaller|less|lower|reduc*|falls|drops|goes down"
+              ]
+            ],
+            "reject": [
+              [
+                "resistance decreas*|current increases|more current|resistance goes down"
+              ]
+            ]
+          },
+          {
+            "text": "Each lamp has a smaller share of the pd (4 V instead of 6 V)",
+            "hint": "How is the 12 V shared now?",
+            "any": [
+              [
+                "potential difference|pd|p.d|voltage",
+                "shared|split|divided|third|less|smaller|lower|decreas*|drops|reduc*|between three|three ways"
+              ],
+              [
+                "4 v|4v|4 volts"
+              ]
+            ]
+          },
+          {
+            "text": "So the lamps are dimmer",
+            "hint": "What happens to the brightness?",
+            "any": [
+              [
+                "dimmer|dim|less bright|darker|brightness decreas*|brightness goes down"
+              ]
+            ],
+            "reject": [
+              [
+                "brighter|more bright|same brightness|brightness increases"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Adding a third lamp increases the total resistance, so the current decreases. The 12 V is now shared between three lamps, so each lamp has 4 V instead of 6 V. So all the lamps are dimmer.",
+        "tests": [
+          {
+            "answer": "Adding a third lamp increases the total resistance, so the current decreases. The 12 V is now shared between three lamps, so each lamp has 4 V instead of 6 V. So all the lamps are dimmer.",
+            "expect": 3
+          },
+          {
+            "answer": "The total resistance goes up so the current is less, and each lamp only gets 4 V instead of 6 V, so they are all dimmer.",
+            "expect": 3
+          },
+          {
+            "answer": "The lamps get dimmer because the voltage is shared between more lamps.",
+            "expect": 2
+          },
+          {
+            "answer": "The lamps get brighter.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-series-and-parallel-q24",
@@ -671,7 +987,184 @@
         "Level 2 (3 to 4 marks): correct statements about two of the three quantities for both types, or all three for one type.",
         "Level 1 (1 to 2 marks): one or two correct statements about one type of circuit."
       ],
-      "explanation": "A comparison needs matching statements for both circuit types on each quantity, ideally with a reason (one path versus several paths)."
+      "explanation": "A comparison needs matching statements for both circuit types on each quantity, ideally with a reason (one path versus several paths).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Series: one path / single loop; parallel: separate branches",
+            "hint": "Describe the paths in each type of circuit.",
+            "any": [
+              [
+                "series",
+                "one|single",
+                "path|loop|route"
+              ],
+              [
+                "parallel",
+                "branch*|path*|loop*|route*"
+              ]
+            ]
+          },
+          {
+            "text": "Series: same current through all components",
+            "hint": "What is the current like in a series circuit?",
+            "any": [
+              [
+                "series",
+                "current",
+                "same"
+              ]
+            ],
+            "reject": [
+              [
+                "series the potential difference is the same|series the pd is the same|series the voltage is the same|parallel the current is the same|parallel circuit the current is the same"
+              ]
+            ]
+          },
+          {
+            "text": "Series: supply pd shared between components; individual pds add up to the supply",
+            "hint": "What happens to the potential difference in a series circuit?",
+            "any": [
+              [
+                "series",
+                "potential difference|pd|p.d|voltage",
+                "shared|split|divid*|add*"
+              ]
+            ],
+            "reject": [
+              [
+                "parallel the potential difference is shared|parallel the pd is shared|parallel the voltage is shared"
+              ]
+            ]
+          },
+          {
+            "text": "Series: total resistance is the sum, R_total = R₁ + R₂ (adding resistors increases resistance)",
+            "hint": "How do you find total resistance in series?",
+            "any": [
+              [
+                "series",
+                "resistance",
+                "add*|sum|total|plus|r1|r₁|increas*"
+              ]
+            ]
+          },
+          {
+            "text": "Parallel: same pd across each branch (equal to supply)",
+            "hint": "What is the potential difference like across parallel branches?",
+            "any": [
+              [
+                "parallel",
+                "potential difference|pd|p.d|voltage",
+                "same|equal"
+              ]
+            ],
+            "reject": [
+              [
+                "series the potential difference is the same|series the pd is the same|series the voltage is the same"
+              ]
+            ]
+          },
+          {
+            "text": "Parallel: total current is the sum of the branch currents",
+            "hint": "What happens to the current in a parallel circuit?",
+            "any": [
+              [
+                "parallel",
+                "current",
+                "split*|sum|add*|total|divid*|share*"
+              ]
+            ]
+          },
+          {
+            "text": "Parallel: total resistance is less than the smallest resistor (adding a branch decreases it)",
+            "hint": "How does total resistance behave in parallel?",
+            "any": [
+              [
+                "parallel",
+                "resistance",
+                "less|smaller|lower|decreas*"
+              ]
+            ]
+          },
+          {
+            "text": "Series: one component breaks, all stop; parallel components can be switched independently",
+            "hint": "What happens if one component is switched off or breaks?",
+            "any": [
+              [
+                "independent*|separate*|others still|one breaks|one fails|all stop|all go out|break*|fail*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              2,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "A series circuit has one path, but a parallel circuit has separate branches. In series the current is the same through all components, whereas in parallel the total current is the sum of the branch currents. In series the supply potential difference is shared between the components, but in parallel each branch has the same potential difference as the supply. In series the total resistance is the sum of the resistances, so adding resistors increases it, while in parallel the total resistance is less than the smallest resistor, so adding a branch decreases it. In series, if one component breaks they all stop, but parallel components can be switched independently.",
+        "tests": [
+          {
+            "answer": "A series circuit has one path, but a parallel circuit has separate branches. In series the current is the same through all components, whereas in parallel the total current is the sum of the branch currents. In series the supply potential difference is shared between the components, but in parallel each branch has the same potential difference as the supply. In series the total resistance is the sum of the resistances, so adding resistors increases it, while in parallel the total resistance is less than the smallest resistor, so adding a branch decreases it. In series, if one component breaks they all stop, but parallel components can be switched independently.",
+            "expect": 6
+          },
+          {
+            "answer": "In series the current is the same everywhere, but in parallel the current splits between the branches. In series the potential difference is shared, but in parallel each branch gets the same potential difference. In series the resistances add up, so the total resistance is bigger, but in parallel the total resistance is less.",
+            "expect": 6
+          },
+          {
+            "answer": "In series the current is the same everywhere, but in parallel the current splits between the branches. In series the potential difference is shared, but in parallel each branch gets the same potential difference. In series the resistances add up, but in parallel the total resistance is less.",
+            "expect": 3
+          },
+          {
+            "answer": "In series the current is the same everywhere and the potential difference is shared.",
+            "expect": 2
+          },
+          {
+            "answer": "Series has one loop.",
+            "expect": 1
+          },
+          {
+            "answer": "In series the potential difference is the same and in parallel the current is the same.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-series-and-parallel-q25",
@@ -685,7 +1178,131 @@
         "Level 2 (3 to 4 marks): correct conclusion (parallel brighter) supported by reasoning about both potential difference and current.",
         "Level 1 (1 to 2 marks): correct conclusion with limited or partly incorrect reasoning."
       ],
-      "explanation": "Parallel lamps each get the full potential difference and a larger current, so they are brighter. Good answers also note the battery's energy is used up faster."
+      "explanation": "Parallel lamps each get the full potential difference and a larger current, so they are brighter. Good answers also note the battery's energy is used up faster.",
+      "rubric": {
+        "points": [
+          {
+            "text": "In series the battery pd is shared, so each lamp has half the pd",
+            "hint": "How is the pd shared in series?",
+            "any": [
+              [
+                "series",
+                "potential difference|pd|p.d|voltage|battery",
+                "shared|split|half|divid*"
+              ],
+              [
+                "half",
+                "potential difference|pd|p.d|voltage"
+              ]
+            ]
+          },
+          {
+            "text": "In series the total resistance is the sum of both lamps, so the current is smaller",
+            "hint": "What happens to resistance and current in series?",
+            "any": [
+              [
+                "series",
+                "resistance|current",
+                "add*|sum|larger|bigger|higher|increas*|smaller|less|lower|decreas*"
+              ]
+            ]
+          },
+          {
+            "text": "In parallel each lamp has the full battery pd",
+            "hint": "What pd does each lamp get in parallel?",
+            "any": [
+              [
+                "parallel|each lamp",
+                "full|whole|same|all|total",
+                "potential difference|pd|p.d|voltage|battery"
+              ]
+            ]
+          },
+          {
+            "text": "In parallel each lamp carries a larger current",
+            "hint": "What current does each lamp get in parallel?",
+            "any": [
+              [
+                "parallel|each lamp",
+                "current",
+                "larger|bigger|more|greater|higher"
+              ]
+            ]
+          },
+          {
+            "text": "More current and more pd means each lamp transfers energy faster (higher power), so lamps are brighter in parallel",
+            "hint": "Which arrangement is brighter, and why?",
+            "any": [
+              [
+                "parallel",
+                "bright*"
+              ]
+            ],
+            "reject": [
+              [
+                "series is brighter|brighter in series|series are brighter|series lamps are brighter|series will be brighter"
+              ]
+            ]
+          },
+          {
+            "text": "The battery supplies a larger total current in parallel, so it runs down faster",
+            "hint": "What is the downside of the parallel arrangement?",
+            "any": [
+              [
+                "battery",
+                "run down|runs down|rune down|runes down|runed down|rund down|runing down|runer down|runest down|runion down|runions down|run out|runs out|rune out|runes out|runed out|rund out|runing out|runer out|runest out|runion out|runions out|faster|quicker|flat|last less|lasts less|laste less|lastes less|lasted less|lastd less|lasting less|laster less|lastest less|lastion less|lastions less|shorter|drain*|sooner"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "In series the battery potential difference is shared, so each lamp has half the potential difference, and the total resistance is the sum of both lamps, so the current is smaller. In parallel each lamp has the full battery potential difference, so each lamp carries a larger current. More current and more potential difference means each lamp transfers energy faster, so the lamps are brighter in parallel. However, the battery supplies a larger total current, so it runs down faster.",
+        "tests": [
+          {
+            "answer": "In series the battery potential difference is shared, so each lamp has half the potential difference, and the total resistance is the sum of both lamps, so the current is smaller. In parallel each lamp has the full battery potential difference, so each lamp carries a larger current. More current and more potential difference means each lamp transfers energy faster, so the lamps are brighter in parallel. However, the battery supplies a larger total current, so it runs down faster.",
+            "expect": 4
+          },
+          {
+            "answer": "In parallel each lamp gets the full voltage, so the current through each lamp is bigger, so they are brighter in parallel. In series the voltage is shared so they are dimmer.",
+            "expect": 4
+          },
+          {
+            "answer": "The lamps are brighter in parallel.",
+            "expect": 1
+          },
+          {
+            "answer": "They are brighter in series because the current is the same.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-series-and-parallel-q26",
@@ -725,7 +1342,81 @@
       "acceptedAnswers": [
         "other branch unchanged",
         "total current decreases"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The current in the other branch stays the same",
+            "hint": "What happens to the current in the branch that is still connected?",
+            "any": [
+              [
+                "other|remaining",
+                "same|unchanged|constant|doesnt change|does not change|stays"
+              ],
+              [
+                "current",
+                "same|unchanged|constant|doesnt change|does not change|stays",
+                "other|remaining|branch"
+              ]
+            ],
+            "reject": [
+              [
+                "other branch increases|other branch doubles|other branch gets more|more current in the other|other branch decreases|other branch will increase"
+              ]
+            ]
+          },
+          {
+            "text": "Because it still has the same potential difference across it and the same resistance",
+            "hint": "Why is the remaining branch unaffected?",
+            "any": [
+              [
+                "same|full|still|unchanged",
+                "potential difference|pd|p.d|voltage"
+              ]
+            ]
+          },
+          {
+            "text": "The total current decreases (it is now just the one branch current)",
+            "hint": "What happens to the current from the battery?",
+            "any": [
+              [
+                "total|battery|supply|overall",
+                "current",
+                "decreas*|smaller|less|lower|reduc*|falls|drops|goes down|halv*"
+              ],
+              [
+                "current",
+                "from the battery|from the supply",
+                "decreas*|smaller|less|lower|reduc*|falls|drops|goes down"
+              ]
+            ],
+            "reject": [
+              [
+                "total current increases|total current stays the same|total current is the same|total current doesnt change|total current does not change"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The current in the other branch stays the same, because it still has the same potential difference across it and the same resistance. The total current from the battery decreases, because it is now just the current in the one remaining branch.",
+        "tests": [
+          {
+            "answer": "The current in the other branch stays the same, because it still has the same potential difference across it and the same resistance. The total current from the battery decreases, because it is now just the current in the one remaining branch.",
+            "expect": 3
+          },
+          {
+            "answer": "The other branch current is unchanged because it still has the full potential difference across it. The total current goes down.",
+            "expect": 3
+          },
+          {
+            "answer": "The total current decreases.",
+            "expect": 1
+          },
+          {
+            "answer": "The current in the other branch increases because all the current goes through it.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

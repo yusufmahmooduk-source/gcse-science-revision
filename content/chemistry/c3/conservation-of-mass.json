@@ -607,7 +607,54 @@
         "1 mark: no atoms are lost or made (created or destroyed)",
         "1 mark: the atoms are just rearranged into new substances, so the total mass is the same"
       ],
-      "explanation": "The products contain exactly the same atoms as the reactants, joined in different ways. Since the atoms are the same, their total mass is the same."
+      "explanation": "The products contain exactly the same atoms as the reactants, joined in different ways. Since the atoms are the same, their total mass is the same.",
+      "rubric": {
+        "points": [
+          {
+            "text": "No atoms are lost or made (created or destroyed)",
+            "hint": "What happens to the number of atoms?",
+            "any": [
+              [
+                "no|not|cannot|cant|neither|never|nor|none",
+                "atom*",
+                "lost|made|created|destroyed|gained|disappear*"
+              ],
+              [
+                "same",
+                "atom*"
+              ],
+              [
+                "atom*",
+                "same|unchanged|constant|not change|doesnt change|dont change|stays|stay|no change"
+              ]
+            ]
+          },
+          {
+            "text": "The atoms are just rearranged into new substances, so the total mass is the same",
+            "hint": "What does happen to the atoms in a reaction?",
+            "any": [
+              [
+                "rearrang*|regroup*|join* in different|bond* in different|different arrangement|swap* partners|join* differently|bond* differently"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "No atoms are lost or made in a chemical reaction. The atoms are just rearranged into new substances, so the total mass of the products is the same as the total mass of the reactants.",
+        "tests": [
+          {
+            "answer": "Atoms are not created or destroyed, they are just rearranged.",
+            "expect": 2
+          },
+          {
+            "answer": "The atoms are rearranged.",
+            "expect": 1
+          },
+          {
+            "answer": "Because nothing happens to the mass.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-conservation-of-mass-q18",
@@ -623,7 +670,44 @@
       "markScheme": [
         "1 mark: H₂ + Cl₂ → 2HCl"
       ],
-      "explanation": "There are 2 H and 2 Cl on the left. Writing 2HCl gives 2 H and 2 Cl on the right."
+      "explanation": "There are 2 H and 2 Cl on the left. Writing 2HCl gives 2 H and 2 Cl on the right.",
+      "rubric": {
+        "points": [
+          {
+            "text": "H₂ + Cl₂ → 2HCl",
+            "hint": "Count the H and Cl atoms on each side.",
+            "any": [
+              [
+                "2hcl|2 hcl"
+              ]
+            ],
+            "reject": [
+              [
+                "2h2|2 h2|2h₂|2 h₂|2cl2|2 cl2|2cl₂|2 cl₂"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "H₂ + Cl₂ → 2HCl",
+        "tests": [
+          {
+            "answer": "H₂ + Cl₂ → 2HCl",
+            "expect": 1
+          },
+          {
+            "answer": "H2 + Cl2 -> 2HCl",
+            "expect": 1
+          },
+          {
+            "answer": "H₂ + Cl₂ → HCl",
+            "expect": 0
+          },
+          {
+            "answer": "2H₂ + Cl₂ → 2HCl",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-conservation-of-mass-q19",
@@ -638,7 +722,48 @@
       "markScheme": [
         "1 mark: 4Li + O₂ → 2Li₂O"
       ],
-      "explanation": "Oxygen: 2 on the left, so write 2Li₂O. This has 4 lithium atoms, so write 4Li. Check: Li 4 = 4, O 2 = 2."
+      "explanation": "Oxygen: 2 on the left, so write 2Li₂O. This has 4 lithium atoms, so write 4Li. Check: Li 4 = 4, O 2 = 2.",
+      "rubric": {
+        "points": [
+          {
+            "text": "4Li + O₂ → 2Li₂O",
+            "hint": "Balance the oxygen first, then the lithium.",
+            "any": [
+              {
+                "terms": [
+                  "4li|4 li",
+                  "2li2o|2 li2o|2li₂o|2 li₂o"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "2o2|2 o2|2o₂|2 o₂|4li2o|4 li2o|4li₂o|4 li₂o"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "4Li + O₂ → 2Li₂O",
+        "tests": [
+          {
+            "answer": "4Li + O₂ → 2Li₂O",
+            "expect": 1
+          },
+          {
+            "answer": "4Li + O2 -> 2Li2O",
+            "expect": 1
+          },
+          {
+            "answer": "2Li + O₂ → Li₂O",
+            "expect": 0
+          },
+          {
+            "answer": "4Li + 2O₂ → 2Li₂O",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-conservation-of-mass-q20",
@@ -655,7 +780,69 @@
         "1 mark: CH₄ + 2O₂ → CO₂ + 2H₂O",
         "1 mark: all state symbols (g)"
       ],
-      "explanation": "Balance hydrogen first (2H₂O gives 4 H), then oxygen: 2 + 2 = 4 oxygen atoms on the right, so 2O₂. Methane, oxygen, carbon dioxide and steam are all gases here."
+      "explanation": "Balance hydrogen first (2H₂O gives 4 H), then oxygen: 2 + 2 = 4 oxygen atoms on the right, so 2O₂. Methane, oxygen, carbon dioxide and steam are all gases here.",
+      "rubric": {
+        "points": [
+          {
+            "text": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+            "hint": "Balance hydrogen first, then oxygen.",
+            "any": [
+              {
+                "terms": [
+                  "ch4|ch₄",
+                  "2o2|2 o2|2o₂|2 o₂",
+                  "co2|co₂",
+                  "2h2o|2 h2o|2h₂o|2 h₂o"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "All state symbols (g)",
+            "hint": "Add the state symbols; remember the water is a gas here.",
+            "any": [
+              {
+                "terms": [
+                  "ch4|ch₄",
+                  "g",
+                  "2o2|2 o2|2o₂|2 o₂|o2|o₂",
+                  "g",
+                  "co2|co₂",
+                  "g",
+                  "2h2o|2 h2o|2h₂o|2 h₂o|h2o|h₂o",
+                  "g"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "h2o|h₂o",
+                  "l|aq"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g)",
+        "tests": [
+          {
+            "answer": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g)",
+            "expect": 2
+          },
+          {
+            "answer": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+            "expect": 1
+          },
+          {
+            "answer": "CH₄(g) + O₂(g) → CO₂(g) + H₂O(l)",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-conservation-of-mass-q21",
@@ -671,7 +858,40 @@
       "markScheme": [
         "1 mark: Zn + 2HCl → ZnCl₂ + H₂"
       ],
-      "explanation": "The products contain 2 H and 2 Cl, so 2HCl is needed. Zinc is already balanced."
+      "explanation": "The products contain 2 H and 2 Cl, so 2HCl is needed. Zinc is already balanced.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Zn + 2HCl → ZnCl₂ + H₂",
+            "hint": "Count the H and Cl atoms in the products.",
+            "any": [
+              [
+                "2hcl|2 hcl"
+              ]
+            ],
+            "reject": [
+              [
+                "2zn|2 zn|2h2|2 h2|2h₂|2 h₂|2zncl2|2 zncl2|2zncl₂|2 zncl₂"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Zn + 2HCl → ZnCl₂ + H₂",
+        "tests": [
+          {
+            "answer": "Zn + 2HCl → ZnCl₂ + H₂",
+            "expect": 1
+          },
+          {
+            "answer": "Zn + HCl → ZnCl₂ + H₂",
+            "expect": 0
+          },
+          {
+            "answer": "2Zn + 2HCl → 2ZnCl₂ + H₂",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-conservation-of-mass-q22",
@@ -687,7 +907,45 @@
         "1 mark: 3CO₂ and 4H₂O",
         "1 mark: 5O₂"
       ],
-      "explanation": "Carbon: 3 so 3CO₂. Hydrogen: 8 so 4H₂O. Oxygen on the right: 3 × 2 + 4 × 1 = 10, so 5O₂ on the left."
+      "explanation": "Carbon: 3 so 3CO₂. Hydrogen: 8 so 4H₂O. Oxygen on the right: 3 × 2 + 4 × 1 = 10, so 5O₂ on the left.",
+      "rubric": {
+        "points": [
+          {
+            "text": "3CO₂ and 4H₂O",
+            "hint": "Balance carbon and hydrogen first.",
+            "any": [
+              [
+                "3co2|3 co2|3co₂|3 co₂",
+                "4h2o|4 h2o|4h₂o|4 h₂o"
+              ]
+            ]
+          },
+          {
+            "text": "5O₂",
+            "hint": "Count the oxygen atoms in the products.",
+            "any": [
+              [
+                "5o2|5 o2|5o₂|5 o₂"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O",
+        "tests": [
+          {
+            "answer": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O",
+            "expect": 2
+          },
+          {
+            "answer": "C3H8 + O2 -> 3CO2 + 4H2O",
+            "expect": 1
+          },
+          {
+            "answer": "C₃H₈ + O₂ → CO₂ + H₂O",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-conservation-of-mass-q23",
@@ -703,7 +961,45 @@
         "1 mark: 2Al and 3CuSO₄",
         "1 mark: 3Cu"
       ],
-      "explanation": "Treat SO₄ as a unit: there are 3 on the right, so 3CuSO₄, which needs 3Cu. Aluminium: 2 on the right, so 2Al."
+      "explanation": "Treat SO₄ as a unit: there are 3 on the right, so 3CuSO₄, which needs 3Cu. Aluminium: 2 on the right, so 2Al.",
+      "rubric": {
+        "points": [
+          {
+            "text": "2Al and 3CuSO₄",
+            "hint": "Balance the aluminium and the sulfate groups.",
+            "any": [
+              [
+                "2al|2 al",
+                "3cuso4|3 cuso4|3cuso₄|3 cuso₄"
+              ]
+            ]
+          },
+          {
+            "text": "3Cu",
+            "hint": "Balance the copper.",
+            "any": [
+              [
+                "3cu|3 cu"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "2Al + 3CuSO₄ → Al₂(SO₄)₃ + 3Cu",
+        "tests": [
+          {
+            "answer": "2Al + 3CuSO₄ → Al₂(SO₄)₃ + 3Cu",
+            "expect": 2
+          },
+          {
+            "answer": "2Al + 3CuSO4 -> Al2(SO4)3 + Cu",
+            "expect": 1
+          },
+          {
+            "answer": "Al + CuSO₄ → Al₂(SO₄)₃ + Cu",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-conservation-of-mass-q24",
@@ -723,7 +1019,75 @@
         "1 mark: chlorine: 3 × 2 = 6 on the left and 2 × 3 = 6 on the right",
         "1 mark: 3 molecules (units) of chlorine react for every 2 atoms of iron"
       ],
-      "explanation": "Counting each element on both sides proves the equation obeys conservation of mass. The coefficient shows the number of molecules of Cl₂ in the reaction ratio."
+      "explanation": "Counting each element on both sides proves the equation obeys conservation of mass. The coefficient shows the number of molecules of Cl₂ in the reaction ratio.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Iron: 2 on each side",
+            "hint": "Count the iron atoms on both sides.",
+            "any": [
+              {
+                "terms": [
+                  "fe|iron",
+                  "2|two",
+                  "2|two|each|both|left|right|same"
+                ],
+                "ordered": true
+              },
+              [
+                "fe|iron",
+                "2|two",
+                "each side|both sides"
+              ]
+            ]
+          },
+          {
+            "text": "Chlorine: 3 × 2 = 6 on the left and 2 × 3 = 6 on the right",
+            "hint": "Count the chlorine atoms on both sides.",
+            "any": [
+              [
+                "cl|chlorine",
+                "6|six"
+              ]
+            ]
+          },
+          {
+            "text": "3 molecules (units) of chlorine react for every 2 atoms of iron",
+            "hint": "What does the coefficient tell you about the chlorine?",
+            "any": [
+              [
+                "3|three",
+                "molecule*|mole*|mol|unit*|particle*",
+                "chlorine|cl2|cl₂"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "3|three",
+                  "chlorine atom*|atoms of chlorine|cl atom*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Iron: 2 atoms on the left and 2 on the right. Chlorine: 3 × 2 = 6 atoms on the left and 2 × 3 = 6 atoms on the right. The 3 tells you that 3 molecules of chlorine react for every 2 atoms of iron.",
+        "tests": [
+          {
+            "answer": "Fe 2 = 2. Cl 6 = 6. 3 molecules of chlorine react.",
+            "expect": 3
+          },
+          {
+            "answer": "Fe 2 = 2 and Cl 6 = 6.",
+            "expect": 2
+          },
+          {
+            "answer": "There are 3 chlorine atoms.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-conservation-of-mass-q25",
@@ -740,7 +1104,43 @@
       "markScheme": [
         "1 mark: a system where no substances (matter) can enter or leave"
       ],
-      "explanation": "A sealed flask is a closed system. Because nothing can escape or enter, the mass of a closed system does not change during a reaction."
+      "explanation": "A sealed flask is a closed system. Because nothing can escape or enter, the mass of a closed system does not change during a reaction.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A system where no substances (matter) can enter or leave",
+            "hint": "What can or cannot get in or out?",
+            "any": [
+              [
+                "no|nothing|cannot|cant|not|neither|nor|none",
+                "enter|leave|escape|get in|get out|in or out|lost|added|come in|go out"
+              ],
+              [
+                "sealed|airtight|air tight"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A closed system is one where no substances can enter or leave.",
+        "tests": [
+          {
+            "answer": "Nothing can get in or out.",
+            "expect": 1
+          },
+          {
+            "answer": "A sealed container.",
+            "expect": 1
+          },
+          {
+            "answer": "A system that is closed.",
+            "expect": 0
+          },
+          {
+            "answer": "A reaction in a beaker.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-conservation-of-mass-q26",
@@ -754,7 +1154,139 @@
         "Level 2 (3 to 4 marks): correct balanced equation with a clear, logical explanation including a final check.",
         "Level 1 (1 to 2 marks): correct formulae with some attempt at balancing, or correct equation with no explanation."
       ],
-      "explanation": "Oxygen is the awkward element because it appears as 2 atoms on one side and 3 on the other. Using 6 (the lowest common multiple) solves it, then aluminium follows: 4Al + 3O₂ → 2Al₂O₃."
+      "explanation": "Oxygen is the awkward element because it appears as 2 atoms on one side and 3 on the other. Using 6 (the lowest common multiple) solves it, then aluminium follows: 4Al + 3O₂ → 2Al₂O₃.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Write correct formulae Al + O₂ → Al₂O₃",
+            "hint": "Start with the correct formulae.",
+            "any": [
+              {
+                "terms": [
+                  "al|4al|4 al",
+                  "o2|o₂|3o2|3 o2|3o₂|3 o₂",
+                  "al2o3|al₂o₃|2al2o3|2 al2o3|2al₂o₃|2 al₂o₃"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Count atoms: left Al 1, O 2; right Al 2, O 3",
+            "hint": "Count the atoms of each element on each side.",
+            "any": [
+              [
+                "count*",
+                "atom*"
+              ],
+              [
+                "left|reactant*",
+                "right|product*"
+              ]
+            ]
+          },
+          {
+            "text": "Lowest common multiple of 2 and 3 is 6, so 3O₂ and 2Al₂O₃",
+            "hint": "How do you balance the oxygen?",
+            "any": [
+              [
+                "6|six",
+                "oxygen|lowest common multiple|lcm"
+              ],
+              [
+                "3o2|3 o2|3o₂|3 o₂"
+              ]
+            ]
+          },
+          {
+            "text": "This gives 4 Al on the right so 4Al on the left",
+            "hint": "Then balance the aluminium.",
+            "any": [
+              [
+                "4|four",
+                "aluminium|al"
+              ]
+            ]
+          },
+          {
+            "text": "Check: Al 4 = 4, O 6 = 6",
+            "hint": "Check the final equation.",
+            "any": [
+              [
+                "check*"
+              ]
+            ]
+          },
+          {
+            "text": "Final equation 4Al + 3O₂ → 2Al₂O₃",
+            "hint": "Give the balanced equation.",
+            "any": [
+              {
+                "terms": [
+                  "4al|4 al",
+                  "3o2|3 o2|3o₂|3 o₂",
+                  "2al2o3|2 al2o3|2al₂o₃|2 al₂o₃"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Only coefficients changed, not formulae",
+            "hint": "What must you not change when balancing?",
+            "any": [
+              [
+                "formula*|formulae|subscript*|small number*",
+                "not|never|cannot|cant|dont|mustnt"
+              ],
+              [
+                "only",
+                "coefficient*|big number*|numbers in front"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              6
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "First write the correct formulae: Al + O₂ → Al₂O₃. Count the atoms: on the left there is 1 Al and 2 O; on the right there are 2 Al and 3 O. Oxygen is the problem, so use the lowest common multiple of 2 and 3, which is 6: write 3O₂ and 2Al₂O₃. This gives 4 Al on the right, so write 4Al on the left. Only the numbers in front are changed, not the formulae. Check: Al 4 = 4 and O 6 = 6. The balanced equation is 4Al + 3O₂ → 2Al₂O₃.",
+        "tests": [
+          {
+            "answer": "4Al + 3O₂ → 2Al₂O₃",
+            "expect": 3
+          },
+          {
+            "answer": "Al + O₂ → Al₂O₃. I counted the atoms on the left and right.",
+            "expect": 2
+          },
+          {
+            "answer": "Aluminium and oxygen make aluminium oxide.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-conservation-of-mass-q27",
@@ -769,7 +1301,167 @@
         "Level 2 (3 to 4 marks): a workable method with weighing before and after, and some explanation of why the mass stays the same.",
         "Level 1 (1 to 2 marks): simple statements, for example weigh the chemicals and mix them, or mass stays the same, with little explanation."
       ],
-      "explanation": "The key ideas are weighing the whole system (including containers) before and after mixing, keeping everything inside, and linking the unchanged mass to atoms being rearranged rather than lost or made."
+      "explanation": "The key ideas are weighing the whole system (including containers) before and after mixing, keeping everything inside, and linking the unchanged mass to atoms being rearranged rather than lost or made.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Measure out each solution in a separate container (for example a small test tube inside a conical flask)",
+            "hint": "How do you keep the solutions apart until the start?",
+            "any": [
+              [
+                "separate*|test tube|small tube|inside|two beakers|two containers"
+              ]
+            ]
+          },
+          {
+            "text": "Place everything on a balance and record the total mass before",
+            "hint": "What do you measure before the reaction?",
+            "any": [
+              [
+                "weigh*|balance|measure the mass|record the mass|mass",
+                "before|start|total|beginning|first|everything|whole"
+              ]
+            ]
+          },
+          {
+            "text": "Seal the flask with a bung so it is a closed system",
+            "hint": "How do you stop anything getting in or out?",
+            "any": [
+              [
+                "bung|seal*|closed system|stopper|closed container|lid"
+              ]
+            ]
+          },
+          {
+            "text": "Tip or mix the solutions; a blue precipitate forms",
+            "hint": "What do you do to start the reaction, and what do you see?",
+            "any": [
+              [
+                "mix*|tip*|pour*|combine*",
+                "solution*|together|them|tube"
+              ],
+              [
+                "precipitate|blue solid"
+              ]
+            ]
+          },
+          {
+            "text": "Record the total mass again after the reaction",
+            "hint": "What do you measure after the reaction?",
+            "any": [
+              [
+                "weigh*|mass|balance|reading",
+                "after|again|end|second"
+              ]
+            ]
+          },
+          {
+            "text": "Expected result: mass is the same before and after",
+            "hint": "What result do you expect?",
+            "any": [
+              [
+                "mass|reading",
+                "same|unchanged|constant|not change|doesnt change|dont change|stays|stay|no change|equal|conserved"
+              ]
+            ]
+          },
+          {
+            "text": "No atoms are lost or made",
+            "hint": "Explain in terms of atoms.",
+            "any": [
+              [
+                "no|not|cannot|cant|neither|never|nor|none",
+                "atom*",
+                "lost|made|created|destroyed|gained|disappear*"
+              ]
+            ]
+          },
+          {
+            "text": "Atoms are rearranged to form copper hydroxide and sodium sulfate",
+            "hint": "What happens to the atoms?",
+            "any": [
+              [
+                "rearrang*|regroup*|swap*|join* differently|bond* differently|new substances"
+              ]
+            ]
+          },
+          {
+            "text": "No gas is made and nothing escapes",
+            "hint": "Why is no mass lost from the flask?",
+            "any": [
+              [
+                "no|not|nothing|cannot|doesnt",
+                "gas|escape*"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat to check results are repeatable; use a balance with a resolution of 0.01 g",
+            "hint": "How do you make the results trustworthy?",
+            "any": [
+              [
+                "repeat*|0.01|resolution"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              2,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Put copper sulfate solution in a conical flask and sodium hydroxide solution in a small test tube, and stand the test tube inside the flask so the solutions are separate. Seal the flask with a bung so it is a closed system. Place everything on a balance with a resolution of 0.01 g and record the total mass before the reaction. Tip the flask so the solutions mix; a blue precipitate of copper hydroxide forms. Record the total mass again after the reaction. The mass should be the same before and after, because no atoms are lost or made. The atoms are just rearranged to form copper hydroxide and sodium sulfate, and no gas is made, so nothing escapes. Repeat the experiment to check the results are repeatable.",
+        "tests": [
+          {
+            "answer": "Weigh the two solutions before mixing. Mix them and a precipitate forms. Weigh them again after. The mass stays the same because no atoms are lost or made.",
+            "expect": 5
+          },
+          {
+            "answer": "Weigh the chemicals and mix them. The mass stays the same.",
+            "expect": 2
+          },
+          {
+            "answer": "Mix them and see what happens.",
+            "expect": 1
+          },
+          {
+            "answer": "Heat the copper sulfate.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-conservation-of-mass-q28",
@@ -803,7 +1495,116 @@
         "Level 2 (3 to 4 marks): correct value of 0.8 g with clear working and an explanation that sulfur was in excess because elements combine in fixed proportions.",
         "Level 1 (1 to 2 marks): some correct working or a partial explanation."
       ],
-      "explanation": "Mass is conserved across everything present at the end, including unreacted sulfur. 9.6 − 8.8 = 0.8 g of sulfur did not react because the 5.6 g of iron only needed 3.2 g of sulfur."
+      "explanation": "Mass is conserved across everything present at the end, including unreacted sulfur. 9.6 − 8.8 = 0.8 g of sulfur did not react because the 5.6 g of iron only needed 3.2 g of sulfur.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Total mass of reactants = 5.6 + 4.0 = 9.6 g",
+            "hint": "Add the masses of the reactants.",
+            "any": [
+              [
+                "9.6"
+              ]
+            ]
+          },
+          {
+            "text": "Leftover sulfur = 9.6 − 8.8 = 0.8 g",
+            "hint": "Work out the mass that did not react.",
+            "any": [
+              [
+                "0.8|0.80"
+              ]
+            ]
+          },
+          {
+            "text": "So 3.2 g of sulfur reacted",
+            "hint": "Work out the mass of sulfur that reacted.",
+            "any": [
+              [
+                "3.2"
+              ]
+            ]
+          },
+          {
+            "text": "Iron and sulfur combine in a fixed ratio",
+            "hint": "How do elements combine in a compound?",
+            "any": [
+              [
+                "fixed|set|definite|certain|exact|constant",
+                "ratio|proportion*|amount*|mass*"
+              ]
+            ]
+          },
+          {
+            "text": "There was more sulfur than the iron could react with (sulfur in excess)",
+            "hint": "Which reactant was in excess?",
+            "any": [
+              [
+                "excess"
+              ],
+              [
+                "iron",
+                "limiting|ran out|run out|used up|all reacted"
+              ],
+              [
+                "too much|more than",
+                "sulfur|sulphur"
+              ]
+            ]
+          },
+          {
+            "text": "Total mass is still conserved",
+            "hint": "Is mass still conserved?",
+            "any": [
+              [
+                "mass",
+                "conserv*|same|equal"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              2
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Total mass of reactants = 5.6 + 4.0 = 9.6 g. Mass is conserved, so leftover sulfur = 9.6 − 8.8 = 0.8 g. This means 4.0 − 0.8 = 3.2 g of sulfur reacted. Iron and sulfur combine in a fixed ratio, so 5.6 g of iron can only react with 3.2 g of sulfur. The sulfur was in excess and the iron was used up.",
+        "tests": [
+          {
+            "answer": "5.6 + 4.0 = 9.6 g. 9.6 − 8.8 = 0.8 g of sulfur is left over.",
+            "expect": 2
+          },
+          {
+            "answer": "9.6 − 8.8 = 0.8 g, so 3.2 g of sulfur reacted. The sulfur was in excess because iron and sulfur react in a fixed ratio.",
+            "expect": 4
+          },
+          {
+            "answer": "The reaction was not heated for long enough.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

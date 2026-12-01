@@ -522,7 +522,76 @@
       "markScheme": [
         "1 mark each for any three from: respiration; converted to starch for storage; converted to fats or oils for storage; to make cellulose to strengthen cell walls; to make amino acids for protein synthesis"
       ],
-      "explanation": "There are five uses to learn. Make each answer specific: for example 'to make cellulose for cell walls' rather than just 'to grow'."
+      "explanation": "There are five uses to learn. Make each answer specific: for example 'to make cellulose for cell walls' rather than just 'to grow'.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Respiration",
+            "hint": "Which process releases energy from glucose?",
+            "any": [
+              [
+                "respir*"
+              ]
+            ]
+          },
+          {
+            "text": "Converted to starch for storage",
+            "hint": "Which insoluble store is made?",
+            "any": [
+              [
+                "starch"
+              ]
+            ]
+          },
+          {
+            "text": "Converted to fats or oils for storage",
+            "hint": "Which other store is made, for example in seeds?",
+            "any": [
+              [
+                "fat|fats|oil|oils|lipid*"
+              ]
+            ]
+          },
+          {
+            "text": "To make cellulose to strengthen cell walls",
+            "hint": "What strengthens the cell wall?",
+            "any": [
+              [
+                "cellulose"
+              ]
+            ]
+          },
+          {
+            "text": "To make amino acids for protein synthesis",
+            "hint": "What does glucose make when combined with nitrate ions?",
+            "any": [
+              [
+                "amino acid*|protein*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 3,
+        "modelAnswer": "Respiration, converted to starch for storage, used to make cellulose for cell walls.",
+        "tests": [
+          {
+            "answer": "Respiration, converted to starch for storage, used to make cellulose for cell walls.",
+            "expect": 3
+          },
+          {
+            "answer": "growth, respiration, starch",
+            "expect": 2
+          },
+          {
+            "answer": "to grow, to live, to be green",
+            "expect": 0
+          },
+          {
+            "answer": "glycogen, energy, food",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-uses-of-glucose-q15",
@@ -540,7 +609,39 @@
       "markScheme": [
         "1 mark: cellulose"
       ],
-      "explanation": "X is the cell wall. Cellulose is the main component of plant cell walls and is made from glucose. Do not confuse it with the cell membrane or with starch, which is a storage molecule."
+      "explanation": "X is the cell wall. Cellulose is the main component of plant cell walls and is made from glucose. Do not confuse it with the cell membrane or with starch, which is a storage molecule.",
+      "rubric": {
+        "points": [
+          {
+            "text": "cellulose",
+            "hint": "Name the substance in the cell wall.",
+            "any": [
+              [
+                "cellulose"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Cellulose",
+        "tests": [
+          {
+            "answer": "Cellulose",
+            "expect": 1
+          },
+          {
+            "answer": "starch",
+            "expect": 0
+          },
+          {
+            "answer": "cell membrane",
+            "expect": 0
+          },
+          {
+            "answer": "cellulose",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b4-uses-of-glucose-q16",
@@ -559,7 +660,67 @@
         "1 mark: starch is insoluble",
         "1 mark: so it does not affect the movement of water into or out of cells by osmosis / it stays in the storage cells"
       ],
-      "explanation": "Glucose is soluble and would cause water to move into cells by osmosis. Starch is insoluble, so large amounts can be stored safely."
+      "explanation": "Glucose is soluble and would cause water to move into cells by osmosis. Starch is insoluble, so large amounts can be stored safely.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Starch is insoluble",
+            "hint": "Think about the solubility of starch.",
+            "any": [
+              [
+                "insoluble|not soluble|doesnt dissolve|does not dissolve|cannot dissolve|wont dissolve|will not dissolve"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "starch",
+                  "is|are",
+                  "soluble"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "So it does not affect the movement of water into or out of cells by osmosis / it stays in the storage cells",
+            "hint": "What would dissolved glucose do to water movement?",
+            "any": [
+              [
+                "osmo*"
+              ],
+              [
+                "cannot|cant|not|doesnt|dont|wont|unable",
+                "move|leave|diffuse|escape|pass",
+                "out|cell*"
+              ],
+              [
+                "stay*|remain*|kept|keep*",
+                "cell*|in place"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Starch is insoluble, so it does not affect the movement of water into or out of the cells by osmosis, and it stays in the storage cells.",
+        "tests": [
+          {
+            "answer": "Starch is insoluble, so it does not affect the movement of water into or out of the cells by osmosis, and it stays in the storage cells.",
+            "expect": 2
+          },
+          {
+            "answer": "Starch is insoluble.",
+            "expect": 1
+          },
+          {
+            "answer": "Starch is better for storage.",
+            "expect": 0
+          },
+          {
+            "answer": "Starch is soluble so it is easy to store.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-uses-of-glucose-q17",
@@ -578,7 +739,63 @@
         "1 mark: sugars from glucose are combined with nitrate ions (from the soil) to make amino acids",
         "1 mark: amino acids are joined together to make proteins"
       ],
-      "explanation": "Proteins are chains of amino acids. Amino acids need nitrogen, so plants combine sugars with nitrate ions absorbed from the soil."
+      "explanation": "Proteins are chains of amino acids. Amino acids need nitrogen, so plants combine sugars with nitrate ions absorbed from the soil.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Sugars from glucose are combined with nitrate ions (from the soil) to make amino acids",
+            "hint": "What must glucose be combined with to make amino acids?",
+            "any": [
+              [
+                "glucose|sugar*",
+                "nitrate*",
+                "amino acid*"
+              ]
+            ]
+          },
+          {
+            "text": "Amino acids are joined together to make proteins",
+            "hint": "How are amino acids turned into proteins?",
+            "any": [
+              {
+                "terms": [
+                  "amino acid*",
+                  "join*|link*|bond*|combin*|chain*|together|assembl*|build*|make*|making",
+                  "protein*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "protein*",
+                  "made|built|synthes*|from",
+                  "amino acid*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Sugars from glucose are combined with nitrate ions absorbed from the soil to make amino acids. The amino acids are joined together to make proteins.",
+        "tests": [
+          {
+            "answer": "Sugars from glucose are combined with nitrate ions absorbed from the soil to make amino acids. The amino acids are joined together to make proteins.",
+            "expect": 2
+          },
+          {
+            "answer": "Amino acids are joined together to make proteins.",
+            "expect": 1
+          },
+          {
+            "answer": "Plants absorb proteins from the soil.",
+            "expect": 0
+          },
+          {
+            "answer": "Glucose is turned into protein.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-uses-of-glucose-q18",
@@ -599,7 +816,66 @@
       "markScheme": [
         "1 mark each for any two from: building larger molecules (e.g. proteins, cellulose, starch); active transport of mineral ions into root hair cells; cell division / growth"
       ],
-      "explanation": "Energy from respiration is needed for building large molecules from small ones and for active transport. Plants do not need energy for movement of the whole body or for keeping warm in the way animals do."
+      "explanation": "Energy from respiration is needed for building large molecules from small ones and for active transport. Plants do not need energy for movement of the whole body or for keeping warm in the way animals do.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Building larger molecules (e.g. proteins, cellulose, starch)",
+            "hint": "Think about making big molecules from small ones.",
+            "any": [
+              [
+                "build*|make*|making|synthes*|join*",
+                "molecule*|protein*|cellulose|starch|polymer*|larger|lipid*|amino acid*"
+              ],
+              [
+                "protein synthesis"
+              ]
+            ]
+          },
+          {
+            "text": "Active transport of mineral ions into root hair cells",
+            "hint": "Think about how roots take in mineral ions.",
+            "any": [
+              [
+                "active transport"
+              ],
+              [
+                "absorb*|take* up|uptake|taking up",
+                "mineral*|ions|nitrate*"
+              ]
+            ]
+          },
+          {
+            "text": "Cell division / growth",
+            "hint": "Think about making new cells.",
+            "any": [
+              [
+                "cell division|divid*|mitosis|grow*|growth"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Active transport and making proteins.",
+        "tests": [
+          {
+            "answer": "Active transport and making proteins.",
+            "expect": 2
+          },
+          {
+            "answer": "keeping warm and growth",
+            "expect": 1
+          },
+          {
+            "answer": "moving and breathing",
+            "expect": 0
+          },
+          {
+            "answer": "photosynthesis and transpiration",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-uses-of-glucose-q19",
@@ -618,7 +894,44 @@
       "markScheme": [
         "1 mark: fats or oils"
       ],
-      "explanation": "Plants store glucose as starch, fats or oils. Fats and oils are especially common in seeds."
+      "explanation": "Plants store glucose as starch, fats or oils. Fats and oils are especially common in seeds.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Fats or oils",
+            "hint": "Name a store often found in seeds.",
+            "any": [
+              [
+                "fat|fats|oil|oils|lipid*"
+              ]
+            ],
+            "reject": [
+              [
+                "glycogen"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Oils (or fats)",
+        "tests": [
+          {
+            "answer": "Oils (or fats)",
+            "expect": 1
+          },
+          {
+            "answer": "glycogen",
+            "expect": 0
+          },
+          {
+            "answer": "cellulose",
+            "expect": 0
+          },
+          {
+            "answer": "oils",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b4-uses-of-glucose-q20",
@@ -637,7 +950,39 @@
       "markScheme": [
         "1 mark: nitrate (ions)"
       ],
-      "explanation": "Nitrate ions supply the nitrogen needed in amino acids. 'Nitrogen' alone is not enough, because plants cannot use nitrogen gas from the air."
+      "explanation": "Nitrate ions supply the nitrogen needed in amino acids. 'Nitrogen' alone is not enough, because plants cannot use nitrogen gas from the air.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Nitrate (ions)",
+            "hint": "Name the ion that supplies nitrogen.",
+            "any": [
+              [
+                "nitrate*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Nitrate ions",
+        "tests": [
+          {
+            "answer": "Nitrate ions",
+            "expect": 1
+          },
+          {
+            "answer": "nitrogen",
+            "expect": 0
+          },
+          {
+            "answer": "magnesium",
+            "expect": 0
+          },
+          {
+            "answer": "nitrate",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b4-uses-of-glucose-q21",
@@ -658,7 +1003,65 @@
         "1 mark: to make amino acids / proteins for new cells (e.g. enzymes, membranes)",
         "1 mark: for respiration to transfer energy for cell division / building large molecules"
       ],
-      "explanation": "Every new cell needs a cellulose wall and proteins, and making them uses energy from respiration. So glucose is needed both as a building material and as a fuel."
+      "explanation": "Every new cell needs a cellulose wall and proteins, and making them uses energy from respiration. So glucose is needed both as a building material and as a fuel.",
+      "rubric": {
+        "points": [
+          {
+            "text": "To make cellulose for the cell walls of new cells",
+            "hint": "What does every new plant cell need around it?",
+            "any": [
+              [
+                "cellulose",
+                "wall*"
+              ]
+            ]
+          },
+          {
+            "text": "To make amino acids / proteins for new cells (e.g. enzymes, membranes)",
+            "hint": "What else must be built for new cells?",
+            "any": [
+              [
+                "amino acid*|protein*|enzyme*",
+                "make*|making|made|synthes*|build*|for|need*"
+              ]
+            ]
+          },
+          {
+            "text": "For respiration to transfer energy for cell division / building large molecules",
+            "hint": "What process supplies the energy needed?",
+            "any": [
+              [
+                "respir*",
+                "energy|division|divide|divid*"
+              ]
+            ],
+            "reject": [
+              [
+                "make energy|makes energy|making energy|make more energy|makes more energy|produce energy|produces energy|producing energy|produce more energy|produces more energy|create energy|creates energy|energy is made|energy is produced|energy is created|made energy|produced energy"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Each new cell needs glucose to make cellulose for its cell wall. Glucose is also used to make amino acids, which are built into proteins such as enzymes for the new cells. Glucose is also used in respiration to transfer energy for cell division and for building large molecules.",
+        "tests": [
+          {
+            "answer": "Each new cell needs glucose to make cellulose for its cell wall. Glucose is also used to make amino acids, which are built into proteins such as enzymes for the new cells. Glucose is also used in respiration to transfer energy for cell division and for building large molecules.",
+            "expect": 3
+          },
+          {
+            "answer": "It needs glucose for respiration to release energy for cell division.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is growing.",
+            "expect": 0
+          },
+          {
+            "answer": "To make cellulose for the new cell walls and for respiration to release energy.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "b4-uses-of-glucose-q22",
@@ -679,7 +1082,61 @@
         "1 mark: starch is stored / builds up during the light (from 6 to 18 hours)",
         "1 mark: in the dark starch decreases because it is broken down / converted back into glucose for respiration"
       ],
-      "explanation": "Figure 1 shows starch building up in the light, when excess glucose from photosynthesis is stored as insoluble starch. In the dark the starch mass falls, because starch is broken back down to glucose, which is used in respiration."
+      "explanation": "Figure 1 shows starch building up in the light, when excess glucose from photosynthesis is stored as insoluble starch. In the dark the starch mass falls, because starch is broken back down to glucose, which is used in respiration.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Starch is stored / builds up during the light (from 6 to 18 hours)",
+            "hint": "Use the graph: what happens to starch in the light?",
+            "any": [
+              [
+                "starch",
+                "stored|store*|build*|increase*|made|accumulat*|rise*|goes up",
+                "light|day|6|18|photosynth*|hours"
+              ]
+            ]
+          },
+          {
+            "text": "In the dark starch decreases because it is broken down / converted back into glucose for respiration",
+            "hint": "Use the graph: what happens to starch in the dark, and why?",
+            "any": [
+              {
+                "terms": [
+                  "starch",
+                  "broken down|break*|convert*|turned|changed|back",
+                  "glucose|sugar*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "photosynthes*",
+                "dark|night"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Starch is stored and builds up during the light, from 6 to 18 hours, when photosynthesis makes excess glucose. In the dark the starch decreases because it is broken down and converted back into glucose, which is used in respiration.",
+        "tests": [
+          {
+            "answer": "Starch is stored and builds up during the light, from 6 to 18 hours, when photosynthesis makes excess glucose. In the dark the starch decreases because it is broken down and converted back into glucose, which is used in respiration.",
+            "expect": 2
+          },
+          {
+            "answer": "In the dark the starch is broken down into glucose.",
+            "expect": 1
+          },
+          {
+            "answer": "The plant gets glucose from the soil in the dark.",
+            "expect": 0
+          },
+          {
+            "answer": "The plant photosynthesises at night to make glucose.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-uses-of-glucose-q23",
@@ -698,7 +1155,59 @@
         "1 mark: the iodine turns (from orange-brown to) blue-black",
         "1 mark: shows starch is present, so glucose made in photosynthesis has been converted to starch for storage"
       ],
-      "explanation": "Starch is not made directly by photosynthesis. Its presence shows glucose was made and then converted into starch. The blue-black colour is the positive test."
+      "explanation": "Starch is not made directly by photosynthesis. Its presence shows glucose was made and then converted into starch. The blue-black colour is the positive test.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The iodine turns (from orange-brown to) blue-black",
+            "hint": "Describe the colour change.",
+            "any": [
+              [
+                "blue-black|blue black|black|dark blue|blue"
+              ]
+            ],
+            "reject": [
+              [
+                "stays|remain*",
+                "orange|brown|yellow"
+              ]
+            ]
+          },
+          {
+            "text": "Shows starch is present, so glucose made in photosynthesis has been converted to starch for storage",
+            "hint": "What does the colour show, and what does it tell you happened to the glucose?",
+            "any": [
+              {
+                "terms": [
+                  "glucose|sugar*",
+                  "convert*|turned|stored|store*|made into|changed|into|as",
+                  "starch"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The iodine turns from orange-brown to blue-black. This shows starch is present, so the glucose made in photosynthesis has been converted to starch for storage.",
+        "tests": [
+          {
+            "answer": "The iodine turns from orange-brown to blue-black. This shows starch is present, so the glucose made in photosynthesis has been converted to starch for storage.",
+            "expect": 2
+          },
+          {
+            "answer": "It turns blue-black.",
+            "expect": 1
+          },
+          {
+            "answer": "It goes red.",
+            "expect": 0
+          },
+          {
+            "answer": "The iodine stays orange so there is no starch.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-uses-of-glucose-q24",
@@ -717,7 +1226,60 @@
         "1 mark: starch is used as an energy store",
         "1 mark: cellulose is used to strengthen cell walls"
       ],
-      "explanation": "Both are made by joining glucose molecules, but starch is broken down again for energy when needed, while cellulose stays in the cell wall as a structural material."
+      "explanation": "Both are made by joining glucose molecules, but starch is broken down again for energy when needed, while cellulose stays in the cell wall as a structural material.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Starch is used as an energy store",
+            "hint": "What is starch for?",
+            "any": [
+              [
+                "starch",
+                "store*|storage|stored|reserve"
+              ]
+            ],
+            "reject": [
+              [
+                "cellulose is used as an energy store|cellulose is an energy store|cellulose for storage|cellulose stores energy|cellulose is used for storage|cellulose is a store|cellulose is used to store"
+              ]
+            ]
+          },
+          {
+            "text": "Cellulose is used to strengthen cell walls",
+            "hint": "What is cellulose for?",
+            "any": [
+              [
+                "cellulose",
+                "wall*|structur*|strength*|support*"
+              ]
+            ],
+            "reject": [
+              [
+                "starch strengthen*|starch is used to strengthen|starch makes cell wall*|starch for cell wall*|starch is used for cell wall*|starch is used to make cell wall*|starch is in cell wall*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Starch is used as an energy store, whereas cellulose is used to strengthen cell walls.",
+        "tests": [
+          {
+            "answer": "Starch is used as an energy store, whereas cellulose is used to strengthen cell walls.",
+            "expect": 2
+          },
+          {
+            "answer": "Starch is a store of energy.",
+            "expect": 1
+          },
+          {
+            "answer": "Cellulose is a store of energy and starch strengthens cell walls.",
+            "expect": 0
+          },
+          {
+            "answer": "They are different shapes.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-uses-of-glucose-q25",
@@ -736,7 +1298,60 @@
         "1 mark: glucose contains only carbon, hydrogen and oxygen / no nitrogen",
         "1 mark: amino acids (and proteins) contain nitrogen, so nitrate ions from the soil are needed"
       ],
-      "explanation": "All the elements in glucose come from carbon dioxide and water. Proteins also need nitrogen, which comes from nitrate ions in the soil."
+      "explanation": "All the elements in glucose come from carbon dioxide and water. Proteins also need nitrogen, which comes from nitrate ions in the soil.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Glucose contains only carbon, hydrogen and oxygen / no nitrogen",
+            "hint": "Which elements are in glucose?",
+            "any": [
+              [
+                "no|not|doesnt|without|lack*",
+                "nitrogen"
+              ],
+              [
+                "only|just",
+                "carbon",
+                "hydrogen",
+                "oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "Amino acids (and proteins) contain nitrogen, so nitrate ions from the soil are needed",
+            "hint": "What do proteins contain, and where does the plant get it?",
+            "any": [
+              [
+                "amino acid*|protein*",
+                "nitrogen"
+              ],
+              [
+                "nitrate*",
+                "need*|required|absorb*|soil"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Glucose contains only carbon, hydrogen and oxygen, so it has no nitrogen. Amino acids and proteins contain nitrogen, so nitrate ions from the soil are needed as well.",
+        "tests": [
+          {
+            "answer": "Glucose contains only carbon, hydrogen and oxygen, so it has no nitrogen. Amino acids and proteins contain nitrogen, so nitrate ions from the soil are needed as well.",
+            "expect": 2
+          },
+          {
+            "answer": "Glucose has no nitrogen.",
+            "expect": 1
+          },
+          {
+            "answer": "Glucose is a sugar.",
+            "expect": 0
+          },
+          {
+            "answer": "Proteins are too big.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-uses-of-glucose-q26",
@@ -751,7 +1366,127 @@
         "Level 1 (1 to 2 marks): names one or two uses with little detail.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A full answer covers all five uses and adds a purpose to each one, for example 'cellulose strengthens the cell wall'. Mentioning nitrate ions for amino acids shows depth."
+      "explanation": "A full answer covers all five uses and adds a purpose to each one, for example 'cellulose strengthens the cell wall'. Mentioning nitrate ions for amino acids shows depth.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Used in respiration to transfer energy",
+            "hint": "Name the process that uses glucose for energy.",
+            "any": [
+              [
+                "respir*"
+              ]
+            ]
+          },
+          {
+            "text": "Converted to insoluble starch for storage",
+            "hint": "Name the main storage molecule.",
+            "any": [
+              [
+                "starch"
+              ]
+            ]
+          },
+          {
+            "text": "Converted to fats or oils for storage",
+            "hint": "Name the other store.",
+            "any": [
+              [
+                "fat|fats|oil|oils|lipid*"
+              ]
+            ]
+          },
+          {
+            "text": "Used to make cellulose",
+            "hint": "What is made for cell walls?",
+            "any": [
+              [
+                "cellulose"
+              ]
+            ]
+          },
+          {
+            "text": "Combined with nitrate ions from the soil to make amino acids",
+            "hint": "What must be added to glucose to make amino acids?",
+            "any": [
+              [
+                "nitrate*"
+              ]
+            ]
+          },
+          {
+            "text": "Amino acids used to make proteins",
+            "hint": "What are amino acids used for?",
+            "any": [
+              [
+                "amino acid*",
+                "protein*"
+              ]
+            ]
+          },
+          {
+            "text": "Detail: purpose or location of each use (starch insoluble, cellulose strengthens cell walls, oils in seeds, starch in tubers)",
+            "hint": "Add detail about why or where each one is used.",
+            "any": [
+              [
+                "insoluble|not soluble|doesnt dissolve|does not dissolve|cannot dissolve|wont dissolve|will not dissolve"
+              ],
+              [
+                "cellulose",
+                "strength*|wall*"
+              ],
+              [
+                "seed*"
+              ],
+              [
+                "tuber*|potato*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Glucose is used in respiration to transfer energy. It is converted to insoluble starch for storage, for example in potato tubers, and to fats or oils for storage in seeds. It is used to make cellulose, which strengthens cell walls. Glucose is also combined with nitrate ions from the soil to make amino acids, so the amino acids can be used to make proteins.",
+        "tests": [
+          {
+            "answer": "Glucose is used in respiration to transfer energy. It is converted to insoluble starch for storage, for example in potato tubers, and to fats or oils for storage in seeds. It is used to make cellulose, which strengthens cell walls. Glucose is also combined with nitrate ions from the soil to make amino acids, so the amino acids can be used to make proteins.",
+            "expect": 4
+          },
+          {
+            "answer": "Respiration and starch.",
+            "expect": 2
+          },
+          {
+            "answer": "Glucose is used in respiration, stored as starch and used to make cellulose for cell walls, so the plant can grow. It is also made into proteins.",
+            "expect": 3
+          },
+          {
+            "answer": "It helps the plant grow.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-uses-of-glucose-q27",
@@ -767,7 +1502,186 @@
         "Level 1 (1 to 2 marks): lists simple uses of glucose with little explanation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The best answers separate glucose's two roles: a source of energy (respiration) and a raw material (cellulose, amino acids, starch, oils). They link the soil to nitrate ions for amino acids and explain why starch is an effective store."
+      "explanation": "The best answers separate glucose's two roles: a source of energy (respiration) and a raw material (cellulose, amino acids, starch, oils). They link the soil to nitrate ions for amino acids and explain why starch is an effective store.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Glucose is made in photosynthesis in existing leaves",
+            "hint": "Where does the glucose come from?",
+            "any": [
+              [
+                "photosynthes*",
+                "glucose|leaf|leaves"
+              ]
+            ]
+          },
+          {
+            "text": "Some glucose is used in respiration to transfer energy for building larger molecules and cell division",
+            "hint": "What supplies the energy to build the leaf?",
+            "any": [
+              [
+                "respir*",
+                "energy"
+              ]
+            ],
+            "reject": [
+              [
+                "make energy|makes energy|making energy|make more energy|makes more energy|produce energy|produces energy|producing energy|produce more energy|produces more energy|create energy|creates energy|energy is made|energy is produced|energy is created|made energy|produced energy"
+              ]
+            ]
+          },
+          {
+            "text": "Glucose is converted to cellulose to make and strengthen the cell walls of new cells",
+            "hint": "What is made for the new cell walls?",
+            "any": [
+              [
+                "cellulose",
+                "wall*"
+              ]
+            ]
+          },
+          {
+            "text": "Nitrate ions are absorbed from the soil by root hair cells",
+            "hint": "What does the plant take from the soil to make amino acids?",
+            "any": [
+              [
+                "nitrate*",
+                "soil|root*|absorb*"
+              ]
+            ]
+          },
+          {
+            "text": "Sugars are combined with nitrate ions to make amino acids, which are joined to make proteins (e.g. enzymes)",
+            "hint": "How are proteins for the new cells made?",
+            "any": [
+              {
+                "terms": [
+                  "amino acid*",
+                  "join*|link*|bond*|combin*|chain*|together|assembl*|build*|make*|making",
+                  "protein*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "protein*",
+                  "made|built|synthes*|from",
+                  "amino acid*"
+                ],
+                "ordered": true
+              },
+              [
+                "glucose|sugar*",
+                "nitrate*",
+                "amino acid*"
+              ]
+            ]
+          },
+          {
+            "text": "Other mineral ions from the soil are also used",
+            "hint": "Are any other substances from the soil needed?",
+            "any": [
+              [
+                "mineral*|magnesium|phosphate*|potassium"
+              ]
+            ]
+          },
+          {
+            "text": "Excess glucose is converted to insoluble starch for storage (does not affect osmosis)",
+            "hint": "How is glucose stored, and why in that form?",
+            "any": [
+              [
+                "starch",
+                "insoluble|osmo*"
+              ]
+            ]
+          },
+          {
+            "text": "Some is stored as fats or oils, e.g. in bean seeds",
+            "hint": "What other store is found in seeds?",
+            "any": [
+              [
+                "fat|fats|oil|oils|lipid*",
+                "seed*|store*|storage|stored"
+              ]
+            ]
+          },
+          {
+            "text": "Stored starch is broken down to glucose when needed (e.g. at night)",
+            "hint": "How is the stored energy used later?",
+            "any": [
+              {
+                "terms": [
+                  "starch",
+                  "broken down|break*|convert*|turned|back",
+                  "glucose|sugar*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              3,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              2,
+              3,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Glucose is made by photosynthesis in the existing leaves. Some glucose is used in respiration to transfer energy for building larger molecules and for cell division. Glucose is converted to cellulose to make and strengthen the cell walls of the new cells. Nitrate ions are absorbed from the soil by root hair cells, and sugars are combined with the nitrate ions to make amino acids, which are joined to make proteins such as enzymes. Other mineral ions from the soil are also used. Excess glucose is converted to starch for storage because starch is insoluble, so it does not affect osmosis. Some is stored as oils in the bean seeds. Later, for example at night, the stored starch is broken down to glucose when it is needed.",
+        "tests": [
+          {
+            "answer": "Glucose is made by photosynthesis in the existing leaves. Some glucose is used in respiration to transfer energy for building larger molecules and for cell division. Glucose is converted to cellulose to make and strengthen the cell walls of the new cells. Nitrate ions are absorbed from the soil by root hair cells, and sugars are combined with the nitrate ions to make amino acids, which are joined to make proteins such as enzymes. Other mineral ions from the soil are also used. Excess glucose is converted to starch for storage because starch is insoluble, so it does not affect osmosis. Some is stored as oils in the bean seeds. Later, for example at night, the stored starch is broken down to glucose when it is needed.",
+            "expect": 6
+          },
+          {
+            "answer": "Glucose is used in respiration to release energy. It is made into cellulose for cell walls. It is stored as starch.",
+            "expect": 2
+          },
+          {
+            "answer": "Glucose is used in respiration to release energy for cell division. Glucose makes cellulose for the cell walls. Nitrate ions from the soil are combined with glucose to make amino acids. Amino acids join to make proteins. Excess glucose is stored as starch because it is insoluble.",
+            "expect": 5
+          },
+          {
+            "answer": "The plant uses sunlight to grow.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

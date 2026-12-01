@@ -535,7 +535,56 @@
         "1 mark: purple or black spots develop on the leaves",
         "1 mark: leaves turn yellow and/or drop early"
       ],
-      "explanation": "These are the symptoms described in the specification."
+      "explanation": "These are the symptoms described in the specification.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Purple or black spots develop on the leaves",
+            "hint": "Describe the marks that appear on the leaves.",
+            "any": [
+              [
+                "purple|black|dark",
+                "spot*|patch*|mark*|blotch*"
+              ]
+            ]
+          },
+          {
+            "text": "Leaves turn yellow and / or drop early",
+            "hint": "Describe what then happens to the leaves.",
+            "any": [
+              [
+                "yellow*"
+              ],
+              [
+                "drop*|fall*|fell|lose|lost|loss|shed*|die|dies",
+                "early|off|leaves|leaf"
+              ],
+              [
+                "leaf drop|leaf fall|defoliat*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Purple or black spots develop on the leaves. The leaves often turn yellow and drop early.",
+        "tests": [
+          {
+            "answer": "Purple or black spots develop on the leaves. The leaves often turn yellow and drop early.",
+            "expect": 2
+          },
+          {
+            "answer": "Black spots on the leaves.",
+            "expect": 1
+          },
+          {
+            "answer": "The leaves fall off early.",
+            "expect": 1
+          },
+          {
+            "answer": "A mosaic pattern on the leaves.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-fungal-diseases-q17",
@@ -554,7 +603,53 @@
         "1 mark: using fungicides",
         "1 mark: removing and destroying the affected leaves"
       ],
-      "explanation": "Fungicides kill the fungus; removing and destroying leaves removes sources of spores."
+      "explanation": "Fungicides kill the fungus; removing and destroying leaves removes sources of spores.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Using fungicides",
+            "hint": "Think about a chemical that could be sprayed on.",
+            "any": [
+              [
+                "fungicide*|antifungal|anti-fungal"
+              ]
+            ]
+          },
+          {
+            "text": "Removing and destroying the affected leaves",
+            "hint": "Think about what could be done with the infected leaves.",
+            "any": [
+              [
+                "remov*|destroy*|burn*|cut*|pick*|take* off|took off|prune*|get rid of|dispos*|bin*",
+                "leaf|leaves|infected|affected|part*"
+              ],
+              [
+                "remov*|destroy*|burn*|prune*|pick* off|cut* off"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Spraying with fungicides; removing and destroying the affected leaves.",
+        "tests": [
+          {
+            "answer": "Spraying with fungicides; removing and destroying the affected leaves.",
+            "expect": 2
+          },
+          {
+            "answer": "Burn the infected leaves",
+            "expect": 1
+          },
+          {
+            "answer": "Antibiotics, fungicide",
+            "expect": 1
+          },
+          {
+            "answer": "Antibiotics, more water",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-fungal-diseases-q18",
@@ -576,7 +671,70 @@
         "1 mark: so less photosynthesis takes place",
         "1 mark: so less glucose is made for growth"
       ],
-      "explanation": "The chain is: fewer or damaged leaves, less photosynthesis, less glucose, less growth."
+      "explanation": "The chain is: fewer or damaged leaves, less photosynthesis, less glucose, less growth.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Leaves turn yellow / drop early, so there is less (green) leaf area",
+            "hint": "Describe what happens to the leaves.",
+            "any": [
+              [
+                "yellow*"
+              ],
+              [
+                "drop*|fall*|fell|lose|lost|loss|shed*|die|dies",
+                "early|off|leaves|leaf"
+              ],
+              [
+                "leaf drop|leaf fall|defoliat*"
+              ],
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|smaller|slow*",
+                "leaf area|leaves|leaf|surface area|green|chlorophyll"
+              ]
+            ]
+          },
+          {
+            "text": "So less photosynthesis takes place",
+            "hint": "Which process in the leaves is affected?",
+            "any": [
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|smaller|slow*",
+                "photosynthes*"
+              ]
+            ]
+          },
+          {
+            "text": "So less glucose is made for growth",
+            "hint": "What product does the plant then have less of?",
+            "any": [
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|smaller|slow*",
+                "glucose|sugar*|food|starch|energy"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The leaves turn yellow and drop early, so there is less green leaf area. So less photosynthesis takes place, and less glucose is made for growth.",
+        "tests": [
+          {
+            "answer": "The leaves turn yellow and drop early, so there is less green leaf area. So less photosynthesis takes place, and less glucose is made for growth.",
+            "expect": 3
+          },
+          {
+            "answer": "The leaves fall off so there is less photosynthesis.",
+            "expect": 2
+          },
+          {
+            "answer": "It reduces photosynthesis.",
+            "expect": 1
+          },
+          {
+            "answer": "The fungus eats the roots so it cannot take in water.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-fungal-diseases-q19",
@@ -595,7 +753,49 @@
         "1 mark: the fungus produces spores",
         "1 mark: which are carried by wind or water to other plants"
       ],
-      "explanation": "Spores from infected leaves are carried to healthy leaves by wind or water."
+      "explanation": "Spores from infected leaves are carried to healthy leaves by wind or water.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The fungus produces spores",
+            "hint": "What does the fungus release?",
+            "any": [
+              [
+                "spore*"
+              ]
+            ]
+          },
+          {
+            "text": "Which are carried by wind or water to other plants",
+            "hint": "How do these get from one plant to another?",
+            "any": [
+              [
+                "wind|water|rain*|splash*|air|airborne|blown",
+                "carr*|spread*|blow*|blown|travel*|move*|transport*|splash*|by|in|through"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The fungus produces spores, which are carried by the wind or by water, such as rain splash, to other plants.",
+        "tests": [
+          {
+            "answer": "The fungus produces spores, which are carried by the wind or by water, such as rain splash, to other plants.",
+            "expect": 2
+          },
+          {
+            "answer": "It releases spores.",
+            "expect": 1
+          },
+          {
+            "answer": "It is spread by the wind.",
+            "expect": 1
+          },
+          {
+            "answer": "Insects carry the virus between plants.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-fungal-diseases-q20",
@@ -614,7 +814,57 @@
         "1 mark: removes the fungus / source of spores",
         "1 mark: so fewer spores are spread by wind or water to healthy leaves"
       ],
-      "explanation": "Each infected leaf releases spores. Removing and destroying leaves means fewer spores reach healthy plants."
+      "explanation": "Each infected leaf releases spores. Removing and destroying leaves means fewer spores reach healthy plants.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Removes the fungus / source of spores",
+            "hint": "What is being taken away when the leaves are destroyed?",
+            "any": [
+              [
+                "remov*|destroy*|kill*|get* rid|gets rid|got rid|eliminat*",
+                "fung*|spore*|source|pathogen*|infection"
+              ]
+            ]
+          },
+          {
+            "text": "So fewer spores are spread by wind or water to healthy leaves",
+            "hint": "Think about what then happens to the spread of spores.",
+            "any": [
+              [
+                "fewer|less|no|not|cannot|cant|reduc*|stop*|prevent*",
+                "spore*",
+                "spread*|carr*|reach*|released|blow*|land*|infect*|healthy|other"
+              ],
+              [
+                "fewer|less|no|not|cannot|cant|reduc*|stop*|prevent*",
+                "spread*|reach*|infect*",
+                "healthy|other",
+                "leaf|leaves|plant*|rose*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It removes the fungus and the source of spores, so fewer spores are spread by wind or water to healthy leaves.",
+        "tests": [
+          {
+            "answer": "It removes the fungus and the source of spores, so fewer spores are spread by wind or water to healthy leaves.",
+            "expect": 2
+          },
+          {
+            "answer": "It gets rid of the fungus.",
+            "expect": 1
+          },
+          {
+            "answer": "Fewer spores can reach healthy leaves.",
+            "expect": 1
+          },
+          {
+            "answer": "The plant looks nicer and is healthier.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-fungal-diseases-q21",
@@ -633,7 +883,53 @@
         "1 mark: water splashing on leaves can spread spores between leaves",
         "1 mark: keeping leaves dry makes infection less likely"
       ],
-      "explanation": "Black spot spreads by water, so splashing water on leaves helps spread spores and wet leaves are easier to infect."
+      "explanation": "Black spot spreads by water, so splashing water on leaves helps spread spores and wet leaves are easier to infect.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Water splashing on leaves can spread spores between leaves",
+            "hint": "Think about how black spot is spread.",
+            "any": [
+              [
+                "splash*|water|droplet*",
+                "spore*|spread*|fung*"
+              ]
+            ]
+          },
+          {
+            "text": "Keeping leaves dry makes infection less likely",
+            "hint": "Think about the conditions on the leaf surface.",
+            "any": [
+              [
+                "dry|drier"
+              ],
+              [
+                "wet|damp|moist*",
+                "infect*|grow*|germinat*|fung*|spore*|easier|likely|spread*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Water splashing on the leaves can spread spores between leaves. Keeping the leaves dry makes infection less likely.",
+        "tests": [
+          {
+            "answer": "Water splashing on the leaves can spread spores between leaves. Keeping the leaves dry makes infection less likely.",
+            "expect": 2
+          },
+          {
+            "answer": "The leaves stay dry.",
+            "expect": 1
+          },
+          {
+            "answer": "Splashing water spreads the spores.",
+            "expect": 1
+          },
+          {
+            "answer": "The roots need the water more than the leaves do.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-fungal-diseases-q22",
@@ -655,7 +951,85 @@
       "markScheme": [
         "1 mark each for any two: same variety of rose; same age or size of plants; same volume or concentration of fungicide; same growing conditions (light, temperature, watering); same level of infection at the start"
       ],
-      "explanation": "Only the fungicide treatment should differ between groups, so any difference in spots is due to the fungicide."
+      "explanation": "Only the fungicide treatment should differ between groups, so any difference in spots is due to the fungicide.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Same variety of rose",
+            "hint": "Think about the plants themselves.",
+            "any": [
+              [
+                "variety|type|species|kind|breed",
+                "rose*|plant*"
+              ],
+              [
+                "variety|species"
+              ]
+            ]
+          },
+          {
+            "text": "Same age or size of plants",
+            "hint": "Think about the plants themselves.",
+            "any": [
+              [
+                "age|size|height|old|number of leaves|mass"
+              ]
+            ]
+          },
+          {
+            "text": "Same volume or concentration of fungicide",
+            "hint": "Think about the fungicide.",
+            "any": [
+              [
+                "volume|concentration|amount|dose|quantity|how much|spray*",
+                "fungicide*|chemical|it"
+              ],
+              [
+                "concentration"
+              ]
+            ]
+          },
+          {
+            "text": "Same growing conditions (light, temperature, watering)",
+            "hint": "Think about the conditions the roses grow in.",
+            "any": [
+              [
+                "light*|temperature|water*|soil|fertilis*|fertiliz*|humidity|condition*|sun*|location|nutrient*|ph"
+              ]
+            ]
+          },
+          {
+            "text": "Same level of infection at the start",
+            "hint": "Think about how diseased the roses are before the test.",
+            "any": [
+              [
+                "infect*|spot*|disease*|spore*",
+                "level|amount|number|same|start|how much|severity"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The same variety of rose, and the same volume of fungicide.",
+        "tests": [
+          {
+            "answer": "The same variety of rose, and the same volume of fungicide.",
+            "expect": 2
+          },
+          {
+            "answer": "Temperature, age of the roses",
+            "expect": 2
+          },
+          {
+            "answer": "The type of fungicide, the amount of light",
+            "expect": 1
+          },
+          {
+            "answer": "Make it fair, do it again",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-fungal-diseases-q23",
@@ -671,7 +1045,46 @@
       "markScheme": [
         "1 mark: a chemical that kills fungi"
       ],
-      "explanation": "The suffix '-cide' means killer, so a fungicide kills fungi."
+      "explanation": "The suffix '-cide' means killer, so a fungicide kills fungi.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A chemical that kills fungi",
+            "hint": "Say what kind of substance it is and what it does to which organisms.",
+            "any": [
+              [
+                "kill*|destroy*|get rid of|gets rid of|eliminat*",
+                "fung*|mould*|mold*"
+              ]
+            ],
+            "reject": [
+              [
+                "kill*|destroy*",
+                "bacteri*|bacterium|virus*|viral"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A chemical that kills fungi.",
+        "tests": [
+          {
+            "answer": "A chemical that kills fungi.",
+            "expect": 1
+          },
+          {
+            "answer": "Something that kills fungus.",
+            "expect": 1
+          },
+          {
+            "answer": "A chemical that kills bacteria and fungi.",
+            "expect": 0
+          },
+          {
+            "answer": "A type of fungus.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-fungal-diseases-q24",
@@ -686,7 +1099,128 @@
         "Level 1 (1 to 2 marks): one or two correct symptoms or treatments.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Full marks need both parts of the question: the symptoms and both treatments named in the specification."
+      "explanation": "Full marks need both parts of the question: the symptoms and both treatments named in the specification.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Caused by a fungus",
+            "hint": "What type of pathogen causes black spot?",
+            "any": [
+              [
+                "fung*"
+              ]
+            ]
+          },
+          {
+            "text": "Purple or black spots develop on leaves",
+            "hint": "Describe the marks on the leaves.",
+            "any": [
+              [
+                "purple|black|dark",
+                "spot*|patch*|mark*|blotch*"
+              ]
+            ]
+          },
+          {
+            "text": "Leaves often turn yellow",
+            "hint": "What colour change happens?",
+            "any": [
+              [
+                "yellow*"
+              ]
+            ]
+          },
+          {
+            "text": "Leaves drop early",
+            "hint": "What happens to the leaves after that?",
+            "any": [
+              [
+                "drop*|fall*|fell|lose|lost|loss|shed*|die|dies",
+                "early|off|leaves|leaf"
+              ],
+              [
+                "leaf drop|leaf fall|defoliat*"
+              ]
+            ]
+          },
+          {
+            "text": "Growth reduced because photosynthesis reduced",
+            "hint": "How is the plant's growth affected?",
+            "any": [
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|smaller|slow*",
+                "photosynthes*|growth|grow*"
+              ]
+            ]
+          },
+          {
+            "text": "Treatment: spraying with fungicides",
+            "hint": "Which chemical treatment is used?",
+            "any": [
+              [
+                "fungicide*|antifungal|anti-fungal"
+              ]
+            ]
+          },
+          {
+            "text": "Treatment: removing and destroying affected leaves (e.g. burning), including fallen leaves",
+            "hint": "What can be done with infected leaves?",
+            "any": [
+              [
+                "remov*|destroy*|burn*|cut*|pick*|take* off|took off|prune*|get rid of|dispos*|bin*",
+                "leaf|leaves|infected|affected|part*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              6,
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              6,
+              7
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Rose black spot is caused by a fungus. Purple or black spots develop on the leaves, and the leaves often turn yellow and drop early. This means there is less photosynthesis, so growth is reduced. It is treated by spraying with fungicides, and by removing and destroying the affected leaves, including fallen leaves, for example by burning them.",
+        "tests": [
+          {
+            "answer": "Rose black spot is caused by a fungus. Purple or black spots develop on the leaves, and the leaves often turn yellow and drop early. This means there is less photosynthesis, so growth is reduced. It is treated by spraying with fungicides, and by removing and destroying the affected leaves, including fallen leaves, for example by burning them.",
+            "expect": 4
+          },
+          {
+            "answer": "Black spots appear on the leaves so they fall off early. Use fungicides and burn infected leaves.",
+            "expect": 4
+          },
+          {
+            "answer": "Black spots on the leaves. Spray fungicide.",
+            "expect": 2
+          },
+          {
+            "answer": "The plant gets ill. Give it more water.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-fungal-diseases-q25",
@@ -702,7 +1236,160 @@
         "Level 1 (1 to 2 marks): simple statements about symptoms, spread or control.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Evaluate means weigh up advantages and disadvantages and reach a judgement. The best answers suggest combining fungicides with removing and destroying infected leaves."
+      "explanation": "Evaluate means weigh up advantages and disadvantages and reach a judgement. The best answers suggest combining fungicides with removing and destroying infected leaves.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Fungal pathogen produces spores",
+            "hint": "What does the pathogen release?",
+            "any": [
+              [
+                "spore*"
+              ]
+            ]
+          },
+          {
+            "text": "Spread by wind and by water (rain splash, watering); roses close together so spores easily reach other plants",
+            "hint": "How do the spores get to other roses, and why so easily in a rose garden?",
+            "any": [
+              [
+                "wind|water|rain*|splash*|blown",
+                "spore*|spread*|carr*|blow*|blown|travel*"
+              ],
+              [
+                "close|near|densely|crowded|packed|next to|touching",
+                "plant*|rose*|together|each other"
+              ]
+            ]
+          },
+          {
+            "text": "Effects: purple or black spots, leaves turn yellow and drop early",
+            "hint": "What do infected roses look like?",
+            "any": [
+              [
+                "purple|black|dark",
+                "spot*|patch*|mark*|blotch*"
+              ],
+              [
+                "yellow*"
+              ],
+              [
+                "drop*|fall*|fell|lose|lost|loss|shed*|die|dies",
+                "early|off|leaves|leaf"
+              ],
+              [
+                "leaf drop|leaf fall|defoliat*"
+              ]
+            ]
+          },
+          {
+            "text": "Less leaf area, less photosynthesis, less glucose, reduced growth and fewer flowers",
+            "hint": "Link the leaf damage to the plant's food production and growth.",
+            "any": [
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|smaller|slow*",
+                "photosynthes*|glucose|sugar*"
+              ]
+            ]
+          },
+          {
+            "text": "Fungicides kill the fungus but cost money, need repeated application and may harm other organisms",
+            "hint": "Give an advantage and a disadvantage of fungicides.",
+            "any": [
+              [
+                "fungicide*",
+                "cost*|expensive|money|repeat*|again|harm*|kill* other|pollut*|environment|insect*|wildlife|resist*|toxic*"
+              ]
+            ]
+          },
+          {
+            "text": "Removing and destroying affected leaves removes spore sources but is time-consuming and leaves may be missed",
+            "hint": "Give an advantage and a disadvantage of removing leaves.",
+            "any": [
+              [
+                "time consuming|time-consuming|takes time|take time|takes a long time|lot of time|labour*|labor*|effort|missed|miss some|hard work|lot of work|lots of work"
+              ],
+              [
+                "remov*|destroy*|burn*|pick*",
+                "leaf|leaves",
+                "spore*|source*|spread*|fung*"
+              ]
+            ]
+          },
+          {
+            "text": "Judgement: combining both is most effective; watering at the base, spacing plants or planting resistant varieties also help",
+            "hint": "Reach a judgement on the best approach.",
+            "any": [
+              [
+                "combin*|both|together|best|most effective|overall"
+              ],
+              [
+                "resistant variet*|resistant rose*|resistant plant*|space*|spacing|further apart|at the base|base of"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Black spot is caused by a fungus that produces spores. The spores are spread by wind and by water such as rain splash, and the roses are planted close together, so spores easily reach other plants. Infected roses get purple or black spots, and the leaves turn yellow and drop early. This means there is less leaf area, so less photosynthesis and less glucose, so growth is reduced and there are fewer flowers. Fungicides kill the fungus, but they cost money, need repeated spraying and may harm other organisms. Removing and destroying infected leaves removes the source of spores, but in a large garden it is time-consuming and some leaves may be missed. Overall, combining both methods is most effective, and watering at the base of the plants also helps.",
+        "tests": [
+          {
+            "answer": "Black spot is caused by a fungus that produces spores. The spores are spread by wind and by water such as rain splash, and the roses are planted close together, so spores easily reach other plants. Infected roses get purple or black spots, and the leaves turn yellow and drop early. This means there is less leaf area, so less photosynthesis and less glucose, so growth is reduced and there are fewer flowers. Fungicides kill the fungus, but they cost money, need repeated spraying and may harm other organisms. Removing and destroying infected leaves removes the source of spores, but in a large garden it is time-consuming and some leaves may be missed. Overall, combining both methods is most effective, and watering at the base of the plants also helps.",
+            "expect": 6
+          },
+          {
+            "answer": "The fungus makes spores that are spread by the wind. The leaves get black spots and fall off, so there is less photosynthesis. Spray with fungicide.",
+            "expect": 4
+          },
+          {
+            "answer": "Spores spread in the wind. Leaves get black spots.",
+            "expect": 3
+          },
+          {
+            "answer": "Leaves get black spots. Spray them with fungicide.",
+            "expect": 1
+          },
+          {
+            "answer": "The roses get ill and die. Give them more water.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-fungal-diseases-q26",
@@ -717,7 +1404,140 @@
         "Level 1 (1 to 2 marks): some correct points about one or both diseases with little comparison.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Similarity: both reduce photosynthesis and growth. Differences: pathogen type (fungus versus virus) and symptoms (spots and leaf drop versus mosaic discolouration)."
+      "explanation": "Similarity: both reduce photosynthesis and growth. Differences: pathogen type (fungus versus virus) and symptoms (spots and leaf drop versus mosaic discolouration).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Black spot is caused by a fungus",
+            "hint": "What type of pathogen causes black spot?",
+            "any": [
+              [
+                "fung*"
+              ]
+            ]
+          },
+          {
+            "text": "TMV is caused by a virus",
+            "hint": "What type of pathogen causes TMV?",
+            "any": [
+              [
+                "virus*|viral"
+              ]
+            ],
+            "reject": [
+              [
+                "tmv is a fung*|tmv is caused by a fung*|tmv is a bacteri*|tmv is caused by bacteri*|tmv is caused by a bacteri*"
+              ]
+            ]
+          },
+          {
+            "text": "Black spot gives purple or black spots on leaves, which turn yellow and drop early",
+            "hint": "Describe the symptoms of black spot.",
+            "any": [
+              [
+                "purple|black|dark",
+                "spot*|patch*|mark*|blotch*"
+              ],
+              [
+                "drop*|fall*|fell|lose|lost|loss|shed*|die|dies",
+                "early|off|leaves|leaf"
+              ],
+              [
+                "leaf drop|leaf fall|defoliat*"
+              ]
+            ]
+          },
+          {
+            "text": "TMV gives a mosaic pattern of discolouration on leaves",
+            "hint": "Describe the symptoms of TMV.",
+            "any": [
+              [
+                "mosaic|mottl*|patch*|discolo*"
+              ]
+            ]
+          },
+          {
+            "text": "Both reduce photosynthesis and so reduce growth",
+            "hint": "What effect do both diseases have on the plant?",
+            "any": [
+              [
+                "less|reduc*|lower|decreas*|fewer|not enough|lack*|cannot|cant|unable|smaller|slow*",
+                "photosynthes*"
+              ]
+            ]
+          },
+          {
+            "text": "Black spot spread by water or wind",
+            "hint": "How is black spot spread?",
+            "any": [
+              [
+                "wind|water|rain*|splash*|air|airborne|blown"
+              ]
+            ]
+          },
+          {
+            "text": "Black spot treated with fungicides and removing affected leaves",
+            "hint": "How is black spot treated?",
+            "any": [
+              [
+                "fungicide*|antifungal|anti-fungal"
+              ],
+              [
+                "remov*|destroy*|burn*|cut*|pick*|take* off|took off|prune*|get rid of|dispos*|bin*",
+                "leaf|leaves|infected|affected|part*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              1,
+              2
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Black spot is caused by a fungus, whereas TMV is caused by a virus. Black spot gives purple or black spots on the leaves, which turn yellow and drop early, but TMV gives a mosaic pattern of discolouration. Both reduce photosynthesis, so both reduce the growth of the plant. Black spot is spread by water or wind and can be treated with fungicides.",
+        "tests": [
+          {
+            "answer": "Black spot is caused by a fungus, whereas TMV is caused by a virus. Black spot gives purple or black spots on the leaves, which turn yellow and drop early, but TMV gives a mosaic pattern of discolouration. Both reduce photosynthesis, so both reduce the growth of the plant. Black spot is spread by water or wind and can be treated with fungicides.",
+            "expect": 4
+          },
+          {
+            "answer": "Black spot is a fungus but TMV is a virus. Black spot gives black spots and TMV gives a mosaic pattern.",
+            "expect": 2
+          },
+          {
+            "answer": "Black spot is a fungus but TMV is a virus, so TMV makes a mosaic pattern on the leaves.",
+            "expect": 3
+          },
+          {
+            "answer": "They are both plant diseases.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

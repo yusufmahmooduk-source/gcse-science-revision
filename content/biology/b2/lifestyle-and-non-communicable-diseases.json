@@ -605,7 +605,68 @@
       "markScheme": [
         "1 mark each for any two: lung cancer; lung diseases such as bronchitis or emphysema; cardiovascular disease; low birth weight / premature babies if smoking during pregnancy"
       ],
-      "explanation": "Smoking affects the lungs, the circulatory system and unborn babies."
+      "explanation": "Smoking affects the lungs, the circulatory system and unborn babies.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Lung cancer",
+            "hint": "Think about a cancer caused by smoking.",
+            "any": [
+              [
+                "lung|mouth|throat",
+                "cancer*"
+              ]
+            ]
+          },
+          {
+            "text": "Lung diseases such as bronchitis or emphysema",
+            "hint": "Think about other lung diseases.",
+            "any": [
+              [
+                "bronchitis|emphysema|copd|lung disease*|lung damage|damages the lungs|damage the lungs|damaged lungs"
+              ]
+            ]
+          },
+          {
+            "text": "Cardiovascular disease",
+            "hint": "Think about the heart and blood vessels.",
+            "any": [
+              [
+                "cardiovascular|heart disease*|heart attack*|stroke*|coronary|blood pressure"
+              ]
+            ]
+          },
+          {
+            "text": "Low birth weight / premature babies if smoking during pregnancy",
+            "hint": "Think about effects on unborn babies.",
+            "any": [
+              [
+                "low birth weight|low birthweight|premature|small bab*|underweight bab*|miscarr*|stillbirth*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Lung cancer and cardiovascular disease.",
+        "tests": [
+          {
+            "answer": "Lung cancer and cardiovascular disease.",
+            "expect": 2
+          },
+          {
+            "answer": "Bronchitis and emphysema",
+            "expect": 1
+          },
+          {
+            "answer": "It makes you fat and gives you lung cancer",
+            "expect": 1
+          },
+          {
+            "answer": "Bad breath, yellow teeth",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-lifestyle-and-non-communicable-diseases-q17",
@@ -621,7 +682,40 @@
       "markScheme": [
         "1 mark: Type 2 diabetes"
       ],
-      "explanation": "Obesity is linked to Type 2 diabetes in the specification (also cardiovascular disease)."
+      "explanation": "Obesity is linked to Type 2 diabetes in the specification (also cardiovascular disease).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Type 2 diabetes",
+            "hint": "Name the specific type of the disease.",
+            "any": [
+              [
+                "type 2 diabetes|type two diabetes|type ii diabetes|diabetes|cardiovascular disease|coronary heart disease"
+              ]
+            ],
+            "reject": [
+              [
+                "type 1|type one|type i diabetes"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Type 2 diabetes",
+        "tests": [
+          {
+            "answer": "Type 2 diabetes",
+            "expect": 1
+          },
+          {
+            "answer": "Type 1 diabetes",
+            "expect": 0
+          },
+          {
+            "answer": "Lung cancer",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-lifestyle-and-non-communicable-diseases-q18",
@@ -640,7 +734,56 @@
         "1 mark: increases blood cholesterol / fatty material deposited in coronary arteries",
         "1 mark: arteries narrow, so less blood and oxygen reach the heart muscle"
       ],
-      "explanation": "Diet links to CHD through cholesterol and fatty deposits in the coronary arteries."
+      "explanation": "Diet links to CHD through cholesterol and fatty deposits in the coronary arteries.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Increases blood cholesterol / fatty material deposited in coronary arteries",
+            "hint": "Say what builds up in the blood or arteries.",
+            "any": [
+              [
+                "cholesterol",
+                "increase*|rais*|more|higher|high"
+              ],
+              [
+                "fat*|cholesterol|plaque",
+                "deposit*|build*|built|layer*|accumulat*|collect*"
+              ]
+            ]
+          },
+          {
+            "text": "Arteries narrow, so less blood and oxygen reach the heart muscle",
+            "hint": "Say what happens to the arteries and to the supply to the heart muscle.",
+            "any": [
+              [
+                "narrow*|block*|clog*",
+                "less|reduc*|restrict*|lack|not enough",
+                "blood|oxygen"
+              ],
+              [
+                "oxygen",
+                "less|reduc*|lack*|not enough|starv*",
+                "heart|muscle"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Saturated fat increases blood cholesterol, so fatty material is deposited in the coronary arteries. The arteries narrow, so less blood and oxygen reach the heart muscle.",
+        "tests": [
+          {
+            "answer": "Saturated fat increases blood cholesterol, so fatty material is deposited in the coronary arteries. The arteries narrow, so less blood and oxygen reach the heart muscle.",
+            "expect": 2
+          },
+          {
+            "answer": "It increases cholesterol in the blood.",
+            "expect": 1
+          },
+          {
+            "answer": "Fat clogs up your heart.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-lifestyle-and-non-communicable-diseases-q19",
@@ -658,7 +801,53 @@
         "1 mark: ionising radiation damages DNA / causes mutations",
         "1 mark: which can lead to uncontrolled cell growth and division"
       ],
-      "explanation": "Cancer results from changes in cells leading to uncontrolled division; ionising radiation can cause these changes."
+      "explanation": "Cancer results from changes in cells leading to uncontrolled division; ionising radiation can cause these changes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Ionising radiation damages DNA / causes mutations",
+            "hint": "Say what radiation does to the genetic material.",
+            "any": [
+              [
+                "dna|gene*|chromosome*|genetic material",
+                "damag*|mutat*|change*|alter*|break*"
+              ],
+              [
+                "mutation*|mutate*"
+              ]
+            ]
+          },
+          {
+            "text": "Which can lead to uncontrolled cell growth and division",
+            "hint": "Say what happens to the cells after this damage.",
+            "any": [
+              [
+                "uncontroll*|out of control|uncontrollab*",
+                "divi*|grow*|growth|mitosis|multipl*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Ionising radiation damages DNA and causes mutations, which can lead to uncontrolled cell growth and division.",
+        "tests": [
+          {
+            "answer": "Ionising radiation damages DNA and causes mutations, which can lead to uncontrolled cell growth and division.",
+            "expect": 2
+          },
+          {
+            "answer": "It causes mutations.",
+            "expect": 1
+          },
+          {
+            "answer": "Radiation burns the skin.",
+            "expect": 0
+          },
+          {
+            "answer": "Because it is radioactive.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-lifestyle-and-non-communicable-diseases-q20",
@@ -680,7 +869,66 @@
         "1 mark: effects on families and carers",
         "1 mark: financial cost: cost of treatment and care to health services / lost income or productivity when people cannot work"
       ],
-      "explanation": "Both human and financial costs are needed for full marks."
+      "explanation": "Both human and financial costs are needed for full marks.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Human cost: illness, pain, reduced quality of life or early death",
+            "hint": "Describe the cost to the person who has the disease.",
+            "any": [
+              [
+                "pain|suffer*|quality of life|early death|die early|dies early|diees early|diee early|dieed early|died early|dieing early|diey early|dieies early|diing early|die young|dies young|diees young|diee young|dieed young|died young|dieing young|diey young|dieies young|diing young|premature death|death*|illness|ill health|disabilit*|die"
+              ]
+            ]
+          },
+          {
+            "text": "Effects on families and carers",
+            "hint": "Describe who else is affected.",
+            "any": [
+              [
+                "famil*|carer*|relative*|loved ones|children|parents|friends"
+              ]
+            ]
+          },
+          {
+            "text": "Financial cost: treatment and care for health services / lost income or productivity when people cannot work",
+            "hint": "Describe the money costs.",
+            "any": [
+              [
+                "cost*|money|expensive|pay*|financial|£|spend*",
+                "treat*|care|nhs|health service*|hospital*|medicine*|drug*|research"
+              ],
+              [
+                "lost|lose|loss|less|reduc*",
+                "income|earning*|productiv*|work*|wages|money"
+              ],
+              [
+                "cannot|cant|not|unable",
+                "work*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The human cost is illness, pain, a reduced quality of life or early death. Families and carers are also affected. The financial cost includes the cost of treatment and care to health services, and lost income and productivity when people cannot work.",
+        "tests": [
+          {
+            "answer": "The human cost is illness, pain, a reduced quality of life or early death. Families and carers are also affected. The financial cost includes the cost of treatment and care to health services, and lost income and productivity when people cannot work.",
+            "expect": 3
+          },
+          {
+            "answer": "People suffer pain and their families are affected.",
+            "expect": 2
+          },
+          {
+            "answer": "Treatment is expensive for the NHS.",
+            "expect": 1
+          },
+          {
+            "answer": "They are bad for people.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-lifestyle-and-non-communicable-diseases-q21",
@@ -704,7 +952,75 @@
         "1 mark: other factors could explain both, such as income, amount of exercise or diet at home",
         "1 mark: a causal mechanism would need to be shown / controlled study needed"
       ],
-      "explanation": "Areas with many outlets may differ in many other ways. Only a controlled study or a known mechanism shows causation."
+      "explanation": "Areas with many outlets may differ in many other ways. Only a controlled study or a known mechanism shows causation.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Correlation does not prove causation",
+            "hint": "Say what a correlation can and cannot show.",
+            "any": [
+              [
+                "correlation|link|association|relationship",
+                "not|doesnt|dont|cannot|isnt|only|never",
+                "prove*|mean*|causation|cause*|show*"
+              ],
+              [
+                "correlation",
+                "causation"
+              ]
+            ]
+          },
+          {
+            "text": "Other factors could explain both, such as income, amount of exercise or diet at home",
+            "hint": "Think about other differences between the areas.",
+            "any": [
+              [
+                "other|another|different|third",
+                "factor*|variable*|reason*|cause*"
+              ],
+              [
+                "income|exercise|poverty|wealth|genes|genetic*|activity|deprivation|poorer|poor|money|home diet|diet at home|eat at home"
+              ]
+            ]
+          },
+          {
+            "text": "A causal mechanism would need to be shown / controlled study needed",
+            "hint": "Say what extra evidence would show cause.",
+            "any": [
+              [
+                "mechanism"
+              ],
+              [
+                "control*",
+                "study|experiment*|trial*|investigation|variable*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A correlation does not prove causation. Other factors could explain both, such as income or the amount of exercise people do in each area. To show that fast food causes obesity, a causal mechanism would need to be shown, for example with a controlled study.",
+        "tests": [
+          {
+            "answer": "A correlation does not prove causation. Other factors could explain both, such as income or the amount of exercise people do in each area. To show that fast food causes obesity, a causal mechanism would need to be shown, for example with a controlled study.",
+            "expect": 3
+          },
+          {
+            "answer": "Correlation does not prove causation.",
+            "expect": 1
+          },
+          {
+            "answer": "Other factors like exercise could cause obesity.",
+            "expect": 1
+          },
+          {
+            "answer": "Fast food is unhealthy.",
+            "expect": 0
+          },
+          {
+            "answer": "It proves fast food causes obesity.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-lifestyle-and-non-communicable-diseases-q22",
@@ -724,7 +1040,52 @@
         "1 mark: populations are growing and ageing / more people living longer",
         "1 mark: more people with risk factors such as obesity or smoking in developing countries / more expensive treatments"
       ],
-      "explanation": "More people with risk factors and longer lives mean more cases needing long-term treatment."
+      "explanation": "More people with risk factors and longer lives mean more cases needing long-term treatment.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Populations are growing and ageing / more people living longer",
+            "hint": "Think about changes in the size or age of the world's population.",
+            "any": [
+              [
+                "ageing|aging|older|elderly|live longer|lives longer|livees longer|livee longer|liveed longer|lived longer|liveing longer|livey longer|liveies longer|living longer|life expectancy|growing population|population grow*|populations grow*|populationes grow*|populatione grow*|populationed grow*|populationd grow*|populationing grow*|populationy grow*|populationies grow*|population increas*|populations increas*|populationes increas*|populatione increas*|populationed increas*|populationd increas*|populationing increas*|populationy increas*|populationies increas*|population is getting|bigger population|larger population"
+              ]
+            ]
+          },
+          {
+            "text": "More people with risk factors such as obesity or smoking / more expensive treatments",
+            "hint": "Think about lifestyles, or about treatments.",
+            "any": [
+              [
+                "obes*|overweight|smok*|unhealthy|fast food|sugar*|alcohol|exercise|sedentary|lifestyle*|risk factor*"
+              ],
+              [
+                "expensive|cost*|new|better",
+                "treatment*|drug*|medicine*|technolog*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The world population is growing and ageing, so more people are living longer. More people also have risk factors such as obesity or smoking, especially in developing countries, and treatments are becoming more expensive.",
+        "tests": [
+          {
+            "answer": "The world population is growing and ageing, so more people are living longer. More people also have risk factors such as obesity or smoking, especially in developing countries, and treatments are becoming more expensive.",
+            "expect": 2
+          },
+          {
+            "answer": "People are living longer.",
+            "expect": 1
+          },
+          {
+            "answer": "More people are obese.",
+            "expect": 1
+          },
+          {
+            "answer": "The diseases are spreading more.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-lifestyle-and-non-communicable-diseases-q23",
@@ -744,7 +1105,91 @@
       "markScheme": [
         "1 mark each for any two: stop smoking; exercise regularly; eat less saturated fat / balanced diet; lose weight; reduce alcohol intake"
       ],
-      "explanation": "These reduce cholesterol, blood pressure and damage to arteries."
+      "explanation": "These reduce cholesterol, blood pressure and damage to arteries.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Stop smoking",
+            "hint": "Think about tobacco.",
+            "any": [
+              [
+                "stop*|quit*|give up|giving up|less|reduc*|cut*|avoid*",
+                "smok*|cigarette*|tobacco"
+              ],
+              [
+                "not|dont|never|no",
+                "smok*|cigarette*"
+              ]
+            ]
+          },
+          {
+            "text": "Exercise regularly",
+            "hint": "Think about physical activity.",
+            "any": [
+              [
+                "exercise*|active|sport*|gym|walk*|run*|physical activity|cycl*|swim*"
+              ]
+            ]
+          },
+          {
+            "text": "Eat less saturated fat / balanced diet",
+            "hint": "Think about what is eaten.",
+            "any": [
+              [
+                "healthy|healthily|healthier|balanced|less|reduc*|low|cut*|avoid*",
+                "diet|fat*|cholesterol|salt|food|eat*"
+              ],
+              [
+                "not|dont",
+                "fat*|fatty|junk|fast food"
+              ]
+            ]
+          },
+          {
+            "text": "Lose weight",
+            "hint": "Think about body mass.",
+            "any": [
+              [
+                "lose weight|losing weight|weight loss|lose some weight|healthy weight|less weight|reduc weight|reducs weight|reduces weight|reduce weight|reduced weight|reducd weight|reducing weight|reducy weight|reducies weight|lower weight|lowers weight|loweres weight|lowere weight|lowered weight|lowerd weight|lowering weight|lowery weight|loweries weight|lose fat"
+              ]
+            ]
+          },
+          {
+            "text": "Reduce alcohol intake",
+            "hint": "Think about drinks.",
+            "any": [
+              [
+                "less|reduc*|cut*|stop*|avoid*|limit*|moderat*|quit*",
+                "alcohol|drink*"
+              ],
+              [
+                "not|dont|no",
+                "alcohol|drink*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Stop smoking and exercise regularly.",
+        "tests": [
+          {
+            "answer": "Stop smoking and exercise regularly.",
+            "expect": 2
+          },
+          {
+            "answer": "Don't smoke, eat less saturated fat",
+            "expect": 2
+          },
+          {
+            "answer": "Take statins, eat healthily",
+            "expect": 1
+          },
+          {
+            "answer": "Smoke more and drink more",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-lifestyle-and-non-communicable-diseases-q24",
@@ -797,7 +1242,133 @@
         "Level 1 (1 to 2 marks): some effects of smoking or alcohol given, with limited detail.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Cover smoking, alcohol and pregnancy for Level 2."
+      "explanation": "Cover smoking, alcohol and pregnancy for Level 2.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Smoking: tar contains carcinogens causing lung cancer",
+            "hint": "Describe the link between smoking and cancer.",
+            "any": [
+              [
+                "lung",
+                "cancer*"
+              ],
+              [
+                "carcinogen*"
+              ]
+            ]
+          },
+          {
+            "text": "Smoking: lung diseases such as bronchitis and emphysema",
+            "hint": "Name other lung diseases caused by smoking.",
+            "any": [
+              [
+                "bronchitis|emphysema|copd|lung disease*|lung damage|damages the lungs|damage the lungs|damage to the lungs"
+              ]
+            ]
+          },
+          {
+            "text": "Smoking: increased risk of cardiovascular disease (damaged arteries, raised blood pressure, carbon monoxide)",
+            "hint": "Describe an effect of smoking on the heart and blood vessels.",
+            "any": [
+              [
+                "cardiovascular|heart disease*|heart attack*|stroke*|coronary|blood pressure|arteries|carbon monoxide"
+              ]
+            ]
+          },
+          {
+            "text": "Alcohol: liver damage (cirrhosis)",
+            "hint": "Describe an effect of alcohol on an organ that breaks it down.",
+            "any": [
+              [
+                "liver",
+                "damag*|cirrhosis|disease*|harm*|failure"
+              ],
+              [
+                "cirrhosis"
+              ]
+            ]
+          },
+          {
+            "text": "Alcohol: affects brain function, slows reactions, long-term brain damage",
+            "hint": "Describe an effect of alcohol on the nervous system.",
+            "any": [
+              [
+                "brain|reaction*|nervous system|coordination|judgement|judgment"
+              ]
+            ]
+          },
+          {
+            "text": "Smoking in pregnancy: less oxygen to the fetus, low birth weight, premature birth",
+            "hint": "Describe how smoking affects an unborn baby.",
+            "any": [
+              [
+                "low birth weight|low birthweight|premature|small bab*|underweight|birth weight|miscarr*|stillbirth*"
+              ],
+              [
+                "oxygen",
+                "fetus|foetus|baby|babies|unborn"
+              ]
+            ]
+          },
+          {
+            "text": "Alcohol in pregnancy: damages the baby's brain and organs (fetal alcohol syndrome)",
+            "hint": "Describe how alcohol affects an unborn baby.",
+            "any": [
+              [
+                "fetal alcohol|foetal alcohol"
+              ],
+              [
+                "alcohol|drink*",
+                "baby|babies|fetus|foetus|unborn",
+                "damag*|harm*|brain|organ*|develop*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              4,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Tar in cigarette smoke contains carcinogens, which cause lung cancer. Smoking also causes lung diseases such as bronchitis and emphysema, and it increases the risk of cardiovascular disease because it damages arteries and raises blood pressure. Alcohol damages the liver, causing cirrhosis, and it affects brain function, slowing reactions. If a pregnant woman smokes, carbon monoxide reduces the oxygen reaching the fetus, so the baby may have a low birth weight or be born prematurely. Drinking alcohol in pregnancy can damage the baby's brain and organs, causing fetal alcohol syndrome.",
+        "tests": [
+          {
+            "answer": "Tar in cigarette smoke contains carcinogens, which cause lung cancer. Smoking also causes lung diseases such as bronchitis and emphysema, and it increases the risk of cardiovascular disease because it damages arteries and raises blood pressure. Alcohol damages the liver, causing cirrhosis, and it affects brain function, slowing reactions. If a pregnant woman smokes, carbon monoxide reduces the oxygen reaching the fetus, so the baby may have a low birth weight or be born prematurely. Drinking alcohol in pregnancy can damage the baby's brain and organs, causing fetal alcohol syndrome.",
+            "expect": 4
+          },
+          {
+            "answer": "Smoking causes lung cancer and heart disease. Alcohol damages the liver.",
+            "expect": 3
+          },
+          {
+            "answer": "Smoking causes lung cancer and alcohol damages the liver.",
+            "expect": 2
+          },
+          {
+            "answer": "Smoking and drinking are bad for you.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-lifestyle-and-non-communicable-diseases-q27",
@@ -813,7 +1384,176 @@
         "Level 1 (1 to 2 marks): simple statements about the link or costs.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Top answers show why other variables must be controlled, explain what extra evidence proves causation, and link to costs."
+      "explanation": "Top answers show why other variables must be controlled, explain what extra evidence proves causation, and link to costs.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Large, representative sample",
+            "hint": "Describe the sample of people needed.",
+            "any": [
+              [
+                "large|big|lots of people|many people|thousands|representative|random*"
+              ]
+            ]
+          },
+          {
+            "text": "Record sugar intake (e.g. diet questionnaire)",
+            "hint": "Say how sugar intake is measured.",
+            "any": [
+              [
+                "sugar",
+                "record*|measur*|questionnaire*|survey*|diary|monitor*|track*|how much|intake|amount"
+              ]
+            ]
+          },
+          {
+            "text": "Record whether people develop Type 2 diabetes over time",
+            "hint": "Say how the outcome is measured.",
+            "any": [
+              [
+                "diabetes",
+                "record*|develop*|monitor*|test*|track*|who gets|whether|how many|number"
+              ]
+            ]
+          },
+          {
+            "text": "Control or record other factors such as obesity, exercise, age, family history",
+            "hint": "Say what else must be controlled or recorded.",
+            "any": [
+              [
+                "control*|account for|same|similar|match*|record*|take into account",
+                "obes*|weight|exercise|age|family history|genes|genetic*|other factor*|other variable*"
+              ]
+            ]
+          },
+          {
+            "text": "A correlation shows a link only; other factors such as obesity could explain both",
+            "hint": "Explain what a correlation can and cannot show.",
+            "any": [
+              [
+                "correlation|link|association|relationship",
+                "not|doesnt|dont|cannot|isnt|only|never",
+                "prove*|mean*|causation|cause*|show*"
+              ],
+              [
+                "correlation",
+                "causation"
+              ],
+              [
+                "obes*|other factor*|another factor",
+                "explain*|both|instead|actual cause|real cause"
+              ]
+            ]
+          },
+          {
+            "text": "Causal mechanism needs evidence of how sugar affects the body (e.g. weight gain leading to cells not responding to insulin)",
+            "hint": "Explain what extra evidence would prove cause.",
+            "any": [
+              [
+                "mechanism"
+              ],
+              [
+                "insulin",
+                "respond*|resist*|cells|stop*"
+              ]
+            ]
+          },
+          {
+            "text": "Experimental or long-term studies, repeated by other scientists, peer review",
+            "hint": "Say how the findings could be checked.",
+            "any": [
+              [
+                "repeat*|peer review*|peer-review*|other scientists|long term|long-term|over time|over many years|reproduc*"
+              ]
+            ]
+          },
+          {
+            "text": "Human cost: reduced quality of life, complications such as blindness and amputation, early death",
+            "hint": "Give a human reason the research matters.",
+            "any": [
+              [
+                "quality of life|blind*|amputat*|early death|die early|dies early|diees early|diee early|dieed early|died early|dieing early|diey early|dieies early|diing early|pain|suffer*|complication*|kidney failure|heart disease"
+              ]
+            ]
+          },
+          {
+            "text": "Financial cost to health services of treatment and complications, lost productivity",
+            "hint": "Give a financial reason the research matters.",
+            "any": [
+              [
+                "cost*|money|expensive|financial|£|productiv*|spend*",
+                "treat*|nhs|health service*|care|work*|countr*|government|drug*|insulin|economy"
+              ]
+            ]
+          },
+          {
+            "text": "Findings could guide public health advice or policy",
+            "hint": "Say how the results could be used.",
+            "any": [
+              [
+                "advice|advise|policy|policies|public health|sugar tax|campaign*|guideline*|educat*|prevent*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              5,
+              8,
+              9
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Scientists should study a large, representative sample of people. They should record each person's sugar intake with a diet questionnaire and record whether they develop Type 2 diabetes over several years. They must control or record other factors such as obesity, exercise, age and family history, because these also affect the risk. If people with high sugar intake are more likely to get diabetes, this only shows a correlation, because another factor such as obesity could explain both. To prove a causal mechanism they need evidence of how sugar affects the body, for example weight gain leading to body cells not responding to insulin. The study should be repeated by other scientists and peer reviewed. The research is important because Type 2 diabetes reduces quality of life and causes complications such as blindness and amputation, and early death. It also has a high financial cost to health services for treatment, and causes lost productivity. The findings could guide public health advice, such as a sugar tax.",
+        "tests": [
+          {
+            "answer": "Scientists should study a large, representative sample of people. They should record each person's sugar intake with a diet questionnaire and record whether they develop Type 2 diabetes over several years. They must control or record other factors such as obesity, exercise, age and family history, because these also affect the risk. If people with high sugar intake are more likely to get diabetes, this only shows a correlation, because another factor such as obesity could explain both. To prove a causal mechanism they need evidence of how sugar affects the body, for example weight gain leading to body cells not responding to insulin. The study should be repeated by other scientists and peer reviewed. The research is important because Type 2 diabetes reduces quality of life and causes complications such as blindness and amputation, and early death. It also has a high financial cost to health services for treatment, and causes lost productivity. The findings could guide public health advice, such as a sugar tax.",
+            "expect": 6
+          },
+          {
+            "answer": "Use a large sample and record how much sugar people eat. A correlation does not prove that sugar causes diabetes. Diabetes costs the NHS a lot of money for treatment.",
+            "expect": 4
+          },
+          {
+            "answer": "Diabetes can cause blindness.",
+            "expect": 1
+          },
+          {
+            "answer": "Sugar is bad for you.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

@@ -518,7 +518,48 @@
       "markScheme": [
         "1 mark: 2,5"
       ],
-      "explanation": "7 electrons: 2 in the first shell, 5 in the second."
+      "explanation": "7 electrons: 2 in the first shell, 5 in the second.",
+      "rubric": {
+        "points": [
+          {
+            "text": "2,5",
+            "hint": "Put the 7 electrons into shells, filling the first shell first.",
+            "any": [
+              [
+                "2 5|2.5|2-5"
+              ]
+            ],
+            "reject": [
+              [
+                "5 2|5.2|5-2|2 8 5|2.8.5|2-8-5"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "2,5",
+        "tests": [
+          {
+            "answer": "2,5",
+            "expect": 1
+          },
+          {
+            "answer": "2.5",
+            "expect": 1
+          },
+          {
+            "answer": "5,2",
+            "expect": 0
+          },
+          {
+            "answer": "2,8,5",
+            "expect": 0
+          },
+          {
+            "answer": "It has 7 electrons.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-electronic-structure-q19",
@@ -535,7 +576,44 @@
         "1 mark: (a) 2,8,2",
         "1 mark: (b) 2,8,3"
       ],
-      "explanation": "Fill 2 then 8, then put the rest in the third shell."
+      "explanation": "Fill 2 then 8, then put the rest in the third shell.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(a) 2,8,2",
+            "hint": "Fill magnesium's 12 electrons into shells.",
+            "any": [
+              [
+                "2 8 2|2.8.2|2-8-2"
+              ]
+            ]
+          },
+          {
+            "text": "(b) 2,8,3",
+            "hint": "Fill aluminium's 13 electrons into shells.",
+            "any": [
+              [
+                "2 8 3|2.8.3|2-8-3"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "(a) 2,8,2 (b) 2,8,3",
+        "tests": [
+          {
+            "answer": "(a) 2,8,2 (b) 2,8,3",
+            "expect": 2
+          },
+          {
+            "answer": "(a) 2,8,2 (b) 2,11",
+            "expect": 1
+          },
+          {
+            "answer": "(a) 2,10 (b) 2,11",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-electronic-structure-q20",
@@ -554,7 +632,44 @@
       "markScheme": [
         "1 mark: calcium"
       ],
-      "explanation": "2 + 8 + 8 + 2 = 20 electrons, so the atomic number is 20: calcium."
+      "explanation": "2 + 8 + 8 + 2 = 20 electrons, so the atomic number is 20: calcium.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Calcium",
+            "hint": "Add up the electrons to find the atomic number.",
+            "any": [
+              [
+                "calcium|ca"
+              ]
+            ],
+            "reject": [
+              [
+                "magnesium|potassium|argon|scandium|chlorine|sodium"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Calcium",
+        "tests": [
+          {
+            "answer": "Calcium",
+            "expect": 1
+          },
+          {
+            "answer": "Ca",
+            "expect": 1
+          },
+          {
+            "answer": "Argon",
+            "expect": 0
+          },
+          {
+            "answer": "Calcium or potassium",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-electronic-structure-q21",
@@ -574,7 +689,68 @@
         "1 mark: the second shell can hold a maximum of 8 electrons",
         "1 mark: so once it is full the 11th electron goes into the next (third) shell, the lowest available energy level"
       ],
-      "explanation": "Electrons fill the lowest available energy level, but each shell has a maximum capacity."
+      "explanation": "Electrons fill the lowest available energy level, but each shell has a maximum capacity.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The second shell can hold a maximum of 8 electrons",
+            "hint": "Think about how many electrons the second shell can hold.",
+            "any": [
+              [
+                "second|2nd|shell*|energy level*",
+                "8|eight",
+                "max*|hold*|full|only|most|up to|take*|capacity"
+              ],
+              [
+                "second|2nd",
+                "full"
+              ]
+            ],
+            "reject": [
+              [
+                "second shell|2nd shell",
+                "hold*|take*",
+                "9|nine"
+              ]
+            ]
+          },
+          {
+            "text": "So the 11th electron goes into the next (third) shell, the lowest available energy level",
+            "hint": "Say where the last electron goes and why.",
+            "any": [
+              [
+                "go*|put|placed|move*|added|enter*|occup*|into",
+                "next|third|3rd|new|another",
+                "shell|energy level"
+              ],
+              [
+                "lowest",
+                "available|empty",
+                "energy level|shell"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The second shell can hold a maximum of 8 electrons, so once it is full the 11th electron goes into the next shell, the third shell, which is the lowest available energy level.",
+        "tests": [
+          {
+            "answer": "The second shell can hold a maximum of 8 electrons, so once it is full the 11th electron goes into the next shell, the third shell, which is the lowest available energy level.",
+            "expect": 2
+          },
+          {
+            "answer": "The second shell can only hold 8 electrons.",
+            "expect": 1
+          },
+          {
+            "answer": "Because sodium is in Group 1.",
+            "expect": 0
+          },
+          {
+            "answer": "The second shell can hold 9 electrons but it is more stable with 8.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-electronic-structure-q22",
@@ -594,7 +770,53 @@
         "1 mark: a nucleus with three shells (circles) around it",
         "1 mark: 2 electrons in the first shell, 8 in the second and 4 in the third (2,8,4)"
       ],
-      "explanation": "The diagram must match the written structure 2,8,4."
+      "explanation": "The diagram must match the written structure 2,8,4.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A nucleus with three shells (circles) around it",
+            "hint": "Say how many shells the diagram would show.",
+            "any": [
+              [
+                "three|3",
+                "shell*|circle*|ring*|energy level*|orbit*"
+              ]
+            ]
+          },
+          {
+            "text": "2 electrons in the first shell, 8 in the second and 4 in the third (2,8,4)",
+            "hint": "Say how many electrons go in each shell.",
+            "any": [
+              [
+                "2 8 4|2.8.4|2-8-4"
+              ],
+              [
+                "2|two",
+                "first",
+                "8|eight",
+                "second",
+                "4|four",
+                "third|outer"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It would show a nucleus with three shells around it, with 2 electrons in the first shell, 8 in the second shell and 4 in the third shell (2,8,4).",
+        "tests": [
+          {
+            "answer": "It would show a nucleus with three shells around it, with 2 electrons in the first shell, 8 in the second shell and 4 in the third shell (2,8,4).",
+            "expect": 2
+          },
+          {
+            "answer": "It has the structure 2,8,4.",
+            "expect": 1
+          },
+          {
+            "answer": "It shows 14 electrons around the nucleus.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-electronic-structure-q23",
@@ -631,7 +853,46 @@
       "markScheme": [
         "1 mark: each has one electron in its outer shell"
       ],
-      "explanation": "This is why these elements are in the same group and have similar chemical properties."
+      "explanation": "This is why these elements are in the same group and have similar chemical properties.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Each has one electron in its outer shell",
+            "hint": "Look at the last number in each structure.",
+            "any": [
+              [
+                "one|1|single|an|only one",
+                "electron*",
+                "outer*|last|valence|highest"
+              ]
+            ],
+            "reject": [
+              [
+                "same number of shells"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "They each have one electron in their outer shell.",
+        "tests": [
+          {
+            "answer": "They each have one electron in their outer shell.",
+            "expect": 1
+          },
+          {
+            "answer": "They all have 1 outer electron.",
+            "expect": 1
+          },
+          {
+            "answer": "They have the same number of shells.",
+            "expect": 0
+          },
+          {
+            "answer": "They are all metals.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-electronic-structure-q24",
@@ -649,7 +910,56 @@
         "1 mark: (for the first 20 elements) the third shell holds 8 electrons before the fourth shell is used",
         "1 mark: correct structure 2,8,8,1"
       ],
-      "explanation": "The 19th electron goes into the fourth shell, giving 2,8,8,1."
+      "explanation": "The 19th electron goes into the fourth shell, giving 2,8,8,1.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The third shell holds 8 electrons before the fourth shell is used (for the first 20 elements)",
+            "hint": "Think about how many electrons the third shell holds before the next shell is used.",
+            "any": [
+              [
+                "third|3rd",
+                "8|eight",
+                "hold*|max*|full|only|up to|take*|capacity|most|before"
+              ],
+              [
+                "third|3rd",
+                "cannot|cant|not",
+                "9|nine"
+              ],
+              [
+                "fourth|4th|next|new",
+                "shell|energy level",
+                "go*|put|placed|move*|added|enter*|start*|used|into"
+              ]
+            ]
+          },
+          {
+            "text": "Correct structure 2,8,8,1",
+            "hint": "Give the correct electronic structure.",
+            "any": [
+              [
+                "2 8 8 1|2.8.8.1|2-8-8-1"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "For the first 20 elements, the third shell holds 8 electrons before the fourth shell is used, so the 19th electron goes into the fourth shell. The correct structure is 2,8,8,1.",
+        "tests": [
+          {
+            "answer": "For the first 20 elements, the third shell holds 8 electrons before the fourth shell is used, so the 19th electron goes into the fourth shell. The correct structure is 2,8,8,1.",
+            "expect": 2
+          },
+          {
+            "answer": "It should be 2,8,8,1.",
+            "expect": 1
+          },
+          {
+            "answer": "It should be 2,8,9 because there are 19 electrons.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-electronic-structure-q25",
@@ -668,7 +978,59 @@
         "1 mark: atomic number 15",
         "1 mark: phosphorus"
       ],
-      "explanation": "Three numbers means three shells. 2 + 8 + 5 = 15 electrons, which equals the atomic number in an atom. Element 15 is phosphorus."
+      "explanation": "Three numbers means three shells. 2 + 8 + 5 = 15 electrons, which equals the atomic number in an atom. Element 15 is phosphorus.",
+      "rubric": {
+        "points": [
+          {
+            "text": "3 occupied shells",
+            "hint": "Count the numbers in the structure.",
+            "any": [
+              [
+                "three|3",
+                "shell*|energy level*"
+              ]
+            ]
+          },
+          {
+            "text": "Atomic number 15",
+            "hint": "Add up the electrons.",
+            "any": [
+              [
+                "15|fifteen"
+              ]
+            ]
+          },
+          {
+            "text": "Phosphorus",
+            "hint": "Name the element with that atomic number.",
+            "any": [
+              [
+                "phosphorus|phosphorous"
+              ]
+            ],
+            "reject": [
+              [
+                "nitrogen|sulfur|sulphur|silicon|arsenic"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It has 3 occupied shells, its atomic number is 15 and the element is phosphorus.",
+        "tests": [
+          {
+            "answer": "It has 3 occupied shells, its atomic number is 15 and the element is phosphorus.",
+            "expect": 3
+          },
+          {
+            "answer": "3 shells, atomic number 15, nitrogen",
+            "expect": 2
+          },
+          {
+            "answer": "It is in Group 5.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-electronic-structure-q26",
@@ -682,7 +1044,112 @@
         "Level 2 (3 to 4 marks): correct structure 2,8,7 with a clear explanation of filling the lowest energy levels first and the shell capacities.",
         "Level 1 (1 to 2 marks): correct or nearly correct structure with little explanation, or a correct statement about energy levels."
       ],
-      "explanation": "Linking the number of electrons to the atomic number and then filling 2, 8, 7 gives full marks."
+      "explanation": "Linking the number of electrons to the atomic number and then filling 2, 8, 7 gives full marks.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A chlorine atom has 17 electrons (equal to the atomic number / number of protons)",
+            "hint": "Say how many electrons the atom has and why.",
+            "any": [
+              [
+                "17|seventeen",
+                "electron*"
+              ]
+            ]
+          },
+          {
+            "text": "Electrons occupy the lowest available energy levels first (innermost shells, closest to the nucleus)",
+            "hint": "Explain the order in which shells are filled.",
+            "any": [
+              [
+                "lowest|innermost|inner|closest|nearest",
+                "energy level*|shell*|nucleus",
+                "fill*|first|occup*|go*|before"
+              ]
+            ]
+          },
+          {
+            "text": "The first shell holds 2",
+            "hint": "Say how many electrons go in the first shell.",
+            "any": [
+              [
+                "first|1st|innermost",
+                "shell|energy level",
+                "2|two"
+              ]
+            ]
+          },
+          {
+            "text": "The second shell holds 8",
+            "hint": "Say how many electrons go in the second shell.",
+            "any": [
+              [
+                "second|2nd",
+                "shell|energy level",
+                "8|eight"
+              ]
+            ]
+          },
+          {
+            "text": "The remaining 7 go into the third (outer) shell",
+            "hint": "Say where the remaining electrons go.",
+            "any": [
+              [
+                "third|3rd|outer*",
+                "7|seven"
+              ]
+            ]
+          },
+          {
+            "text": "Electronic structure 2,8,7",
+            "hint": "Write the electronic structure.",
+            "any": [
+              [
+                "2 8 7|2.8.7|2-8-7"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "A chlorine atom has 17 electrons, because the number of electrons equals the atomic number. Electrons occupy the lowest available energy levels first, which are the shells closest to the nucleus. The first shell holds 2 electrons, then the second shell holds 8 electrons, so the remaining 7 electrons go into the third shell. The electronic structure is 2,8,7, with 7 electrons in the outer shell.",
+        "tests": [
+          {
+            "answer": "A chlorine atom has 17 electrons, because the number of electrons equals the atomic number. Electrons occupy the lowest available energy levels first, which are the shells closest to the nucleus. The first shell holds 2 electrons, then the second shell holds 8 electrons, so the remaining 7 electrons go into the third shell. The electronic structure is 2,8,7, with 7 electrons in the outer shell.",
+            "expect": 4
+          },
+          {
+            "answer": "Chlorine has 17 electrons. Its structure is 2,8,7.",
+            "expect": 2
+          },
+          {
+            "answer": "Chlorine has electrons in shells around the nucleus.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c1-electronic-structure-q27",
@@ -717,7 +1184,178 @@
         "Level 2 (3 to 4 marks): at least two structures correct with some comparison and a link to properties.",
         "Level 1 (1 to 2 marks): one or more correct structures, with little comparison."
       ],
-      "explanation": "Outer-shell electrons determine chemical properties, so F and Cl (7 outer electrons) are similar and Ar (full shell) is unreactive."
+      "explanation": "Outer-shell electrons determine chemical properties, so F and Cl (7 outer electrons) are similar and Ar (full shell) is unreactive.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Fluorine 2,7",
+            "hint": "Write the electronic structure of fluorine.",
+            "any": [
+              [
+                "2 7|2.7|2-7"
+              ]
+            ]
+          },
+          {
+            "text": "Chlorine 2,8,7",
+            "hint": "Write the electronic structure of chlorine.",
+            "any": [
+              [
+                "2 8 7|2.8.7|2-8-7"
+              ]
+            ]
+          },
+          {
+            "text": "Argon 2,8,8",
+            "hint": "Write the electronic structure of argon.",
+            "any": [
+              [
+                "2 8 8|2.8.8|2-8-8"
+              ]
+            ]
+          },
+          {
+            "text": "Electrons fill the lowest energy levels first: 2 in the first shell, up to 8 in the next",
+            "hint": "Explain how the shells are filled.",
+            "any": [
+              [
+                "lowest|innermost|inner|closest",
+                "energy level*|shell*"
+              ],
+              [
+                "first",
+                "2|two",
+                "8|eight"
+              ]
+            ]
+          },
+          {
+            "text": "Fluorine has 2 occupied shells; chlorine and argon have 3",
+            "hint": "Compare the number of shells.",
+            "any": [
+              [
+                "fluorine",
+                "two|2",
+                "shell*"
+              ],
+              [
+                "chlorine|argon",
+                "three|3|same number of",
+                "shell*"
+              ]
+            ]
+          },
+          {
+            "text": "Fluorine and chlorine both have 7 outer electrons",
+            "hint": "Compare the outer electrons of fluorine and chlorine.",
+            "any": [
+              [
+                "fluorine|both",
+                "chlorine|both",
+                "7|seven|same number",
+                "outer*|last shell|valence"
+              ]
+            ]
+          },
+          {
+            "text": "Argon has 8 outer electrons (a full outer shell)",
+            "hint": "Describe argon's outer shell.",
+            "any": [
+              [
+                "argon",
+                "full|complete|8|eight|stable",
+                "outer*"
+              ]
+            ]
+          },
+          {
+            "text": "Same number of outer electrons means similar chemical properties, so fluorine and chlorine react in similar ways",
+            "hint": "Link outer electrons to chemical properties.",
+            "any": [
+              [
+                "fluorine|chlorine|outer|both",
+                "similar|same|alike",
+                "propert*|react*"
+              ]
+            ]
+          },
+          {
+            "text": "Argon has a full outer shell so it is unreactive",
+            "hint": "Say what argon's structure suggests about its reactivity.",
+            "any": [
+              [
+                "argon",
+                "unreactive|inert|stable|noble"
+              ],
+              [
+                "argon",
+                "not|doesnt|dont|wont",
+                "react*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              3,
+              8,
+              9
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Fluorine is 2,7, chlorine is 2,8,7 and argon is 2,8,8. Electrons fill the lowest energy levels first, with 2 in the first shell and up to 8 in the next shells. Fluorine has two occupied shells, while chlorine and argon have three shells. Fluorine and chlorine both have 7 outer electrons, but argon has 8 outer electrons, which is a full outer shell. Elements with the same number of outer electrons have similar chemical properties, so fluorine and chlorine should react in similar ways. Argon has a full outer shell, so it is unreactive.",
+        "tests": [
+          {
+            "answer": "Fluorine is 2,7, chlorine is 2,8,7 and argon is 2,8,8. Electrons fill the lowest energy levels first, with 2 in the first shell and up to 8 in the next shells. Fluorine has two occupied shells, while chlorine and argon have three shells. Fluorine and chlorine both have 7 outer electrons, but argon has 8 outer electrons, which is a full outer shell. Elements with the same number of outer electrons have similar chemical properties, so fluorine and chlorine should react in similar ways. Argon has a full outer shell, so it is unreactive.",
+            "expect": 6
+          },
+          {
+            "answer": "Fluorine is 2,7 and chlorine is 2,8,7. Argon is 2,8,8 so it is unreactive.",
+            "expect": 4
+          },
+          {
+            "answer": "Fluorine is 2,7.",
+            "expect": 1
+          },
+          {
+            "answer": "They are all non-metals with electrons in shells.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

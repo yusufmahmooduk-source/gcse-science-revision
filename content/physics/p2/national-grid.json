@@ -475,7 +475,50 @@
       "acceptedAnswers": [
         "system of cables and transformers",
         "links power stations to consumers"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "A system of cables and transformers",
+            "hint": "What is the National Grid made of?",
+            "any": [
+              [
+                "cable*|wire*|power line*|transmission line*",
+                "transformer*"
+              ]
+            ]
+          },
+          {
+            "text": "Linking power stations to consumers",
+            "hint": "What does it connect?",
+            "any": [
+              [
+                "power station*|power plant*",
+                "home*|house*|consumer*|user*|business*|people|customer*|factor*|school*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The National Grid is a system of cables and transformers linking power stations to consumers.",
+        "tests": [
+          {
+            "answer": "The National Grid is a system of cables and transformers linking power stations to consumers.",
+            "expect": 2
+          },
+          {
+            "answer": "A network of cables and transformers that connects power stations to homes.",
+            "expect": 2
+          },
+          {
+            "answer": "A system of cables and transformers.",
+            "expect": 1
+          },
+          {
+            "answer": "It is where electricity comes from.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-national-grid-q16",
@@ -495,6 +538,62 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 520 140\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><rect x=\"10\" y=\"55\" width=\"90\" height=\"60\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><text x=\"55\" y=\"82\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">power</text><text x=\"55\" y=\"98\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">station</text><line x1=\"100\" y1=\"85\" x2=\"126\" y2=\"85\"/><circle cx=\"141\" cy=\"85\" r=\"15\"/><circle cx=\"159\" cy=\"85\" r=\"15\"/><text x=\"150\" y=\"128\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" font-weight=\"bold\"></text><line x1=\"174\" y1=\"85\" x2=\"346\" y2=\"85\"/><circle cx=\"361\" cy=\"85\" r=\"15\"/><circle cx=\"379\" cy=\"85\" r=\"15\"/><text x=\"370\" y=\"128\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" font-weight=\"bold\">Y</text><line x1=\"394\" y1=\"85\" x2=\"420\" y2=\"85\"/><text x=\"260\" y=\"72\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">transmission cables</text><path d=\"M420 115V75L460 50L500 75V115Z\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><text x=\"460\" y=\"108\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">homes</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "To decrease the potential difference (to about 230 V)",
+            "hint": "What does a step-down transformer do?",
+            "any": [
+              [
+                "decreas*|reduc*|lower*|small*|less|drop*|fall*|step down|steps down|stepe down|stepes down|steped down|stepd down|steping down|steper down|stepest down|stepion down|stepions down|step-down|stepdown",
+                "potential difference|pd|p.d|voltage|230"
+              ]
+            ],
+            "reject": [
+              [
+                "increas the|increass the|increase the|increases the|increased the|increasd the|increasing the|increaser the|increasest the|increasion the|increasions the|step up the|steps up the|stepe up the|stepes up the|steped up the|stepd up the|steping up the|steper up the|stepest up the|stepion up the|stepions up the|raise the|raises the|raisee the|raisees the|raiseed the|raised the|raiseing the|raiseer the|raiseest the|raiseion the|raiseions the",
+                "potential difference|pd|p.d|voltage"
+              ]
+            ]
+          },
+          {
+            "text": "So it is safe for domestic use",
+            "hint": "Why must this happen before it reaches homes?",
+            "any": [
+              [
+                "safe*|danger*|shock|kill*|fatal"
+              ],
+              [
+                "appliance*|device*",
+                "230|designed|made|work"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It decreases the potential difference to about 230 V so that it is safe for use in homes.",
+        "tests": [
+          {
+            "answer": "It decreases the potential difference to about 230 V so that it is safe for use in homes.",
+            "expect": 2
+          },
+          {
+            "answer": "It reduces the voltage to 230 V so it is safe for homes.",
+            "expect": 2
+          },
+          {
+            "answer": "It lowers the potential difference.",
+            "expect": 1
+          },
+          {
+            "answer": "It increases the voltage so it is safe.",
+            "expect": 1
+          },
+          {
+            "answer": "It changes the electricity.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -519,6 +618,68 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 520 140\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><rect x=\"10\" y=\"55\" width=\"90\" height=\"60\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><text x=\"55\" y=\"82\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">power</text><text x=\"55\" y=\"98\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">station</text><line x1=\"100\" y1=\"85\" x2=\"126\" y2=\"85\"/><circle cx=\"141\" cy=\"85\" r=\"15\"/><circle cx=\"159\" cy=\"85\" r=\"15\"/><text x=\"150\" y=\"128\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">step-up transformer</text><line x1=\"174\" y1=\"85\" x2=\"346\" y2=\"85\"/><circle cx=\"361\" cy=\"85\" r=\"15\"/><circle cx=\"379\" cy=\"85\" r=\"15\"/><text x=\"370\" y=\"128\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">step-down transformer</text><line x1=\"394\" y1=\"85\" x2=\"420\" y2=\"85\"/><text x=\"260\" y=\"72\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">transmission cables</text><path d=\"M420 115V75L460 50L500 75V115Z\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><text x=\"460\" y=\"108\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">homes</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Step-up transformers increase the potential difference for transmission",
+            "hint": "What happens to the potential difference before transmission?",
+            "any": [
+              [
+                "step up|steps up|stepe up|stepes up|steped up|stepd up|steping up|steper up|stepest up|stepion up|stepions up|step-up|stepup|increas*|rais*|high*",
+                "potential difference|pd|p.d|voltage"
+              ],
+              [
+                "step up|steps up|stepe up|stepes up|steped up|stepd up|steping up|steper up|stepest up|stepion up|stepions up|step-up|stepup",
+                "transformer*"
+              ]
+            ]
+          },
+          {
+            "text": "This decreases the current (for the same power)",
+            "hint": "What does that do to the current in the cables?",
+            "any": [
+              [
+                "decreas*|reduc*|lower*|low|small*|less|drop*|fall*",
+                "current"
+              ]
+            ],
+            "reject": [
+              [
+                "increases the current|current increases|current is increased"
+              ]
+            ]
+          },
+          {
+            "text": "So less energy is wasted heating the cables / less energy transferred to the surroundings",
+            "hint": "What is the benefit of that change in current?",
+            "any": [
+              [
+                "less|reduc*|decreas*|lower|minimi*|fewer",
+                "heat*|wast*|loss*|lost|dissipat*|thermal"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Step-up transformers increase the potential difference for transmission. For the same power, this decreases the current in the cables. So less energy is wasted heating the cables, and less energy is transferred to the surroundings.",
+        "tests": [
+          {
+            "answer": "Step-up transformers increase the potential difference for transmission. For the same power, this decreases the current in the cables. So less energy is wasted heating the cables, and less energy is transferred to the surroundings.",
+            "expect": 3
+          },
+          {
+            "answer": "The step-up transformer increases the potential difference, which lowers the current, so less energy is lost as heat.",
+            "expect": 3
+          },
+          {
+            "answer": "A high potential difference means a low current.",
+            "expect": 2
+          },
+          {
+            "answer": "It uses transformers.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -537,7 +698,59 @@
         "P = V I",
         "same power",
         "larger V smaller I"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "P = V I",
+            "hint": "Which equation links power, potential difference and current?",
+            "any": [
+              [
+                "p v i|power v i|power v x i|power i v|power i x v|power vi|power iv|power v times i|power i times v|p vi|p i v|p iv|p v x i|p v times i|p v multiplied by i|p i x v|p i times v|p i multiplied by v|power potential difference current|power potential difference x current|power potential difference times current|power potential difference multiplied by current|power current potential difference|power current x potential difference|power current times potential difference|power current multiplied by potential difference|power equals potential difference current|power equals potential difference x current|power equals potential difference times current|power equals potential difference multiplied by current|power is potential difference current|power is potential difference x current|power is potential difference times current|power is potential difference multiplied by current|power pd current|power pd x current|power pd times current|power pd multiplied by current|power current pd|power current x pd|power current times pd|power current multiplied by pd|power equals pd current|power equals pd x current|power equals pd times current|power equals pd multiplied by current|power is pd current|power is pd x current|power is pd times current|power is pd multiplied by current|power voltage current|power voltage x current|power voltage times current|power voltage multiplied by current|power current voltage|power current x voltage|power current times voltage|power current multiplied by voltage|power equals voltage current|power equals voltage x current|power equals voltage times current|power equals voltage multiplied by current|power is voltage current|power is voltage x current|power is voltage times current|power is voltage multiplied by current"
+              ]
+            ]
+          },
+          {
+            "text": "For the same power, a larger V means a smaller I",
+            "hint": "What stays the same, and what does that mean for the current?",
+            "any": [
+              [
+                "same|constant|fixed|given",
+                "power",
+                "current",
+                "decreas*|reduc*|lower*|low|small*|less|drop*|fall*"
+              ],
+              [
+                "inversely proportional"
+              ],
+              [
+                "same|constant|fixed|given",
+                "power",
+                "i p v|i p over v|i p divided by v|current power potential difference|current power voltage|current power pd|current power divided by|p divided by v|power divided by voltage|power divided by potential difference|power divided by pd"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "P = V I. The power is the same, so a larger potential difference V means a smaller current I.",
+        "tests": [
+          {
+            "answer": "P = V I. The power is the same, so a larger potential difference V means a smaller current I.",
+            "expect": 2
+          },
+          {
+            "answer": "Power = potential difference x current, so if the power is constant, increasing V makes the current smaller.",
+            "expect": 2
+          },
+          {
+            "answer": "P = V I",
+            "expect": 1
+          },
+          {
+            "answer": "Higher voltage means lower current.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-national-grid-q19",
@@ -554,7 +767,49 @@
         "thinner cables",
         "cheaper cables",
         "lighter cables"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Thinner / lighter / cheaper cables can be used (so pylons can be further apart)",
+            "hint": "Think about what the cables need to be like to carry a small current.",
+            "any": [
+              [
+                "thin*|light*|cheap*|smaller|less material|less copper|less metal",
+                "cable*|wire*|line*"
+              ],
+              [
+                "pylon*",
+                "further apart|fewer|cheaper|smaller|lighter"
+              ]
+            ],
+            "reject": [
+              [
+                "thicker"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Thinner, lighter and cheaper cables can be used, so the pylons can be further apart.",
+        "tests": [
+          {
+            "answer": "Thinner, lighter and cheaper cables can be used, so the pylons can be further apart.",
+            "expect": 1
+          },
+          {
+            "answer": "The cables can be thinner.",
+            "expect": 1
+          },
+          {
+            "answer": "It is safer.",
+            "expect": 0
+          },
+          {
+            "answer": "It is more efficient.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-national-grid-q20",
@@ -572,7 +827,49 @@
         "dangerous",
         "risk of fatal shock",
         "appliances designed for 230 V"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "It would be extremely dangerous (fatal electric shock / arcing)",
+            "hint": "What would happen if someone touched a wire at that potential difference?",
+            "any": [
+              [
+                "danger*|fatal|kill*|lethal|shock|electrocut*|arc*|unsafe|death|die"
+              ]
+            ]
+          },
+          {
+            "text": "Appliances are designed to work at 230 V",
+            "hint": "Think about what household appliances are built for.",
+            "any": [
+              [
+                "appliance*|device*|equipment",
+                "230|designed|made|built|rated"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It would be extremely dangerous because it could cause a fatal electric shock or arcing. Also, appliances are designed to work at 230 V.",
+        "tests": [
+          {
+            "answer": "It would be extremely dangerous because it could cause a fatal electric shock or arcing. Also, appliances are designed to work at 230 V.",
+            "expect": 2
+          },
+          {
+            "answer": "It would kill you if you got a shock, and appliances are designed for 230 V.",
+            "expect": 2
+          },
+          {
+            "answer": "It would be dangerous.",
+            "expect": 1
+          },
+          {
+            "answer": "It is too much.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-national-grid-q21",
@@ -589,7 +886,64 @@
       "acceptedAnswers": [
         "resistance unchanged",
         "current reduced"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The resistance of the cables does not change",
+            "hint": "Does the potential difference affect the resistance of the cable?",
+            "any": [
+              [
+                "resistance",
+                "same|unchanged|constant|stays"
+              ],
+              [
+                "resistance",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without",
+                "chang*|affect*|reduc*|decreas*|lower*|depend*"
+              ],
+              [
+                "resistance",
+                "depend*",
+                "length|material|thickness|cable|wire|diameter"
+              ]
+            ]
+          },
+          {
+            "text": "The high pd reduces the current, which reduces the heating (P = I² R)",
+            "hint": "What does the high pd actually reduce, and why does that help?",
+            "any": [
+              [
+                "current",
+                "decreas*|reduc*|lower*|low|small*|less|drop*|fall*",
+                "heat*|loss*|lost|wast*|energy|i²|i2"
+              ],
+              [
+                "p i² r|p i²r|p i 2 r|p i2r|p i2 r|p i squared r|p i² x r|p i 2 x r|p i squared x r|p i squared times r|p i x i x r|p i i r|power current² resistance|power current² x resistance|power current² times resistance|power current² multiplied by resistance|power current squared resistance|power current squared x resistance|power current squared times resistance|power current squared multiplied by resistance|power equals current squared resistance|power equals current squared x resistance|power equals current squared times resistance|power equals current squared multiplied by resistance|i² r|i²r|i squared r|i 2 r|current squared"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The resistance of the cables does not change; it depends on the cable, not the potential difference. The high potential difference reduces the current, which reduces the heating of the cables, because the power wasted is P = I² R.",
+        "tests": [
+          {
+            "answer": "The resistance of the cables does not change; it depends on the cable, not the potential difference. The high potential difference reduces the current, which reduces the heating of the cables, because the power wasted is P = I² R.",
+            "expect": 2
+          },
+          {
+            "answer": "The resistance stays the same. The high voltage lowers the current so less energy is wasted as heat.",
+            "expect": 2
+          },
+          {
+            "answer": "The resistance doesn't change.",
+            "expect": 1
+          },
+          {
+            "answer": "The student is wrong because it reduces the current.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-national-grid-q22",
@@ -604,7 +958,165 @@
         "Level 2 (3 to 4 marks): most stages described with a partial explanation of efficiency.",
         "Level 1 (1 to 2 marks): simple statements about transformers or cables."
       ],
-      "explanation": "The top band needs both the description (stages) and the explanation (high pd, low current, less heating, less wasted energy)."
+      "explanation": "The top band needs both the description (stages) and the explanation (high pd, low current, less heating, less wasted energy).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Power station generates at about 25 kV",
+            "hint": "Where does the electricity start, and at what pd?",
+            "any": [
+              [
+                "25"
+              ],
+              [
+                "power station*",
+                "generat*|produc*"
+              ]
+            ]
+          },
+          {
+            "text": "Step-up transformer increases the pd (up to 400 kV)",
+            "hint": "What happens to the pd before transmission?",
+            "any": [
+              [
+                "step up|steps up|stepe up|stepes up|steped up|stepd up|steping up|steper up|stepest up|stepion up|stepions up|step-up|stepup",
+                "transformer*|increas*|pd|potential difference|voltage"
+              ],
+              [
+                "400"
+              ]
+            ]
+          },
+          {
+            "text": "Transmission cables (overhead on pylons or underground) carry electricity across the country",
+            "hint": "How is the electricity carried across the country?",
+            "any": [
+              [
+                "cable*|pylon*|power line*|wire*",
+                "carr*|transmi*|across|overhead|underground|transmission|country"
+              ]
+            ]
+          },
+          {
+            "text": "Step-down transformers (at substations) reduce the pd in stages to 230 V for homes",
+            "hint": "What happens to the pd before it reaches homes?",
+            "any": [
+              [
+                "step down|steps down|stepe down|stepes down|steped down|stepd down|steping down|steper down|stepest down|stepion down|stepions down|step-down|stepdown",
+                "transformer*|reduc*|decreas*|230|pd|potential difference|voltage"
+              ]
+            ]
+          },
+          {
+            "text": "P = V I, so for the same power a higher pd means a lower current",
+            "hint": "What does a high pd do to the current?",
+            "any": [
+              [
+                "decreas*|reduc*|lower*|low|small*|less|drop*|fall*",
+                "current"
+              ]
+            ],
+            "reject": [
+              [
+                "increases the current|current increases|current is increased"
+              ]
+            ]
+          },
+          {
+            "text": "The current heats the cables, wasting energy to the surroundings",
+            "hint": "What does a current do to the cables?",
+            "any": [
+              [
+                "heat*|thermal",
+                "cable*|wire*|wast*|surroundings|loss*|lost"
+              ]
+            ]
+          },
+          {
+            "text": "Power wasted = I² R, so reducing the current greatly reduces losses; less fuel needed / lower costs",
+            "hint": "Why does a small current matter so much?",
+            "any": [
+              [
+                "p i² r|p i²r|p i 2 r|p i2r|p i2 r|p i squared r|p i² x r|p i 2 x r|p i squared x r|p i squared times r|p i x i x r|p i i r|power current² resistance|power current² x resistance|power current² times resistance|power current² multiplied by resistance|power current squared resistance|power current squared x resistance|power current squared times resistance|power current squared multiplied by resistance|power equals current squared resistance|power equals current squared x resistance|power equals current squared times resistance|power equals current squared multiplied by resistance|i² r|i²r|i squared r|i 2 r|current squared"
+              ],
+              [
+                "less|reduc*",
+                "fuel|cost*|money"
+              ],
+              [
+                "less|reduc*|decreas*|lower|minimi*|fewer",
+                "heat*|wast*|loss*|lost|dissipat*|thermal"
+              ]
+            ]
+          },
+          {
+            "text": "Step-down needed for safety",
+            "hint": "Why must the pd be reduced for homes?",
+            "any": [
+              [
+                "safe*|danger*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The power station generates electricity at about 25 kV. A step-up transformer increases the potential difference to up to 400 kV. Transmission cables, overhead on pylons or underground, carry the electricity across the country. Step-down transformers at substations then reduce the potential difference in stages to 230 V, which is safe for homes. This is efficient because P = V I, so for the same power a higher potential difference means a lower current. The current heats the cables, wasting energy to the surroundings, and the power wasted is I² R, so reducing the current greatly reduces the losses and less fuel is needed.",
+        "tests": [
+          {
+            "answer": "The power station generates electricity at about 25 kV. A step-up transformer increases the potential difference to up to 400 kV. Transmission cables, overhead on pylons or underground, carry the electricity across the country. Step-down transformers at substations then reduce the potential difference in stages to 230 V, which is safe for homes. This is efficient because P = V I, so for the same power a higher potential difference means a lower current. The current heats the cables, wasting energy to the surroundings, and the power wasted is I² R, so reducing the current greatly reduces the losses and less fuel is needed.",
+            "expect": 6
+          },
+          {
+            "answer": "A step-up transformer increases the potential difference so the current is lower. The cables on pylons carry it across the country. A step-down transformer reduces the potential difference to 230 V so it is safe. A lower current means less heating of the cables, so less energy is wasted.",
+            "expect": 6
+          },
+          {
+            "answer": "A step-up transformer increases the voltage and a step-down transformer reduces it for homes.",
+            "expect": 2
+          },
+          {
+            "answer": "Electricity goes along wires to houses.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-national-grid-q23",
@@ -633,6 +1145,139 @@
             "2",
             "400"
           ]
+        ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "I = P ÷ V: at 25 kV, I = 4000 A",
+            "hint": "Work out the current at 25 kV.",
+            "any": [
+              [
+                "4000|4 000"
+              ]
+            ]
+          },
+          {
+            "text": "At 400 kV, I = 250 A",
+            "hint": "Work out the current at 400 kV.",
+            "any": [
+              [
+                "250"
+              ]
+            ]
+          },
+          {
+            "text": "Power wasted = I² R: at 25 kV, 4000² × 2.0 = 32 MW (32%)",
+            "hint": "Work out the power wasted at 25 kV.",
+            "any": [
+              [
+                "32 mw|32mw|32 000 000|32000000|32%|32 %|32 per|32 million"
+              ]
+            ]
+          },
+          {
+            "text": "At 400 kV, 250² × 2.0 = 125 000 W = 0.125 MW (0.125%)",
+            "hint": "Work out the power wasted at 400 kV.",
+            "any": [
+              [
+                "125 000|125000|0.125|125 kw|125kw"
+              ]
+            ]
+          },
+          {
+            "text": "400 kV wastes 256 times less energy",
+            "hint": "Compare the two losses.",
+            "any": [
+              [
+                "256"
+              ],
+              [
+                "400",
+                "less|smaller|lower|fewer|much less",
+                "wast*|loss*|lost|energy|power|heat*"
+              ]
+            ]
+          },
+          {
+            "text": "Conclusion: 400 kV is better for efficiency and cost of fuel",
+            "hint": "Which option should be used?",
+            "any": [
+              [
+                "400|option 2",
+                "better|best|should|use|chosen|choose|more efficient"
+              ]
+            ],
+            "reject": [
+              [
+                "25 kv is better|25 kv should|use 25 kv|option 1 is better|option 1 should|25 kv is the better"
+              ]
+            ]
+          },
+          {
+            "text": "But needs a step-up transformer, taller pylons / better insulation for safety, and must be stepped down for consumers",
+            "hint": "Is there any drawback to the higher pd?",
+            "any": [
+              [
+                "transformer*|pylon*|insulat*|safe*|danger*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              6
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "I = P ÷ V. At 25 kV, I = 100 000 000 ÷ 25 000 = 4000 A. At 400 kV, I = 100 000 000 ÷ 400 000 = 250 A. Power wasted = I² R. At 25 kV, 4000² × 2.0 = 32 MW, which is 32% of the power. At 400 kV, 250² × 2.0 = 125 000 W = 0.125 MW. So 400 kV wastes 256 times less energy, which means 400 kV should be used because it is much more efficient and saves fuel. However, it needs step-up transformers and better insulation and taller pylons for safety.",
+        "tests": [
+          {
+            "answer": "I = P ÷ V. At 25 kV, I = 100 000 000 ÷ 25 000 = 4000 A. At 400 kV, I = 100 000 000 ÷ 400 000 = 250 A. Power wasted = I² R. At 25 kV, 4000² × 2.0 = 32 MW, which is 32% of the power. At 400 kV, 250² × 2.0 = 125 000 W = 0.125 MW. So 400 kV wastes 256 times less energy, which means 400 kV should be used because it is much more efficient and saves fuel. However, it needs step-up transformers and better insulation and taller pylons for safety.",
+            "expect": 4
+          },
+          {
+            "answer": "At 25 kV the current is 4000 A and the loss is 32 MW. At 400 kV the current is 250 A and the loss is 125 000 W. So 400 kV is better because much less power is wasted.",
+            "expect": 4
+          },
+          {
+            "answer": "The current is 4000 A at 25 kV and 250 A at 400 kV.",
+            "expect": 2
+          },
+          {
+            "answer": "400 kV is better.",
+            "expect": 1
+          },
+          {
+            "answer": "25 kV is better because it is safer.",
+            "expect": 1
+          },
+          {
+            "answer": "Use the higher one.",
+            "expect": 0
+          }
         ]
       }
     },
@@ -671,6 +1316,43 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 520 140\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><rect x=\"10\" y=\"55\" width=\"90\" height=\"60\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><text x=\"55\" y=\"82\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">power</text><text x=\"55\" y=\"98\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">station</text><line x1=\"100\" y1=\"85\" x2=\"126\" y2=\"85\"/><circle cx=\"141\" cy=\"85\" r=\"15\"/><circle cx=\"159\" cy=\"85\" r=\"15\"/><text x=\"150\" y=\"128\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" font-weight=\"bold\">X</text><line x1=\"174\" y1=\"85\" x2=\"346\" y2=\"85\"/><circle cx=\"361\" cy=\"85\" r=\"15\"/><circle cx=\"379\" cy=\"85\" r=\"15\"/><text x=\"370\" y=\"128\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" font-weight=\"bold\"></text><line x1=\"394\" y1=\"85\" x2=\"420\" y2=\"85\"/><text x=\"260\" y=\"72\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">transmission cables</text><path d=\"M420 115V75L460 50L500 75V115Z\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><text x=\"460\" y=\"108\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">homes</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Step-up (transformer)",
+            "hint": "Does X increase or decrease the pd?",
+            "any": [
+              [
+                "step up|steps up|stepe up|stepes up|steped up|stepd up|steping up|steper up|stepest up|stepion up|stepions up|step-up|stepup"
+              ]
+            ],
+            "reject": [
+              [
+                "step down|steps down|stepe down|stepes down|steped down|stepd down|steping down|steper down|stepest down|stepion down|stepions down|step-down|stepdown"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A step-up transformer.",
+        "tests": [
+          {
+            "answer": "A step-up transformer.",
+            "expect": 1
+          },
+          {
+            "answer": "Step-up",
+            "expect": 1
+          },
+          {
+            "answer": "Step-down transformer.",
+            "expect": 0
+          },
+          {
+            "answer": "A transformer.",
+            "expect": 0
+          }
+        ]
       }
     },
     {

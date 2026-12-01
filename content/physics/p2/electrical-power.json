@@ -538,7 +538,46 @@
       "acceptedAnswers": [
         "rate of energy transfer",
         "energy transferred per second"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The rate at which energy is transferred / energy transferred per second",
+            "hint": "Power is about how quickly something happens to energy.",
+            "any": [
+              [
+                "rate",
+                "energy",
+                "transfer*|convert*"
+              ],
+              [
+                "energy",
+                "transfer*|convert*",
+                "per second|each second|every second|per unit time|in one second|in 1 second"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Power is the rate at which energy is transferred, which is the energy transferred per second.",
+        "tests": [
+          {
+            "answer": "Power is the rate at which energy is transferred, which is the energy transferred per second.",
+            "expect": 1
+          },
+          {
+            "answer": "The energy transferred every second.",
+            "expect": 1
+          },
+          {
+            "answer": "How much energy something uses.",
+            "expect": 0
+          },
+          {
+            "answer": "How strong something is.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-electrical-power-q18",
@@ -555,7 +594,53 @@
       "acceptedAnswers": [
         "P = V I",
         "P = I² R"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "P = V I (power = potential difference × current)",
+            "hint": "Give the power equation that uses potential difference.",
+            "any": [
+              [
+                "p v i|power v i|power v x i|power i v|power i x v|power vi|power iv|power v times i|power i times v|p vi|p i v|p iv|p v x i|p v times i|p v multiplied by i|p i x v|p i times v|p i multiplied by v|power potential difference current|power potential difference x current|power potential difference times current|power potential difference multiplied by current|power current potential difference|power current x potential difference|power current times potential difference|power current multiplied by potential difference|power equals potential difference current|power equals potential difference x current|power equals potential difference times current|power equals potential difference multiplied by current|power is potential difference current|power is potential difference x current|power is potential difference times current|power is potential difference multiplied by current|power pd current|power pd x current|power pd times current|power pd multiplied by current|power current pd|power current x pd|power current times pd|power current multiplied by pd|power equals pd current|power equals pd x current|power equals pd times current|power equals pd multiplied by current|power is pd current|power is pd x current|power is pd times current|power is pd multiplied by current|power voltage current|power voltage x current|power voltage times current|power voltage multiplied by current|power current voltage|power current x voltage|power current times voltage|power current multiplied by voltage|power equals voltage current|power equals voltage x current|power equals voltage times current|power equals voltage multiplied by current|power is voltage current|power is voltage x current|power is voltage times current|power is voltage multiplied by current"
+              ]
+            ]
+          },
+          {
+            "text": "P = I² R (power = current² × resistance)",
+            "hint": "Give the power equation that uses resistance.",
+            "any": [
+              [
+                "p i² r|p i²r|p i 2 r|p i2r|p i2 r|p i squared r|p i² x r|p i 2 x r|p i squared x r|p i squared times r|p i x i x r|p i i r|power current² resistance|power current² x resistance|power current² times resistance|power current² multiplied by resistance|power current squared resistance|power current squared x resistance|power current squared times resistance|power current squared multiplied by resistance|power equals current squared resistance|power equals current squared x resistance|power equals current squared times resistance|power equals current squared multiplied by resistance"
+              ]
+            ],
+            "reject": [
+              [
+                "p i r|p ir|power current resistance|power current x resistance|power current times resistance"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "P = V I (power = potential difference × current) and P = I² R (power = current² × resistance).",
+        "tests": [
+          {
+            "answer": "P = V I (power = potential difference × current) and P = I² R (power = current² × resistance).",
+            "expect": 2
+          },
+          {
+            "answer": "Power = current × potential difference. Power = current squared × resistance.",
+            "expect": 2
+          },
+          {
+            "answer": "P = V I and P = I R",
+            "expect": 1
+          },
+          {
+            "answer": "V = I R",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-electrical-power-q19",
@@ -574,7 +659,73 @@
         "larger pd more energy per charge",
         "larger current more charge per second",
         "P = V I"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "A larger potential difference means more energy is transferred by each coulomb of charge",
+            "hint": "What does potential difference tell you about the charge?",
+            "any": [
+              [
+                "potential difference|pd|p.d|voltage",
+                "energy",
+                "charge*|coulomb*"
+              ],
+              [
+                "joule per coulomb|joules per coulomb|joulee per coulomb|joulees per coulomb|jouleed per coulomb|jouled per coulomb|jouleing per coulomb|jouleer per coulomb|jouleest per coulomb|jouleion per coulomb|jouleions per coulomb"
+              ]
+            ]
+          },
+          {
+            "text": "A larger current means more charge flows per second",
+            "hint": "What does current tell you about the charge?",
+            "any": [
+              [
+                "current",
+                "charge*|coulomb*",
+                "per second|each second|every second|rate"
+              ],
+              [
+                "coulomb per second|coulombs per second|coulombe per second|coulombes per second|coulombed per second|coulombd per second|coulombing per second|coulomber per second|coulombest per second|coulombion per second|coulombions per second"
+              ]
+            ]
+          },
+          {
+            "text": "So power = potential difference × current",
+            "hint": "Combine the two ideas into an equation.",
+            "any": [
+              [
+                "p v i|power v i|power v x i|power i v|power i x v|power vi|power iv|power v times i|power i times v|p vi|p i v|p iv|p v x i|p v times i|p v multiplied by i|p i x v|p i times v|p i multiplied by v|power potential difference current|power potential difference x current|power potential difference times current|power potential difference multiplied by current|power current potential difference|power current x potential difference|power current times potential difference|power current multiplied by potential difference|power equals potential difference current|power equals potential difference x current|power equals potential difference times current|power equals potential difference multiplied by current|power is potential difference current|power is potential difference x current|power is potential difference times current|power is potential difference multiplied by current|power pd current|power pd x current|power pd times current|power pd multiplied by current|power current pd|power current x pd|power current times pd|power current multiplied by pd|power equals pd current|power equals pd x current|power equals pd times current|power equals pd multiplied by current|power is pd current|power is pd x current|power is pd times current|power is pd multiplied by current|power voltage current|power voltage x current|power voltage times current|power voltage multiplied by current|power current voltage|power current x voltage|power current times voltage|power current multiplied by voltage|power equals voltage current|power equals voltage x current|power equals voltage times current|power equals voltage multiplied by current|power is voltage current|power is voltage x current|power is voltage times current|power is voltage multiplied by current"
+              ],
+              [
+                "power",
+                "potential difference|pd|p.d|voltage",
+                "current",
+                "multipl*|times|x|product"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A larger potential difference means more energy is transferred by each coulomb of charge. A larger current means more charge flows per second. So the energy transferred per second, the power, is equal to potential difference × current: P = V I.",
+        "tests": [
+          {
+            "answer": "A larger potential difference means more energy is transferred by each coulomb of charge. A larger current means more charge flows per second. So the energy transferred per second, the power, is equal to potential difference × current: P = V I.",
+            "expect": 3
+          },
+          {
+            "answer": "Potential difference is the energy given to each coulomb of charge. Current is the charge flowing per second. So P = V I.",
+            "expect": 3
+          },
+          {
+            "answer": "P = V I, so more voltage or more current gives more power.",
+            "expect": 1
+          },
+          {
+            "answer": "More current means more power.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-electrical-power-q20",
@@ -591,7 +742,52 @@
       "acceptedAnswers": [
         "substitute V = I R",
         "P = I R × I"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Substitute V = I R into P = V I",
+            "hint": "Replace one quantity in P = V I using the other equation.",
+            "any": [
+              [
+                "substitut*|replac*|put*|sub|swap*|insert*|plug*",
+                "v i r|v ir|i r|ir"
+              ],
+              [
+                "p i r x i|p ir x i|p i x r x i|p i r i|p ir i|p i x ir|p i ir|p i x i r|p i i r|p i r times i|p ir times i"
+              ]
+            ]
+          },
+          {
+            "text": "P = (I R) × I = I² R",
+            "hint": "Simplify to reach the final equation.",
+            "any": [
+              [
+                "p i² r|p i²r|p i 2 r|p i2r|p i2 r|p i squared r|p i² x r|p i 2 x r|p i squared x r|p i squared times r|p i x i x r|p i i r|power current² resistance|power current² x resistance|power current² times resistance|power current² multiplied by resistance|power current squared resistance|power current squared x resistance|power current squared times resistance|power current squared multiplied by resistance|power equals current squared resistance|power equals current squared x resistance|power equals current squared times resistance|power equals current squared multiplied by resistance|i² r|i²r|i squared r|i 2 r|i2r|i squared x r|i² x r|i squared times r"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Substitute V = I R into P = V I. This gives P = (I R) × I = I² R.",
+        "tests": [
+          {
+            "answer": "Substitute V = I R into P = V I. This gives P = (I R) × I = I² R.",
+            "expect": 2
+          },
+          {
+            "answer": "Replace V with IR, so P = IR x I = I²R.",
+            "expect": 2
+          },
+          {
+            "answer": "P = I² R",
+            "expect": 1
+          },
+          {
+            "answer": "P = V I and V = I R",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-electrical-power-q21",
@@ -608,7 +804,57 @@
       "acceptedAnswers": [
         "P = I² R",
         "nine times"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "P = I² R, so power depends on the square of the current",
+            "hint": "Which power equation applies to a resistor, and how does it involve the current?",
+            "any": [
+              [
+                "p i² r|p i²r|p i 2 r|p i2r|p i2 r|p i squared r|p i² x r|p i 2 x r|p i squared x r|p i squared times r|p i x i x r|p i i r|power current² resistance|power current² x resistance|power current² times resistance|power current² multiplied by resistance|power current squared resistance|power current squared x resistance|power current squared times resistance|power current squared multiplied by resistance|power equals current squared resistance|power equals current squared x resistance|power equals current squared times resistance|power equals current squared multiplied by resistance"
+              ],
+              [
+                "power|p",
+                "square*|i²|i2|i 2"
+              ]
+            ]
+          },
+          {
+            "text": "Power increases by a factor of 9 (3²)",
+            "hint": "Give the correct factor.",
+            "any": [
+              [
+                "9|nine|ninefold|9x|x9"
+              ]
+            ],
+            "reject": [
+              [
+                "power is tripled|power triples|power will triple|power is three times|power increases by 3|power goes up by 3|power is 3 times|factor of 3|factor of three|power also triples|power will be tripled|power is also tripled"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "P = I² R, so the power depends on the square of the current. Tripling the current makes the power 3² = 9 times as large, so the power increases by a factor of 9, not 3.",
+        "tests": [
+          {
+            "answer": "P = I² R, so the power depends on the square of the current. Tripling the current makes the power 3² = 9 times as large, so the power increases by a factor of 9, not 3.",
+            "expect": 2
+          },
+          {
+            "answer": "Power is proportional to current squared, so it goes up by 9 times.",
+            "expect": 2
+          },
+          {
+            "answer": "The power increases 9 times.",
+            "expect": 1
+          },
+          {
+            "answer": "The power doubles.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-electrical-power-q22",
@@ -650,6 +896,60 @@
             "60"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "They have a higher power rating",
+            "hint": "Compare the power of heating appliances with the others.",
+            "any": [
+              [
+                "higher|greater|larger|bigger|more|high|large",
+                "power"
+              ]
+            ],
+            "reject": [
+              [
+                "lower power|less power|smaller power"
+              ]
+            ]
+          },
+          {
+            "text": "The potential difference is the same (230 V), so I = P ÷ V is larger",
+            "hint": "What stays the same for all of them, and which equation links power and current?",
+            "any": [
+              [
+                "same|constant|fixed|all|both|every",
+                "230|voltage|potential difference|pd|p.d"
+              ],
+              [
+                "i p v|i p over v|i p divided by v|current power potential difference|current power voltage|current power pd|current power divided by|p divided by v|power divided by voltage|power divided by potential difference|power divided by pd"
+              ],
+              [
+                "p v i|power v i|power v x i|power i v|power i x v|power vi|power iv|power v times i|power i times v|p vi|p i v|p iv|p v x i|p v times i|p v multiplied by i|p i x v|p i times v|p i multiplied by v|power potential difference current|power potential difference x current|power potential difference times current|power potential difference multiplied by current|power current potential difference|power current x potential difference|power current times potential difference|power current multiplied by potential difference|power equals potential difference current|power equals potential difference x current|power equals potential difference times current|power equals potential difference multiplied by current|power is potential difference current|power is potential difference x current|power is potential difference times current|power is potential difference multiplied by current|power pd current|power pd x current|power pd times current|power pd multiplied by current|power current pd|power current x pd|power current times pd|power current multiplied by pd|power equals pd current|power equals pd x current|power equals pd times current|power equals pd multiplied by current|power is pd current|power is pd x current|power is pd times current|power is pd multiplied by current|power voltage current|power voltage x current|power voltage times current|power voltage multiplied by current|power current voltage|power current x voltage|power current times voltage|power current multiplied by voltage|power equals voltage current|power equals voltage x current|power equals voltage times current|power equals voltage multiplied by current|power is voltage current|power is voltage x current|power is voltage times current|power is voltage multiplied by current"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Heating appliances have a higher power rating. All the appliances have the same potential difference of 230 V, so the current, I = P ÷ V, is larger for a higher power.",
+        "tests": [
+          {
+            "answer": "Heating appliances have a higher power rating. All the appliances have the same potential difference of 230 V, so the current, I = P ÷ V, is larger for a higher power.",
+            "expect": 2
+          },
+          {
+            "answer": "They have more power. Since the voltage is the same, I = P / V means a bigger current.",
+            "expect": 2
+          },
+          {
+            "answer": "They have a higher power.",
+            "expect": 1
+          },
+          {
+            "answer": "Because they get hot.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -665,7 +965,178 @@
         "Level 2 (3 to 4 marks): correct circuit or power calculation with one method for resistance.",
         "Level 1 (1 to 2 marks): some relevant points, such as measuring current or naming P = V I."
       ],
-      "explanation": "Both resistance methods come from the same data: R = V ÷ I directly, or R = P ÷ I² using the calculated power."
+      "explanation": "Both resistance methods come from the same data: R = V ÷ I directly, or R = P ÷ I² using the calculated power.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Heater in series with the ammeter and supply",
+            "hint": "How is the current meter connected?",
+            "any": [
+              [
+                "ammeter",
+                "series"
+              ]
+            ],
+            "reject": [
+              [
+                "ammeter in parallel|ammeter is in parallel|ammeter connected in parallel|ammeter across|ammeter is connected across|ammeter should be in parallel|ammeter placed in parallel|ammeter is placed in parallel"
+              ]
+            ]
+          },
+          {
+            "text": "Voltmeter in parallel across the heater",
+            "hint": "How is the voltage meter connected?",
+            "any": [
+              [
+                "voltmeter",
+                "parallel|across"
+              ]
+            ],
+            "reject": [
+              [
+                "voltmeter in series|voltmeter is in series|voltmeter connected in series|voltmeter should be in series|voltmeter placed in series|voltmeter is placed in series"
+              ]
+            ]
+          },
+          {
+            "text": "Switch on and record V and I",
+            "hint": "What two readings are taken?",
+            "any": [
+              [
+                "record*|measur*|read*|note*|take*|write*",
+                "potential difference|pd|p.d|voltage|current|reading*|v and i|i and v"
+              ]
+            ]
+          },
+          {
+            "text": "Calculate power using P = V I",
+            "hint": "Which equation gives the power from the readings?",
+            "any": [
+              [
+                "p v i|power v i|power v x i|power i v|power i x v|power vi|power iv|power v times i|power i times v|p vi|p i v|p iv|p v x i|p v times i|p v multiplied by i|p i x v|p i times v|p i multiplied by v|power potential difference current|power potential difference x current|power potential difference times current|power potential difference multiplied by current|power current potential difference|power current x potential difference|power current times potential difference|power current multiplied by potential difference|power equals potential difference current|power equals potential difference x current|power equals potential difference times current|power equals potential difference multiplied by current|power is potential difference current|power is potential difference x current|power is potential difference times current|power is potential difference multiplied by current|power pd current|power pd x current|power pd times current|power pd multiplied by current|power current pd|power current x pd|power current times pd|power current multiplied by pd|power equals pd current|power equals pd x current|power equals pd times current|power equals pd multiplied by current|power is pd current|power is pd x current|power is pd times current|power is pd multiplied by current|power voltage current|power voltage x current|power voltage times current|power voltage multiplied by current|power current voltage|power current x voltage|power current times voltage|power current multiplied by voltage|power equals voltage current|power equals voltage x current|power equals voltage times current|power equals voltage multiplied by current|power is voltage current|power is voltage x current|power is voltage times current|power is voltage multiplied by current"
+              ]
+            ]
+          },
+          {
+            "text": "Resistance method 1: R = V ÷ I",
+            "hint": "How can resistance be found directly from the readings?",
+            "any": [
+              [
+                "r v i|resistance is v i|resistance is v divided by i|resistance is v over i|resistance is potential difference divided by current|resistance is voltage divided by current|resistance is pd divided by current|resistance equals v divided by i|resistance equals potential difference divided by current|resistance equals voltage divided by current|resistance v i|resistance v divided by i|resistance v over i|r v divided by i|r v over i|r v ÷ i|resistance potential difference current|resistance pd current|resistance voltage current|resistance potential difference divided by current|resistance pd divided by current|resistance voltage divided by current|potential difference divided by current|pd divided by current|voltage divided by current|v divided by i|v over i|v i r|v ir|divid the potential difference by the current|divids the potential difference by the current|divide the potential difference by the current|divides the potential difference by the current|divided the potential difference by the current|dividd the potential difference by the current|dividing the potential difference by the current|divider the potential difference by the current|dividest the potential difference by the current|dividion the potential difference by the current|dividions the potential difference by the current|divid the pd by the current|divids the pd by the current|divide the pd by the current|divides the pd by the current|divided the pd by the current|dividd the pd by the current|dividing the pd by the current|divider the pd by the current|dividest the pd by the current|dividion the pd by the current|dividions the pd by the current|divid the voltage by the current|divids the voltage by the current|divide the voltage by the current|divides the voltage by the current|divided the voltage by the current|dividd the voltage by the current|dividing the voltage by the current|divider the voltage by the current|dividest the voltage by the current|dividion the voltage by the current|dividions the voltage by the current|divid v by i|divids v by i|divide v by i|divides v by i|divided v by i|dividd v by i|dividing v by i|divider v by i|dividest v by i|dividion v by i|dividions v by i|divid the voltmeter reading by the ammeter reading|divids the voltmeter reading by the ammeter reading|divide the voltmeter reading by the ammeter reading|divides the voltmeter reading by the ammeter reading|divided the voltmeter reading by the ammeter reading|dividd the voltmeter reading by the ammeter reading|dividing the voltmeter reading by the ammeter reading|divider the voltmeter reading by the ammeter reading|dividest the voltmeter reading by the ammeter reading|dividion the voltmeter reading by the ammeter reading|dividions the voltmeter reading by the ammeter reading"
+              ]
+            ],
+            "reject": [
+              [
+                "r v x i|r i v|r i x v|r i divided by v|resistance current voltage|resistance current potential difference|resistance current pd|current divided by voltage|current divided by potential difference|current divided by pd|i divided by v|resistance v x i|resistance voltage x current|resistance voltage times current|resistance potential difference x current|resistance potential difference times current|resistance voltage multiplied by current"
+              ]
+            ]
+          },
+          {
+            "text": "Resistance method 2: rearrange P = I² R to R = P ÷ I²",
+            "hint": "How can resistance be found using the power you calculated?",
+            "any": [
+              [
+                "r p i²|r p i 2|r p i2|r p i squared|resistance power current²|resistance power current squared|resistance power divided by current squared|resistance equals power divided by current squared|p divided by i²|p divided by i squared|power divided by current squared|r p over i²|r p over i squared|r p over i 2|p i²|p over i squared"
+              ]
+            ]
+          },
+          {
+            "text": "The two values should agree / be compared",
+            "hint": "What should you do with the two resistance values?",
+            "any": [
+              [
+                "agree|same|similar|compare*|check*|match|close"
+              ]
+            ]
+          },
+          {
+            "text": "Switch off between readings because the heater gets hot (resistance changes); repeat and take a mean; do not touch the element",
+            "hint": "Mention a control, a repeat or a safety point.",
+            "any": [
+              [
+                "switch off|switchs off|switche off|switches off|switched off|switchd off|switching off|switcher off|switchest off|switchion off|switchions off|turn off|turns off|turne off|turnes off|turned off|turnd off|turning off|turner off|turnest off|turnion off|turnions off"
+              ],
+              [
+                "repeat*|mean|average"
+              ],
+              [
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without",
+                "touch*"
+              ],
+              [
+                "burn*"
+              ],
+              [
+                "heater|element",
+                "hot",
+                "switch*|resistance|careful|temperature"
+              ]
+            ]
+          }
+        ],
+        "method": true,
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "requires": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "requires": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Connect the heater in series with the ammeter and the 12 V supply, and connect the voltmeter in parallel across the heater. Switch on and record the potential difference V and the current I, then switch off. Calculate the power using P = V I. The resistance can be found in two ways. Method 1 is R = V ÷ I. Method 2 is to rearrange P = I² R to give R = P ÷ I², using the power calculated. The two values should agree. Switch off between readings because the heater gets hot and its resistance changes with temperature; repeat and take a mean, and do not touch the heater element.",
+        "tests": [
+          {
+            "answer": "Connect the heater in series with the ammeter and the 12 V supply, and connect the voltmeter in parallel across the heater. Switch on and record the potential difference V and the current I, then switch off. Calculate the power using P = V I. The resistance can be found in two ways. Method 1 is R = V ÷ I. Method 2 is to rearrange P = I² R to give R = P ÷ I², using the power calculated. The two values should agree. Switch off between readings because the heater gets hot and its resistance changes with temperature; repeat and take a mean, and do not touch the heater element.",
+            "expect": 6
+          },
+          {
+            "answer": "Put the ammeter in series with the heater and the voltmeter in parallel across it. Record V and I. Power = V x I. Resistance = V / I. Or use R = P / I². Check the two answers are the same.",
+            "expect": 6
+          },
+          {
+            "answer": "Ammeter in series, voltmeter in parallel. Record the readings and use P = V I.",
+            "expect": 4
+          },
+          {
+            "answer": "Measure the current and use P = I V.",
+            "expect": 2
+          },
+          {
+            "answer": "Use the heater and see how hot it gets.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-electrical-power-q24",
@@ -679,7 +1150,154 @@
         "Level 2 (3 to 4 marks): correct comparisons of both current and power with justification from equations.",
         "Level 1 (1 to 2 marks): one correct comparison with limited justification."
       ],
-      "explanation": "With the same potential difference, the lower-resistance heater draws more current and so transfers more power. Using P = I² R alone can mislead because both I and R change."
+      "explanation": "With the same potential difference, the lower-resistance heater draws more current and so transfers more power. Using P = I² R alone can mislead because both I and R change.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Same potential difference for both",
+            "hint": "What is the same for both heaters?",
+            "any": [
+              [
+                "same|both|equal",
+                "potential difference|pd|p.d|voltage|230"
+              ]
+            ]
+          },
+          {
+            "text": "I = V ÷ R, so A (twice the resistance) has half the current of B",
+            "hint": "Compare the currents, using the equation that links I, V and R.",
+            "any": [
+              [
+                "heater a|a has|a draws|a gets|a will|a only|current in a|current through heater a",
+                "half|halved|smaller|less|lower|slower|5",
+                "current"
+              ],
+              [
+                "heater b|b has|b draws|b gets|b will",
+                "twice|double|bigger|larger|greater|more|higher|faster|quicker|10",
+                "current"
+              ]
+            ],
+            "reject": [
+              [
+                "a has twice the current|a has double the current|a has more current|a has a larger current|a has a bigger current|a draws more current|b has half the current|b has less current|b has a smaller current"
+              ]
+            ]
+          },
+          {
+            "text": "Justified with I = V ÷ R",
+            "hint": "Use the equation linking current, potential difference and resistance.",
+            "any": [
+              [
+                "i v r|i v over r|i v divided by r|current potential difference resistance|current voltage resistance|current pd resistance|current potential difference divided by resistance|current voltage divided by resistance|current pd divided by resistance|v i r|v ir|inversely proportional"
+              ]
+            ]
+          },
+          {
+            "text": "A has half the power of B",
+            "hint": "Compare the powers.",
+            "any": [
+              [
+                "heater a|a has|a transfers|a gives|a will|a only|power of a",
+                "half|halved|smaller|less|lower|slower",
+                "power"
+              ],
+              [
+                "heater b|b has|b transfers|b gives|b will|power of b",
+                "twice|double|bigger|larger|greater|more|higher|faster|quicker",
+                "power"
+              ]
+            ],
+            "reject": [
+              [
+                "a has twice the power|a has double the power|a has more power|a has a higher power|a has a larger power|a transfers more|b has half the power|b has less power|b has a lower power"
+              ]
+            ]
+          },
+          {
+            "text": "Justified with P = V I (same V) or checked with P = I² R",
+            "hint": "Use a power equation to justify the comparison.",
+            "any": [
+              [
+                "p v i|power v i|power v x i|power i v|power i x v|power vi|power iv|power v times i|power i times v|p vi|p i v|p iv|p v x i|p v times i|p v multiplied by i|p i x v|p i times v|p i multiplied by v|power potential difference current|power potential difference x current|power potential difference times current|power potential difference multiplied by current|power current potential difference|power current x potential difference|power current times potential difference|power current multiplied by potential difference|power equals potential difference current|power equals potential difference x current|power equals potential difference times current|power equals potential difference multiplied by current|power is potential difference current|power is potential difference x current|power is potential difference times current|power is potential difference multiplied by current|power pd current|power pd x current|power pd times current|power pd multiplied by current|power current pd|power current x pd|power current times pd|power current multiplied by pd|power equals pd current|power equals pd x current|power equals pd times current|power equals pd multiplied by current|power is pd current|power is pd x current|power is pd times current|power is pd multiplied by current|power voltage current|power voltage x current|power voltage times current|power voltage multiplied by current|power current voltage|power current x voltage|power current times voltage|power current multiplied by voltage|power equals voltage current|power equals voltage x current|power equals voltage times current|power equals voltage multiplied by current|power is voltage current|power is voltage x current|power is voltage times current|power is voltage multiplied by current"
+              ],
+              [
+                "p i² r|p i²r|p i 2 r|p i2r|p i2 r|p i squared r|p i² x r|p i 2 x r|p i squared x r|p i squared times r|p i x i x r|p i i r|power current² resistance|power current² x resistance|power current² times resistance|power current² multiplied by resistance|power current squared resistance|power current squared x resistance|power current squared times resistance|power current squared multiplied by resistance|power equals current squared resistance|power equals current squared x resistance|power equals current squared times resistance|power equals current squared multiplied by resistance"
+              ]
+            ]
+          },
+          {
+            "text": "So heater B (lower resistance) transfers energy faster and heats faster",
+            "hint": "Which heater heats up faster?",
+            "any": [
+              [
+                "heater b|b transfers|b heats|b will|b is|b gets|b warms",
+                "faster|quicker|more quickly|more energy|hotter"
+              ]
+            ]
+          },
+          {
+            "text": "Numerical example, e.g. B = 23 Ω: I = 10 A, P = 2300 W; A = 46 Ω: I = 5 A, P = 1150 W",
+            "hint": "Try example values to check your comparison.",
+            "any": [
+              [
+                "2300|1150|2 300|1 150"
+              ],
+              [
+                "10 a",
+                "5 a"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Both heaters have the same potential difference of 230 V. Using I = V ÷ R, heater A has twice the resistance, so A has half the current of B. Using P = V I with the same V, A has half the power of B. Checking with P = I² R, A has (½)² × 2 = ½ the power of B. So heater B, with the lower resistance, transfers energy faster and heats up faster. For example, if B is 23 Ω, I = 10 A and P = 2300 W; A is 46 Ω, so I = 5 A and P = 1150 W.",
+        "tests": [
+          {
+            "answer": "Both heaters have the same potential difference of 230 V. Using I = V ÷ R, heater A has twice the resistance, so A has half the current of B. Using P = V I with the same V, A has half the power of B. Checking with P = I² R, A has (½)² × 2 = ½ the power of B. So heater B, with the lower resistance, transfers energy faster and heats up faster. For example, if B is 23 Ω, I = 10 A and P = 2300 W; A is 46 Ω, so I = 5 A and P = 1150 W.",
+            "expect": 4
+          },
+          {
+            "answer": "The voltage is the same for both. I = V / R so heater A has half the current of B. P = V I so A has half the power, so B heats faster.",
+            "expect": 4
+          },
+          {
+            "answer": "Heater A has half the current of heater B because I = V / R.",
+            "expect": 2
+          },
+          {
+            "answer": "A has more resistance.",
+            "expect": 0
+          },
+          {
+            "answer": "Heater A has twice the power because P = I² R and its resistance is double.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p2-electrical-power-q25",
@@ -732,7 +1350,54 @@
       "acceptedAnswers": [
         "watt",
         "1 joule per second"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Watt (W)",
+            "hint": "Give the unit of power.",
+            "any": [
+              [
+                "watt*|w"
+              ]
+            ]
+          },
+          {
+            "text": "1 W means 1 joule of energy is transferred every second",
+            "hint": "Say what 1 of these units means in terms of energy and time.",
+            "any": [
+              [
+                "joule*|j",
+                "per second|each second|every second|a second|in one second|in 1 second|per s|1 s|one second"
+              ]
+            ],
+            "reject": [
+              [
+                "per coulomb|each coulomb"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The unit of power is the watt (W). A power of 1 W means that 1 joule of energy is transferred every second.",
+        "tests": [
+          {
+            "answer": "The unit of power is the watt (W). A power of 1 W means that 1 joule of energy is transferred every second.",
+            "expect": 2
+          },
+          {
+            "answer": "Watts. 1 watt is 1 joule per second.",
+            "expect": 2
+          },
+          {
+            "answer": "The watt.",
+            "expect": 1
+          },
+          {
+            "answer": "Joules.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

@@ -380,7 +380,66 @@
       "acceptedAnswers": [
         "direct one direction",
         "alternating reverses direction"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "A direct potential difference stays in one direction / current flows one way only",
+            "hint": "Describe the direction for a direct supply.",
+            "any": [
+              [
+                "one direction|one way|same direction|single direction|constant direction"
+              ]
+            ],
+            "reject": [
+              [
+                "alternating current flows in one direction|alternating flows one way|ac flows one way|ac flows in one direction|alternating potential difference stays in one direction"
+              ]
+            ]
+          },
+          {
+            "text": "An alternating potential difference repeatedly reverses / current keeps changing direction",
+            "hint": "Describe what happens to the direction for an alternating supply.",
+            "any": [
+              [
+                "revers*|chang*|switch*|alternat*|swap*|flip*",
+                "direction*"
+              ],
+              [
+                "back and forth|backwards and forwards|both ways|both directions|forwards and backwards"
+              ]
+            ],
+            "reject": [
+              [
+                "direct current changes direction|direct current reverses|dc changes direction|dc reverses|direct potential difference reverses"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A direct potential difference stays in one direction, so the current flows one way only. An alternating potential difference repeatedly reverses, so the current keeps changing direction.",
+        "tests": [
+          {
+            "answer": "A direct potential difference stays in one direction, so the current flows one way only. An alternating potential difference repeatedly reverses, so the current keeps changing direction.",
+            "expect": 2
+          },
+          {
+            "answer": "Direct current flows in one direction only. Alternating current keeps changing direction.",
+            "expect": 2
+          },
+          {
+            "answer": "Direct current only flows one way.",
+            "expect": 1
+          },
+          {
+            "answer": "DC is direct and AC is alternating.",
+            "expect": 0
+          },
+          {
+            "answer": "Direct current changes direction and alternating current flows in one direction.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-dc-and-ac-q12",
@@ -397,7 +456,56 @@
       "acceptedAnswers": [
         "50 Hz",
         "230 V"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "50 Hz",
+            "hint": "Give the frequency with its unit.",
+            "any": [
+              [
+                "50",
+                "hz|hertz|cycles"
+              ],
+              [
+                "50hz"
+              ]
+            ]
+          },
+          {
+            "text": "(About) 230 V",
+            "hint": "Give the potential difference with its unit.",
+            "any": [
+              [
+                "230",
+                "v|volt*"
+              ],
+              [
+                "230v"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The frequency is 50 Hz and the potential difference is about 230 V.",
+        "tests": [
+          {
+            "answer": "The frequency is 50 Hz and the potential difference is about 230 V.",
+            "expect": 2
+          },
+          {
+            "answer": "50 Hz and 230 V",
+            "expect": 2
+          },
+          {
+            "answer": "50 Hz and 240 amps",
+            "expect": 1
+          },
+          {
+            "answer": "60 Hz and 110 V",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-dc-and-ac-q13",
@@ -414,7 +522,44 @@
         "cell",
         "battery",
         "solar cell"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Cell / battery (or solar cell)",
+            "hint": "Think of a source with fixed positive and negative terminals.",
+            "any": [
+              [
+                "cell|battery|batteries|solar panel|power pack"
+              ]
+            ],
+            "reject": [
+              [
+                "mains|generator|alternator|socket|dynamo"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A battery.",
+        "tests": [
+          {
+            "answer": "A battery.",
+            "expect": 1
+          },
+          {
+            "answer": "A cell.",
+            "expect": 1
+          },
+          {
+            "answer": "The mains.",
+            "expect": 0
+          },
+          {
+            "answer": "A plug.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-dc-and-ac-q14",
@@ -429,7 +574,40 @@
       "explanation": "Frequency in hertz is the number of complete cycles every second.",
       "acceptedAnswers": [
         "number of cycles per second"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The number of complete cycles (waves) per second",
+            "hint": "Say what is counted, and over what time.",
+            "any": [
+              [
+                "cycle*|wave*|oscillation*",
+                "per second|each second|every second|in one second|in 1 second|a second|per s"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Frequency is the number of complete cycles per second.",
+        "tests": [
+          {
+            "answer": "Frequency is the number of complete cycles per second.",
+            "expect": 1
+          },
+          {
+            "answer": "How many complete cycles happen every second.",
+            "expect": 1
+          },
+          {
+            "answer": "How fast it changes.",
+            "expect": 0
+          },
+          {
+            "answer": "How often it changes direction.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-dc-and-ac-q15",
@@ -447,7 +625,62 @@
         "wave",
         "positive and negative",
         "repeats"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "A (smooth) wave shape that repeats",
+            "hint": "Describe the shape of the line.",
+            "any": [
+              [
+                "wave|wavy|sine|sinusoid*|curve*|oscillat*|zigzag|zig zag|up and down"
+              ]
+            ],
+            "reject": [
+              [
+                "straight line|flat line|horizontal line|constant line"
+              ]
+            ]
+          },
+          {
+            "text": "Goes above and below zero (positive and negative values)",
+            "hint": "Where is the line compared with the time axis?",
+            "any": [
+              [
+                "positive",
+                "negative"
+              ],
+              [
+                "above",
+                "below"
+              ],
+              [
+                "cross*",
+                "axis|zero|0|time"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It is a smooth wave shape that repeats regularly, going above and below zero, so it has positive and negative values.",
+        "tests": [
+          {
+            "answer": "It is a smooth wave shape that repeats regularly, going above and below zero, so it has positive and negative values.",
+            "expect": 2
+          },
+          {
+            "answer": "A wave that goes positive then negative over and over.",
+            "expect": 2
+          },
+          {
+            "answer": "It is a wavy line.",
+            "expect": 1
+          },
+          {
+            "answer": "A straight horizontal line above zero.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-dc-and-ac-q16",
@@ -464,7 +697,68 @@
       "acceptedAnswers": [
         "converts a.c. to d.c.",
         "reduces potential difference"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The phone battery needs d.c. but the mains is a.c.",
+            "hint": "Think about the type of supply a battery needs to charge.",
+            "any": [
+              [
+                "direct|dc|d.c|d c|one direction|one way",
+                "need*|requir*|use*|must|only|charge*|store*"
+              ],
+              [
+                "convert*|chang*|turn*|rectif*",
+                "alternating|ac|a.c|a c"
+              ],
+              [
+                "battery|phone",
+                "one direction|one way|same direction|single direction|constant direction"
+              ]
+            ],
+            "reject": [
+              [
+                "converts dc to ac|converts direct to alternating|needs ac|needs alternating|requires ac|requires alternating"
+              ]
+            ]
+          },
+          {
+            "text": "The mains potential difference (230 V) is too high, so the charger reduces it",
+            "hint": "Compare the size of the mains supply with what the phone needs.",
+            "any": [
+              [
+                "230|mains|potential difference|pd|p.d|voltage",
+                "too high|too large|too big|too much|too great|reduc*|lower*|decreas*|step down|steps down|stepe down|stepes down|steped down|stepd down|steping down|steper down|stepest down|stepion down|stepions down|smaller|drop*"
+              ]
+            ],
+            "reject": [
+              [
+                "increas the voltage|increass the voltage|increase the voltage|increases the voltage|increased the voltage|increasd the voltage|increasing the voltage|increaser the voltage|increasest the voltage|increasion the voltage|increasions the voltage|increas the potential difference|increass the potential difference|increase the potential difference|increases the potential difference|increased the potential difference|increasd the potential difference|increasing the potential difference|increaser the potential difference|increasest the potential difference|increasion the potential difference|increasions the potential difference|step up the voltage|steps up the voltage|stepe up the voltage|stepes up the voltage|steped up the voltage|stepd up the voltage|steping up the voltage|steper up the voltage|stepest up the voltage|stepion up the voltage|stepions up the voltage|step up the potential difference|steps up the potential difference|stepe up the potential difference|stepes up the potential difference|steped up the potential difference|stepd up the potential difference|steping up the potential difference|steper up the potential difference|stepest up the potential difference|stepion up the potential difference|stepions up the potential difference|raises the voltage"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The phone battery needs a direct current to charge, but the mains supply is alternating, so the charger converts a.c. to d.c. The mains potential difference of 230 V is also far too high for the phone, so the charger reduces it.",
+        "tests": [
+          {
+            "answer": "The phone battery needs a direct current to charge, but the mains supply is alternating, so the charger converts a.c. to d.c. The mains potential difference of 230 V is also far too high for the phone, so the charger reduces it.",
+            "expect": 2
+          },
+          {
+            "answer": "The battery needs direct current but mains is alternating. The mains voltage is too high so the charger lowers it.",
+            "expect": 2
+          },
+          {
+            "answer": "The mains voltage is too high for the phone.",
+            "expect": 1
+          },
+          {
+            "answer": "To give it energy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-dc-and-ac-q17",
@@ -482,7 +776,61 @@
         "heating effect",
         "either direction",
         "filament heats"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The lamp works by the filament heating up",
+            "hint": "How does a filament lamp make light?",
+            "any": [
+              [
+                "filament|wire|it|lamp",
+                "heat*|hot*|warm*|temperature"
+              ],
+              [
+                "heating effect"
+              ]
+            ]
+          },
+          {
+            "text": "Current heats the filament whichever direction it flows",
+            "hint": "Does the direction of the current matter for heating?",
+            "any": [
+              [
+                "direction",
+                "any|either|both|whichever|doesnt matter|does not matter|regardless|irrespective|independent|no matter"
+              ],
+              [
+                "direction",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without",
+                "depend*|matter*|affect*|important|change"
+              ],
+              [
+                "either way|both ways|whichever way|any way"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A filament lamp works by the current heating the filament until it glows. The heating effect of a current does not depend on its direction, so the filament heats up equally whichever way the current flows.",
+        "tests": [
+          {
+            "answer": "A filament lamp works by the current heating the filament until it glows. The heating effect of a current does not depend on its direction, so the filament heats up equally whichever way the current flows.",
+            "expect": 2
+          },
+          {
+            "answer": "The current heats the filament, and this happens whichever direction the current is flowing.",
+            "expect": 2
+          },
+          {
+            "answer": "The filament gets hot.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is the same voltage.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-dc-and-ac-q18",
@@ -515,6 +863,66 @@
             "60"
           ]
         ]
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "The US supply completes more cycles per second (60 compared with 50) / reverses direction more often",
+            "hint": "Use the frequency values to compare how often each supply repeats.",
+            "any": [
+              [
+                "usa|us|america*|60",
+                "higher|greater|bigger|larger|more|faster",
+                "frequency|cycle*|revers*|oscillat*|wave*|times"
+              ],
+              {
+                "terms": [
+                  "60",
+                  "compared|than|vs|versus|whereas|but|while",
+                  "50"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "uk",
+                  "higher|greater|bigger|larger|more",
+                  "frequency|cycle*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "usa|us|america*",
+                  "lower|fewer|less|smaller",
+                  "frequency|cycle*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "The USA supply has a higher frequency, 60 Hz compared with 50 Hz, so it completes more cycles per second and reverses direction more often than the UK supply.",
+        "tests": [
+          {
+            "answer": "The USA supply has a higher frequency, 60 Hz compared with 50 Hz, so it completes more cycles per second and reverses direction more often than the UK supply.",
+            "expect": 1
+          },
+          {
+            "answer": "The USA supply has 10 more cycles per second than the UK.",
+            "expect": 1
+          },
+          {
+            "answer": "They are different.",
+            "expect": 0
+          },
+          {
+            "answer": "The UK has a higher frequency.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -536,6 +944,63 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 380 210\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><circle cx=\"40\" cy=\"40\" r=\"4\"/><circle cx=\"40\" cy=\"90\" r=\"4\"/><text x=\"52\" y=\"70\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">a.c. supply</text><path d=\"M44 40L340 40\"/><path d=\"M44 90L60 90L60 170\"/><line x1=\"60\" y1=\"170\" x2=\"120\" y2=\"170\"/><line x1=\"140\" y1=\"170\" x2=\"200\" y2=\"170\"/><g transform=\"translate(130 170)\"><path d=\"M-8 -9L-8 9L8 0Z\" fill=\"currentColor\"/><line x1=\"8\" y1=\"-9\" x2=\"8\" y2=\"9\"/><line x1=\"-10\" y1=\"0\" x2=\"-8\" y2=\"0\"/></g><text x=\"130\" y=\"202\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">diode</text><line x1=\"200\" y1=\"170\" x2=\"257\" y2=\"170\"/><line x1=\"283\" y1=\"170\" x2=\"340\" y2=\"170\"/><g transform=\"translate(270 170)\"><circle r=\"13\"/><line x1=\"-9.2\" y1=\"-9.2\" x2=\"9.2\" y2=\"9.2\"/><line x1=\"-9.2\" y1=\"9.2\" x2=\"9.2\" y2=\"-9.2\"/></g><text x=\"270\" y=\"202\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">lamp</text><line x1=\"340\" y1=\"40\" x2=\"340\" y2=\"170\"/></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Current flows only in one direction (half of each cycle)",
+            "hint": "Describe the current in the lamp.",
+            "any": [
+              [
+                "lamp",
+                "one direction|one way|half|pulse*|flicker*|on and off|dimmer|less bright"
+              ],
+              [
+                "half",
+                "cycle*|time"
+              ],
+              [
+                "pulse*|flicker*"
+              ]
+            ],
+            "reject": [
+              [
+                "lamp",
+                "both directions|alternat*"
+              ]
+            ]
+          },
+          {
+            "text": "Because the diode only conducts when the potential difference is in its forward direction",
+            "hint": "Explain what the diode does.",
+            "any": [
+              [
+                "diode",
+                "only|block*|stop*|prevent*|conduct*|allow*|let*|high resistance",
+                "one direction|one way|forward|reverse|backward*|other direction|opposite direction|wrong direction|half"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The current in the lamp flows in one direction only, for half of each cycle. This is because the diode only conducts when the potential difference is in its forward direction and blocks the current in the reverse direction.",
+        "tests": [
+          {
+            "answer": "The current in the lamp flows in one direction only, for half of each cycle. This is because the diode only conducts when the potential difference is in its forward direction and blocks the current in the reverse direction.",
+            "expect": 2
+          },
+          {
+            "answer": "The diode only lets current through one way, so the lamp only gets current for half of each cycle.",
+            "expect": 2
+          },
+          {
+            "answer": "The lamp flickers on and off.",
+            "expect": 1
+          },
+          {
+            "answer": "The current goes round normally.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -551,7 +1016,170 @@
         "Level 2 (3 to 4 marks): correct description of at least two features for both supplies.",
         "Level 1 (1 to 2 marks): simple correct statements about one supply."
       ],
-      "explanation": "Good answers use comparative statements for each feature and include the UK values (230 V, 50 Hz)."
+      "explanation": "Good answers use comparative statements for each feature and include the UK values (230 V, 50 Hz).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Battery: direct p.d.; current in one direction only",
+            "hint": "Describe the direction of current from a battery.",
+            "any": [
+              [
+                "battery|cell",
+                "direct|dc|d.c|d c|one direction|one way|same direction|single direction|constant direction"
+              ],
+              [
+                "direct|dc|d.c|d c",
+                "one direction|one way|same direction|single direction|constant direction"
+              ]
+            ]
+          },
+          {
+            "text": "Mains: alternating p.d.; current repeatedly reverses direction",
+            "hint": "Describe the direction of current from the mains.",
+            "any": [
+              [
+                "mains",
+                "alternating|ac|a.c|a c|revers*|changes direction|change direction"
+              ],
+              [
+                "revers*|chang*|switch*|alternat*|swap*|flip*",
+                "direction*"
+              ],
+              [
+                "back and forth|backwards and forwards|both ways|both directions|forwards and backwards"
+              ]
+            ]
+          },
+          {
+            "text": "Battery: small potential difference (e.g. 1.5 V to 12 V)",
+            "hint": "Give the size of a battery's potential difference.",
+            "any": [
+              [
+                "battery|cell",
+                "small|low|lower|smaller|few volts"
+              ],
+              [
+                "1.5|9|12",
+                "v|volt*"
+              ],
+              [
+                "1.5v|9v|12v"
+              ]
+            ]
+          },
+          {
+            "text": "Mains: about 230 V, much larger (more dangerous)",
+            "hint": "Give the size of the mains potential difference.",
+            "any": [
+              [
+                "230"
+              ]
+            ]
+          },
+          {
+            "text": "Mains frequency 50 Hz (50 cycles per second)",
+            "hint": "Give the frequency of the mains.",
+            "any": [
+              [
+                "50",
+                "hz|hertz|cycles"
+              ],
+              [
+                "50hz"
+              ]
+            ]
+          },
+          {
+            "text": "Battery: no frequency (does not alternate)",
+            "hint": "What is the frequency of a battery supply?",
+            "any": [
+              [
+                "battery|cell|dc|d.c|direct",
+                "no|zero|0|none|doesnt have|does not have|has no",
+                "frequency"
+              ],
+              [
+                "battery|cell|dc|d.c|direct",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without",
+                "alternat*|revers*|change direction"
+              ]
+            ]
+          },
+          {
+            "text": "Battery graph: horizontal straight line on one side of the time axis",
+            "hint": "Describe the battery's graph.",
+            "any": [
+              [
+                "straight|horizontal|flat|constant",
+                "line"
+              ]
+            ]
+          },
+          {
+            "text": "Mains graph: repeating wave above and below the time axis",
+            "hint": "Describe the mains graph.",
+            "any": [
+              [
+                "wave|wavy|sine|sinusoid*|curve*|zigzag|zig zag"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "A battery gives a direct potential difference, so the current flows in one direction only, whereas the mains is an alternating potential difference, so the current repeatedly reverses direction. A battery has a small potential difference, such as 1.5 V to 12 V, but the mains is about 230 V, which is much larger and more dangerous. The mains has a frequency of 50 Hz, meaning 50 cycles per second, while a battery has no frequency because it does not alternate. On a graph of potential difference against time, a battery gives a horizontal straight line on one side of the time axis, but the mains gives a repeating wave that goes above and below the axis.",
+        "tests": [
+          {
+            "answer": "A battery gives a direct potential difference, so the current flows in one direction only, whereas the mains is an alternating potential difference, so the current repeatedly reverses direction. A battery has a small potential difference, such as 1.5 V to 12 V, but the mains is about 230 V, which is much larger and more dangerous. The mains has a frequency of 50 Hz, meaning 50 cycles per second, while a battery has no frequency because it does not alternate. On a graph of potential difference against time, a battery gives a horizontal straight line on one side of the time axis, but the mains gives a repeating wave that goes above and below the axis.",
+            "expect": 6
+          },
+          {
+            "answer": "A battery is direct current so it flows one way, but mains is alternating so it keeps changing direction. A battery is about 9 V, the mains is 230 V. Mains has a frequency of 50 Hz. A battery's graph is a flat line, but the mains graph is a wave.",
+            "expect": 6
+          },
+          {
+            "answer": "A battery is direct current so it flows one way. Mains is 230 V.",
+            "expect": 2
+          },
+          {
+            "answer": "The mains is more powerful than a battery.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-dc-and-ac-q21",
@@ -568,6 +1196,135 @@
       "explanation": "Frequency is cycles per second: 5 ÷ 0.1 = 50 Hz.",
       "figure": {
         "svg": "<svg viewBox=\"0 0 460 310\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><g stroke-width=\"0.6\" opacity=\"0.45\"><line x1=\"62\" y1=\"16\" x2=\"62\" y2=\"260\"/><line x1=\"135.6\" y1=\"16\" x2=\"135.6\" y2=\"260\"/><line x1=\"209.2\" y1=\"16\" x2=\"209.2\" y2=\"260\"/><line x1=\"282.8\" y1=\"16\" x2=\"282.8\" y2=\"260\"/><line x1=\"356.4\" y1=\"16\" x2=\"356.4\" y2=\"260\"/><line x1=\"430\" y1=\"16\" x2=\"430\" y2=\"260\"/><line x1=\"62\" y1=\"260\" x2=\"430\" y2=\"260\"/><line x1=\"62\" y1=\"219.3\" x2=\"430\" y2=\"219.3\"/><line x1=\"62\" y1=\"178.7\" x2=\"430\" y2=\"178.7\"/><line x1=\"62\" y1=\"138\" x2=\"430\" y2=\"138\"/><line x1=\"62\" y1=\"97.3\" x2=\"430\" y2=\"97.3\"/><line x1=\"62\" y1=\"56.7\" x2=\"430\" y2=\"56.7\"/><line x1=\"62\" y1=\"16\" x2=\"430\" y2=\"16\"/></g><line x1=\"62\" y1=\"260\" x2=\"430\" y2=\"260\"/><line x1=\"62\" y1=\"16\" x2=\"62\" y2=\"260\"/><line x1=\"62\" y1=\"260\" x2=\"62\" y2=\"265\"/><text x=\"62\" y=\"279\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><line x1=\"135.6\" y1=\"260\" x2=\"135.6\" y2=\"265\"/><text x=\"135.6\" y=\"279\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0.02</text><line x1=\"209.2\" y1=\"260\" x2=\"209.2\" y2=\"265\"/><text x=\"209.2\" y=\"279\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0.04</text><line x1=\"282.8\" y1=\"260\" x2=\"282.8\" y2=\"265\"/><text x=\"282.8\" y=\"279\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0.06</text><line x1=\"356.4\" y1=\"260\" x2=\"356.4\" y2=\"265\"/><text x=\"356.4\" y=\"279\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0.08</text><line x1=\"430\" y1=\"260\" x2=\"430\" y2=\"265\"/><text x=\"430\" y=\"279\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0.1</text><line x1=\"57\" y1=\"260\" x2=\"62\" y2=\"260\"/><text x=\"54\" y=\"264\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">−15</text><line x1=\"57\" y1=\"219.3\" x2=\"62\" y2=\"219.3\"/><text x=\"54\" y=\"223.3\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">−10</text><line x1=\"57\" y1=\"178.7\" x2=\"62\" y2=\"178.7\"/><text x=\"54\" y=\"182.7\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">−5</text><line x1=\"57\" y1=\"138\" x2=\"62\" y2=\"138\"/><text x=\"54\" y=\"142\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0</text><line x1=\"57\" y1=\"97.3\" x2=\"62\" y2=\"97.3\"/><text x=\"54\" y=\"101.3\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">5</text><line x1=\"57\" y1=\"56.7\" x2=\"62\" y2=\"56.7\"/><text x=\"54\" y=\"60.7\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">10</text><line x1=\"57\" y1=\"16\" x2=\"62\" y2=\"16\"/><text x=\"54\" y=\"20\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">15</text><line x1=\"62\" y1=\"138\" x2=\"430\" y2=\"138\" stroke-width=\"1.2\"/><text x=\"246\" y=\"302\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Time in s</text><text x=\"16\" y=\"138\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" transform=\"rotate(-90 16 138)\">Potential difference in V</text><polyline points=\"62,64.8 430,64.8\" stroke-width=\"2.5\"/><text x=\"433.7\" y=\"68.9\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">P</text><path d=\"M62 138L64.5 117.7L66.9 98.3L69.4 80.6L71.8 65.5L74.3 53.5L76.7 45.2L79.2 40.9L81.6 40.9L84.1 45.2L86.5 53.5L89 65.5L91.4 80.6L93.9 98.3L96.3 117.7L98.8 138L101.3 158.3L103.7 177.7L106.2 195.4L108.6 210.5L111.1 222.5L113.5 230.8L116 235.1L118.4 235.1L120.9 230.8L123.3 222.5L125.8 210.5L128.2 195.4L130.7 177.7L133.1 158.3L135.6 138L138.1 117.7L140.5 98.3L143 80.6L145.4 65.5L147.9 53.5L150.3 45.2L152.8 40.9L155.2 40.9L157.7 45.2L160.1 53.5L162.6 65.5L165 80.6L167.5 98.3L169.9 117.7L172.4 138L174.9 158.3L177.3 177.7L179.8 195.4L182.2 210.5L184.7 222.5L187.1 230.8L189.6 235.1L192 235.1L194.5 230.8L196.9 222.5L199.4 210.5L201.8 195.4L204.3 177.7L206.7 158.3L209.2 138L211.7 117.7L214.1 98.3L216.6 80.6L219 65.5L221.5 53.5L223.9 45.2L226.4 40.9L228.8 40.9L231.3 45.2L233.7 53.5L236.2 65.5L238.6 80.6L241.1 98.3L243.5 117.7L246 138L248.5 158.3L250.9 177.7L253.4 195.4L255.8 210.5L258.3 222.5L260.7 230.8L263.2 235.1L265.6 235.1L268.1 230.8L270.5 222.5L273 210.5L275.4 195.4L277.9 177.7L280.3 158.3L282.8 138L285.3 117.7L287.7 98.3L290.2 80.6L292.6 65.5L295.1 53.5L297.5 45.2L300 40.9L302.4 40.9L304.9 45.2L307.3 53.5L309.8 65.5L312.2 80.6L314.7 98.3L317.1 117.7L319.6 138L322.1 158.3L324.5 177.7L327 195.4L329.4 210.5L331.9 222.5L334.3 230.8L336.8 235.1L339.2 235.1L341.7 230.8L344.1 222.5L346.6 210.5L349 195.4L351.5 177.7L353.9 158.3L356.4 138L358.9 117.7L361.3 98.3L363.8 80.6L366.2 65.5L368.7 53.5L371.1 45.2L373.6 40.9L376 40.9L378.5 45.2L380.9 53.5L383.4 65.5L385.8 80.6L388.3 98.3L390.7 117.7L393.2 138L395.7 158.3L398.1 177.7L400.6 195.4L403 210.5L405.5 222.5L407.9 230.8L410.4 235.1L412.8 235.1L415.3 230.8L417.7 222.5L420.2 210.5L422.6 195.4L425.1 177.7L427.5 158.3L430 138\" stroke-width=\"2.5\"/><text x=\"433.7\" y=\"235.6\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">Q</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "P is direct (d.c.), constant 9 V, one direction",
+            "hint": "Identify the type of supply P.",
+            "any": [
+              [
+                "p",
+                "direct|dc|d.c|d c|constant|one direction|one way|same direction|single direction|constant direction"
+              ]
+            ],
+            "reject": [
+              [
+                "p is alternating|p is ac|p is a.c|p is an alternating|p is an ac"
+              ]
+            ]
+          },
+          {
+            "text": "P source: a 9 V battery / cell",
+            "hint": "Suggest a source for P.",
+            "any": [
+              [
+                "battery|cell|batteries"
+              ]
+            ]
+          },
+          {
+            "text": "Q is alternating (a.c.), alternates positive and negative, current reverses",
+            "hint": "Identify the type of supply Q.",
+            "any": [
+              [
+                "q",
+                "alternating|ac|a.c|a c|revers*|changes direction"
+              ]
+            ],
+            "reject": [
+              [
+                "q is direct|q is dc|q is d.c|q is a direct|q is a dc"
+              ]
+            ]
+          },
+          {
+            "text": "Q source: an a.c. supply / generator / mains",
+            "hint": "Suggest a source for Q.",
+            "any": [
+              [
+                "generator|alternator|mains|dynamo|power station|a.c supply|ac supply|alternating supply|socket|national grid"
+              ]
+            ]
+          },
+          {
+            "text": "5 cycles in 0.1 s (or period 0.02 s)",
+            "hint": "Count the cycles shown and the time they take.",
+            "any": [
+              [
+                "5|five",
+                "cycle*|wave*|0.1"
+              ],
+              [
+                "0.02"
+              ],
+              [
+                "5 0.1|5 divided by 0.1"
+              ]
+            ]
+          },
+          {
+            "text": "Frequency = 5 ÷ 0.1 = 50 Hz",
+            "hint": "Work out the frequency with its unit.",
+            "any": [
+              [
+                "50",
+                "hz|hertz"
+              ],
+              [
+                "50hz"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              3,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "P is a direct supply because it stays at a constant 9 V in one direction, so its source could be a 9 V battery. Q is an alternating supply because it alternates between positive and negative, so its source could be an a.c. generator or the mains. Q completes 5 cycles in 0.1 s, so the frequency is 5 ÷ 0.1 = 50 Hz, the same as the UK mains.",
+        "tests": [
+          {
+            "answer": "P is a direct supply because it stays at a constant 9 V in one direction, so its source could be a 9 V battery. Q is an alternating supply because it alternates between positive and negative, so its source could be an a.c. generator or the mains. Q completes 5 cycles in 0.1 s, so the frequency is 5 ÷ 0.1 = 50 Hz, the same as the UK mains.",
+            "expect": 4
+          },
+          {
+            "answer": "P is d.c. from a battery because the line is constant. Q is a.c. from a generator because it goes positive and negative. There are 5 cycles in 0.1 s so the frequency is 50 Hz.",
+            "expect": 4
+          },
+          {
+            "answer": "P is direct and Q is alternating.",
+            "expect": 2
+          },
+          {
+            "answer": "The frequency is 50 Hz.",
+            "expect": 1
+          },
+          {
+            "answer": "P is a wave and Q is a line.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -664,7 +1421,60 @@
       "acceptedAnswers": [
         "230 V much higher",
         "larger current through the body"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The mains potential difference (about 230 V) is much higher than 9 V",
+            "hint": "Compare the two potential differences.",
+            "any": [
+              [
+                "230",
+                "higher|bigger|larger|greater|more|much|compared|than|whereas"
+              ],
+              [
+                "mains",
+                "higher|bigger|larger|greater|more",
+                "potential difference|pd|p.d|voltage"
+              ]
+            ]
+          },
+          {
+            "text": "So a much larger current would flow through a person's body",
+            "hint": "What would the larger potential difference do inside a person?",
+            "any": [
+              [
+                "larger|bigger|greater|more|higher|big|large|high",
+                "current"
+              ]
+            ],
+            "reject": [
+              [
+                "smaller current|less current|lower current"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The mains potential difference is about 230 V, which is much higher than 9 V. So, for the same resistance of the body, a much larger current would flow through a person, which could kill them.",
+        "tests": [
+          {
+            "answer": "The mains potential difference is about 230 V, which is much higher than 9 V. So, for the same resistance of the body, a much larger current would flow through a person, which could kill them.",
+            "expect": 2
+          },
+          {
+            "answer": "Mains is 230 V which is much higher than 9 V so a bigger current goes through you.",
+            "expect": 2
+          },
+          {
+            "answer": "The mains has a much higher voltage of 230 V.",
+            "expect": 1
+          },
+          {
+            "answer": "The mains is stronger.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-dc-and-ac-q27",
@@ -680,7 +1490,51 @@
       "explanation": "50 Hz means 50 cycles each second; in 180 s that is 50 × 180 = 9000 cycles.",
       "acceptedAnswers": [
         "9000"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "3 minutes = 180 s",
+            "hint": "Convert the time into seconds.",
+            "any": [
+              [
+                "180"
+              ],
+              [
+                "9000|9 000"
+              ]
+            ]
+          },
+          {
+            "text": "50 × 180 = 9000 cycles",
+            "hint": "Multiply the frequency by the time in seconds.",
+            "any": [
+              [
+                "9000|9 000"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "3 minutes = 180 s. Number of cycles = 50 × 180 = 9000 cycles.",
+        "tests": [
+          {
+            "answer": "3 minutes = 180 s. Number of cycles = 50 × 180 = 9000 cycles.",
+            "expect": 2
+          },
+          {
+            "answer": "9000",
+            "expect": 2
+          },
+          {
+            "answer": "180 s, so 50 x 180 = 900",
+            "expect": 1
+          },
+          {
+            "answer": "50 x 3 = 150",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

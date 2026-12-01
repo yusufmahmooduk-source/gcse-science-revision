@@ -514,7 +514,40 @@
       "markScheme": [
         "1 mark: genes"
       ],
-      "explanation": "Each chromosome is a long DNA molecule carrying a large number of genes."
+      "explanation": "Each chromosome is a long DNA molecule carrying a large number of genes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Genes",
+            "hint": "What sections of DNA does a chromosome carry?",
+            "any": [
+              [
+                "gene|genes"
+              ]
+            ],
+            "reject": [
+              [
+                "allele*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "genes",
+        "tests": [
+          {
+            "answer": "genes",
+            "expect": 1
+          },
+          {
+            "answer": "Alleles",
+            "expect": 0
+          },
+          {
+            "answer": "cells",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-chromosomes-q16",
@@ -533,7 +566,65 @@
         "1 mark: chromosomes are in pairs",
         "1 mark: 23 pairs / 46 in total OR one of each pair from each parent"
       ],
-      "explanation": "In body cells chromosomes are normally found in pairs. Humans have 23 pairs (46 chromosomes), with one chromosome of each pair inherited from each parent."
+      "explanation": "In body cells chromosomes are normally found in pairs. Humans have 23 pairs (46 chromosomes), with one chromosome of each pair inherited from each parent.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Chromosomes are in pairs",
+            "hint": "How are chromosomes grouped in body cells?",
+            "any": [
+              [
+                "pair*"
+              ]
+            ],
+            "reject": [
+              [
+                "46 pairs"
+              ]
+            ]
+          },
+          {
+            "text": "23 pairs / 46 in total OR one of each pair from each parent",
+            "hint": "Give the number, or say where each one of a pair comes from.",
+            "any": [
+              [
+                "23|46"
+              ],
+              [
+                "each parent|mother|father|both parents|two parents"
+              ]
+            ],
+            "reject": [
+              [
+                "there are 23 chromosomes|has 23 chromosomes|have 23 chromosomes|contain 23 chromosomes|contains 23 chromosomes|46 pairs"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The chromosomes are in pairs. There are 23 pairs, so 46 chromosomes in total, with one chromosome of each pair from each parent.",
+        "tests": [
+          {
+            "answer": "The chromosomes are in pairs. There are 23 pairs, so 46 chromosomes in total, with one chromosome of each pair from each parent.",
+            "expect": 2
+          },
+          {
+            "answer": "In pairs, one from the mother and one from the father.",
+            "expect": 2
+          },
+          {
+            "answer": "They are in pairs.",
+            "expect": 1
+          },
+          {
+            "answer": "There are 46 pairs of chromosomes.",
+            "expect": 0
+          },
+          {
+            "answer": "They are inside the nucleus.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-chromosomes-q17",
@@ -549,7 +640,44 @@
       "markScheme": [
         "1 mark: DNA"
       ],
-      "explanation": "Chromosomes are made of DNA (deoxyribonucleic acid), coiled up tightly."
+      "explanation": "Chromosomes are made of DNA (deoxyribonucleic acid), coiled up tightly.",
+      "rubric": {
+        "points": [
+          {
+            "text": "DNA",
+            "hint": "Name the chemical.",
+            "any": [
+              [
+                "dna|deoxyribonucleic acid"
+              ]
+            ],
+            "reject": [
+              [
+                "rna"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "DNA",
+        "tests": [
+          {
+            "answer": "DNA",
+            "expect": 1
+          },
+          {
+            "answer": "deoxyribonucleic acid",
+            "expect": 1
+          },
+          {
+            "answer": "Genes",
+            "expect": 0
+          },
+          {
+            "answer": "Protein",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-chromosomes-q18",
@@ -567,7 +695,66 @@
         "1 mark: a chromosome is one long molecule of DNA",
         "1 mark: a gene is a small section of DNA on a chromosome / a chromosome carries many genes"
       ],
-      "explanation": "A chromosome is the whole long DNA molecule. A gene is a short part of it that codes for one protein, and each chromosome carries a large number of genes."
+      "explanation": "A chromosome is the whole long DNA molecule. A gene is a short part of it that codes for one protein, and each chromosome carries a large number of genes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A chromosome is one long molecule of DNA",
+            "hint": "Describe what a chromosome is made of.",
+            "any": [
+              [
+                "chromosome*",
+                "dna",
+                "long|molecule|strand|coil*|whole|thread"
+              ]
+            ],
+            "reject": [
+              [
+                "gene is made of chromosomes|genes are made of chromosomes|gene contains chromosomes|genes contain chromosomes|gene carries many chromosomes|genes carry chromosomes|gene carries chromosomes|gene is bigger than a chromosome|gene is larger than a chromosome"
+              ]
+            ]
+          },
+          {
+            "text": "A gene is a small section of DNA on a chromosome / a chromosome carries many genes",
+            "hint": "Describe how a gene relates to a chromosome.",
+            "any": [
+              [
+                "gene|genes",
+                "section|part|piece|segment|length|region|short|small|portion|bit|sequence"
+              ],
+              [
+                "chromosome*",
+                "many|lots|large number|several|thousands|hundreds",
+                "gene|genes"
+              ]
+            ],
+            "reject": [
+              [
+                "gene is made of chromosomes|genes are made of chromosomes|gene contains chromosomes|genes contain chromosomes|gene carries many chromosomes|genes carry chromosomes|gene carries chromosomes|gene is bigger than a chromosome|gene is larger than a chromosome"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A chromosome is one long molecule of DNA. A gene is a small section of DNA on a chromosome, so each chromosome carries many genes.",
+        "tests": [
+          {
+            "answer": "A chromosome is one long molecule of DNA. A gene is a small section of DNA on a chromosome, so each chromosome carries many genes.",
+            "expect": 2
+          },
+          {
+            "answer": "A gene is a small part of a chromosome.",
+            "expect": 1
+          },
+          {
+            "answer": "A gene is made of chromosomes and a chromosome is a long strand of DNA.",
+            "expect": 0
+          },
+          {
+            "answer": "They both contain DNA.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-chromosomes-q19",
@@ -586,7 +773,53 @@
         "1 mark: it is a gamete so contains one chromosome from each pair",
         "1 mark: so that when it joins with a sperm cell at fertilisation the number is restored to 46 / pairs restored"
       ],
-      "explanation": "Gametes carry a single set of chromosomes. At fertilisation, 23 from the egg plus 23 from the sperm gives 46, so the new body cells have chromosomes in pairs again."
+      "explanation": "Gametes carry a single set of chromosomes. At fertilisation, 23 from the egg plus 23 from the sperm gives 46, so the new body cells have chromosomes in pairs again.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It is a gamete so contains one chromosome from each pair",
+            "hint": "What type of cell is an egg?",
+            "any": [
+              [
+                "gamete*|sex cell*|reproductive cell*"
+              ],
+              [
+                "one|single|half",
+                "pair|pairs|set|chromosomes"
+              ]
+            ]
+          },
+          {
+            "text": "So that when it joins with a sperm cell at fertilisation the number is restored to 46 / pairs restored",
+            "hint": "What happens to the chromosome number at fertilisation?",
+            "any": [
+              [
+                "fertilis*|fertiliz*|sperm|join*|fuse*|combin*",
+                "46|pair*|restor*|full|normal"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "An egg is a gamete, so it contains one chromosome from each pair. When it joins with a sperm cell at fertilisation, the number is restored to 46 and the chromosomes are in pairs again.",
+        "tests": [
+          {
+            "answer": "An egg is a gamete, so it contains one chromosome from each pair. When it joins with a sperm cell at fertilisation, the number is restored to 46 and the chromosomes are in pairs again.",
+            "expect": 2
+          },
+          {
+            "answer": "So that when it fuses with a sperm the fertilised egg has 46.",
+            "expect": 1
+          },
+          {
+            "answer": "It is a sex cell.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is smaller than a body cell.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-chromosomes-q20",
@@ -608,7 +841,47 @@
         "1 mark: the cells with visible chromosomes are dividing / about to divide",
         "1 mark: chromosomes coil up and become short and thick (so visible); in other cells they are long and thin"
       ],
-      "explanation": "In non-dividing cells chromosomes are long, thin threads that are hard to see. Just before and during division they coil up and become short and thick, so they show up clearly."
+      "explanation": "In non-dividing cells chromosomes are long, thin threads that are hard to see. Just before and during division they coil up and become short and thick, so they show up clearly.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The cells with visible chromosomes are dividing / about to divide",
+            "hint": "What are those few cells doing?",
+            "any": [
+              [
+                "divid*|division|mitosis"
+              ]
+            ]
+          },
+          {
+            "text": "Chromosomes coil up and become short and thick (so visible); in other cells they are long and thin",
+            "hint": "What happens to the shape of chromosomes at that time?",
+            "any": [
+              [
+                "coil*|condens*|short|shorter|thick|thicker|fatter|wound up|wind up"
+              ],
+              [
+                "long and thin|thin|spread out|uncoiled|unwound"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The cells with visible chromosomes are dividing. Before division the chromosomes coil up and become short and thick, so they are visible, but in other cells they are long and thin.",
+        "tests": [
+          {
+            "answer": "The cells with visible chromosomes are dividing. Before division the chromosomes coil up and become short and thick, so they are visible, but in other cells they are long and thin.",
+            "expect": 2
+          },
+          {
+            "answer": "Those cells are undergoing mitosis.",
+            "expect": 1
+          },
+          {
+            "answer": "The stain did not reach the other cells.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-chromosomes-q21",
@@ -628,7 +901,60 @@
         "1 mark: plant cell: chromosomes inside a nucleus",
         "1 mark: bacterial cell: single DNA loop (and plasmids) free in the cytoplasm / no nucleus"
       ],
-      "explanation": "Plant cells are eukaryotic, so their DNA is in chromosomes inside a nucleus. Bacteria are prokaryotic: they have no nucleus and their DNA is a single loop with small plasmids in the cytoplasm."
+      "explanation": "Plant cells are eukaryotic, so their DNA is in chromosomes inside a nucleus. Bacteria are prokaryotic: they have no nucleus and their DNA is a single loop with small plasmids in the cytoplasm.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Plant cell: chromosomes inside a nucleus",
+            "hint": "Where is the DNA in a plant cell?",
+            "any": [
+              [
+                "plant|leaf|eukaryot*",
+                "nucleus"
+              ]
+            ]
+          },
+          {
+            "text": "Bacterial cell: single DNA loop (and plasmids) free in the cytoplasm / no nucleus",
+            "hint": "Where is the DNA in a bacterial cell?",
+            "any": [
+              [
+                "bacteri*|prokaryot*",
+                "loop|ring|circular|circle|plasmid*|cytoplasm"
+              ],
+              [
+                "bacteri*|prokaryot*",
+                "no|not|without|lack*|doesnt|dont",
+                "nucleus"
+              ]
+            ],
+            "reject": [
+              [
+                "bacteria have a nucleus|bacterial cells have a nucleus|bacterial cell has a nucleus|bacterium has a nucleus|bacterial dna is in a nucleus|bacterial dna is in the nucleus|bacteria have nuclei"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In a plant leaf cell the genetic material is in chromosomes inside a nucleus. In a bacterial cell there is no nucleus: the DNA is a single loop, with small plasmids, free in the cytoplasm.",
+        "tests": [
+          {
+            "answer": "In a plant leaf cell the genetic material is in chromosomes inside a nucleus. In a bacterial cell there is no nucleus: the DNA is a single loop, with small plasmids, free in the cytoplasm.",
+            "expect": 2
+          },
+          {
+            "answer": "Plant cells have their DNA in the nucleus but bacteria don't have a nucleus.",
+            "expect": 2
+          },
+          {
+            "answer": "Plant cells have it in the nucleus and bacteria have a nucleus too.",
+            "expect": 1
+          },
+          {
+            "answer": "They are both in the cell.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-chromosomes-q22",
@@ -648,7 +974,59 @@
         "1 mark: so it makes a specific protein",
         "1 mark: the protein (for example an enzyme or structural protein) determines the characteristic"
       ],
-      "explanation": "Each gene codes for a sequence of amino acids. These join to form a specific protein, such as an enzyme, and the proteins a cell makes determine its structure and function."
+      "explanation": "Each gene codes for a sequence of amino acids. These join to form a specific protein, such as an enzyme, and the proteins a cell makes determine its structure and function.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A gene is a section of DNA that codes for a particular sequence of amino acids",
+            "hint": "What does a gene code for, at the smallest level?",
+            "any": [
+              [
+                "code*|order|sequence",
+                "amino acid*"
+              ]
+            ]
+          },
+          {
+            "text": "So it makes a specific protein",
+            "hint": "What molecule is made as a result?",
+            "any": [
+              [
+                "protein*",
+                "make*|made|produc*|code*|specific|particular|form*|synthes*"
+              ]
+            ]
+          },
+          {
+            "text": "The protein (for example an enzyme or structural protein) determines the characteristic",
+            "hint": "How does that molecule affect the cell?",
+            "any": [
+              [
+                "enzyme*|structural|hormone*|antibod*|haemoglobin|hemoglobin|pigment*"
+              ],
+              [
+                "protein*",
+                "determin*|control*|affect*|decid*|responsible|characteristic*|feature*|trait*|function|structure"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A gene is a section of DNA that codes for a particular sequence of amino acids. The amino acids join to make a specific protein. The protein, for example an enzyme, determines the characteristic of the cell.",
+        "tests": [
+          {
+            "answer": "A gene is a section of DNA that codes for a particular sequence of amino acids. The amino acids join to make a specific protein. The protein, for example an enzyme, determines the characteristic of the cell.",
+            "expect": 3
+          },
+          {
+            "answer": "The gene codes for a protein, which controls the characteristic.",
+            "expect": 2
+          },
+          {
+            "answer": "Genes contain instructions.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-chromosomes-q23",
@@ -667,7 +1045,50 @@
         "1 mark: one chromosome of the pair is inherited from the mother and one from the father",
         "1 mark: each parent may have passed on a different version of the gene"
       ],
-      "explanation": "The chromosomes in a pair have the same genes in the same positions, but because they come from two different parents they can carry different versions (alleles) of each gene."
+      "explanation": "The chromosomes in a pair have the same genes in the same positions, but because they come from two different parents they can carry different versions (alleles) of each gene.",
+      "rubric": {
+        "points": [
+          {
+            "text": "One chromosome of the pair is inherited from the mother and one from the father",
+            "hint": "Where does each chromosome of a pair come from?",
+            "any": [
+              [
+                "each parent|mother|father|both parents|two parents|different parents|mum|dad|mom"
+              ]
+            ]
+          },
+          {
+            "text": "Each parent may have passed on a different version of the gene",
+            "hint": "Why might the two copies of the gene differ?",
+            "any": [
+              [
+                "different|another",
+                "version*|form*|allele*|variant*",
+                "parent*|mother|father|each|inherit*|pass*|from"
+              ],
+              [
+                "allele*",
+                "different|parent*|mother|father|each|inherit*|pass*|from"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "One chromosome of each pair is inherited from the mother and one from the father. Each parent may have passed on a different version of the gene, called an allele.",
+        "tests": [
+          {
+            "answer": "One chromosome of each pair is inherited from the mother and one from the father. Each parent may have passed on a different version of the gene, called an allele.",
+            "expect": 2
+          },
+          {
+            "answer": "One comes from the mum and one from the dad.",
+            "expect": 1
+          },
+          {
+            "answer": "Because of mutations in the cell.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-chromosomes-q24",
@@ -702,7 +1123,59 @@
         "1 mark: the conclusion is not valid / chromosome number does not indicate complexity",
         "1 mark: the number of genes (or amount of DNA) per chromosome varies, so number of chromosomes does not show the number of genes"
       ],
-      "explanation": "Chromosome number varies between species with no link to complexity. Chromosomes can be different lengths and carry different numbers of genes, so counting chromosomes alone tells you little."
+      "explanation": "Chromosome number varies between species with no link to complexity. Chromosomes can be different lengths and carry different numbers of genes, so counting chromosomes alone tells you little.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The conclusion is not valid / chromosome number does not indicate complexity",
+            "hint": "Do you agree with the conclusion?",
+            "any": [
+              [
+                "wrong|incorrect|invalid|disagree|false|flawed|not valid|not correct|not true|not necessarily|isnt valid|isnt true|isnt correct"
+              ],
+              [
+                "number|more chromosomes",
+                "not|doesnt|dont|isnt|no",
+                "complex*|link*|relat*|indicat*|show*|mean*|determin*"
+              ]
+            ]
+          },
+          {
+            "text": "The number of genes (or amount of DNA) per chromosome varies, so number of chromosomes does not show the number of genes",
+            "hint": "Think about what each chromosome carries.",
+            "any": [
+              [
+                "gene|genes|dna",
+                "per chromosome|each chromosome|on a chromosome|on each|different number*|vary|varies|different amount*|size|length|bigger|longer|larger|more"
+              ],
+              [
+                "chromosome*",
+                "different|vary|varies",
+                "size*|length*|longer|bigger|smaller|shorter"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The conclusion is not valid, because the number of chromosomes does not indicate how complex an organism is. The number of genes on each chromosome varies, so the number of chromosomes does not show how many genes an organism has.",
+        "tests": [
+          {
+            "answer": "The conclusion is not valid, because the number of chromosomes does not indicate how complex an organism is. The number of genes on each chromosome varies, so the number of chromosomes does not show how many genes an organism has.",
+            "expect": 2
+          },
+          {
+            "answer": "I disagree. Human chromosomes might be longer and carry more genes.",
+            "expect": 2
+          },
+          {
+            "answer": "The conclusion is wrong.",
+            "expect": 1
+          },
+          {
+            "answer": "The conclusion is correct because 94 is more than 46.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-chromosomes-q25",
@@ -717,7 +1190,48 @@
       "markScheme": [
         "1 mark: XY"
       ],
-      "explanation": "Males have one X and one Y chromosome (XY). Females have two X chromosomes (XX)."
+      "explanation": "Males have one X and one Y chromosome (XY). Females have two X chromosomes (XX).",
+      "rubric": {
+        "points": [
+          {
+            "text": "XY",
+            "hint": "Give the two sex chromosomes.",
+            "any": [
+              [
+                "xy"
+              ],
+              [
+                "x",
+                "y"
+              ]
+            ],
+            "reject": [
+              [
+                "xx"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "XY",
+        "tests": [
+          {
+            "answer": "XY",
+            "expect": 1
+          },
+          {
+            "answer": "One X and one Y",
+            "expect": 1
+          },
+          {
+            "answer": "XX",
+            "expect": 0
+          },
+          {
+            "answer": "Y",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-chromosomes-q26",
@@ -731,7 +1245,139 @@
         "Level 2 (3 to 4 marks): a clear, logically ordered description linking all four structures, including that chromosomes are in pairs or that genes code for proteins.",
         "Level 1 (1 to 2 marks): simple statements about some of the structures, with limited links between them."
       ],
-      "explanation": "A strong answer works from largest to smallest: the nucleus holds 46 chromosomes in 23 pairs; each chromosome is a long DNA molecule; along that molecule are many genes, each a short section of DNA coding for a protein."
+      "explanation": "A strong answer works from largest to smallest: the nucleus holds 46 chromosomes in 23 pairs; each chromosome is a long DNA molecule; along that molecule are many genes, each a short section of DNA coding for a protein.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The nucleus contains the genetic material, arranged as chromosomes",
+            "hint": "Start with what the nucleus contains.",
+            "any": [
+              [
+                "nucleus|nuclei",
+                "chromosome*|genetic|dna"
+              ]
+            ],
+            "reject": [
+              [
+                "gene is made of chromosomes|genes are made of chromosomes|gene contains chromosomes|genes contain chromosomes|gene carries many chromosomes|genes carry chromosomes|gene carries chromosomes|gene is bigger than a chromosome|gene is larger than a chromosome"
+              ]
+            ]
+          },
+          {
+            "text": "Each chromosome is one long DNA molecule (coiled)",
+            "hint": "Say what a chromosome is made of.",
+            "any": [
+              [
+                "chromosome*",
+                "dna",
+                "long|molecule|strand|coil*|made of|made up"
+              ]
+            ],
+            "reject": [
+              [
+                "gene is made of chromosomes|genes are made of chromosomes|gene contains chromosomes|genes contain chromosomes|gene carries many chromosomes|genes carry chromosomes|gene carries chromosomes|gene is bigger than a chromosome|gene is larger than a chromosome"
+              ]
+            ]
+          },
+          {
+            "text": "A gene is a small section of DNA",
+            "hint": "Say what a gene is.",
+            "any": [
+              [
+                "gene|genes",
+                "section|part|piece|segment|length|region|short|small|portion|bit|sequence"
+              ]
+            ],
+            "reject": [
+              [
+                "gene is made of chromosomes|genes are made of chromosomes|gene contains chromosomes|genes contain chromosomes|gene carries many chromosomes|genes carry chromosomes|gene carries chromosomes|gene is bigger than a chromosome|gene is larger than a chromosome"
+              ]
+            ]
+          },
+          {
+            "text": "Each chromosome carries a large number of genes",
+            "hint": "How do genes relate to chromosomes?",
+            "any": [
+              [
+                "chromosome*",
+                "many|lots|large number|several|thousands|hundreds|carr*|contain*",
+                "gene|genes"
+              ]
+            ],
+            "reject": [
+              [
+                "gene is made of chromosomes|genes are made of chromosomes|gene contains chromosomes|genes contain chromosomes|gene carries many chromosomes|genes carry chromosomes|gene carries chromosomes|gene is bigger than a chromosome|gene is larger than a chromosome"
+              ]
+            ]
+          },
+          {
+            "text": "Genes code for proteins",
+            "hint": "What does a gene do?",
+            "any": [
+              [
+                "gene|genes|dna",
+                "protein*|amino acid*"
+              ]
+            ]
+          },
+          {
+            "text": "Chromosomes are in pairs in body cells",
+            "hint": "How are chromosomes arranged?",
+            "any": [
+              [
+                "pair*"
+              ]
+            ]
+          },
+          {
+            "text": "46 chromosomes / 23 pairs in humans",
+            "hint": "How many chromosomes are there?",
+            "any": [
+              [
+                "46|23"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The nucleus contains the genetic material, which is arranged as chromosomes. There are 46 chromosomes in 23 pairs in a human body cell. Each chromosome is one long, coiled molecule of DNA. A gene is a small section of DNA, so each chromosome carries a large number of genes. Each gene codes for a particular protein.",
+        "tests": [
+          {
+            "answer": "The nucleus contains the genetic material, which is arranged as chromosomes. There are 46 chromosomes in 23 pairs in a human body cell. Each chromosome is one long, coiled molecule of DNA. A gene is a small section of DNA, so each chromosome carries a large number of genes. Each gene codes for a particular protein.",
+            "expect": 4
+          },
+          {
+            "answer": "The nucleus contains chromosomes. Chromosomes are made of DNA. Genes are small sections of DNA.",
+            "expect": 3
+          },
+          {
+            "answer": "The nucleus has chromosomes in it.",
+            "expect": 1
+          },
+          {
+            "answer": "Genes are made of chromosomes which are made of the nucleus.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-chromosomes-q27",
@@ -746,7 +1392,180 @@
         "Level 2 (3 to 4 marks): describes the genetic material in at least two cells accurately with some comparison.",
         "Level 1 (1 to 2 marks): simple, mostly separate statements about one or two cells."
       ],
-      "explanation": "Top answers make direct comparisons: both human cells keep chromosomes in a nucleus but the skin cell has 23 pairs while the sperm cell has 23 single chromosomes; the bacterium has no nucleus and instead has a DNA loop and plasmids. All three contain DNA with genes."
+      "explanation": "Top answers make direct comparisons: both human cells keep chromosomes in a nucleus but the skin cell has 23 pairs while the sperm cell has 23 single chromosomes; the bacterium has no nucleus and instead has a DNA loop and plasmids. All three contain DNA with genes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Skin cell: DNA in chromosomes inside a nucleus",
+            "hint": "Where is the genetic material in the skin cell?",
+            "any": [
+              [
+                "skin|body cell*|human cell*|both human|both",
+                "nucleus|nuclei"
+              ]
+            ]
+          },
+          {
+            "text": "Skin cell: 46 chromosomes in 23 pairs",
+            "hint": "How many chromosomes are in the skin cell, and how are they arranged?",
+            "any": [
+              [
+                "46"
+              ],
+              [
+                "23 pairs"
+              ]
+            ]
+          },
+          {
+            "text": "Skin cell: one of each pair from each parent",
+            "hint": "Where do the chromosomes of each pair come from?",
+            "any": [
+              [
+                "each parent|mother|father|both parents"
+              ]
+            ]
+          },
+          {
+            "text": "Sperm cell is a gamete with 23 chromosomes",
+            "hint": "How many chromosomes does the sperm cell have?",
+            "any": [
+              [
+                "sperm|gamete*",
+                "23"
+              ]
+            ]
+          },
+          {
+            "text": "Sperm: one from each pair, not in pairs",
+            "hint": "How are the sperm cell's chromosomes arranged?",
+            "any": [
+              [
+                "sperm|gamete*",
+                "one from each pair|single|unpaired|not in pairs|not paired|half|haploid|one of each pair|one set"
+              ]
+            ]
+          },
+          {
+            "text": "Sperm joins with egg to restore 46",
+            "hint": "What happens at fertilisation?",
+            "any": [
+              [
+                "egg|fertilis*|fertiliz*",
+                "46|restor*|pair*"
+              ]
+            ]
+          },
+          {
+            "text": "Bacterial cell is prokaryotic: no nucleus",
+            "hint": "What does the bacterial cell lack?",
+            "any": [
+              [
+                "bacteri*|prokaryot*",
+                "no|not|without|lack*|doesnt|dont",
+                "nucleus"
+              ]
+            ],
+            "reject": [
+              [
+                "bacteria have a nucleus|bacterial cells have a nucleus|bacterial cell has a nucleus|bacterium has a nucleus|bacterial dna is in a nucleus|bacterial dna is in the nucleus|bacteria have nuclei"
+              ]
+            ]
+          },
+          {
+            "text": "Bacterial DNA is a single loop free in the cytoplasm",
+            "hint": "How is the bacterial DNA arranged?",
+            "any": [
+              [
+                "loop|ring|circular|circle",
+                "dna|chromosome*|genetic"
+              ],
+              [
+                "bacteri*|prokaryot*",
+                "cytoplasm"
+              ]
+            ]
+          },
+          {
+            "text": "Bacteria have plasmids (small rings of DNA)",
+            "hint": "What extra genetic material can bacteria have?",
+            "any": [
+              [
+                "plasmid*"
+              ]
+            ]
+          },
+          {
+            "text": "Similarities: all contain DNA / all carry genes that code for proteins",
+            "hint": "What do all three cells have in common?",
+            "any": [
+              [
+                "all|both|three|every|each",
+                "contain*|have|has|carry|carries|made of",
+                "dna|gene|genes"
+              ],
+              [
+                "in common|similarity|similar|same",
+                "dna|gene|genes"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 8,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              10
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              10
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "All three cells contain DNA, which carries genes that code for proteins. The skin cell is a body cell, so its DNA is in chromosomes inside a nucleus. It has 46 chromosomes in 23 pairs, with one of each pair from each parent. The sperm cell is a gamete, so it also has its chromosomes in a nucleus, but it has only 23 chromosomes, one from each pair, so they are not in pairs. When it joins with an egg at fertilisation, the number is restored to 46. The bacterial cell is prokaryotic, so it has no nucleus. Its DNA is a single loop free in the cytoplasm, and it also has plasmids, which are small rings of DNA. Its DNA is not arranged in chromosome pairs.",
+        "tests": [
+          {
+            "answer": "All three cells contain DNA, which carries genes that code for proteins. The skin cell is a body cell, so its DNA is in chromosomes inside a nucleus. It has 46 chromosomes in 23 pairs, with one of each pair from each parent. The sperm cell is a gamete, so it also has its chromosomes in a nucleus, but it has only 23 chromosomes, one from each pair, so they are not in pairs. When it joins with an egg at fertilisation, the number is restored to 46. The bacterial cell is prokaryotic, so it has no nucleus. Its DNA is a single loop free in the cytoplasm, and it also has plasmids, which are small rings of DNA. Its DNA is not arranged in chromosome pairs.",
+            "expect": 6
+          },
+          {
+            "answer": "The skin cell has 46 chromosomes in the nucleus. The sperm cell has 23 chromosomes because it is a gamete. Bacteria have no nucleus, so their DNA is a loop.",
+            "expect": 4
+          },
+          {
+            "answer": "The skin cell has 46 chromosomes and the sperm has 23.",
+            "expect": 2
+          },
+          {
+            "answer": "They all have different amounts of genetic material.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-chromosomes-q28",

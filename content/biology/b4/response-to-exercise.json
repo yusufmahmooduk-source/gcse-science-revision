@@ -486,7 +486,74 @@
         "1 mark: breathing rate increases",
         "1 mark: breath volume increases"
       ],
-      "explanation": "These three changes work together: more air into the lungs per minute, and faster blood flow to carry the oxygen to the muscles."
+      "explanation": "These three changes work together: more air into the lungs per minute, and faster blood flow to carry the oxygen to the muscles.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Heart rate increases",
+            "hint": "What happens to the heart?",
+            "any": [
+              [
+                "heart rate|heartbeat|heart beat*|pulse|heart",
+                "increase*|faster|rises|rise|higher|goes up|go up|speeds up|quicker|more quickly"
+              ]
+            ],
+            "reject": [
+              [
+                "heart rate|heart",
+                "decrease*|slower|falls|drops"
+              ]
+            ]
+          },
+          {
+            "text": "Breathing rate increases",
+            "hint": "What happens to how often you breathe?",
+            "any": [
+              [
+                "breathing rate|rate of breathing|ventilation rate|breathing frequency",
+                "increase*|faster|rises|rise|higher|goes up|go up|speeds up|quicker|more quickly"
+              ],
+              [
+                "breath*",
+                "faster|quicker|more quickly|more often|more frequently"
+              ]
+            ]
+          },
+          {
+            "text": "Breath volume increases",
+            "hint": "What happens to how much air each breath takes in?",
+            "any": [
+              [
+                "breath volume|volume of each breath|volume of air|tidal volume|lung volume",
+                "increase*|larger|bigger|more|higher|rises"
+              ],
+              [
+                "deeper|deeply",
+                "breath*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Heart rate increases. Breathing rate increases. Breath volume increases, so each breath is deeper.",
+        "tests": [
+          {
+            "answer": "Heart rate increases. Breathing rate increases. Breath volume increases, so each breath is deeper.",
+            "expect": 3
+          },
+          {
+            "answer": "The heart beats faster and you breathe faster.",
+            "expect": 2
+          },
+          {
+            "answer": "You get hot and sweaty.",
+            "expect": 0
+          },
+          {
+            "answer": "Your heart rate goes down.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-response-to-exercise-q14",
@@ -507,7 +574,65 @@
         "1 mark: to pump more (oxygenated) blood to the muscles / deliver more oxygen and glucose",
         "1 mark: for faster (aerobic) respiration to transfer more energy for contraction / to remove carbon dioxide faster"
       ],
-      "explanation": "The muscles need more energy, which comes from respiration. Respiration needs oxygen and glucose, which are delivered by the blood."
+      "explanation": "The muscles need more energy, which comes from respiration. Respiration needs oxygen and glucose, which are delivered by the blood.",
+      "rubric": {
+        "points": [
+          {
+            "text": "To pump more (oxygenated) blood to the muscles / deliver more oxygen and glucose",
+            "hint": "What does a faster heart rate deliver, and where to?",
+            "any": [
+              [
+                "more|faster|increase*",
+                "blood|oxygen|glucose",
+                "muscle*|cells|deliver*|suppl*|pump*|transport*|carr*"
+              ]
+            ]
+          },
+          {
+            "text": "For faster (aerobic) respiration to transfer more energy for contraction / to remove carbon dioxide faster",
+            "hint": "Why do the muscles need this?",
+            "any": [
+              [
+                "respir*",
+                "more|faster|increase*|higher|rate"
+              ],
+              [
+                "more",
+                "energy",
+                "transfer*|release*|contract*|need*"
+              ],
+              [
+                "remov*|removal|get rid",
+                "carbon dioxide|co2|co₂"
+              ]
+            ],
+            "reject": [
+              [
+                "make energy|makes energy|making energy|make more energy|makes more energy|produce energy|produces energy|producing energy|produce more energy|produces more energy|create energy|creates energy|energy is made|energy is produced|energy is created|made energy|produced energy"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Heart rate increases to pump more oxygenated blood to the muscles, delivering more oxygen and glucose. This allows faster aerobic respiration, which transfers more energy for muscle contraction, and removes carbon dioxide faster.",
+        "tests": [
+          {
+            "answer": "Heart rate increases to pump more oxygenated blood to the muscles, delivering more oxygen and glucose. This allows faster aerobic respiration, which transfers more energy for muscle contraction, and removes carbon dioxide faster.",
+            "expect": 2
+          },
+          {
+            "answer": "To pump more oxygen to the muscles.",
+            "expect": 1
+          },
+          {
+            "answer": "Because the heart is working harder.",
+            "expect": 0
+          },
+          {
+            "answer": "To make more energy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-response-to-exercise-q15",
@@ -526,7 +651,69 @@
         "1 mark: not enough oxygen reaches the muscles, so they respire anaerobically",
         "1 mark: incomplete oxidation of glucose produces lactic acid"
       ],
-      "explanation": "In a sprint the demand for energy is very high. The heart and lungs cannot supply oxygen fast enough, so anaerobic respiration adds energy, producing lactic acid."
+      "explanation": "In a sprint the demand for energy is very high. The heart and lungs cannot supply oxygen fast enough, so anaerobic respiration adds energy, producing lactic acid.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Not enough oxygen reaches the muscles, so they respire anaerobically",
+            "hint": "What type of respiration happens when oxygen runs short?",
+            "any": [
+              [
+                "anaerobic*"
+              ]
+            ]
+          },
+          {
+            "text": "Incomplete oxidation of glucose produces lactic acid",
+            "hint": "What happens to glucose in this process?",
+            "any": [
+              [
+                "incomplete*|partial*|partly|only part*",
+                "oxid*|breakdown|broken down|break*|broken"
+              ],
+              [
+                "not|isnt|never",
+                "fully|completely|complete*|all the way",
+                "oxid*|broken down|break*|broken"
+              ],
+              {
+                "terms": [
+                  "glucose",
+                  "lactic acid"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "lactic acid",
+                  "from",
+                  "glucose"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "During a sprint not enough oxygen reaches the muscles, so they respire anaerobically. The incomplete oxidation of glucose produces lactic acid, which builds up.",
+        "tests": [
+          {
+            "answer": "During a sprint not enough oxygen reaches the muscles, so they respire anaerobically. The incomplete oxidation of glucose produces lactic acid, which builds up.",
+            "expect": 2
+          },
+          {
+            "answer": "The muscles respire anaerobically.",
+            "expect": 1
+          },
+          {
+            "answer": "Because you are running fast.",
+            "expect": 0
+          },
+          {
+            "answer": "Lactic acid is made because there is no glucose.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-response-to-exercise-q16",
@@ -543,7 +730,44 @@
       "markScheme": [
         "1 mark: they become fatigued / stop contracting efficiently"
       ],
-      "explanation": "This is muscle fatigue. The muscles can still contract, but not efficiently."
+      "explanation": "This is muscle fatigue. The muscles can still contract, but not efficiently.",
+      "rubric": {
+        "points": [
+          {
+            "text": "They become fatigued / stop contracting efficiently",
+            "hint": "Name the condition the muscles develop.",
+            "any": [
+              [
+                "fatigue*|tired*"
+              ],
+              [
+                "stop*|cannot|cant|not|less|unable",
+                "contract*",
+                "efficient*|properly|well|strongly"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The muscles become fatigued and stop contracting efficiently.",
+        "tests": [
+          {
+            "answer": "The muscles become fatigued and stop contracting efficiently.",
+            "expect": 1
+          },
+          {
+            "answer": "They get bigger.",
+            "expect": 0
+          },
+          {
+            "answer": "They use more energy.",
+            "expect": 0
+          },
+          {
+            "answer": "The muscles get tired.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b4-response-to-exercise-q17",
@@ -564,7 +788,66 @@
         "1 mark: to the liver",
         "1 mark: where it is converted back into glucose (using extra oxygen / the oxygen debt)"
       ],
-      "explanation": "This is how the oxygen debt is repaid. Extra oxygen is needed to react with the lactic acid and remove it from cells."
+      "explanation": "This is how the oxygen debt is repaid. Extra oxygen is needed to react with the lactic acid and remove it from cells.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Blood flowing through the muscles carries lactic acid away",
+            "hint": "How does the lactic acid leave the muscles?",
+            "any": [
+              [
+                "blood",
+                "lactic acid|it",
+                "carr*|transport*|remov*|away|taken|take*"
+              ]
+            ]
+          },
+          {
+            "text": "To the liver",
+            "hint": "Name the organ it is taken to.",
+            "any": [
+              [
+                "liver"
+              ]
+            ],
+            "reject": [
+              [
+                "kidney*"
+              ]
+            ]
+          },
+          {
+            "text": "Where it is converted back into glucose (using extra oxygen / the oxygen debt)",
+            "hint": "What happens to it there?",
+            "any": [
+              [
+                "lactic acid|it",
+                "convert*|turned|changed|made|broken|back",
+                "glucose"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Blood flowing through the muscles carries the lactic acid away to the liver, where it is converted back into glucose, using extra oxygen from the oxygen debt.",
+        "tests": [
+          {
+            "answer": "Blood flowing through the muscles carries the lactic acid away to the liver, where it is converted back into glucose, using extra oxygen from the oxygen debt.",
+            "expect": 3
+          },
+          {
+            "answer": "The lactic acid goes to the liver.",
+            "expect": 1
+          },
+          {
+            "answer": "It is breathed out.",
+            "expect": 0
+          },
+          {
+            "answer": "The blood carries it to the kidneys and it leaves in urine.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b4-response-to-exercise-q18",
@@ -583,7 +866,50 @@
         "1 mark: the amount of extra oxygen needed after exercise",
         "1 mark: to react with the accumulated lactic acid and remove it from the cells"
       ],
-      "explanation": "Both parts are needed: what it is (extra oxygen after exercise) and what it is for (dealing with lactic acid)."
+      "explanation": "Both parts are needed: what it is (extra oxygen after exercise) and what it is for (dealing with lactic acid).",
+      "rubric": {
+        "points": [
+          {
+            "text": "The amount of extra oxygen needed after exercise",
+            "hint": "Say what the oxygen debt is an amount of.",
+            "any": [
+              [
+                "extra|additional|amount of|more",
+                "oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "To react with the accumulated lactic acid and remove it from the cells",
+            "hint": "Say what the oxygen is needed for.",
+            "any": [
+              [
+                "lactic acid",
+                "react*|break* down|broken down|remov*|get rid|oxidi*|convert*|deal*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Oxygen debt is the amount of extra oxygen needed after exercise to react with the lactic acid that has built up and remove it from the cells.",
+        "tests": [
+          {
+            "answer": "Oxygen debt is the amount of extra oxygen needed after exercise to react with the lactic acid that has built up and remove it from the cells.",
+            "expect": 2
+          },
+          {
+            "answer": "The extra oxygen needed after exercise.",
+            "expect": 1
+          },
+          {
+            "answer": "When you run out of oxygen.",
+            "expect": 0
+          },
+          {
+            "answer": "Lactic acid in the muscles.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-response-to-exercise-q19",
@@ -605,7 +931,67 @@
         "1 mark: find the pulse at the wrist or neck (using two fingers, not the thumb)",
         "1 mark: count the beats for 15 seconds and multiply by 4 / count for 60 seconds"
       ],
-      "explanation": "Heart rate is beats per minute, so a shorter count must be scaled up. A fitness monitor or heart rate monitor can also be used."
+      "explanation": "Heart rate is beats per minute, so a shorter count must be scaled up. A fitness monitor or heart rate monitor can also be used.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Find the pulse at the wrist or neck (using two fingers, not the thumb)",
+            "hint": "Where do you feel the pulse?",
+            "any": [
+              [
+                "pulse|beat*",
+                "wrist|neck"
+              ],
+              [
+                "two fingers|2 fingers|index|first two fingers",
+                "wrist|neck|pulse"
+              ]
+            ],
+            "reject": [
+              [
+                "thumb"
+              ]
+            ]
+          },
+          {
+            "text": "Count the beats for 15 seconds and multiply by 4 / count for 60 seconds",
+            "hint": "How do you get a count per minute?",
+            "any": [
+              [
+                "15",
+                "4|four|multiply|times"
+              ],
+              [
+                "30",
+                "2|two|double|multiply"
+              ],
+              [
+                "count*|for",
+                "60 seconds|one minute|1 minute|a minute|a full minute"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Find the pulse at the wrist or neck using two fingers, not the thumb. Count the beats for 15 seconds and multiply by 4 to get beats per minute.",
+        "tests": [
+          {
+            "answer": "Find the pulse at the wrist or neck using two fingers, not the thumb. Count the beats for 15 seconds and multiply by 4 to get beats per minute.",
+            "expect": 2
+          },
+          {
+            "answer": "Find the pulse in the wrist.",
+            "expect": 1
+          },
+          {
+            "answer": "Use a stopwatch.",
+            "expect": 0
+          },
+          {
+            "answer": "Put your thumb on your wrist and count for 15 seconds then times by 4.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b4-response-to-exercise-q20",
@@ -625,7 +1011,67 @@
         "1 mark: the athlete's heart and lungs can supply more oxygen to the muscles",
         "1 mark: so less anaerobic respiration happens / less lactic acid builds up"
       ],
-      "explanation": "Training improves oxygen delivery, so the muscles can keep respiring aerobically at higher work rates. Less lactic acid means fatigue sets in later."
+      "explanation": "Training improves oxygen delivery, so the muscles can keep respiring aerobically at higher work rates. Less lactic acid means fatigue sets in later.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The athlete's heart and lungs can supply more oxygen to the muscles",
+            "hint": "What can training improve about oxygen delivery?",
+            "any": [
+              [
+                "more|better|larger|stronger|bigger|greater|efficient*|faster",
+                "oxygen"
+              ],
+              [
+                "stronger|bigger|larger",
+                "heart"
+              ],
+              [
+                "more blood",
+                "beat|pump*"
+              ]
+            ]
+          },
+          {
+            "text": "So less anaerobic respiration happens / less lactic acid builds up",
+            "hint": "What builds up more slowly in the athlete?",
+            "any": [
+              [
+                "less|fewer|slower|later|reduc*|lower",
+                "anaerobic*|lactic acid"
+              ],
+              [
+                "lactic",
+                "slower|slowly|later"
+              ],
+              [
+                "not",
+                "as much",
+                "lactic|anaerobic*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The athlete's heart and lungs can supply more oxygen to the muscles, so less anaerobic respiration happens and less lactic acid builds up.",
+        "tests": [
+          {
+            "answer": "The athlete's heart and lungs can supply more oxygen to the muscles, so less anaerobic respiration happens and less lactic acid builds up.",
+            "expect": 2
+          },
+          {
+            "answer": "The athlete has a stronger heart.",
+            "expect": 1
+          },
+          {
+            "answer": "Athletes are fitter.",
+            "expect": 0
+          },
+          {
+            "answer": "The athlete's muscles are bigger.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-response-to-exercise-q21",
@@ -824,7 +1270,131 @@
         "Level 1 (1 to 2 marks): describes one or two changes with little or no explanation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Each change should be linked to its purpose. 'Heart rate increases' is a description; 'to deliver more oxygen for respiration' is the explanation that moves you up a level."
+      "explanation": "Each change should be linked to its purpose. 'Heart rate increases' is a description; 'to deliver more oxygen for respiration' is the explanation that moves you up a level.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Muscles contract more, so they need more energy",
+            "hint": "Why do the muscles need more?",
+            "any": [
+              [
+                "muscle*|more",
+                "energy"
+              ]
+            ]
+          },
+          {
+            "text": "Energy comes from respiration, so more oxygen and glucose are needed",
+            "hint": "Which process supplies the energy?",
+            "any": [
+              [
+                "respir*",
+                "oxygen|glucose|increase*|more|faster"
+              ]
+            ]
+          },
+          {
+            "text": "Heart rate increases to pump more oxygenated blood to muscles",
+            "hint": "What happens to the heart?",
+            "any": [
+              [
+                "heart rate|heartbeat|heart beat*|pulse|heart",
+                "increase*|faster|rises|rise|higher|goes up|go up|speeds up|quicker|more quickly"
+              ]
+            ]
+          },
+          {
+            "text": "Breathing rate and breath volume increase to take in more oxygen",
+            "hint": "What happens to breathing?",
+            "any": [
+              [
+                "breathing|breath*|ventilation",
+                "rate|faster|deeper|volume|increase*"
+              ]
+            ]
+          },
+          {
+            "text": "More carbon dioxide is removed",
+            "hint": "What waste gas must be removed?",
+            "any": [
+              [
+                "remov*|get rid|breathe* out|exhale*",
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "If oxygen supply is not enough, anaerobic respiration happens",
+            "hint": "What happens if oxygen runs short?",
+            "any": [
+              [
+                "anaerobic*"
+              ]
+            ]
+          },
+          {
+            "text": "Lactic acid builds up",
+            "hint": "What builds up in the muscles?",
+            "any": [
+              [
+                "lactic acid"
+              ]
+            ]
+          },
+          {
+            "text": "Long vigorous activity leads to muscle fatigue",
+            "hint": "What happens after long, vigorous exercise?",
+            "any": [
+              [
+                "fatigue*|tired|stop* contracting"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "During exercise the muscles contract more, so they need more energy. This energy comes from respiration, so more oxygen and glucose are needed. Heart rate increases to pump more oxygenated blood to the muscles. Breathing rate and breath volume increase to take in more oxygen and remove more carbon dioxide. If the oxygen supply is not enough, anaerobic respiration happens and lactic acid builds up, and long periods of vigorous activity cause muscle fatigue.",
+        "tests": [
+          {
+            "answer": "During exercise the muscles contract more, so they need more energy. This energy comes from respiration, so more oxygen and glucose are needed. Heart rate increases to pump more oxygenated blood to the muscles. Breathing rate and breath volume increase to take in more oxygen and remove more carbon dioxide. If the oxygen supply is not enough, anaerobic respiration happens and lactic acid builds up, and long periods of vigorous activity cause muscle fatigue.",
+            "expect": 4
+          },
+          {
+            "answer": "Your heart rate increases. You breathe faster.",
+            "expect": 2
+          },
+          {
+            "answer": "Heart rate increases and breathing rate increases, so more oxygen gets to the muscles for respiration. The muscles need more energy.",
+            "expect": 4
+          },
+          {
+            "answer": "You get hot and sweaty.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-response-to-exercise-q29",
@@ -843,7 +1413,190 @@
         "Level 1 (1 to 2 marks): simple description of increased heart rate or breathing with little explanation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A top answer tells the full story in order: high energy demand, increased heart and breathing rates, anaerobic respiration and lactic acid, then the oxygen debt being repaid after the race as lactic acid is taken to the liver."
+      "explanation": "A top answer tells the full story in order: high energy demand, increased heart and breathing rates, anaerobic respiration and lactic acid, then the oxygen debt being repaid after the race as lactic acid is taken to the liver.",
+      "rubric": {
+        "points": [
+          {
+            "text": "During the race muscles need much more energy, so respiration increases",
+            "hint": "Why does the body need to change?",
+            "any": [
+              [
+                "muscle*|more",
+                "energy"
+              ],
+              [
+                "respir*",
+                "increase*|more|faster"
+              ]
+            ]
+          },
+          {
+            "text": "Heart rate increases to deliver more oxygenated blood and glucose",
+            "hint": "What happens to the heart rate?",
+            "any": [
+              [
+                "heart rate|heartbeat|heart beat*|pulse|heart",
+                "increase*|faster|rises|rise|higher|goes up|go up|speeds up|quicker|more quickly"
+              ]
+            ]
+          },
+          {
+            "text": "Breathing rate and breath volume increase",
+            "hint": "What happens to breathing?",
+            "any": [
+              [
+                "breathing|breath*|ventilation",
+                "rate|faster|deeper|volume|increase*|heav*"
+              ]
+            ]
+          },
+          {
+            "text": "Oxygen supply cannot meet demand, so muscles also respire anaerobically",
+            "hint": "What type of respiration also happens?",
+            "any": [
+              [
+                "anaerobic*"
+              ]
+            ]
+          },
+          {
+            "text": "Incomplete oxidation of glucose produces lactic acid, which builds up",
+            "hint": "What builds up in the muscles?",
+            "any": [
+              [
+                "lactic acid",
+                "build*|accumulat*|produc*|made|make*|form*|increase*"
+              ],
+              [
+                "incomplete*|partial*|partly|only part*",
+                "oxid*|breakdown|broken down|break*|broken"
+              ],
+              [
+                "not|isnt|never",
+                "fully|completely|complete*|all the way",
+                "oxid*|broken down|break*|broken"
+              ]
+            ]
+          },
+          {
+            "text": "Muscles may become fatigued",
+            "hint": "What happens to the muscles?",
+            "any": [
+              [
+                "fatigue*|tired|stop* contracting"
+              ]
+            ]
+          },
+          {
+            "text": "Oxygen debt: the extra oxygen needed to react with the lactic acid",
+            "hint": "Name and explain what builds up during the race.",
+            "any": [
+              [
+                "oxygen debt"
+              ],
+              [
+                "extra|additional",
+                "oxygen",
+                "lactic"
+              ]
+            ]
+          },
+          {
+            "text": "After the race, heart rate and breathing stay high to supply the extra oxygen",
+            "hint": "Explain the heavy breathing after the race.",
+            "any": [
+              [
+                "after|stays|stay|remain*|still|keep*|continu*",
+                "heart|breath*",
+                "high|fast|heav*|increased|elevated"
+              ]
+            ]
+          },
+          {
+            "text": "Blood carries lactic acid to the liver, where it is converted back into glucose",
+            "hint": "What happens to the lactic acid?",
+            "any": [
+              [
+                "liver",
+                "glucose|lactic"
+              ]
+            ]
+          },
+          {
+            "text": "Heart rate and breathing fall back to resting levels once the debt is repaid",
+            "hint": "What happens eventually?",
+            "any": [
+              [
+                "rest*|normal",
+                "back|return*|fall*|decreas*|drop*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4,
+              5,
+              7,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              4,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "During the race her muscles need much more energy, so respiration increases. Her heart rate increases to deliver more oxygenated blood and glucose to the muscles, and her breathing rate and breath volume increase. The oxygen supply cannot meet the demand, so her muscles also respire anaerobically. The incomplete oxidation of glucose produces lactic acid, which builds up, and her muscles may become fatigued. This creates an oxygen debt. After the race, her heart rate and breathing stay high to supply the extra oxygen needed to react with the lactic acid. Blood carries the lactic acid to the liver, where it is converted back into glucose. Once the debt is repaid, her heart rate and breathing fall back to resting levels.",
+        "tests": [
+          {
+            "answer": "During the race her muscles need much more energy, so respiration increases. Her heart rate increases to deliver more oxygenated blood and glucose to the muscles, and her breathing rate and breath volume increase. The oxygen supply cannot meet the demand, so her muscles also respire anaerobically. The incomplete oxidation of glucose produces lactic acid, which builds up, and her muscles may become fatigued. This creates an oxygen debt. After the race, her heart rate and breathing stay high to supply the extra oxygen needed to react with the lactic acid. Blood carries the lactic acid to the liver, where it is converted back into glucose. Once the debt is repaid, her heart rate and breathing fall back to resting levels.",
+            "expect": 6
+          },
+          {
+            "answer": "Her heart rate increases. She breathes faster.",
+            "expect": 2
+          },
+          {
+            "answer": "Her heart rate increases so more oxygen gets to her muscles. Her muscles respire anaerobically and lactic acid builds up. She has an oxygen debt.",
+            "expect": 4
+          },
+          {
+            "answer": "She gets tired because she ran fast.",
+            "expect": 1
+          },
+          {
+            "answer": "She is very fit.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

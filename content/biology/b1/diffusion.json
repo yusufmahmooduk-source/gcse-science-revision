@@ -547,7 +547,44 @@
       "markScheme": [
         "1 mark: oxygen"
       ],
-      "explanation": "Air in the alveoli has a higher oxygen concentration than the blood, so oxygen diffuses into the blood."
+      "explanation": "Air in the alveoli has a higher oxygen concentration than the blood, so oxygen diffuses into the blood.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Oxygen",
+            "hint": "Which gas does the blood pick up in the lungs?",
+            "any": [
+              [
+                "oxygen|o2|o₂"
+              ]
+            ],
+            "reject": [
+              [
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Oxygen",
+        "tests": [
+          {
+            "answer": "Oxygen",
+            "expect": 1
+          },
+          {
+            "answer": "O₂",
+            "expect": 1
+          },
+          {
+            "answer": "Carbon dioxide",
+            "expect": 0
+          },
+          {
+            "answer": "Air",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-diffusion-q16",
@@ -565,7 +602,67 @@
       "markScheme": [
         "1 mark each for any two: concentration gradient (difference in concentrations) / temperature / surface area of the membrane"
       ],
-      "explanation": "The AQA specification lists the concentration gradient, temperature and surface area of the membrane. A thinner membrane (shorter path) also speeds diffusion."
+      "explanation": "The AQA specification lists the concentration gradient, temperature and surface area of the membrane. A thinner membrane (shorter path) also speeds diffusion.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Concentration gradient (difference in concentrations)",
+            "hint": "Think about the two sides of the membrane.",
+            "any": [
+              [
+                "concentration|gradient"
+              ]
+            ]
+          },
+          {
+            "text": "Temperature",
+            "hint": "Think about how fast particles move.",
+            "any": [
+              [
+                "temperature|heat|warm*"
+              ]
+            ]
+          },
+          {
+            "text": "Surface area of the membrane",
+            "hint": "Think about the size of the exchange surface.",
+            "any": [
+              [
+                "surface area|surface"
+              ]
+            ]
+          },
+          {
+            "text": "Thickness of membrane / diffusion distance",
+            "hint": "Think about how far particles must travel.",
+            "any": [
+              [
+                "distance|thickness|thin*|diffusion path"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The concentration gradient and the temperature.",
+        "tests": [
+          {
+            "answer": "The concentration gradient and the temperature.",
+            "expect": 2
+          },
+          {
+            "answer": "Surface area, temperature",
+            "expect": 2
+          },
+          {
+            "answer": "Size of particles, surface area",
+            "expect": 1
+          },
+          {
+            "answer": "Time and energy",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-diffusion-q17",
@@ -583,7 +680,50 @@
         "1 mark: particles have more kinetic energy",
         "1 mark: so they move faster / more particles cross the membrane per second"
       ],
-      "explanation": "Heating gives particles more kinetic energy, so they move faster and spread out more quickly."
+      "explanation": "Heating gives particles more kinetic energy, so they move faster and spread out more quickly.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Particles have more kinetic energy",
+            "hint": "What do particles gain when they are heated?",
+            "any": [
+              [
+                "kinetic"
+              ],
+              [
+                "particles|molecules|they",
+                "more|gain*|increas*",
+                "energy"
+              ]
+            ]
+          },
+          {
+            "text": "So they move faster / more particles cross the membrane per second",
+            "hint": "How does this change the particles' movement?",
+            "any": [
+              [
+                "move*|moving|particles|molecules|spread*|cross*|collide*",
+                "fast*|quick*|speed|rapid*|per second|more often"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The particles have more kinetic energy, so they move faster and more particles cross the membrane per second.",
+        "tests": [
+          {
+            "answer": "The particles have more kinetic energy, so they move faster and more particles cross the membrane per second.",
+            "expect": 2
+          },
+          {
+            "answer": "The particles move faster.",
+            "expect": 1
+          },
+          {
+            "answer": "Heat makes diffusion happen more.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-diffusion-q18",
@@ -605,7 +745,62 @@
         "1 mark: wall is one cell thick / thin, giving a short diffusion path",
         "1 mark: good blood supply carries absorbed molecules away, maintaining a steep concentration gradient"
       ],
-      "explanation": "Each feature speeds up diffusion: a larger area lets more molecules cross at once, a thin wall shortens the path, and the blood supply keeps the gradient steep."
+      "explanation": "Each feature speeds up diffusion: a larger area lets more molecules cross at once, a thin wall shortens the path, and the blood supply keeps the gradient steep.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Villi (and microvilli) give a large surface area",
+            "hint": "How does the shape of the villi help?",
+            "any": [
+              [
+                "surface area"
+              ],
+              [
+                "large|big|increas*",
+                "surface"
+              ]
+            ]
+          },
+          {
+            "text": "Wall is one cell thick / thin, giving a short diffusion path",
+            "hint": "Think about the thickness of the wall.",
+            "any": [
+              [
+                "one cell thick|thin|short* diffusion|short distance|short path|single layer"
+              ]
+            ]
+          },
+          {
+            "text": "Good blood supply carries absorbed molecules away, maintaining a steep concentration gradient",
+            "hint": "Think about the blood vessels and why they help.",
+            "any": [
+              [
+                "blood|capillar*",
+                "gradient|carr*|remov*|away|transport*|maintain*|steep*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Villi and microvilli give a large surface area. The wall of each villus is one cell thick, giving a short diffusion path. A good blood supply carries absorbed molecules away, maintaining a steep concentration gradient.",
+        "tests": [
+          {
+            "answer": "Villi and microvilli give a large surface area. The wall of each villus is one cell thick, giving a short diffusion path. A good blood supply carries absorbed molecules away, maintaining a steep concentration gradient.",
+            "expect": 3
+          },
+          {
+            "answer": "They have a large surface area and thin walls.",
+            "expect": 2
+          },
+          {
+            "answer": "They have a good blood supply.",
+            "expect": 0
+          },
+          {
+            "answer": "They are long and wavy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-diffusion-q19",
@@ -624,7 +819,55 @@
         "1 mark: it has a small surface area to volume ratio",
         "1 mark: so diffusion across its outer surface would be too slow / the distance to inner cells is too great to meet its needs"
       ],
-      "explanation": "As organisms get bigger their SA:V ratio falls, so their outer surface cannot supply enough oxygen and nutrients by diffusion alone."
+      "explanation": "As organisms get bigger their SA:V ratio falls, so their outer surface cannot supply enough oxygen and nutrients by diffusion alone.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It has a small surface area to volume ratio",
+            "hint": "Compare its surface with its size.",
+            "any": [
+              [
+                "small*|low*|less|decreas*",
+                "surface area to volume|sa v|sa to v|surface area volume|ratio"
+              ]
+            ],
+            "reject": [
+              [
+                "large surface area to volume|larger surface area to volume|high surface area to volume|higher surface area to volume|large sa v|large ratio|high ratio"
+              ]
+            ]
+          },
+          {
+            "text": "So diffusion across its outer surface would be too slow / the distance to inner cells is too great to meet its needs",
+            "hint": "Why can't the body surface supply all the cells?",
+            "any": [
+              [
+                "diffus*|distance|far",
+                "slow*|too|not enough|insufficient|long|great|large|cannot|cant|not"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A large organism has a small surface area to volume ratio, so diffusion across its outer surface would be too slow, and the distance to the inner cells is too great to meet its needs.",
+        "tests": [
+          {
+            "answer": "A large organism has a small surface area to volume ratio, so diffusion across its outer surface would be too slow, and the distance to the inner cells is too great to meet its needs.",
+            "expect": 2
+          },
+          {
+            "answer": "It has a small SA:V ratio.",
+            "expect": 1
+          },
+          {
+            "answer": "It has a large surface area to volume ratio so diffusion would be too slow.",
+            "expect": 1
+          },
+          {
+            "answer": "It needs more oxygen.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-diffusion-q20",
@@ -645,7 +888,44 @@
         "1 mark: broad and flat, giving a large surface area / air spaces in the spongy mesophyll",
         "1 mark: thin, giving a short diffusion path / stomata allow gases in and out"
       ],
-      "explanation": "Leaves have a large surface area and are thin; stomata let carbon dioxide diffuse in and oxygen diffuse out, and internal air spaces give a large surface for exchange."
+      "explanation": "Leaves have a large surface area and are thin; stomata let carbon dioxide diffuse in and oxygen diffuse out, and internal air spaces give a large surface for exchange.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Broad and flat, giving a large surface area / air spaces in the spongy mesophyll",
+            "hint": "Think about the shape of a leaf, or its inside.",
+            "any": [
+              [
+                "broad|flat|large surface|surface area|air space*"
+              ]
+            ]
+          },
+          {
+            "text": "Thin, giving a short diffusion path / stomata allow gases in and out",
+            "hint": "Think about the thickness of a leaf, or the pores in it.",
+            "any": [
+              [
+                "thin|short* diffusion|short distance|stomata|stoma|pores"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Leaves are broad and flat, giving a large surface area. They are thin, giving a short diffusion path, and stomata allow gases to diffuse in and out.",
+        "tests": [
+          {
+            "answer": "Leaves are broad and flat, giving a large surface area. They are thin, giving a short diffusion path, and stomata allow gases to diffuse in and out.",
+            "expect": 2
+          },
+          {
+            "answer": "They have stomata.",
+            "expect": 1
+          },
+          {
+            "answer": "They are green and have chlorophyll.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-diffusion-q21",
@@ -665,7 +945,69 @@
         "1 mark: and removes air with less oxygen / more carbon dioxide",
         "1 mark: so a steep concentration gradient is maintained between the alveoli and the blood"
       ],
-      "explanation": "Without ventilation, the air in the alveoli would lose oxygen and the gradient would get smaller, slowing diffusion. Breathing keeps replacing it."
+      "explanation": "Without ventilation, the air in the alveoli would lose oxygen and the gradient would get smaller, slowing diffusion. Breathing keeps replacing it.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Breathing brings in fresh air with a high oxygen concentration",
+            "hint": "What does breathing in bring into the alveoli?",
+            "any": [
+              [
+                "fresh|new|oxygen-rich|oxygen rich|replac*|replenish*",
+                "air|oxygen"
+              ],
+              [
+                "high*|more|rich",
+                "oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "And removes air with less oxygen / more carbon dioxide",
+            "hint": "What does breathing out get rid of?",
+            "any": [
+              [
+                "remov*|out|expel*|exhal*|get rid|gets rid",
+                "carbon dioxide|co2|co₂|stale|used|less oxygen|old air"
+              ]
+            ]
+          },
+          {
+            "text": "So a steep concentration gradient is maintained between the alveoli and the blood",
+            "hint": "What does this do to the difference in concentration?",
+            "any": [
+              [
+                "gradient",
+                "steep*|high|maintain*|keep*|large|big"
+              ],
+              [
+                "difference",
+                "concentration",
+                "maintain*|keep*|large|big|high"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Breathing brings in fresh air with a high oxygen concentration, and removes air with less oxygen and more carbon dioxide. So a steep concentration gradient is maintained between the alveoli and the blood.",
+        "tests": [
+          {
+            "answer": "Breathing brings in fresh air with a high oxygen concentration, and removes air with less oxygen and more carbon dioxide. So a steep concentration gradient is maintained between the alveoli and the blood.",
+            "expect": 3
+          },
+          {
+            "answer": "It keeps the concentration gradient steep.",
+            "expect": 1
+          },
+          {
+            "answer": "Fresh air keeps coming in, keeping a steep concentration gradient.",
+            "expect": 2
+          },
+          {
+            "answer": "Breathing makes you get more air.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-diffusion-q22",
@@ -686,7 +1028,56 @@
         "1 mark: the surface area of the lungs is reduced",
         "1 mark: so less oxygen diffuses into the blood (per minute)"
       ],
-      "explanation": "Fewer, larger air sacs have a smaller total surface area than many small alveoli, so the rate of oxygen diffusion into the blood falls."
+      "explanation": "Fewer, larger air sacs have a smaller total surface area than many small alveoli, so the rate of oxygen diffusion into the blood falls.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The surface area of the lungs is reduced",
+            "hint": "What happens to the total area of the alveoli?",
+            "any": [
+              [
+                "surface area|surface",
+                "reduc*|less|smaller|decreas*|lower|lose|lost|small"
+              ]
+            ],
+            "reject": [
+              [
+                "larger surface area|increased surface area|more surface area|bigger surface area|surface area increases"
+              ]
+            ]
+          },
+          {
+            "text": "So less oxygen diffuses into the blood (per minute)",
+            "hint": "What is the effect on the gas the body needs?",
+            "any": [
+              [
+                "oxygen",
+                "less|reduc*|lower|slow*|not enough|decreas*|harder",
+                "diffus*|blood|absorb*|enter*|taken"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The surface area of the lungs is reduced, so less oxygen diffuses into the blood per minute.",
+        "tests": [
+          {
+            "answer": "The surface area of the lungs is reduced, so less oxygen diffuses into the blood per minute.",
+            "expect": 2
+          },
+          {
+            "answer": "There is less surface area.",
+            "expect": 1
+          },
+          {
+            "answer": "The air sacs are larger so there is more surface area and less oxygen gets into the blood.",
+            "expect": 1
+          },
+          {
+            "answer": "Their lungs are damaged.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-diffusion-q23",
@@ -704,7 +1095,56 @@
         "1 mark: it does not require energy from respiration",
         "1 mark: because it relies on the random movement (kinetic energy) of the particles themselves"
       ],
-      "explanation": "Passive means the cell does not have to supply energy. The particles move on their own because of their kinetic energy."
+      "explanation": "Passive means the cell does not have to supply energy. The particles move on their own because of their kinetic energy.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It does not require energy from respiration",
+            "hint": "What does passive mean?",
+            "any": [
+              [
+                "energy|respir*",
+                "not|no|doesnt|dont|without|isnt"
+              ]
+            ]
+          },
+          {
+            "text": "Because it relies on the random movement (kinetic energy) of the particles themselves",
+            "hint": "Why do the particles move?",
+            "any": [
+              [
+                "random*"
+              ],
+              [
+                "kinetic"
+              ],
+              [
+                "particles|molecules",
+                "own|themselves|naturally|natural"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Passive means it does not require energy from respiration. Diffusion is passive because it relies on the random movement of the particles themselves, which comes from their kinetic energy.",
+        "tests": [
+          {
+            "answer": "Passive means it does not require energy from respiration. Diffusion is passive because it relies on the random movement of the particles themselves, which comes from their kinetic energy.",
+            "expect": 2
+          },
+          {
+            "answer": "It doesn't need energy.",
+            "expect": 1
+          },
+          {
+            "answer": "The particles move randomly.",
+            "expect": 1
+          },
+          {
+            "answer": "It happens slowly.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-diffusion-q24",
@@ -720,7 +1160,60 @@
       "markScheme": [
         "1 mark: from a higher concentration to a lower concentration / down the concentration gradient"
       ],
-      "explanation": "The net movement in diffusion is from where particles are more concentrated to where they are less concentrated."
+      "explanation": "The net movement in diffusion is from where particles are more concentrated to where they are less concentrated.",
+      "rubric": {
+        "points": [
+          {
+            "text": "From a higher concentration to a lower concentration / down the concentration gradient",
+            "hint": "Describe the direction in terms of concentration.",
+            "any": [
+              {
+                "terms": [
+                  "high|higher|high concentrat*|higher concentrat*|more concentrated|concentrated",
+                  "low|lower|dilute|less concentrated|low concentrat*|lower concentrat*"
+                ],
+                "ordered": true
+              },
+              [
+                "down|along",
+                "gradient"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "from a low|from low|from a lower|from lower|from an area of low|from an area of lower|from a region of low|from a region of lower|from areas of low",
+                  "to a high|to high|to a higher|to higher|to an area of high|to an area of higher|to areas of high|to a region of high|to a region of higher"
+                ],
+                "ordered": true
+              },
+              [
+                "up|against",
+                "gradient"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Overall, particles move from a higher concentration to a lower concentration, down the concentration gradient.",
+        "tests": [
+          {
+            "answer": "Overall, particles move from a higher concentration to a lower concentration, down the concentration gradient.",
+            "expect": 1
+          },
+          {
+            "answer": "High to low concentration",
+            "expect": 1
+          },
+          {
+            "answer": "From a low concentration to a high concentration.",
+            "expect": 0
+          },
+          {
+            "answer": "They spread out.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-diffusion-q25",
@@ -735,7 +1228,166 @@
         "Level 2 (3 to 4 marks): describes several features of both organs with some links to diffusion.",
         "Level 1 (1 to 2 marks): simple features of one or both organs, with few links to diffusion."
       ],
-      "explanation": "Both organs show the four features of an effective exchange surface. Strong answers compare them directly, explain how each feature speeds diffusion, and note differences such as air versus water ventilation."
+      "explanation": "Both organs show the four features of an effective exchange surface. Strong answers compare them directly, explain how each feature speeds diffusion, and note differences such as air versus water ventilation.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both have a large surface area",
+            "hint": "Compare the size of the exchange surfaces.",
+            "any": [
+              [
+                "surface area|large surface"
+              ]
+            ]
+          },
+          {
+            "text": "Lungs have millions of alveoli",
+            "hint": "What gives the lungs their surface?",
+            "any": [
+              [
+                "alveol*",
+                "many|millions|lots|large number|surface"
+              ]
+            ]
+          },
+          {
+            "text": "Gills have many filaments with lamellae",
+            "hint": "What gives the gills their surface?",
+            "any": [
+              [
+                "filament*|lamella*"
+              ]
+            ]
+          },
+          {
+            "text": "Both have a thin exchange surface / short diffusion path",
+            "hint": "Compare the thickness of the surfaces.",
+            "any": [
+              [
+                "thin|one cell thick|short* diffusion|short distance|short path"
+              ]
+            ]
+          },
+          {
+            "text": "Both have an efficient blood supply / many capillaries that maintain the concentration gradient",
+            "hint": "Compare the blood supply.",
+            "any": [
+              [
+                "blood|capillar*",
+                "supply|network|many|lots|gradient|good|rich|efficient"
+              ]
+            ]
+          },
+          {
+            "text": "Both are ventilated",
+            "hint": "How is the medium outside the surface replaced?",
+            "any": [
+              [
+                "ventilat*"
+              ]
+            ]
+          },
+          {
+            "text": "Lungs ventilated by breathing air in and out",
+            "hint": "How do lungs get fresh air?",
+            "any": [
+              [
+                "lung*|alveol*|mammal*",
+                "air",
+                "breath*|in and out|inhal*|exhal*|two-way|two way|both ways|tidal"
+              ]
+            ]
+          },
+          {
+            "text": "Gills ventilated by a constant one-way flow of water",
+            "hint": "How do gills get fresh water?",
+            "any": [
+              [
+                "gill*|fish",
+                "water",
+                "flow*|one way|one-way|over|through|pass*|mouth|constant"
+              ]
+            ]
+          },
+          {
+            "text": "Oxygen comes from air in lungs but from water (dissolved oxygen) in gills",
+            "hint": "Where does the oxygen come from in each case?",
+            "any": [
+              [
+                "dissolved oxygen|oxygen from the water|oxygen from water|oxygen dissolved|oxygen in the water|oxygen in water|oxygen out of the water"
+              ]
+            ]
+          },
+          {
+            "text": "Features linked to faster diffusion",
+            "hint": "Explain how the features affect the rate of diffusion.",
+            "any": [
+              [
+                "diffus*",
+                "fast*|quick*|rate|increas*|more|efficient|speed*"
+              ],
+              [
+                "gradient",
+                "steep*|maintain*|keep*|high"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              10
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              10
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Both the lungs and the gills have a large surface area, so more gas can diffuse at once. The lungs have millions of alveoli, while the gills have many filaments covered in lamellae. Both have a thin exchange surface, because the alveolar and capillary walls are one cell thick and the lamellae are thin, giving a short diffusion path. Both have an efficient blood supply with many capillaries, which maintains a steep concentration gradient, so diffusion is fast. Both are ventilated. The lungs are ventilated by breathing air in and out, but the gills have a constant one-way flow of water over them. In the lungs oxygen comes from the air, but the gills take dissolved oxygen from the water.",
+        "tests": [
+          {
+            "answer": "Both the lungs and the gills have a large surface area, so more gas can diffuse at once. The lungs have millions of alveoli, while the gills have many filaments covered in lamellae. Both have a thin exchange surface, because the alveolar and capillary walls are one cell thick and the lamellae are thin, giving a short diffusion path. Both have an efficient blood supply with many capillaries, which maintains a steep concentration gradient, so diffusion is fast. Both are ventilated. The lungs are ventilated by breathing air in and out, but the gills have a constant one-way flow of water over them. In the lungs oxygen comes from the air, but the gills take dissolved oxygen from the water.",
+            "expect": 6
+          },
+          {
+            "answer": "Both have a large surface area and thin walls so diffusion is faster. Lungs have alveoli and gills have filaments.",
+            "expect": 4
+          },
+          {
+            "answer": "Lungs have alveoli and gills have filaments.",
+            "expect": 1
+          },
+          {
+            "answer": "Lungs are for breathing and gills are for fish.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-diffusion-q26",
@@ -769,7 +1421,140 @@
         "Level 2 (3 to 4 marks): correct SA:V values for at least two cubes linked clearly to the order of results, including the idea of distance to the centre or the relative volume to fill.",
         "Level 1 (1 to 2 marks): simple statement that smaller cubes have a larger SA:V or change colour faster, with limited calculation or explanation."
       ],
-      "explanation": "The smallest cube has the largest SA:V (6 : 1 compared with 2 : 1), so it has proportionally more surface for acid to enter and a shorter distance to the centre. This links directly to why single-celled organisms can rely on diffusion."
+      "explanation": "The smallest cube has the largest SA:V (6 : 1 compared with 2 : 1), so it has proportionally more surface for acid to enter and a shorter distance to the centre. This links directly to why single-celled organisms can rely on diffusion.",
+      "rubric": {
+        "points": [
+          {
+            "text": "SA:V of 1 cm cube = 6 : 1",
+            "hint": "Calculate the SA:V for the 1 cm cube.",
+            "any": [
+              [
+                "6 1|6 to 1|ratio is 6|ratio of 6"
+              ]
+            ]
+          },
+          {
+            "text": "SA:V of 2 cm cube = 3 : 1",
+            "hint": "Calculate the SA:V for the 2 cm cube.",
+            "any": [
+              [
+                "3 1|3 to 1|ratio is 3|ratio of 3"
+              ]
+            ]
+          },
+          {
+            "text": "SA:V of 3 cm cube = 2 : 1",
+            "hint": "Calculate the SA:V for the 3 cm cube.",
+            "any": [
+              [
+                "2 1|2 to 1|ratio is 2|ratio of 2"
+              ]
+            ]
+          },
+          {
+            "text": "The smaller cube has the largest SA:V",
+            "hint": "Compare the SA:V of the cubes.",
+            "any": [
+              [
+                "small*|1 cm",
+                "large*|big*|high*|great*|more",
+                "ratio|sa v|surface area to volume"
+              ]
+            ]
+          },
+          {
+            "text": "More surface for acid to enter relative to the volume to be filled",
+            "hint": "Explain why a larger SA:V helps the acid.",
+            "any": [
+              [
+                "less|smaller",
+                "volume",
+                "fill|colour*|relative|compared"
+              ],
+              [
+                "more surface|more area|larger surface|bigger surface",
+                "relative|compared|per|for each|proportion*|volume"
+              ]
+            ]
+          },
+          {
+            "text": "The distance to the centre is shorter (0.5 cm compared with 1.5 cm)",
+            "hint": "Think about how far the acid must travel.",
+            "any": [
+              [
+                "distance|centre|center|middle",
+                "short*|less|small*|clos*|0.5|nearer|1.5"
+              ]
+            ]
+          },
+          {
+            "text": "So the whole volume becomes colourless sooner",
+            "hint": "Link this to the times in the table.",
+            "any": [
+              [
+                "faster|quick*|sooner|less time|shorter time|fastest|quickest",
+                "colourless|colorless|diffus*|acid|change*"
+              ]
+            ]
+          },
+          {
+            "text": "This models why small organisms can rely on diffusion but large organisms need exchange surfaces",
+            "hint": "What does this tell us about living organisms?",
+            "any": [
+              [
+                "organism*|exchange surface*|single-celled|unicellular",
+                "small*|large*|big*|diffus*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The SA:V of the 1 cm cube is 6:1, the 2 cm cube is 3:1 and the 3 cm cube is 2:1. So the smallest cube has the largest surface area to volume ratio. This means it has more surface for the acid to enter compared with the volume that has to be filled. The distance to the centre is also shorter, 0.5 cm compared with 1.5 cm. So the acid diffuses through the whole cube faster and it becomes colourless in the shortest time. This models why small organisms can rely on diffusion but large organisms need exchange surfaces.",
+        "tests": [
+          {
+            "answer": "The SA:V of the 1 cm cube is 6:1, the 2 cm cube is 3:1 and the 3 cm cube is 2:1. So the smallest cube has the largest surface area to volume ratio. This means it has more surface for the acid to enter compared with the volume that has to be filled. The distance to the centre is also shorter, 0.5 cm compared with 1.5 cm. So the acid diffuses through the whole cube faster and it becomes colourless in the shortest time. This models why small organisms can rely on diffusion but large organisms need exchange surfaces.",
+            "expect": 4
+          },
+          {
+            "answer": "The 1 cm cube has a ratio of 6:1 and the 3 cm cube 2:1. The smaller cube has a larger surface area to volume ratio, so it goes colourless faster.",
+            "expect": 4
+          },
+          {
+            "answer": "The 1 cm cube is 6:1 and the 3 cm cube is 2:1, so it changes colour faster.",
+            "expect": 3
+          },
+          {
+            "answer": "The smaller cube went colourless faster.",
+            "expect": 1
+          },
+          {
+            "answer": "The bigger cubes take longer because they are bigger.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b1-diffusion-q27",

@@ -507,7 +507,44 @@
       "markScheme": [
         "1 mark: protist"
       ],
-      "explanation": "Malaria is caused by a protist."
+      "explanation": "Malaria is caused by a protist.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Protist",
+            "hint": "Name the type of pathogen.",
+            "any": [
+              [
+                "protist*|protozoa*|protoctist*"
+              ]
+            ],
+            "reject": [
+              [
+                "virus*|viral|bacteri*|bacterium|fung*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A protist.",
+        "tests": [
+          {
+            "answer": "A protist.",
+            "expect": 1
+          },
+          {
+            "answer": "protozoan",
+            "expect": 1
+          },
+          {
+            "answer": "A mosquito",
+            "expect": 0
+          },
+          {
+            "answer": "A virus",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-protist-diseases-q16",
@@ -527,7 +564,64 @@
         "1 mark: preventing mosquitoes from breeding (e.g. draining still water, insecticide on breeding sites)",
         "1 mark: using mosquito nets to avoid being bitten"
       ],
-      "explanation": "Both methods target the vector, which is how the specification says malaria spread is controlled."
+      "explanation": "Both methods target the vector, which is how the specification says malaria spread is controlled.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Preventing mosquitoes from breeding (e.g. draining still water, insecticide on breeding sites)",
+            "hint": "Think about where mosquitoes lay their eggs, or killing the mosquitoes.",
+            "any": [
+              [
+                "breed*|lay* eggs|larva*|egg*",
+                "stop*|prevent*|drain*|remov*|insecticide*|kill*|reduc*|destroy*|cover*|oil"
+              ],
+              [
+                "drain*|remov*|get rid of|cover*",
+                "water|pond*|swamp*|puddle*|marsh*|breeding"
+              ],
+              [
+                "insecticide*|pesticide*|spray*"
+              ],
+              [
+                "kill*|destroy*|reduc*|fewer|control*",
+                "mosquito*|mosquitoes"
+              ]
+            ]
+          },
+          {
+            "text": "Using mosquito nets to avoid being bitten",
+            "hint": "Think about protecting people while they sleep.",
+            "any": [
+              [
+                "net|nets|netting"
+              ],
+              [
+                "repellent*|long sleeves|cover* skin|screens"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Draining still water where mosquitoes breed; using mosquito nets.",
+        "tests": [
+          {
+            "answer": "Draining still water where mosquitoes breed; using mosquito nets.",
+            "expect": 2
+          },
+          {
+            "answer": "Mosquito nets",
+            "expect": 1
+          },
+          {
+            "answer": "Vaccination, mosquito nets",
+            "expect": 1
+          },
+          {
+            "answer": "Washing hands, antibiotics",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-protist-diseases-q17",
@@ -546,7 +640,55 @@
         "1 mark: the mosquito carries the pathogen (protist)",
         "1 mark: from one person (host) to another"
       ],
-      "explanation": "A vector carries a pathogen between hosts; it is not the pathogen itself."
+      "explanation": "A vector carries a pathogen between hosts; it is not the pathogen itself.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The mosquito carries the pathogen (protist)",
+            "hint": "What does the mosquito do with the pathogen?",
+            "any": [
+              [
+                "carr*|transport*|transmit*|spread*|pass*|transfer*|take*",
+                "protist*|protozoa*|plasmodium|pathogen*|parasite*|disease|malaria|it"
+              ]
+            ],
+            "reject": [
+              [
+                "mosquito is the pathogen|mosquito causes malaria|mosquito is a pathogen|mosquito is a protist|mosquitoes cause malaria|mosquitoes are the pathogen"
+              ]
+            ]
+          },
+          {
+            "text": "From one person (host) to another",
+            "hint": "Between whom does it carry it?",
+            "any": [
+              [
+                "person|people|host*|human*|organism*|individual*",
+                "another|other*|healthy|between|to"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The mosquito carries the protist that causes malaria from one person to another, but it does not cause the disease itself.",
+        "tests": [
+          {
+            "answer": "The mosquito carries the protist that causes malaria from one person to another, but it does not cause the disease itself.",
+            "expect": 2
+          },
+          {
+            "answer": "It carries the pathogen.",
+            "expect": 1
+          },
+          {
+            "answer": "It spreads the disease between people.",
+            "expect": 2
+          },
+          {
+            "answer": "The mosquito is the pathogen that causes malaria.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-protist-diseases-q18",
@@ -565,7 +707,49 @@
         "1 mark: recurrent episodes of fever",
         "1 mark: can be fatal"
       ],
-      "explanation": "The specification describes malaria as causing recurrent episodes of fever and states it can be fatal."
+      "explanation": "The specification describes malaria as causing recurrent episodes of fever and states it can be fatal.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Recurrent episodes of fever",
+            "hint": "Describe the fever and how often it happens.",
+            "any": [
+              [
+                "recurr*|repeat*|keep*|again|returning|return*|episodes|bouts|attacks|comes and goes|come and go|cycles|on and off|regular*",
+                "fever*|high temperature|temperature"
+              ]
+            ]
+          },
+          {
+            "text": "Can be fatal",
+            "hint": "How serious can malaria be?",
+            "any": [
+              [
+                "fatal|deadly|lethal|death|die|dies|died|dying|kill*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Recurrent episodes of fever, and it can be fatal.",
+        "tests": [
+          {
+            "answer": "Recurrent episodes of fever, and it can be fatal.",
+            "expect": 2
+          },
+          {
+            "answer": "A fever that keeps coming back.",
+            "expect": 1
+          },
+          {
+            "answer": "It can kill you.",
+            "expect": 1
+          },
+          {
+            "answer": "A fever.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-protist-diseases-q19",
@@ -584,7 +768,51 @@
         "1 mark: the net stops mosquitoes biting the person (at night when they feed)",
         "1 mark: so the protist is not passed into their blood"
       ],
-      "explanation": "The protist enters the blood through a mosquito bite, so preventing bites prevents infection."
+      "explanation": "The protist enters the blood through a mosquito bite, so preventing bites prevents infection.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The net stops mosquitoes biting the person (at night when they feed)",
+            "hint": "What does the net stop the mosquitoes doing?",
+            "any": [
+              [
+                "stop*|prevent*|cannot|cant|unable|not|block*|barrier|less|fewer|protect*",
+                "bit*|bite|bites|biting|feed*|suck*|reach*|get to|land*"
+              ]
+            ]
+          },
+          {
+            "text": "So the protist is not passed into their blood",
+            "hint": "What does this mean for the pathogen?",
+            "any": [
+              [
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none|stop*|prevent*|less|fewer",
+                "pass*|enter*|get into|inject*|transmit*|transfer*|infect*|spread*",
+                "protist*|protozoa*|plasmodium|pathogen*|parasite*|blood|malaria|it"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The net stops mosquitoes biting the person at night, when they feed, so the protist is not passed into their blood.",
+        "tests": [
+          {
+            "answer": "The net stops mosquitoes biting the person at night, when they feed, so the protist is not passed into their blood.",
+            "expect": 2
+          },
+          {
+            "answer": "Mosquitoes can't bite you.",
+            "expect": 1
+          },
+          {
+            "answer": "The protist cannot enter the blood.",
+            "expect": 1
+          },
+          {
+            "answer": "It keeps you warm at night.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-protist-diseases-q20",
@@ -605,7 +833,68 @@
         "1 mark: the protists develop inside the mosquito",
         "1 mark: the mosquito bites a healthy person and passes the protists into their blood"
       ],
-      "explanation": "The protist's life cycle includes the mosquito, so transmission always goes human, mosquito, human."
+      "explanation": "The protist's life cycle includes the mosquito, so transmission always goes human, mosquito, human.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A mosquito bites an infected person and takes in protists with the blood",
+            "hint": "How does the mosquito pick up the protist?",
+            "any": [
+              [
+                "bit*|feed*|suck*|drink*",
+                "infected|ill|sick|malaria"
+              ],
+              [
+                "take* in|takes up|picks up|pick* up|ingest*|suck* up",
+                "protist*|blood"
+              ]
+            ]
+          },
+          {
+            "text": "The protists develop inside the mosquito",
+            "hint": "What happens to the protists inside the mosquito?",
+            "any": [
+              [
+                "develop*|grow*|reproduc*|multipl*|mature*|life cycle",
+                "mosquito*|mosquitoes|inside|in it|in the|insect"
+              ]
+            ]
+          },
+          {
+            "text": "The mosquito bites a healthy person and passes the protists into their blood",
+            "hint": "How does the protist get into the next person?",
+            "any": [
+              [
+                "bit*|feed*",
+                "healthy|uninfected|another|second|new|other"
+              ],
+              [
+                "pass*|inject*|enter*|transfer*|put*|release*",
+                "blood|bloodstream|healthy|person"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A mosquito bites an infected person and takes in protists with the blood. The protists develop inside the mosquito. The mosquito then bites a healthy person and passes the protists into their blood.",
+        "tests": [
+          {
+            "answer": "A mosquito bites an infected person and takes in protists with the blood. The protists develop inside the mosquito. The mosquito then bites a healthy person and passes the protists into their blood.",
+            "expect": 3
+          },
+          {
+            "answer": "A mosquito bites someone with malaria then bites a healthy person.",
+            "expect": 2
+          },
+          {
+            "answer": "The protist grows inside the mosquito.",
+            "expect": 1
+          },
+          {
+            "answer": "It is spread by coughing and sneezing.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-protist-diseases-q21",
@@ -624,7 +913,60 @@
         "1 mark: malaria is not spread directly between people (or by droplets); it is spread by mosquitoes",
         "1 mark: mosquitoes could still bite the isolated person and carry protists to others, so controlling the vector is more effective"
       ],
-      "explanation": "Isolation works for diseases spread by contact or droplets. Malaria needs a vector, so stopping the vector is the key."
+      "explanation": "Isolation works for diseases spread by contact or droplets. Malaria needs a vector, so stopping the vector is the key.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Malaria is not spread directly between people (or by droplets); it is spread by mosquitoes",
+            "hint": "How is malaria spread, compared with measles?",
+            "any": [
+              [
+                "mosquito*|mosquitoes|vector*|insect*",
+                "spread*|carr*|transmit*|pass*|vector"
+              ],
+              [
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none",
+                "spread*|pass*|transmit*|caught",
+                "direct*|droplet*|person to person|between people|air|cough*|contact"
+              ]
+            ]
+          },
+          {
+            "text": "Mosquitoes could still bite the isolated person and carry protists to others, so controlling the vector is more effective",
+            "hint": "What could still happen to an isolated person?",
+            "any": [
+              [
+                "still|could|can|would",
+                "bit*|bite|bites|biting|feed*|suck*",
+                "isolated|them|person|patient|infected"
+              ],
+              [
+                "control*|kill*|stop*|reduc*",
+                "vector*|mosquito*|mosquitoes|breeding"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Malaria is not spread directly between people or by droplets; it is spread by mosquitoes. Mosquitoes could still bite the isolated person and carry the protists to others, so controlling the vector is more effective.",
+        "tests": [
+          {
+            "answer": "Malaria is not spread directly between people or by droplets; it is spread by mosquitoes. Mosquitoes could still bite the isolated person and carry the protists to others, so controlling the vector is more effective.",
+            "expect": 2
+          },
+          {
+            "answer": "Malaria is spread by mosquitoes.",
+            "expect": 1
+          },
+          {
+            "answer": "A mosquito could still bite the person in isolation.",
+            "expect": 1
+          },
+          {
+            "answer": "Malaria is too common.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-protist-diseases-q22",
@@ -641,7 +983,35 @@
       "markScheme": [
         "1 mark: malaria can be fatal"
       ],
-      "explanation": "Malaria can kill, so preventing its spread saves lives."
+      "explanation": "Malaria can kill, so preventing its spread saves lives.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Malaria can be fatal",
+            "hint": "Think about how serious malaria can be.",
+            "any": [
+              [
+                "fatal|deadly|lethal|death|die|dies|died|dying|kill*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Malaria can be fatal.",
+        "tests": [
+          {
+            "answer": "Malaria can be fatal.",
+            "expect": 1
+          },
+          {
+            "answer": "It kills lots of people.",
+            "expect": 1
+          },
+          {
+            "answer": "It is a disease.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-protist-diseases-q23",
@@ -656,7 +1026,128 @@
         "Level 1 (1 to 2 marks): some correct points about cause, symptoms or nets.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Cover all three parts: cause (protist, mosquito vector), symptoms (recurrent fever, can be fatal) and control (nets prevent bites)."
+      "explanation": "Cover all three parts: cause (protist, mosquito vector), symptoms (recurrent fever, can be fatal) and control (nets prevent bites).",
+      "rubric": {
+        "points": [
+          {
+            "text": "Caused by a protist",
+            "hint": "What type of pathogen causes malaria?",
+            "any": [
+              [
+                "protist*|protozoa*"
+              ]
+            ]
+          },
+          {
+            "text": "Protist's life cycle includes the mosquito; mosquito is the vector",
+            "hint": "What role does the mosquito play?",
+            "any": [
+              [
+                "vector*"
+              ],
+              [
+                "mosquito*|mosquitoes",
+                "carr*|spread*|transmit*|life cycle|bite*"
+              ]
+            ]
+          },
+          {
+            "text": "Recurrent episodes of fever",
+            "hint": "What is the main symptom?",
+            "any": [
+              [
+                "recurr*|repeat*|keep*|again|returning|return*|episodes|bouts|attacks|comes and goes|on and off|regular*",
+                "fever*|high temperature|temperature"
+              ]
+            ]
+          },
+          {
+            "text": "Can be fatal",
+            "hint": "How serious can it be?",
+            "any": [
+              [
+                "fatal|deadly|lethal|death|die|dies|died|dying|kill*"
+              ]
+            ]
+          },
+          {
+            "text": "Nets stop mosquitoes biting people (especially at night)",
+            "hint": "What do the nets stop?",
+            "any": [
+              [
+                "stop*|prevent*|cannot|cant|unable|not|block*|barrier|protect*",
+                "bit*|bite|bites|biting|feed*|suck*|reach*|get to"
+              ]
+            ]
+          },
+          {
+            "text": "So protists are not passed into the blood",
+            "hint": "What does preventing bites mean for the pathogen?",
+            "any": [
+              [
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without|unable|didnt|wasnt|werent|none|stop*|prevent*",
+                "pass*|enter*|get into|inject*|transmit*|transfer*|infect*",
+                "protist*|protozoa*|plasmodium|pathogen*|parasite*|blood|malaria|it"
+              ]
+            ]
+          },
+          {
+            "text": "Insecticide-treated nets also kill mosquitoes",
+            "hint": "How can nets be made even more effective?",
+            "any": [
+              [
+                "insecticide*|treated"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Malaria is caused by a protist. The protist's life cycle includes the mosquito, which is the vector. Malaria causes recurrent episodes of fever and can be fatal. Mosquito nets stop mosquitoes biting people at night, so the protists are not passed into the blood. Nets treated with insecticide also kill the mosquitoes.",
+        "tests": [
+          {
+            "answer": "Malaria is caused by a protist. The protist's life cycle includes the mosquito, which is the vector. Malaria causes recurrent episodes of fever and can be fatal. Mosquito nets stop mosquitoes biting people at night, so the protists are not passed into the blood. Nets treated with insecticide also kill the mosquitoes.",
+            "expect": 4
+          },
+          {
+            "answer": "It is caused by a protist carried by mosquitoes. Nets stop mosquitoes biting you.",
+            "expect": 2
+          },
+          {
+            "answer": "It is caused by a protist carried by mosquitoes. It can be fatal. Nets stop mosquitoes biting you, so you do not get infected.",
+            "expect": 4
+          },
+          {
+            "answer": "Malaria is a virus. Nets keep flies off food.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-protist-diseases-q24",
@@ -672,7 +1163,161 @@
         "Level 1 (1 to 2 marks): simple statements about one or both methods.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Both methods target the vector. A strong answer weighs cost, speed, effectiveness and environmental impact before reaching a supported judgement."
+      "explanation": "Both methods target the vector. A strong answer weighs cost, speed, effectiveness and environmental impact before reaching a supported judgement.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Malaria caused by a protist; mosquito is the vector",
+            "hint": "Explain the role of the mosquito.",
+            "any": [
+              [
+                "vector*"
+              ],
+              [
+                "mosquito*|mosquitoes",
+                "carr*|spread*|transmit*|life cycle"
+              ]
+            ]
+          },
+          {
+            "text": "Draining removes still water where mosquitoes breed, so fewer mosquitoes and fewer bites",
+            "hint": "Explain how draining reduces spread.",
+            "any": [
+              [
+                "drain*|remov*",
+                "breed*|egg*|larva*|water"
+              ],
+              [
+                "fewer|less|reduc*",
+                "mosquito*|mosquitoes|bite*"
+              ]
+            ]
+          },
+          {
+            "text": "Draining benefits everyone in the area / long-term reduction",
+            "hint": "Give an advantage of draining.",
+            "any": [
+              [
+                "everyone|whole|all|area|region|community|long term|long-term|permanent*|lasting"
+              ]
+            ]
+          },
+          {
+            "text": "Draining is expensive, large swamps hard to drain, may damage habitats, mosquitoes may breed elsewhere",
+            "hint": "Give a disadvantage of draining.",
+            "any": [
+              [
+                "expensive|costly|cost a lot|costs a lot|high cost*|lot of money"
+              ],
+              [
+                "habitat*|ecosystem*|wildlife|environment*|other species|other animals"
+              ],
+              [
+                "hard|difficult|impossible|time",
+                "drain*"
+              ],
+              [
+                "breed*",
+                "elsewhere|other water|other place*|somewhere else"
+              ]
+            ]
+          },
+          {
+            "text": "Nets stop people being bitten at night; treated nets also kill mosquitoes",
+            "hint": "Explain how nets reduce spread.",
+            "any": [
+              [
+                "net|nets",
+                "bit*|bite*|reach*|kill*|insecticide*|protect*"
+              ]
+            ]
+          },
+          {
+            "text": "Nets are cheaper per person and quick to distribute",
+            "hint": "Give an advantage of nets.",
+            "any": [
+              [
+                "cheap*|quick*|fast*|immediate*|easy|easily|simple|less expensive|straight away"
+              ]
+            ]
+          },
+          {
+            "text": "Nets only work if used correctly; do not protect during the day or outdoors; may tear",
+            "hint": "Give a disadvantage of nets.",
+            "any": [
+              [
+                "day|daytime|outdoor*|outside|tear*|torn|hole*|rip*|misuse*|correctly|properly|not used|dont use|forget*|only at night|only protect*|wear out"
+              ]
+            ]
+          },
+          {
+            "text": "Judgement supported by reasoning, e.g. nets quicker and cheaper, draining longer term; a combination may be best",
+            "hint": "Reach a supported judgement on which is the better use of the money.",
+            "any": [
+              [
+                "better|best|recommend*|overall|combin*|conclusion|would choose|more effective|most effective"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2,
+              5,
+              8
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              2,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Malaria is caused by a protist, and the mosquito is the vector. Draining removes the still water where mosquitoes breed, so there are fewer mosquitoes and fewer bites. This benefits everyone in the region and gives a long-term reduction. However, draining is expensive, large swamps are hard to drain, it may damage habitats, and mosquitoes may breed elsewhere. Insecticide-treated nets stop people being bitten at night and also kill mosquitoes. Nets are cheaper per person and quick to distribute, but they only work if used correctly and do not protect people outdoors during the day. Overall, nets would be the better use of the money because they give quick, cheap protection, although a combination of both would be best.",
+        "tests": [
+          {
+            "answer": "Malaria is caused by a protist, and the mosquito is the vector. Draining removes the still water where mosquitoes breed, so there are fewer mosquitoes and fewer bites. This benefits everyone in the region and gives a long-term reduction. However, draining is expensive, large swamps are hard to drain, it may damage habitats, and mosquitoes may breed elsewhere. Insecticide-treated nets stop people being bitten at night and also kill mosquitoes. Nets are cheaper per person and quick to distribute, but they only work if used correctly and do not protect people outdoors during the day. Overall, nets would be the better use of the money because they give quick, cheap protection, although a combination of both would be best.",
+            "expect": 6
+          },
+          {
+            "answer": "Draining the ponds stops mosquitoes breeding, so there are fewer mosquitoes. Nets stop people getting bitten. Nets are cheaper so they are better.",
+            "expect": 4
+          },
+          {
+            "answer": "Draining is expensive. Nets stop you being bitten.",
+            "expect": 2
+          },
+          {
+            "answer": "They should spend the money on antibiotics.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-protist-diseases-q25",
@@ -687,7 +1332,138 @@
         "Level 1 (1 to 2 marks): some correct points for one or both diseases.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Different routes need different control: vector control for malaria, vaccination for measles."
+      "explanation": "Different routes need different control: vector control for malaria, vaccination for measles.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Malaria caused by a protist",
+            "hint": "What causes malaria?",
+            "any": [
+              [
+                "protist*|protozoa*"
+              ]
+            ]
+          },
+          {
+            "text": "Measles caused by a virus",
+            "hint": "What causes measles?",
+            "any": [
+              [
+                "virus*|viral"
+              ]
+            ],
+            "reject": [
+              [
+                "measles is a protist|measles is caused by a protist|measles is a bacteri*|measles is caused by bacteri*"
+              ]
+            ]
+          },
+          {
+            "text": "Malaria spread by mosquito (vector) bites",
+            "hint": "How is malaria spread?",
+            "any": [
+              [
+                "mosquito*|mosquitoes|vector*|insect*",
+                "spread*|carr*|transmit*|pass*|bite*|bit|vector"
+              ],
+              [
+                "vector*"
+              ]
+            ]
+          },
+          {
+            "text": "Measles spread by inhalation of droplets from coughs and sneezes",
+            "hint": "How is measles spread?",
+            "any": [
+              [
+                "droplet*|cough*|sneez*|inhal*|breath*|airborne|air"
+              ]
+            ]
+          },
+          {
+            "text": "Malaria controlled by preventing mosquitoes breeding and mosquito nets",
+            "hint": "How is the spread of malaria controlled?",
+            "any": [
+              [
+                "net|nets|netting"
+              ],
+              [
+                "breed*|lay* eggs|larva*|egg*",
+                "stop*|prevent*|drain*|remov*|insecticide*|kill*|reduc*|destroy*|cover*|oil"
+              ],
+              [
+                "drain*|remov*|get rid of|cover*",
+                "water|pond*|swamp*|puddle*|marsh*|breeding"
+              ],
+              [
+                "insecticide*|pesticide*|spray*"
+              ],
+              [
+                "kill*|destroy*|reduc*|fewer|control*",
+                "mosquito*|mosquitoes"
+              ]
+            ]
+          },
+          {
+            "text": "Measles controlled mainly by vaccinating young children (and isolation, covering coughs)",
+            "hint": "How is the spread of measles controlled?",
+            "any": [
+              [
+                "vaccin*|immunis*|immuniz*|mmr"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true,
+            "requires": [
+              5,
+              6
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Malaria is caused by a protist, whereas measles is caused by a virus. Malaria is spread by the bites of mosquitoes, which are vectors, but measles is spread by inhaling droplets from coughs and sneezes. So malaria is controlled by preventing mosquitoes breeding and by using mosquito nets, whereas measles is controlled mainly by vaccinating young children.",
+        "tests": [
+          {
+            "answer": "Malaria is caused by a protist, whereas measles is caused by a virus. Malaria is spread by the bites of mosquitoes, which are vectors, but measles is spread by inhaling droplets from coughs and sneezes. So malaria is controlled by preventing mosquitoes breeding and by using mosquito nets, whereas measles is controlled mainly by vaccinating young children.",
+            "expect": 4
+          },
+          {
+            "answer": "Malaria is spread by mosquitoes and measles by droplets in the air. Use nets for malaria.",
+            "expect": 2
+          },
+          {
+            "answer": "Malaria is spread by mosquitoes, so nets are used. Measles is controlled by vaccination.",
+            "expect": 3
+          },
+          {
+            "answer": "Both are spread by touching.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b3-protist-diseases-q26",
@@ -726,7 +1502,50 @@
         "1 mark: there is more standing water/warm conditions where mosquitoes breed",
         "1 mark: so there are more mosquitoes (vectors) to carry the protist"
       ],
-      "explanation": "The disease depends on its vector. Warm, wet conditions provide breeding sites, so mosquito numbers are high."
+      "explanation": "The disease depends on its vector. Warm, wet conditions provide breeding sites, so mosquito numbers are high.",
+      "rubric": {
+        "points": [
+          {
+            "text": "There is more standing water / warm conditions where mosquitoes breed",
+            "hint": "Think about what mosquitoes need to breed.",
+            "any": [
+              [
+                "water|pond*|swamp*|puddle*|warm*|hot|heat|wet|rain*|humid*|temperature",
+                "breed*|egg*|larva*|reproduc*|surviv*|live*|thrive*"
+              ]
+            ]
+          },
+          {
+            "text": "So there are more mosquitoes (vectors) to carry the protist",
+            "hint": "What does this mean for the number of vectors?",
+            "any": [
+              [
+                "more|lots|many|larger|higher|increase*",
+                "mosquito*|mosquitoes|vector*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Hot, wet countries have more standing water and warm conditions where mosquitoes breed, so there are more mosquitoes, which are the vectors that carry the protist.",
+        "tests": [
+          {
+            "answer": "Hot, wet countries have more standing water and warm conditions where mosquitoes breed, so there are more mosquitoes, which are the vectors that carry the protist.",
+            "expect": 2
+          },
+          {
+            "answer": "There are more mosquitoes there.",
+            "expect": 1
+          },
+          {
+            "answer": "Mosquitoes breed in water.",
+            "expect": 1
+          },
+          {
+            "answer": "People are poorer there.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

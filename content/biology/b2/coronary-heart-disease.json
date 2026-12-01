@@ -523,7 +523,47 @@
       "markScheme": [
         "1 mark: it may not open fully / it may develop a leak"
       ],
-      "explanation": "Both faults reduce the efficiency of the heart."
+      "explanation": "Both faults reduce the efficiency of the heart.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It may not open fully / it may develop a leak",
+            "hint": "Think about what the valve fails to do properly.",
+            "any": [
+              [
+                "not|doesnt|dont|cannot|cant|fail*|unable",
+                "open*|close*|shut*"
+              ],
+              [
+                "leak*|backflow|back flow|flows back|flow back|stiff*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It may develop a leak, or it may not open fully.",
+        "tests": [
+          {
+            "answer": "It may develop a leak, or it may not open fully.",
+            "expect": 1
+          },
+          {
+            "answer": "The valve might not open fully.",
+            "expect": 1
+          },
+          {
+            "answer": "It leaks.",
+            "expect": 1
+          },
+          {
+            "answer": "It gets blocked by fatty material.",
+            "expect": 0
+          },
+          {
+            "answer": "It breaks.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-coronary-heart-disease-q17",
@@ -542,7 +582,49 @@
         "1 mark: biological (from animals or human donors)",
         "1 mark: mechanical"
       ],
-      "explanation": "Biological valves come from pigs, cows or human donors; mechanical valves are man-made."
+      "explanation": "Biological valves come from pigs, cows or human donors; mechanical valves are man-made.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Biological (from animals or human donors)",
+            "hint": "Think about valves that come from living things.",
+            "any": [
+              [
+                "biological|animal*|pig*|cow*|human donor*|donor*|natural"
+              ]
+            ]
+          },
+          {
+            "text": "Mechanical",
+            "hint": "Think about valves that are made by people.",
+            "any": [
+              [
+                "mechanical|artificial|man-made|man made|synthetic|metal|plastic"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Biological and mechanical.",
+        "tests": [
+          {
+            "answer": "Biological and mechanical.",
+            "expect": 2
+          },
+          {
+            "answer": "Mechanical",
+            "expect": 1
+          },
+          {
+            "answer": "Stents and statins",
+            "expect": 0
+          },
+          {
+            "answer": "Big ones and small ones",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-coronary-heart-disease-q18",
@@ -565,7 +647,63 @@
         "1 mark: the artery narrows / becomes blocked, reducing blood flow to heart muscle",
         "1 mark: so heart muscle lacks oxygen and cannot respire, and the muscle is damaged or dies"
       ],
-      "explanation": "The chain is: fatty material → narrower lumen → less blood → less oxygen → muscle damage."
+      "explanation": "The chain is: fatty material → narrower lumen → less blood → less oxygen → muscle damage.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The artery narrows / becomes blocked, reducing blood flow to heart muscle",
+            "hint": "Say what the fatty material does to the artery and to the blood in it.",
+            "any": [
+              [
+                "narrow*|block*|clog*|smaller|restrict*|blockage",
+                "artery|arteries|lumen|blood flow|blood|vessel*"
+              ],
+              [
+                "less|reduc*|restrict*|lower|decreas*",
+                "blood"
+              ]
+            ]
+          },
+          {
+            "text": "So heart muscle lacks oxygen and cannot respire, and the muscle is damaged or dies",
+            "hint": "Say what the heart muscle cells are short of and what happens to them.",
+            "any": [
+              [
+                "oxygen",
+                "less|reduc*|lack*|not enough|starv*|deprived|lower|insufficient|decreas*|no"
+              ],
+              [
+                "not",
+                "enough",
+                "oxygen"
+              ],
+              [
+                "muscle*|cells|tissue",
+                "die*|dead|death|damag*"
+              ],
+              [
+                "cannot|cant|not|less|unable",
+                "respir*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The fatty material narrows the artery, which reduces blood flow to the heart muscle. So the heart muscle gets less oxygen, cannot respire aerobically and is damaged or dies.",
+        "tests": [
+          {
+            "answer": "The fatty material narrows the artery, which reduces blood flow to the heart muscle. So the heart muscle gets less oxygen, cannot respire aerobically and is damaged or dies.",
+            "expect": 2
+          },
+          {
+            "answer": "The artery gets blocked.",
+            "expect": 1
+          },
+          {
+            "answer": "Fat is bad for your heart.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-coronary-heart-disease-q19",
@@ -586,7 +724,73 @@
         "1 mark: disadvantage: must be taken long term / patient may forget",
         "1 mark: disadvantage: side effects such as liver damage or muscle pain / take time to have an effect"
       ],
-      "explanation": "Statins are a drug treatment: non-invasive, but long-term with possible side effects."
+      "explanation": "Statins are a drug treatment: non-invasive, but long-term with possible side effects.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Advantage: reduce the risk of CHD / no surgery needed / can increase 'good' cholesterol",
+            "hint": "Give a benefit of a drug treatment compared with an operation.",
+            "any": [
+              [
+                "reduc*|lower*|decreas*",
+                "cholesterol|risk*|ldl|chance*"
+              ],
+              [
+                "no|without|not|dont|doesnt",
+                "surgery|operation|invasive"
+              ],
+              [
+                "non-invasive|noninvasive|non invasive"
+              ],
+              [
+                "increase*|raise*",
+                "good cholesterol|hdl"
+              ]
+            ]
+          },
+          {
+            "text": "Disadvantage: must be taken long term / patient may forget",
+            "hint": "Think about how long the treatment lasts.",
+            "any": [
+              [
+                "long term|long-term|for life|rest of their life|rest of your life|lifelong|life long|every day|daily|forever|all their life|regularly|forget*"
+              ]
+            ]
+          },
+          {
+            "text": "Disadvantage: side effects such as liver damage or muscle pain / take time to have an effect",
+            "hint": "Think about unwanted effects of the drug, or how quickly it works.",
+            "any": [
+              [
+                "side effect*|side-effect*|liver|muscle pain|muscle ache*"
+              ],
+              [
+                "time|slow*|weeks|months|while",
+                "work*|effect*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Advantage: statins reduce blood cholesterol, so they lower the risk of coronary heart disease without surgery. Disadvantages: they must be taken for life, and they can have side effects such as liver damage.",
+        "tests": [
+          {
+            "answer": "Advantage: statins reduce blood cholesterol, so they lower the risk of coronary heart disease without surgery. Disadvantages: they must be taken for life, and they can have side effects such as liver damage.",
+            "expect": 3
+          },
+          {
+            "answer": "They lower cholesterol. They have side effects.",
+            "expect": 2
+          },
+          {
+            "answer": "They are good but they are also bad.",
+            "expect": 0
+          },
+          {
+            "answer": "They are drugs.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-coronary-heart-disease-q20",
@@ -606,7 +810,50 @@
         "1 mark: a catheter carrying a deflated balloon and stent is passed into the narrowed artery",
         "1 mark: the balloon is inflated, expanding the stent, then deflated and removed, leaving the stent holding the artery open"
       ],
-      "explanation": "The stent remains in the artery after the balloon is removed."
+      "explanation": "The stent remains in the artery after the balloon is removed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A catheter carrying a deflated balloon and stent is passed into the narrowed artery",
+            "hint": "Describe how the stent is carried to the artery.",
+            "any": [
+              [
+                "catheter|tube|wire",
+                "artery|arteries|vessel*|leg|groin|arm|wrist|insert*|thread*|pass*|guide*|fed|feed*|push*"
+              ]
+            ]
+          },
+          {
+            "text": "The balloon is inflated, expanding the stent, then deflated and removed, leaving the stent holding the artery open",
+            "hint": "Describe what makes the stent open and what stays behind.",
+            "any": [
+              [
+                "balloon",
+                "inflat*|expand*|blow up|blows up|blowes up|blowe up|blowed up|blowd up|blowing up|blowy up|blowies up|blown up|fill*|widen*"
+              ],
+              [
+                "stent",
+                "expand*|open*|hold*|keep*|widen*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A catheter carrying a deflated balloon and the stent is threaded through a blood vessel into the narrowed coronary artery. The balloon is inflated, which expands the stent; the balloon is then deflated and removed, leaving the stent holding the artery open.",
+        "tests": [
+          {
+            "answer": "A catheter carrying a deflated balloon and the stent is threaded through a blood vessel into the narrowed coronary artery. The balloon is inflated, which expands the stent; the balloon is then deflated and removed, leaving the stent holding the artery open.",
+            "expect": 2
+          },
+          {
+            "answer": "A catheter is inserted into an artery in the leg and moved to the heart.",
+            "expect": 1
+          },
+          {
+            "answer": "A stent is put in the artery.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-coronary-heart-disease-q21",
@@ -626,7 +873,64 @@
         "1 mark: these reduce the activity of the immune system / white blood cells",
         "1 mark: so pathogens are less likely to be destroyed / patient cannot fight infections as effectively"
       ],
-      "explanation": "The drugs that stop rejection also weaken the defence against pathogens."
+      "explanation": "The drugs that stop rejection also weaken the defence against pathogens.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Patient takes immunosuppressant drugs to prevent rejection",
+            "hint": "Name the type of drug the patient must take after the transplant, and why.",
+            "any": [
+              [
+                "immunosuppress*|immuno-suppress*|immune suppress*|anti-rejection|antirejection|anti rejection"
+              ],
+              [
+                "drug*|medic*|tablet*",
+                "reject*"
+              ]
+            ]
+          },
+          {
+            "text": "These reduce the activity of the immune system / white blood cells",
+            "hint": "Say what the drugs do to the body's defences.",
+            "any": [
+              [
+                "immune system|immune response|white blood cell*|white cell*|lymphocyte*|phagocyte*|immunity",
+                "suppress*|weak*|reduc*|less|lower*|decreas*|slow*|inactiv*|stop*|block*|damp*"
+              ]
+            ]
+          },
+          {
+            "text": "So pathogens are less likely to be destroyed / patient cannot fight infections as effectively",
+            "hint": "Say what this means for pathogens that enter the body.",
+            "any": [
+              [
+                "pathogen*|microorganism*|micro organism*|microbe*|bacteri*|virus*|viral|infection*|infect*|disease*",
+                "not|less|cannot|cant|fewer|unable|harder|fail*|weak*|survive*|multiply|reproduce",
+                "destroy*|kill*|fight*|defen*|attack*|engulf*|detect*|recognis*|recogniz*|respond*|survive*|multiply|reproduce"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The patient has to take immunosuppressant drugs to prevent rejection of the new heart. These drugs suppress the immune system, so white blood cells are less active. This means pathogens are less likely to be destroyed, so the patient cannot fight infections as well.",
+        "tests": [
+          {
+            "answer": "The patient has to take immunosuppressant drugs to prevent rejection of the new heart. These drugs suppress the immune system, so white blood cells are less active. This means pathogens are less likely to be destroyed, so the patient cannot fight infections as well.",
+            "expect": 3
+          },
+          {
+            "answer": "They take immunosuppressant drugs to stop rejection.",
+            "expect": 1
+          },
+          {
+            "answer": "Their heart is weak after the operation.",
+            "expect": 0
+          },
+          {
+            "answer": "The new heart carries diseases from the donor.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-coronary-heart-disease-q22",
@@ -650,7 +954,80 @@
         "1 mark: so less oxygenated blood is pumped into the aorta to the body",
         "1 mark: so muscles receive less oxygen for aerobic respiration (and the heart works harder / person breathes faster)"
       ],
-      "explanation": "Linking backflow to less oxygen delivery and less aerobic respiration gives full marks."
+      "explanation": "Linking backflow to less oxygen delivery and less aerobic respiration gives full marks.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Blood flows back into the left atrium when the ventricle contracts",
+            "hint": "Say which way blood goes through the faulty valve.",
+            "any": [
+              [
+                "flow back|flows back|flowes back|flowe back|flowed back|flowd back|flowing back|flowy back|flowies back|back flow|backflow|backwards|backward|goes back|go back|leak back|leaks back|leakes back|leake back|leaked back|leakd back|leaking back|leaky back|leakies back|leaks into|wrong way|wrong direction|regurgitat*|back into|back up",
+                "atrium|atria|blood"
+              ]
+            ]
+          },
+          {
+            "text": "So less oxygenated blood is pumped into the aorta to the body",
+            "hint": "Say what happens to the amount of blood leaving the heart.",
+            "any": [
+              [
+                "less|reduc*|lower|smaller|decreas*",
+                "blood",
+                "aorta|body|pumped|leaves|out of the heart|organs"
+              ],
+              [
+                "not",
+                "enough|as much",
+                "blood",
+                "aorta|body|pumped|leaves|organs"
+              ]
+            ]
+          },
+          {
+            "text": "So muscles receive less oxygen for aerobic respiration (and the heart works harder / person breathes faster)",
+            "hint": "Link the blood supply to the process that releases energy in muscles.",
+            "any": [
+              [
+                "less|reduc*|lack*|not enough|starv*|deprived|lower|insufficient|decreas*",
+                "oxygen",
+                "muscle*|cells|respir*|body|tissue*"
+              ],
+              [
+                "not",
+                "enough",
+                "oxygen"
+              ],
+              [
+                "less|reduc*|lower|decreas*",
+                "aerobic respiration|respiration|energy"
+              ],
+              [
+                "anaerobic*|lactic acid"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "When the left ventricle contracts, blood flows back through the leaking valve into the left atrium. So less oxygenated blood is pumped into the aorta to the body. This means the muscles receive less oxygen for aerobic respiration, so less energy is transferred and the person breathes faster to try to get more oxygen.",
+        "tests": [
+          {
+            "answer": "When the left ventricle contracts, blood flows back through the leaking valve into the left atrium. So less oxygenated blood is pumped into the aorta to the body. This means the muscles receive less oxygen for aerobic respiration, so less energy is transferred and the person breathes faster to try to get more oxygen.",
+            "expect": 3
+          },
+          {
+            "answer": "Blood flows back into the left atrium. Less oxygen gets to the muscles.",
+            "expect": 2
+          },
+          {
+            "answer": "The valve leaks.",
+            "expect": 0
+          },
+          {
+            "answer": "Their heart is weak so they are tired.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-coronary-heart-disease-q23",
@@ -668,7 +1045,51 @@
         "1 mark: shortage of donor hearts",
         "1 mark: donor heart must be a close tissue match / correct size / blood group"
       ],
-      "explanation": "Donor hearts are scarce and must be compatible to reduce the risk of rejection."
+      "explanation": "Donor hearts are scarce and must be compatible to reduce the risk of rejection.",
+      "rubric": {
+        "firstN": 2,
+        "points": [
+          {
+            "text": "Shortage of donor hearts",
+            "hint": "Think about how many hearts are available.",
+            "any": [
+              [
+                "shortage|few|lack|limited|scarce|waiting list|demand|rare|supply|short of",
+                "donor*|heart*|organ*"
+              ],
+              [
+                "not",
+                "enough",
+                "donor*|heart*|organ*"
+              ]
+            ]
+          },
+          {
+            "text": "Donor heart must be a close tissue match / correct size / blood group",
+            "hint": "Think about what the donor heart must have in common with the patient.",
+            "any": [
+              [
+                "match*|compatib*|blood group|blood type|tissue type|right size|same size|correct size|similar size"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "There is a shortage of donor hearts, and the donor heart must be a close tissue match.",
+        "tests": [
+          {
+            "answer": "There is a shortage of donor hearts, and the donor heart must be a close tissue match.",
+            "expect": 2
+          },
+          {
+            "answer": "Not enough donors.",
+            "expect": 1
+          },
+          {
+            "answer": "The operation is expensive and hospitals are busy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-coronary-heart-disease-q24",
@@ -721,7 +1142,141 @@
         "Level 1 (1 to 2 marks): simple statements such as 'arteries get blocked' with little explanation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Use cause and effect connectives (so, which means) to show the sequence."
+      "explanation": "Use cause and effect connectives (so, which means) to show the sequence.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Coronary arteries supply oxygenated blood to heart muscle",
+            "hint": "Say what the coronary arteries normally do.",
+            "any": [
+              [
+                "coronary",
+                "supply*|supplies|carry*|carries|deliver*|provide*|bring*|take*",
+                "heart muscle|muscle|heart|oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "Fatty material (cholesterol) builds up in layers inside the coronary arteries",
+            "hint": "Say what builds up inside the arteries.",
+            "any": [
+              [
+                "fat*|cholesterol|plaque|lipid*",
+                "build*|built|deposit*|layer*|accumulat*|collect*"
+              ]
+            ]
+          },
+          {
+            "text": "The lumen narrows",
+            "hint": "Say what happens to the space inside the artery.",
+            "any": [
+              [
+                "narrow*|smaller|block*|clog*",
+                "lumen|artery|arteries|vessel*"
+              ]
+            ]
+          },
+          {
+            "text": "Blood flow to heart muscle is reduced",
+            "hint": "Say what happens to the blood flow.",
+            "any": [
+              [
+                "blood flow|blood",
+                "reduc*|less|restrict*|slow*|lower*|decrease*"
+              ]
+            ]
+          },
+          {
+            "text": "Heart muscle receives less oxygen (and glucose)",
+            "hint": "Say what the heart muscle is short of.",
+            "any": [
+              [
+                "oxygen",
+                "less|reduc*|lack*|not enough|starv*|deprived|lower|insufficient|decreas*"
+              ],
+              [
+                "not",
+                "enough",
+                "oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "Less aerobic respiration, causing chest pain, especially during exercise",
+            "hint": "Say what this means for the heart muscle cells and how the person feels.",
+            "any": [
+              [
+                "less|reduc*|lower|cannot|not|decreas*",
+                "respir*"
+              ],
+              [
+                "chest pain|pain|angina"
+              ]
+            ]
+          },
+          {
+            "text": "A clot may block the artery completely and part of the heart muscle dies (heart attack)",
+            "hint": "Say what can happen if the artery becomes fully blocked.",
+            "any": [
+              [
+                "clot*"
+              ],
+              [
+                "heart attack"
+              ],
+              [
+                "muscle|cells|tissue",
+                "die*|dead|death|damag*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              2
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The coronary arteries supply the heart muscle with oxygenated blood. In coronary heart disease, fatty material such as cholesterol builds up in layers inside the coronary arteries. This narrows the lumen, so blood flow to the heart muscle is reduced. As a result the heart muscle receives less oxygen, so there is less aerobic respiration and the person may get chest pain during exercise. A blood clot may form and block the artery completely, so part of the heart muscle dies, causing a heart attack.",
+        "tests": [
+          {
+            "answer": "The coronary arteries supply the heart muscle with oxygenated blood. In coronary heart disease, fatty material such as cholesterol builds up in layers inside the coronary arteries. This narrows the lumen, so blood flow to the heart muscle is reduced. As a result the heart muscle receives less oxygen, so there is less aerobic respiration and the person may get chest pain during exercise. A blood clot may form and block the artery completely, so part of the heart muscle dies, causing a heart attack.",
+            "expect": 4
+          },
+          {
+            "answer": "Fatty material builds up in the coronary arteries. The arteries get narrower. Less blood flows to the heart.",
+            "expect": 3
+          },
+          {
+            "answer": "The arteries get blocked.",
+            "expect": 1
+          },
+          {
+            "answer": "The heart gets tired and old.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-coronary-heart-disease-q27",
@@ -737,7 +1292,141 @@
         "Level 1 (1 to 2 marks): some relevant points about one or more treatments, mainly descriptive.",
         "0 marks: no relevant content."
       ],
-      "explanation": "An 'evaluate' question needs a conclusion. Without a justified judgement you cannot reach Level 3."
+      "explanation": "An 'evaluate' question needs a conclusion. Without a justified judgement you cannot reach Level 3.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Statins: advantages (no surgery, reduce cholesterol, slow build-up, reduce risk of heart attack)",
+            "hint": "Give a benefit of the drug treatment.",
+            "any": [
+              [
+                "statin*|they|it",
+                "reduc*|lower*|decreas*|slow*",
+                "cholesterol|risk*|ldl|build*|fat*"
+              ],
+              [
+                "no|not|without|dont|doesnt",
+                "surgery|operation"
+              ],
+              [
+                "non-invasive|noninvasive|non invasive"
+              ]
+            ]
+          },
+          {
+            "text": "Statins: disadvantages (taken for life, side effects, take time to work, do not remove existing deposits)",
+            "hint": "Give a drawback of the drug treatment.",
+            "any": [
+              [
+                "long term|long-term|for life|rest of their life|lifelong|life long|every day|daily|forever|side effect*|side-effect*|liver|time to work|slow to work|forget*"
+              ]
+            ]
+          },
+          {
+            "text": "Stents: advantages (widen artery immediately, restore blood flow, minor surgery, short recovery)",
+            "hint": "Give a benefit of fitting a stent.",
+            "any": [
+              [
+                "stent*",
+                "widen*|open*|restor*|immediate*|quick*|instant*|minor|local anaesthetic|local anesthetic|recovery|blood flow|straight away"
+              ]
+            ]
+          },
+          {
+            "text": "Stents: disadvantages (risk of infection, blood clot, artery may narrow again, surgical risk)",
+            "hint": "Give a drawback of fitting a stent.",
+            "any": [
+              [
+                "stent*",
+                "infection*|clot*|again|surgery|surgical|risk*|block*"
+              ]
+            ]
+          },
+          {
+            "text": "Transplant: advantages (replaces a failing heart, many more years of life)",
+            "hint": "Give a benefit of a heart transplant.",
+            "any": [
+              [
+                "transplant*|new heart|donor heart",
+                "replace*|years|longer|failing|failed|heart failure|cure*|new|healthy"
+              ]
+            ]
+          },
+          {
+            "text": "Transplant: disadvantages (major surgery, shortage of donors, long wait, lifelong immunosuppressants, rejection, infections)",
+            "hint": "Give a drawback of a heart transplant.",
+            "any": [
+              [
+                "donor*|wait*|reject*|immunosuppress*|major surgery|major operation|shortage"
+              ]
+            ]
+          },
+          {
+            "text": "Justified conclusion, e.g. a stent with statins and lifestyle changes; transplant only if the heart fails",
+            "hint": "Finish with a judgement about which treatment is best for this patient, and why.",
+            "any": [
+              [
+                "best|most suitable|recommend*|should|would choose|conclusion|overall|i think|better option|most appropriate|first choice|preferred|better choice",
+                "statin*|stent*|transplant*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Statins reduce blood cholesterol and slow the build-up of fatty material, and no surgery is needed. However, they must be taken for life, can have side effects such as liver damage and do not remove existing deposits. A stent widens the artery immediately and restores blood flow, and it is minor surgery with a short recovery. However, there is a risk of infection or a blood clot, and the artery may narrow again. A heart transplant replaces a failing heart and can give many more years of life. However, it is major surgery, there is a shortage of donors, and the patient must take immunosuppressant drugs for life because of the risk of rejection. Overall, the best option is a stent combined with statins, because this restores blood flow quickly and slows further build-up, so a transplant should only be used if the heart fails.",
+        "tests": [
+          {
+            "answer": "Statins reduce blood cholesterol and slow the build-up of fatty material, and no surgery is needed. However, they must be taken for life, can have side effects such as liver damage and do not remove existing deposits. A stent widens the artery immediately and restores blood flow, and it is minor surgery with a short recovery. However, there is a risk of infection or a blood clot, and the artery may narrow again. A heart transplant replaces a failing heart and can give many more years of life. However, it is major surgery, there is a shortage of donors, and the patient must take immunosuppressant drugs for life because of the risk of rejection. Overall, the best option is a stent combined with statins, because this restores blood flow quickly and slows further build-up, so a transplant should only be used if the heart fails.",
+            "expect": 6
+          },
+          {
+            "answer": "Statins lower cholesterol but must be taken for life. A stent widens the artery straight away but there is a risk of infection.",
+            "expect": 3
+          },
+          {
+            "answer": "Statins lower cholesterol but must be taken for life. A stent widens the artery straight away so blood flow is restored, but there is a risk of infection.",
+            "expect": 4
+          },
+          {
+            "answer": "Doctors should choose the best treatment for the patient.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

@@ -406,6 +406,74 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 440 320\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><rect x=\"60\" y=\"20\" width=\"280\" height=\"270\" rx=\"30\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><rect x=\"188\" y=\"45\" width=\"24\" height=\"44\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><rect x=\"95\" y=\"168\" width=\"44\" height=\"24\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><rect x=\"252\" y=\"200\" width=\"44\" height=\"24\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><rect x=\"262\" y=\"95\" width=\"24\" height=\"70\" rx=\"6\" fill=\"#fde68a\" fill-opacity=\"0.5\"/><line x1=\"274\" y1=\"165\" x2=\"274\" y2=\"200\"/><rect x=\"160\" y=\"238\" width=\"80\" height=\"16\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><line x1=\"186\" y1=\"254\" x2=\"186\" y2=\"290\"/><line x1=\"214\" y1=\"254\" x2=\"214\" y2=\"290\"/><path d=\"M192 238C180 220 150 210 139 186\" stroke-width=\"5\"/><path d=\"M200 238C200 190 200 130 200 89\" stroke-width=\"5\"/><path d=\"M208 238C230 220 262 180 270 165\" stroke-width=\"5\"/><line x1=\"162\" y1=\"214\" x2=\"40\" y2=\"240\" stroke-width=\"1\"/><text x=\"26\" y=\"245\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" font-weight=\"bold\">A</text><text x=\"210\" y=\"180\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" font-weight=\"bold\">B</text><line x1=\"244\" y1=\"200\" x2=\"350\" y2=\"195\" stroke-width=\"1\"/><text x=\"354\" y=\"200\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" font-weight=\"bold\">C</text><line x1=\"286\" y1=\"120\" x2=\"355\" y2=\"120\" stroke-width=\"1\"/><text x=\"358\" y=\"124\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">fuse</text><line x1=\"240\" y1=\"250\" x2=\"355\" y2=\"262\" stroke-width=\"1\"/><text x=\"358\" y=\"266\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">cable grip</text><line x1=\"214\" y1=\"285\" x2=\"355\" y2=\"300\" stroke-width=\"1\"/><text x=\"358\" y=\"304\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">cable</text><line x1=\"212\" y1=\"60\" x2=\"355\" y2=\"60\" stroke-width=\"1\"/><text x=\"358\" y=\"64\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">pin</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "A is the neutral wire: blue",
+            "hint": "Name wire A and give its colour.",
+            "any": [
+              [
+                "neutral",
+                "blue"
+              ]
+            ],
+            "reject": [
+              [
+                "neutral is brown|neutral wire is brown|neutral is green|neutral wire is green|neutral is yellow|neutral wire is green and yellow|a is live|a is the live|a is earth|a is the earth|b is neutral|b is the neutral|c is neutral|c is the neutral"
+              ]
+            ]
+          },
+          {
+            "text": "B is the earth wire: green and yellow stripes",
+            "hint": "Name wire B and give its colour.",
+            "any": [
+              [
+                "earth",
+                "green|yellow"
+              ]
+            ],
+            "reject": [
+              [
+                "earth is brown|earth wire is brown|earth is blue|earth wire is blue|b is live|b is the live|a is earth|a is the earth|c is earth|c is the earth"
+              ]
+            ]
+          },
+          {
+            "text": "C is the live wire: brown",
+            "hint": "Name wire C and give its colour.",
+            "any": [
+              [
+                "live",
+                "brown"
+              ]
+            ],
+            "reject": [
+              [
+                "live is blue|live wire is blue|live is green|live wire is green|live is yellow|live wire is green and yellow|c is neutral|c is the neutral|c is earth|c is the earth|a is live|a is the live|b is live|b is the live"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A is the neutral wire, which is blue. B is the earth wire, which is green and yellow striped. C is the live wire, which is brown.",
+        "tests": [
+          {
+            "answer": "A is the neutral wire, which is blue. B is the earth wire, which is green and yellow striped. C is the live wire, which is brown.",
+            "expect": 3
+          },
+          {
+            "answer": "A: neutral, blue. B: earth, green and yellow. C: live, brown.",
+            "expect": 3
+          },
+          {
+            "answer": "A is neutral, blue. B is earth, green and yellow. C is live, blue.",
+            "expect": 2
+          },
+          {
+            "answer": "A is live, B is earth, C is neutral.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -421,7 +489,43 @@
       "explanation": "The live wire is the one at about 230 V.",
       "acceptedAnswers": [
         "carries the alternating potential difference from the supply"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Carries the alternating potential difference from the supply",
+            "hint": "What does the live wire bring from the supply?",
+            "any": [
+              [
+                "potential difference|pd|p.d|voltage",
+                "supply|alternating|mains|high"
+              ],
+              [
+                "230"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The live wire carries the alternating potential difference from the supply.",
+        "tests": [
+          {
+            "answer": "The live wire carries the alternating potential difference from the supply.",
+            "expect": 1
+          },
+          {
+            "answer": "It carries the 230 V alternating potential difference from the mains.",
+            "expect": 1
+          },
+          {
+            "answer": "It carries electricity.",
+            "expect": 0
+          },
+          {
+            "answer": "It is a safety wire.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-mains-electricity-q13",
@@ -437,7 +541,51 @@
       "acceptedAnswers": [
         "safety",
         "stop casing becoming live"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "A safety wire to stop the appliance (casing) becoming live",
+            "hint": "What does it prevent happening to the appliance's case?",
+            "any": [
+              [
+                "stop*|prevent*|avoid*",
+                "casing|case|appliance|metal|body",
+                "live|shock"
+              ],
+              [
+                "casing|case|appliance|metal",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without",
+                "live|electrocut*"
+              ],
+              [
+                "current|charge",
+                "flow*|go*|travel*|pass*|carr*",
+                "earth|ground"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The earth wire is a safety wire that stops the metal casing of the appliance becoming live.",
+        "tests": [
+          {
+            "answer": "The earth wire is a safety wire that stops the metal casing of the appliance becoming live.",
+            "expect": 1
+          },
+          {
+            "answer": "It stops the case of the appliance becoming live if there is a fault.",
+            "expect": 1
+          },
+          {
+            "answer": "It's for safety.",
+            "expect": 0
+          },
+          {
+            "answer": "It carries the current back to the supply.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-mains-electricity-q14",
@@ -457,6 +605,63 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 440 210\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><circle cx=\"130\" cy=\"110\" r=\"80\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><circle cx=\"130\" cy=\"70\" r=\"26\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><circle cx=\"130\" cy=\"70\" r=\"10\" fill=\"#fde68a\" fill-opacity=\"0.5\"/><circle cx=\"95\" cy=\"135\" r=\"26\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><circle cx=\"95\" cy=\"135\" r=\"10\" fill=\"#fde68a\" fill-opacity=\"0.5\"/><circle cx=\"165\" cy=\"135\" r=\"26\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><circle cx=\"165\" cy=\"135\" r=\"10\" fill=\"#fde68a\" fill-opacity=\"0.5\"/><line x1=\"130\" y1=\"70\" x2=\"260\" y2=\"50\" stroke-width=\"1\"/><text x=\"264\" y=\"54\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">copper</text><line x1=\"150\" y1=\"82\" x2=\"260\" y2=\"95\" stroke-width=\"1\"/><text x=\"264\" y=\"99\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">inner plastic insulation</text><line x1=\"205\" y1=\"140\" x2=\"260\" y2=\"150\" stroke-width=\"1\"/><text x=\"264\" y=\"154\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">outer plastic insulation</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Copper is a good (electrical) conductor",
+            "hint": "What property of copper makes it suitable?",
+            "any": [
+              [
+                "copper|metal",
+                "conduct*"
+              ]
+            ],
+            "reject": [
+              [
+                "copper is an insulator|copper is a good insulator|copper insulates"
+              ]
+            ]
+          },
+          {
+            "text": "Plastic is a good insulator, so prevents electric shock / prevents wires touching",
+            "hint": "What property of plastic makes it suitable?",
+            "any": [
+              [
+                "plastic|it",
+                "insulat*"
+              ],
+              [
+                "plastic",
+                "shock|touching|short circuit"
+              ]
+            ],
+            "reject": [
+              [
+                "plastic is a conductor|plastic conducts|plastic is a good conductor"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Copper is a good electrical conductor, so it carries the current easily. Plastic is a good insulator, so it prevents electric shocks and stops the wires touching each other.",
+        "tests": [
+          {
+            "answer": "Copper is a good electrical conductor, so it carries the current easily. Plastic is a good insulator, so it prevents electric shocks and stops the wires touching each other.",
+            "expect": 2
+          },
+          {
+            "answer": "Copper conducts electricity well and plastic is an insulator so you don't get a shock.",
+            "expect": 2
+          },
+          {
+            "answer": "Copper is a good conductor.",
+            "expect": 1
+          },
+          {
+            "answer": "Copper is cheap and plastic is bendy.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -477,7 +682,61 @@
         "earth potential",
         "potential difference across body",
         "current through body to earth"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The body is at earth potential (0 V)",
+            "hint": "What is the potential of the person's body?",
+            "any": [
+              [
+                "body|person|you|they",
+                "0 v|0v|zero|0 volts|earth potential|ground potential|close to 0|near 0|about 0|earthed|earth"
+              ]
+            ]
+          },
+          {
+            "text": "So there is a large potential difference (about 230 V) between the live wire and the body",
+            "hint": "What is there between the live wire and the person?",
+            "any": [
+              [
+                "potential difference|pd|p.d|voltage",
+                "230|large|high|big|between"
+              ]
+            ]
+          },
+          {
+            "text": "So a current flows through the body to earth",
+            "hint": "What then flows, and where to?",
+            "any": [
+              [
+                "current|charge",
+                "through|flow*|pass*",
+                "body|person|you|earth|ground"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The body is at earth potential, 0 V. So there is a large potential difference of about 230 V between the live wire and the body. This means a current flows through the body to earth, which can be fatal.",
+        "tests": [
+          {
+            "answer": "The body is at earth potential, 0 V. So there is a large potential difference of about 230 V between the live wire and the body. This means a current flows through the body to earth, which can be fatal.",
+            "expect": 3
+          },
+          {
+            "answer": "The person is at 0 V, so there is a 230 V potential difference across them and a current flows through their body to the ground.",
+            "expect": 3
+          },
+          {
+            "answer": "There is a big potential difference so current flows through you.",
+            "expect": 2
+          },
+          {
+            "answer": "Because the live wire is dangerous.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-mains-electricity-q16",
@@ -499,6 +758,64 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 470 260\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><rect x=\"170\" y=\"30\" width=\"200\" height=\"170\" fill=\"#e5e7eb\" fill-opacity=\"0.5\"/><text x=\"270\" y=\"222\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">metal case</text><circle cx=\"70\" cy=\"70\" r=\"4\"/><circle cx=\"70\" cy=\"160\" r=\"4\"/><text x=\"60\" y=\"74\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">live</text><text x=\"60\" y=\"164\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">neutral</text><path d=\"M74 70L250 70L250 90\"/><line x1=\"250\" y1=\"90\" x2=\"250\" y2=\"97\"/><line x1=\"250\" y1=\"133\" x2=\"250\" y2=\"140\"/><g transform=\"translate(250 115) rotate(90)\"><rect x=\"-18\" y=\"-7\" width=\"36\" height=\"14\"/></g><text x=\"262\" y=\"120\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">heating element</text><path d=\"M250 140L250 160L74 160\"/><path d=\"M370 180L400 180L400 220\"/><line x1=\"400\" y1=\"220\" x2=\"400\" y2=\"230\"/><line x1=\"386\" y1=\"230\" x2=\"414\" y2=\"230\"/><line x1=\"391\" y1=\"236\" x2=\"409\" y2=\"236\"/><line x1=\"396\" y1=\"242\" x2=\"404\" y2=\"242\"/><text x=\"408\" y=\"206\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">earth wire</text><circle cx=\"370\" cy=\"180\" r=\"3.5\" fill=\"currentColor\"/><path d=\"M150 70L150 45L170 45\"/><circle cx=\"150\" cy=\"70\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"170\" cy=\"45\" r=\"3.5\" fill=\"currentColor\"/><text x=\"82\" y=\"24\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">fault: live wire touching case</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "The earth wire connects the case to earth",
+            "hint": "What is the earth wire attached to?",
+            "any": [
+              [
+                "earth wire|it",
+                "connect*|attach*|link*|join*",
+                "case|casing|metal|kettle|ground|earth"
+              ]
+            ]
+          },
+          {
+            "text": "Current flows through the earth wire (low resistance path) to the ground rather than through the user",
+            "hint": "Which way does the current go when the fault happens?",
+            "any": [
+              [
+                "current|charge|electron*",
+                "flow*|go*|goes|travel*|pass*|take*|through",
+                "earth wire|ground|earth"
+              ],
+              [
+                "low resistance"
+              ]
+            ]
+          },
+          {
+            "text": "So the case stays at (near) 0 V",
+            "hint": "What happens to the potential of the case?",
+            "any": [
+              [
+                "case|casing|kettle|metal",
+                "0 v|0v|zero|0 volts|earth potential|ground potential|close to 0|near 0|about 0|not live|safe to touch|no potential"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The earth wire connects the metal case to earth. When the live wire touches the case, the current flows through the earth wire, a low resistance path, to the ground rather than through the user. So the case stays at about 0 V.",
+        "tests": [
+          {
+            "answer": "The earth wire connects the metal case to earth. When the live wire touches the case, the current flows through the earth wire, a low resistance path, to the ground rather than through the user. So the case stays at about 0 V.",
+            "expect": 3
+          },
+          {
+            "answer": "The earth wire is connected to the case. The current flows down the earth wire to the ground because it is a low resistance path, so the case stays at 0 V.",
+            "expect": 3
+          },
+          {
+            "answer": "The current goes to earth through the earth wire.",
+            "expect": 1
+          },
+          {
+            "answer": "It makes the kettle safe.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -516,7 +833,46 @@
         "no fault",
         "live and neutral complete circuit",
         "no current"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "In normal use the live and neutral wires complete the circuit, so no current flows in the earth wire",
+            "hint": "Which wires make the circuit in normal use?",
+            "any": [
+              [
+                "live",
+                "neutral",
+                "complete*|circuit|loop|carr*"
+              ],
+              [
+                "no|not|doesnt|isnt|never",
+                "current",
+                "earth"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In normal use the live and neutral wires complete the circuit, so no current flows in the earth wire.",
+        "tests": [
+          {
+            "answer": "In normal use the live and neutral wires complete the circuit, so no current flows in the earth wire.",
+            "expect": 1
+          },
+          {
+            "answer": "The current only goes through the live and neutral wires, which make a complete circuit.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is only for safety.",
+            "expect": 0
+          },
+          {
+            "answer": "Because the earth wire is not connected.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-mains-electricity-q18",
@@ -535,7 +891,64 @@
         "touch live",
         "current through body",
         "230 V"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Metal is a conductor and could touch the live contact (at 230 V)",
+            "hint": "What could the metal object touch inside the socket?",
+            "any": [
+              [
+                "conduct*",
+                "live|230"
+              ],
+              [
+                "metal|it",
+                "touch*|contact|connect*",
+                "live|230"
+              ]
+            ]
+          },
+          {
+            "text": "The person is at 0 V, so current would flow through the object and the person to earth (shock)",
+            "hint": "Where would the current go?",
+            "any": [
+              [
+                "current|charge",
+                "through|flow*|pass*",
+                "body|person|you|earth|ground"
+              ],
+              [
+                "person|body|you",
+                "0 v|0v|zero|0 volts|earth potential|ground potential|close to 0|near 0|about 0"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Metal is a conductor and could touch the live contact at 230 V. The person is at 0 V, so a current would flow through the metal object and the person to earth, giving an electric shock.",
+        "tests": [
+          {
+            "answer": "Metal is a conductor and could touch the live contact at 230 V. The person is at 0 V, so a current would flow through the metal object and the person to earth, giving an electric shock.",
+            "expect": 2
+          },
+          {
+            "answer": "Metal conducts and it might touch the live part. Then current would flow through you to earth.",
+            "expect": 2
+          },
+          {
+            "answer": "You might touch the live wire.",
+            "expect": 0
+          },
+          {
+            "answer": "The metal could touch the live contact and conduct.",
+            "expect": 1
+          },
+          {
+            "answer": "You could get a shock.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-mains-electricity-q19",
@@ -557,6 +970,68 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 380 190\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><circle cx=\"70\" cy=\"50\" r=\"4\"/><circle cx=\"70\" cy=\"150\" r=\"4\"/><text x=\"62\" y=\"54\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">live</text><text x=\"62\" y=\"154\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">neutral</text><line x1=\"74\" y1=\"50\" x2=\"121\" y2=\"50\"/><line x1=\"153\" y1=\"50\" x2=\"200\" y2=\"50\"/><g transform=\"translate(137 50)\"><circle cx=\"-14\" r=\"2.5\" fill=\"currentColor\"/><circle cx=\"14\" r=\"2.5\" fill=\"currentColor\"/><line x1=\"-14\" y1=\"0\" x2=\"12\" y2=\"-13\"/><line x1=\"-16\" y1=\"0\" x2=\"-14\" y2=\"0\"/><line x1=\"14\" y1=\"0\" x2=\"16\" y2=\"0\"/></g><text x=\"137\" y=\"28\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">switch</text><path d=\"M200 50L320 50L320 80\"/><line x1=\"320\" y1=\"80\" x2=\"320\" y2=\"87\"/><line x1=\"320\" y1=\"113\" x2=\"320\" y2=\"120\"/><g transform=\"translate(320 100) rotate(90)\"><circle r=\"13\"/><line x1=\"-9.2\" y1=\"-9.2\" x2=\"9.2\" y2=\"9.2\"/><line x1=\"-9.2\" y1=\"9.2\" x2=\"9.2\" y2=\"-9.2\"/></g><text x=\"338\" y=\"105\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">lamp</text><path d=\"M320 120L320 150L74 150\"/></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Parts of the live wire may still be connected to the supply / at 230 V",
+            "hint": "Does opening the switch disconnect every part of the live wire?",
+            "any": [
+              [
+                "live",
+                "still|connected|230"
+              ],
+              [
+                "still",
+                "230|live|connected|supply"
+              ]
+            ]
+          },
+          {
+            "text": "Touching them would put a large pd across the body causing a current / shock",
+            "hint": "What would happen if the electrician touched it?",
+            "any": [
+              [
+                "potential difference|pd|p.d|voltage",
+                "body|person|across|him|her|them|electrician"
+              ],
+              [
+                "current",
+                "through|flow*",
+                "body|person|him|her|them|electrician|earth"
+              ]
+            ]
+          },
+          {
+            "text": "Switch off the supply to that circuit at the consumer unit (fuse box) before starting",
+            "hint": "Where should the supply be turned off?",
+            "any": [
+              [
+                "switch off|switchs off|switche off|switches off|switched off|switchd off|switching off|switcher off|switchest off|switchion off|switchions off|turn off|turns off|turne off|turnes off|turned off|turnd off|turning off|turner off|turnest off|turnion off|turnions off|off|isolat*|disconnect*|remove*",
+                "consumer unit|fuse box|mains|main switch|circuit breaker|supply|fuse"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The switch only breaks the circuit at one point, so parts of the live wire may still be connected to the supply at 230 V. Touching them would put a large potential difference across the body, so a current would flow through the electrician. Instead, the electrician should switch off the supply to that circuit at the consumer unit before starting.",
+        "tests": [
+          {
+            "answer": "The switch only breaks the circuit at one point, so parts of the live wire may still be connected to the supply at 230 V. Touching them would put a large potential difference across the body, so a current would flow through the electrician. Instead, the electrician should switch off the supply to that circuit at the consumer unit before starting.",
+            "expect": 3
+          },
+          {
+            "answer": "Part of the wire is still live at 230 V, so a current could flow through him. He should turn off the mains at the fuse box.",
+            "expect": 3
+          },
+          {
+            "answer": "He should switch off the supply at the consumer unit.",
+            "expect": 1
+          },
+          {
+            "answer": "The switch might be broken.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -575,7 +1050,67 @@
         "neutral at 0 V",
         "close to earth potential",
         "current can flow at low potential"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The neutral wire is at (or close to) 0 V / earth potential",
+            "hint": "What is the potential of the neutral wire?",
+            "any": [
+              [
+                "neutral|it",
+                "0 v|0v|zero|0 volts|earth potential|ground potential|close to 0|near 0|about 0"
+              ]
+            ],
+            "reject": [
+              [
+                "neutral is at 230|neutral wire is at 230"
+              ]
+            ]
+          },
+          {
+            "text": "Current flows because of the potential difference between live and neutral, not because the neutral wire has a high potential",
+            "hint": "What actually makes the current flow?",
+            "any": [
+              [
+                "potential difference|pd|p.d|voltage",
+                "between",
+                "live"
+              ],
+              [
+                "current",
+                "because|due to|caused by|driven by",
+                "potential difference|pd|p.d|voltage"
+              ],
+              [
+                "current",
+                "flow*",
+                "high",
+                "low"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The neutral wire is at, or close to, 0 V (earth potential). Current flows because of the potential difference between the live wire and the neutral wire, not because the neutral wire is at a high potential.",
+        "tests": [
+          {
+            "answer": "The neutral wire is at, or close to, 0 V (earth potential). Current flows because of the potential difference between the live wire and the neutral wire, not because the neutral wire is at a high potential.",
+            "expect": 2
+          },
+          {
+            "answer": "The neutral is at 0 V. The current flows because of the potential difference between the live and neutral wires.",
+            "expect": 2
+          },
+          {
+            "answer": "The neutral wire is at 0 V.",
+            "expect": 1
+          },
+          {
+            "answer": "The neutral wire is safe.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-mains-electricity-q21",
@@ -590,7 +1125,196 @@
         "Level 2 (3 to 4 marks): most features correct for at least two wires, or all wires with some errors or omissions.",
         "Level 1 (1 to 2 marks): some correct colours or functions."
       ],
-      "explanation": "The full answer is effectively a table: colour, potential, job, current. Learning it as a table helps you remember it."
+      "explanation": "The full answer is effectively a table: colour, potential, job, current. Learning it as a table helps you remember it.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Live wire: brown",
+            "hint": "Give the colour of the live wire.",
+            "any": [
+              [
+                "live",
+                "brown"
+              ]
+            ],
+            "reject": [
+              [
+                "live is blue|live wire is blue|live is green|live wire is green|live is yellow|live wire is green and yellow"
+              ]
+            ]
+          },
+          {
+            "text": "Neutral wire: blue",
+            "hint": "Give the colour of the neutral wire.",
+            "any": [
+              [
+                "neutral",
+                "blue"
+              ]
+            ],
+            "reject": [
+              [
+                "neutral is brown|neutral wire is brown|neutral is green|neutral wire is green|neutral is yellow|neutral wire is green and yellow"
+              ]
+            ]
+          },
+          {
+            "text": "Earth wire: green and yellow stripes",
+            "hint": "Give the colour of the earth wire.",
+            "any": [
+              [
+                "earth",
+                "green|yellow"
+              ]
+            ],
+            "reject": [
+              [
+                "earth is brown|earth wire is brown|earth is blue|earth wire is blue"
+              ]
+            ]
+          },
+          {
+            "text": "Live: potential alternates, about 230 V; carries the alternating pd from the supply",
+            "hint": "Give the potential of the live wire.",
+            "any": [
+              [
+                "live",
+                "230|alternat*"
+              ],
+              [
+                "230"
+              ],
+              [
+                "alternating",
+                "potential difference|pd|p.d|voltage"
+              ]
+            ]
+          },
+          {
+            "text": "Neutral: at or close to 0 V (earth potential)",
+            "hint": "Give the potential of the neutral wire.",
+            "any": [
+              [
+                "neutral",
+                "0 v|0v|zero|0 volts|earth potential|ground potential|close to 0|near 0|about 0"
+              ]
+            ]
+          },
+          {
+            "text": "Earth: at 0 V; safety wire connected to the metal casing to stop it becoming live",
+            "hint": "Give the function of the earth wire.",
+            "any": [
+              [
+                "earth",
+                "safety|case|casing|stop*|prevent*"
+              ],
+              [
+                "safety",
+                "wire"
+              ],
+              [
+                "stop*|prevent*",
+                "case|casing",
+                "live"
+              ]
+            ]
+          },
+          {
+            "text": "Live and neutral carry current whenever the appliance is on (neutral completes the circuit)",
+            "hint": "When do the live and neutral wires carry current?",
+            "any": [
+              [
+                "neutral",
+                "complet*|return*|back"
+              ],
+              [
+                "live|neutral",
+                "current",
+                "whenever|always|when|normal*|on"
+              ],
+              [
+                "complet*",
+                "circuit"
+              ],
+              [
+                "current",
+                "whenever|always|when the appliance is on|normal*"
+              ]
+            ]
+          },
+          {
+            "text": "Earth carries current only if there is a fault",
+            "hint": "When does the earth wire carry a current?",
+            "any": [
+              [
+                "earth",
+                "fault"
+              ],
+              [
+                "only",
+                "fault"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              3,
+              8
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The live wire is brown. Its potential alternates at about 230 V relative to earth, and it carries the alternating potential difference from the supply, so it carries a current whenever the appliance is on. The neutral wire is blue and is at or close to 0 V; it completes the circuit, so it also carries a current whenever the appliance is on. The earth wire is green and yellow and is at 0 V. It is a safety wire connected to the metal casing to stop it becoming live, and it only carries a current if there is a fault, such as the live wire touching the casing.",
+        "tests": [
+          {
+            "answer": "The live wire is brown. Its potential alternates at about 230 V relative to earth, and it carries the alternating potential difference from the supply, so it carries a current whenever the appliance is on. The neutral wire is blue and is at or close to 0 V; it completes the circuit, so it also carries a current whenever the appliance is on. The earth wire is green and yellow and is at 0 V. It is a safety wire connected to the metal casing to stop it becoming live, and it only carries a current if there is a fault, such as the live wire touching the casing.",
+            "expect": 6
+          },
+          {
+            "answer": "Live is brown and at 230 V. Neutral is blue and at 0 V, and it completes the circuit, so both carry current when the appliance is on. Earth is green and yellow, at 0 V, and is a safety wire that only carries current if there is a fault.",
+            "expect": 6
+          },
+          {
+            "answer": "Live is brown, neutral is blue and earth is green and yellow.",
+            "expect": 3
+          },
+          {
+            "answer": "Live is brown.",
+            "expect": 1
+          },
+          {
+            "answer": "There are three wires that carry electricity.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-mains-electricity-q22",
@@ -604,7 +1328,133 @@
         "Level 2 (3 to 4 marks): clear explanation of both parts using the idea of potential difference between live (230 V) and earth (0 V) driving a current.",
         "Level 1 (1 to 2 marks): simple statements, such as 'you can still get a shock' or 'it can cause a fire', with little explanation."
       ],
-      "explanation": "Both parts rest on one idea: the live wire is at about 230 V relative to earth, so any path to earth gives a large current."
+      "explanation": "Both parts rest on one idea: the live wire is at about 230 V relative to earth, so any path to earth gives a large current.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The live wire is at about 230 V",
+            "hint": "Give the potential of the live wire.",
+            "any": [
+              [
+                "live",
+                "230"
+              ]
+            ]
+          },
+          {
+            "text": "An open switch breaks the circuit but the live wire between the supply and the switch is still at 230 V",
+            "hint": "What does an open switch NOT do to the live wire?",
+            "any": [
+              [
+                "still",
+                "230|live|connected|supply|potential"
+              ]
+            ]
+          },
+          {
+            "text": "The human body is at earth potential (0 V)",
+            "hint": "What is the potential of a person?",
+            "any": [
+              [
+                "body|person|you|human",
+                "0 v|0v|zero|0 volts|earth potential|ground potential|close to 0|near 0|about 0|earthed"
+              ]
+            ]
+          },
+          {
+            "text": "Touching the live wire produces a large potential difference across the body",
+            "hint": "What is there across the person?",
+            "any": [
+              [
+                "potential difference|pd|p.d|voltage",
+                "body|person|across|between|large|230"
+              ]
+            ]
+          },
+          {
+            "text": "Current flows through the body to earth: electric shock, which can be fatal",
+            "hint": "What happens as a result?",
+            "any": [
+              [
+                "current",
+                "through|flow*",
+                "body|person|you|earth|ground"
+              ]
+            ]
+          },
+          {
+            "text": "Any connection between live and earth has a large pd and low resistance",
+            "hint": "What is the resistance of a live-to-earth connection like?",
+            "any": [
+              [
+                "low resistance|small resistance|little resistance|low resistant"
+              ]
+            ]
+          },
+          {
+            "text": "A very large current flows",
+            "hint": "What size of current flows?",
+            "any": [
+              [
+                "large|huge|big|high|massive",
+                "current"
+              ]
+            ]
+          },
+          {
+            "text": "This can cause overheating, melting insulation and fire, or a fatal shock",
+            "hint": "What could the large current cause?",
+            "any": [
+              [
+                "fire|overheat*|melt*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              5,
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The live wire is at about 230 V. An open switch breaks the circuit, but the part of the live wire between the supply and the switch is still at 230 V. The human body is at earth potential, 0 V, so touching the live wire produces a large potential difference across the body. This means a current flows through the body to earth, giving an electric shock which can be fatal. Any connection between the live wire and earth has a large potential difference and a low resistance, so a very large current flows. This can cause overheating, melting insulation and fire.",
+        "tests": [
+          {
+            "answer": "The live wire is at about 230 V. An open switch breaks the circuit, but the part of the live wire between the supply and the switch is still at 230 V. The human body is at earth potential, 0 V, so touching the live wire produces a large potential difference across the body. This means a current flows through the body to earth, giving an electric shock which can be fatal. Any connection between the live wire and earth has a large potential difference and a low resistance, so a very large current flows. This can cause overheating, melting insulation and fire.",
+            "expect": 4
+          },
+          {
+            "answer": "The live wire is still at 230 V even when the switch is open. You are at 0 V so a current flows through your body to earth. A connection between live and earth has a low resistance so a huge current flows, which can cause a fire.",
+            "expect": 4
+          },
+          {
+            "answer": "You can still get a shock and it can cause a fire.",
+            "expect": 1
+          },
+          {
+            "answer": "It is dangerous because of electricity.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-mains-electricity-q23",
@@ -683,7 +1533,83 @@
         "230 V",
         "0 V",
         "230 V"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "(a) about 230 V",
+            "hint": "Give the pd between live and neutral.",
+            "any": [
+              [
+                "a 230|a about 230|a approximately 230|a around 230"
+              ],
+              {
+                "terms": [
+                  "230",
+                  "0|zero"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "(b) about 0 V",
+            "hint": "Give the pd between neutral and earth.",
+            "any": [
+              [
+                "b 0|b zero|b about 0|b approximately 0|b around 0|b 0v"
+              ],
+              {
+                "terms": [
+                  "230",
+                  "0|zero",
+                  "230"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "(c) about 230 V",
+            "hint": "Give the pd between live and earth.",
+            "any": [
+              [
+                "c 230|c about 230|c approximately 230|c around 230"
+              ],
+              {
+                "terms": [
+                  "0|zero",
+                  "230"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "(a) about 230 V (b) about 0 V (c) about 230 V",
+        "tests": [
+          {
+            "answer": "(a) about 230 V (b) about 0 V (c) about 230 V",
+            "expect": 3
+          },
+          {
+            "answer": "230 V, 0 V, 230 V",
+            "expect": 3
+          },
+          {
+            "answer": "(a) 230 V (b) 230 V (c) 0 V",
+            "expect": 1
+          },
+          {
+            "answer": "(a) 0 V (b) 230 V (c) 230 V",
+            "expect": 1
+          },
+          {
+            "answer": "(a) 12 V (b) 6 V (c) 3 V",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-mains-electricity-q27",

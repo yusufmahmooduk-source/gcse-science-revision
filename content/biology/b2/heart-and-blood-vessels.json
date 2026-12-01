@@ -584,7 +584,47 @@
       "markScheme": [
         "1 mark: to prevent blood flowing backwards (backflow)"
       ],
-      "explanation": "Valves ensure blood flows in one direction through the heart."
+      "explanation": "Valves ensure blood flows in one direction through the heart.",
+      "rubric": {
+        "points": [
+          {
+            "text": "To prevent blood flowing backwards (backflow)",
+            "hint": "Say which direction of blood flow the valves stop.",
+            "any": [
+              [
+                "prevent*|stop*|avoid*|block*",
+                "backflow|back flow|backward*|flow back|flows back|flowes back|flowe back|flowed back|flowd back|flowing back|flowy back|flowies back|going back|go back|wrong way|wrong direction"
+              ],
+              [
+                "one direction|one way|same direction|right direction|correct direction"
+              ],
+              [
+                "not|doesnt|dont|cannot|cant",
+                "flow back*|flows back*|flowes back*|flowe back*|flowed back*|flowd back*|flowing back*|flowy back*|flowies back*|backward*|wrong way|go back"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "To prevent blood flowing backwards (backflow).",
+        "tests": [
+          {
+            "answer": "To prevent blood flowing backwards (backflow).",
+            "expect": 1
+          },
+          {
+            "answer": "They make sure blood flows in one direction.",
+            "expect": 1
+          },
+          {
+            "answer": "To pump blood around the body.",
+            "expect": 0
+          },
+          {
+            "answer": "To let the blood flow backwards.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-heart-and-blood-vessels-q18",
@@ -604,7 +644,94 @@
         "1 mark: P is the vena cava",
         "1 mark: Q is the pulmonary artery"
       ],
-      "explanation": "Deoxygenated blood from the body enters via the vena cava and leaves for the lungs via the pulmonary artery."
+      "explanation": "Deoxygenated blood from the body enters via the vena cava and leaves for the lungs via the pulmonary artery.",
+      "rubric": {
+        "points": [
+          {
+            "text": "P is the vena cava",
+            "hint": "Name the vessel that brings blood from the body into the right atrium.",
+            "any": [
+              {
+                "terms": [
+                  "p",
+                  "vena cava|venae cavae|vena cavae"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "vena cava|venae cavae",
+                  "pulmonary artery"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "p",
+                  "pulmonary*|aorta|artery|vein",
+                  "q"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Q is the pulmonary artery",
+            "hint": "Name the vessel that takes blood from the right ventricle to the lungs.",
+            "any": [
+              {
+                "terms": [
+                  "q",
+                  "pulmonary artery|pulmonary arteries"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "vena cava|venae cavae",
+                  "pulmonary artery"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "q",
+                  "aorta|vena cava|pulmonary vein|vein",
+                  "p"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "P is the vena cava and Q is the pulmonary artery.",
+        "tests": [
+          {
+            "answer": "P is the vena cava and Q is the pulmonary artery.",
+            "expect": 2
+          },
+          {
+            "answer": "Q is the pulmonary artery. P is the vena cava.",
+            "expect": 2
+          },
+          {
+            "answer": "P is the vena cava and Q is the aorta.",
+            "expect": 1
+          },
+          {
+            "answer": "P is the pulmonary artery and Q is the vena cava.",
+            "expect": 0
+          },
+          {
+            "answer": "P is an artery and Q is a vein.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-heart-and-blood-vessels-q19",
@@ -623,7 +750,55 @@
         "1 mark: the natural pacemaker (in the right atrium) controls resting heart rate, so a fault causes an irregular / too slow heart rate",
         "1 mark: an artificial pacemaker is an electrical device that sends impulses to correct the heart rate"
       ],
-      "explanation": "If the heart rate is irregular, organs may not receive enough oxygenated blood; the artificial device restores a regular rhythm."
+      "explanation": "If the heart rate is irregular, organs may not receive enough oxygenated blood; the artificial device restores a regular rhythm.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The natural pacemaker controls resting heart rate, so a fault causes an irregular / too slow heart rate",
+            "hint": "Say what goes wrong with the heartbeat when the natural pacemaker is faulty.",
+            "any": [
+              [
+                "irregular*|slow*|abnormal*|uneven|erratic|wrong rate|too fast|unsteady",
+                "heart|beat*|rate|rhythm|heartbeat*"
+              ],
+              [
+                "not",
+                "regular*|properly|correctly|steady|normal*",
+                "beat*|rate|rhythm|heart"
+              ]
+            ]
+          },
+          {
+            "text": "An artificial pacemaker is an electrical device that sends impulses to correct the heart rate",
+            "hint": "Say what the artificial device sends to the heart and what that does.",
+            "any": [
+              [
+                "electric*|impulse*|signal*|current",
+                "heart|rate|regular*|beat*|correct*|control*|muscle|contract*|rhythm"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The natural pacemaker in the right atrium controls the resting heart rate, so a faulty one causes an irregular or too slow heartbeat. An artificial pacemaker is an electrical device that sends electrical impulses to the heart to correct the heart rate.",
+        "tests": [
+          {
+            "answer": "The natural pacemaker in the right atrium controls the resting heart rate, so a faulty one causes an irregular or too slow heartbeat. An artificial pacemaker is an electrical device that sends electrical impulses to the heart to correct the heart rate.",
+            "expect": 2
+          },
+          {
+            "answer": "The heart beats irregularly.",
+            "expect": 1
+          },
+          {
+            "answer": "To help the heart work.",
+            "expect": 0
+          },
+          {
+            "answer": "It pumps the blood instead of the heart.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-heart-and-blood-vessels-q20",
@@ -643,7 +818,65 @@
         "1 mark: thick muscular wall withstands high pressure",
         "1 mark: elastic fibres allow the wall to stretch and recoil, smoothing blood flow / maintaining pressure"
       ],
-      "explanation": "Each structural feature must be linked to the high-pressure blood the artery carries."
+      "explanation": "Each structural feature must be linked to the high-pressure blood the artery carries.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Arteries carry blood away from the heart at high pressure",
+            "hint": "Say where arteries carry blood and what the blood is like.",
+            "any": [
+              [
+                "high pressure|high-pressure|higher pressure|under pressure|great pressure|pressure is high"
+              ]
+            ]
+          },
+          {
+            "text": "Thick muscular wall withstands high pressure",
+            "hint": "Link the thickness of the wall to what it must cope with.",
+            "any": [
+              [
+                "thick*",
+                "wall*|muscle*|muscular|layer*",
+                "pressure|withstand*|burst*|cope|strong|strength"
+              ]
+            ],
+            "reject": [
+              [
+                "veins have thicker wall*|veins have thick wall*|veins have more muscle|arteries have thin wall*|arteries have thinner wall*|veins have a thicker wall"
+              ]
+            ]
+          },
+          {
+            "text": "Elastic fibres allow the wall to stretch and recoil, smoothing blood flow / maintaining pressure",
+            "hint": "Name the fibres in the wall and what they let the wall do.",
+            "any": [
+              [
+                "elastic*",
+                "stretch*|recoil*|expand*|spring back|springs back|springes back|springe back|springed back|springd back|springing back|springy back|springies back|smooth*|maintain*|pressure|surge*|bounce back"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Arteries carry blood away from the heart at high pressure. They have a thick muscular wall to withstand the high pressure. The wall contains elastic fibres, which let it stretch and recoil, smoothing the blood flow and maintaining the pressure.",
+        "tests": [
+          {
+            "answer": "Arteries carry blood away from the heart at high pressure. They have a thick muscular wall to withstand the high pressure. The wall contains elastic fibres, which let it stretch and recoil, smoothing the blood flow and maintaining the pressure.",
+            "expect": 3
+          },
+          {
+            "answer": "Arteries have thick walls to withstand the high pressure.",
+            "expect": 2
+          },
+          {
+            "answer": "Arteries have thick walls.",
+            "expect": 0
+          },
+          {
+            "answer": "Arteries have thin walls so substances can diffuse out.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-heart-and-blood-vessels-q21",
@@ -668,7 +901,63 @@
         "1 mark: walls one cell thick give a short diffusion distance",
         "1 mark: rich network of capillaries maintains a steep concentration gradient"
       ],
-      "explanation": "These three features all increase the rate of diffusion of oxygen into, and carbon dioxide out of, the blood."
+      "explanation": "These three features all increase the rate of diffusion of oxygen into, and carbon dioxide out of, the blood.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Millions of alveoli give a large surface area",
+            "hint": "Think about the total area available for exchange.",
+            "any": [
+              [
+                "large|big|increase*|huge|high|maximi*|lots|many|millions|vast",
+                "surface area|surface"
+              ]
+            ]
+          },
+          {
+            "text": "Walls one cell thick give a short diffusion distance",
+            "hint": "Think about how far gases have to travel.",
+            "any": [
+              [
+                "thin|one cell|single cell|single layer|one layer",
+                "wall*|thick|distance|diffusion|membrane|layer|lining"
+              ],
+              [
+                "short*",
+                "diffusion distance|distance|pathway|path"
+              ]
+            ]
+          },
+          {
+            "text": "Rich network of capillaries maintains a steep concentration gradient",
+            "hint": "Think about the blood supply and what it maintains.",
+            "any": [
+              [
+                "capillar*|blood supply|blood flow",
+                "network|rich|lots|many|good|supply|maintain*|gradient|steep|constant*|surround*|close"
+              ],
+              [
+                "concentration gradient|steep gradient"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "There are millions of alveoli, which give a large surface area. Their walls are one cell thick, so the diffusion distance is short. They are surrounded by a rich network of capillaries, which maintains a steep concentration gradient.",
+        "tests": [
+          {
+            "answer": "There are millions of alveoli, which give a large surface area. Their walls are one cell thick, so the diffusion distance is short. They are surrounded by a rich network of capillaries, which maintains a steep concentration gradient.",
+            "expect": 3
+          },
+          {
+            "answer": "Large surface area and thin walls.",
+            "expect": 2
+          },
+          {
+            "answer": "They are small and round.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-heart-and-blood-vessels-q22",
@@ -692,7 +981,81 @@
         "1 mark: veins have a larger lumen, reducing resistance to low-pressure blood flow",
         "1 mark: veins have valves to prevent backflow, arteries do not (except at the heart)"
       ],
-      "explanation": "A comparison needs both vessels in each point. Linking every difference to pressure gains the explanation marks."
+      "explanation": "A comparison needs both vessels in each point. Linking every difference to pressure gains the explanation marks.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Arteries have thicker, more muscular and elastic walls than veins, because blood in arteries is at high pressure",
+            "hint": "Compare the walls of the two vessels and link this to blood pressure.",
+            "any": [
+              [
+                "arter*",
+                "thick*|more muscle|more muscular|more elastic",
+                "pressure|vein*"
+              ]
+            ],
+            "reject": [
+              [
+                "veins have thicker wall*|veins have thick wall*|veins have more muscle|arteries have thin wall*|arteries have thinner wall*|veins have a thicker wall"
+              ]
+            ]
+          },
+          {
+            "text": "Veins have a larger lumen, reducing resistance to low-pressure blood flow",
+            "hint": "Compare the space inside the two vessels.",
+            "any": [
+              [
+                "vein*",
+                "large*|big*|wide*|wider",
+                "lumen|space|hole|centre|center"
+              ]
+            ],
+            "reject": [
+              [
+                "arteries have a larger lumen|arteries have a wider lumen|arteries have a bigger lumen|veins have a smaller lumen|veins have a narrow lumen|veins have a narrower lumen"
+              ]
+            ]
+          },
+          {
+            "text": "Veins have valves to prevent backflow, arteries do not (except at the heart)",
+            "hint": "Compare a structure found inside one type of vessel only.",
+            "any": [
+              [
+                "vein*",
+                "valve*"
+              ]
+            ],
+            "reject": [
+              [
+                "arteries have valves|arteries contain valves|veins do not have valves|veins dont have valves|veins have no valves"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Arteries have thicker, more muscular and elastic walls than veins because the blood in arteries is at high pressure. Veins have a larger lumen than arteries, which reduces resistance to the low-pressure blood flow. Veins have valves to prevent backflow, but arteries do not.",
+        "tests": [
+          {
+            "answer": "Arteries have thicker, more muscular and elastic walls than veins because the blood in arteries is at high pressure. Veins have a larger lumen than arteries, which reduces resistance to the low-pressure blood flow. Veins have valves to prevent backflow, but arteries do not.",
+            "expect": 3
+          },
+          {
+            "answer": "Arteries have thick walls and veins have thin walls.",
+            "expect": 1
+          },
+          {
+            "answer": "Veins have valves and a large lumen.",
+            "expect": 2
+          },
+          {
+            "answer": "Veins have thicker walls than arteries.",
+            "expect": 0
+          },
+          {
+            "answer": "They are both blood vessels.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-heart-and-blood-vessels-q23",
@@ -710,7 +1073,62 @@
         "1 mark: red blood cells are pressed close to the capillary wall, so the diffusion distance is short",
         "1 mark: blood flows slowly, giving more time for diffusion"
       ],
-      "explanation": "A narrow lumen reduces the distance oxygen must travel from haemoglobin to tissue cells and slows flow, both increasing exchange."
+      "explanation": "A narrow lumen reduces the distance oxygen must travel from haemoglobin to tissue cells and slows flow, both increasing exchange.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Red blood cells are pressed close to the capillary wall, so the diffusion distance is short",
+            "hint": "Think about how far oxygen has to travel from the red blood cell.",
+            "any": [
+              [
+                "short*|small*|reduc*|less|decreas*|minimi*",
+                "distance|path*"
+              ],
+              [
+                "close*|near*|against|touch*|press*|squash*",
+                "wall*|body cell*|tissue*|cells"
+              ]
+            ]
+          },
+          {
+            "text": "Blood flows slowly, giving more time for diffusion",
+            "hint": "Think about the speed of the blood.",
+            "any": [
+              [
+                "slow*",
+                "blood|flow*|move*|pass*|cell*"
+              ],
+              [
+                "more time|longer time|time for|time to"
+              ]
+            ],
+            "reject": [
+              [
+                "faster|quicker|speed up|speeds up|speedes up|speede up|speeded up|speedd up|speeding up|speedy up|speedies up"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The red blood cells are pressed close to the capillary wall, so the diffusion distance for oxygen is short. The blood also flows slowly, which gives more time for oxygen to diffuse into the body cells.",
+        "tests": [
+          {
+            "answer": "The red blood cells are pressed close to the capillary wall, so the diffusion distance for oxygen is short. The blood also flows slowly, which gives more time for oxygen to diffuse into the body cells.",
+            "expect": 2
+          },
+          {
+            "answer": "The diffusion distance is short.",
+            "expect": 1
+          },
+          {
+            "answer": "It means more oxygen can be carried.",
+            "expect": 0
+          },
+          {
+            "answer": "The red blood cells move faster.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-heart-and-blood-vessels-q24",
@@ -726,7 +1144,44 @@
       "markScheme": [
         "1 mark: trachea"
       ],
-      "explanation": "The trachea divides into the bronchi, which lead into each lung."
+      "explanation": "The trachea divides into the bronchi, which lead into each lung.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Trachea",
+            "hint": "Name the tube supported by rings of cartilage.",
+            "any": [
+              [
+                "trachea|windpipe|wind pipe"
+              ]
+            ],
+            "reject": [
+              [
+                "oesophagus|esophagus|gullet"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The trachea",
+        "tests": [
+          {
+            "answer": "The trachea",
+            "expect": 1
+          },
+          {
+            "answer": "windpipe",
+            "expect": 1
+          },
+          {
+            "answer": "Oesophagus",
+            "expect": 0
+          },
+          {
+            "answer": "Bronchus",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-heart-and-blood-vessels-q25",
@@ -760,7 +1215,135 @@
         "Level 1 (1 to 2 marks): some chambers or vessels named in a partly correct order.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A clear numbered sequence is the easiest way to show the full order. Do not swap the pulmonary artery and vein."
+      "explanation": "A clear numbered sequence is the easiest way to show the full order. Do not swap the pulmonary artery and vein.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Deoxygenated blood enters the right atrium from the vena cava",
+            "hint": "Name the first chamber the blood enters.",
+            "any": [
+              [
+                "right atri*"
+              ]
+            ]
+          },
+          {
+            "text": "Passes through a valve into the right ventricle",
+            "hint": "Name the next chamber.",
+            "any": [
+              [
+                "right ventricle*"
+              ]
+            ]
+          },
+          {
+            "text": "Right ventricle pumps it into the pulmonary artery to the lungs",
+            "hint": "Name the vessel that takes blood to the lungs.",
+            "any": [
+              [
+                "pulmonary arter*"
+              ]
+            ],
+            "reject": [
+              [
+                "pulmonary vein to the lung*|pulmonary vein takes it to the lung*|pulmonary vein carries it to the lung*|pulmonary veins to the lung*|pulmonary vein into the lung*|pulmonary artery from the lung*|pulmonary artery back to the heart|pulmonary artery to the left|pulmonary arteries to the left|pulmonary artery into the left|lungs in the pulmonary artery|lungs through the pulmonary artery|lungs via the pulmonary artery|lungs by the pulmonary artery"
+              ]
+            ]
+          },
+          {
+            "text": "In the lungs it picks up oxygen and loses carbon dioxide",
+            "hint": "Say what happens to the blood in the lungs.",
+            "any": [
+              [
+                "lung*",
+                "oxygen*"
+              ]
+            ]
+          },
+          {
+            "text": "Returns as oxygenated blood in the pulmonary vein",
+            "hint": "Name the vessel that brings blood back from the lungs.",
+            "any": [
+              [
+                "pulmonary vein*"
+              ]
+            ],
+            "reject": [
+              [
+                "pulmonary vein to the lung*|pulmonary vein takes it to the lung*|pulmonary vein carries it to the lung*|pulmonary veins to the lung*|pulmonary vein into the lung*|pulmonary artery from the lung*|pulmonary artery back to the heart|pulmonary artery to the left|pulmonary arteries to the left|pulmonary artery into the left|lungs in the pulmonary artery|lungs through the pulmonary artery|lungs via the pulmonary artery|lungs by the pulmonary artery"
+              ]
+            ]
+          },
+          {
+            "text": "Enters the left atrium",
+            "hint": "Name the chamber blood enters from the lungs.",
+            "any": [
+              [
+                "left atri*"
+              ]
+            ]
+          },
+          {
+            "text": "Passes through a valve into the left ventricle",
+            "hint": "Name the chamber that pumps blood to the body.",
+            "any": [
+              [
+                "left ventricle*"
+              ]
+            ]
+          },
+          {
+            "text": "Left ventricle pumps it into the aorta to the body",
+            "hint": "Name the vessel that takes blood to the body.",
+            "any": [
+              [
+                "aorta"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Deoxygenated blood from the vena cava enters the right atrium. It passes through a valve into the right ventricle, which pumps it into the pulmonary artery. The pulmonary artery takes it to the lungs, where the blood picks up oxygen and loses carbon dioxide, so it becomes oxygenated. Oxygenated blood returns to the heart in the pulmonary vein and enters the left atrium. It passes through a valve into the left ventricle, which pumps it into the aorta to the body.",
+        "tests": [
+          {
+            "answer": "Deoxygenated blood from the vena cava enters the right atrium. It passes through a valve into the right ventricle, which pumps it into the pulmonary artery. The pulmonary artery takes it to the lungs, where the blood picks up oxygen and loses carbon dioxide, so it becomes oxygenated. Oxygenated blood returns to the heart in the pulmonary vein and enters the left atrium. It passes through a valve into the left ventricle, which pumps it into the aorta to the body.",
+            "expect": 4
+          },
+          {
+            "answer": "Blood goes from the right atrium to the right ventricle and then to the lungs.",
+            "expect": 2
+          },
+          {
+            "answer": "Blood enters the right atrium, then the right ventricle. It goes in the pulmonary vein to the lungs to get oxygen, then back in the pulmonary artery to the left atrium, then the left ventricle and out through the aorta.",
+            "expect": 3
+          },
+          {
+            "answer": "Blood is pumped around the body.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-heart-and-blood-vessels-q27",
@@ -776,7 +1359,174 @@
         "Level 1 (1 to 2 marks): simple statements about the heart, lungs or vessels with little linking.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The best answers follow an oxygen molecule from the alveolus to the muscle cell and justify each structure on the way."
+      "explanation": "The best answers follow an oxygen molecule from the alveolus to the muscle cell and justify each structure on the way.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Double circulation: right ventricle pumps blood to the lungs, left ventricle to the body",
+            "hint": "Say which side of the heart sends blood where.",
+            "any": [
+              [
+                "double circulation|two circuits|twice through the heart"
+              ],
+              [
+                "right ventricle*|right side",
+                "lung*"
+              ]
+            ]
+          },
+          {
+            "text": "Left ventricle has a thicker muscular wall to generate high pressure",
+            "hint": "Link the wall of one chamber to the pressure it produces.",
+            "any": [
+              [
+                "left",
+                "thick*|muscular|more muscle"
+              ]
+            ]
+          },
+          {
+            "text": "Valves prevent backflow",
+            "hint": "Say how the heart keeps blood moving one way.",
+            "any": [
+              [
+                "valve*",
+                "backflow|back flow|backward*|flow back|flows back|flowes back|flowe back|flowed back|flowd back|flowing back|flowy back|flowies back|going back|go back|wrong way|wrong direction|one direction"
+              ]
+            ]
+          },
+          {
+            "text": "Alveoli have a large surface area, thin walls and a rich capillary supply",
+            "hint": "Describe how the alveoli are adapted.",
+            "any": [
+              [
+                "alveol*|lung*",
+                "surface area|thin|one cell|capillar*"
+              ]
+            ]
+          },
+          {
+            "text": "Oxygen diffuses into the blood in the lungs",
+            "hint": "Say how oxygen gets into the blood.",
+            "any": [
+              [
+                "oxygen",
+                "diffus*",
+                "blood|capillar*|haemoglobin|hemoglobin|red"
+              ]
+            ]
+          },
+          {
+            "text": "Concentration gradient maintained by ventilation and blood flow",
+            "hint": "Say what keeps oxygen moving in the right direction.",
+            "any": [
+              [
+                "concentration gradient|steep gradient"
+              ],
+              [
+                "ventilat*|breath*",
+                "gradient|maintain*|fresh"
+              ]
+            ]
+          },
+          {
+            "text": "Aorta and arteries carry blood at high pressure, with thick muscular elastic walls",
+            "hint": "Describe how the arteries are adapted.",
+            "any": [
+              [
+                "arter*|aorta",
+                "thick*|elastic*|muscular|high pressure"
+              ]
+            ],
+            "reject": [
+              [
+                "veins have thicker wall*|veins have thick wall*|veins have more muscle|arteries have thin wall*|arteries have thinner wall*|veins have a thicker wall"
+              ]
+            ]
+          },
+          {
+            "text": "Capillaries have walls one cell thick so oxygen diffuses into muscle cells",
+            "hint": "Describe how oxygen gets from the blood to the muscle cells.",
+            "any": [
+              [
+                "capillar*",
+                "one cell|thin*|short diffusion|diffus*|permeable",
+                "muscle*|tissue*|body|respir*"
+              ]
+            ]
+          },
+          {
+            "text": "Deoxygenated blood returns in veins (valves, large lumen) to the vena cava",
+            "hint": "Describe how blood returns to the heart.",
+            "any": [
+              [
+                "vein*",
+                "valve*|lumen|low pressure|return*|back to the heart|vena cava"
+              ]
+            ]
+          },
+          {
+            "text": "Pacemaker in the right atrium sets the heart rate",
+            "hint": "Say what controls the heart rate.",
+            "any": [
+              [
+                "pacemaker"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The heart is a double pump: the right ventricle pumps blood to the lungs and the left ventricle pumps it to the body. The left ventricle has a thicker muscular wall so it can generate high pressure. Valves prevent backflow, and the pacemaker in the right atrium sets the heart rate. In the lungs, air passes down the trachea and bronchi to the alveoli. The alveoli have a large surface area, thin walls and a rich capillary supply, so oxygen diffuses quickly into the blood. Ventilation and blood flow maintain a steep concentration gradient. Oxygenated blood returns to the heart in the pulmonary vein and is pumped into the aorta. Arteries have thick muscular and elastic walls because the blood is at high pressure. In the muscles, capillaries have walls one cell thick, so oxygen diffuses a short distance into the muscle cells for respiration. Deoxygenated blood returns in veins, which have valves and a large lumen, to the vena cava.",
+        "tests": [
+          {
+            "answer": "The heart is a double pump: the right ventricle pumps blood to the lungs and the left ventricle pumps it to the body. The left ventricle has a thicker muscular wall so it can generate high pressure. Valves prevent backflow, and the pacemaker in the right atrium sets the heart rate. In the lungs, air passes down the trachea and bronchi to the alveoli. The alveoli have a large surface area, thin walls and a rich capillary supply, so oxygen diffuses quickly into the blood. Ventilation and blood flow maintain a steep concentration gradient. Oxygenated blood returns to the heart in the pulmonary vein and is pumped into the aorta. Arteries have thick muscular and elastic walls because the blood is at high pressure. In the muscles, capillaries have walls one cell thick, so oxygen diffuses a short distance into the muscle cells for respiration. Deoxygenated blood returns in veins, which have valves and a large lumen, to the vena cava.",
+            "expect": 6
+          },
+          {
+            "answer": "The right ventricle pumps blood to the lungs. Alveoli have a large surface area so oxygen diffuses into the blood. Arteries have thick walls.",
+            "expect": 4
+          },
+          {
+            "answer": "The heart pumps blood and the lungs take in air.",
+            "expect": 0
+          },
+          {
+            "answer": "The heart beats and we breathe.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-heart-and-blood-vessels-q28",

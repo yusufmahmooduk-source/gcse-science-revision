@@ -490,7 +490,70 @@
         "1 mark: reactants carbon dioxide + water",
         "1 mark: products glucose + oxygen"
       ],
-      "explanation": "The reactants (carbon dioxide and water) go on the left and the products (glucose and oxygen) on the right. Light can be written above the arrow because it supplies the energy, but it is not a reactant."
+      "explanation": "The reactants (carbon dioxide and water) go on the left and the products (glucose and oxygen) on the right. Light can be written above the arrow because it supplies the energy, but it is not a reactant.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Reactants: carbon dioxide + water",
+            "hint": "Name both substances that react in photosynthesis.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "water|h2o|h₂o"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "glucose|oxygen",
+                  "→|-|gives|give|produce*|make*|form*|to",
+                  "carbon dioxide|co2|co₂|water"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Products: glucose + oxygen",
+            "hint": "Name both products of photosynthesis.",
+            "any": [
+              [
+                "glucose",
+                "oxygen"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "glucose|oxygen",
+                  "→|-|gives|give|produce*|make*|form*|to",
+                  "carbon dioxide|co2|co₂|water"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "carbon dioxide + water → glucose + oxygen",
+        "tests": [
+          {
+            "answer": "carbon dioxide + water → glucose + oxygen",
+            "expect": 2
+          },
+          {
+            "answer": "carbon dioxide + water → starch + light",
+            "expect": 1
+          },
+          {
+            "answer": "glucose + oxygen → carbon dioxide + water",
+            "expect": 0
+          },
+          {
+            "answer": "sunlight + chlorophyll → food",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-photosynthetic-reaction-q16",
@@ -505,7 +568,39 @@
       "markScheme": [
         "1 mark: chlorophyll"
       ],
-      "explanation": "Chlorophyll absorbs light energy. Do not confuse it with chloroplast, which is the organelle that contains chlorophyll."
+      "explanation": "Chlorophyll absorbs light energy. Do not confuse it with chloroplast, which is the organelle that contains chlorophyll.",
+      "rubric": {
+        "points": [
+          {
+            "text": "chlorophyll",
+            "hint": "Name the pigment, not the organelle.",
+            "any": [
+              [
+                "chlorophyll"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Chlorophyll",
+        "tests": [
+          {
+            "answer": "Chlorophyll",
+            "expect": 1
+          },
+          {
+            "answer": "chloroplast",
+            "expect": 0
+          },
+          {
+            "answer": "chlorophyll",
+            "expect": 1
+          },
+          {
+            "answer": "green pigment",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-photosynthetic-reaction-q17",
@@ -524,7 +619,48 @@
         "1 mark: CO₂ (carbon dioxide)",
         "1 mark: H₂O (water)"
       ],
-      "explanation": "The reactants are carbon dioxide, CO₂, and water, H₂O. Watch the subscripts: CO is carbon monoxide, not carbon dioxide."
+      "explanation": "The reactants are carbon dioxide, CO₂, and water, H₂O. Watch the subscripts: CO is carbon monoxide, not carbon dioxide.",
+      "rubric": {
+        "points": [
+          {
+            "text": "CO₂ (carbon dioxide)",
+            "hint": "Give the formula, not the name, of the gas.",
+            "any": [
+              [
+                "co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "H₂O (water)",
+            "hint": "Give the formula, not the name, of the liquid.",
+            "any": [
+              [
+                "h2o|h₂o"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "CO₂ and H₂O",
+        "tests": [
+          {
+            "answer": "CO₂ and H₂O",
+            "expect": 2
+          },
+          {
+            "answer": "CO and H2O",
+            "expect": 1
+          },
+          {
+            "answer": "carbon dioxide and water",
+            "expect": 0
+          },
+          {
+            "answer": "C6H12O6 and O2",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-photosynthetic-reaction-q18",
@@ -544,7 +680,61 @@
         "1 mark: energy is taken in / transferred from the environment (surroundings)",
         "1 mark: to the chloroplasts by light / energy is stored in glucose"
       ],
-      "explanation": "An endothermic reaction takes in energy. In photosynthesis that energy is transferred by light from the environment to the chloroplasts, and is stored in the glucose made."
+      "explanation": "An endothermic reaction takes in energy. In photosynthesis that energy is transferred by light from the environment to the chloroplasts, and is stored in the glucose made.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Energy is taken in / transferred from the environment (surroundings)",
+            "hint": "Which way is energy transferred in an endothermic reaction?",
+            "any": [
+              [
+                "energy|heat",
+                "taken in|take* in|taking in|absorb*|transferred from|from the environment|from the surroundings|from surroundings|in from|needs|requires|uses"
+              ]
+            ],
+            "reject": [
+              [
+                "release*|give* out|gives off|giving out",
+                "energy|heat"
+              ]
+            ]
+          },
+          {
+            "text": "To the chloroplasts by light / energy is stored in glucose",
+            "hint": "Say how the energy arrives, or where it ends up.",
+            "any": [
+              [
+                "light",
+                "chloroplast*|chlorophyll"
+              ],
+              [
+                "energy",
+                "store*|stored",
+                "glucose"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Photosynthesis is endothermic because energy is taken in from the environment. The energy is transferred to the chloroplasts by light and is stored in the glucose made.",
+        "tests": [
+          {
+            "answer": "Photosynthesis is endothermic because energy is taken in from the environment. The energy is transferred to the chloroplasts by light and is stored in the glucose made.",
+            "expect": 2
+          },
+          {
+            "answer": "It takes in energy.",
+            "expect": 1
+          },
+          {
+            "answer": "It releases energy.",
+            "expect": 0
+          },
+          {
+            "answer": "Because it needs light.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-photosynthetic-reaction-q19",
@@ -564,7 +754,56 @@
         "1 mark: carbon dioxide diffuses into the leaf through the stomata",
         "1 mark: water is absorbed by root hair cells (by osmosis) and carried to the leaf in the xylem"
       ],
-      "explanation": "Carbon dioxide comes from the air and diffuses in through stomata. Water comes from the soil, enters the root hair cells by osmosis and travels up the xylem."
+      "explanation": "Carbon dioxide comes from the air and diffuses in through stomata. Water comes from the soil, enters the root hair cells by osmosis and travels up the xylem.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Carbon dioxide diffuses into the leaf through the stomata",
+            "hint": "How does the gas get into the leaf?",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "stomat*|stoma|stomas"
+              ]
+            ]
+          },
+          {
+            "text": "Water is absorbed by root hair cells (by osmosis) and carried to the leaf in the xylem",
+            "hint": "How does water get from the soil to the leaf?",
+            "any": [
+              [
+                "water",
+                "root*|xylem"
+              ]
+            ],
+            "reject": [
+              [
+                "water",
+                "phloem"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Carbon dioxide diffuses from the air into the leaf through the stomata. Water is absorbed from the soil by root hair cells by osmosis and carried up to the leaf in the xylem.",
+        "tests": [
+          {
+            "answer": "Carbon dioxide diffuses from the air into the leaf through the stomata. Water is absorbed from the soil by root hair cells by osmosis and carried up to the leaf in the xylem.",
+            "expect": 2
+          },
+          {
+            "answer": "Carbon dioxide diffuses in through the stomata.",
+            "expect": 1
+          },
+          {
+            "answer": "It gets them from the soil.",
+            "expect": 0
+          },
+          {
+            "answer": "Water travels up the phloem.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-photosynthetic-reaction-q20",
@@ -585,7 +824,62 @@
         "1 mark: it produces oxygen, which animals need for aerobic respiration",
         "1 mark: it produces glucose / biomass, which is the source of food at the start of food chains"
       ],
-      "explanation": "Animals cannot make their own food. They rely on plants and algae for food (directly or through food chains) and for the oxygen they breathe."
+      "explanation": "Animals cannot make their own food. They rely on plants and algae for food (directly or through food chains) and for the oxygen they breathe.",
+      "rubric": {
+        "points": [
+          {
+            "text": "It produces oxygen, which animals need for aerobic respiration",
+            "hint": "What gas does photosynthesis give animals?",
+            "any": [
+              [
+                "oxygen|o2|o₂",
+                "respir*|breathe*|breathing"
+              ],
+              [
+                "oxygen|o2|o₂",
+                "produc*|release*|make*|give*|provide*|supplie*|supply"
+              ]
+            ]
+          },
+          {
+            "text": "It produces glucose / biomass, the source of food at the start of food chains",
+            "hint": "What does photosynthesis provide that animals eat?",
+            "any": [
+              [
+                "food chain*|food web*"
+              ],
+              [
+                "food|glucose|biomass",
+                "produc*|make*|provide*|source|eat*|start|for"
+              ],
+              [
+                "eat*",
+                "plant*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Photosynthesis produces oxygen for animals to use in aerobic respiration. Photosynthesis produces glucose which is food at the start of food chains.",
+        "tests": [
+          {
+            "answer": "Photosynthesis produces oxygen for animals to use in aerobic respiration. Photosynthesis produces glucose which is food at the start of food chains.",
+            "expect": 2
+          },
+          {
+            "answer": "It produces oxygen. It makes the plant green.",
+            "expect": 1
+          },
+          {
+            "answer": "It is pretty. It gives shade.",
+            "expect": 0
+          },
+          {
+            "answer": "It uses up carbon dioxide. It makes the plant grow.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-photosynthetic-reaction-q21",
@@ -601,7 +895,39 @@
       "markScheme": [
         "1 mark: O₂"
       ],
-      "explanation": "Oxygen gas is O₂ because oxygen molecules are made of two oxygen atoms. 'O' on its own is a single atom and does not get the mark."
+      "explanation": "Oxygen gas is O₂ because oxygen molecules are made of two oxygen atoms. 'O' on its own is a single atom and does not get the mark.",
+      "rubric": {
+        "points": [
+          {
+            "text": "O₂",
+            "hint": "Give the formula of the gas molecule.",
+            "any": [
+              [
+                "o2|o₂"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "O₂",
+        "tests": [
+          {
+            "answer": "O₂",
+            "expect": 1
+          },
+          {
+            "answer": "O",
+            "expect": 0
+          },
+          {
+            "answer": "CO2",
+            "expect": 0
+          },
+          {
+            "answer": "O2",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b4-photosynthetic-reaction-q22",
@@ -622,7 +948,72 @@
         "1 mark: most of the mass comes from carbon dioxide taken in from the air (and water)",
         "1 mark: the soil only supplies water and mineral ions, which are not food / not an energy source"
       ],
-      "explanation": "Glucose made in photosynthesis is the plant's food and is used to build new materials. Its carbon comes from carbon dioxide in the air. Mineral ions from the soil are needed in small amounts but do not provide energy."
+      "explanation": "Glucose made in photosynthesis is the plant's food and is used to build new materials. Its carbon comes from carbon dioxide in the air. Mineral ions from the soil are needed in small amounts but do not provide energy.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Plants make their own food (glucose) by photosynthesis",
+            "hint": "Where does a plant's food actually come from?",
+            "any": [
+              [
+                "photosynthes*",
+                "glucose|food|sugar*|starch"
+              ],
+              [
+                "own food|make food|makes food|making food|make their food|produce food|produce their food|produces food"
+              ]
+            ]
+          },
+          {
+            "text": "Most of the mass comes from carbon dioxide taken in from the air (and water)",
+            "hint": "Where does most of the plant's new mass come from?",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "air|atmosphere"
+              ],
+              [
+                "carbon dioxide|co2|co₂",
+                "mass|biomass"
+              ]
+            ]
+          },
+          {
+            "text": "The soil only supplies water and mineral ions, which are not food / not an energy source",
+            "hint": "What does the soil actually provide?",
+            "any": [
+              [
+                "soil",
+                "mineral*|ions"
+              ],
+              [
+                "mineral*|ions",
+                "not|isnt|arent",
+                "food|energy"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Plants make their own food, glucose, by photosynthesis. Most of the plant's mass comes from carbon dioxide taken in from the air, together with water. The soil only supplies water and mineral ions, which are not food because they are not an energy source.",
+        "tests": [
+          {
+            "answer": "Plants make their own food, glucose, by photosynthesis. Most of the plant's mass comes from carbon dioxide taken in from the air, together with water. The soil only supplies water and mineral ions, which are not food because they are not an energy source.",
+            "expect": 3
+          },
+          {
+            "answer": "Plants make their own food by photosynthesis.",
+            "expect": 1
+          },
+          {
+            "answer": "Plants get food from sunlight.",
+            "expect": 0
+          },
+          {
+            "answer": "The soil gives the plant nutrients.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-photosynthetic-reaction-q23",
@@ -643,7 +1034,66 @@
         "1 mark: oxygen",
         "1 mark: it relights a glowing splint"
       ],
-      "explanation": "The bubbles are mostly oxygen produced by photosynthesis. Oxygen relights a glowing splint. A lit splint with a squeaky pop is the test for hydrogen, which is a common confusion."
+      "explanation": "The bubbles are mostly oxygen produced by photosynthesis. Oxygen relights a glowing splint. A lit splint with a squeaky pop is the test for hydrogen, which is a common confusion.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Oxygen",
+            "hint": "Name the gas.",
+            "any": [
+              [
+                "oxygen|o2|o₂"
+              ]
+            ],
+            "reject": [
+              [
+                "carbon dioxide|co2|co₂"
+              ],
+              [
+                "hydrogen"
+              ]
+            ]
+          },
+          {
+            "text": "It relights a glowing splint",
+            "hint": "Describe the test: what splint, and what happens?",
+            "any": [
+              [
+                "glowing",
+                "splint",
+                "relight*|re-light*|reignit*|light*|burst* into flame|catch* fire|ignite*"
+              ]
+            ],
+            "reject": [
+              [
+                "squeaky|pop"
+              ],
+              [
+                "limewater"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Oxygen. It relights a glowing splint.",
+        "tests": [
+          {
+            "answer": "Oxygen. It relights a glowing splint.",
+            "expect": 2
+          },
+          {
+            "answer": "Oxygen. Use a lit splint and it goes pop.",
+            "expect": 1
+          },
+          {
+            "answer": "Carbon dioxide, it turns limewater milky.",
+            "expect": 0
+          },
+          {
+            "answer": "Air.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-photosynthetic-reaction-q24",
@@ -667,7 +1117,69 @@
         "1 mark: so no photosynthesis / no glucose is made in the white areas",
         "1 mark: in green areas glucose is made and converted to starch, which turns iodine blue-black"
       ],
-      "explanation": "This shows chlorophyll is needed for photosynthesis. Green areas make glucose and store some as starch, which iodine detects. White areas cannot absorb light, so they make no glucose and no starch."
+      "explanation": "This shows chlorophyll is needed for photosynthesis. Green areas make glucose and store some as starch, which iodine detects. White areas cannot absorb light, so they make no glucose and no starch.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Chlorophyll is needed to absorb light for photosynthesis",
+            "hint": "What does chlorophyll do?",
+            "any": [
+              [
+                "chlorophyll",
+                "absorb*|trap*|capture*|harvest*"
+              ],
+              [
+                "no|without|not|cannot",
+                "chlorophyll",
+                "absorb*|trap*|capture*"
+              ]
+            ]
+          },
+          {
+            "text": "So no photosynthesis / no glucose is made in the white areas",
+            "hint": "What can the white areas not do?",
+            "any": [
+              [
+                "no|not|cannot|cant|without|doesnt|dont",
+                "photosynthes*|glucose|sugar*"
+              ]
+            ]
+          },
+          {
+            "text": "In green areas glucose is made and converted to starch, which turns iodine blue-black",
+            "hint": "What happens to the glucose made in the green areas?",
+            "any": [
+              {
+                "terms": [
+                  "glucose|sugar*",
+                  "convert*|stored|store*|turned|made into|changed|into|as",
+                  "starch"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Chlorophyll is needed to absorb light for photosynthesis. The white areas have no chlorophyll, so no photosynthesis happens there and no glucose is made. In the green areas glucose is made and converted to starch, which turns iodine solution blue-black.",
+        "tests": [
+          {
+            "answer": "Chlorophyll is needed to absorb light for photosynthesis. The white areas have no chlorophyll, so no photosynthesis happens there and no glucose is made. In the green areas glucose is made and converted to starch, which turns iodine solution blue-black.",
+            "expect": 3
+          },
+          {
+            "answer": "The white part has no chlorophyll so it cannot photosynthesise.",
+            "expect": 1
+          },
+          {
+            "answer": "Starch is only in the green part.",
+            "expect": 0
+          },
+          {
+            "answer": "The white part has no starch because it has no iodine.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-photosynthetic-reaction-q25",
@@ -689,7 +1201,80 @@
         "1 mark: during the day, photosynthesis takes in carbon dioxide faster than respiration releases it",
         "1 mark: at night there is no photosynthesis (no light) but respiration continues and releases carbon dioxide"
       ],
-      "explanation": "Plants respire all the time. In daylight photosynthesis is faster than respiration, so there is a net uptake of carbon dioxide. In the dark only respiration happens, so carbon dioxide is released."
+      "explanation": "Plants respire all the time. In daylight photosynthesis is faster than respiration, so there is a net uptake of carbon dioxide. In the dark only respiration happens, so carbon dioxide is released.",
+      "rubric": {
+        "points": [
+          {
+            "text": "During the day, photosynthesis takes in carbon dioxide faster than respiration releases it",
+            "hint": "Compare the two processes in daylight.",
+            "any": [
+              {
+                "terms": [
+                  "photosynthes*",
+                  "faster|more|greater|higher|exceed*|quicker",
+                  "respir*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "respir*",
+                  "slower|less|lower",
+                  "photosynthes*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "dont|doesnt|not",
+                "respire",
+                "day|daytime"
+              ]
+            ]
+          },
+          {
+            "text": "At night there is no photosynthesis (no light) but respiration continues and releases carbon dioxide",
+            "hint": "What happens in the dark?",
+            "any": [
+              [
+                "night|dark*",
+                "no|not|stop*|cannot|doesnt|only|still|continu*",
+                "respir*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "respir*",
+                  "only",
+                  "night|dark*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "During the day, photosynthesis takes in carbon dioxide faster than respiration releases it, so the concentration falls. At night there is no photosynthesis because there is no light, but respiration continues and releases carbon dioxide, so the concentration rises.",
+        "tests": [
+          {
+            "answer": "During the day, photosynthesis takes in carbon dioxide faster than respiration releases it, so the concentration falls. At night there is no photosynthesis because there is no light, but respiration continues and releases carbon dioxide, so the concentration rises.",
+            "expect": 2
+          },
+          {
+            "answer": "During the day photosynthesis is faster than respiration.",
+            "expect": 1
+          },
+          {
+            "answer": "At night the carbon dioxide goes up.",
+            "expect": 0
+          },
+          {
+            "answer": "Plants respire only at night and photosynthesise in the day.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-photosynthetic-reaction-q26",
@@ -704,7 +1289,139 @@
         "Level 1 (1 to 2 marks): some correct statements, such as naming reactants or products, but with little linking or with missing parts.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A strong answer follows the journey: where light is absorbed, how each reactant arrives, the equation, and what happens to each product. Using key words like diffusion, stomata and xylem lifts the answer to Level 2."
+      "explanation": "A strong answer follows the journey: where light is absorbed, how each reactant arrives, the equation, and what happens to each product. Using key words like diffusion, stomata and xylem lifts the answer to Level 2.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Happens in chloroplasts (in palisade cells)",
+            "hint": "Where in the leaf cells does it happen?",
+            "any": [
+              [
+                "chloroplast*"
+              ]
+            ]
+          },
+          {
+            "text": "Chlorophyll absorbs light",
+            "hint": "What absorbs the light?",
+            "any": [
+              [
+                "chlorophyll",
+                "absorb*|trap*|capture*"
+              ]
+            ]
+          },
+          {
+            "text": "Energy is transferred from the environment by light, so it is endothermic",
+            "hint": "Say how the energy is supplied.",
+            "any": [
+              [
+                "endothermic"
+              ],
+              [
+                "energy",
+                "light",
+                "transfer*|from the environment|surroundings"
+              ]
+            ]
+          },
+          {
+            "text": "Carbon dioxide diffuses in through stomata",
+            "hint": "Where does the carbon dioxide come from?",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "stomat*|stoma|stomas"
+              ]
+            ]
+          },
+          {
+            "text": "Water absorbed by root hair cells and carried in the xylem",
+            "hint": "Where does the water come from?",
+            "any": [
+              [
+                "water",
+                "root*|xylem"
+              ]
+            ]
+          },
+          {
+            "text": "Carbon dioxide + water → glucose + oxygen",
+            "hint": "Give the products.",
+            "any": [
+              [
+                "glucose",
+                "oxygen"
+              ]
+            ]
+          },
+          {
+            "text": "Oxygen diffuses out through stomata (or is used in respiration)",
+            "hint": "What happens to the oxygen?",
+            "any": [
+              [
+                "oxygen",
+                "stomat*|out|released|release*|respir*"
+              ]
+            ]
+          },
+          {
+            "text": "Glucose is used by the plant",
+            "hint": "What happens to the glucose?",
+            "any": [
+              [
+                "glucose",
+                "used|use*|stored|store*|convert*|starch|respir*|cellulose"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              1,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Photosynthesis happens in the chloroplasts of palisade cells, where chlorophyll absorbs light. Energy is transferred from the environment by light, so the reaction is endothermic. Carbon dioxide diffuses into the leaf through the stomata. Water is absorbed by root hair cells and carried to the leaf in the xylem. The reaction is carbon dioxide + water → glucose + oxygen. The oxygen diffuses out through the stomata, and the glucose is used by the plant for respiration or stored as starch.",
+        "tests": [
+          {
+            "answer": "Photosynthesis happens in the chloroplasts of palisade cells, where chlorophyll absorbs light. Energy is transferred from the environment by light, so the reaction is endothermic. Carbon dioxide diffuses into the leaf through the stomata. Water is absorbed by root hair cells and carried to the leaf in the xylem. The reaction is carbon dioxide + water → glucose + oxygen. The oxygen diffuses out through the stomata, and the glucose is used by the plant for respiration or stored as starch.",
+            "expect": 4
+          },
+          {
+            "answer": "It happens in the chloroplasts. It makes glucose and oxygen.",
+            "expect": 2
+          },
+          {
+            "answer": "It happens in chloroplasts. Carbon dioxide gets in through the stomata. Water comes up the xylem from the roots. It makes glucose and oxygen, so the plant can grow.",
+            "expect": 4
+          },
+          {
+            "answer": "Plants make food from sunlight.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-photosynthetic-reaction-q27",
@@ -739,7 +1456,179 @@
         "Level 1 (1 to 2 marks): simple statements, for example that the soil did not provide the mass or that plants photosynthesise, with little linking.",
         "0 marks: no relevant content."
       ],
-      "explanation": "The key idea is that most of a plant's dry mass is built from carbon taken in as carbon dioxide during photosynthesis. Water is also a reactant, so the scientist was partly right, but he missed the role of the air. A top answer uses the data (74.4 kg gained, 0.06 kg lost from soil) and gives a judgement."
+      "explanation": "The key idea is that most of a plant's dry mass is built from carbon taken in as carbon dioxide during photosynthesis. Water is also a reactant, so the scientist was partly right, but he missed the role of the air. A top answer uses the data (74.4 kg gained, 0.06 kg lost from soil) and gives a judgement.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The soil lost only 0.06 kg, so very little mass came from the soil (only mineral ions)",
+            "hint": "Use the soil data.",
+            "any": [
+              [
+                "0.06"
+              ],
+              [
+                "soil",
+                "mineral*|ions"
+              ],
+              [
+                "soil",
+                "little|small|only|tiny|hardly|very few"
+              ],
+              [
+                "not|didnt|no|doesnt",
+                "soil"
+              ]
+            ]
+          },
+          {
+            "text": "The tree gained 74.4 kg",
+            "hint": "Use the tree data.",
+            "any": [
+              [
+                "74.4"
+              ]
+            ]
+          },
+          {
+            "text": "The tree made glucose by photosynthesis from carbon dioxide and water",
+            "hint": "Name the process that makes new material.",
+            "any": [
+              [
+                "photosynthes*",
+                "glucose|sugar*"
+              ],
+              [
+                "carbon dioxide|co2|co₂",
+                "water",
+                "glucose|sugar*"
+              ]
+            ]
+          },
+          {
+            "text": "Carbon dioxide was absorbed from the air through the stomata",
+            "hint": "Where else did the reactants come from?",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "air|atmosphere|stomat*"
+              ]
+            ]
+          },
+          {
+            "text": "Glucose is used to make starch, cellulose, proteins and other substances, which form new biomass",
+            "hint": "How does glucose become new mass?",
+            "any": [
+              [
+                "glucose",
+                "starch|cellulose|protein*|biomass|lipid*"
+              ]
+            ]
+          },
+          {
+            "text": "So much of the mass (all of the carbon) came from carbon dioxide in the air",
+            "hint": "Which reactant gave most of the extra mass?",
+            "any": [
+              [
+                "mass|biomass|weight|carbon atom*",
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "Water did contribute, so the conclusion was partly correct",
+            "hint": "Was the scientist completely wrong?",
+            "any": [
+              [
+                "partly|partially|partial|part of|some of|only partly|to some extent",
+                "correct|right|true|valid|accurate"
+              ],
+              [
+                "not|isnt",
+                "completely|entirely|fully|wholly",
+                "correct|right|true|valid|accurate"
+              ],
+              [
+                "water",
+                "contribut*|also|some of the mass|reactant"
+              ]
+            ]
+          },
+          {
+            "text": "The conclusion is incomplete: gases were not considered, and water was lost by evaporation",
+            "hint": "What did the scientist not account for?",
+            "any": [
+              [
+                "incomplete|wrong|incorrect|invalid|flawed|not all"
+              ],
+              [
+                "evaporat*|transpir*"
+              ],
+              [
+                "gas*|air",
+                "not|didnt",
+                "measur*|know|consider*|account*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The soil lost only 0.06 kg, so very little of the mass came from the soil, only mineral ions. The tree gained 74.4 kg because it made glucose by photosynthesis from carbon dioxide and water. The carbon dioxide was absorbed from the air through the stomata, which the scientist did not know about. The glucose was used to make starch, cellulose and proteins, which form new biomass. So much of the mass, including all of the carbon, came from carbon dioxide in the air. Water is also a reactant, so the conclusion is partly correct. However, the conclusion is incomplete because he did not consider gases from the air, and some water was lost by evaporation.",
+        "tests": [
+          {
+            "answer": "The soil lost only 0.06 kg, so very little of the mass came from the soil, only mineral ions. The tree gained 74.4 kg because it made glucose by photosynthesis from carbon dioxide and water. The carbon dioxide was absorbed from the air through the stomata, which the scientist did not know about. The glucose was used to make starch, cellulose and proteins, which form new biomass. So much of the mass, including all of the carbon, came from carbon dioxide in the air. Water is also a reactant, so the conclusion is partly correct. However, the conclusion is incomplete because he did not consider gases from the air, and some water was lost by evaporation.",
+            "expect": 6
+          },
+          {
+            "answer": "The tree made glucose by photosynthesis. The mass did not come from the soil.",
+            "expect": 2
+          },
+          {
+            "answer": "The soil lost only 0.06 kg, so the mass did not come from the soil. The tree made glucose by photosynthesis using carbon dioxide from the air, so most of the mass came from carbon dioxide. Water also contributed so he was partly correct.",
+            "expect": 5
+          },
+          {
+            "answer": "The tree grew because of the sun.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-photosynthetic-reaction-q28",

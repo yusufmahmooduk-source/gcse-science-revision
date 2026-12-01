@@ -590,7 +590,35 @@
       "markScheme": [
         "1 mark: 24 000 cm³"
       ],
-      "explanation": "24 dm³ × 1000 = 24 000 cm³."
+      "explanation": "24 dm³ × 1000 = 24 000 cm³.",
+      "rubric": {
+        "points": [
+          {
+            "text": "24 000 cm³",
+            "hint": "Give the molar volume in cm³, not dm³.",
+            "any": [
+              [
+                "24 000|24000"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "24 000 cm³",
+        "tests": [
+          {
+            "answer": "24 000 cm³",
+            "expect": 1
+          },
+          {
+            "answer": "24 dm³",
+            "expect": 0
+          },
+          {
+            "answer": "2400 cm³",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-volumes-of-gases-q20",
@@ -607,7 +635,72 @@
       "markScheme": [
         "1 mark: volume (dm³) = moles × 24"
       ],
-      "explanation": "This relies on the molar gas volume of 24 dm³ at rtp."
+      "explanation": "This relies on the molar gas volume of 24 dm³ at rtp.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Volume (dm³) = moles × 24",
+            "hint": "Link volume, moles and the molar volume.",
+            "any": [
+              {
+                "terms": [
+                  "volume|v",
+                  "mole*|mol|amount|n",
+                  "24"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "mole*|amount|n",
+                  "volume|v",
+                  "24"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "volume",
+                  "mole*",
+                  "divided by|over",
+                  "24"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "mole*",
+                  "volume",
+                  "times|multiplied by|x",
+                  "24"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "volume of gas (dm³) = amount in moles × 24",
+        "tests": [
+          {
+            "answer": "volume = moles × 24",
+            "expect": 1
+          },
+          {
+            "answer": "V = n × 24",
+            "expect": 1
+          },
+          {
+            "answer": "volume = moles divided by 24",
+            "expect": 0
+          },
+          {
+            "answer": "volume = mass ÷ Mr",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-volumes-of-gases-q21",
@@ -647,7 +740,61 @@
         "1 mark: both are 1 mol (2 ÷ 2 = 1; 32 ÷ 32 = 1), so they contain the same number of molecules",
         "1 mark: equal moles of gases occupy equal volumes (24 dm³) at the same temperature and pressure, because gas particles are far apart"
       ],
-      "explanation": "The volume depends on the number of molecules, not their mass."
+      "explanation": "The volume depends on the number of molecules, not their mass.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both are 1 mol (2 ÷ 2 = 1; 32 ÷ 32 = 1), so they contain the same number of molecules",
+            "hint": "Work out the amount in moles of each gas.",
+            "any": [
+              [
+                "both|each|same|equal",
+                "1 mol|one mole|1 mole|one mol|1.0 mol|same number of moles|same number of molecules|same number of particles|same amount"
+              ],
+              [
+                "same|equal",
+                "number|amount",
+                "mole*|molecule*|particle*|mol"
+              ]
+            ]
+          },
+          {
+            "text": "Equal moles of gases occupy equal volumes (24 dm³) at the same temperature and pressure, because gas particles are far apart",
+            "hint": "Why does the same amount of any gas take up the same space?",
+            "any": [
+              [
+                "24 dm*|24dm*"
+              ],
+              [
+                "far apart|spread out|large spaces|spaces between|gaps between|large gaps|big gaps|much bigger than|mostly empty space|empty space"
+              ],
+              [
+                "mole*|mol",
+                "same volume|equal volume*|occup*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Both samples are 1 mol (2 ÷ 2 = 1 and 32 ÷ 32 = 1), so they contain the same number of molecules. Equal amounts in moles of any gas occupy the same volume, 24 dm³ at rtp, because gas particles are far apart, so the size of each molecule does not matter.",
+        "tests": [
+          {
+            "answer": "They are both 1 mol, and 1 mol of any gas takes up 24 dm³.",
+            "expect": 2
+          },
+          {
+            "answer": "They are both 1 mol.",
+            "expect": 1
+          },
+          {
+            "answer": "They have the same mass.",
+            "expect": 0
+          },
+          {
+            "answer": "Oxygen is heavier so it should take up more space.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-volumes-of-gases-q22",
@@ -665,7 +812,62 @@
         "1 mark: water is a liquid at rtp (20 °C)",
         "1 mark: the molar volume of 24 dm³ only applies to gases; in a liquid the particles are close together, so 1 mol occupies a much smaller volume (about 18 cm³)"
       ],
-      "explanation": "Always check the state symbol before using 24 dm³."
+      "explanation": "Always check the state symbol before using 24 dm³.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Water is a liquid at rtp (20 °C)",
+            "hint": "What state is water in at room temperature?",
+            "any": [
+              [
+                "water|it",
+                "liquid"
+              ]
+            ],
+            "reject": [
+              [
+                "water is a gas|it is a gas"
+              ]
+            ]
+          },
+          {
+            "text": "The molar volume of 24 dm³ only applies to gases; in a liquid the particles are close together, so 1 mol occupies a much smaller volume (about 18 cm³)",
+            "hint": "Who does the 24 dm³ rule apply to, and why not liquids?",
+            "any": [
+              [
+                "only|just",
+                "gas*"
+              ],
+              [
+                "gas*",
+                "24|molar volume|appl*|works|rule"
+              ],
+              [
+                "particle*|molecule*",
+                "close together|closer|close|touching|less space"
+              ],
+              [
+                "18 cm*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Water is a liquid at rtp, not a gas. The volume of 24 dm³ per mole only applies to gases. In a liquid the particles are close together, so 1 mol of water occupies a much smaller volume, about 18 cm³.",
+        "tests": [
+          {
+            "answer": "Water is a liquid. The 24 dm³ only applies to gases.",
+            "expect": 2
+          },
+          {
+            "answer": "Water is a liquid at rtp.",
+            "expect": 1
+          },
+          {
+            "answer": "Because water is heavy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-volumes-of-gases-q23",
@@ -682,7 +884,47 @@
         "1 mark: volume ratio C₃H₈ : CO₂ = 1 : 3",
         "1 mark: 3 × 20 = 60 cm³"
       ],
-      "explanation": "Gas volumes are in the same ratio as the coefficients."
+      "explanation": "Gas volumes are in the same ratio as the coefficients.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Volume ratio C₃H₈ : CO₂ = 1 : 3",
+            "hint": "Use the equation to find the ratio of the two gases.",
+            "any": [
+              [
+                "1 3|1:3|1 to 3|three times|3 times|triple"
+              ],
+              [
+                "60"
+              ]
+            ]
+          },
+          {
+            "text": "3 × 20 = 60 cm³",
+            "hint": "Calculate the volume.",
+            "any": [
+              [
+                "60"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The volume ratio C₃H₈ : CO₂ is 1 : 3, so the volume of CO₂ = 3 × 20 = 60 cm³.",
+        "tests": [
+          {
+            "answer": "60 cm³",
+            "expect": 2
+          },
+          {
+            "answer": "The ratio is 1 : 3 so 3 × 20 = 80 cm³",
+            "expect": 1
+          },
+          {
+            "answer": "100 cm³",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-volumes-of-gases-q24",
@@ -717,7 +959,63 @@
         "1 mark: 60 cm³ of HCl forms",
         "1 mark: 20 cm³ of H₂ is left over (0 cm³ of Cl₂)"
       ],
-      "explanation": "Limiting reactant ideas work with gas volumes too, because volume ratio equals mole ratio."
+      "explanation": "Limiting reactant ideas work with gas volumes too, because volume ratio equals mole ratio.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Chlorine is limiting; 30 cm³ Cl₂ reacts with 30 cm³ H₂",
+            "hint": "Which gas runs out, and how much of the other reacts with it?",
+            "any": [
+              {
+                "terms": [
+                  "chlorine|cl2|cl₂",
+                  "limiting|runs out|run out|used up|all react*"
+                ],
+                "ordered": true
+              },
+              [
+                "30",
+                "hydrogen|h2|h₂",
+                "react*|used"
+              ]
+            ]
+          },
+          {
+            "text": "60 cm³ of HCl forms",
+            "hint": "How much product forms?",
+            "any": [
+              [
+                "60"
+              ]
+            ]
+          },
+          {
+            "text": "20 cm³ of H₂ is left over (0 cm³ of Cl₂)",
+            "hint": "How much of the excess gas is left?",
+            "any": [
+              [
+                "20",
+                "hydrogen|h2|h₂|left|excess|remain*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The ratio H₂ : Cl₂ is 1 : 1, so chlorine is the limiting reactant: 30 cm³ of Cl₂ reacts with 30 cm³ of H₂. This forms 2 × 30 = 60 cm³ of HCl. 50 − 30 = 20 cm³ of H₂ is left over, and 0 cm³ of Cl₂ is left.",
+        "tests": [
+          {
+            "answer": "Chlorine is used up. 60 cm³ of HCl and 20 cm³ of hydrogen left.",
+            "expect": 3
+          },
+          {
+            "answer": "60 cm³ of HCl.",
+            "expect": 1
+          },
+          {
+            "answer": "80 cm³ of HCl.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-volumes-of-gases-q25",
@@ -735,7 +1033,59 @@
         "1 mark: Mr SO₂ = 64",
         "1 mark: mass = 0.025 × 64 = 1.6 g"
       ],
-      "explanation": "Convert the volume in cm³ using 24 000, then multiply moles by Mr."
+      "explanation": "Convert the volume in cm³ using 24 000, then multiply moles by Mr.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Moles = 600 ÷ 24 000 = 0.025 mol",
+            "hint": "Convert the volume to moles (watch the units).",
+            "any": [
+              [
+                "0.025"
+              ],
+              [
+                "1.6"
+              ]
+            ]
+          },
+          {
+            "text": "Mr SO₂ = 64",
+            "hint": "Work out Mr of sulfur dioxide.",
+            "any": [
+              [
+                "64"
+              ],
+              [
+                "1.6"
+              ]
+            ]
+          },
+          {
+            "text": "Mass = 0.025 × 64 = 1.6 g",
+            "hint": "Calculate the mass.",
+            "any": [
+              [
+                "1.6"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Moles of SO₂ = 600 ÷ 24 000 = 0.025 mol. Mr of SO₂ = 32 + (2 × 16) = 64. Mass = 0.025 × 64 = 1.6 g.",
+        "tests": [
+          {
+            "answer": "1.6 g",
+            "expect": 3
+          },
+          {
+            "answer": "600 ÷ 24 = 25 mol. 25 × 64 = 1600 g",
+            "expect": 1
+          },
+          {
+            "answer": "600 g",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-volumes-of-gases-q26",
@@ -752,7 +1102,129 @@
         "Level 2 (3 to 4 marks): correct answer (480 cm³) with each step shown and explained, including the mole ratio and unit conversion.",
         "Level 1 (1 to 2 marks): moles of zinc correct with some further working."
       ],
-      "explanation": "0.020 mol of zinc gives 0.020 mol of hydrogen, which occupies 0.48 dm³ = 480 cm³ at rtp."
+      "explanation": "0.020 mol of zinc gives 0.020 mol of hydrogen, which occupies 0.48 dm³ = 480 cm³ at rtp.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Moles Zn = 1.30 ÷ 65 = 0.020 mol",
+            "hint": "Convert the mass of zinc to moles.",
+            "any": [
+              {
+                "terms": [
+                  "1.3|1.30",
+                  "65",
+                  "0.02|0.020"
+                ],
+                "ordered": true
+              },
+              [
+                "0.02|0.020",
+                "mol*|zinc|zn"
+              ]
+            ]
+          },
+          {
+            "text": "Zinc is the limiting reactant because the acid is in excess",
+            "hint": "Which reactant decides the amount of hydrogen?",
+            "any": [
+              [
+                "zinc|zn",
+                "limiting|used up|runs out"
+              ],
+              [
+                "acid",
+                "excess"
+              ]
+            ]
+          },
+          {
+            "text": "Ratio Zn : H₂ = 1 : 1 so 0.020 mol of H₂",
+            "hint": "Use the equation to find moles of hydrogen.",
+            "any": [
+              [
+                "1 1|1:1|1 to 1|same number of moles|same moles|same amount"
+              ],
+              [
+                "0.02|0.020",
+                "hydrogen|h2|h₂"
+              ]
+            ]
+          },
+          {
+            "text": "Volume = 0.020 × 24 = 0.48 dm³",
+            "hint": "Use the molar volume.",
+            "any": [
+              [
+                "0.48"
+              ]
+            ]
+          },
+          {
+            "text": "= 480 cm³",
+            "hint": "Convert to cm³.",
+            "any": [
+              [
+                "480"
+              ]
+            ]
+          },
+          {
+            "text": "1 mol of any gas occupies 24 dm³ at rtp",
+            "hint": "State the fact you used.",
+            "any": [
+              [
+                "one mole|1 mol|1 mole|each mole|every mole|molar volume|one mol|any gas",
+                "24|occup*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Moles of Zn = 1.30 ÷ 65 = 0.020 mol. Zinc is the limiting reactant because the acid is in excess. The ratio Zn : H₂ is 1 : 1, so 0.020 mol of H₂ is produced. One mole of any gas occupies 24 dm³ at rtp, so the volume = 0.020 × 24 = 0.48 dm³. Multiply by 1000 to convert to cm³: 480 cm³.",
+        "tests": [
+          {
+            "answer": "1.30 ÷ 65 = 0.02 mol. The ratio is 1 : 1 so 0.02 mol of hydrogen. 0.02 × 24 = 0.48 dm³ = 480 cm³.",
+            "expect": 3
+          },
+          {
+            "answer": "1.30 ÷ 65 = 0.02 mol of zinc.",
+            "expect": 1
+          },
+          {
+            "answer": "1.30 ÷ 65 = 0.02 mol. 0.02 × 24 = 0.48 dm³.",
+            "expect": 2
+          },
+          {
+            "answer": "Hydrogen is a gas so it is 24 dm³.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-volumes-of-gases-q27",
@@ -767,7 +1239,159 @@
         "Level 2 (3 to 4 marks): mostly correct working with one error, and some explanation of why gas volume depends on moles.",
         "Level 1 (1 to 2 marks): moles of nitrogen correct or a simple statement about gas volumes."
       ],
-      "explanation": "72 dm³ is 3.0 mol of N₂, which needs 2.0 mol of NaN₃ (130 g). The volume depends on the number of gas particles because the space between them is much larger than the particles themselves."
+      "explanation": "72 dm³ is 3.0 mol of N₂, which needs 2.0 mol of NaN₃ (130 g). The volume depends on the number of gas particles because the space between them is much larger than the particles themselves.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Moles N₂ = 72 ÷ 24 = 3.0 mol",
+            "hint": "Convert the volume of nitrogen to moles.",
+            "any": [
+              {
+                "terms": [
+                  "72",
+                  "24",
+                  "3|3.0"
+                ],
+                "ordered": true
+              },
+              [
+                "3.0 mol|3 mol|3 moles|3.0 moles"
+              ]
+            ]
+          },
+          {
+            "text": "Ratio NaN₃ : N₂ = 2 : 3",
+            "hint": "Use the equation to find the ratio.",
+            "any": [
+              [
+                "2 3|2:3|2 to 3"
+              ]
+            ]
+          },
+          {
+            "text": "Moles NaN₃ = 3.0 × 2 ÷ 3 = 2.0 mol",
+            "hint": "Work out the moles of sodium azide.",
+            "any": [
+              [
+                "2.0 mol|2 mol|2.0 moles|2 moles|2mol|2.0mol"
+              ]
+            ]
+          },
+          {
+            "text": "Mr NaN₃ = 23 + (3 × 14) = 65",
+            "hint": "Work out Mr of sodium azide.",
+            "any": [
+              [
+                "65"
+              ]
+            ]
+          },
+          {
+            "text": "Mass = 2.0 × 65 = 130 g",
+            "hint": "Calculate the mass.",
+            "any": [
+              [
+                "130"
+              ]
+            ]
+          },
+          {
+            "text": "Gas particles are very far apart, so the volume depends on the number of particles",
+            "hint": "Use the particle model of a gas.",
+            "any": [
+              [
+                "far apart|spread out|large spaces|spaces between|gaps between|large gaps|big gaps|much bigger than|mostly empty space|empty space"
+              ]
+            ]
+          },
+          {
+            "text": "Equal moles of any gas occupy the same volume at the same temperature and pressure (24 dm³ per mole at rtp)",
+            "hint": "Link the amount in moles to the volume.",
+            "any": [
+              [
+                "same|equal",
+                "mole*|number of particles|number of molecules",
+                "same|equal",
+                "volume"
+              ],
+              [
+                "any gas|all gases|every gas|each gas",
+                "24|same volume|occup*"
+              ]
+            ]
+          },
+          {
+            "text": "Temperature and pressure must be the same for this to apply",
+            "hint": "What conditions must be the same?",
+            "any": [
+              [
+                "temperature",
+                "pressure"
+              ]
+            ]
+          },
+          {
+            "text": "The size or mass of the particles does not matter",
+            "hint": "Does the type of particle matter?",
+            "any": [
+              [
+                "size|mass|type|kind|heavier|bigger",
+                "particle*|molecule*|gas",
+                "not|doesnt|dont|irrelevant|negligible|matter"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Moles of N₂ = 72 ÷ 24 = 3.0 mol. The ratio NaN₃ : N₂ is 2 : 3, so moles of NaN₃ = 3.0 × 2 ÷ 3 = 2.0 mol. Mr of NaN₃ = 23 + (3 × 14) = 65, so the mass needed = 2.0 × 65 = 130 g. Gas particles are very far apart, so the size of the particles does not matter and the volume depends only on the number of particles. This means equal moles of any gas occupy the same volume at the same temperature and pressure, 24 dm³ per mole at rtp.",
+        "tests": [
+          {
+            "answer": "72 ÷ 24 = 3 mol of N₂. Ratio 2 : 3 so 2 mol of NaN₃. Mr = 65 so 130 g.",
+            "expect": 5
+          },
+          {
+            "answer": "72 ÷ 24 = 3 mol of nitrogen.",
+            "expect": 1
+          },
+          {
+            "answer": "Nitrogen is a light gas so it takes up a lot of space.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

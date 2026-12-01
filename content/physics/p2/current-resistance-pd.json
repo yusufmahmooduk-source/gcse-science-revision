@@ -580,7 +580,46 @@
       "explanation": "With R constant, I = V ÷ R, so a larger V gives a larger current.",
       "acceptedAnswers": [
         "current increases"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The current increases (I = V ÷ R)",
+            "hint": "Say what happens to the current and back it up with the equation or relationship.",
+            "any": [
+              [
+                "current",
+                "increas*|bigger|larger|greater|higher|goes up|go up|rise*|more",
+                "i v r|v i r|v ir|i equals v|proportional|resistance|v over r|v divided by r"
+              ]
+            ],
+            "reject": [
+              [
+                "current decreas*|current goes down|current falls|current stays the same|current is the same|current gets smaller|current will decrease|current would decrease|current is lower"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The current increases, because I = V ÷ R and the resistance stays the same, so a larger potential difference gives a larger current.",
+        "tests": [
+          {
+            "answer": "The current increases, because I = V ÷ R and the resistance stays the same, so a larger potential difference gives a larger current.",
+            "expect": 1
+          },
+          {
+            "answer": "It increases because current is proportional to potential difference when resistance is constant.",
+            "expect": 1
+          },
+          {
+            "answer": "The current increases.",
+            "expect": 0
+          },
+          {
+            "answer": "The current decreases because the resistance stays the same.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-current-resistance-pd-q19",
@@ -599,7 +638,78 @@
         "ammeter in series",
         "voltmeter in parallel",
         "R = V ÷ I"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Ammeter in series with the resistor to measure current",
+            "hint": "Say how the current meter is connected.",
+            "any": [
+              [
+                "ammeter",
+                "series"
+              ]
+            ],
+            "reject": [
+              [
+                "ammeter in parallel|ammeter is in parallel|ammeter connected in parallel|ammeter across|ammeter is connected across|ammeter should be in parallel|ammeter placed in parallel|ammeter is placed in parallel"
+              ]
+            ]
+          },
+          {
+            "text": "Voltmeter in parallel across the resistor to measure potential difference",
+            "hint": "Say how the voltage meter is connected.",
+            "any": [
+              [
+                "voltmeter",
+                "parallel|across"
+              ]
+            ],
+            "reject": [
+              [
+                "voltmeter in series|voltmeter is in series|voltmeter connected in series|voltmeter should be in series|voltmeter placed in series|voltmeter is placed in series"
+              ]
+            ]
+          },
+          {
+            "text": "Calculate resistance using R = V ÷ I",
+            "hint": "How do you get resistance from the two readings?",
+            "any": [
+              [
+                "r v i|resistance is v i|resistance is v divided by i|resistance is v over i|resistance is potential difference divided by current|resistance is voltage divided by current|resistance is pd divided by current|resistance equals v divided by i|resistance equals potential difference divided by current|resistance equals voltage divided by current|resistance v i|resistance v divided by i|resistance v over i|r v divided by i|r v over i|r v ÷ i|resistance potential difference current|resistance pd current|resistance voltage current|resistance potential difference divided by current|resistance pd divided by current|resistance voltage divided by current|potential difference divided by current|pd divided by current|voltage divided by current|v divided by i|v over i|v i r|v ir|divid the potential difference by the current|divids the potential difference by the current|divide the potential difference by the current|divides the potential difference by the current|divided the potential difference by the current|dividd the potential difference by the current|dividing the potential difference by the current|divider the potential difference by the current|dividest the potential difference by the current|dividion the potential difference by the current|dividions the potential difference by the current|divid the pd by the current|divids the pd by the current|divide the pd by the current|divides the pd by the current|divided the pd by the current|dividd the pd by the current|dividing the pd by the current|divider the pd by the current|dividest the pd by the current|dividion the pd by the current|dividions the pd by the current|divid the voltage by the current|divids the voltage by the current|divide the voltage by the current|divides the voltage by the current|divided the voltage by the current|dividd the voltage by the current|dividing the voltage by the current|divider the voltage by the current|dividest the voltage by the current|dividion the voltage by the current|dividions the voltage by the current|divid v by i|divids v by i|divide v by i|divides v by i|divided v by i|dividd v by i|dividing v by i|divider v by i|dividest v by i|dividion v by i|dividions v by i|divid the voltmeter reading by the ammeter reading|divids the voltmeter reading by the ammeter reading|divide the voltmeter reading by the ammeter reading|divides the voltmeter reading by the ammeter reading|divided the voltmeter reading by the ammeter reading|dividd the voltmeter reading by the ammeter reading|dividing the voltmeter reading by the ammeter reading|divider the voltmeter reading by the ammeter reading|dividest the voltmeter reading by the ammeter reading|dividion the voltmeter reading by the ammeter reading|dividions the voltmeter reading by the ammeter reading"
+              ]
+            ],
+            "reject": [
+              [
+                "r v x i|r i v|r i x v|r i divided by v|resistance current voltage|resistance current potential difference|resistance current pd|current divided by voltage|current divided by potential difference|current divided by pd|i divided by v|resistance v x i|resistance voltage x current|resistance voltage times current|resistance potential difference x current|resistance potential difference times current|resistance voltage multiplied by current"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Connect the ammeter in series with the resistor to measure the current through it. Connect the voltmeter in parallel across the resistor to measure the potential difference across it. Then calculate the resistance using R = V ÷ I.",
+        "tests": [
+          {
+            "answer": "Connect the ammeter in series with the resistor to measure the current through it. Connect the voltmeter in parallel across the resistor to measure the potential difference across it. Then calculate the resistance using R = V ÷ I.",
+            "expect": 3
+          },
+          {
+            "answer": "Put the ammeter in series and the voltmeter in parallel. Resistance = voltage / current.",
+            "expect": 3
+          },
+          {
+            "answer": "Ammeter in series, voltmeter in parallel.",
+            "expect": 2
+          },
+          {
+            "answer": "Ammeter in parallel and voltmeter in series, then R = V x I.",
+            "expect": 0
+          },
+          {
+            "answer": "Use the meters to measure it.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-current-resistance-pd-q20",
@@ -618,7 +728,58 @@
         "thickness",
         "temperature",
         "cross-sectional area"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Material of the wire",
+            "hint": "Think about what the wire is made of.",
+            "any": [
+              [
+                "material|type of metal|metal|type of wire|constantan|nichrome|copper|made of|made from"
+              ]
+            ]
+          },
+          {
+            "text": "Diameter / thickness of the wire",
+            "hint": "Think about the width of the wire.",
+            "any": [
+              [
+                "diameter|thickness|thick*|width|cross section*|cross-section*|area|gauge|thin*"
+              ]
+            ]
+          },
+          {
+            "text": "Temperature (of the wire)",
+            "hint": "Think about a condition that changes as current flows.",
+            "any": [
+              [
+                "temperature|heat*|hot|warm*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "The material of the wire and the diameter of the wire.",
+        "tests": [
+          {
+            "answer": "The material of the wire and the diameter of the wire.",
+            "expect": 2
+          },
+          {
+            "answer": "Thickness of the wire and its temperature.",
+            "expect": 2
+          },
+          {
+            "answer": "Length and material.",
+            "expect": 1
+          },
+          {
+            "answer": "The current and the voltage.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-current-resistance-pd-q21",
@@ -635,7 +796,79 @@
       "acceptedAnswers": [
         "prevent heating",
         "temperature increase increases resistance"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "To stop the wire heating up / keep the temperature constant",
+            "hint": "What does a current do to the wire if it is left on?",
+            "any": [
+              [
+                "prevent*|stop*|avoid*|reduce*|limit*|minimi*",
+                "heat*|hot*|warm*|temperature"
+              ],
+              [
+                "wire|it|temperature",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without",
+                "heat*|hot*|warm*|increas*|rise*|change*|go up"
+              ],
+              [
+                "temperature",
+                "constant|same|steady|stays|control*"
+              ]
+            ]
+          },
+          {
+            "text": "Because resistance increases as temperature increases",
+            "hint": "Link the temperature of the wire to its resistance.",
+            "any": [
+              [
+                "resistance",
+                "increas*|higher|greater|goes up|rise*|bigger|more|chang*|affect*|depend*",
+                "temperature|hot*|heat*|warm*"
+              ],
+              [
+                "temperature|hot*|heat*|warm*",
+                "affect*|change*|increase*|raise*",
+                "resistance"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "hot*|heat*|temperature increas*|temperature rises",
+                  "resistance",
+                  "decreas*|lower|less|goes down|falls"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Switching off stops the wire heating up, so its temperature stays constant. This matters because the resistance of the wire increases as its temperature increases.",
+        "tests": [
+          {
+            "answer": "Switching off stops the wire heating up, so its temperature stays constant. This matters because the resistance of the wire increases as its temperature increases.",
+            "expect": 2
+          },
+          {
+            "answer": "So the wire doesn't get hot, because a hotter wire has a higher resistance.",
+            "expect": 2
+          },
+          {
+            "answer": "To stop the wire heating up.",
+            "expect": 1
+          },
+          {
+            "answer": "To save energy.",
+            "expect": 0
+          },
+          {
+            "answer": "To stop the wire getting hot, because heating lowers its resistance.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p2-current-resistance-pd-q22",
@@ -656,6 +889,63 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 430 150\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><text x=\"20\" y=\"30\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" font-weight=\"bold\">X</text><line x1=\"20\" y1=\"80\" x2=\"40\" y2=\"80\"/><line x1=\"40\" y1=\"80\" x2=\"57\" y2=\"80\"/><line x1=\"93\" y1=\"80\" x2=\"110\" y2=\"80\"/><g transform=\"translate(75 80)\"><rect x=\"-18\" y=\"-7\" width=\"36\" height=\"14\"/></g><text x=\"75\" y=\"58\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">20 Ω</text><line x1=\"110\" y1=\"80\" x2=\"127\" y2=\"80\"/><line x1=\"163\" y1=\"80\" x2=\"180\" y2=\"80\"/><g transform=\"translate(145 80)\"><rect x=\"-18\" y=\"-7\" width=\"36\" height=\"14\"/></g><text x=\"145\" y=\"58\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">20 Ω</text><line x1=\"180\" y1=\"80\" x2=\"200\" y2=\"80\"/><circle cx=\"20\" cy=\"80\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"80\" r=\"3.5\" fill=\"currentColor\"/><text x=\"250\" y=\"30\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" font-weight=\"bold\">Y</text><line x1=\"250\" y1=\"90\" x2=\"280\" y2=\"90\"/><path d=\"M280 55L280 125\"/><line x1=\"280\" y1=\"55\" x2=\"312\" y2=\"55\"/><line x1=\"348\" y1=\"55\" x2=\"380\" y2=\"55\"/><g transform=\"translate(330 55)\"><rect x=\"-18\" y=\"-7\" width=\"36\" height=\"14\"/></g><text x=\"330\" y=\"40\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">20 Ω</text><line x1=\"280\" y1=\"125\" x2=\"312\" y2=\"125\"/><line x1=\"348\" y1=\"125\" x2=\"380\" y2=\"125\"/><g transform=\"translate(330 125)\"><rect x=\"-18\" y=\"-7\" width=\"36\" height=\"14\"/></g><text x=\"330\" y=\"110\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">20 Ω</text><path d=\"M380 55L380 125\"/><line x1=\"380\" y1=\"90\" x2=\"410\" y2=\"90\"/><circle cx=\"250\" cy=\"90\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"410\" cy=\"90\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"280\" cy=\"90\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"380\" cy=\"90\" r=\"3.5\" fill=\"currentColor\"/></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Series: total resistance greater than 20 Ω (40 Ω)",
+            "hint": "Compare the series total with 20 Ω.",
+            "any": [
+              [
+                "series|x",
+                "40|greater|more|bigger|larger|higher|double*|twice|add*"
+              ]
+            ],
+            "reject": [
+              [
+                "series is less|series is smaller|series has a smaller|series has less|series has a lower|series resistance is less|series is 10|x is less|x has a lower|x is smaller|x is 10"
+              ]
+            ]
+          },
+          {
+            "text": "Parallel: total resistance less than 20 Ω",
+            "hint": "Compare the parallel total with 20 Ω.",
+            "any": [
+              [
+                "parallel|y",
+                "less|smaller|lower|10|half|decreas*|below"
+              ]
+            ],
+            "reject": [
+              [
+                "parallel is more|parallel is greater|parallel is bigger|parallel is 40|parallel is higher|parallel has a higher|parallel has more|parallel resistance is greater|parallel is larger|y is greater|y is more|y is 40|y is bigger|y has a higher|y is larger"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In series (X) the total resistance is greater than 20 Ω: it is 40 Ω. In parallel (Y) the total resistance is less than 20 Ω.",
+        "tests": [
+          {
+            "answer": "In series (X) the total resistance is greater than 20 Ω: it is 40 Ω. In parallel (Y) the total resistance is less than 20 Ω.",
+            "expect": 2
+          },
+          {
+            "answer": "X is 40 ohms, which is more than 20. Y is less than 20 ohms.",
+            "expect": 2
+          },
+          {
+            "answer": "In series the resistance is 40 Ω.",
+            "expect": 1
+          },
+          {
+            "answer": "Series is less than 20 and parallel is 40.",
+            "expect": 0
+          },
+          {
+            "answer": "They are different.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -674,7 +964,59 @@
         "more wire to pass through",
         "more collisions",
         "more opposition"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The charge has to pass through more of the wire / the electrons collide with more ions",
+            "hint": "Think about what the moving charge meets on a longer journey.",
+            "any": [
+              [
+                "more",
+                "collision*|collide*|ion*|atom*"
+              ],
+              [
+                "charge*|electron*",
+                "pass*|travel*|flow*|go*|move*",
+                "more|further|longer|greater distance"
+              ]
+            ]
+          },
+          {
+            "text": "So there is more opposition to the flow of charge",
+            "hint": "Say what the extra wire does to the flow of charge.",
+            "any": [
+              [
+                "more|greater|increas*",
+                "opposition|oppos*"
+              ],
+              [
+                "harder|more difficult",
+                "charge*|electron*|current|flow*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In a longer wire the charge (free electrons) has to pass through more of the wire and so collides with more ions. So there is more opposition to the flow of charge, which means the resistance is greater.",
+        "tests": [
+          {
+            "answer": "In a longer wire the charge (free electrons) has to pass through more of the wire and so collides with more ions. So there is more opposition to the flow of charge, which means the resistance is greater.",
+            "expect": 2
+          },
+          {
+            "answer": "The electrons have to travel further and collide with more ions, so it is harder for the charge to flow.",
+            "expect": 2
+          },
+          {
+            "answer": "The electrons collide with more ions.",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is longer.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-current-resistance-pd-q24",
@@ -692,7 +1034,50 @@
         "keep wire straight",
         "read at eye level",
         "clip on the mark"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Tape the wire straight along the metre rule / read the scale at eye level / place the clip exactly on the mark",
+            "hint": "Think about errors in how the length is read or how the wire lies.",
+            "any": [
+              [
+                "tape*|stick*|fix*|attach*|secure*|clamp*",
+                "rule*|ruler|straight|bench"
+              ],
+              [
+                "straight|taut|tight|kinks|stretched"
+              ],
+              [
+                "eye level|parallax|perpendicular|directly above|in line with"
+              ],
+              [
+                "clip*|crocodile",
+                "mark*|exactly|zero|0|precisely|edge"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Tape the wire straight along the metre rule, and read the scale at eye level.",
+        "tests": [
+          {
+            "answer": "Tape the wire straight along the metre rule, and read the scale at eye level.",
+            "expect": 1
+          },
+          {
+            "answer": "Make sure the wire is pulled straight along the ruler.",
+            "expect": 1
+          },
+          {
+            "answer": "Measure it carefully.",
+            "expect": 0
+          },
+          {
+            "answer": "Repeat the readings.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-current-resistance-pd-q25",
@@ -707,7 +1092,205 @@
         "Level 2 (3 to 4 marks): a method with most key steps, including measuring V and I for different lengths and calculating resistance, with some control.",
         "Level 1 (1 to 2 marks): simple statements, such as 'change the length and measure resistance'."
       ],
-      "explanation": "The mark scheme rewards a logical sequence: set up, vary length, measure V and I, calculate R, repeat, graph. Keeping the temperature constant is the key control."
+      "explanation": "The mark scheme rewards a logical sequence: set up, vary length, measure V and I, calculate R, repeat, graph. Keeping the temperature constant is the key control.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Ammeter (and supply, switch) in series with the wire",
+            "hint": "Say how the current meter is connected.",
+            "any": [
+              [
+                "ammeter",
+                "series"
+              ]
+            ],
+            "reject": [
+              [
+                "ammeter in parallel|ammeter is in parallel|ammeter connected in parallel|ammeter across|ammeter is connected across|ammeter should be in parallel|ammeter placed in parallel|ammeter is placed in parallel"
+              ]
+            ]
+          },
+          {
+            "text": "Voltmeter across the wire between the clips",
+            "hint": "Say how the voltage meter is connected.",
+            "any": [
+              [
+                "voltmeter",
+                "parallel|across"
+              ]
+            ],
+            "reject": [
+              [
+                "voltmeter in series|voltmeter is in series|voltmeter connected in series|voltmeter should be in series|voltmeter placed in series|voltmeter is placed in series"
+              ]
+            ]
+          },
+          {
+            "text": "Use a range of lengths, e.g. 10 cm to 100 cm in 10 cm steps (clip moved along a metre rule)",
+            "hint": "Describe how the length is changed and over what range.",
+            "any": [
+              [
+                "length*",
+                "10|different|range|step*|interval*|vary|varied|change*|increas*|move*"
+              ],
+              [
+                "clip*|crocodile",
+                "move*|slide*|different|10"
+              ]
+            ]
+          },
+          {
+            "text": "Repeat each length and calculate a mean",
+            "hint": "How do you make the results more reliable?",
+            "any": [
+              [
+                "repeat*"
+              ],
+              [
+                "mean|average"
+              ]
+            ]
+          },
+          {
+            "text": "Calculate R = V ÷ I for each length",
+            "hint": "How is the resistance found from the readings?",
+            "any": [
+              [
+                "r v i|resistance is v i|resistance is v divided by i|resistance is v over i|resistance is potential difference divided by current|resistance is voltage divided by current|resistance is pd divided by current|resistance equals v divided by i|resistance equals potential difference divided by current|resistance equals voltage divided by current|resistance v i|resistance v divided by i|resistance v over i|r v divided by i|r v over i|r v ÷ i|resistance potential difference current|resistance pd current|resistance voltage current|resistance potential difference divided by current|resistance pd divided by current|resistance voltage divided by current|potential difference divided by current|pd divided by current|voltage divided by current|v divided by i|v over i|v i r|v ir|divid the potential difference by the current|divids the potential difference by the current|divide the potential difference by the current|divides the potential difference by the current|divided the potential difference by the current|dividd the potential difference by the current|dividing the potential difference by the current|divider the potential difference by the current|dividest the potential difference by the current|dividion the potential difference by the current|dividions the potential difference by the current|divid the pd by the current|divids the pd by the current|divide the pd by the current|divides the pd by the current|divided the pd by the current|dividd the pd by the current|dividing the pd by the current|divider the pd by the current|dividest the pd by the current|dividion the pd by the current|dividions the pd by the current|divid the voltage by the current|divids the voltage by the current|divide the voltage by the current|divides the voltage by the current|divided the voltage by the current|dividd the voltage by the current|dividing the voltage by the current|divider the voltage by the current|dividest the voltage by the current|dividion the voltage by the current|dividions the voltage by the current|divid v by i|divids v by i|divide v by i|divides v by i|divided v by i|dividd v by i|dividing v by i|divider v by i|dividest v by i|dividion v by i|dividions v by i|divid the voltmeter reading by the ammeter reading|divids the voltmeter reading by the ammeter reading|divide the voltmeter reading by the ammeter reading|divides the voltmeter reading by the ammeter reading|divided the voltmeter reading by the ammeter reading|dividd the voltmeter reading by the ammeter reading|dividing the voltmeter reading by the ammeter reading|divider the voltmeter reading by the ammeter reading|dividest the voltmeter reading by the ammeter reading|dividion the voltmeter reading by the ammeter reading|dividions the voltmeter reading by the ammeter reading"
+              ]
+            ],
+            "reject": [
+              [
+                "r v x i|r i v|r i x v|r i divided by v|resistance current voltage|resistance current potential difference|resistance current pd|current divided by voltage|current divided by potential difference|current divided by pd|i divided by v|resistance v x i|resistance voltage x current|resistance voltage times current|resistance potential difference x current|resistance potential difference times current|resistance voltage multiplied by current"
+              ]
+            ]
+          },
+          {
+            "text": "Plot resistance against length and draw a line of best fit (straight line through origin: proportional)",
+            "hint": "How should the results be processed and shown?",
+            "any": [
+              [
+                "graph|plot*"
+              ],
+              [
+                "line of best fit|best fit"
+              ],
+              [
+                "proportional"
+              ]
+            ]
+          },
+          {
+            "text": "Switch off between readings / low current to keep the temperature constant",
+            "hint": "What must be done so the wire's temperature does not change?",
+            "any": [
+              [
+                "switch off|switchs off|switche off|switches off|switched off|switchd off|switching off|switcher off|switchest off|switchion off|switchions off|turn off|turns off|turne off|turnes off|turned off|turnd off|turning off|turner off|turnest off|turnion off|turnions off|switch it off|turn it off|switch the circuit off|turn the circuit off"
+              ],
+              [
+                "temperature",
+                "constant|same|steady|control*"
+              ],
+              [
+                "low|small",
+                "current"
+              ],
+              [
+                "wire|it",
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without",
+                "heat*|hot*|warm*"
+              ]
+            ]
+          },
+          {
+            "text": "Same wire material and diameter; safety: wire can get hot, don't touch it, low pd",
+            "hint": "Mention other fair-test controls or a safety point.",
+            "any": [
+              [
+                "same|constant|control*|keep",
+                "material|diameter|thickness|type of wire|metal"
+              ],
+              [
+                "not|no|never|cannot|cant|dont|doesnt|isnt|arent|wont|without",
+                "touch*"
+              ],
+              [
+                "wire",
+                "hot|burn*"
+              ],
+              [
+                "low",
+                "potential difference|pd|p.d|voltage|voltage supply|power supply"
+              ]
+            ]
+          }
+        ],
+        "method": true,
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "requires": [
+              1,
+              2,
+              3,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "requires": [
+              3,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "requires": [
+              3,
+              5
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Tape a constantan wire along a metre rule. Connect a low-voltage supply, a switch and an ammeter in series with the wire using crocodile clips, with one clip at 0 cm. Connect a voltmeter in parallel across the wire between the clips. Set the other clip at 10 cm, switch on, record the current and the potential difference, then switch off. Repeat for lengths up to 100 cm in 10 cm steps. Repeat each length three times and calculate a mean. Calculate R = V ÷ I for each length. Plot a graph of resistance against length and draw a line of best fit. Switch off between readings to keep the temperature of the wire constant, and use the same wire so the material and diameter stay the same. Do not touch the wire while the current flows because it can get hot.",
+        "tests": [
+          {
+            "answer": "Tape a constantan wire along a metre rule. Connect a low-voltage supply, a switch and an ammeter in series with the wire using crocodile clips, with one clip at 0 cm. Connect a voltmeter in parallel across the wire between the clips. Set the other clip at 10 cm, switch on, record the current and the potential difference, then switch off. Repeat for lengths up to 100 cm in 10 cm steps. Repeat each length three times and calculate a mean. Calculate R = V ÷ I for each length. Plot a graph of resistance against length and draw a line of best fit. Switch off between readings to keep the temperature of the wire constant, and use the same wire so the material and diameter stay the same. Do not touch the wire while the current flows because it can get hot.",
+            "expect": 6
+          },
+          {
+            "answer": "Put the ammeter in series and the voltmeter across the wire. Change the length in 10 cm steps from 10 cm to 100 cm. Work out R = V / I. Repeat and find a mean. Plot a graph of resistance against length. Switch off between readings so the temperature stays constant.",
+            "expect": 6
+          },
+          {
+            "answer": "Ammeter in series and voltmeter in parallel. Measure V and I for different lengths and calculate R = V / I.",
+            "expect": 4
+          },
+          {
+            "answer": "Change the length and measure the resistance.",
+            "expect": 1
+          },
+          {
+            "answer": "Measure the wire with a ruler.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-current-resistance-pd-q26",
@@ -721,7 +1304,135 @@
         "Level 2 (3 to 4 marks): correct measurement method and correct expected results for both arrangements with an explanation.",
         "Level 1 (1 to 2 marks): some correct description of the circuit or the expected results."
       ],
-      "explanation": "Total resistance is found from R = V ÷ I using the total pd and the main current. Series adds; parallel gives less than the smallest resistor because there are more paths."
+      "explanation": "Total resistance is found from R = V ÷ I using the total pd and the main current. Series adds; parallel gives less than the smallest resistor because there are more paths.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Record V and I and calculate R = V ÷ I",
+            "hint": "How is each total resistance found?",
+            "any": [
+              [
+                "r v i|resistance is v i|resistance is v divided by i|resistance is v over i|resistance is potential difference divided by current|resistance is voltage divided by current|resistance is pd divided by current|resistance equals v divided by i|resistance equals potential difference divided by current|resistance equals voltage divided by current|resistance v i|resistance v divided by i|resistance v over i|r v divided by i|r v over i|r v ÷ i|resistance potential difference current|resistance pd current|resistance voltage current|resistance potential difference divided by current|resistance pd divided by current|resistance voltage divided by current|potential difference divided by current|pd divided by current|voltage divided by current|v divided by i|v over i|v i r|v ir|divid the potential difference by the current|divids the potential difference by the current|divide the potential difference by the current|divides the potential difference by the current|divided the potential difference by the current|dividd the potential difference by the current|dividing the potential difference by the current|divider the potential difference by the current|dividest the potential difference by the current|dividion the potential difference by the current|dividions the potential difference by the current|divid the pd by the current|divids the pd by the current|divide the pd by the current|divides the pd by the current|divided the pd by the current|dividd the pd by the current|dividing the pd by the current|divider the pd by the current|dividest the pd by the current|dividion the pd by the current|dividions the pd by the current|divid the voltage by the current|divids the voltage by the current|divide the voltage by the current|divides the voltage by the current|divided the voltage by the current|dividd the voltage by the current|dividing the voltage by the current|divider the voltage by the current|dividest the voltage by the current|dividion the voltage by the current|dividions the voltage by the current|divid v by i|divids v by i|divide v by i|divides v by i|divided v by i|dividd v by i|dividing v by i|divider v by i|dividest v by i|dividion v by i|dividions v by i|divid the voltmeter reading by the ammeter reading|divids the voltmeter reading by the ammeter reading|divide the voltmeter reading by the ammeter reading|divides the voltmeter reading by the ammeter reading|divided the voltmeter reading by the ammeter reading|dividd the voltmeter reading by the ammeter reading|dividing the voltmeter reading by the ammeter reading|divider the voltmeter reading by the ammeter reading|dividest the voltmeter reading by the ammeter reading|dividion the voltmeter reading by the ammeter reading|dividions the voltmeter reading by the ammeter reading"
+              ]
+            ],
+            "reject": [
+              [
+                "r v x i|r i v|r i x v|r i divided by v|resistance current voltage|resistance current potential difference|resistance current pd|current divided by voltage|current divided by potential difference|current divided by pd|i divided by v|resistance v x i|resistance voltage x current|resistance voltage times current|resistance potential difference x current|resistance potential difference times current|resistance voltage multiplied by current"
+              ]
+            ]
+          },
+          {
+            "text": "Voltmeter across both resistors together / the pair; ammeter in the main circuit (series)",
+            "hint": "Where do the meters go to measure the TOTAL resistance?",
+            "any": [
+              [
+                "voltmeter",
+                "across|parallel",
+                "both|pair|combination|two resistors|whole|all"
+              ],
+              [
+                "ammeter",
+                "main|series"
+              ]
+            ],
+            "reject": [
+              [
+                "ammeter in parallel|ammeter is in parallel|ammeter connected in parallel|ammeter across|ammeter is connected across|ammeter should be in parallel|ammeter placed in parallel|ammeter is placed in parallel"
+              ]
+            ]
+          },
+          {
+            "text": "Series: expect about 32 Ω, the sum of the two",
+            "hint": "Predict the series total.",
+            "any": [
+              [
+                "32"
+              ],
+              [
+                "series",
+                "add*|sum|total of|plus"
+              ]
+            ]
+          },
+          {
+            "text": "Parallel: expect a value less than 10 Ω (less than the smallest resistor)",
+            "hint": "Predict the parallel total compared with the resistors.",
+            "any": [
+              [
+                "less than 10|lower than 10|smaller than 10|less than the smallest|smaller than the smallest|lower than the smallest|less than either|lower than either|smaller than either|less than a|lower than a|below 10|under 10|6.9|7 ω|7 ohm*"
+              ]
+            ]
+          },
+          {
+            "text": "In series the charge must pass through both resistors, so the total resistance increases",
+            "hint": "Explain the series result in terms of the charge.",
+            "any": [
+              [
+                "series",
+                "both|each|every|all",
+                "pass*|go*|flow*|travel*|through"
+              ]
+            ]
+          },
+          {
+            "text": "In parallel there are two paths, so more current flows for the same potential difference, so the total resistance decreases",
+            "hint": "Explain the parallel result in terms of paths and current.",
+            "any": [
+              [
+                "two|more|extra|multiple|several|different",
+                "path*|route*|branch*|way*"
+              ],
+              [
+                "more current",
+                "same"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Connect A and B in series with the ammeter and supply, with the voltmeter across both resistors together. Record V and I and calculate R = V ÷ I; expect about 32 Ω, the sum of the two, because in series the charge must pass through both resistors. Then connect A and B in parallel, with the voltmeter across the pair and the ammeter in the main circuit, and again calculate R = V ÷ I. Expect a value less than 10 Ω, less than the smallest resistor, because there are two paths so more current flows for the same potential difference.",
+        "tests": [
+          {
+            "answer": "Connect A and B in series with the ammeter and supply, with the voltmeter across both resistors together. Record V and I and calculate R = V ÷ I; expect about 32 Ω, the sum of the two, because in series the charge must pass through both resistors. Then connect A and B in parallel, with the voltmeter across the pair and the ammeter in the main circuit, and again calculate R = V ÷ I. Expect a value less than 10 Ω, less than the smallest resistor, because there are two paths so more current flows for the same potential difference.",
+            "expect": 4
+          },
+          {
+            "answer": "Put the voltmeter across both resistors and the ammeter in the main circuit, and use R = V / I. Series should give 32 ohms because the charge goes through both. Parallel should be less than 10 ohms because there are two paths for the current.",
+            "expect": 4
+          },
+          {
+            "answer": "Series gives 32 Ω and parallel gives less than 10 Ω.",
+            "expect": 2
+          },
+          {
+            "answer": "Measure the resistance with the meters.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-current-resistance-pd-q27",
@@ -740,7 +1451,50 @@
         "volts",
         "amperes",
         "ohms"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "V = I R",
+            "hint": "Write the equation with potential difference as the subject.",
+            "any": [
+              [
+                "v i r|v ir|v i x r|v equals i times r|potential difference current resistance|pd current resistance|voltage current resistance|potential difference current x resistance|pd current x resistance|voltage current x resistance|potential difference equals current times resistance|voltage equals current times resistance|potential difference current times resistance|voltage current times resistance|pd current times resistance|potential difference current multiplied by resistance|voltage current multiplied by resistance"
+              ]
+            ]
+          },
+          {
+            "text": "V in volts, I in amperes, R in ohms",
+            "hint": "Give the unit for each of the three quantities.",
+            "any": [
+              [
+                "volt*",
+                "amp*",
+                "ohm*|ω"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "V = I R. Potential difference V is in volts, current I is in amperes and resistance R is in ohms.",
+        "tests": [
+          {
+            "answer": "V = I R. Potential difference V is in volts, current I is in amperes and resistance R is in ohms.",
+            "expect": 2
+          },
+          {
+            "answer": "Potential difference = current × resistance, measured in volts, amps and ohms.",
+            "expect": 2
+          },
+          {
+            "answer": "V = I R",
+            "expect": 1
+          },
+          {
+            "answer": "P = I V, in watts.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-current-resistance-pd-q28",

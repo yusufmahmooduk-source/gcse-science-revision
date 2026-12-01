@@ -771,7 +771,52 @@
       "markScheme": [
         "1 mark: to identify anomalous results / calculate a mean / check results are repeatable / reduce the effect of random errors"
       ],
-      "explanation": "Repeats let you spot anomalies and calculate a mean, which is a better estimate of the true value than a single reading."
+      "explanation": "Repeats let you spot anomalies and calculate a mean, which is a better estimate of the true value than a single reading.",
+      "rubric": {
+        "points": [
+          {
+            "text": "To identify anomalous results / calculate a mean / check results are repeatable / reduce the effect of random errors",
+            "hint": "What can you do with several readings that you cannot do with one?",
+            "any": [
+              [
+                "anomal*|outlier*"
+              ],
+              [
+                "mean|average"
+              ],
+              [
+                "repeatab*"
+              ],
+              [
+                "check*",
+                "consistent|similar|agree|same"
+              ],
+              [
+                "random error*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "To identify anomalous results and calculate a mean.",
+        "tests": [
+          {
+            "answer": "To calculate a mean.",
+            "expect": 1
+          },
+          {
+            "answer": "To spot anomalies.",
+            "expect": 1
+          },
+          {
+            "answer": "To make it a fair test.",
+            "expect": 0
+          },
+          {
+            "answer": "To make it more accurate.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-chemical-measurements-q19",
@@ -788,7 +833,40 @@
       "markScheme": [
         "1 mark: the smallest change in the quantity that the instrument can measure (show)"
       ],
-      "explanation": "A balance with a resolution of 0.01 g can show changes as small as 0.01 g."
+      "explanation": "A balance with a resolution of 0.01 g can show changes as small as 0.01 g.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The smallest change in the quantity that the instrument can measure (show)",
+            "hint": "Think about the smallest step the instrument can show.",
+            "any": [
+              [
+                "smallest|smaller",
+                "change|difference|division|increment|interval|step|graduation"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The resolution is the smallest change in the quantity being measured that the instrument can show.",
+        "tests": [
+          {
+            "answer": "The smallest change it can measure.",
+            "expect": 1
+          },
+          {
+            "answer": "The smallest scale division.",
+            "expect": 1
+          },
+          {
+            "answer": "How accurate the instrument is.",
+            "expect": 0
+          },
+          {
+            "answer": "How big the instrument is.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-chemical-measurements-q20",
@@ -805,7 +883,52 @@
         "1 mark: precise results have a small spread (repeat values close together)",
         "1 mark: accurate results are close to the true value"
       ],
-      "explanation": "Results can be precise without being accurate, for example if every reading is wrong by the same amount because of a systematic error."
+      "explanation": "Results can be precise without being accurate, for example if every reading is wrong by the same amount because of a systematic error.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Precise results have a small spread (repeat values close together)",
+            "hint": "Describe what precise results look like when you repeat them.",
+            "any": [
+              {
+                "terms": [
+                  "precis*",
+                  "close together|close to each other|close to one another|small spread|little spread|similar|small range|agree|consistent|cluster*|not spread out|low spread"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Accurate results are close to the true value",
+            "hint": "What are accurate results close to?",
+            "any": [
+              {
+                "terms": [
+                  "accura*",
+                  "true value|actual value|real value|correct value|accepted value|true answer|right value"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Precise results have a small spread, so repeat values are close together. Accurate results are close to the true value.",
+        "tests": [
+          {
+            "answer": "Precise means the repeats are close together. Accurate means close to the true value.",
+            "expect": 2
+          },
+          {
+            "answer": "Accurate results are close to the true value.",
+            "expect": 1
+          },
+          {
+            "answer": "Precise and accurate both mean correct.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-chemical-measurements-q21",
@@ -827,7 +950,63 @@
         "1 mark: the burette has smaller scale divisions (better resolution, for example 0.1 cm³ divisions)",
         "1 mark: so it can measure smaller changes in volume and the reading uncertainty is smaller"
       ],
-      "explanation": "A burette has 0.1 cm³ divisions and can be read to the nearest 0.05 cm³, while a 100 cm³ measuring cylinder has divisions of 1 cm³."
+      "explanation": "A burette has 0.1 cm³ divisions and can be read to the nearest 0.05 cm³, while a 100 cm³ measuring cylinder has divisions of 1 cm³.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The burette has smaller scale divisions (better resolution, for example 0.1 cm³ divisions)",
+            "hint": "Compare the scales of the two instruments.",
+            "any": [
+              [
+                "smaller|finer|more|better|higher|0.1|closer",
+                "division*|scale|graduation*|resolution|increment*|marking*|lines"
+              ],
+              [
+                "measuring cylinder",
+                "larger|bigger|wider|1 cm",
+                "division*|scale|graduation*|increment*"
+              ]
+            ],
+            "reject": [
+              [
+                "measuring cylinder has smaller|measuring cylinder has better|measuring cylinder has a better|measuring cylinder has finer|measuring cylinder has a higher resolution"
+              ]
+            ]
+          },
+          {
+            "text": "So it can measure smaller changes in volume and the reading uncertainty is smaller",
+            "hint": "What does the finer scale let you read?",
+            "any": [
+              [
+                "smaller|small|tiny",
+                "change*|difference*"
+              ],
+              [
+                "0.05"
+              ],
+              [
+                "nearest|to within",
+                "0.05|0.1|half a division|half a scale division"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The burette has smaller scale divisions (0.1 cm³) than the measuring cylinder (1 cm³), so it has a better resolution. This means it can measure smaller changes in volume and can be read to the nearest 0.05 cm³, so the reading uncertainty is smaller.",
+        "tests": [
+          {
+            "answer": "The burette has smaller divisions, so it can measure smaller changes in volume.",
+            "expect": 2
+          },
+          {
+            "answer": "The burette has better resolution.",
+            "expect": 1
+          },
+          {
+            "answer": "The burette is more accurate.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-chemical-measurements-q22",
@@ -870,7 +1049,72 @@
         "1 mark: 42 cm³ is anomalous",
         "1 mark: leave it out when calculating the mean (or repeat the measurement)"
       ],
-      "explanation": "42 cm³ is far from the other three values. The mean of the rest is (31 + 30 + 31) ÷ 3 = 30.7 cm³."
+      "explanation": "42 cm³ is far from the other three values. The mean of the rest is (31 + 30 + 31) ÷ 3 = 30.7 cm³.",
+      "rubric": {
+        "points": [
+          {
+            "text": "42 cm³ is anomalous",
+            "hint": "Which value does not fit the pattern?",
+            "any": [
+              [
+                "42|trial 3|third trial|third result|3rd"
+              ]
+            ],
+            "reject": [
+              [
+                "30 is anomal*|31 is anomal*|trial 1 is anomal*|trial 2 is anomal*|trial 4 is anomal*"
+              ]
+            ]
+          },
+          {
+            "text": "Leave it out when calculating the mean (or repeat the measurement)",
+            "hint": "What should happen to it when processing the results?",
+            "any": [
+              [
+                "leave|ignore|exclude|discard|remove|left out|leaving|disregard",
+                "mean|average|calculat*|it|result"
+              ],
+              [
+                "not|dont|shouldnt",
+                "use|include",
+                "mean|average|calculat*"
+              ],
+              [
+                "repeat*|redo|do it again"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "use|include",
+                  "it",
+                  "mean|average"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "42 cm³ (trial 3) is anomalous. The student should leave it out when calculating the mean, or repeat that measurement.",
+        "tests": [
+          {
+            "answer": "42 is anomalous. Ignore it when calculating the mean.",
+            "expect": 2
+          },
+          {
+            "answer": "42 cm³",
+            "expect": 1
+          },
+          {
+            "answer": "42 is anomalous and they should include it in the mean.",
+            "expect": 1
+          },
+          {
+            "answer": "The results are all fine.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-chemical-measurements-q23",
@@ -914,7 +1158,81 @@
         "1 mark: B: range 2.4, uncertainty ± 1.2 cm³",
         "1 mark: A's results are more precise / have lower uncertainty"
       ],
-      "explanation": "The same mean can hide very different spreads. A's narrow range gives much lower uncertainty than B's."
+      "explanation": "The same mean can hide very different spreads. A's narrow range gives much lower uncertainty than B's.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A: range 0.2, uncertainty ± 0.1 cm³",
+            "hint": "Work out the range and uncertainty for student A.",
+            "any": [
+              [
+                "0.1"
+              ],
+              [
+                "range",
+                "0.2"
+              ]
+            ]
+          },
+          {
+            "text": "B: range 2.4, uncertainty ± 1.2 cm³",
+            "hint": "Work out the range and uncertainty for student B.",
+            "any": [
+              [
+                "1.2"
+              ],
+              [
+                "range",
+                "2.4"
+              ]
+            ]
+          },
+          {
+            "text": "A's results are more precise / have lower uncertainty",
+            "hint": "Which student's results are better, and in what way?",
+            "any": [
+              {
+                "terms": [
+                  "student a|a has|a is|a had|a was|a results|a got|results of a|set a",
+                  "more precise|lower uncertainty|smaller uncertainty|less uncertain*|smaller range|narrower|less spread|smaller spread|lower range"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "student b|b has|b is|b had|b was|b results|b got|results of b|set b",
+                  "less precise|higher uncertainty|larger uncertainty|bigger uncertainty|more uncertain*|larger range|bigger range|more spread|wider"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "student b is more precise|b is more precise|b has a lower uncertainty|b has lower uncertainty|b has the lower uncertainty|b has a smaller uncertainty|b is less uncertain|student b has a lower|student b has lower"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Student A has a range of 20.3 − 20.1 = 0.2 cm³, so the uncertainty is ± 0.1 cm³. Student B has a range of 21.4 − 19.0 = 2.4 cm³, so the uncertainty is ± 1.2 cm³. Student A's results have the lower uncertainty, so they are more precise.",
+        "tests": [
+          {
+            "answer": "A is ± 0.1 cm³ and B is ± 1.2 cm³, so student A has a lower uncertainty.",
+            "expect": 3
+          },
+          {
+            "answer": "Student A is more precise.",
+            "expect": 1
+          },
+          {
+            "answer": "They have the same mean so they are the same.",
+            "expect": 0
+          },
+          {
+            "answer": "A is ± 0.1 and B is ± 1.2, so student B is more precise.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "c3-chemical-measurements-q24",
@@ -932,7 +1250,49 @@
         "1 mark: a systematic error affects every reading in the same way (by the same amount)",
         "1 mark: so the mean is shifted too; repeating only reduces random errors"
       ],
-      "explanation": "For example, a balance that reads 0.5 g too high makes every reading 0.5 g too high, so the mean is also 0.5 g too high."
+      "explanation": "For example, a balance that reads 0.5 g too high makes every reading 0.5 g too high, so the mean is also 0.5 g too high.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A systematic error affects every reading in the same way (by the same amount)",
+            "hint": "How does a systematic error affect each reading?",
+            "any": [
+              [
+                "same|every|all|each|always|consistent*",
+                "amount|way|direction|reading*|measurement*|time|value*|result*"
+              ]
+            ]
+          },
+          {
+            "text": "So the mean is shifted too; repeating only reduces random errors",
+            "hint": "What happens to the mean, and which errors does repeating help with?",
+            "any": [
+              [
+                "mean|average",
+                "wrong|shift*|still|too high|too low|also|same error|affected|incorrect|off"
+              ],
+              [
+                "random"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A systematic error affects every reading by the same amount in the same direction. So when you take a mean, the mean is shifted by the same amount too. Repeating only reduces the effect of random errors.",
+        "tests": [
+          {
+            "answer": "It changes every reading by the same amount, so the mean is still wrong.",
+            "expect": 2
+          },
+          {
+            "answer": "The error is the same every time.",
+            "expect": 1
+          },
+          {
+            "answer": "Because the student made a mistake.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-chemical-measurements-q25",
@@ -970,7 +1330,127 @@
         "Level 2 (3 to 4 marks): correct mean, range, uncertainty and final form, with a sensible improvement.",
         "Level 1 (1 to 2 marks): mean or range correct, with limited further working."
       ],
-      "explanation": "Mean 61 s, range 6 s, uncertainty 3 s, so 61 ± 3 s. Reducing human timing error or doing more repeats would reduce the uncertainty."
+      "explanation": "Mean 61 s, range 6 s, uncertainty 3 s, so 61 ± 3 s. Reducing human timing error or doing more repeats would reduce the uncertainty.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Mean = (64 + 58 + 62 + 60) ÷ 4 = 244 ÷ 4 = 61 s",
+            "hint": "Calculate the mean.",
+            "any": [
+              [
+                "61"
+              ],
+              {
+                "terms": [
+                  "244",
+                  "4"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Range = 64 − 58 = 6 s",
+            "hint": "Calculate the range.",
+            "any": [
+              [
+                "range",
+                "6|6s"
+              ],
+              {
+                "terms": [
+                  "64",
+                  "58",
+                  "6|6s"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Uncertainty = 6 ÷ 2 = 3 s",
+            "hint": "Work out the uncertainty from the range.",
+            "any": [
+              [
+                "uncertaint*|half",
+                "3|3s"
+              ],
+              {
+                "terms": [
+                  "6",
+                  "2",
+                  "3"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Result 61 ± 3 s",
+            "hint": "Write the result in the form mean ± uncertainty.",
+            "any": [
+              {
+                "terms": [
+                  "61",
+                  "3 s|3s|3 seconds|3"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Improvement: more repeats, cut the magnesium more carefully to the same length, same person timing consistently, or use a data logger",
+            "hint": "Suggest a way to reduce the uncertainty.",
+            "any": [
+              [
+                "more|extra|further",
+                "repeat*|trials|readings|measurements"
+              ],
+              [
+                "same|equal|identical|careful*",
+                "length|mass|size|piece*|strip*"
+              ],
+              [
+                "same person|data logger|light gate|sensor|automatic|reaction time"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Mean = (64 + 58 + 62 + 60) ÷ 4 = 244 ÷ 4 = 61 s. Range = 64 − 58 = 6 s, so the uncertainty = 6 ÷ 2 = 3 s. The result is 61 ± 3 s. To reduce the uncertainty, the student could cut each strip of magnesium to exactly the same length, so the results are closer together.",
+        "tests": [
+          {
+            "answer": "Mean = 244 ÷ 4 = 61 s. Range = 6 s.",
+            "expect": 2
+          },
+          {
+            "answer": "Mean = 61 s, range = 6 s, uncertainty = 3 s, so the result is 61 ± 3 s. Do more repeats so the mean is better.",
+            "expect": 4
+          },
+          {
+            "answer": "The times are all about 60 s.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-chemical-measurements-q26",
@@ -1017,7 +1497,198 @@
         "Level 2 (3 to 4 marks): some correct calculations with a comparison of precision or accuracy and at least one source of error.",
         "Level 1 (1 to 2 marks): a simple comparison, for example 'student 2 is better', with little supporting calculation."
       ],
-      "explanation": "Student 2's results (224 ± 2 cm³) are both more precise and more accurate than Student 1's (184.5 ± 13 cm³). Both are below 240 cm³, which points to systematic errors such as gas escaping or dissolving."
+      "explanation": "Student 2's results (224 ± 2 cm³) are both more precise and more accurate than Student 1's (184.5 ± 13 cm³). Both are below 240 cm³, which points to systematic errors such as gas escaping or dissolving.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Student 1 mean = 738 ÷ 4 = 184.5 cm³",
+            "hint": "Calculate student 1's mean.",
+            "any": [
+              [
+                "184.5|184|185"
+              ]
+            ]
+          },
+          {
+            "text": "Student 1 range 26; uncertainty ± 13 cm³",
+            "hint": "Calculate student 1's uncertainty.",
+            "any": [
+              [
+                "13"
+              ],
+              [
+                "range",
+                "26"
+              ]
+            ]
+          },
+          {
+            "text": "Student 2 mean = 896 ÷ 4 = 224 cm³",
+            "hint": "Calculate student 2's mean.",
+            "any": [
+              [
+                "224"
+              ]
+            ]
+          },
+          {
+            "text": "Student 2 range 4; uncertainty ± 2 cm³",
+            "hint": "Calculate student 2's uncertainty.",
+            "any": [
+              [
+                "range",
+                "4"
+              ],
+              [
+                "uncertaint*|±",
+                "2"
+              ]
+            ]
+          },
+          {
+            "text": "Student 2 more precise (smaller range)",
+            "hint": "Which set of results is more precise?",
+            "any": [
+              {
+                "terms": [
+                  "student 2|student two|second student",
+                  "more precise|smaller range|lower uncertainty|smaller uncertainty|less spread|closer together"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "student 1|student one|first student",
+                  "less precise|larger range|bigger range|higher uncertainty|more spread"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "student 1 is more precise|student 1 has a smaller range|student 1 results are more precise|student 1 has more precise"
+              ]
+            ]
+          },
+          {
+            "text": "Student 2 closer to 240 so more accurate",
+            "hint": "Which set of results is more accurate?",
+            "any": [
+              {
+                "terms": [
+                  "student 2|student two|second student",
+                  "more accurate|closer to 240|closer to the expected|closer to the true"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "student 1|student one|first student",
+                  "less accurate|further from"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "student 1 is more accurate|student 1 results are more accurate|student 1 has more accurate"
+              ]
+            ]
+          },
+          {
+            "text": "Both below the expected value: gas escapes before the bung is fitted, CO₂ dissolves in water (Student 1), or impure marble chips",
+            "hint": "Suggest why the volumes are lower than expected.",
+            "any": [
+              [
+                "gas|co2|co₂|carbon dioxide",
+                "escap*|lost|leak*|dissolv*|soluble"
+              ],
+              [
+                "impur*"
+              ]
+            ]
+          },
+          {
+            "text": "Gas syringe has better resolution and less gas is lost than collecting over water",
+            "hint": "Compare the two methods of collecting gas.",
+            "any": [
+              [
+                "gas syringe|syringe",
+                "better|more precise|less gas|resolution|no water|not dissolve|smaller division*|more accurate"
+              ],
+              [
+                "water",
+                "dissolv*|soluble"
+              ]
+            ]
+          },
+          {
+            "text": "Improvements such as a divided flask, more repeats or using a gas syringe",
+            "hint": "Suggest an improvement.",
+            "any": [
+              [
+                "divided flask|tube|string|tie|bung|seal*"
+              ],
+              [
+                "more|extra",
+                "repeat*"
+              ],
+              [
+                "use|both|student 1 should",
+                "gas syringe|syringe"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Student 1: mean = 738 ÷ 4 = 184.5 cm³, range = 196 − 170 = 26 cm³, so uncertainty = ± 13 cm³. Student 2: mean = 896 ÷ 4 = 224 cm³, range = 226 − 222 = 4 cm³, so uncertainty = ± 2 cm³. Student 2's results are more precise because they have a smaller range. Student 2's mean is closer to the expected 240 cm³, so student 2's results are also more accurate. Both means are below 240 cm³ because some gas escapes before the bung is put in, and carbon dioxide dissolves in the water that Student 1 collected it over. A gas syringe has better resolution and less gas is lost, which is why Student 2's results are better. Both students could use a divided flask so the reactants mix after the bung is in, and do more repeats.",
+        "tests": [
+          {
+            "answer": "Student 1 mean = 184.5 cm³ and student 2 mean = 224 cm³. Student 2 is more accurate because it is closer to 240.",
+            "expect": 3
+          },
+          {
+            "answer": "Student 2 is better.",
+            "expect": 0
+          },
+          {
+            "answer": "Student 1 mean = 184.5. Student 2 mean = 224.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "c3-chemical-measurements-q27",
@@ -1031,7 +1702,127 @@
         "Level 2 (3 to 4 marks): clear, ordered steps including anomalies, mean, range, uncertainty and the final form.",
         "Level 1 (1 to 2 marks): one or two correct steps, for example calculating a mean."
       ],
-      "explanation": "The order matters: remove anomalies first, then calculate the mean and the range, and finally the uncertainty as half the range."
+      "explanation": "The order matters: remove anomalies first, then calculate the mean and the range, and finally the uncertainty as half the range.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Look for any anomalous results and leave them out (or repeat those measurements)",
+            "hint": "What should you check for first?",
+            "any": [
+              [
+                "anomal*|outlier*|doesnt fit|do not fit|dont fit"
+              ]
+            ]
+          },
+          {
+            "text": "Add the remaining values and divide by the number of values to find the mean",
+            "hint": "How do you find the mean?",
+            "any": [
+              [
+                "add*|sum|total",
+                "divid*|÷"
+              ],
+              [
+                "add*|sum|total",
+                "5|five|number of"
+              ],
+              [
+                "mean|average",
+                "divid*|sum|add*"
+              ]
+            ]
+          },
+          {
+            "text": "Find the range (largest − smallest)",
+            "hint": "How do you find the spread of the results?",
+            "any": [
+              [
+                "range"
+              ],
+              [
+                "largest|highest|biggest|maximum",
+                "smallest|lowest|minimum"
+              ]
+            ]
+          },
+          {
+            "text": "Uncertainty = range ÷ 2",
+            "hint": "How is the uncertainty found from the spread?",
+            "any": [
+              [
+                "uncertaint*",
+                "half|halve*|divid*|2|two"
+              ]
+            ]
+          },
+          {
+            "text": "Write the result as mean ± uncertainty with units",
+            "hint": "How should the final result be written?",
+            "any": [
+              [
+                "mean|average",
+                "±|plus or minus|plus minus|uncertaint*",
+                "unit*"
+              ],
+              [
+                "mean",
+                "plus or minus|±"
+              ]
+            ]
+          },
+          {
+            "text": "Give a sensible number of decimal places",
+            "hint": "How many decimal places or significant figures?",
+            "any": [
+              [
+                "decimal place*|significant figure*|same number of digits|sig fig*|same precision"
+              ]
+            ]
+          }
+        ],
+        "method": true,
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "requires": [
+              3,
+              4
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "First look for any anomalous results that do not fit the pattern and leave them out, or repeat those measurements. Then add the remaining values and divide by the number of values to find the mean. Next find the range by subtracting the smallest value from the largest. The uncertainty is the range divided by 2. Finally, write the result as mean ± uncertainty with units, to a sensible number of decimal places.",
+        "tests": [
+          {
+            "answer": "Take out any anomalous results. Add the rest up and divide by how many there are to get the mean. Find the range from the largest minus the smallest value and halve it to get the uncertainty.",
+            "expect": 4
+          },
+          {
+            "answer": "Add them up and divide by 5 to get the mean.",
+            "expect": 1
+          },
+          {
+            "answer": "Find the mean and the range.",
+            "expect": 1
+          },
+          {
+            "answer": "Write them in a table.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

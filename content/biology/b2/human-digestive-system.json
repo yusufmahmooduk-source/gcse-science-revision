@@ -587,7 +587,49 @@
         "1 mark: lipase",
         "1 mark: fatty acids and glycerol"
       ],
-      "explanation": "Lipases break lipids into fatty acids and glycerol."
+      "explanation": "Lipases break lipids into fatty acids and glycerol.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Lipase",
+            "hint": "Name the enzyme that digests fats.",
+            "any": [
+              [
+                "lipase*"
+              ]
+            ]
+          },
+          {
+            "text": "Fatty acids and glycerol",
+            "hint": "Give both products of fat digestion.",
+            "any": [
+              [
+                "fatty acid*",
+                "glycerol"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Lipase. The products are fatty acids and glycerol.",
+        "tests": [
+          {
+            "answer": "Lipase. The products are fatty acids and glycerol.",
+            "expect": 2
+          },
+          {
+            "answer": "Lipase",
+            "expect": 1
+          },
+          {
+            "answer": "Lipase breaks fat down into glucose.",
+            "expect": 1
+          },
+          {
+            "answer": "Amylase, amino acids",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-human-digestive-system-q17",
@@ -608,7 +650,62 @@
         "1 mark: add Benedict's reagent and heat in a (hot) water bath (about 75 °C) for a few minutes",
         "1 mark: colour changes from blue to green / yellow / brick-red if sugar is present"
       ],
-      "explanation": "The mixture must be heated. The final colour depends on how much sugar is present: green for a little, brick-red for a lot."
+      "explanation": "The mixture must be heated. The final colour depends on how much sugar is present: green for a little, brick-red for a lot.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Add Benedict's reagent and heat in a (hot) water bath (about 75 °C) for a few minutes",
+            "hint": "Name the reagent and the extra step this test needs.",
+            "any": [
+              [
+                "benedict*",
+                "heat*|water bath|warm*|boil*|75"
+              ]
+            ]
+          },
+          {
+            "text": "Colour changes from blue to green / yellow / brick-red if sugar is present",
+            "hint": "Give the colour change for a positive result.",
+            "any": [
+              {
+                "terms": [
+                  "blue",
+                  "green|yellow|orange|brick red|brick-red|red"
+                ],
+                "ordered": true
+              },
+              [
+                "brick red|brick-red|orange|green|yellow",
+                "turn*|change*|goes|becomes|positive|sugar|present|colour|color"
+              ]
+            ],
+            "reject": [
+              [
+                "blue-black|blue black|purple|lilac"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Add Benedict's reagent to the food solution and heat it in a hot water bath at about 75 °C for a few minutes. If sugar is present, the colour changes from blue to green, yellow or brick-red.",
+        "tests": [
+          {
+            "answer": "Add Benedict's reagent to the food solution and heat it in a hot water bath at about 75 °C for a few minutes. If sugar is present, the colour changes from blue to green, yellow or brick-red.",
+            "expect": 2
+          },
+          {
+            "answer": "Add Benedict's reagent and heat it.",
+            "expect": 1
+          },
+          {
+            "answer": "Add Benedict's and it turns brick red.",
+            "expect": 1
+          },
+          {
+            "answer": "Add iodine and it turns blue-black.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-human-digestive-system-q18",
@@ -627,7 +724,63 @@
         "1 mark: the active site has a specific shape",
         "1 mark: only a substrate with a complementary shape can fit into it (lock and key)"
       ],
-      "explanation": "The fit between active site and substrate is like a key in a lock. Other molecules have the wrong shape."
+      "explanation": "The fit between active site and substrate is like a key in a lock. Other molecules have the wrong shape.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The active site has a specific shape",
+            "hint": "Describe the part of the enzyme where the substrate binds.",
+            "any": [
+              [
+                "active site*",
+                "shape|specific|unique|particular"
+              ]
+            ],
+            "reject": [
+              [
+                "substrates active site|substrate has an active site|active site of the substrate|active site on the substrate"
+              ]
+            ]
+          },
+          {
+            "text": "Only a substrate with a complementary shape can fit into it (lock and key)",
+            "hint": "Say which substrate molecules can fit.",
+            "any": [
+              [
+                "complementary|fit*|match*|bind*",
+                "substrate*|molecule*"
+              ],
+              [
+                "lock and key|lock-and-key"
+              ]
+            ],
+            "reject": [
+              [
+                "substrates active site|substrate has an active site|active site of the substrate|active site on the substrate"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The active site of the enzyme has a specific shape. Only a substrate with a complementary shape can fit into the active site, like a key in a lock.",
+        "tests": [
+          {
+            "answer": "The active site of the enzyme has a specific shape. Only a substrate with a complementary shape can fit into the active site, like a key in a lock.",
+            "expect": 2
+          },
+          {
+            "answer": "The active site has a specific shape.",
+            "expect": 1
+          },
+          {
+            "answer": "Enzymes are specific.",
+            "expect": 0
+          },
+          {
+            "answer": "Because the substrate's active site only fits one enzyme.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-human-digestive-system-q19",
@@ -648,7 +801,86 @@
         "1 mark: giving the optimum pH for enzymes in the small intestine",
         "1 mark: emulsifies fat into small droplets, increasing surface area for lipase"
       ],
-      "explanation": "Both roles increase the rate of fat digestion by lipase."
+      "explanation": "Both roles increase the rate of fat digestion by lipase.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Bile is alkaline and neutralises hydrochloric acid from the stomach",
+            "hint": "Say what bile does to the acid from the stomach.",
+            "any": [
+              [
+                "neutralis*|neutraliz*",
+                "acid*"
+              ],
+              [
+                "alkal*",
+                "acid*"
+              ]
+            ],
+            "reject": [
+              [
+                "bile is an enzyme|bile is a enzyme|bile digests fat*|bile breaks down fat into fatty|bile breaks down fats into fatty|bile breaks down fates into fatty|bile breaks down fate into fatty|bile breaks down fated into fatty|bile breaks down fatd into fatty|bile breaks down fating into fatty|bile breaks down faty into fatty|bile breaks down faties into fatty|bile breaks fat into fatty|bile breaks fats into fatty|bile breaks fates into fatty|bile breaks fate into fatty|bile breaks fated into fatty|bile breaks fatd into fatty|bile breaks fating into fatty|bile breaks faty into fatty|bile breaks faties into fatty|bile breaks down lipids into|bile is acidic|bile is an acid|bile contains lipase|bile is a lipase"
+              ]
+            ]
+          },
+          {
+            "text": "Giving the optimum pH for enzymes in the small intestine",
+            "hint": "Say why changing the pH matters for the enzymes.",
+            "any": [
+              [
+                "optimum|best|ideal|right|suitable|correct",
+                "ph|enzyme*|condition*"
+              ]
+            ],
+            "reject": [
+              [
+                "bile is an enzyme|bile is a enzyme|bile digests fat*|bile breaks down fat into fatty|bile breaks down fats into fatty|bile breaks down fates into fatty|bile breaks down fate into fatty|bile breaks down fated into fatty|bile breaks down fatd into fatty|bile breaks down fating into fatty|bile breaks down faty into fatty|bile breaks down faties into fatty|bile breaks fat into fatty|bile breaks fats into fatty|bile breaks fates into fatty|bile breaks fate into fatty|bile breaks fated into fatty|bile breaks fatd into fatty|bile breaks fating into fatty|bile breaks faty into fatty|bile breaks faties into fatty|bile breaks down lipids into|bile is acidic|bile is an acid|bile contains lipase|bile is a lipase"
+              ]
+            ]
+          },
+          {
+            "text": "Emulsifies fat into small droplets, increasing surface area for lipase",
+            "hint": "Say what bile does physically to fat.",
+            "any": [
+              [
+                "emulsif*"
+              ],
+              [
+                "small*|tiny",
+                "droplet*"
+              ],
+              [
+                "fat*|lipid*|oil*",
+                "droplet*"
+              ]
+            ],
+            "reject": [
+              [
+                "bile is an enzyme|bile is a enzyme|bile digests fat*|bile breaks down fat into fatty|bile breaks down fats into fatty|bile breaks down fates into fatty|bile breaks down fate into fatty|bile breaks down fated into fatty|bile breaks down fatd into fatty|bile breaks down fating into fatty|bile breaks down faty into fatty|bile breaks down faties into fatty|bile breaks fat into fatty|bile breaks fats into fatty|bile breaks fates into fatty|bile breaks fate into fatty|bile breaks fated into fatty|bile breaks fatd into fatty|bile breaks fating into fatty|bile breaks faty into fatty|bile breaks faties into fatty|bile breaks down lipids into|bile is acidic|bile is an acid|bile contains lipase|bile is a lipase"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Bile is alkaline, so it neutralises the hydrochloric acid from the stomach. This gives the optimum pH for the enzymes in the small intestine. Bile also emulsifies fat into small droplets, which increases the surface area for lipase to act on.",
+        "tests": [
+          {
+            "answer": "Bile is alkaline, so it neutralises the hydrochloric acid from the stomach. This gives the optimum pH for the enzymes in the small intestine. Bile also emulsifies fat into small droplets, which increases the surface area for lipase to act on.",
+            "expect": 3
+          },
+          {
+            "answer": "It neutralises acid and emulsifies fat.",
+            "expect": 2
+          },
+          {
+            "answer": "Bile helps digestion.",
+            "expect": 0
+          },
+          {
+            "answer": "Bile is an enzyme that digests fat.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-human-digestive-system-q20",
@@ -666,7 +898,49 @@
         "1 mark: so they can be absorbed through the wall of the small intestine",
         "1 mark: into the bloodstream (to be transported to cells)"
       ],
-      "explanation": "Large insoluble molecules cannot cross the intestinal lining, so they must be broken down first."
+      "explanation": "Large insoluble molecules cannot cross the intestinal lining, so they must be broken down first.",
+      "rubric": {
+        "points": [
+          {
+            "text": "So they can be absorbed through the wall of the small intestine",
+            "hint": "Say what has to happen to the molecules in the small intestine.",
+            "any": [
+              [
+                "absorb*"
+              ],
+              [
+                "pass through|passs through|passes through|passe through|passed through|passd through|passing through|passy through|passies through|diffus*|cross*|move through|moves through|movees through|movee through|moveed through|moved through|moveing through|movey through|moveies through|moving through|get through|fit through|go through|go into|enter*",
+                "wall|lining|villi|villus|intestin*|gut|membrane"
+              ]
+            ]
+          },
+          {
+            "text": "Into the bloodstream (to be transported to cells)",
+            "hint": "Say where the molecules go next.",
+            "any": [
+              [
+                "blood*|plasma|capillar*",
+                "into|enter*|transport*|carr*|absorb*|pass*|diffus*|go"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "So they can be absorbed through the wall of the small intestine into the bloodstream, which transports them to the body cells.",
+        "tests": [
+          {
+            "answer": "So they can be absorbed through the wall of the small intestine into the bloodstream, which transports them to the body cells.",
+            "expect": 2
+          },
+          {
+            "answer": "So they can be absorbed.",
+            "expect": 1
+          },
+          {
+            "answer": "So they are easier to digest.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-human-digestive-system-q21",
@@ -685,7 +959,62 @@
         "1 mark: buffer: to keep the pH at the value being tested / control pH",
         "1 mark: water bath: to keep the temperature constant, because temperature also affects enzyme activity"
       ],
-      "explanation": "pH is the independent variable, set by the buffer. Temperature is a control variable, kept constant so the test is fair."
+      "explanation": "pH is the independent variable, set by the buffer. Temperature is a control variable, kept constant so the test is fair.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Buffer: to keep the pH at the value being tested / control pH",
+            "hint": "Say what the buffer controls.",
+            "any": [
+              [
+                "buffer",
+                "ph",
+                "keep*|control*|constant|maintain*|same|set*|stay*|fix*"
+              ]
+            ],
+            "reject": [
+              [
+                "buffer keeps the temperature|buffer controls the temperature|buffer solution keeps the temperature|buffer keeps temperature"
+              ]
+            ]
+          },
+          {
+            "text": "Water bath: to keep the temperature constant, because temperature also affects enzyme activity",
+            "hint": "Say what the water bath controls.",
+            "any": [
+              [
+                "water bath|bath",
+                "temperature|temp",
+                "keep*|control*|constant|maintain*|same|stay*|fix*"
+              ]
+            ],
+            "reject": [
+              [
+                "water bath keeps the ph|water bath controls the ph|water bath keeps ph"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The buffer keeps the pH at the value being tested. The water bath keeps the temperature constant, because temperature also affects the rate of enzyme activity.",
+        "tests": [
+          {
+            "answer": "The buffer keeps the pH at the value being tested. The water bath keeps the temperature constant, because temperature also affects the rate of enzyme activity.",
+            "expect": 2
+          },
+          {
+            "answer": "The buffer keeps the pH the same. The water bath keeps it warm.",
+            "expect": 1
+          },
+          {
+            "answer": "To make it a fair test.",
+            "expect": 0
+          },
+          {
+            "answer": "The buffer keeps the temperature constant and the water bath keeps the pH constant.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-human-digestive-system-q22",
@@ -707,7 +1036,83 @@
         "1 mark: the time taken is recorded and rate calculated as 1 ÷ time",
         "1 mark: limitation: sampling every 10 s means the end point is only known to within 10 s / judging the colour change is subjective"
       ],
-      "explanation": "The end point is when starch has gone. Because samples are taken at intervals, the true time could be up to 10 s earlier; using a colorimeter or shorter intervals improves precision."
+      "explanation": "The end point is when starch has gone. Because samples are taken at intervals, the true time could be up to 10 s earlier; using a colorimeter or shorter intervals improves precision.",
+      "rubric": {
+        "points": [
+          {
+            "text": "When iodine no longer turns blue-black (stays orange-brown), all the starch has been broken down",
+            "hint": "Say how you know the end point has been reached.",
+            "any": [
+              [
+                "orange*|brown*|yellow*",
+                "starch|broken|digest*|gone|end|stays|remain*"
+              ],
+              [
+                "not|no longer|doesnt|dont|stop*",
+                "blue*|black",
+                "starch|iodine|turn*"
+              ],
+              [
+                "starch",
+                "all|completely|gone|no more|fully|broken down|digested"
+              ],
+              [
+                "no|not|none",
+                "starch",
+                "left|present|remain*"
+              ]
+            ]
+          },
+          {
+            "text": "The time taken is recorded and rate calculated as 1 ÷ time",
+            "hint": "Say what is measured and how it gives a rate.",
+            "any": [
+              [
+                "rate",
+                "1|one|divid*|inverse|over|reciprocal",
+                "time"
+              ],
+              [
+                "time*",
+                "record*|measur*|note*|stopwatch|count*|taken"
+              ]
+            ]
+          },
+          {
+            "text": "Limitation: sampling every 10 s means the end point is only known to within 10 s / judging the colour change is subjective",
+            "hint": "Give a weakness that affects how precisely the end point is found.",
+            "any": [
+              [
+                "subjective|hard to judge|difficult to judge|hard to see|difficult to see|hard to tell|difficult to tell|opinion|human error|hard to decide|difficult to decide"
+              ],
+              [
+                "10|ten",
+                "second*|s|interval*",
+                "within|precis*|accura*|exact*|between|missed|earlier|nearest|could|only|up to"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "When the iodine stays orange-brown instead of turning blue-black, all the starch has been broken down. The time taken is recorded and the rate is calculated as 1 ÷ time. A limitation is that samples are only taken every 10 seconds, so the end point is only known to within 10 seconds.",
+        "tests": [
+          {
+            "answer": "When the iodine stays orange-brown instead of turning blue-black, all the starch has been broken down. The time taken is recorded and the rate is calculated as 1 ÷ time. A limitation is that samples are only taken every 10 seconds, so the end point is only known to within 10 seconds.",
+            "expect": 3
+          },
+          {
+            "answer": "Iodine stays orange-brown when the starch is gone. The colour is hard to judge.",
+            "expect": 2
+          },
+          {
+            "answer": "Iodine turns blue-black when starch is present.",
+            "expect": 0
+          },
+          {
+            "answer": "It shows how fast the reaction goes.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-human-digestive-system-q23",
@@ -731,7 +1136,79 @@
         "1 mark: so more enzyme-substrate complexes form per second",
         "1 mark: above the optimum the enzyme is denatured: the active site changes shape so the substrate no longer fits"
       ],
-      "explanation": "The rise is about collision frequency; the fall is about loss of shape. Mentioning only one gives at most 2 marks."
+      "explanation": "The rise is about collision frequency; the fall is about loss of shape. Mentioning only one gives at most 2 marks.",
+      "rubric": {
+        "points": [
+          {
+            "text": "As temperature rises, molecules have more kinetic energy so there are more (successful) collisions between enzyme and substrate",
+            "hint": "Explain the rise in terms of how the molecules move.",
+            "any": [
+              [
+                "collision*|collide*",
+                "kinetic|energy|faster|quicker|more quickly|move*|speed"
+              ]
+            ]
+          },
+          {
+            "text": "So more enzyme-substrate complexes form per second",
+            "hint": "Say what forms more often when the molecules collide more.",
+            "any": [
+              [
+                "complex*"
+              ],
+              [
+                "substrate*",
+                "fit*|bind*|enter*",
+                "active site*",
+                "more|frequent*|often"
+              ]
+            ]
+          },
+          {
+            "text": "Above the optimum the enzyme is denatured: the active site changes shape so the substrate no longer fits",
+            "hint": "Explain the fall in terms of the enzyme's structure.",
+            "any": [
+              [
+                "denatur*",
+                "active site|shape|fit*"
+              ],
+              [
+                "active site",
+                "shape|chang*|deform*|distort*",
+                "fit*|bind*|no longer|not|cannot"
+              ]
+            ],
+            "reject": [
+              [
+                "enzymes die|enzyme dies|enzymes are killed|enzyme is killed|kills the enzyme*|killed the enzyme*|enzymes have died|enzyme has died|enzymes are dead|enzyme is dead"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Between 20 °C and 37 °C the molecules gain kinetic energy, so they move faster and there are more successful collisions between enzyme and substrate. So more enzyme-substrate complexes form per second. Above 45 °C the enzyme is denatured: the active site changes shape so the substrate no longer fits.",
+        "tests": [
+          {
+            "answer": "Between 20 °C and 37 °C the molecules gain kinetic energy, so they move faster and there are more successful collisions between enzyme and substrate. So more enzyme-substrate complexes form per second. Above 45 °C the enzyme is denatured: the active site changes shape so the substrate no longer fits.",
+            "expect": 3
+          },
+          {
+            "answer": "Molecules move faster so there are more collisions. Above 45 °C the enzyme is denatured.",
+            "expect": 1
+          },
+          {
+            "answer": "The enzyme is denatured because the active site changes shape.",
+            "expect": 1
+          },
+          {
+            "answer": "The enzymes die at high temperatures.",
+            "expect": 0
+          },
+          {
+            "answer": "It gets hotter so the reaction is faster.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-human-digestive-system-q24",
@@ -830,7 +1307,147 @@
         "Level 1 (1 to 2 marks): reagents named with some correct colours, but method unclear.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Full marks need the sample preparation, the right reagent for each test, heating for Benedict's, and correct before and after colours."
+      "explanation": "Full marks need the sample preparation, the right reagent for each test, heating for Benedict's, and correct before and after colours.",
+      "rubric": {
+        "method": true,
+        "points": [
+          {
+            "text": "Grind food with distilled water using a pestle and mortar, then filter",
+            "hint": "Describe how the food sample is prepared.",
+            "any": [
+              [
+                "grind*|crush*|pestle|mortar|blend*|mash*"
+              ],
+              [
+                "filter*"
+              ],
+              [
+                "mix*|dissolv*",
+                "water"
+              ]
+            ]
+          },
+          {
+            "text": "Starch: add iodine solution",
+            "hint": "Name the reagent for starch.",
+            "any": [
+              [
+                "iodine"
+              ]
+            ]
+          },
+          {
+            "text": "Starch: orange-brown to blue-black",
+            "hint": "Give the colour change for starch.",
+            "any": [
+              {
+                "terms": [
+                  "orange*|brown*|yellow*",
+                  "blue*|black"
+                ],
+                "ordered": true
+              },
+              [
+                "blue-black|blue black"
+              ]
+            ]
+          },
+          {
+            "text": "Sugars: add Benedict's reagent and heat in a water bath (about 75 °C)",
+            "hint": "Name the reagent for sugars and the extra step needed.",
+            "any": [
+              [
+                "benedict*",
+                "heat*|water bath|warm*|boil*|75"
+              ]
+            ]
+          },
+          {
+            "text": "Sugars: blue to green, yellow or brick-red",
+            "hint": "Give the colour change for sugars.",
+            "any": [
+              {
+                "terms": [
+                  "blue",
+                  "green|yellow|orange|brick red|brick-red|red"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Protein: add Biuret reagent",
+            "hint": "Name the reagent for protein.",
+            "any": [
+              [
+                "biuret"
+              ]
+            ]
+          },
+          {
+            "text": "Protein: blue to purple",
+            "hint": "Give the colour change for protein.",
+            "any": [
+              {
+                "terms": [
+                  "blue",
+                  "purple|lilac|violet|mauve"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Safety: eye protection; care with hot water and corrosive Biuret reagent",
+            "hint": "Give a safety precaution.",
+            "any": [
+              [
+                "goggles|eye protection|safety glasses|safety spectacles|corrosive|careful|gloves|take care"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 4,
+            "requires": [
+              4
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Grind the food with distilled water using a pestle and mortar, then filter it and divide the solution between three test tubes. For starch, add a few drops of iodine solution: it turns from orange-brown to blue-black if starch is present. For sugars, add Benedict's reagent and heat in a water bath at about 75 °C for 5 minutes: it changes from blue to green, yellow or brick-red if sugar is present. For protein, add Biuret reagent: it changes from blue to purple if protein is present. Wear eye protection and take care with the hot water and the corrosive Biuret reagent.",
+        "tests": [
+          {
+            "answer": "Grind the food with distilled water using a pestle and mortar, then filter it and divide the solution between three test tubes. For starch, add a few drops of iodine solution: it turns from orange-brown to blue-black if starch is present. For sugars, add Benedict's reagent and heat in a water bath at about 75 °C for 5 minutes: it changes from blue to green, yellow or brick-red if sugar is present. For protein, add Biuret reagent: it changes from blue to purple if protein is present. Wear eye protection and take care with the hot water and the corrosive Biuret reagent.",
+            "expect": 4
+          },
+          {
+            "answer": "Add iodine and it turns blue-black. Biuret turns from blue to purple.",
+            "expect": 3
+          },
+          {
+            "answer": "Use iodine, Benedict's and Biuret.",
+            "expect": 2
+          },
+          {
+            "answer": "Eat the food and see what it tastes like.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-human-digestive-system-q28",
@@ -846,7 +1463,175 @@
         "Level 1 (1 to 2 marks): names some enzymes or products with little organisation.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Strong answers follow the food along the gut, name where each enzyme is made, give products, and explain bile's two roles rather than just naming them."
+      "explanation": "Strong answers follow the food along the gut, name where each enzyme is made, give products, and explain bile's two roles rather than just naming them.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Mouth: salivary glands release amylase; starch begins to be broken down",
+            "hint": "Say where starch digestion starts and which glands are involved.",
+            "any": [
+              [
+                "salivary|saliva|mouth",
+                "amylase|carbohydrase|starch"
+              ]
+            ]
+          },
+          {
+            "text": "Stomach: glandular tissue releases protease and hydrochloric acid; muscular tissue churns food",
+            "hint": "Say what the stomach releases.",
+            "any": [
+              [
+                "stomach",
+                "protease|pepsin|hydrochloric|acid|churn*"
+              ]
+            ]
+          },
+          {
+            "text": "Acid gives a low pH, the optimum for stomach protease, and kills microorganisms",
+            "hint": "Explain why the stomach makes acid.",
+            "any": [
+              [
+                "acid*",
+                "optimum|low ph|ph|kill*|bacteri*|microorganism*|pathogen*"
+              ]
+            ]
+          },
+          {
+            "text": "Liver makes bile, stored in the gall bladder and released into the small intestine",
+            "hint": "Say where bile is made and stored.",
+            "any": [
+              [
+                "bile",
+                "liver|gall bladder|gallbladder"
+              ]
+            ],
+            "reject": [
+              [
+                "bile is an enzyme|bile is a enzyme|bile digests fat*|bile breaks down fat into fatty|bile breaks down fats into fatty|bile breaks down fates into fatty|bile breaks down fate into fatty|bile breaks down fated into fatty|bile breaks down fatd into fatty|bile breaks down fating into fatty|bile breaks down faty into fatty|bile breaks down faties into fatty|bile breaks fat into fatty|bile breaks fats into fatty|bile breaks fates into fatty|bile breaks fate into fatty|bile breaks fated into fatty|bile breaks fatd into fatty|bile breaks fating into fatty|bile breaks faty into fatty|bile breaks faties into fatty|bile breaks down lipids into|bile is acidic|bile is an acid|bile contains lipase|bile is a lipase"
+              ]
+            ]
+          },
+          {
+            "text": "Bile neutralises acid and emulsifies fat into small droplets, increasing surface area",
+            "hint": "Explain bile's two roles.",
+            "any": [
+              [
+                "emulsif*|droplet*|neutralis*|neutraliz*"
+              ]
+            ],
+            "reject": [
+              [
+                "bile is an enzyme|bile is a enzyme|bile digests fat*|bile breaks down fat into fatty|bile breaks down fats into fatty|bile breaks down fates into fatty|bile breaks down fate into fatty|bile breaks down fated into fatty|bile breaks down fatd into fatty|bile breaks down fating into fatty|bile breaks down faty into fatty|bile breaks down faties into fatty|bile breaks fat into fatty|bile breaks fats into fatty|bile breaks fates into fatty|bile breaks fate into fatty|bile breaks fated into fatty|bile breaks fatd into fatty|bile breaks fating into fatty|bile breaks faty into fatty|bile breaks faties into fatty|bile breaks down lipids into|bile is acidic|bile is an acid|bile contains lipase|bile is a lipase"
+              ]
+            ]
+          },
+          {
+            "text": "Pancreas releases amylase, protease and lipase into the small intestine",
+            "hint": "Name the organ that releases all three types of enzyme.",
+            "any": [
+              [
+                "pancreas|pancreatic",
+                "amylase|protease|lipase|enzyme*"
+              ]
+            ]
+          },
+          {
+            "text": "Proteins digested to amino acids",
+            "hint": "Give the product of protein digestion.",
+            "any": [
+              [
+                "amino acid*"
+              ]
+            ]
+          },
+          {
+            "text": "Fats digested to fatty acids and glycerol",
+            "hint": "Give the products of fat digestion.",
+            "any": [
+              [
+                "fatty acid*|glycerol"
+              ]
+            ]
+          },
+          {
+            "text": "Starch digested to sugars",
+            "hint": "Give the product of starch digestion.",
+            "any": [
+              [
+                "starch|amylase|carbohydrase",
+                "sugar*|glucose|maltose"
+              ]
+            ]
+          },
+          {
+            "text": "Products are small and soluble, so are absorbed into the blood through the small intestine wall",
+            "hint": "Say what happens to the products of digestion.",
+            "any": [
+              [
+                "absorb*",
+                "blood*|small intestine|wall|villi"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "In the mouth, the salivary glands release amylase, which starts breaking starch down into sugars. In the stomach, glandular tissue releases protease and hydrochloric acid, and muscular tissue churns the food. The acid gives the low pH that is the optimum for stomach protease and kills microorganisms. Protease starts to digest protein into amino acids. The liver makes bile, which is stored in the gall bladder and released into the small intestine. Bile neutralises the stomach acid and emulsifies fat into small droplets, so the surface area for lipase is increased. The pancreas releases amylase, protease and lipase into the small intestine. Here starch is broken down to sugars, protein to amino acids, and lipase breaks fat down into fatty acids and glycerol. These products are small and soluble, so they are absorbed through the wall of the small intestine into the blood.",
+        "tests": [
+          {
+            "answer": "In the mouth, the salivary glands release amylase, which starts breaking starch down into sugars. In the stomach, glandular tissue releases protease and hydrochloric acid, and muscular tissue churns the food. The acid gives the low pH that is the optimum for stomach protease and kills microorganisms. Protease starts to digest protein into amino acids. The liver makes bile, which is stored in the gall bladder and released into the small intestine. Bile neutralises the stomach acid and emulsifies fat into small droplets, so the surface area for lipase is increased. The pancreas releases amylase, protease and lipase into the small intestine. Here starch is broken down to sugars, protein to amino acids, and lipase breaks fat down into fatty acids and glycerol. These products are small and soluble, so they are absorbed through the wall of the small intestine into the blood.",
+            "expect": 6
+          },
+          {
+            "answer": "Amylase breaks starch into sugars. Protease breaks protein into amino acids. Lipase breaks fat into fatty acids and glycerol.",
+            "expect": 3
+          },
+          {
+            "answer": "Food is broken down in the stomach.",
+            "expect": 0
+          },
+          {
+            "answer": "Bile is an enzyme made in the liver that digests fat.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b2-human-digestive-system-q29",
@@ -863,7 +1648,58 @@
       "markScheme": [
         "1 mark: orange-brown (or yellow-brown) to blue-black"
       ],
-      "explanation": "Iodine is orange-brown and turns blue-black in the presence of starch."
+      "explanation": "Iodine is orange-brown and turns blue-black in the presence of starch.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Orange-brown (or yellow-brown) to blue-black",
+            "hint": "Give the starting and final colours.",
+            "any": [
+              {
+                "terms": [
+                  "orange*|brown*|yellow*",
+                  "blue*|black"
+                ],
+                "ordered": true
+              },
+              [
+                "blue-black|blue black|black|dark blue"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "blue*|black",
+                  "orange*|brown*|yellow*"
+                ],
+                "ordered": true
+              },
+              [
+                "brick red|brick-red|purple|lilac"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Orange-brown to blue-black.",
+        "tests": [
+          {
+            "answer": "Orange-brown to blue-black.",
+            "expect": 1
+          },
+          {
+            "answer": "It goes blue-black.",
+            "expect": 1
+          },
+          {
+            "answer": "Blue-black to orange-brown.",
+            "expect": 0
+          },
+          {
+            "answer": "It turns purple.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

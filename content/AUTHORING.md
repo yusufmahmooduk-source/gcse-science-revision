@@ -276,3 +276,7 @@ file if any test fails or the model answer is not full marks.
   item costs the mark.
 - Wildcards: `diffus*` matches diffuse, diffusion, diffusing. Prefer wildcards to
   listing every word form.
+- Maths symbols: the marker reads `÷`, `/` (between words) and "divided by" all as
+  "divided by", and `×` / "multiplied by" as "times". So a pattern
+  `{ "terms": ["mass", "÷", "volume"], "ordered": true }` matches "mass ÷ volume",
+  "mass / volume" and "mass divided by volume", but not "mass × volume".

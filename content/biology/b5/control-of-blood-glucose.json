@@ -627,7 +627,44 @@
       "markScheme": [
         "1 mark: glycogen"
       ],
-      "explanation": "Excess glucose is converted to glycogen for storage. Do not confuse it with glucagon."
+      "explanation": "Excess glucose is converted to glycogen for storage. Do not confuse it with glucagon.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Glycogen",
+            "hint": "Name the storage carbohydrate in animals (check the spelling against the hormone).",
+            "any": [
+              [
+                "glycogen"
+              ]
+            ],
+            "reject": [
+              [
+                "glucagon"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Glycogen",
+        "tests": [
+          {
+            "answer": "Glycogen",
+            "expect": 1
+          },
+          {
+            "answer": "glucagon",
+            "expect": 0
+          },
+          {
+            "answer": "starch",
+            "expect": 0
+          },
+          {
+            "answer": "glycogen",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b5-control-of-blood-glucose-q20",
@@ -646,7 +683,81 @@
         "1 mark: the pancreas produces / secretes insulin",
         "1 mark: insulin causes glucose to move from the blood into cells / excess glucose is converted to glycogen in liver and muscle cells"
       ],
-      "explanation": "The pancreas detects the rise and releases insulin, which lowers blood glucose."
+      "explanation": "The pancreas detects the rise and releases insulin, which lowers blood glucose.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The pancreas produces / secretes insulin",
+            "hint": "Which organ responds, and which hormone does it release?",
+            "any": [
+              [
+                "pancreas",
+                "insulin"
+              ]
+            ],
+            "reject": [
+              [
+                "pancreas",
+                "glucagon"
+              ]
+            ]
+          },
+          {
+            "text": "Insulin causes glucose to move from the blood into cells / excess glucose is converted to glycogen in liver and muscle cells",
+            "hint": "What does the hormone make glucose do?",
+            "any": [
+              {
+                "terms": [
+                  "glucose",
+                  "into|enter*|absorb*|taken up|take* up|move*",
+                  "cell*|liver|muscle*"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "glucose",
+                  "convert*|turned|stored|changed|made into|into|as",
+                  "glycogen"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "glycogen",
+                  "convert*|turned|broken|changed|into|back",
+                  "glucose"
+                ],
+                "ordered": true
+              },
+              [
+                "glucagon is converted|glucagon is turned|glucagon is broken down|glucagon turns into|converts glucagon|glucagon into glucose|glucose into glucagon|glucose to glucagon|stored as glucagon"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The pancreas produces insulin. Insulin causes glucose to move from the blood into cells, and in liver and muscle cells excess glucose is converted to glycogen for storage.",
+        "tests": [
+          {
+            "answer": "The pancreas produces insulin. Insulin causes glucose to move from the blood into cells, and in liver and muscle cells excess glucose is converted to glycogen for storage.",
+            "expect": 2
+          },
+          {
+            "answer": "The pancreas releases insulin.",
+            "expect": 1
+          },
+          {
+            "answer": "The pancreas releases glucagon which turns glycogen into glucose.",
+            "expect": 0
+          },
+          {
+            "answer": "You feel hungry.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-control-of-blood-glucose-q21",
@@ -664,7 +775,59 @@
         "1 mark: carbohydrate-controlled diet",
         "1 mark: exercise regime"
       ],
-      "explanation": "AQA names a carbohydrate-controlled diet and an exercise regime as common treatments for type 2 diabetes."
+      "explanation": "AQA names a carbohydrate-controlled diet and an exercise regime as common treatments for type 2 diabetes.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Carbohydrate-controlled diet",
+            "hint": "Think about what the person eats.",
+            "any": [
+              [
+                "carbohydrate*|carb*|sugar*|glucose",
+                "control*|low*|reduc*|less|limit*|cut*|watch*|healthy"
+              ]
+            ]
+          },
+          {
+            "text": "Exercise regime",
+            "hint": "Think about physical activity.",
+            "any": [
+              [
+                "exercis*"
+              ]
+            ]
+          },
+          {
+            "text": "(Lose weight)",
+            "hint": "Think about body mass.",
+            "any": [
+              [
+                "lose weight|weight loss|losing weight|reduce weight|lose mass|reduce body mass"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "A carbohydrate-controlled diet and an exercise regime.",
+        "tests": [
+          {
+            "answer": "A carbohydrate-controlled diet and an exercise regime.",
+            "expect": 2
+          },
+          {
+            "answer": "insulin injections and exercise",
+            "expect": 1
+          },
+          {
+            "answer": "insulin and rest",
+            "expect": 0
+          },
+          {
+            "answer": "eat more sugar and sleep",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-control-of-blood-glucose-q22",
@@ -682,7 +845,62 @@
         "1 mark: the pancreas does not produce (sufficient) insulin",
         "1 mark: so glucose is not moved from the blood into cells / not converted to glycogen"
       ],
-      "explanation": "Without enough insulin, glucose stays in the blood, giving uncontrolled high blood glucose."
+      "explanation": "Without enough insulin, glucose stays in the blood, giving uncontrolled high blood glucose.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The pancreas does not produce (sufficient) insulin",
+            "hint": "What is wrong with the pancreas in type 1 diabetes?",
+            "any": [
+              [
+                "pancreas|it|body",
+                "not|doesnt|cannot|cant|no|insufficient|enough|fails|little",
+                "insulin"
+              ]
+            ],
+            "reject": [
+              [
+                "not|dont|doesnt|no longer",
+                "respond*",
+                "insulin"
+              ],
+              [
+                "resistan*|resistant"
+              ]
+            ]
+          },
+          {
+            "text": "So glucose is not moved from the blood into cells / not converted to glycogen",
+            "hint": "What happens to the glucose as a result?",
+            "any": [
+              [
+                "glucose",
+                "not|cannot|cant|isnt|doesnt|unable|stays|remains",
+                "cell*|glycogen|blood"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The pancreas does not produce enough insulin. So glucose is not moved from the blood into cells, and is not converted to glycogen, so it stays in the blood.",
+        "tests": [
+          {
+            "answer": "The pancreas does not produce enough insulin. So glucose is not moved from the blood into cells, and is not converted to glycogen, so it stays in the blood.",
+            "expect": 2
+          },
+          {
+            "answer": "The pancreas does not make enough insulin.",
+            "expect": 1
+          },
+          {
+            "answer": "They eat too much sugar.",
+            "expect": 0
+          },
+          {
+            "answer": "Their cells do not respond to insulin.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-control-of-blood-glucose-q23",
@@ -701,7 +919,53 @@
         "1 mark: to know how much insulin to inject / when to inject",
         "1 mark: so blood glucose does not go too high or too low (which is dangerous)"
       ],
-      "explanation": "Insulin needs change with food eaten and exercise taken, so monitoring helps match the dose and avoid dangerous highs or lows."
+      "explanation": "Insulin needs change with food eaten and exercise taken, so monitoring helps match the dose and avoid dangerous highs or lows.",
+      "rubric": {
+        "points": [
+          {
+            "text": "To know how much insulin to inject / when to inject",
+            "hint": "How does the reading help with treatment?",
+            "any": [
+              [
+                "insulin",
+                "how much|dose|amount|when|inject*|adjust*"
+              ]
+            ]
+          },
+          {
+            "text": "So blood glucose does not go too high or too low (which is dangerous)",
+            "hint": "What are they trying to avoid?",
+            "any": [
+              [
+                "not|doesnt|dont|never",
+                "too high|too low"
+              ],
+              [
+                "too high|too low|dangerous*|hypo*|hyper*|safe level|normal|coma|faint*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Monitoring tells them how much insulin to inject and when to inject it, so their blood glucose does not go too high or too low, which is dangerous.",
+        "tests": [
+          {
+            "answer": "Monitoring tells them how much insulin to inject and when to inject it, so their blood glucose does not go too high or too low, which is dangerous.",
+            "expect": 2
+          },
+          {
+            "answer": "To know how much insulin to inject.",
+            "expect": 1
+          },
+          {
+            "answer": "Because they have diabetes.",
+            "expect": 0
+          },
+          {
+            "answer": "To see if they are ill.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-control-of-blood-glucose-q24",
@@ -720,7 +984,73 @@
         "1 mark: the pancreas detects the low blood glucose and produces glucagon",
         "1 mark: glucagon causes glycogen (in the liver) to be converted into glucose, which is released into the blood"
       ],
-      "explanation": "Exercise uses glucose in respiration, so blood glucose falls. Glucagon raises it again by releasing glucose from glycogen stores."
+      "explanation": "Exercise uses glucose in respiration, so blood glucose falls. Glucagon raises it again by releasing glucose from glycogen stores.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The pancreas detects the low blood glucose and produces glucagon",
+            "hint": "Which hormone does the pancreas release now?",
+            "any": [
+              [
+                "pancreas|it",
+                "glucagon"
+              ]
+            ],
+            "reject": [
+              [
+                "releas*|produc*|secret*|make*",
+                "insulin"
+              ]
+            ]
+          },
+          {
+            "text": "Glucagon causes glycogen (in the liver) to be converted into glucose, which is released into the blood",
+            "hint": "What does the hormone make the liver do?",
+            "any": [
+              {
+                "terms": [
+                  "glycogen",
+                  "convert*|turned|broken|changed|into|back",
+                  "glucose"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "glucose",
+                  "convert*|turned|stored|changed|made into|into|as",
+                  "glycogen"
+                ],
+                "ordered": true
+              },
+              [
+                "glucagon is converted|glucagon is turned|glucagon is broken down|glucagon turns into|converts glucagon|glucagon into glucose|glucose into glucagon|glucose to glucagon|stored as glucagon"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The pancreas detects the low blood glucose and produces glucagon. Glucagon causes glycogen in the liver to be converted into glucose, which is released into the blood.",
+        "tests": [
+          {
+            "answer": "The pancreas detects the low blood glucose and produces glucagon. Glucagon causes glycogen in the liver to be converted into glucose, which is released into the blood.",
+            "expect": 2
+          },
+          {
+            "answer": "The pancreas releases glucagon.",
+            "expect": 1
+          },
+          {
+            "answer": "The pancreas releases insulin, which turns glucose into glycogen.",
+            "expect": 0
+          },
+          {
+            "answer": "Glucagon is converted into glucose.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-control-of-blood-glucose-q25",
@@ -742,7 +1072,79 @@
         "1 mark: in type 2 insulin is still produced (but cells respond poorly)",
         "1 mark: controlling carbohydrate intake reduces rises in blood glucose and exercise uses glucose in respiration / helps weight loss"
       ],
-      "explanation": "In type 1 the missing insulin must be replaced. In type 2 some control remains, so reducing glucose intake and increasing glucose use can be enough."
+      "explanation": "In type 1 the missing insulin must be replaced. In type 2 some control remains, so reducing glucose intake and increasing glucose use can be enough.",
+      "rubric": {
+        "points": [
+          {
+            "text": "In type 1 the pancreas does not produce enough insulin, so insulin must be injected / diet cannot replace insulin",
+            "hint": "What does type 1 lack, and how is it replaced?",
+            "any": [
+              [
+                "type 1|type one",
+                "not|doesnt|cannot|cant|no|insufficient|enough|little",
+                "insulin"
+              ],
+              [
+                "type 1|type one",
+                "inject*"
+              ]
+            ]
+          },
+          {
+            "text": "In type 2 insulin is still produced (but cells respond poorly)",
+            "hint": "Is insulin made in type 2?",
+            "any": [
+              [
+                "type 2|type two",
+                "still|produc*|some|make*|made",
+                "insulin"
+              ],
+              [
+                "type 2|type two",
+                "not|dont|doesnt|no longer|poorly|less",
+                "respond*"
+              ],
+              [
+                "type 2|type two",
+                "resist*"
+              ]
+            ]
+          },
+          {
+            "text": "Controlling carbohydrate intake reduces rises in blood glucose and exercise uses glucose in respiration / helps weight loss",
+            "hint": "How do diet and exercise affect blood glucose?",
+            "any": [
+              [
+                "diet|carbohydrate*|sugar*",
+                "reduc*|less|lower|control*|limit*"
+              ],
+              [
+                "exercis*",
+                "use*|respir*|lower*|reduc*|weight"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In type 1 diabetes the pancreas does not produce enough insulin, so insulin must be injected because diet cannot replace it. In type 2 diabetes insulin is still produced, but the body cells respond poorly to it. Controlling carbohydrate intake reduces rises in blood glucose, and exercise uses glucose in respiration and helps weight loss.",
+        "tests": [
+          {
+            "answer": "In type 1 diabetes the pancreas does not produce enough insulin, so insulin must be injected because diet cannot replace it. In type 2 diabetes insulin is still produced, but the body cells respond poorly to it. Controlling carbohydrate intake reduces rises in blood glucose, and exercise uses glucose in respiration and helps weight loss.",
+            "expect": 3
+          },
+          {
+            "answer": "In type 1 no insulin is made so they must inject it.",
+            "expect": 1
+          },
+          {
+            "answer": "Type 2 is caused by being fat.",
+            "expect": 0
+          },
+          {
+            "answer": "Type 1 is worse than type 2.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-control-of-blood-glucose-q26",
@@ -760,7 +1162,51 @@
         "1 mark: blood glucose rises soon after a meal (as glucose is absorbed)",
         "1 mark: insulin needs to be present at that time to move glucose into cells and prevent a dangerously high level"
       ],
-      "explanation": "The timing of the injection matches the rise in blood glucose after eating."
+      "explanation": "The timing of the injection matches the rise in blood glucose after eating.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Blood glucose rises soon after a meal (as glucose is absorbed)",
+            "hint": "What happens to blood glucose after eating?",
+            "any": [
+              [
+                "glucose|sugar*",
+                "rise*|rising|increase*|go* up|high*",
+                "meal|eat*|food|absorb*"
+              ]
+            ]
+          },
+          {
+            "text": "Insulin needs to be present at that time to move glucose into cells and prevent a dangerously high level",
+            "hint": "Why must the insulin be there at that time?",
+            "any": [
+              [
+                "insulin",
+                "ready|present|already|in time|when|move*|into cell*|prevent*|stop*|lower*|absorb*|time to work"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Blood glucose rises soon after a meal as glucose is absorbed. The insulin needs to be present at that time to move glucose into cells and prevent a dangerously high blood glucose level.",
+        "tests": [
+          {
+            "answer": "Blood glucose rises soon after a meal as glucose is absorbed. The insulin needs to be present at that time to move glucose into cells and prevent a dangerously high blood glucose level.",
+            "expect": 2
+          },
+          {
+            "answer": "Blood glucose rises after a meal.",
+            "expect": 1
+          },
+          {
+            "answer": "Because they forget.",
+            "expect": 0
+          },
+          {
+            "answer": "It is easier to remember.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-control-of-blood-glucose-q27",
@@ -780,7 +1226,50 @@
         "1 mark: muscles use more glucose for respiration, which lowers blood glucose",
         "1 mark: exercise helps reduce body mass / obesity, which is a risk factor"
       ],
-      "explanation": "Exercise removes glucose from the blood for respiration and helps reduce obesity."
+      "explanation": "Exercise removes glucose from the blood for respiration and helps reduce obesity.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Muscles use more glucose for respiration, which lowers blood glucose",
+            "hint": "What do working muscles use glucose for?",
+            "any": [
+              [
+                "muscle*|respir*",
+                "glucose|sugar*"
+              ]
+            ]
+          },
+          {
+            "text": "Exercise helps reduce body mass / obesity, which is a risk factor",
+            "hint": "What else does exercise change about the body?",
+            "any": [
+              [
+                "weight|mass|obes*|fat",
+                "lose|loss|losing|reduc*|lower*|less|decreas*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "During exercise the muscles use more glucose for respiration, which lowers blood glucose. Exercise also helps to reduce body mass and obesity, which is a risk factor for type 2 diabetes.",
+        "tests": [
+          {
+            "answer": "During exercise the muscles use more glucose for respiration, which lowers blood glucose. Exercise also helps to reduce body mass and obesity, which is a risk factor for type 2 diabetes.",
+            "expect": 2
+          },
+          {
+            "answer": "It helps you lose weight.",
+            "expect": 1
+          },
+          {
+            "answer": "It makes you healthy.",
+            "expect": 0
+          },
+          {
+            "answer": "It makes more insulin.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-control-of-blood-glucose-q28",
@@ -795,7 +1284,139 @@
         "Level 1 (1 to 2 marks): a correct cause or treatment for one type, or limited comparison.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A comparison should link the cause to the treatment: no insulin means it must be injected; cells not responding means reducing glucose intake and increasing glucose use."
+      "explanation": "A comparison should link the cause to the treatment: no insulin means it must be injected; cells not responding means reducing glucose intake and increasing glucose use.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Both result in high blood glucose concentration",
+            "hint": "What do both types have in common?",
+            "any": [
+              [
+                "both|all",
+                "glucose|sugar*"
+              ]
+            ]
+          },
+          {
+            "text": "Type 1: pancreas fails to produce sufficient insulin",
+            "hint": "What causes type 1?",
+            "any": [
+              [
+                "type 1|type one|pancreas",
+                "not|doesnt|cannot|no|insufficient|enough|fail*|little",
+                "insulin"
+              ]
+            ]
+          },
+          {
+            "text": "Type 1: treated with insulin injections",
+            "hint": "How is type 1 treated?",
+            "any": [
+              [
+                "inject*",
+                "insulin"
+              ]
+            ]
+          },
+          {
+            "text": "Blood glucose monitoring",
+            "hint": "What must people with type 1 do regularly?",
+            "any": [
+              [
+                "monitor*|test*|check*|measur*",
+                "glucose|sugar*|blood"
+              ]
+            ]
+          },
+          {
+            "text": "Type 2: body cells no longer respond to insulin",
+            "hint": "What causes type 2?",
+            "any": [
+              [
+                "not|dont|doesnt|no longer|poorly|less",
+                "respond*"
+              ],
+              [
+                "resist*"
+              ]
+            ]
+          },
+          {
+            "text": "Type 2: insulin is still produced",
+            "hint": "Is insulin still made in type 2?",
+            "any": [
+              [
+                "still|some|does produce|produces|produced",
+                "insulin"
+              ]
+            ]
+          },
+          {
+            "text": "Type 2: treated with a carbohydrate-controlled diet and exercise",
+            "hint": "How is type 2 treated?",
+            "any": [
+              [
+                "diet|carbohydrate*",
+                "exercis*"
+              ]
+            ]
+          },
+          {
+            "text": "Obesity is a risk factor for type 2",
+            "hint": "What increases the risk of type 2?",
+            "any": [
+              [
+                "obes*|overweight|weight"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              3,
+              5,
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Both types result in a high blood glucose concentration. In type 1, the pancreas fails to produce enough insulin, so it is treated with insulin injections and blood glucose monitoring. In type 2, the body cells no longer respond to insulin, but insulin is still produced. Type 2 is treated with a carbohydrate-controlled diet and an exercise regime, and obesity is a risk factor.",
+        "tests": [
+          {
+            "answer": "Both types result in a high blood glucose concentration. In type 1, the pancreas fails to produce enough insulin, so it is treated with insulin injections and blood glucose monitoring. In type 2, the body cells no longer respond to insulin, but insulin is still produced. Type 2 is treated with a carbohydrate-controlled diet and an exercise regime, and obesity is a risk factor.",
+            "expect": 4
+          },
+          {
+            "answer": "Type 1 is treated with insulin injections. Type 2 is treated with diet and exercise.",
+            "expect": 2
+          },
+          {
+            "answer": "In type 1 the pancreas does not make enough insulin, so they inject insulin. In type 2 the cells do not respond to insulin, so it is treated with diet and exercise.",
+            "expect": 4
+          },
+          {
+            "answer": "Diabetes is when you have too much sugar.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b5-control-of-blood-glucose-q29",
@@ -811,7 +1432,202 @@
         "Level 1 (1 to 2 marks): one hormone described simply, or confusion between glucagon and glycogen.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Top answers describe both directions of change, name the correct hormone for each, state what happens to glycogen, and explain that this is a negative feedback cycle."
+      "explanation": "Top answers describe both directions of change, name the correct hormone for each, state what happens to glycogen, and explain that this is a negative feedback cycle.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Blood glucose is monitored by the pancreas",
+            "hint": "Which organ detects the change?",
+            "any": [
+              [
+                "pancreas",
+                "monitor*|detect*|sens*"
+              ]
+            ]
+          },
+          {
+            "text": "After a meal glucose is absorbed, so blood glucose rises",
+            "hint": "What happens to blood glucose after a meal?",
+            "any": [
+              [
+                "meal|eat*|digest*|absorb*",
+                "glucose|sugar*",
+                "rise*|increase*|high*|up"
+              ]
+            ]
+          },
+          {
+            "text": "The pancreas secretes insulin into the blood",
+            "hint": "Which hormone is released when glucose is high?",
+            "any": [
+              [
+                "pancreas|it",
+                "insulin"
+              ]
+            ]
+          },
+          {
+            "text": "Insulin causes glucose to move from the blood into cells",
+            "hint": "What does insulin do?",
+            "any": [
+              {
+                "terms": [
+                  "glucose",
+                  "into|enter*|absorb*|taken up|take* up|move*",
+                  "cell*|liver|muscle*"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "In liver and muscle cells excess glucose is converted to glycogen for storage",
+            "hint": "How is excess glucose stored?",
+            "any": [
+              {
+                "terms": [
+                  "glucose",
+                  "convert*|turned|stored|changed|made into|into|as",
+                  "glycogen"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "glucagon is converted|glucagon is turned|glucagon is broken down|glucagon turns into|converts glucagon|glucagon into glucose|glucose into glucagon|glucose to glucagon|stored as glucagon"
+              ]
+            ]
+          },
+          {
+            "text": "During exercise muscles use glucose for respiration, so blood glucose falls",
+            "hint": "What happens to blood glucose during exercise?",
+            "any": [
+              [
+                "exercis*|respir*|muscle*",
+                "glucose|sugar*",
+                "fall*|drop*|decreas*|low*|use*"
+              ]
+            ]
+          },
+          {
+            "text": "The pancreas secretes glucagon",
+            "hint": "Which hormone is released when glucose is low?",
+            "any": [
+              [
+                "glucagon",
+                "pancreas|secret*|releas*|produc*"
+              ]
+            ]
+          },
+          {
+            "text": "Glucagon causes glycogen to be converted into glucose, which is released into the blood",
+            "hint": "What does glucagon do?",
+            "any": [
+              {
+                "terms": [
+                  "glycogen",
+                  "convert*|turned|broken|changed|into|back",
+                  "glucose"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "glucagon is converted|glucagon is turned|glucagon is broken down|glucagon turns into|converts glucagon|glucagon into glucose|glucose into glucagon|glucose to glucagon|stored as glucagon"
+              ]
+            ]
+          },
+          {
+            "text": "This is negative feedback",
+            "hint": "Name the type of control.",
+            "any": [
+              [
+                "negative feedback"
+              ]
+            ]
+          },
+          {
+            "text": "The two hormones have opposite effects and keep blood glucose within a narrow range",
+            "hint": "How do the two hormones work together?",
+            "any": [
+              [
+                "opposite|antagonis*"
+              ],
+              [
+                "narrow range|constant|normal level|stable"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              3,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "points": 6,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3,
+              7
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Blood glucose is monitored by the pancreas. After a meal, carbohydrates are digested and glucose is absorbed, so blood glucose rises. The pancreas secretes insulin into the blood, which causes glucose to move from the blood into cells. In liver and muscle cells, excess glucose is converted to glycogen for storage, so blood glucose falls back to normal. Later, during exercise, muscles use glucose for respiration, so blood glucose falls. The pancreas then secretes glucagon, which causes glycogen in the liver to be converted into glucose, which is released into the blood. This is negative feedback, because each change triggers a response that reverses it. The two hormones have opposite effects and keep blood glucose within a narrow range.",
+        "tests": [
+          {
+            "answer": "Blood glucose is monitored by the pancreas. After a meal, carbohydrates are digested and glucose is absorbed, so blood glucose rises. The pancreas secretes insulin into the blood, which causes glucose to move from the blood into cells. In liver and muscle cells, excess glucose is converted to glycogen for storage, so blood glucose falls back to normal. Later, during exercise, muscles use glucose for respiration, so blood glucose falls. The pancreas then secretes glucagon, which causes glycogen in the liver to be converted into glucose, which is released into the blood. This is negative feedback, because each change triggers a response that reverses it. The two hormones have opposite effects and keep blood glucose within a narrow range.",
+            "expect": 6
+          },
+          {
+            "answer": "After a meal the pancreas releases insulin. During exercise the pancreas releases glucagon.",
+            "expect": 2
+          },
+          {
+            "answer": "After a meal blood glucose rises, so the pancreas releases insulin. Insulin makes glucose move into cells. During exercise muscles use glucose, so the pancreas releases glucagon, which converts glycogen into glucose.",
+            "expect": 5
+          },
+          {
+            "answer": "Insulin and glucagon control sugar.",
+            "expect": 0
+          },
+          {
+            "answer": "After eating, the pancreas releases glucagon, which turns glucose into glucagon.",
+            "expect": 1
+          }
+        ]
+      }
     }
   ]
 }

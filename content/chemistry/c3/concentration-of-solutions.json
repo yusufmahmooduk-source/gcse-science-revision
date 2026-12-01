@@ -629,7 +629,64 @@
       "markScheme": [
         "1 mark: the liquid in which a solute dissolves"
       ],
-      "explanation": "In most school chemistry solutions, the solvent is water."
+      "explanation": "In most school chemistry solutions, the solvent is water.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The liquid in which a solute dissolves",
+            "hint": "Describe the solvent in relation to the solute.",
+            "any": [
+              {
+                "terms": [
+                  "dissolv*",
+                  "solute|solid|substance|it"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "solute|solid|substance",
+                  "dissolv*",
+                  "in"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "in which|that|where",
+                  "solute|solid|substance|something",
+                  "dissolv*"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "substance that dissolves|solid that dissolves|thing that dissolves|chemical that dissolves|substance which dissolves|solid which dissolves"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A solvent is the liquid in which a solute dissolves.",
+        "tests": [
+          {
+            "answer": "The liquid that dissolves the solute.",
+            "expect": 1
+          },
+          {
+            "answer": "The liquid a solute dissolves in.",
+            "expect": 1
+          },
+          {
+            "answer": "The substance that dissolves.",
+            "expect": 0
+          },
+          {
+            "answer": "Water.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-concentration-of-solutions-q20",
@@ -646,7 +703,78 @@
       "markScheme": [
         "1 mark: concentration (g/dm³) = mass of solute (g) ÷ volume of solution (dm³)"
       ],
-      "explanation": "This must be recalled; it is not given in the exam."
+      "explanation": "This must be recalled; it is not given in the exam.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Concentration (g/dm³) = mass of solute (g) ÷ volume of solution (dm³)",
+            "hint": "Which quantity goes on top and which underneath?",
+            "any": [
+              {
+                "terms": [
+                  "concentration",
+                  "mass",
+                  "volume"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "c",
+                  "m",
+                  "v"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "mass",
+                  "times|multiplied by|x",
+                  "volume"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "volume",
+                  "divided by|over",
+                  "mass"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "concentration",
+                  "volume",
+                  "mass"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "concentration (g/dm³) = mass of solute (g) ÷ volume of solution (dm³)",
+        "tests": [
+          {
+            "answer": "concentration = mass ÷ volume",
+            "expect": 1
+          },
+          {
+            "answer": "concentration = volume ÷ mass",
+            "expect": 0
+          },
+          {
+            "answer": "concentration = mass times volume",
+            "expect": 0
+          },
+          {
+            "answer": "It is how strong the solution is.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-concentration-of-solutions-q21",
@@ -664,7 +792,66 @@
         "1 mark: a concentrated solution has a large mass of solute in a given volume",
         "1 mark: a dilute solution has a small mass of solute in a given volume"
       ],
-      "explanation": "Concentration compares the amount of solute with the volume of solution."
+      "explanation": "Concentration compares the amount of solute with the volume of solution.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A concentrated solution has a large mass of solute in a given volume",
+            "hint": "Describe a concentrated solution in terms of solute and volume.",
+            "any": [
+              {
+                "terms": [
+                  "concentrated",
+                  "more|lot|large|high*|greater|big",
+                  "solute|mass|particle*|substance",
+                  "volume|dm³|dm3|per|water|solvent|given|same"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "A dilute solution has a small mass of solute in a given volume",
+            "hint": "Describe a dilute solution in terms of solute and volume.",
+            "any": [
+              {
+                "terms": [
+                  "dilute",
+                  "less|little|small|low*|fewer|not much",
+                  "solute|mass|particle*|substance",
+                  "volume|dm³|dm3|per|water|solvent|given|same"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "concentrated",
+                  "more",
+                  "solute|mass",
+                  "than",
+                  "dilute"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "A concentrated solution has a large mass of solute in a given volume of solution. A dilute solution has a small mass of solute in the same volume.",
+        "tests": [
+          {
+            "answer": "Concentrated has more solute in the same volume. Dilute has less solute in the same volume.",
+            "expect": 2
+          },
+          {
+            "answer": "A concentrated solution has a lot of solute per dm³.",
+            "expect": 1
+          },
+          {
+            "answer": "Concentrated is strong and dilute is weak.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-concentration-of-solutions-q22",
@@ -682,7 +869,45 @@
         "1 mark: the unit g/dm³ needs the volume in dm³",
         "1 mark: 500 ÷ 1000 = 0.500 dm³"
       ],
-      "explanation": "Using 500 instead of 0.500 would make the concentration 1000 times too small."
+      "explanation": "Using 500 instead of 0.500 would make the concentration 1000 times too small.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The unit g/dm³ needs the volume in dm³",
+            "hint": "Look at the units of the concentration.",
+            "any": [
+              [
+                "dm³|dm3|cubic decimet*",
+                "unit*|g dm³|g dm3|because|needs|must|has to|should|per"
+              ]
+            ]
+          },
+          {
+            "text": "500 ÷ 1000 = 0.500 dm³",
+            "hint": "Give the volume in the new unit.",
+            "any": [
+              [
+                "0.5|0.500|0.50"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The concentration is in g/dm³, so the volume must be in dm³, not cm³. 500 ÷ 1000 = 0.500 dm³.",
+        "tests": [
+          {
+            "answer": "The unit is g/dm³ so the volume must be in dm³. 0.5 dm³.",
+            "expect": 2
+          },
+          {
+            "answer": "0.5 dm³",
+            "expect": 1
+          },
+          {
+            "answer": "Because it is too big. 5 dm³",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-concentration-of-solutions-q23",
@@ -700,7 +925,62 @@
         "1 mark: concentration increases",
         "1 mark: because there is a greater mass of solute in each dm³ of solution (concentration is proportional to mass)"
       ],
-      "explanation": "With a fixed volume, concentration is directly proportional to the mass of solute."
+      "explanation": "With a fixed volume, concentration is directly proportional to the mass of solute.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Concentration increases",
+            "hint": "Does the concentration go up or down?",
+            "any": [
+              [
+                "concentration|it",
+                "increas*|higher|goes up|rises|bigger|greater"
+              ],
+              [
+                "more concentrated"
+              ]
+            ],
+            "reject": [
+              [
+                "concentration decreases|concentration goes down|concentration is lower|less concentrated|more dilute"
+              ]
+            ]
+          },
+          {
+            "text": "Because there is a greater mass of solute in each dm³ of solution (concentration is proportional to mass)",
+            "hint": "Explain using the mass of solute per volume.",
+            "any": [
+              [
+                "more|greater|larger|higher|bigger",
+                "mass|solute|particle*",
+                "per|each|same volume|every|dm³|dm3|volume|same amount"
+              ],
+              [
+                "proportional"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The concentration increases because there is a greater mass of solute in each dm³ of solution.",
+        "tests": [
+          {
+            "answer": "The concentration increases because there is more solute per dm³.",
+            "expect": 2
+          },
+          {
+            "answer": "It gets more concentrated.",
+            "expect": 1
+          },
+          {
+            "answer": "The concentration decreases because there is more solute.",
+            "expect": 0
+          },
+          {
+            "answer": "It changes.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-concentration-of-solutions-q24",
@@ -719,7 +999,78 @@
         "1 mark: the volume of solution increases",
         "1 mark: so the concentration decreases (less solute per dm³)"
       ],
-      "explanation": "Only the solvent is added. The same solute is spread through a larger volume."
+      "explanation": "Only the solvent is added. The same solute is spread through a larger volume.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The mass of solute stays the same",
+            "hint": "What happens to the mass of solute?",
+            "any": [
+              [
+                "mass|solute",
+                "same|unchanged|constant|not change|doesnt change|dont change|stays|stay|no change"
+              ]
+            ],
+            "reject": [
+              [
+                "mass decreases|mass of solute decreases|mass increases|mass of solute increases"
+              ]
+            ]
+          },
+          {
+            "text": "The volume of solution increases",
+            "hint": "What happens to the volume?",
+            "any": [
+              [
+                "volume",
+                "increas*|bigger|larger|goes up|more|greater|rises"
+              ]
+            ],
+            "reject": [
+              [
+                "volume decreases|volume goes down"
+              ]
+            ]
+          },
+          {
+            "text": "So the concentration decreases (less solute per dm³)",
+            "hint": "What happens to the concentration, and why?",
+            "any": [
+              [
+                "concentration",
+                "decreas*|lower|less|goes down|falls|smaller|weaker|reduc*"
+              ],
+              [
+                "more dilute"
+              ]
+            ],
+            "reject": [
+              [
+                "concentration increases|concentration goes up"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The mass of solute stays the same, because only water is added. The volume of solution increases. So the concentration decreases, because there is less solute in each dm³.",
+        "tests": [
+          {
+            "answer": "The mass stays the same, the volume increases and the concentration decreases.",
+            "expect": 3
+          },
+          {
+            "answer": "The concentration decreases.",
+            "expect": 1
+          },
+          {
+            "answer": "Everything decreases.",
+            "expect": 0
+          },
+          {
+            "answer": "The mass of solute decreases, the volume increases and the concentration decreases.",
+            "expect": 2
+          }
+        ]
+      }
     },
     {
       "id": "c3-concentration-of-solutions-q25",
@@ -756,7 +1107,56 @@
         "1 mark: X: 12 ÷ 0.400 = 30 g/dm³; Y: 18 ÷ 0.750 = 24 g/dm³",
         "1 mark: X is more concentrated"
       ],
-      "explanation": "Y has more solute in total, but it is spread through a larger volume, so its concentration is lower."
+      "explanation": "Y has more solute in total, but it is spread through a larger volume, so its concentration is lower.",
+      "rubric": {
+        "points": [
+          {
+            "text": "X: 12 ÷ 0.400 = 30 g/dm³; Y: 18 ÷ 0.750 = 24 g/dm³",
+            "hint": "Work out the concentration of each solution in g/dm³.",
+            "any": [
+              [
+                "30"
+              ],
+              [
+                "24"
+              ]
+            ]
+          },
+          {
+            "text": "X is more concentrated",
+            "hint": "Which is more concentrated?",
+            "any": [
+              {
+                "terms": [
+                  "x|solution x",
+                  "more concentrated|higher concentration|greater concentration|most concentrated|higher|greater|bigger"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "y is more concentrated|y is the more|y has a higher|y has the higher|y is higher|y is greater|y has a greater|solution y is more"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "X: 400 cm³ = 0.400 dm³, so concentration = 12 ÷ 0.400 = 30 g/dm³. Y: 750 cm³ = 0.750 dm³, so concentration = 18 ÷ 0.750 = 24 g/dm³. So X is more concentrated.",
+        "tests": [
+          {
+            "answer": "X = 30 g/dm³ and Y = 24 g/dm³ so X is more concentrated.",
+            "expect": 2
+          },
+          {
+            "answer": "X = 30 g/dm³",
+            "expect": 1
+          },
+          {
+            "answer": "Y, because it has more solute.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-concentration-of-solutions-q26",
@@ -770,7 +1170,127 @@
         "Level 2 (3 to 4 marks): correct mass calculated (2.0 g) with a clear, workable method making the final volume of solution 250 cm³.",
         "Level 1 (1 to 2 marks): mass calculated or a simple method given, but not both."
       ],
-      "explanation": "Mass = concentration × volume = 2.0 g. The solute should be dissolved and then made up to a total volume of 250 cm³, not added to 250 cm³ of water."
+      "explanation": "Mass = concentration × volume = 2.0 g. The solute should be dissolved and then made up to a total volume of 250 cm³, not added to 250 cm³ of water.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Volume = 250 ÷ 1000 = 0.250 dm³",
+            "hint": "Convert the volume to dm³.",
+            "any": [
+              [
+                "0.25|0.250"
+              ]
+            ]
+          },
+          {
+            "text": "Mass = 8.0 × 0.250 = 2.0 g",
+            "hint": "Calculate the mass needed.",
+            "any": [
+              [
+                "2.0 g|2 g|2g|2.0g|2.00 g|2 grams|2.0 grams"
+              ]
+            ]
+          },
+          {
+            "text": "Weigh 2.0 g of sodium chloride on a balance",
+            "hint": "How should the solid be measured?",
+            "any": [
+              [
+                "weigh*|balance|scales"
+              ]
+            ]
+          },
+          {
+            "text": "Dissolve in a small volume of distilled water in a beaker, stirring",
+            "hint": "How should the solid be dissolved?",
+            "any": [
+              [
+                "dissolv*",
+                "water|beaker"
+              ]
+            ]
+          },
+          {
+            "text": "Transfer to a 250 cm³ volumetric flask, rinsing the beaker into the flask",
+            "hint": "What container is used to make an exact volume?",
+            "any": [
+              [
+                "volumetric|rins*"
+              ]
+            ]
+          },
+          {
+            "text": "Add distilled water up to the mark (total volume 250 cm³)",
+            "hint": "How do you make sure the final volume is exactly right?",
+            "any": [
+              [
+                "make* up|top* up|fill*|add* water|add* distilled water|up to",
+                "mark|line|250"
+              ],
+              [
+                "total volume",
+                "250"
+              ]
+            ],
+            "reject": [
+              [
+                "to 250 cm³ of water|in 250 cm³ of water|into 250 cm³ of water|to 250 cm3 of water|in 250 cm3 of water|into 250 cm3 of water|250 cm³ of water|250 cm3 of water"
+              ]
+            ]
+          },
+          {
+            "text": "Stopper and invert to mix",
+            "hint": "How do you make sure the solution is the same throughout?",
+            "any": [
+              [
+                "invert*|shake|upside down|stopper"
+              ]
+            ]
+          }
+        ],
+        "method": true,
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "requires": [
+              2,
+              6
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Volume = 250 ÷ 1000 = 0.250 dm³. Mass = concentration × volume = 8.0 × 0.250 = 2.0 g. Weigh 2.0 g of sodium chloride on a balance. Dissolve it in a small volume of distilled water in a beaker, stirring. Pour the solution into a 250 cm³ volumetric flask and rinse the beaker into the flask. Add distilled water up to the mark. Put in the stopper and invert the flask to mix.",
+        "tests": [
+          {
+            "answer": "0.25 dm³ × 8.0 = 2.0 g. Weigh 2.0 g on a balance and dissolve it in water. Pour into a volumetric flask and add water up to the 250 cm³ mark.",
+            "expect": 4
+          },
+          {
+            "answer": "Mass = 8.0 × 0.25 = 2.0 g",
+            "expect": 2
+          },
+          {
+            "answer": "Weigh 2.0 g of salt and add it to 250 cm³ of water.",
+            "expect": 2
+          },
+          {
+            "answer": "Mix salt and water.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-concentration-of-solutions-q27",
@@ -805,7 +1325,148 @@
         "Level 2 (3 to 4 marks): mass of solute or volume correct, with some explanation of dilution.",
         "Level 1 (1 to 2 marks): simple statements, for example 'add water to make it weaker', with little calculation."
       ],
-      "explanation": "15 g of solute is needed, which is in 100 cm³ of concentrate. Adding water to 5.0 dm³ keeps the 15 g but spreads it through 50 times the volume, giving 3.0 g/dm³."
+      "explanation": "15 g of solute is needed, which is in 100 cm³ of concentrate. Adding water to 5.0 dm³ keeps the 15 g but spreads it through 50 times the volume, giving 3.0 g/dm³.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Mass of solute needed in diluted feed = 3.0 × 5.0 = 15 g",
+            "hint": "How much solute must end up in the diluted feed?",
+            "any": [
+              [
+                "15"
+              ]
+            ]
+          },
+          {
+            "text": "Volume of concentrate = 15 ÷ 150 = 0.10 dm³ = 100 cm³",
+            "hint": "What volume of concentrate contains that mass?",
+            "any": [
+              [
+                "0.1|0.10|100 cm*|100"
+              ]
+            ]
+          },
+          {
+            "text": "Add water to make the total volume 5.0 dm³",
+            "hint": "How is the diluted feed made up?",
+            "any": [
+              [
+                "add*|make* up|top* up|dilute*",
+                "5 dm*|5.0 dm*|total|5.0|5"
+              ]
+            ]
+          },
+          {
+            "text": "The mass of solute stays the same (15 g) when water is added",
+            "hint": "What happens to the mass of solute on dilution?",
+            "any": [
+              [
+                "mass|solute",
+                "same|unchanged|constant|not change|doesnt change|dont change|stays|stay|no change"
+              ]
+            ],
+            "reject": [
+              [
+                "mass decreases|mass of solute decreases"
+              ]
+            ]
+          },
+          {
+            "text": "The volume increases 50 times",
+            "hint": "What happens to the volume?",
+            "any": [
+              [
+                "volume",
+                "increas*|bigger|larger|50|more|greater"
+              ]
+            ]
+          },
+          {
+            "text": "So the concentration decreases by a factor of 50 (150 ÷ 50 = 3.0 g/dm³)",
+            "hint": "What happens to the concentration?",
+            "any": [
+              [
+                "concentration",
+                "decreas*|lower|less|smaller|falls|reduc*|50"
+              ]
+            ],
+            "reject": [
+              [
+                "concentration increases"
+              ]
+            ]
+          },
+          {
+            "text": "Too concentrated may damage plant roots (by osmosis) or waste money",
+            "hint": "What could go wrong if the feed is too strong?",
+            "any": [
+              [
+                "too concentrated|too strong|too high|too much|more concentrated",
+                "damage*|harm*|kill*|osmosis|burn*|waste*|water out|dehydrat*|wilt*|lose water"
+              ]
+            ]
+          },
+          {
+            "text": "Too dilute may not give enough nutrients",
+            "hint": "What could go wrong if the feed is too weak?",
+            "any": [
+              [
+                "too dilute|too weak|too low|too little",
+                "nutrient*|mineral*|not enough|grow*|feed|food"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              2
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              2
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "The diluted feed must contain 3.0 × 5.0 = 15 g of solute. The volume of concentrate that contains 15 g is 15 ÷ 150 = 0.10 dm³, which is 100 cm³. The gardener adds water to this to make a total volume of 5.0 dm³. When water is added, the mass of solute stays the same (15 g), but the volume increases 50 times, so the concentration decreases by a factor of 50, from 150 to 3.0 g/dm³. The concentration must be controlled because if it is too concentrated it could damage the roots by drawing water out by osmosis and waste money, and if it is too dilute the plants will not get enough nutrients.",
+        "tests": [
+          {
+            "answer": "15 g needed. 15 ÷ 150 = 0.1 dm³ of concentrate. The mass of solute stays the same but the volume increases, so the concentration decreases.",
+            "expect": 5
+          },
+          {
+            "answer": "Mass needed = 15 g so 0.1 dm³ of plant food.",
+            "expect": 2
+          },
+          {
+            "answer": "Add water to make it weaker.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

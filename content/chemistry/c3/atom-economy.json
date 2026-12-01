@@ -612,7 +612,51 @@
       "markScheme": [
         "1 mark: (Mr of desired product from equation ÷ sum of Mr of all reactants from equation) × 100"
       ],
-      "explanation": "This must be recalled. Use values from the balanced equation, including coefficients."
+      "explanation": "This must be recalled. Use values from the balanced equation, including coefficients.",
+      "rubric": {
+        "points": [
+          {
+            "text": "(Mr of desired product from equation ÷ sum of Mr of all reactants from equation) × 100",
+            "hint": "Say which mass goes on top, which goes underneath, and what you multiply by.",
+            "any": [
+              {
+                "terms": [
+                  "desired|wanted|useful|required",
+                  "product*",
+                  "reactant*",
+                  "100"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "reactant*",
+                  "divided by|over",
+                  "product*"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Percentage atom economy = (Mr of desired product from the equation ÷ sum of Mr of all reactants from the equation) × 100",
+        "tests": [
+          {
+            "answer": "atom economy = Mr of desired product ÷ total Mr of all reactants × 100",
+            "expect": 1
+          },
+          {
+            "answer": "mass of product ÷ mass of reactants × 100",
+            "expect": 0
+          },
+          {
+            "answer": "actual yield ÷ theoretical yield × 100",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-atom-economy-q19",
@@ -629,7 +673,50 @@
       "markScheme": [
         "1 mark: a product of a reaction that is not the desired (wanted) product"
       ],
-      "explanation": "By-products lower the atom economy, unless they can be used."
+      "explanation": "By-products lower the atom economy, unless they can be used.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A product of a reaction that is not the desired (wanted) product",
+            "hint": "How does a by-product differ from the product you are trying to make?",
+            "any": [
+              [
+                "not|isnt|arent",
+                "desired|wanted|useful|required|needed|main",
+                "product*"
+              ],
+              [
+                "unwanted|undesired|waste|side|extra|additional|second",
+                "product*"
+              ],
+              [
+                "as well as|alongside|in addition to|besides",
+                "desired|wanted|main|useful",
+                "product*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A by-product is a product of a reaction that is not the desired product.",
+        "tests": [
+          {
+            "answer": "A product that is not wanted.",
+            "expect": 1
+          },
+          {
+            "answer": "An unwanted product made in the reaction.",
+            "expect": 1
+          },
+          {
+            "answer": "A type of product.",
+            "expect": 0
+          },
+          {
+            "answer": "The main product of a reaction.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-atom-economy-q20",
@@ -650,7 +737,53 @@
         "1 mark: less waste produced / fewer resources used (sustainable development)",
         "1 mark: lower costs / more profit (economic reasons)"
       ],
-      "explanation": "The specification gives both sustainability and economic reasons."
+      "explanation": "The specification gives both sustainability and economic reasons.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Less waste produced / fewer resources used (sustainable development)",
+            "hint": "Give a reason linked to waste or resources.",
+            "any": [
+              [
+                "less|reduc*|fewer|minimi*|lower|little",
+                "waste*"
+              ],
+              [
+                "sustainab*"
+              ],
+              [
+                "fewer|less|conserv*|sav*|efficient",
+                "resource*|raw material*|reactant*|starting material*"
+              ]
+            ]
+          },
+          {
+            "text": "Lower costs / more profit (economic reasons)",
+            "hint": "Give a reason linked to money.",
+            "any": [
+              [
+                "cheap*|cost*|profit*|money|econom*|expens*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Less waste is produced. Lower costs mean more profit.",
+        "tests": [
+          {
+            "answer": "Less waste. Cheaper.",
+            "expect": 2
+          },
+          {
+            "answer": "It is faster, less waste",
+            "expect": 1
+          },
+          {
+            "answer": "Better for the environment. Faster reaction.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-atom-economy-q21",
@@ -669,7 +802,50 @@
         "1 mark: atom economy is calculated from the balanced equation and shows the fraction of reactant mass that ends up in the desired product",
         "1 mark: percentage yield compares the mass of product actually made with the maximum theoretical mass"
       ],
-      "explanation": "One is about atoms lost to by-products in theory; the other is about product lost or not formed in practice."
+      "explanation": "One is about atoms lost to by-products in theory; the other is about product lost or not formed in practice.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Atom economy is calculated from the balanced equation and shows the fraction of reactant mass that ends up in the desired product",
+            "hint": "What does atom economy measure, and where does it come from?",
+            "any": [
+              {
+                "terms": [
+                  "atom economy",
+                  "equation|desired product|useful product|wanted product|by-product*|reactant atoms|atoms in the reactants|waste|reactant mass"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Percentage yield compares the mass of product actually made with the maximum theoretical mass",
+            "hint": "What two quantities does percentage yield compare?",
+            "any": [
+              [
+                "yield",
+                "actual*|experiment*|in practice|really made|obtained",
+                "theoretical*|maximum|expected|predicted|in theory|could be made"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Atom economy is calculated from the balanced equation and shows the percentage of the mass of reactants that ends up in the desired product. Percentage yield compares the mass of product actually made with the maximum theoretical mass that could be made.",
+        "tests": [
+          {
+            "answer": "Atom economy is from the balanced equation and is about the desired product. Percentage yield compares the actual mass made with the theoretical maximum.",
+            "expect": 2
+          },
+          {
+            "answer": "Percentage yield is the actual amount made compared to the theoretical amount.",
+            "expect": 1
+          },
+          {
+            "answer": "They are both percentages of how good a reaction is.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-atom-economy-q22",
@@ -688,7 +864,54 @@
         "1 mark: 100% atom economy because there is only one product (no by-products)",
         "1 mark: low yield because the reaction is reversible / does not go to completion / product is lost in separation"
       ],
-      "explanation": "Atom economy and yield are independent: an addition reaction that reaches equilibrium can have both values described."
+      "explanation": "Atom economy and yield are independent: an addition reaction that reaches equilibrium can have both values described.",
+      "rubric": {
+        "points": [
+          {
+            "text": "100% atom economy because there is only one product (no by-products)",
+            "hint": "Why is the atom economy 100%?",
+            "any": [
+              [
+                "only|single|one|1",
+                "product"
+              ],
+              [
+                "no|not any|zero",
+                "by-product*|byproduct*|waste product*"
+              ],
+              [
+                "all",
+                "atom*",
+                "product|used"
+              ]
+            ]
+          },
+          {
+            "text": "Low yield because the reaction is reversible / does not go to completion / product is lost in separation",
+            "hint": "Why might less product be made than expected?",
+            "any": [
+              [
+                "reversible|equilibrium|not go to completion|doesnt go to completion|not complete|incomplete|not all|lost|loss|side reaction*|unreacted|not react"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The atom economy is 100% because there is only one product, so there are no by-products. The yield is low because the reaction is reversible and does not go to completion, or some product is lost when it is separated.",
+        "tests": [
+          {
+            "answer": "There is only one product. The reaction is reversible.",
+            "expect": 2
+          },
+          {
+            "answer": "There are no by-products.",
+            "expect": 1
+          },
+          {
+            "answer": "The reaction is slow.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-atom-economy-q23",
@@ -723,7 +946,70 @@
         "1 mark: fermentation: 92 ÷ 180 × 100 = 51.1%",
         "1 mark: hydration has the higher atom economy because ethanol is the only product"
       ],
-      "explanation": "Fermentation loses almost half the mass of glucose as carbon dioxide."
+      "explanation": "Fermentation loses almost half the mass of glucose as carbon dioxide.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Hydration: 46 ÷ 46 × 100 = 100%",
+            "hint": "Work out the atom economy of hydration.",
+            "any": [
+              [
+                "hydration|ethene|c2h4|c₂h₄|method 1|first",
+                "100"
+              ]
+            ]
+          },
+          {
+            "text": "Fermentation: 92 ÷ 180 × 100 = 51.1%",
+            "hint": "Work out the atom economy of fermentation.",
+            "any": [
+              [
+                "51.1|51|51.11"
+              ]
+            ]
+          },
+          {
+            "text": "Hydration has the higher atom economy because ethanol is the only product",
+            "hint": "Which method is better, and why?",
+            "any": [
+              {
+                "terms": [
+                  "hydration|ethene",
+                  "higher|greater|better|more|bigger|larger|best"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "fermentation",
+                  "lower|less|worse|smaller"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              [
+                "fermentation has a higher|fermentation has the higher|fermentation is higher|fermentation has a greater|fermentation is better|fermentation has a better"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Hydration: 46 ÷ 46 × 100 = 100%. Fermentation: 92 ÷ 180 × 100 = 51.1%. Hydration has the higher atom economy because ethanol is the only product; fermentation also makes carbon dioxide.",
+        "tests": [
+          {
+            "answer": "Hydration is 100% and fermentation is 51.1%, so hydration has a higher atom economy.",
+            "expect": 3
+          },
+          {
+            "answer": "Hydration is 100%. Fermentation is 92 ÷ 180 × 100 = 50%.",
+            "expect": 1
+          },
+          {
+            "answer": "Fermentation is better because it is natural.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-atom-economy-q24",
@@ -745,7 +1031,60 @@
         "1 mark: capture the carbon dioxide by-product",
         "1 mark: and sell or use it (for example in fizzy drinks or greenhouses), so it is not wasted or released"
       ],
-      "explanation": "If a by-product is useful, the overall waste falls even though the calculated atom economy is unchanged."
+      "explanation": "If a by-product is useful, the overall waste falls even though the calculated atom economy is unchanged.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Capture the carbon dioxide by-product",
+            "hint": "What could be done with the gas that is released?",
+            "any": [
+              [
+                "captur*|collect*|trap*|stor*",
+                "carbon dioxide|co2|co₂|by-product*|gas"
+              ]
+            ]
+          },
+          {
+            "text": "and sell or use it (for example in fizzy drinks or greenhouses), so it is not wasted or released",
+            "hint": "Say what could then happen to it.",
+            "any": [
+              {
+                "terms": [
+                  "sell*|sold|reuse*|use|uses|using|used",
+                  "carbon dioxide|co2|co₂|by-product*|gas"
+                ],
+                "ordered": true
+              },
+              [
+                "sell*|sold",
+                "it"
+              ],
+              [
+                "fizzy drink*|greenhouse*|carbonat*|fire extinguisher*|dry ice"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Capture the carbon dioxide by-product instead of releasing it, and sell it or use it, for example in fizzy drinks or greenhouses, so it is not wasted.",
+        "tests": [
+          {
+            "answer": "Capture the carbon dioxide and sell it to make fizzy drinks.",
+            "expect": 2
+          },
+          {
+            "answer": "Capture the carbon dioxide.",
+            "expect": 1
+          },
+          {
+            "answer": "Use renewable energy to heat it.",
+            "expect": 0
+          },
+          {
+            "answer": "Use a catalyst.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-atom-economy-q25",
@@ -761,7 +1100,35 @@
       "markScheme": [
         "1 mark: 100%"
       ],
-      "explanation": "All of the reactant atoms end up in the single product, so nothing is wasted."
+      "explanation": "All of the reactant atoms end up in the single product, so nothing is wasted.",
+      "rubric": {
+        "points": [
+          {
+            "text": "100%",
+            "hint": "Think about where all the reactant atoms end up.",
+            "any": [
+              [
+                "100|100%"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "100%",
+        "tests": [
+          {
+            "answer": "100%",
+            "expect": 1
+          },
+          {
+            "answer": "50%",
+            "expect": 0
+          },
+          {
+            "answer": "It is high.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-atom-economy-q26",
@@ -791,7 +1158,140 @@
         "Level 2 (3 to 4 marks): both atom economies correct with working, and the correct method identified.",
         "Level 1 (1 to 2 marks): one atom economy correct, or a correct method with errors."
       ],
-      "explanation": "Method 1 is 74.3% and method 2 is 77.9%, so method 2 is slightly better by atom economy, and its by-product is water rather than carbon dioxide."
+      "explanation": "Method 1 is 74.3% and method 2 is 77.9%, so method 2 is slightly better by atom economy, and its by-product is water rather than carbon dioxide.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Method 1: reactants = (2 × 79.5) + 12 = 171; product 2Cu = 127",
+            "hint": "Work out the total Mr of reactants for method 1.",
+            "any": [
+              [
+                "171"
+              ],
+              {
+                "terms": [
+                  "127",
+                  "171"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Method 1: 127 ÷ 171 × 100 = 74.3%",
+            "hint": "Work out the atom economy of method 1.",
+            "any": [
+              [
+                "74.3|74.27|74"
+              ]
+            ]
+          },
+          {
+            "text": "Method 2: reactants = 79.5 + 2 = 81.5; product Cu = 63.5",
+            "hint": "Work out the total Mr of reactants for method 2.",
+            "any": [
+              [
+                "81.5"
+              ]
+            ]
+          },
+          {
+            "text": "Method 2: 63.5 ÷ 81.5 × 100 = 77.9%",
+            "hint": "Work out the atom economy of method 2.",
+            "any": [
+              [
+                "77.9|77.91|78"
+              ]
+            ]
+          },
+          {
+            "text": "Method 2 has the higher atom economy",
+            "hint": "Which method is better?",
+            "any": [
+              {
+                "terms": [
+                  "method 2|hydrogen|second",
+                  "higher|better|greater|more|bigger|best"
+                ],
+                "ordered": true
+              }
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "method 1|first",
+                  "higher|better|greater|best"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "method 2",
+                  "lower|worse"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Its by-product, water, is harmless, while method 1 releases carbon dioxide",
+            "hint": "Compare the by-products.",
+            "any": [
+              [
+                "water|h2o|h₂o",
+                "harmless|safe|not harmful|non-toxic|not toxic|useful"
+              ],
+              [
+                "carbon dioxide|co2|co₂",
+                "greenhouse|global warming|climate|harmful|pollut*"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 5,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              2,
+              4,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 3,
+            "requires": [
+              2,
+              4
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Method 1: total Mr of reactants = (2 × 79.5) + 12 = 171 and the desired product 2Cu = 127, so atom economy = 127 ÷ 171 × 100 = 74.3%. Method 2: total Mr of reactants = 79.5 + 2 = 81.5 and the product Cu = 63.5, so atom economy = 63.5 ÷ 81.5 × 100 = 77.9%. Method 2 is better because it has the higher atom economy, and its by-product is harmless water, while method 1 releases carbon dioxide, a greenhouse gas.",
+        "tests": [
+          {
+            "answer": "Method 1 = 127 ÷ 171 × 100 = 74.3%. Method 2 = 63.5 ÷ 81.5 × 100 = 77.9%, so method 2 is better.",
+            "expect": 4
+          },
+          {
+            "answer": "Method 1 = 127 ÷ 171 × 100 = 74.3%",
+            "expect": 2
+          },
+          {
+            "answer": "Method 1 is better because carbon is cheap.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "c3-atom-economy-q27",
@@ -850,7 +1350,187 @@
         "Level 2 (3 to 4 marks): some advantages and disadvantages of both methods with a conclusion, but limited use of the data.",
         "Level 1 (1 to 2 marks): simple points about one method, for example 'hydration has 100% atom economy so it is better'."
       ],
-      "explanation": "Atom economy favours hydration, but the country's resources favour fermentation. A good answer weighs atom economy against rate, yield, energy use, renewability of raw materials and the value of by-products."
+      "explanation": "Atom economy favours hydration, but the country's resources favour fermentation. A good answer weighs atom economy against rate, yield, energy use, renewability of raw materials and the value of by-products.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Hydration has 100% atom economy, so no by-products",
+            "hint": "Use the atom economy data for hydration.",
+            "any": [
+              [
+                "hydration|ethene",
+                "100|no by-product*|only one product|one product"
+              ],
+              [
+                "100%",
+                "atom economy"
+              ]
+            ]
+          },
+          {
+            "text": "Hydration has a high yield and a fast rate in a continuous process, so large output",
+            "hint": "Compare the rate and type of process.",
+            "any": [
+              [
+                "fast|faster|quick|quicker|continuous|high rate|higher rate|95"
+              ]
+            ]
+          },
+          {
+            "text": "Hydration needs high temperature and pressure (high energy costs)",
+            "hint": "Compare the conditions and what they cost.",
+            "any": [
+              [
+                "high|lot of|more|300",
+                "temperature*|pressure*|energy|°c|atmospheres"
+              ]
+            ]
+          },
+          {
+            "text": "Ethene comes from crude oil, which is non-renewable and would have to be imported",
+            "hint": "Where does ethene come from, and is it available here?",
+            "any": [
+              [
+                "crude oil|oil|ethene",
+                "non-renewable|nonrenewable|run out|finite|import*|not renewable|buy|bought|fossil fuel"
+              ],
+              [
+                "no|not|without",
+                "oil",
+                "import*|buy|bought|expens*"
+              ]
+            ]
+          },
+          {
+            "text": "Fermentation has a lower atom economy (51.1%)",
+            "hint": "Use the atom economy data for fermentation.",
+            "any": [
+              [
+                "51|51.1"
+              ],
+              {
+                "terms": [
+                  "fermentation",
+                  "lower|less|low",
+                  "atom economy"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Fermentation's CO₂ by-product is useful and can be sold",
+            "hint": "Is the by-product of fermentation a problem?",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂|by-product*",
+                "sell*|sold|use*|useful|fizzy|greenhouse*"
+              ]
+            ]
+          },
+          {
+            "text": "Fermentation is slow, a batch process with lower output; low temperature so low energy cost; product impure and needs distillation",
+            "hint": "Compare the rate, conditions and purity for fermentation.",
+            "any": [
+              [
+                "slow*|batch|impure|distil*|low temperature*|low energy|less energy|30 °c|30°c"
+              ]
+            ]
+          },
+          {
+            "text": "Sugar is renewable and can be grown on the farmland",
+            "hint": "Where does sugar come from?",
+            "any": [
+              [
+                "sugar|glucose|crop*|plant*|farmland|biomass",
+                "renewable|grow*|grown|local*|farm*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "sugar|glucose|crop*",
+                  "non-renewable|not renewable"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Conclusion: fermentation is likely better for this country because raw materials are local and renewable",
+            "hint": "Give a justified conclusion for this country.",
+            "any": [
+              {
+                "terms": [
+                  "fermentation",
+                  "better|best|more suitable|should|choose|recommend*|preferred|use|most suitable"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "choose|use|recommend|pick",
+                  "fermentation"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 7,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              9
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              9
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Hydration of ethene has an atom economy of 100%, so there are no by-products, and it has a high yield of about 95%. It is fast and continuous, so it gives a large output. However, it needs a high temperature and pressure (300 °C, 60 atmospheres), so energy costs are high. Ethene comes from crude oil, which is non-renewable, and the country has no oil, so it would have to be imported. Fermentation has a lower atom economy of 51.1%, but the carbon dioxide by-product is useful and can be sold. Fermentation is slow and a batch process, and the ethanol is impure so it needs distillation, but it runs at about 30 °C so it uses little energy. Sugar comes from crops, which are renewable and can be grown on the country's farmland. Therefore fermentation is the better method for this country because its raw materials are available locally and are renewable, even though its atom economy and rate are lower.",
+        "tests": [
+          {
+            "answer": "Hydration has 100% atom economy and is fast, but it needs high temperature and pressure. Ethene comes from crude oil which is non-renewable. Fermentation uses sugar from crops which is renewable, so fermentation is better for this country.",
+            "expect": 5
+          },
+          {
+            "answer": "Hydration has 100% atom economy and is fast. Fermentation is slow. Fermentation is better.",
+            "expect": 4
+          },
+          {
+            "answer": "Hydration has 100% atom economy so it is better.",
+            "expect": 1
+          },
+          {
+            "answer": "Both methods make ethanol.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }

@@ -497,6 +497,38 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 260 100\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><line x1=\"20\" y1=\"58\" x2=\"112\" y2=\"58\"/><line x1=\"148\" y1=\"58\" x2=\"240\" y2=\"58\"/><g transform=\"translate(130 58)\"><rect x=\"-18\" y=\"-7\" width=\"36\" height=\"14\"/><line x1=\"-16\" y1=\"13\" x2=\"16\" y2=\"-13\"/><path d=\"M16 -13L13.5 -7.6L10.2 -11.6Z\" fill=\"currentColor\"/></g></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Variable resistor",
+            "hint": "Look at what the arrow through the rectangle tells you.",
+            "any": [
+              [
+                "variable resistor|rheostat"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It is a variable resistor.",
+        "tests": [
+          {
+            "answer": "It is a variable resistor.",
+            "expect": 1
+          },
+          {
+            "answer": "A variable resistor.",
+            "expect": 1
+          },
+          {
+            "answer": "A resistor.",
+            "expect": 0
+          },
+          {
+            "answer": "A fuse.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -515,7 +547,54 @@
         "triangle",
         "bar",
         "line"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "A triangle (on a wire)",
+            "hint": "Describe the main shape in the symbol.",
+            "any": [
+              [
+                "triangle|arrowhead|arrow head"
+              ]
+            ]
+          },
+          {
+            "text": "Pointing towards a short line / bar",
+            "hint": "Say what the shape points at.",
+            "any": [
+              [
+                "point*|facing|toward*|touch*|meet*|against",
+                "line|bar"
+              ],
+              [
+                "line|bar",
+                "at|on|by",
+                "tip|point|apex|end"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A diode is drawn as a triangle on a wire, pointing towards a short line (bar) across the wire.",
+        "tests": [
+          {
+            "answer": "A diode is drawn as a triangle on a wire, pointing towards a short line (bar) across the wire.",
+            "expect": 2
+          },
+          {
+            "answer": "A triangle with its point touching a line.",
+            "expect": 2
+          },
+          {
+            "answer": "It has a triangle.",
+            "expect": 1
+          },
+          {
+            "answer": "It is a circle with arrows.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-circuit-symbols-q16",
@@ -535,7 +614,101 @@
         "LDR arrows point in",
         "LED contains a diode",
         "LDR contains a resistor"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "LED arrows point outwards / LDR arrows point inwards",
+            "hint": "Compare the direction of the arrows on each symbol.",
+            "any": [
+              [
+                "led",
+                "arrow*",
+                "out*|away"
+              ],
+              [
+                "ldr",
+                "arrow*",
+                "in|inward*|into|toward*|towards it"
+              ]
+            ],
+            "reject": [
+              [
+                "led arrow point in*|led arrow points in*|led arrow pointe in*|led arrow pointes in*|led arrow pointed in*|led arrow pointd in*|led arrow pointing in*|led arrow pointer in*|led arrow pointest in*|led arrow pointion in*|led arrow pointions in*|led arrows point in*|led arrows points in*|led arrows pointe in*|led arrows pointes in*|led arrows pointed in*|led arrows pointd in*|led arrows pointing in*|led arrows pointer in*|led arrows pointest in*|led arrows pointion in*|led arrows pointions in*|led arrowe point in*|led arrowe points in*|led arrowe pointe in*|led arrowe pointes in*|led arrowe pointed in*|led arrowe pointd in*|led arrowe pointing in*|led arrowe pointer in*|led arrowe pointest in*|led arrowe pointion in*|led arrowe pointions in*|led arrowes point in*|led arrowes points in*|led arrowes pointe in*|led arrowes pointes in*|led arrowes pointed in*|led arrowes pointd in*|led arrowes pointing in*|led arrowes pointer in*|led arrowes pointest in*|led arrowes pointion in*|led arrowes pointions in*|led arrowed point in*|led arrowed points in*|led arrowed pointe in*|led arrowed pointes in*|led arrowed pointed in*|led arrowed pointd in*|led arrowed pointing in*|led arrowed pointer in*|led arrowed pointest in*|led arrowed pointion in*|led arrowed pointions in*|led arrowd point in*|led arrowd points in*|led arrowd pointe in*|led arrowd pointes in*|led arrowd pointed in*|led arrowd pointd in*|led arrowd pointing in*|led arrowd pointer in*|led arrowd pointest in*|led arrowd pointion in*|led arrowd pointions in*|led arrowing point in*|led arrowing points in*|led arrowing pointe in*|led arrowing pointes in*|led arrowing pointed in*|led arrowing pointd in*|led arrowing pointing in*|led arrowing pointer in*|led arrowing pointest in*|led arrowing pointion in*|led arrowing pointions in*|led arrower point in*|led arrower points in*|led arrower pointe in*|led arrower pointes in*|led arrower pointed in*|led arrower pointd in*|led arrower pointing in*|led arrower pointer in*|led arrower pointest in*|led arrower pointion in*|led arrower pointions in*|led arrowest point in*|led arrowest points in*|led arrowest pointe in*|led arrowest pointes in*|led arrowest pointed in*|led arrowest pointd in*|led arrowest pointing in*|led arrowest pointer in*|led arrowest pointest in*|led arrowest pointion in*|led arrowest pointions in*|led arrowion point in*|led arrowion points in*|led arrowion pointe in*|led arrowion pointes in*|led arrowion pointed in*|led arrowion pointd in*|led arrowion pointing in*|led arrowion pointer in*|led arrowion pointest in*|led arrowion pointion in*|led arrowion pointions in*|led arrowions point in*|led arrowions points in*|led arrowions pointe in*|led arrowions pointes in*|led arrowions pointed in*|led arrowions pointd in*|led arrowions pointing in*|led arrowions pointer in*|led arrowions pointest in*|led arrowions pointion in*|led arrowions pointions in*|led arrow point toward*|led arrow points toward*|led arrow pointe toward*|led arrow pointes toward*|led arrow pointed toward*|led arrow pointd toward*|led arrow pointing toward*|led arrow pointer toward*|led arrow pointest toward*|led arrow pointion toward*|led arrow pointions toward*|led arrows point toward*|led arrows points toward*|led arrows pointe toward*|led arrows pointes toward*|led arrows pointed toward*|led arrows pointd toward*|led arrows pointing toward*|led arrows pointer toward*|led arrows pointest toward*|led arrows pointion toward*|led arrows pointions toward*|led arrowe point toward*|led arrowe points toward*|led arrowe pointe toward*|led arrowe pointes toward*|led arrowe pointed toward*|led arrowe pointd toward*|led arrowe pointing toward*|led arrowe pointer toward*|led arrowe pointest toward*|led arrowe pointion toward*|led arrowe pointions toward*|led arrowes point toward*|led arrowes points toward*|led arrowes pointe toward*|led arrowes pointes toward*|led arrowes pointed toward*|led arrowes pointd toward*|led arrowes pointing toward*|led arrowes pointer toward*|led arrowes pointest toward*|led arrowes pointion toward*|led arrowes pointions toward*|led arrowed point toward*|led arrowed points toward*|led arrowed pointe toward*|led arrowed pointes toward*|led arrowed pointed toward*|led arrowed pointd toward*|led arrowed pointing toward*|led arrowed pointer toward*|led arrowed pointest toward*|led arrowed pointion toward*|led arrowed pointions toward*|led arrowd point toward*|led arrowd points toward*|led arrowd pointe toward*|led arrowd pointes toward*|led arrowd pointed toward*|led arrowd pointd toward*|led arrowd pointing toward*|led arrowd pointer toward*|led arrowd pointest toward*|led arrowd pointion toward*|led arrowd pointions toward*|led arrowing point toward*|led arrowing points toward*|led arrowing pointe toward*|led arrowing pointes toward*|led arrowing pointed toward*|led arrowing pointd toward*|led arrowing pointing toward*|led arrowing pointer toward*|led arrowing pointest toward*|led arrowing pointion toward*|led arrowing pointions toward*|led arrower point toward*|led arrower points toward*|led arrower pointe toward*|led arrower pointes toward*|led arrower pointed toward*|led arrower pointd toward*|led arrower pointing toward*|led arrower pointer toward*|led arrower pointest toward*|led arrower pointion toward*|led arrower pointions toward*|led arrowest point toward*|led arrowest points toward*|led arrowest pointe toward*|led arrowest pointes toward*|led arrowest pointed toward*|led arrowest pointd toward*|led arrowest pointing toward*|led arrowest pointer toward*|led arrowest pointest toward*|led arrowest pointion toward*|led arrowest pointions toward*|led arrowion point toward*|led arrowion points toward*|led arrowion pointe toward*|led arrowion pointes toward*|led arrowion pointed toward*|led arrowion pointd toward*|led arrowion pointing toward*|led arrowion pointer toward*|led arrowion pointest toward*|led arrowion pointion toward*|led arrowion pointions toward*|led arrowions point toward*|led arrowions points toward*|led arrowions pointe toward*|led arrowions pointes toward*|led arrowions pointed toward*|led arrowions pointd toward*|led arrowions pointing toward*|led arrowions pointer toward*|led arrowions pointest toward*|led arrowions pointion toward*|led arrowions pointions toward*|led has arrows pointing in*|ldr arrow point out*|ldr arrow points out*|ldr arrow pointe out*|ldr arrow pointes out*|ldr arrow pointed out*|ldr arrow pointd out*|ldr arrow pointing out*|ldr arrow pointer out*|ldr arrow pointest out*|ldr arrow pointion out*|ldr arrow pointions out*|ldr arrows point out*|ldr arrows points out*|ldr arrows pointe out*|ldr arrows pointes out*|ldr arrows pointed out*|ldr arrows pointd out*|ldr arrows pointing out*|ldr arrows pointer out*|ldr arrows pointest out*|ldr arrows pointion out*|ldr arrows pointions out*|ldr arrowe point out*|ldr arrowe points out*|ldr arrowe pointe out*|ldr arrowe pointes out*|ldr arrowe pointed out*|ldr arrowe pointd out*|ldr arrowe pointing out*|ldr arrowe pointer out*|ldr arrowe pointest out*|ldr arrowe pointion out*|ldr arrowe pointions out*|ldr arrowes point out*|ldr arrowes points out*|ldr arrowes pointe out*|ldr arrowes pointes out*|ldr arrowes pointed out*|ldr arrowes pointd out*|ldr arrowes pointing out*|ldr arrowes pointer out*|ldr arrowes pointest out*|ldr arrowes pointion out*|ldr arrowes pointions out*|ldr arrowed point out*|ldr arrowed points out*|ldr arrowed pointe out*|ldr arrowed pointes out*|ldr arrowed pointed out*|ldr arrowed pointd out*|ldr arrowed pointing out*|ldr arrowed pointer out*|ldr arrowed pointest out*|ldr arrowed pointion out*|ldr arrowed pointions out*|ldr arrowd point out*|ldr arrowd points out*|ldr arrowd pointe out*|ldr arrowd pointes out*|ldr arrowd pointed out*|ldr arrowd pointd out*|ldr arrowd pointing out*|ldr arrowd pointer out*|ldr arrowd pointest out*|ldr arrowd pointion out*|ldr arrowd pointions out*|ldr arrowing point out*|ldr arrowing points out*|ldr arrowing pointe out*|ldr arrowing pointes out*|ldr arrowing pointed out*|ldr arrowing pointd out*|ldr arrowing pointing out*|ldr arrowing pointer out*|ldr arrowing pointest out*|ldr arrowing pointion out*|ldr arrowing pointions out*|ldr arrower point out*|ldr arrower points out*|ldr arrower pointe out*|ldr arrower pointes out*|ldr arrower pointed out*|ldr arrower pointd out*|ldr arrower pointing out*|ldr arrower pointer out*|ldr arrower pointest out*|ldr arrower pointion out*|ldr arrower pointions out*|ldr arrowest point out*|ldr arrowest points out*|ldr arrowest pointe out*|ldr arrowest pointes out*|ldr arrowest pointed out*|ldr arrowest pointd out*|ldr arrowest pointing out*|ldr arrowest pointer out*|ldr arrowest pointest out*|ldr arrowest pointion out*|ldr arrowest pointions out*|ldr arrowion point out*|ldr arrowion points out*|ldr arrowion pointe out*|ldr arrowion pointes out*|ldr arrowion pointed out*|ldr arrowion pointd out*|ldr arrowion pointing out*|ldr arrowion pointer out*|ldr arrowion pointest out*|ldr arrowion pointion out*|ldr arrowion pointions out*|ldr arrowions point out*|ldr arrowions points out*|ldr arrowions pointe out*|ldr arrowions pointes out*|ldr arrowions pointed out*|ldr arrowions pointd out*|ldr arrowions pointing out*|ldr arrowions pointer out*|ldr arrowions pointest out*|ldr arrowions pointion out*|ldr arrowions pointions out*|ldr arrow point away|ldr arrow points away|ldr arrow pointe away|ldr arrow pointes away|ldr arrow pointed away|ldr arrow pointd away|ldr arrow pointing away|ldr arrow pointer away|ldr arrow pointest away|ldr arrow pointion away|ldr arrow pointions away|ldr arrows point away|ldr arrows points away|ldr arrows pointe away|ldr arrows pointes away|ldr arrows pointed away|ldr arrows pointd away|ldr arrows pointing away|ldr arrows pointer away|ldr arrows pointest away|ldr arrows pointion away|ldr arrows pointions away|ldr arrowe point away|ldr arrowe points away|ldr arrowe pointe away|ldr arrowe pointes away|ldr arrowe pointed away|ldr arrowe pointd away|ldr arrowe pointing away|ldr arrowe pointer away|ldr arrowe pointest away|ldr arrowe pointion away|ldr arrowe pointions away|ldr arrowes point away|ldr arrowes points away|ldr arrowes pointe away|ldr arrowes pointes away|ldr arrowes pointed away|ldr arrowes pointd away|ldr arrowes pointing away|ldr arrowes pointer away|ldr arrowes pointest away|ldr arrowes pointion away|ldr arrowes pointions away|ldr arrowed point away|ldr arrowed points away|ldr arrowed pointe away|ldr arrowed pointes away|ldr arrowed pointed away|ldr arrowed pointd away|ldr arrowed pointing away|ldr arrowed pointer away|ldr arrowed pointest away|ldr arrowed pointion away|ldr arrowed pointions away|ldr arrowd point away|ldr arrowd points away|ldr arrowd pointe away|ldr arrowd pointes away|ldr arrowd pointed away|ldr arrowd pointd away|ldr arrowd pointing away|ldr arrowd pointer away|ldr arrowd pointest away|ldr arrowd pointion away|ldr arrowd pointions away|ldr arrowing point away|ldr arrowing points away|ldr arrowing pointe away|ldr arrowing pointes away|ldr arrowing pointed away|ldr arrowing pointd away|ldr arrowing pointing away|ldr arrowing pointer away|ldr arrowing pointest away|ldr arrowing pointion away|ldr arrowing pointions away|ldr arrower point away|ldr arrower points away|ldr arrower pointe away|ldr arrower pointes away|ldr arrower pointed away|ldr arrower pointd away|ldr arrower pointing away|ldr arrower pointer away|ldr arrower pointest away|ldr arrower pointion away|ldr arrower pointions away|ldr arrowest point away|ldr arrowest points away|ldr arrowest pointe away|ldr arrowest pointes away|ldr arrowest pointed away|ldr arrowest pointd away|ldr arrowest pointing away|ldr arrowest pointer away|ldr arrowest pointest away|ldr arrowest pointion away|ldr arrowest pointions away|ldr arrowion point away|ldr arrowion points away|ldr arrowion pointe away|ldr arrowion pointes away|ldr arrowion pointed away|ldr arrowion pointd away|ldr arrowion pointing away|ldr arrowion pointer away|ldr arrowion pointest away|ldr arrowion pointion away|ldr arrowion pointions away|ldr arrowions point away|ldr arrowions points away|ldr arrowions pointe away|ldr arrowions pointes away|ldr arrowions pointed away|ldr arrowions pointd away|ldr arrowions pointing away|ldr arrowions pointer away|ldr arrowions pointest away|ldr arrowions pointion away|ldr arrowions pointions away|ldr has arrows pointing out*"
+              ]
+            ]
+          },
+          {
+            "text": "LED gives out light, LDR detects / responds to light",
+            "hint": "Say what each component does with light.",
+            "any": [
+              [
+                "led",
+                "emit*|give out|gives out|givee out|givees out|giveed out|gived out|giveing out|giveer out|giveest out|giveion out|giveions out|give off|gives off|givee off|givees off|giveed off|gived off|giveing off|giveer off|giveest off|giveion off|giveions off|gave out|produc*|releas*|light up|lights up|lighte up|lightes up|lighted up|lightd up|lighting up|lighter up|lightest up|lightion up|lightions up|glow*|send out|sends out|sende out|sendes out|sended out|sendd out|sending out|sender out|sendest out|sendion out|sendions out",
+                "light"
+              ],
+              [
+                "ldr",
+                "detect*|absorb*|receiv*|sens*|respond*|reacts to|depend*|affected by|takes in|take in|changes with|varies with",
+                "light"
+              ],
+              [
+                "ldr",
+                "resistance",
+                "light"
+              ]
+            ],
+            "reject": [
+              [
+                "ldr give out|ldr gives out|ldr givee out|ldr givees out|ldr giveed out|ldr gived out|ldr giveing out|ldr giveer out|ldr giveest out|ldr giveion out|ldr giveions out|ldr give off|ldr gives off|ldr givee off|ldr givees off|ldr giveed off|ldr gived off|ldr giveing off|ldr giveer off|ldr giveest off|ldr giveion off|ldr giveions off|ldr emit*|ldr produce*|ldr releas*|ldr light up|ldr lights up|ldr lighte up|ldr lightes up|ldr lighted up|ldr lightd up|ldr lighting up|ldr lighter up|ldr lightest up|ldr lightion up|ldr lightions up|led detect*|led absorb*|led sense*|led receive*|led take in|led takes in|led takee in|led takees in|led takeed in|led taked in|led takeing in|led takeer in|led takeest in|led takeion in|led takeions in|led respond*"
+              ]
+            ]
+          },
+          {
+            "text": "LED contains a diode symbol, LDR contains a resistor symbol",
+            "hint": "Compare the shapes inside each circle.",
+            "any": [
+              [
+                "led",
+                "contain*|inside|has|includes|symbol|triangle",
+                "diode|triangle"
+              ],
+              [
+                "ldr",
+                "contain*|inside|has|includes|symbol|rectangle",
+                "resistor|rectangle|box"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "On the LED symbol the arrows point outwards, but on the LDR symbol they point inwards. This is because an LED gives out light, while an LDR detects light falling on it. The LED symbol contains a diode symbol (a triangle and bar), but the LDR symbol contains a resistor symbol (a rectangle).",
+        "tests": [
+          {
+            "answer": "On the LED symbol the arrows point outwards, but on the LDR symbol they point inwards. This is because an LED gives out light, while an LDR detects light falling on it. The LED symbol contains a diode symbol (a triangle and bar), but the LDR symbol contains a resistor symbol (a rectangle).",
+            "expect": 3
+          },
+          {
+            "answer": "The LED has arrows pointing out because it emits light, and the LDR has arrows pointing in because it detects light. The LED contains a triangle and the LDR contains a rectangle.",
+            "expect": 3
+          },
+          {
+            "answer": "The LED arrows point outwards and the LDR arrows point inwards.",
+            "expect": 1
+          },
+          {
+            "answer": "The LED gives out light and the LDR detects light.",
+            "expect": 1
+          },
+          {
+            "answer": "They have different arrows.",
+            "expect": 0
+          },
+          {
+            "answer": "The LDR gives out light and the LED detects light.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-circuit-symbols-q17",
@@ -550,7 +723,40 @@
       "explanation": "A single cell is one long and one short line. A battery is several cells joined, giving a larger potential difference.",
       "acceptedAnswers": [
         "two or more cells"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Two or more cells joined together (in series)",
+            "hint": "How many cells does a battery have?",
+            "any": [
+              [
+                "two or more|2 or more|more than one|several|multiple|many|lots of|group of|number of|collection of|set of|series of|combination of",
+                "cell*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "A battery is two or more cells joined together in series.",
+        "tests": [
+          {
+            "answer": "A battery is two or more cells joined together in series.",
+            "expect": 1
+          },
+          {
+            "answer": "More than one cell connected together.",
+            "expect": 1
+          },
+          {
+            "answer": "Something that stores energy.",
+            "expect": 0
+          },
+          {
+            "answer": "A single cell.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-circuit-symbols-q18",
@@ -570,6 +776,57 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 400 170\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><line x1=\"40\" y1=\"40\" x2=\"194\" y2=\"40\"/><line x1=\"206\" y1=\"40\" x2=\"360\" y2=\"40\"/><g transform=\"translate(200 40)\"><line x1=\"-6\" y1=\"-16\" x2=\"-6\" y2=\"16\"/><line x1=\"6\" y1=\"-8\" x2=\"6\" y2=\"8\" stroke-width=\"5\"/></g><text x=\"200\" y=\"20\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">cell</text><line x1=\"40\" y1=\"40\" x2=\"40\" y2=\"140\"/><line x1=\"360\" y1=\"40\" x2=\"360\" y2=\"140\"/><line x1=\"40\" y1=\"140\" x2=\"102\" y2=\"140\"/><line x1=\"138\" y1=\"140\" x2=\"200\" y2=\"140\"/><g transform=\"translate(120 140)\"><rect x=\"-18\" y=\"-7\" width=\"36\" height=\"14\"/></g><text x=\"120\" y=\"168\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">resistor</text><line x1=\"200\" y1=\"140\" x2=\"262\" y2=\"140\"/><line x1=\"298\" y1=\"140\" x2=\"360\" y2=\"140\"/><g transform=\"translate(280 140)\"><rect x=\"-18\" y=\"-7\" width=\"36\" height=\"14\"/><path d=\"M-24 14H-16L16 -14\"/></g><text x=\"280\" y=\"168\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">thermistor</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "In parallel / across the thermistor",
+            "hint": "Say how the voltmeter is connected compared with the thermistor.",
+            "any": [
+              [
+                "parallel|across"
+              ]
+            ],
+            "reject": [
+              [
+                "series"
+              ]
+            ]
+          },
+          {
+            "text": "One connection on each side of the thermistor",
+            "hint": "Where do the two voltmeter leads go?",
+            "any": [
+              [
+                "each side|both sides|either side|each end|both ends|either end|two points|each terminal|both terminals|one side|one end"
+              ],
+              [
+                "before",
+                "after",
+                "thermistor"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The voltmeter should be connected in parallel across the thermistor, with one lead connected on each side of the thermistor.",
+        "tests": [
+          {
+            "answer": "The voltmeter should be connected in parallel across the thermistor, with one lead connected on each side of the thermistor.",
+            "expect": 2
+          },
+          {
+            "answer": "Connect it across the thermistor with a wire to each end of the thermistor.",
+            "expect": 2
+          },
+          {
+            "answer": "In parallel with the thermistor.",
+            "expect": 1
+          },
+          {
+            "answer": "In series with the thermistor.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -590,7 +847,70 @@
         "no gaps",
         "standard symbols",
         "dots at junctions"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "Use standard symbols",
+            "hint": "Think about how the components are drawn.",
+            "any": [
+              [
+                "standard|correct|proper|recogni*|conventional|official",
+                "symbol*"
+              ]
+            ]
+          },
+          {
+            "text": "Draw wires as straight lines with a ruler / no gaps / dots at junctions",
+            "hint": "Think about how the wires are drawn.",
+            "any": [
+              [
+                "straight",
+                "line*|wire*"
+              ],
+              [
+                "ruler"
+              ],
+              [
+                "no",
+                "gap*|break*"
+              ],
+              [
+                "dot*",
+                "junction*|join*"
+              ],
+              [
+                "square|right angle*",
+                "corner*"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Use standard circuit symbols. Draw the wires as straight lines with a ruler.",
+        "tests": [
+          {
+            "answer": "Use standard circuit symbols. Draw the wires as straight lines with a ruler.",
+            "expect": 2
+          },
+          {
+            "answer": "Use the standard symbols and draw straight lines with a ruler.",
+            "expect": 2
+          },
+          {
+            "answer": "Draw neatly and use a ruler.",
+            "expect": 1
+          },
+          {
+            "answer": "Draw neatly and label it.",
+            "expect": 0
+          },
+          {
+            "answer": "Label everything, draw neatly, use standard symbols.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-circuit-symbols-q20",
@@ -607,7 +927,44 @@
         "wire stops at the circle",
         "looks like a short circuit",
         "meter is bypassed"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "The wire should stop at the edge of the circle / a wire through the middle suggests the meter is bypassed (shorted out)",
+            "hint": "Think about what a line straight through the meter would mean electrically.",
+            "any": [
+              [
+                "wire*|line*",
+                "stop*|end*|meet*|touch*|join*|connect*",
+                "edge|circle|outside|circumference|side"
+              ],
+              [
+                "bypass*|short circuit*|shorted|short out|shorts out|shorting|goes around|go around|around the meter|round the meter"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The wire should stop at the edge of the circle. A wire through the middle suggests that the current bypasses the meter, as if it were shorted out.",
+        "tests": [
+          {
+            "answer": "The wire should stop at the edge of the circle. A wire through the middle suggests that the current bypasses the meter, as if it were shorted out.",
+            "expect": 1
+          },
+          {
+            "answer": "It looks like the ammeter is short circuited.",
+            "expect": 1
+          },
+          {
+            "answer": "It is drawn wrong.",
+            "expect": 0
+          },
+          {
+            "answer": "The wire should be curved.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-circuit-symbols-q21",
@@ -624,7 +981,47 @@
         "anyone can read them",
         "same meaning everywhere",
         "avoid confusion"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "So that circuit diagrams can be understood by anyone / everywhere / avoids mistakes",
+            "hint": "Think about who needs to read a circuit diagram.",
+            "any": [
+              [
+                "anyone|everyone|everybody|all countries|any country|everywhere|worldwide|all over the world|other countries|different countries|internationally|engineers|any language|different languages|people",
+                "understand*|read*|recogni*|same meaning|interpret*|follow|use"
+              ],
+              [
+                "avoid*|reduce*|prevent*|fewer|less",
+                "confusion|mistake*|error*|misunderstand*"
+              ],
+              [
+                "same meaning|mean the same"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "So that circuit diagrams can be understood by anyone in any country, which avoids confusion and mistakes.",
+        "tests": [
+          {
+            "answer": "So that circuit diagrams can be understood by anyone in any country, which avoids confusion and mistakes.",
+            "expect": 1
+          },
+          {
+            "answer": "So engineers in different countries can read the same diagram.",
+            "expect": 1
+          },
+          {
+            "answer": "To make them look nicer.",
+            "expect": 0
+          },
+          {
+            "answer": "Because it is easier.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-circuit-symbols-q22",
@@ -644,6 +1041,38 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 400 210\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><line x1=\"40\" y1=\"40\" x2=\"114\" y2=\"40\"/><line x1=\"126\" y1=\"40\" x2=\"200\" y2=\"40\"/><g transform=\"translate(120 40)\"><line x1=\"-6\" y1=\"-16\" x2=\"-6\" y2=\"16\"/><line x1=\"6\" y1=\"-8\" x2=\"6\" y2=\"8\" stroke-width=\"5\"/></g><text x=\"120\" y=\"20\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">cell</text><line x1=\"200\" y1=\"40\" x2=\"264\" y2=\"40\"/><line x1=\"296\" y1=\"40\" x2=\"360\" y2=\"40\"/><g transform=\"translate(280 40)\"><circle cx=\"-14\" r=\"2.5\" fill=\"currentColor\"/><circle cx=\"14\" r=\"2.5\" fill=\"currentColor\"/><line x1=\"-14\" y1=\"0\" x2=\"14\" y2=\"0\"/></g><text x=\"280\" y=\"18\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">switch</text><line x1=\"40\" y1=\"40\" x2=\"40\" y2=\"170\"/><line x1=\"360\" y1=\"40\" x2=\"360\" y2=\"170\"/><line x1=\"40\" y1=\"170\" x2=\"102\" y2=\"170\"/><line x1=\"138\" y1=\"170\" x2=\"200\" y2=\"170\"/><g transform=\"translate(120 170)\"><rect x=\"-18\" y=\"-7\" width=\"36\" height=\"14\"/></g><text x=\"120\" y=\"202\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">resistor</text><line x1=\"200\" y1=\"170\" x2=\"263\" y2=\"170\"/><line x1=\"297\" y1=\"170\" x2=\"360\" y2=\"170\"/><g transform=\"translate(280 170) scale(-1 1)\"><circle r=\"17\"/><line x1=\"-17\" y1=\"0\" x2=\"-7\" y2=\"0\"/><path d=\"M-7 -8L-7 8L7 0Z\" fill=\"currentColor\"/><line x1=\"7\" y1=\"-8\" x2=\"7\" y2=\"8\"/><line x1=\"7\" y1=\"0\" x2=\"17\" y2=\"0\"/><line x1=\"4\" y1=\"-15\" x2=\"14\" y2=\"-27\"/><path d=\"M14 -27L12.8 -22.1L9.4 -24.9Z\" fill=\"currentColor\"/><line x1=\"11\" y1=\"-11\" x2=\"21\" y2=\"-23\"/><path d=\"M21 -23L19.8 -18.1L16.4 -20.9Z\" fill=\"currentColor\"/></g><text x=\"280\" y=\"206\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">LED</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "The LED is connected the wrong way round (reverse direction) so current cannot flow",
+            "hint": "LEDs only conduct one way: think about how it is placed.",
+            "any": [
+              [
+                "wrong way|backwards|back to front|reverse*|wrong direction|other way|wrong orientation|upside down|wrong polarity"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The LED is connected the wrong way round, so it is reverse biased and no current can flow through it.",
+        "tests": [
+          {
+            "answer": "The LED is connected the wrong way round, so it is reverse biased and no current can flow through it.",
+            "expect": 1
+          },
+          {
+            "answer": "The LED is in backwards.",
+            "expect": 1
+          },
+          {
+            "answer": "The LED is broken.",
+            "expect": 0
+          },
+          {
+            "answer": "The resistor is too big.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -659,7 +1088,180 @@
         "Level 2 (3 to 4 marks): most components named with mostly correct connections and some reasons.",
         "Level 1 (1 to 2 marks): some relevant components named, with little detail on how they are connected."
       ],
-      "explanation": "Marks come from naming the right components, connecting the meters correctly (A in series, V in parallel) and explaining the job of each, especially the variable resistor that lets the potential difference be changed."
+      "explanation": "Marks come from naming the right components, connecting the meters correctly (A in series, V in parallel) and explaining the job of each, especially the variable resistor that lets the potential difference be changed.",
+      "rubric": {
+        "points": [
+          {
+            "text": "A cell / battery / power supply as the source of potential difference",
+            "hint": "What provides the potential difference?",
+            "any": [
+              [
+                "cell|battery|batteries|power supply|power pack"
+              ]
+            ]
+          },
+          {
+            "text": "Ammeter in series with the lamp",
+            "hint": "Say how the current meter is connected.",
+            "any": [
+              [
+                "ammeter",
+                "series"
+              ]
+            ],
+            "reject": [
+              [
+                "ammeter in parallel|ammeter is in parallel|ammeter connected in parallel|ammeter across|ammeter is connected across|ammeter should be in parallel|ammeter placed in parallel"
+              ]
+            ]
+          },
+          {
+            "text": "The ammeter measures the current",
+            "hint": "Say why the ammeter is needed.",
+            "any": [
+              [
+                "ammeter",
+                "measur*|record*|read*|find*|show*",
+                "current"
+              ]
+            ],
+            "reject": [
+              [
+                "ammeter",
+                "measur*",
+                "potential difference|pd|p.d|voltage"
+              ]
+            ]
+          },
+          {
+            "text": "Voltmeter in parallel across the lamp",
+            "hint": "Say how the voltage meter is connected.",
+            "any": [
+              [
+                "voltmeter",
+                "parallel|across"
+              ]
+            ],
+            "reject": [
+              [
+                "voltmeter in series|voltmeter is in series|voltmeter connected in series|voltmeter should be in series|voltmeter placed in series"
+              ]
+            ]
+          },
+          {
+            "text": "The voltmeter measures the potential difference across the lamp",
+            "hint": "Say why the voltmeter is needed.",
+            "any": [
+              [
+                "voltmeter",
+                "measur*|record*|read*|find*|show*",
+                "potential difference|pd|p.d|voltage"
+              ]
+            ],
+            "reject": [
+              [
+                "voltmeter",
+                "measur*",
+                "current"
+              ]
+            ]
+          },
+          {
+            "text": "Variable resistor in series",
+            "hint": "Which component lets the student change the readings, and where does it go?",
+            "any": [
+              [
+                "variable resistor|rheostat",
+                "series"
+              ]
+            ]
+          },
+          {
+            "text": "The variable resistor changes the current and so the potential difference across the lamp",
+            "hint": "Say what the variable resistor is used for.",
+            "any": [
+              [
+                "variable resistor|rheostat|it",
+                "change*|vary|varies|adjust*|alter*|control*",
+                "current|potential difference|pd|p.d|voltage"
+              ]
+            ]
+          },
+          {
+            "text": "A switch to turn the circuit off between readings so the lamp does not overheat (straight wires, standard symbols)",
+            "hint": "Is there a component to turn the circuit off between readings?",
+            "any": [
+              [
+                "switch",
+                "off|open|break*|stop*|between readings|heat*|hot|on"
+              ],
+              [
+                "standard",
+                "symbol*"
+              ]
+            ]
+          }
+        ],
+        "method": true,
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "requires": [
+              2,
+              4,
+              6
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "requires": [
+              2,
+              4
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Use a cell or battery as the source of potential difference, connected in a loop with the filament lamp. Put an ammeter in series with the lamp to measure the current through it. Connect a voltmeter in parallel across the lamp to measure the potential difference across it. Put a variable resistor in series in the loop, which is used to change the current and so the potential difference across the lamp, giving a range of readings. Include a switch so the circuit can be turned off between readings so the lamp does not overheat.",
+        "tests": [
+          {
+            "answer": "Use a cell or battery as the source of potential difference, connected in a loop with the filament lamp. Put an ammeter in series with the lamp to measure the current through it. Connect a voltmeter in parallel across the lamp to measure the potential difference across it. Put a variable resistor in series in the loop, which is used to change the current and so the potential difference across the lamp, giving a range of readings. Include a switch so the circuit can be turned off between readings so the lamp does not overheat.",
+            "expect": 6
+          },
+          {
+            "answer": "Use a battery. The ammeter goes in series to measure the current. The voltmeter goes in parallel across the lamp to measure the potential difference. A variable resistor in series is used to change the current.",
+            "expect": 6
+          },
+          {
+            "answer": "A battery, an ammeter in series and a voltmeter in parallel. A variable resistor.",
+            "expect": 3
+          },
+          {
+            "answer": "You need a lamp and some meters.",
+            "expect": 0
+          },
+          {
+            "answer": "Use a battery. The ammeter goes in parallel. The voltmeter goes in series.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "p2-circuit-symbols-q24",
@@ -673,7 +1275,148 @@
         "Level 2 (3 to 4 marks): correct descriptions of at least three symbols with their functions, including at least one similarity or difference.",
         "Level 1 (1 to 2 marks): one or two symbols or functions correctly described."
       ],
-      "explanation": "A good comparison pairs similar components (diode and LED, thermistor and LDR) and points out what makes each symbol different."
+      "explanation": "A good comparison pairs similar components (diode and LED, thermistor and LDR) and points out what makes each symbol different.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Diode symbol: triangle pointing at a bar",
+            "hint": "Describe the diode symbol.",
+            "any": [
+              [
+                "diode",
+                "triangle|arrow"
+              ]
+            ]
+          },
+          {
+            "text": "Diode and LED let current flow in one direction only",
+            "hint": "What do diodes do to current?",
+            "any": [
+              [
+                "current|charge|flow",
+                "one direction|one way|single direction"
+              ]
+            ]
+          },
+          {
+            "text": "LED: diode symbol in a circle with arrows pointing out; gives out light",
+            "hint": "Describe the LED symbol and what an LED does.",
+            "any": [
+              [
+                "led",
+                "arrow*",
+                "out*|away"
+              ],
+              [
+                "led",
+                "emit*|give out|gives out|givee out|givees out|giveed out|gived out|giveing out|giveer out|giveest out|giveion out|giveions out|give off|gives off|givee off|givees off|giveed off|gived off|giveing off|giveer off|giveest off|giveion off|giveions off|gave out|produc*|releas*|light up|lights up|lighte up|lightes up|lighted up|lightd up|lighting up|lighter up|lightest up|lightion up|lightions up|glow*|send out|sends out|sende out|sendes out|sended out|sendd out|sending out|sender out|sendest out|sendion out|sendions out",
+                "light"
+              ]
+            ]
+          },
+          {
+            "text": "Thermistor: resistance changes with temperature",
+            "hint": "What affects a thermistor's resistance?",
+            "any": [
+              [
+                "thermistor",
+                "resistance",
+                "temperature|heat*|hot*|cold*|warm*"
+              ]
+            ]
+          },
+          {
+            "text": "Thermistor symbol: resistor rectangle with a diagonal line with a flat tail",
+            "hint": "Describe the thermistor symbol.",
+            "any": [
+              [
+                "thermistor",
+                "rectangle|resistor|box",
+                "line|diagonal|tail|z"
+              ]
+            ]
+          },
+          {
+            "text": "LDR: resistance changes with light intensity",
+            "hint": "What affects an LDR's resistance?",
+            "any": [
+              [
+                "ldr",
+                "resistance",
+                "light"
+              ]
+            ]
+          },
+          {
+            "text": "LDR symbol: resistor in a circle with arrows pointing in",
+            "hint": "Describe the LDR symbol.",
+            "any": [
+              [
+                "ldr",
+                "arrow*",
+                "in|inward*|into|toward*"
+              ]
+            ],
+            "reject": [
+              [
+                "ldr arrow point out*|ldr arrow points out*|ldr arrow pointe out*|ldr arrow pointes out*|ldr arrow pointed out*|ldr arrow pointd out*|ldr arrow pointing out*|ldr arrow pointer out*|ldr arrow pointest out*|ldr arrow pointion out*|ldr arrow pointions out*|ldr arrows point out*|ldr arrows points out*|ldr arrows pointe out*|ldr arrows pointes out*|ldr arrows pointed out*|ldr arrows pointd out*|ldr arrows pointing out*|ldr arrows pointer out*|ldr arrows pointest out*|ldr arrows pointion out*|ldr arrows pointions out*|ldr arrowe point out*|ldr arrowe points out*|ldr arrowe pointe out*|ldr arrowe pointes out*|ldr arrowe pointed out*|ldr arrowe pointd out*|ldr arrowe pointing out*|ldr arrowe pointer out*|ldr arrowe pointest out*|ldr arrowe pointion out*|ldr arrowe pointions out*|ldr arrowes point out*|ldr arrowes points out*|ldr arrowes pointe out*|ldr arrowes pointes out*|ldr arrowes pointed out*|ldr arrowes pointd out*|ldr arrowes pointing out*|ldr arrowes pointer out*|ldr arrowes pointest out*|ldr arrowes pointion out*|ldr arrowes pointions out*|ldr arrowed point out*|ldr arrowed points out*|ldr arrowed pointe out*|ldr arrowed pointes out*|ldr arrowed pointed out*|ldr arrowed pointd out*|ldr arrowed pointing out*|ldr arrowed pointer out*|ldr arrowed pointest out*|ldr arrowed pointion out*|ldr arrowed pointions out*|ldr arrowd point out*|ldr arrowd points out*|ldr arrowd pointe out*|ldr arrowd pointes out*|ldr arrowd pointed out*|ldr arrowd pointd out*|ldr arrowd pointing out*|ldr arrowd pointer out*|ldr arrowd pointest out*|ldr arrowd pointion out*|ldr arrowd pointions out*|ldr arrowing point out*|ldr arrowing points out*|ldr arrowing pointe out*|ldr arrowing pointes out*|ldr arrowing pointed out*|ldr arrowing pointd out*|ldr arrowing pointing out*|ldr arrowing pointer out*|ldr arrowing pointest out*|ldr arrowing pointion out*|ldr arrowing pointions out*|ldr arrower point out*|ldr arrower points out*|ldr arrower pointe out*|ldr arrower pointes out*|ldr arrower pointed out*|ldr arrower pointd out*|ldr arrower pointing out*|ldr arrower pointer out*|ldr arrower pointest out*|ldr arrower pointion out*|ldr arrower pointions out*|ldr arrowest point out*|ldr arrowest points out*|ldr arrowest pointe out*|ldr arrowest pointes out*|ldr arrowest pointed out*|ldr arrowest pointd out*|ldr arrowest pointing out*|ldr arrowest pointer out*|ldr arrowest pointest out*|ldr arrowest pointion out*|ldr arrowest pointions out*|ldr arrowion point out*|ldr arrowion points out*|ldr arrowion pointe out*|ldr arrowion pointes out*|ldr arrowion pointed out*|ldr arrowion pointd out*|ldr arrowion pointing out*|ldr arrowion pointer out*|ldr arrowion pointest out*|ldr arrowion pointion out*|ldr arrowion pointions out*|ldr arrowions point out*|ldr arrowions points out*|ldr arrowions pointe out*|ldr arrowions pointes out*|ldr arrowions pointed out*|ldr arrowions pointd out*|ldr arrowions pointing out*|ldr arrowions pointer out*|ldr arrowions pointest out*|ldr arrowions pointion out*|ldr arrowions pointions out*|ldr has arrows pointing out*"
+              ]
+            ]
+          },
+          {
+            "text": "Similarity: diode and LED share the triangle-and-bar shape; thermistor and LDR both contain the resistor rectangle / are sensors",
+            "hint": "Point out what pairs of symbols have in common.",
+            "any": [
+              [
+                "both|share|similar|same|also",
+                "triangle|rectangle|resistor|sensor*|diode symbol"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              8
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "link": true
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "A diode is a triangle pointing at a bar and lets current flow in one direction only. An LED has the same triangle and bar inside a circle, with arrows pointing out, because it gives out light; it also lets current flow in one direction only. A thermistor is a resistor rectangle with a diagonal line through it, and its resistance changes with temperature. An LDR is a resistor rectangle in a circle with arrows pointing in, and its resistance changes with light intensity. So the diode and LED share the triangle shape, while the thermistor and LDR both contain the resistor rectangle and are both used as sensors.",
+        "tests": [
+          {
+            "answer": "A diode is a triangle pointing at a bar and lets current flow in one direction only. An LED has the same triangle and bar inside a circle, with arrows pointing out, because it gives out light; it also lets current flow in one direction only. A thermistor is a resistor rectangle with a diagonal line through it, and its resistance changes with temperature. An LDR is a resistor rectangle in a circle with arrows pointing in, and its resistance changes with light intensity. So the diode and LED share the triangle shape, while the thermistor and LDR both contain the resistor rectangle and are both used as sensors.",
+            "expect": 4
+          },
+          {
+            "answer": "A diode is a triangle and a line, and lets current flow one way only. An LED has arrows pointing out because it gives out light. A thermistor's resistance changes with temperature and an LDR's resistance changes with light. The thermistor and LDR both contain a rectangle.",
+            "expect": 4
+          },
+          {
+            "answer": "A thermistor's resistance changes with temperature. An LDR's resistance changes with light.",
+            "expect": 2
+          },
+          {
+            "answer": "They are all different shapes.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-circuit-symbols-q25",
@@ -713,6 +1456,53 @@
       ],
       "figure": {
         "svg": "<svg viewBox=\"0 0 260 100\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><line x1=\"20\" y1=\"58\" x2=\"117\" y2=\"58\"/><line x1=\"143\" y1=\"58\" x2=\"240\" y2=\"58\"/><g transform=\"translate(130 58)\"><circle r=\"13\"/></g><text x=\"130\" y=\"63\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" font-weight=\"bold\">V</text></g></svg>"
+      },
+      "rubric": {
+        "points": [
+          {
+            "text": "Voltmeter",
+            "hint": "Name the meter.",
+            "any": [
+              [
+                "voltmeter"
+              ]
+            ]
+          },
+          {
+            "text": "Potential difference (voltage)",
+            "hint": "What quantity does it measure?",
+            "any": [
+              [
+                "potential difference|pd|p.d|voltage"
+              ]
+            ],
+            "reject": [
+              [
+                "measur*",
+                "current|resistance|charge"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "It is a voltmeter. It measures potential difference (voltage).",
+        "tests": [
+          {
+            "answer": "It is a voltmeter. It measures potential difference (voltage).",
+            "expect": 2
+          },
+          {
+            "answer": "Voltmeter, measures voltage.",
+            "expect": 2
+          },
+          {
+            "answer": "A voltmeter. It measures current.",
+            "expect": 1
+          },
+          {
+            "answer": "An ammeter.",
+            "expect": 0
+          }
+        ]
       }
     },
     {
@@ -768,7 +1558,71 @@
       "acceptedAnswers": [
         "LED gives out light",
         "LDR receives light"
-      ]
+      ],
+      "rubric": {
+        "points": [
+          {
+            "text": "LED emits / gives out light so arrows point away",
+            "hint": "What does an LED do with light?",
+            "any": [
+              [
+                "led|it",
+                "emit*|give out|gives out|givee out|givees out|giveed out|gived out|giveing out|giveer out|giveest out|giveion out|giveions out|give off|gives off|givee off|givees off|giveed off|gived off|giveing off|giveer off|giveest off|giveion off|giveions off|gave out|produc*|releas*|light up|lights up|lighte up|lightes up|lighted up|lightd up|lighting up|lighter up|lightest up|lightion up|lightions up|glow*|send out|sends out|sende out|sendes out|sended out|sendd out|sending out|sender out|sendest out|sendion out|sendions out",
+                "light"
+              ]
+            ],
+            "reject": [
+              [
+                "ldr give out|ldr gives out|ldr givee out|ldr givees out|ldr giveed out|ldr gived out|ldr giveing out|ldr giveer out|ldr giveest out|ldr giveion out|ldr giveions out|ldr give off|ldr gives off|ldr givee off|ldr givees off|ldr giveed off|ldr gived off|ldr giveing off|ldr giveer off|ldr giveest off|ldr giveion off|ldr giveions off|ldr emit*|ldr produce*|ldr releas*|ldr light up|ldr lights up|ldr lighte up|ldr lightes up|ldr lighted up|ldr lightd up|ldr lighting up|ldr lighter up|ldr lightest up|ldr lightion up|ldr lightions up|led detect*|led absorb*|led sense*|led receive*|led take in|led takes in|led takee in|led takees in|led takeed in|led taked in|led takeing in|led takeer in|led takeest in|led takeion in|led takeions in|led respond*"
+              ]
+            ]
+          },
+          {
+            "text": "Light falls on / is absorbed by the LDR so arrows point towards it",
+            "hint": "What does an LDR do with light?",
+            "any": [
+              [
+                "ldr",
+                "detect*|absorb*|receiv*|sens*|respond*|reacts to|depend*|affected by|takes in|take in|changes with|varies with",
+                "light"
+              ],
+              [
+                "light",
+                "fall*|shin*|enter*|absorbed|go into|gos into|goe into|goes into|goed into|god into|going into|goer into|goest into|goion into|goions into|goes in|onto|on to|into|toward*|arriv*|hit*",
+                "ldr"
+              ]
+            ],
+            "reject": [
+              [
+                "ldr give out|ldr gives out|ldr givee out|ldr givees out|ldr giveed out|ldr gived out|ldr giveing out|ldr giveer out|ldr giveest out|ldr giveion out|ldr giveions out|ldr give off|ldr gives off|ldr givee off|ldr givees off|ldr giveed off|ldr gived off|ldr giveing off|ldr giveer off|ldr giveest off|ldr giveion off|ldr giveions off|ldr emit*|ldr produce*|ldr releas*|ldr light up|ldr lights up|ldr lighte up|ldr lightes up|ldr lighted up|ldr lightd up|ldr lighting up|ldr lighter up|ldr lightest up|ldr lightion up|ldr lightions up|led detect*|led absorb*|led sense*|led receive*|led take in|led takes in|led takee in|led takees in|led takeed in|led taked in|led takeing in|led takeer in|led takeest in|led takeion in|led takeions in|led respond*"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "An LED emits light, so its arrows point away from it. Light falls on and is absorbed by an LDR, so its arrows point towards it.",
+        "tests": [
+          {
+            "answer": "An LED emits light, so its arrows point away from it. Light falls on and is absorbed by an LDR, so its arrows point towards it.",
+            "expect": 2
+          },
+          {
+            "answer": "The LED gives out light so the arrows point out, but light goes into the LDR so they point in.",
+            "expect": 2
+          },
+          {
+            "answer": "The LED gives out light.",
+            "expect": 1
+          },
+          {
+            "answer": "They are different components.",
+            "expect": 0
+          },
+          {
+            "answer": "The LDR gives out light and the LED takes in light.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "p2-circuit-symbols-q30",

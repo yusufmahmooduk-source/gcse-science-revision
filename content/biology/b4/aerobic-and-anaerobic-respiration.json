@@ -485,7 +485,70 @@
         "1 mark: reactants glucose + oxygen",
         "1 mark: products carbon dioxide + water"
       ],
-      "explanation": "Aerobic respiration is the reverse of the overall photosynthesis equation. Do not write 'energy' as a product: energy is transferred, but it is not a substance."
+      "explanation": "Aerobic respiration is the reverse of the overall photosynthesis equation. Do not write 'energy' as a product: energy is transferred, but it is not a substance.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Reactants: glucose + oxygen",
+            "hint": "Name both substances that react in aerobic respiration.",
+            "any": [
+              [
+                "glucose",
+                "oxygen"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "carbon dioxide|co2|co₂|water",
+                  "→|-|gives|give|produce*|make*|form*|to",
+                  "glucose|oxygen"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Products: carbon dioxide + water",
+            "hint": "Name both products of aerobic respiration.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "water|h2o|h₂o"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "carbon dioxide|co2|co₂|water",
+                  "→|-|gives|give|produce*|make*|form*|to",
+                  "glucose|oxygen"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "glucose + oxygen → carbon dioxide + water",
+        "tests": [
+          {
+            "answer": "glucose + oxygen → carbon dioxide + water",
+            "expect": 2
+          },
+          {
+            "answer": "glucose + oxygen → lactic acid",
+            "expect": 1
+          },
+          {
+            "answer": "carbon dioxide + water → glucose + oxygen",
+            "expect": 0
+          },
+          {
+            "answer": "glucose → energy",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-aerobic-and-anaerobic-respiration-q15",
@@ -500,7 +563,47 @@
       "markScheme": [
         "1 mark: glucose → lactic acid"
       ],
-      "explanation": "There is only one reactant (glucose) and one product (lactic acid). No oxygen is used and no carbon dioxide is produced."
+      "explanation": "There is only one reactant (glucose) and one product (lactic acid). No oxygen is used and no carbon dioxide is produced.",
+      "rubric": {
+        "points": [
+          {
+            "text": "glucose → lactic acid",
+            "hint": "Name the single product of anaerobic respiration in muscles.",
+            "any": [
+              [
+                "lactic acid|lactate"
+              ]
+            ],
+            "reject": [
+              [
+                "ethanol|alcohol"
+              ],
+              [
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "glucose → lactic acid",
+        "tests": [
+          {
+            "answer": "glucose → lactic acid",
+            "expect": 1
+          },
+          {
+            "answer": "glucose → ethanol + carbon dioxide",
+            "expect": 0
+          },
+          {
+            "answer": "lactic acid + carbon dioxide",
+            "expect": 0
+          },
+          {
+            "answer": "energy",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-aerobic-and-anaerobic-respiration-q16",
@@ -520,7 +623,73 @@
       "markScheme": [
         "1 mark each for any two from: chemical reactions to build larger molecules; movement / muscle contraction; keeping warm"
       ],
-      "explanation": "The specification lists three uses: building larger molecules, movement and keeping warm. Vague answers like 'to live' do not get marks."
+      "explanation": "The specification lists three uses: building larger molecules, movement and keeping warm. Vague answers like 'to live' do not get marks.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Chemical reactions to build larger molecules",
+            "hint": "Think about what the body makes from smaller molecules.",
+            "any": [
+              [
+                "build*|make*|making|synthes*|join*|form*",
+                "molecule*|protein*|polymer*|starch|glycogen|lipid*|larger"
+              ],
+              [
+                "chemical reaction*"
+              ]
+            ]
+          },
+          {
+            "text": "Movement / muscle contraction",
+            "hint": "Think about what muscles do.",
+            "any": [
+              [
+                "movement|move*|moving"
+              ],
+              [
+                "muscle*",
+                "contract*"
+              ]
+            ]
+          },
+          {
+            "text": "Keeping warm",
+            "hint": "Think about body temperature.",
+            "any": [
+              [
+                "warm*"
+              ],
+              [
+                "body temperature"
+              ],
+              [
+                "keep*|maintain*|control*|regulat*|constant",
+                "temperature"
+              ]
+            ]
+          }
+        ],
+        "firstN": 2,
+        "modelAnswer": "Movement (muscle contraction) and keeping warm.",
+        "tests": [
+          {
+            "answer": "Movement (muscle contraction) and keeping warm.",
+            "expect": 2
+          },
+          {
+            "answer": "to live and movement",
+            "expect": 1
+          },
+          {
+            "answer": "to live and to grow",
+            "expect": 0
+          },
+          {
+            "answer": "respiration makes energy for the cell",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-aerobic-and-anaerobic-respiration-q17",
@@ -538,7 +707,61 @@
         "1 mark: glucose → ethanol",
         "1 mark: + carbon dioxide"
       ],
-      "explanation": "Fermentation is anaerobic respiration in yeast. Remember that no oxygen is a reactant and no water is produced."
+      "explanation": "Fermentation is anaerobic respiration in yeast. Remember that no oxygen is a reactant and no water is produced.",
+      "rubric": {
+        "points": [
+          {
+            "text": "glucose → ethanol",
+            "hint": "Name the alcohol produced by yeast.",
+            "any": [
+              [
+                "ethanol|alcohol"
+              ]
+            ],
+            "reject": [
+              [
+                "lactic"
+              ]
+            ]
+          },
+          {
+            "text": "+ carbon dioxide",
+            "hint": "Name the gas produced by yeast.",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂"
+              ]
+            ],
+            "reject": [
+              [
+                "lactic"
+              ],
+              [
+                "water"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "glucose → ethanol + carbon dioxide",
+        "tests": [
+          {
+            "answer": "glucose → ethanol + carbon dioxide",
+            "expect": 2
+          },
+          {
+            "answer": "ethanol",
+            "expect": 1
+          },
+          {
+            "answer": "lactic acid",
+            "expect": 0
+          },
+          {
+            "answer": "glucose → lactic acid + carbon dioxide",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-aerobic-and-anaerobic-respiration-q18",
@@ -561,7 +784,128 @@
         "1 mark: aerobic produces carbon dioxide and water but anaerobic produces lactic acid",
         "1 mark: aerobic transfers much more energy per glucose than anaerobic (incomplete oxidation)"
       ],
-      "explanation": "Each comparison should mention both types. A similarity (both use glucose) does not count as a difference."
+      "explanation": "Each comparison should mention both types. A similarity (both use glucose) does not count as a difference.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Aerobic needs oxygen but anaerobic does not",
+            "hint": "Compare whether each type uses oxygen.",
+            "any": [
+              {
+                "terms": [
+                  "aerobic",
+                  "oxygen",
+                  "anaerobic",
+                  "not|no|without|doesnt|dont|isnt|absence|cannot"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "anaerobic",
+                  "not|no|without|doesnt|dont|isnt|absence|cannot",
+                  "oxygen",
+                  "aerobic"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "anaerobic",
+                  "absence|lack|without",
+                  "oxygen"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Aerobic produces carbon dioxide and water but anaerobic produces lactic acid",
+            "hint": "Compare the products of each type in the same sentence.",
+            "any": [
+              {
+                "terms": [
+                  "aerobic",
+                  "carbon dioxide|co2|co₂|water",
+                  "anaerobic",
+                  "lactic acid"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "anaerobic",
+                  "lactic acid",
+                  "aerobic",
+                  "carbon dioxide|co2|co₂|water"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Aerobic transfers much more energy per glucose than anaerobic",
+            "hint": "Compare how much energy each type transfers.",
+            "any": [
+              {
+                "terms": [
+                  "aerobic",
+                  "more|greater|larger|lot more|much more|higher",
+                  "energy"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "anaerobic",
+                  "less|smaller|lower|fewer",
+                  "energy"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "aerobic",
+                  "energy",
+                  "more|greater|higher"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "anaerobic",
+                  "energy",
+                  "less|lower|smaller"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Aerobic respiration needs oxygen but anaerobic respiration does not. Aerobic respiration produces carbon dioxide and water, whereas anaerobic respiration produces lactic acid. Aerobic respiration transfers much more energy from each glucose molecule than anaerobic respiration, because the oxidation of glucose in anaerobic respiration is incomplete.",
+        "tests": [
+          {
+            "answer": "Aerobic respiration needs oxygen but anaerobic respiration does not. Aerobic respiration produces carbon dioxide and water, whereas anaerobic respiration produces lactic acid. Aerobic respiration transfers much more energy from each glucose molecule than anaerobic respiration, because the oxidation of glucose in anaerobic respiration is incomplete.",
+            "expect": 3
+          },
+          {
+            "answer": "Aerobic needs oxygen but anaerobic does not.",
+            "expect": 1
+          },
+          {
+            "answer": "Aerobic uses oxygen but anaerobic does not. Aerobic makes carbon dioxide and water but anaerobic makes lactic acid.",
+            "expect": 2
+          },
+          {
+            "answer": "Anaerobic makes lactic acid.",
+            "expect": 0
+          },
+          {
+            "answer": "Aerobic releases less energy than anaerobic. Both use glucose.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-aerobic-and-anaerobic-respiration-q19",
@@ -580,7 +924,73 @@
         "1 mark: in bread-making, carbon dioxide from fermentation makes the dough rise",
         "1 mark: in brewing, fermentation produces ethanol (alcohol)"
       ],
-      "explanation": "The same reaction, glucose → ethanol + carbon dioxide, is useful in two ways: bakers want the gas, brewers want the alcohol."
+      "explanation": "The same reaction, glucose → ethanol + carbon dioxide, is useful in two ways: bakers want the gas, brewers want the alcohol.",
+      "rubric": {
+        "points": [
+          {
+            "text": "In bread-making, carbon dioxide from fermentation makes the dough rise",
+            "hint": "Which product of fermentation matters to a baker, and what does it do?",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "rise*|rising|rose|risen|expand*|bigger"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "ethanol|alcohol|oxygen",
+                  "make*|cause*|help*|so",
+                  "rise*|rising|rose"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "In brewing, fermentation produces ethanol (alcohol)",
+            "hint": "Which product of fermentation matters to a brewer?",
+            "any": [
+              [
+                "ethanol|alcohol",
+                "produc*|make*|making|form*|release*|beer|brew*|drink*|give*"
+              ]
+            ],
+            "reject": [
+              [
+                "lactic"
+              ],
+              {
+                "terms": [
+                  "ethanol|alcohol|oxygen",
+                  "make*|cause*|help*|so",
+                  "rise*|rising|rose"
+                ],
+                "ordered": true
+              }
+            ]
+          }
+        ],
+        "modelAnswer": "Yeast respires anaerobically (fermentation), producing ethanol and carbon dioxide. In bread-making, the carbon dioxide makes the dough rise. In brewing, the ethanol produced is the alcohol in the beer.",
+        "tests": [
+          {
+            "answer": "Yeast respires anaerobically (fermentation), producing ethanol and carbon dioxide. In bread-making, the carbon dioxide makes the dough rise. In brewing, the ethanol produced is the alcohol in the beer.",
+            "expect": 2
+          },
+          {
+            "answer": "Carbon dioxide makes the bread rise.",
+            "expect": 1
+          },
+          {
+            "answer": "Yeast makes bread and beer.",
+            "expect": 0
+          },
+          {
+            "answer": "The alcohol makes the bread rise.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-aerobic-and-anaerobic-respiration-q20",
@@ -604,7 +1014,84 @@
         "1 mark: so the yeast respires anaerobically (fermentation)",
         "1 mark: limewater turning milky shows carbon dioxide was produced"
       ],
-      "explanation": "The layer of oil creates anaerobic conditions. Yeast fermentation produces carbon dioxide, which turns limewater milky."
+      "explanation": "The layer of oil creates anaerobic conditions. Yeast fermentation produces carbon dioxide, which turns limewater milky.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The oil stops oxygen from the air entering the solution",
+            "hint": "What does the oil layer keep out?",
+            "any": [
+              [
+                "oil",
+                "oxygen|air",
+                "stop*|prevent*|keep*|block*|barrier|seal*"
+              ],
+              [
+                "oxygen|air",
+                "cannot|cant|not|unable|doesnt",
+                "enter*|get in|get into|reach*|dissolve*|in"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "stop*|prevent*|trap*",
+                  "carbon dioxide|co2|co₂",
+                  "escap*|leav*|out"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "So the yeast respires anaerobically (fermentation)",
+            "hint": "Which type of respiration does this force the yeast to carry out?",
+            "any": [
+              [
+                "anaerobic*"
+              ],
+              [
+                "ferment*"
+              ]
+            ]
+          },
+          {
+            "text": "Limewater turning milky shows carbon dioxide was produced",
+            "hint": "What does the change in the limewater tell you?",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂",
+                "produc*|made|make*|given off|give*|released|release*|present|formed|form*"
+              ]
+            ],
+            "reject": [
+              [
+                "limewater|milky|cloudy",
+                "oxygen"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "The layer of oil stops oxygen from the air entering the solution, so the yeast has to respire anaerobically (fermentation). The limewater turning milky shows that carbon dioxide was produced by the yeast.",
+        "tests": [
+          {
+            "answer": "The layer of oil stops oxygen from the air entering the solution, so the yeast has to respire anaerobically (fermentation). The limewater turning milky shows that carbon dioxide was produced by the yeast.",
+            "expect": 3
+          },
+          {
+            "answer": "The oil stops oxygen getting in. The limewater shows carbon dioxide was produced.",
+            "expect": 2
+          },
+          {
+            "answer": "The oil keeps the yeast warm. The limewater shows oxygen was made.",
+            "expect": 0
+          },
+          {
+            "answer": "The oil stops the carbon dioxide escaping.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-aerobic-and-anaerobic-respiration-q21",
@@ -623,7 +1110,56 @@
         "1 mark: the oxidation of glucose is incomplete / glucose is not fully broken down",
         "1 mark: so energy remains stored in the product (lactic acid or ethanol)"
       ],
-      "explanation": "Aerobic respiration breaks glucose all the way down to carbon dioxide and water. In anaerobic respiration much of the energy remains locked up in lactic acid or ethanol."
+      "explanation": "Aerobic respiration breaks glucose all the way down to carbon dioxide and water. In anaerobic respiration much of the energy remains locked up in lactic acid or ethanol.",
+      "rubric": {
+        "points": [
+          {
+            "text": "The oxidation of glucose is incomplete / glucose is not fully broken down",
+            "hint": "How completely is the glucose broken down?",
+            "any": [
+              [
+                "incomplete*|partial*|partly|only part*",
+                "oxid*|breakdown|broken down|break*|broken"
+              ],
+              [
+                "not|isnt|never",
+                "fully|completely|complete*|all the way",
+                "oxid*|broken down|break*|broken"
+              ]
+            ]
+          },
+          {
+            "text": "So energy remains stored in the product (lactic acid or ethanol)",
+            "hint": "Where does the rest of the energy end up?",
+            "any": [
+              [
+                "energy",
+                "remain*|still|stored|store*|left|contain*|locked|trapped",
+                "lactic acid|ethanol|product*|alcohol"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "In anaerobic respiration the oxidation of glucose is incomplete, so glucose is not fully broken down. This means much of the energy remains stored in the product, lactic acid or ethanol.",
+        "tests": [
+          {
+            "answer": "In anaerobic respiration the oxidation of glucose is incomplete, so glucose is not fully broken down. This means much of the energy remains stored in the product, lactic acid or ethanol.",
+            "expect": 2
+          },
+          {
+            "answer": "The glucose is not fully broken down.",
+            "expect": 1
+          },
+          {
+            "answer": "Because there is no oxygen.",
+            "expect": 0
+          },
+          {
+            "answer": "Anaerobic respiration makes less energy.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-aerobic-and-anaerobic-respiration-q22",
@@ -640,7 +1176,48 @@
       "markScheme": [
         "1 mark: bubble the gas through limewater, which turns milky / cloudy"
       ],
-      "explanation": "Limewater turns milky with carbon dioxide. A glowing splint is the test for oxygen, and a lighted splint is the test for hydrogen."
+      "explanation": "Limewater turns milky with carbon dioxide. A glowing splint is the test for oxygen, and a lighted splint is the test for hydrogen.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Bubble the gas through limewater, which turns milky / cloudy",
+            "hint": "Name the test reagent and the colour change you see.",
+            "any": [
+              [
+                "limewater|lime water|calcium hydroxide",
+                "milky|cloudy|white|turbid|chalky"
+              ]
+            ],
+            "reject": [
+              [
+                "splint"
+              ],
+              [
+                "squeaky|pop"
+              ]
+            ]
+          }
+        ],
+        "modelAnswer": "Bubble the gas through limewater. The limewater turns milky (cloudy) if carbon dioxide is present.",
+        "tests": [
+          {
+            "answer": "Bubble the gas through limewater. The limewater turns milky (cloudy) if carbon dioxide is present.",
+            "expect": 1
+          },
+          {
+            "answer": "Use limewater.",
+            "expect": 0
+          },
+          {
+            "answer": "A glowing splint relights.",
+            "expect": 0
+          },
+          {
+            "answer": "Limewater turns cloudy.",
+            "expect": 1
+          }
+        ]
+      }
     },
     {
       "id": "b4-aerobic-and-anaerobic-respiration-q23",
@@ -806,7 +1383,161 @@
         "Level 1 (1 to 2 marks): some correct points, for example naming a product or one use, with little linking.",
         "0 marks: no relevant content."
       ],
-      "explanation": "Both industries use the same reaction. The key is to match each product to its use: carbon dioxide for bread, ethanol for drinks."
+      "explanation": "Both industries use the same reaction. The key is to match each product to its use: carbon dioxide for bread, ethanol for drinks.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Anaerobic respiration in yeast is called fermentation",
+            "hint": "Name the process.",
+            "any": [
+              [
+                "ferment*"
+              ],
+              [
+                "anaerobic*"
+              ]
+            ]
+          },
+          {
+            "text": "glucose → ethanol + carbon dioxide",
+            "hint": "Give both products of the reaction.",
+            "any": [
+              [
+                "ethanol|alcohol",
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "In bread-making, carbon dioxide bubbles make the dough rise",
+            "hint": "Which product makes bread rise?",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂|gas|bubble*",
+                "dough|bread",
+                "rise*|rising|rose|risen|expand*"
+              ]
+            ],
+            "reject": [
+              {
+                "terms": [
+                  "ethanol|alcohol|oxygen",
+                  "make*|cause*|help*|so",
+                  "rise*|rising|rose"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Ethanol evaporates during baking",
+            "hint": "What happens to the alcohol in bread?",
+            "any": [
+              [
+                "ethanol|alcohol",
+                "evaporat*|boil* off|burn* off|driven off|cooked off|escape*"
+              ]
+            ]
+          },
+          {
+            "text": "Yeast is mixed into dough with sugar and kept warm",
+            "hint": "Describe the conditions for the dough.",
+            "any": [
+              [
+                "warm*"
+              ],
+              [
+                "sugar*",
+                "mix*|add*|dough|flour"
+              ]
+            ]
+          },
+          {
+            "text": "In brewing / winemaking, yeast ferments sugars from grain or grapes without oxygen",
+            "hint": "Describe how the drink is made.",
+            "any": [
+              [
+                "brew*|beer|wine|drink*",
+                "sugar*|grape*|grain*|barley|malt*"
+              ],
+              [
+                "brew*|beer|wine|drink*",
+                "without oxygen|no oxygen|anaerobic*|sealed|airtight|air lock|airlock"
+              ]
+            ]
+          },
+          {
+            "text": "The ethanol produced is the alcohol in the drink",
+            "hint": "Which product is wanted in drinks?",
+            "any": [
+              [
+                "ethanol|alcohol",
+                "drink*|beer|wine|brew*|spirit*"
+              ]
+            ]
+          },
+          {
+            "text": "Carbon dioxide can give fizz",
+            "hint": "What does the gas do in some drinks?",
+            "any": [
+              [
+                "carbon dioxide|co2|co₂|gas|bubble*",
+                "fizz*|carbonat*|sparkl*|froth*|bubbly"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true,
+            "requires": [
+              3,
+              7
+            ]
+          },
+          {
+            "points": 3,
+            "mark": 3,
+            "requires": [
+              3,
+              7
+            ]
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "Anaerobic respiration in yeast is called fermentation: glucose → ethanol + carbon dioxide. In bread-making, yeast is mixed into dough with sugar and kept warm. The carbon dioxide bubbles get trapped, so the dough rises, and the ethanol evaporates during baking. In brewing, yeast ferments sugars from grain or grapes without oxygen. The ethanol produced is the alcohol in the beer or wine, and the carbon dioxide can make the drink fizzy.",
+        "tests": [
+          {
+            "answer": "Anaerobic respiration in yeast is called fermentation: glucose → ethanol + carbon dioxide. In bread-making, yeast is mixed into dough with sugar and kept warm. The carbon dioxide bubbles get trapped, so the dough rises, and the ethanol evaporates during baking. In brewing, yeast ferments sugars from grain or grapes without oxygen. The ethanol produced is the alcohol in the beer or wine, and the carbon dioxide can make the drink fizzy.",
+            "expect": 4
+          },
+          {
+            "answer": "Yeast respires anaerobically, which is called fermentation. It makes carbon dioxide and ethanol.",
+            "expect": 2
+          },
+          {
+            "answer": "Fermentation makes ethanol and carbon dioxide. The carbon dioxide makes the bread dough rise. The ethanol is the alcohol in beer.",
+            "expect": 3
+          },
+          {
+            "answer": "Yeast makes bread rise.",
+            "expect": 0
+          },
+          {
+            "answer": "The alcohol makes the dough rise.",
+            "expect": 0
+          }
+        ]
+      }
     },
     {
       "id": "b4-aerobic-and-anaerobic-respiration-q29",
@@ -822,7 +1553,230 @@
         "Level 1 (1 to 2 marks): simple statements about one or two types with little comparison.",
         "0 marks: no relevant content."
       ],
-      "explanation": "A top-level answer uses comparative language (both, whereas, but) and covers reactants, products, oxygen, energy and the reason for the energy difference, for all three types."
+      "explanation": "A top-level answer uses comparative language (both, whereas, but) and covers reactants, products, oxygen, energy and the reason for the energy difference, for all three types.",
+      "rubric": {
+        "points": [
+          {
+            "text": "Aerobic uses oxygen, anaerobic does not",
+            "hint": "Compare oxygen use.",
+            "any": [
+              {
+                "terms": [
+                  "aerobic",
+                  "oxygen",
+                  "anaerobic",
+                  "not|no|without|doesnt|dont|isnt|absence|cannot"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "anaerobic",
+                  "not|no|without|doesnt|dont|isnt|absence|cannot",
+                  "oxygen",
+                  "aerobic"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "anaerobic",
+                  "absence|lack|without",
+                  "oxygen"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Aerobic: glucose + oxygen → carbon dioxide + water",
+            "hint": "Give the products of aerobic respiration.",
+            "any": [
+              [
+                "aerobic",
+                "carbon dioxide|co2|co₂",
+                "water"
+              ],
+              [
+                "glucose",
+                "oxygen",
+                "carbon dioxide|co2|co₂",
+                "water"
+              ]
+            ]
+          },
+          {
+            "text": "Anaerobic in muscles: glucose → lactic acid",
+            "hint": "Give the product of anaerobic respiration in muscles.",
+            "any": [
+              [
+                "lactic acid",
+                "muscle*|anaerobic*|animal*"
+              ]
+            ]
+          },
+          {
+            "text": "Anaerobic in yeast (fermentation): glucose → ethanol + carbon dioxide",
+            "hint": "Give the products of fermentation in yeast.",
+            "any": [
+              [
+                "ethanol|alcohol",
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "Aerobic transfers much more energy per glucose",
+            "hint": "Compare the energy transferred.",
+            "any": [
+              {
+                "terms": [
+                  "aerobic",
+                  "more|greater|larger|lot more|much more|higher",
+                  "energy"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "anaerobic",
+                  "less|smaller|lower|fewer",
+                  "energy"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "aerobic",
+                  "energy",
+                  "more|greater|higher"
+                ],
+                "ordered": true
+              },
+              {
+                "terms": [
+                  "anaerobic",
+                  "energy",
+                  "less|lower|smaller"
+                ],
+                "ordered": true
+              }
+            ]
+          },
+          {
+            "text": "Anaerobic transfers less because oxidation of glucose is incomplete",
+            "hint": "Explain why the energy transferred differs.",
+            "any": [
+              [
+                "incomplete*|partial*|partly|only part*",
+                "oxid*|breakdown|broken down|break*|broken"
+              ],
+              [
+                "not|isnt|never",
+                "fully|completely|complete*|all the way",
+                "oxid*|broken down|break*|broken"
+              ]
+            ]
+          },
+          {
+            "text": "Similarities: all use glucose, all are exothermic; aerobic and yeast both produce carbon dioxide",
+            "hint": "Give a similarity as well as differences.",
+            "any": [
+              [
+                "all|both|each",
+                "glucose"
+              ],
+              [
+                "all|both|each",
+                "exothermic|transfer* energy|release* energy"
+              ],
+              [
+                "exothermic"
+              ],
+              [
+                "both",
+                "carbon dioxide|co2|co₂"
+              ]
+            ]
+          },
+          {
+            "text": "Aerobic happens in mitochondria; anaerobic happens when oxygen is in short supply",
+            "hint": "Where, or when, does each type happen?",
+            "any": [
+              [
+                "mitochondri*"
+              ],
+              [
+                "vigorous|intense|strenuous|exercise",
+                "anaerobic*|lactic"
+              ],
+              [
+                "short supply|lack of oxygen|not enough oxygen|insufficient oxygen|low oxygen"
+              ]
+            ]
+          }
+        ],
+        "bands": [
+          {
+            "points": 6,
+            "mark": 6,
+            "link": true,
+            "requires": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "points": 5,
+            "mark": 5,
+            "link": true,
+            "requires": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "points": 4,
+            "mark": 4,
+            "link": true
+          },
+          {
+            "points": 3,
+            "mark": 3
+          },
+          {
+            "points": 2,
+            "mark": 2
+          },
+          {
+            "points": 1,
+            "mark": 1
+          }
+        ],
+        "modelAnswer": "All three types of respiration use glucose and are exothermic, transferring energy. Aerobic respiration uses oxygen, whereas anaerobic respiration does not. Aerobic respiration happens mainly in the mitochondria: glucose + oxygen → carbon dioxide + water. Anaerobic respiration in muscle cells happens during vigorous exercise when oxygen is in short supply, and produces only lactic acid. Anaerobic respiration in yeast is called fermentation and produces ethanol and carbon dioxide. So both aerobic respiration and fermentation produce carbon dioxide, but anaerobic respiration in muscles does not. Aerobic respiration transfers much more energy per glucose molecule, because in anaerobic respiration the oxidation of glucose is incomplete.",
+        "tests": [
+          {
+            "answer": "All three types of respiration use glucose and are exothermic, transferring energy. Aerobic respiration uses oxygen, whereas anaerobic respiration does not. Aerobic respiration happens mainly in the mitochondria: glucose + oxygen → carbon dioxide + water. Anaerobic respiration in muscle cells happens during vigorous exercise when oxygen is in short supply, and produces only lactic acid. Anaerobic respiration in yeast is called fermentation and produces ethanol and carbon dioxide. So both aerobic respiration and fermentation produce carbon dioxide, but anaerobic respiration in muscles does not. Aerobic respiration transfers much more energy per glucose molecule, because in anaerobic respiration the oxidation of glucose is incomplete.",
+            "expect": 6
+          },
+          {
+            "answer": "Aerobic respiration uses oxygen but anaerobic does not. Anaerobic respiration in muscles makes lactic acid. Yeast makes ethanol and carbon dioxide.",
+            "expect": 3
+          },
+          {
+            "answer": "Aerobic needs oxygen but anaerobic does not, so aerobic transfers more energy. Muscles make lactic acid. Yeast makes ethanol and carbon dioxide. Aerobic makes carbon dioxide and water.",
+            "expect": 4
+          },
+          {
+            "answer": "Respiration makes energy. Muscles get tired.",
+            "expect": 0
+          }
+        ]
+      }
     }
   ]
 }
